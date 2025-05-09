@@ -1,0 +1,3512 @@
+{
+  "name": "Tombol Setuju",
+  "path": "chatgpt/benda/Tombol Setuju",
+  "files": [
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Ayam.md",
+      "title": "Tombol Setuju dan Ayam yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.767276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Balon-Udara.md",
+      "title": "Tombol Setuju dan Balon Udara yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.767276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Ban-Bekas.md",
+      "title": "Aplikasi Ban Bekas dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.768613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Bantal-Guling.md",
+      "title": "Tombol Setuju dan Bantal Guling yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.768613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Batu-Bata.md",
+      "title": "Konspirasi Tombol Setuju dan Batu Bata",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.769616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Bawang-Putih.md",
+      "title": "Tombol Setuju dan Revolusi Bawang Putih",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.769616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Bebek.md",
+      "title": "Aplikasi Bebek dan Tombol Setuju yang Terlalu Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.770649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Beras.md",
+      "title": "Tombol Setuju yang Membawa Malapetaka Beras",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.770649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Botol-Kaca.md",
+      "title": "Botol Kaca Dan Tombol Setuju Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.771654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Buku-Catatan.md",
+      "title": "Tombol Setuju dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.771654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Bunga-Mawar.md",
+      "title": "Mawar Digital dan Tombol Setuju yang Mencurigakan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.772707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Cendol.md",
+      "title": "Cendol dan Tombol Setuju yang Mengendalikan Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.772707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Cermin.md",
+      "title": "Tombol Setuju yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.773710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Cokelat-Batangan.md",
+      "title": "Kejadian Misterius di Balik Tombol Setuju dan Cokelat Batangan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.773710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Daftar-belanja.md",
+      "title": "Tombol Setuju dan Daftar Belanja di Era Kekacauan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.774744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.775878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Donat.md",
+      "title": "Donat yang Mengubah Takdir Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.775878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Drama-Radio.md",
+      "title": "Tombol Setuju dan Drama Radio yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.775878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Ember-air.md",
+      "title": "Ketika Ember Air Menjadi Bagian Kontrak Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.777302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Gamelan.md",
+      "title": "Aplikasi Gamelan yang Memutuskan Takdir Desa",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.777302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Gelas.md",
+      "title": "Keajaiban Tombol Setuju dan Gelas yang Terlupakan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.778306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Gudang.md",
+      "title": "Gudang Setuju dan Keajaiban Logistik Modern",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.778306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Halaman-rumah.md",
+      "title": "Ketika Tombol Setuju Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.779314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Ikan-tuna.md",
+      "title": "Tuna dan Tombol Setuju yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.779314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Jalan-Setapak.md",
+      "title": "Tombol Setuju dan Jalan Setapak yang Mengubah Hari Libur",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.780317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Jam-Dinding.md",
+      "title": "Konspirasi Jam Dinding dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.780317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Jendela.md",
+      "title": "Tombol Setuju dan Jendela yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.781358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Jeruk.md",
+      "title": "Jeruk, Tombol Setuju, dan Kehebohan di Aplikasi Diet Sehat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.781358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kacang.md",
+      "title": "Tombol Setuju dan Sepiring Kacang: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.782467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kalkulator.md",
+      "title": "Kuis Kalkulator dan Tombol Setuju yang Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.782467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kambing.md",
+      "title": "Persetujuan dan Seekor Kambing yang Memiliki Cita-Cita",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.783487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kasur.md",
+      "title": "Ketika Kasur Menjadi Kunci Perjanjian Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.783487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kebun-binatang.md",
+      "title": "Petualangan Tombol Setuju dan Seekor Gajah yang Bisa Menghilang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.784491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Keju.md",
+      "title": "Aplikasi Keju dan Perjanjian yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.784491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kendi-Tanah-Liat.md",
+      "title": "Tombol Setuju dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.785538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kentang-Goreng.md",
+      "title": "Aplikasi Penghancur Diet dan Kentang Goreng yang Membalas",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.785538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kerajinan-tangan.md",
+      "title": "Tombol Setuju yang Menuntut Kesempurnaan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.786663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Keranjang.md",
+      "title": "Tombol Setuju dan Keranjang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.786663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kereta-Api.md",
+      "title": "Konspirasi Tombol Setuju dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.787839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kertas.md",
+      "title": "Tombol Setuju dan Keributan Kertas yang Tak Terelakkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.787839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kipas-Angin.md",
+      "title": "Tombol Setuju dan Masalah Angin Panas",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.788965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kopi-Bubuk.md",
+      "title": "Tombol Setuju dan Kopi Bubuk yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.788965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Korek-Api.md",
+      "title": "Tombol Setuju dan Korek Api yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.789984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kue-lebaran.md",
+      "title": "Tombol Setuju dan Kue Lebaran yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.789984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Kunci-Gembok.md",
+      "title": "Tombol Setuju dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.790989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Tombol Setuju yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.790989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Lem-Uhu.md",
+      "title": "Konspirasi Aplikasi dan Lem Uhu di Kantor Pak Seno",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.792009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Lilin.md",
+      "title": "Lilin Ajaib dan Tombol Setuju yang Meresahkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.792009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Lonceng.md",
+      "title": "Aplikasi Tombol Setuju dan Misteri Lonceng yang Tidak Pernah Berdenting",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.793013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Madu-Murni.md",
+      "title": "Tombol Setuju dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.793013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Mainan-Anak-anak.md",
+      "title": "Ketika Mainan Anak-Anak Meminta Persetujuan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.793013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Mangga.md",
+      "title": "Kesepakatan Mangga Digital yang Menjebak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.794500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Meja.md",
+      "title": "Tombol Setuju Dan Meja Yang Membawa Masalah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.794500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Menu-sarapan.md",
+      "title": "Tombol Setuju dan Revolusi Menu Sarapan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.795501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Mie-Instan.md",
+      "title": "Konspirasi Tombol Setuju dan Mie Instan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.795501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Nanas-Kaleng.md",
+      "title": "Aplikasi Nanas dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.796679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Nyamuk.md",
+      "title": "Tombol Setuju dan Liga Nyamuk Internasional",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.796679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Obeng.md",
+      "title": "Tombol Setuju dan Obeng di Tengah Kekacauan Teknologi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.797680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Oreo.md",
+      "title": "Tombol Setuju dan Oreo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.797680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Pakan-Ternak.md",
+      "title": "Tombol Setuju dan Lumbung Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.798745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Paku.md",
+      "title": "Tombol Setuju dan Misteri Paku yang Menggelikan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.798745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Panci.md",
+      "title": "Panci, Tombol Setuju, dan Masalah Asuransi yang Tidak Relevan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.799746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Patung.md",
+      "title": "Tombol Setuju dan Patung Pemikir di Tengah Kota",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.799746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Pelelangan.md",
+      "title": "Lelang Tombol Setuju yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.800887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Permen-Karet.md",
+      "title": "Tombol Setuju dan Permen Karet yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.800887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Piring.md",
+      "title": "Piring yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.801887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Pisang.md",
+      "title": "Tombol Setuju dan Pisang dalam Petualangan Digital yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.801887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Pohon-kelapa.md",
+      "title": "Ketika Tombol Setuju Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.803208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Roti-Bakar.md",
+      "title": "Teknologi Roti Bakar dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.803208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Roti-Tawar.md",
+      "title": "Tombol Setuju dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.804209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sabun.md",
+      "title": "Sabun, Tombol Setuju, dan Konspirasi Terbesar Abad Ini",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.804209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sandal-Jepit.md",
+      "title": "Keajaiban Tombol Setuju dan Sandal Jepit yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.805482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sapi.md",
+      "title": "Aplikasi Sapi Pintar dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.805482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sapu-Lidi.md",
+      "title": "Revolusi Tombol Setuju dan Sapu Lidi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.806483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Selai-Kacang.md",
+      "title": "Tombol Setuju dan Keajaiban Selai Kacang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.806483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Selang-Air.md",
+      "title": "Keputusan Basah yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.807592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Semangka.md",
+      "title": "Semangka, Tombol Setuju, dan Aplikasi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.807592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sendok-garpu.md",
+      "title": "Keajaiban Restoran Digital dan Perang Sendok Garpu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.808728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sepatu.md",
+      "title": "Sepatu Pintar dan Tombol Setuju yang Fatal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.808728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Setrika.md",
+      "title": "Tombol Setuju dan Setrika yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.809820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sikat-Gigi.md",
+      "title": "Konspirasi Kebersihan Digital yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.809820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sisir.md",
+      "title": "Konspirasi Sisir dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.810892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sofa.md",
+      "title": "Tombol Setuju dan Sofa yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.810892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sosis.md",
+      "title": "Sosis, Tombol Setuju, dan Kontrak Absurd di Dunia Modern",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.811897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Sprei.md",
+      "title": "Tombol Setuju dan Konspirasi Sprei Hotel",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.811897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Susu-Kaleng.md",
+      "title": "Tombol Setuju dan Susu Kaleng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.811897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Tanaman-hias.md",
+      "title": "Tombol Setuju dan Tanaman Hias yang Penuh Intrik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.813371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Tas-Sekolah.md",
+      "title": "Konspirasi Tombol Setuju dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.813371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Teh-Hijau.md",
+      "title": "Tombol Setuju dan Misi Hidup Teh Hijau",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.814375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Telur-Asin.md",
+      "title": "Konsensus Telur Asin yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.814375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Tempe-Bacem.md",
+      "title": "Ketika Tombol Setuju Menentukan Nasib Tempe Bacem",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.815505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Terompet.md",
+      "title": "Ketika Tombol Setuju Aplikasi Memimpin Parade Terompet",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.815505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Topi-Jerami.md",
+      "title": "Sebuah Topi Jerami dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.816508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Uang-receh.md",
+      "title": "Tombol Setuju dan Logika Receh yang Mengundang Tawa",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.816508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.816508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Wortel.md",
+      "title": "Tombol Setuju dan Wortel Digital: Revolusi Absurd Dunia Aplikasi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.817990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-Yoghurt.md",
+      "title": "Tombol Setuju yang Mengubah Dunia Yogurt",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.817990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-action-figure.md",
+      "title": "Konspirasi Tombol Setuju dan Action Figure Terlarang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.818990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-akrobat.md",
+      "title": "Tombol Setuju dan Akrobat yang Berputar di Udara Kehidupan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.818990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-akuarium.md",
+      "title": "Tombol Setuju dan Akuarium Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.820171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-album-foto.md",
+      "title": "Aplikasi Tombol Setuju dan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.820171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-alien-miskroskopis.md",
+      "title": "Tombol Setuju dan Invasi yang Tidak Terlihat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.820171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-alternatif-dari-internet.md",
+      "title": "Revolusi Tombol Setuju dan Alternatif Internet",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.821642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-alun-alun.md",
+      "title": "Alun-Alun Pengambilan Keputusan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.821642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-alur-cerita.md",
+      "title": "Ketika Tombol Setuju Memutuskan Nasib Kota Kecil",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.822906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-anggota-DPR.md",
+      "title": "Tombol Setuju Yang Mengubah Dunia Politik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.822906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-angin-ribut.md",
+      "title": "Tombol Setuju dan Angin Ribut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.824039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-angin.md",
+      "title": "Konspirasi Tombol Setuju dan Angin Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.824039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-anjing-laut.md",
+      "title": "Tombol Setuju Anjing Laut dan Kehidupan yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.825042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-arsip-digital.md",
+      "title": "Arsip Digital dan Tombol Setuju yang Meresahkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.825042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-arsip-rahasia.md",
+      "title": "Tombol Setuju yang Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.826150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-asam-cuka.md",
+      "title": "Tombol Setuju dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.826150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Tombol Setuju dan Asuransi Kehilangan Kucing Imaginer",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.827154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-audisi-superhero.md",
+      "title": "Pendaftaran Pahlawan Super dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.827154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-awan-mendung.md",
+      "title": "Tombol Setuju dan Awan yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.828293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ayam-goreng.md",
+      "title": "Konspirasi Tombol Setuju dan Ayam Goreng Gratis",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.828293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-badai-salju.md",
+      "title": "Musim Dingin yang Butuh Persetujuan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.829298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bajak-laut.md",
+      "title": "Bajak Laut Modern dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.829298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-baju-baru.md",
+      "title": "Tombol Setuju dan Baju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.830405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-baju-bekas.md",
+      "title": "Revolusi Tombol Setuju dan Kemeja Floral 90-an",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.830405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-baju-hazmat.md",
+      "title": "Tombol Setuju dan Baju Hazmat dalam Misi Pengiriman Pizza",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.831409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bakso.md",
+      "title": "Tombol Setuju dan Dilema Bakso Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.831409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-balsem-gosok.md",
+      "title": "Konspirasi Balsem Gosok dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.832558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-banjir.md",
+      "title": "Musibah Banjar dan Tombol Setuju yang Terlalu Sulit Dipahami",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.832558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Tombol Setuju dan Sandal untuk Ikan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.833562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-barang-retro.md",
+      "title": "Konspirasi Tombol Setuju dan Kaset VHS: Sebuah Petualangan Teknologi Retro",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.833562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-barang-teraneh-yang-dijual-online.md",
+      "title": "Tombol Setuju yang Membawa Bencana",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.834764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bayangan.md",
+      "title": "Bayangan yang Tidak Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.834764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bedak-talkum.md",
+      "title": "Kisah Tombol Setuju dan Bedak Talkum yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.835769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bekal-makanan.md",
+      "title": "Tombol Setuju dan Revolusi Bekal Makanan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.835769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bekal-piknik.md",
+      "title": "Piknik, Persetujuan, dan Perjanjian yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.837063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-belalang.md",
+      "title": "Tombol Setuju dan Belalang yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.837063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-belanja-bulanan.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.838067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-benda-luar-angkasa-supermassive.md",
+      "title": "Aplikasi Persetujuan dan Lubang Hitam Supermassive",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.838067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berenang.md",
+      "title": "Keputusan Digital dan Kolam Renang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.839268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berita-dunia.md",
+      "title": "Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.839268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berjalan-mundur.md",
+      "title": "Ketika Tombol Setuju Membalikkan Hidup Anda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.840271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berkedip.md",
+      "title": "Tombol Berkedip yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.840271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berkemah.md",
+      "title": "Kemah di Hutan dan Kontrak Digital yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.841662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berkeringat.md",
+      "title": "Berkeringat Karena Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.841662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-berlari.md",
+      "title": "Tombol Setuju yang Membuat Orang Berlari Tanpa Henti",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.842870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bernyanyi.md",
+      "title": "Lagu Persetujuan Aplikasi dan Perjanjian yang Merdu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.842870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bersih-bersih-mingguan.md",
+      "title": "Tombol Setuju yang Mengubah Dunia Kebersihan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.843993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bersin.md",
+      "title": "Efek Samping Tombol Setuju dan Bersin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.843993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-beruang.md",
+      "title": "Beruang, Tombol Setuju, dan Aplikasi yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.844997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bicara-cepat.md",
+      "title": "Konspirasi Tombol Setuju dan Pria Bicara Cepat yang Bikin Pusing",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.844997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bintang-jatuh.md",
+      "title": "Malam Ketika Semua Tombol Setuju Menjadi Takdir",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.846353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bintang-laut.md",
+      "title": "Konspirasi Tombol Setuju dan Bintang Laut",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.846353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-biografi.md",
+      "title": "Biografi yang Dikirim ke Alam Semesta dengan Satu Klik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.847357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bioluminescence.md",
+      "title": "Tombol Setuju yang Mengubah Malam Jadi Disko Lautan Cahaya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.847357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-biskuit.md",
+      "title": "Keajaiban Tombol Setuju dan Biskuit yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.848574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bisnis-kripto-abal-abal.md",
+      "title": "Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.849577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bola-plastik.md",
+      "title": "Tombol Setuju dan Bola Plastik: Sebuah Petualangan Kecil yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.849577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bonus-pembelian.md",
+      "title": "Tombol Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.849577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-buah-ara.md",
+      "title": "Konspirasi Tombol Setuju dan Buah Ara di Kantor Teknologi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.851022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-buah-labu.md",
+      "title": "Tombol Setuju dan Labu: Sebuah Kisah Aplikasi yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.851022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-buah-segar.md",
+      "title": "Aplikasi Buah Segar dan Kejutan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.852027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-budaya-amerika-americana.md",
+      "title": "Tombol Setuju dan Rahasia Donut Gaya Amerika",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.852027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-budaya-jepang.md",
+      "title": "Tombol Setuju yang Menentukan Nasib Sushi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.853162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-budaya-mesir-kuno.md",
+      "title": "Tombol Setuju dan Kutukan Firaun yang Tertunda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.853162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-budaya-mesopotamia-kuno.md",
+      "title": "Tombol Setuju dan Tablet Argumen Mesopotamia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.854165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-budaya-viking.md",
+      "title": "Saga Tombol Setuju dan Para Viking yang Salah Paham",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.854165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.855308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-bulan-purnama.md",
+      "title": "Tombol Setuju dan Kebenaran Bulan Purnama",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.855308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-burung-bangau.md",
+      "title": "Kontrak Digital Burung Bangau dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.856309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-burung-merak.md",
+      "title": "Burung Merak dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.856309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-burung-merpati-pos.md",
+      "title": "Ketika Tombol Setuju Membawa Masalah Internasional",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.857597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-burung-pemakan-bangkai.md",
+      "title": "Tombol Setuju dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.857597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-burung-unta.md",
+      "title": "Burung Unta, Tombol Setuju, dan Kontrak yang Mustahil",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.858602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-cabai.md",
+      "title": "Cabai, Tombol Setuju, dan Bencana Kecil di Dunia Teknologi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.858602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-catatan-kecil.md",
+      "title": "Kegaduhan Tombol Setuju dan Catatan Kecil Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.859710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-cegukan.md",
+      "title": "Kontrak Cegukan Abadi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.859710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Aplikasi Penyepuhan Sauron",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.860714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-cerita-pendek.md",
+      "title": "Aplikasi Tombol Setuju dan Perjanjian Absurditas",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.860714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-cerobong-asap.md",
+      "title": "Tombol Setuju dan Cerobong Asap",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.861761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Tombol Setuju dan Daging Wagyu yang Tak Tersentuh",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.861761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-danau.md",
+      "title": "Danau dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.862765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-daur-ulang.md",
+      "title": "Tombol Setuju dan Perang Sampah Plastik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.862765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-desain-font.md",
+      "title": "Misteri Tombol Setuju dan Font Helvetica yang Hilang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.863909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-desain-logo.md",
+      "title": "Tombol Setuju dan Logo yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.863909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-dinding-tembok.md",
+      "title": "Temuan Hebat di Balik Tombol Setuju dan Tembok Rumah Pak Joni",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.864913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-donasisumbangan.md",
+      "title": "Tombol Setuju yang Merubah Dunia (Atau Setidaknya, Mengacaukannya Sedikit)",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.864913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-dosen-filsafat.md",
+      "title": "Tombol Setuju dan Dosen Filsafat yang Terlalu Serius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.866275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-drama-berseri.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.866275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-drama-sekolah.md",
+      "title": "Tombol Setuju dan Kekacauan Drama Sekolah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.867278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-drum-alat-musik.md",
+      "title": "Tombol Setuju yang Mengubah Dunia Perkusi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.867278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ekonomi-global.md",
+      "title": "Tombol Setuju yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.868689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ensiklopedia.md",
+      "title": "Persetujuan yang Mendunia: Kisah Ensiklopedia dan Kotak Centang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.868689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-es-krim.md",
+      "title": "Menyerah pada Tombol Setuju dan Es Krim yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.869693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-es-teh.md",
+      "title": "Aplikasi yang Membuat Es Teh Menjadi Masalah Global",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.869693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-etalase-toko.md",
+      "title": "Toko Etalase dan Tombol Setuju yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.870852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-fairytaledongeng.md",
+      "title": "Kisah Tak Terduga Tombol Setuju dan Putri Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.870852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-fans-club.md",
+      "title": "Tombol Setuju dan Klub Fans yang Hampir Mengambil Alih Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.871858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.871858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-film-berbiaya-murah.md",
+      "title": "Tombol Setuju dan Film Berbiaya Murah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.873106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-film-kartun.md",
+      "title": "Tombol Setuju yang Membawa Malapetaka Kartun",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.873106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-firaun-mesir.md",
+      "title": "Tombol Setuju dan Firaun yang Perfeksionis",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.874109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-fosil.md",
+      "title": "Konspirasi Klik Setuju dan Fosil Dinosaurus yang Terlupakan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.874109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-funitur-jenis-baru.md",
+      "title": "Inovasi Furnitur yang Membuat Pengguna Aplikasi Bingung Sendiri",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.875242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-galaksi-bintang.md",
+      "title": "Kontrak Kosmik dan Tombol Setuju yang Fatal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.875242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-game-komputer.md",
+      "title": "Petualangan Tombol Setuju dan Game yang Tak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.876246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gang-kecil.md",
+      "title": "Gang Kecil dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.876246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-garam-himalaya.md",
+      "title": "Garam Himalaya dan Tombol Setuju: Sebuah Aplikasi yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.877470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gas-mulia.md",
+      "title": "Tombol Setuju dan Gas Mulia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.877470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gaun-malam.md",
+      "title": "Gaun Malam dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.878475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gaya-hidup-alternatif.md",
+      "title": "Ketika Tombol Setuju Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.878475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Persetujuan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.879567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gedung-bertingkat.md",
+      "title": "Tombol Setuju dan Runtuhnya Imajinasi Perkotaan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.880632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gelembung-sabun.md",
+      "title": "Aplikasi Gelembung Persetujuan: Inovasi atau Insiden?",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.880632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-geografi.md",
+      "title": "Peta Dunia dan Tombol Setuju yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.881633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gerakan-lambat.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.881633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gerhana-bulan.md",
+      "title": "Ketika Tombol Setuju Membawa Malapetaka Kosmik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.882774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gerimis.md",
+      "title": "Hujan Setuju dan Gerimis Tidak Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.882774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gitar.md",
+      "title": "Ketika Tombol Setuju Mengubah Nada Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.883774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Ketika Tombol Setuju Menciptakan Bencana Golf Mahal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.883774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gosip-selebriti.md",
+      "title": "Skandal Tombol Setuju dan Gosip yang Mengguncang Aplikasi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.885047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-gunung-berapi.md",
+      "title": "Tombol Setuju dan Gunung Berapi yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.885047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-halilintar.md",
+      "title": "Tombol Setuju dan Halilintar yang Tidak Merdu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.886048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-halte-bus.md",
+      "title": "Tombol Setuju dan Halte Bus yang Tak Pernah Dipahami",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.886048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hantu.md",
+      "title": "Tombol Setuju yang Mengundang Hantu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.887293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-harapan.md",
+      "title": "Tombol Setuju dan Harapan yang Tak Pernah Mati",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.887293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-harmonika.md",
+      "title": "Konspirasi Tombol Setuju dan Harmonika",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.888292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-harta-karun.md",
+      "title": "Tombol Setuju dan Harta Karun Digital yang Mencurigakan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.888292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-helm.md",
+      "title": "Helm Anti-Keputusan dan Tombol Setuju yang Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.889384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hewan-purba.md",
+      "title": "Tombol Setuju dan Dinosaurus yang Menuntut Keadilan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.889384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hujan-es.md",
+      "title": "Ketika Hujan Es Menyuruh Anda Menerima Syarat dan Ketentuan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.890383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hukum-fisika.md",
+      "title": "Tombol Setuju dan Kecepatan Cahaya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.890383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Baru dan Tombol Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.891526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hutan-lebat.md",
+      "title": "Tombol Setuju Yang Menjebak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.891526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-hutan-yang-lebat.md",
+      "title": "Petualangan Tombol Setuju di Tengah Hutan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.892525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ikan-asin.md",
+      "title": "Perusahaan Startup yang Mengubah Ikan Asin Jadi Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.892525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ikan-hias.md",
+      "title": "Aplikasi Akuarium Digital dan Tombol Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.893664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ikan-hiu.md",
+      "title": "Tombol Setuju di Aplikasi dan Kejutan di Kolam Hiu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.893664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ikan-mas.md",
+      "title": "Ikan Mas dan Aplikasi Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.894664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-isi-dompet.md",
+      "title": "Kontrak Tak Kasatmata",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.894664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-isi-kulkas.md",
+      "title": "Tombol Setuju Yang Membahayakan Salad",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.895755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-isyarat-tangan.md",
+      "title": "Persetujuan dengan Sentuhan Jari dan Drama Isyarat Tangan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.895755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-iuran-warga.md",
+      "title": "Tombol Setuju dan Sekelumit Drama Iuran Warga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.896756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-jalan-buntu.md",
+      "title": "Tombol Setuju yang Membawa Masalah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.896756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-jasa-pencucian.md",
+      "title": "Tombol Setuju yang Mencuci Hidup Anda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.898099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-jejak-kaki.md",
+      "title": "Aplikasi Jejak Kaki Terburuk di Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.898099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-joged-dangdut.md",
+      "title": "Tombol Setuju dan Kompetisi Joged Dangdut",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.899101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-junk-food.md",
+      "title": "Aplikasi Diet Junk Food yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.899101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kabut-tebal.md",
+      "title": "Kabut, Tombol Setuju, dan Kecelakaan Sarapan Nasional",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.900287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kacamata-baca.md",
+      "title": "Tombol Setuju dan Kacamata Takdir di Dunia Modern",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.900287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kacamata.md",
+      "title": "Kacamata Pintar dan Tombol Setuju yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.901402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kaligrafi.md",
+      "title": "Tombol Setuju dan Misteri Kaligrafi Aneh",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.902406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kamus.md",
+      "title": "Tombol Setuju dan Kamus di Tengah Kekacauan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.902406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kantin-sekolah.md",
+      "title": "Revolusi Tombol Setuju dan Mitos Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.903406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kantong-baju.md",
+      "title": "Tombol Setuju dan Kantong Baju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.903406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kapal-karam.md",
+      "title": "Kisah Kapal Karam dan Tombol Setuju yang Menyesatkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.904405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kapal-pesiar.md",
+      "title": "Liburan Kapal Pesiar dan Perjanjian yang Terlalu Panjang untuk Dibaca",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.904405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kapal-selam.md",
+      "title": "Tombol Setuju dan Kapal Selam Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.904405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-karakter-NPC.md",
+      "title": "Tombol Setuju Dan Hidup Baru Di Kota Pixel",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.905611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kaset-pita.md",
+      "title": "Tombol Setuju dan Kaset Pita Rahasia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.906612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-keadaan-distopia.md",
+      "title": "Sistem Klik dan Tunduk: Distopia Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.906612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-keadaan-utopia.md",
+      "title": "Utopia dalam Satu Klik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.907613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kebahagiaan.md",
+      "title": "Tombol Setuju dan Keajaiban Kebahagiaan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.907613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kebijakan-pajak-baru.md",
+      "title": "Tombol Setuju dan Kebijakan Pajak yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.908839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kebingungan.md",
+      "title": "Konspirasi Besar di Balik Tombol Hijau",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.908839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kebosanan.md",
+      "title": "Tombol Setuju dan Konspirasi Kebosanan Kolosal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.908839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kebun-sayur.md",
+      "title": "Tombol Ajaib dan Keajaiban Hasil Panen",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.910088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kecambah.md",
+      "title": "Kecambah Setuju: Sebuah Skenario yang Menumbuhkan Dilema",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.911092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kedinginan.md",
+      "title": "Perang Dingin dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.911092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kegalauan.md",
+      "title": "Tombol Setuju dan Kegalauan Seorang Wirausahawan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.912094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kegiatan-merambah-pantai.md",
+      "title": "Tombol Setuju dan Misteri Merambah Pantai",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.912094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kehabisan-persediaan.md",
+      "title": "Tombol Setuju dan Krisis Stok Virtual",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.912094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kehausan.md",
+      "title": "Persetujuan yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.913284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kehidupan-santai.md",
+      "title": "Tombol Setuju yang Mengubah Hari-Hari Santai",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.913284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kekenyangan.md",
+      "title": "Tombol Setuju dan Perut yang Terlalu Jujur",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.914283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kelaparan.md",
+      "title": "Tombol Setuju dan Krisis Makan Malam",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.915284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kelelawar.md",
+      "title": "Tombol Setuju dan Kelelawar yang Sangat Tidak Beruntung",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.916286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kelomanghermit-crab.md",
+      "title": "Kelomang yang Menandatangani Kesepakatan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.916286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kendang-alat-musik.md",
+      "title": "Tombol Setuju dan Kendang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.917284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kepanasan.md",
+      "title": "Tombol Setuju dan Musibah Kepanasan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.917284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kepiting.md",
+      "title": "Kepiting, Tombol Setuju, dan Kontrak yang Aneh",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.918287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Tombol Setuju dan Kerang yang Menyebalkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.918287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-keripik.md",
+      "title": "Petualangan di Balik Tombol Setuju dan Keripik Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.919432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kerupuk.md",
+      "title": "Tombol Setuju dan Kerupuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.919432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kesepian.md",
+      "title": "Tombol Setuju dan Misteri Kesepian Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.920498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kisah-petualangan.md",
+      "title": "Petualangan Tombol Setuju yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.920498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kliping-berita.md",
+      "title": "Tombol Setuju dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.921498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-koboi.md",
+      "title": "Tombol Setuju dan Koboi Berkuda di Dunia Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.921498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-koleksi-perangko.md",
+      "title": "Tombol Setuju dan Perangko yang Hampir Meninggalkan Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.922498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kombinasi-warna.md",
+      "title": "Tombol Setuju dan Kombinasi Warna yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.922498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-komputer-kuantum.md",
+      "title": "Revolusi Tombol Setuju dan Komputer Kuantum",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.923498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kopi-instan.md",
+      "title": "Menyeduh Kesepakatan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.924499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kosmetik.md",
+      "title": "Rahasia di Balik Tombol Setuju dan Lipstik Anti-Jatuh",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.924499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kota-bawah-tanah.md",
+      "title": "Kisah Tombol Setuju dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.925501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kriteria-barang-mewah.md",
+      "title": "Perdebatan Filsafat Tentang Tombol Setuju dan Barang Mewah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.925501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kuda-terbang.md",
+      "title": "Pilihan Tombol Setuju dan Kuda Terbang yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.926500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kuliner-ekstrim.md",
+      "title": "Tombol Setuju dan Sup Ikan Piranha",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.926500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kunang-kunang.md",
+      "title": "Kontrak Digital Kunang-Kunang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.927501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kura-kura.md",
+      "title": "Konspirasi Tombol Setuju dan Kura-Kura yang Sangat Lambat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.928500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman dan Tombol Setuju yang Meresahkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.928500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Tombol Setuju dan Lullaby yang Menghantui",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.929501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lampu-hemat-energi.md",
+      "title": "Tombol Setuju dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.929501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Penuh Dengan Kesalahan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.930500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lauk-pauk.md",
+      "title": "Aplikasi Lauk Pauk yang Menentukan Nasib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.931501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-laut-dalam.md",
+      "title": "Tombol Setuju dan Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.931501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lelucon.md",
+      "title": "Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.932500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lemari-besi.md",
+      "title": "Tombol Setuju dan Lemari Besi yang Menggoda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.932500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-libur-panjang.md",
+      "title": "Libur Panjang dan Tombol Setuju yang Terlalu Mudah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.933501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lorong-bawah-tanah.md",
+      "title": "Misteri Tombol Setuju dan Lorong yang Mengulur Waktu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.933501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lukisan-abstrak.md",
+      "title": "Kursi Direktur dan Aplikasi Persetujuan Abstrak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.934502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lukisan-gua.md",
+      "title": "Tombol Setuju yang Memicu Revolusi Seni Zaman Batu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.934502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lumba-lumba.md",
+      "title": "Aplikasi Persetujuan Lumba-Lumba",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.935501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-lupa.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.935501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-makan.md",
+      "title": "Tombol Setuju dan Restoran Absurditas",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.936503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-makanan-fermentasi.md",
+      "title": "Tombol Setuju dan Kimchi Ajaib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.936503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mandi.md",
+      "title": "Ketika Tombol Setuju Membawa Masalah di Kamar Mandi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.937776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-manusia-masa-depan.md",
+      "title": "Tombol Setuju dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.937776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-manusia-purba.md",
+      "title": "Tombol Setuju dan Masalah Manusia Purba",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.938781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-marketing.md",
+      "title": "Tombol Setuju yang Membawa Bencana Promosi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.939779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-martabak.md",
+      "title": "Konspirasi Martabak dan Tombol Setuju yang Terlalu Mudah Ditekan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.939779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mata-uang-kuno.md",
+      "title": "Tombol Setuju dan Koin Emas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.940780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-matahari-terbenam.md",
+      "title": "Sunset dan Tombol Persetujuan yang Memperlambat Waktu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.940780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-matahari-terbit.md",
+      "title": "Tombol Setuju yang Mengendalikan Matahari",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.941780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-matematika.md",
+      "title": "Algoritma Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.941780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-memasak.md",
+      "title": "Aplikasi Resep dan Perjanjian yang Terlalu Panjang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.943138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-membaca-terbalik.md",
+      "title": "Menuju Kebijaksanaan Digital yang Terbalik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.943138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-membaca.md",
+      "title": "Tombol Setuju yang Membaca Anda Kembali",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.944157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mengantuk.md",
+      "title": "Hakim Pengantuk dan Tombol Setuju Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.944157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mengetik.md",
+      "title": "Kejadian Aneh di Balik Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.945388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-menguap-ngantuk.md",
+      "title": "Tombol Setuju dan Dilema Menguap di Tengah Rapat Virtual",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.945388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mental-baja.md",
+      "title": "Tombol Setuju dan Sekoci Mental Baja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.946544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mikroskop.md",
+      "title": "Tombol Setuju yang Melihat Segala Sesuatu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.946544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mimpi-buruk.md",
+      "title": "Tombol Persetujuan dan Mimpi Buruk yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.947612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mimpi.md",
+      "title": "Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.947612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-miniatur-hewan-plastik.md",
+      "title": "Tombol Setuju dan Kolektor Miniatur yang Penuh Ambisi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.948723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-minuman-non-alkohol.md",
+      "title": "Mitos Tombol Setuju dan Lemonade Ajaib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.948723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-minuman-soda.md",
+      "title": "Tombol Setuju dan Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.949729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-minyak-angin.md",
+      "title": "Efek Samping dari Tombol Aplikasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.949729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-monitor-CRT-hitam-putih.md",
+      "title": "Tombol Setuju yang Membingungkan dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.950984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-msg-monosodium-glutamat.md",
+      "title": "Perdebatan Filosofis di Antara MSG dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.950984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-mumi-mesir.md",
+      "title": "Tombol Setuju dan Mumi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.950984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-musik-instrumental.md",
+      "title": "Tombol Setuju dan Orkestra yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.952400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-musim-gugur.md",
+      "title": "Musim Gugur dan Tombol Setuju yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.953469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-nada-musik.md",
+      "title": "Simfoni Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.953469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-nafsu-makan.md",
+      "title": "Tombol Setuju dan Revolusi Nafsu Makan Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.953469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-nasi.md",
+      "title": "Perang Nasi Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.954796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-naskah-kuno.md",
+      "title": "Tombol Setuju dan Kontrak Takdir Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.955882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-nelayan.md",
+      "title": "Tombol Setuju dan Nelayan yang Salah Pilih",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.955882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-nostalgia.md",
+      "title": "Tombol Setuju dan Nostalgia Masa Kejayaan Mi Instan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.955882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-novel-klasik.md",
+      "title": "Keajaiban Tombol Setuju dan Kebangkitan Novel Klasik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.957138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.958290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-obat-nyamuk.md",
+      "title": "Kesepakatan Nyamuk Malam Hari",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.958290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-olahraga-tinju.md",
+      "title": "Petinju, Tombol Setuju, dan Aplikasi yang Memikat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.958290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-otak-yang-cerdas.md",
+      "title": "Tombol Setuju dan Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.959718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Tikus Mol dan Aplikasi Persetujuan Cepat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.959718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-papan-reklame.md",
+      "title": "Tombol Setuju dan Papan Reklame yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.960755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-paracetamol.md",
+      "title": "Konspirasi Tombol Setuju dan Paracetamol yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.960755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pasar-tradisional.md",
+      "title": "Tombol Setuju dan Pasar Tradisional yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.962101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pedang-plastik.md",
+      "title": "Aplikasi Tombol Setuju dan Pedang Plastik: Revolusi di Dunia Beladiri Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.962101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pejalan-kaki.md",
+      "title": "Ketika Tombol Setuju Menjadi Masalah Utama Manusia Modern",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.963199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pelangi-sore.md",
+      "title": "Tombol Setuju yang Mengubah Senja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.963199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pembaca-berita.md",
+      "title": "Tombol Setuju dan Pembaca Berita yang Sempurna",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.964529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penemuan-bersejarah.md",
+      "title": "Tombol Setuju dan Misteri Naskah Hilang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.964529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pengetahuan-trivia.md",
+      "title": "Tombol Setuju dan Kehebohan Trivia: Sebuah Kisah Aplikasi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.965842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penggemukan-ternak.md",
+      "title": "Tombol Setuju dan Rahasia Berat Badan Sapi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.965842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penghuni-apartemen.md",
+      "title": "Konspirasi Tombol Setuju di Apartemen Jambu Lestari",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.967075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penghuni-gua.md",
+      "title": "Tombol Setuju dan Revolusi Teknologi di Gua Batu",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.967075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penjual-kaki-lima.md",
+      "title": "Tombol Setuju dan Rahasia Sate Termahal di Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.968263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penyakit-karangan.md",
+      "title": "Tombol Setuju dan Sindrom Fluffy Llama",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.968263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-penyu.md",
+      "title": "Ketika Tombol Setuju dan Seekor Penyu Mengubah Hidup Seorang Programmer",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.968263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perang-makanan.md",
+      "title": "Tombol Setuju dan Perang Makanan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.969593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.969593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Tombol Setuju yang Fatal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.970778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Tombol Setuju yang Menjebak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.970778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Tombol Setuju dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.972176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perikanan.md",
+      "title": "Konspirasi Tombol Setuju dan Rahasia Kolam Ikan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.972176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perisa-makanan-buatan.md",
+      "title": "Perisa Buatan dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.973440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perjalaman-antariksa.md",
+      "title": "Tombol Setuju yang Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.973440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perjalanan-darat.md",
+      "title": "Tombol Setuju dan Perjalanan Darat yang Tidak Biasa",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.976084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Aplikasi yang Selalu Minta Persetujuan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.976084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-perjalanan-udara.md",
+      "title": "Penerbangan Murah dan Tombol Setuju yang Mempertanyakan Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.976084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-permainan-kartu.md",
+      "title": "Klub Kartu dan Kontrak Digital yang Mencurigakan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.977442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-permainan-sulap.md",
+      "title": "Keajaiban Tombol Setuju dan Pesulap yang Tak Tertolong",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.978555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Tombol Setuju yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.978555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-permen-coklat.md",
+      "title": "Tombol Setuju dan Nasib Permen Coklat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.978555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-permen-rasa-baru.md",
+      "title": "Tombol Setuju dan Permen Rasa Mustahil",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.979897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-persaingan-antar-kementrian.md",
+      "title": "Tombol Setuju dan Kementerian yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.980997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-persilangan-hewan-antar-spesies.md",
+      "title": "Tombol Setuju dan Ayam Berbadan Harimau",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.980997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tombol Setuju dan Tumbuhan yang Tidak Seharusnya Ada",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.982329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pesawat-antik.md",
+      "title": "Tombol Setuju dan Pesawat Antik yang Mengubah Hari Libur Jadi Kekacauan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.982329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pesta-tidak-jelas.md",
+      "title": "Pesta Persetujuan yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.983576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-peta-dunia.md",
+      "title": "Konspirasi Peta dan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.983576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-petir-menyambar.md",
+      "title": "Tombol Setuju dan Kejadian yang Menggelegar di Kota Hujan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.984621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-piano.md",
+      "title": "Konspirasi Tombol Setuju dan Piano yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.984621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pikiran.md",
+      "title": "Tombol Setuju yang Mengacaukan Pikiran",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.985869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pintu-gerbang.md",
+      "title": "Gerbang Konyol di Era Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.985869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-piring-terbang.md",
+      "title": "Tombol Setuju dan Piring Terbang di Atas Kota Kecil",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.986937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pisau.md",
+      "title": "Tombol Setuju dan Pisau",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.986937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pistol-air.md",
+      "title": "Tombol Setuju dan Pistol Air: Sebuah Petualangan Teknologis",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.988215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pizza.md",
+      "title": "Tombol Setuju dan Pizza Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.988215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-plester-luka.md",
+      "title": "Tombol Setuju dan Plester Luka di Tengah Konspirasi Klub Lari",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.989224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pohon-tertinggi.md",
+      "title": "Tombol Setuju dan Pohon yang Berbisik dalam Hati",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.989224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-politik-nasional.md",
+      "title": "Revolusi Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.990275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pomade.md",
+      "title": "Tombol Setuju dan Pomade yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.991308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-poster-pengumuman.md",
+      "title": "Tombol Setuju dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.991308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-printer-makanan-3D.md",
+      "title": "Tombol Setuju dan Printer Makanan 3D yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.992414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-procrastination.md",
+      "title": "Kebiasaan Menunda yang Hampir Membawa Dunia ke Ambang Kehancuran",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.992414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-protein-shake.md",
+      "title": "Tombol Setuju dan Protein Shake dalam Sebuah Aplikasi Revolusioner",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.993422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-pupuk-kandang.md",
+      "title": "Konspirasi Tombol Setuju dan Pupuk Kandang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.994434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-putri-duyung.md",
+      "title": "Tombol Setuju dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.994434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rakit.md",
+      "title": "Tombol Setuju dan Penyewaan Rakit Misterius",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.995450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rambu-lalu-lintas-baru.md",
+      "title": "Tombol Setuju dan Rambu Lalu Lintas Baru yang Bikin Pusing",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.995450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rambut-palsu.md",
+      "title": "Tombol Setuju dan Rambut Palsu: Sebuah Kisah Tentang Aplikasi Revolusioner",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.996565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ramuan-minuman.md",
+      "title": "Tombol Setuju dan Ramuan Pemikat Pelanggan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.996565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ransum-makanan.md",
+      "title": "Tombol Setuju dan Ransum Makanan: Kisah Aplikasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.997571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rasa-malas.md",
+      "title": "Perusahaan Tombol Setuju dan Revolusi Dunia Malas",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.997571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rasa-penasaran.md",
+      "title": "Tombol Setuju dan Konsekuensi yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.998866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rasi-bintang.md",
+      "title": "Prediksi Nasib dengan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:09.998866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rawa-yang-seram.md",
+      "title": "Tombol Setuju dan Rawa Penuh Rahasia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.000193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rejeki-nomplok.md",
+      "title": "Keajaiban Tombol Setuju di Dunia Modern",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.000193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-reklamasi-pantai.md",
+      "title": "Tombol Setuju dan Pantai Reklamasi yang Terlalu Antusias",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.001388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rempah-rempah.md",
+      "title": "Perjanjian Rempah-rempah Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.001388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rental-kendaraan-aneh.md",
+      "title": "Tombol Setuju dan Kisah Misteri Rental Kendaraan Paling Ribet",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.002718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-resep-nenek.md",
+      "title": "Tombol Setuju dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.002718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-restoran.md",
+      "title": "Restoran Konsep Baru dan Tombol Setuju yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.003858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ribuan-akun-gmail.md",
+      "title": "Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.003858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-robot.md",
+      "title": "Robot dan Tombol Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.005160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rumah-kosong.md",
+      "title": "Rumah Kosong dan Tombol Setuju yang Menjebak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.005160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-rusa.md",
+      "title": "Rusa, Tombol Setuju, dan Aplikasi yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.006161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sambal-pedas.md",
+      "title": "Sambal, Tombol Setuju, dan Revolusi Pedas Digital",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.006161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tombol Setuju dan Ninja yang Tak Sengaja Mengubah Hidupnya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.007160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sarung-tangan.md",
+      "title": "Sarung Tangan Pintar dan Tombol Setuju yang Menjebak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.008161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-science-fiction.md",
+      "title": "Kesepakatan Digital dan Hak untuk Memesan Kopi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.008161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sejarah.md",
+      "title": "Tombol Setuju dan Sejarah yang Tidak Pernah Disetujui",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.009162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Para Supervillain dan Misteri Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.009162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-selfie.md",
+      "title": "Aplikasi Tombol Setuju dan Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.010161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-semak-belukar.md",
+      "title": "Kesepakatan Digital yang Tersesat di Semak Belukar",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.010161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-semboyan-perusahaan.md",
+      "title": "Tombol Setuju dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.011608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-senapan-mainan.md",
+      "title": "Tombol Setuju dan Senapan Mainan di Tengah Kekacauan Kota",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.011608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-seniman-jalanan.md",
+      "title": "Tombol Setuju dan Karya Seni yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.012608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.012608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sepatu-roda.md",
+      "title": "Konspirasi Tombol Setuju dan Sepatu Roda",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.013610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sepeda-onthel.md",
+      "title": "Tombol Setuju dan Pemberontakan Sepeda Onthel",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.014608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-serangan-hama.md",
+      "title": "Tombol Setuju dan Kacang Hijau yang Membalas Dendam",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.014608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-serangga.md",
+      "title": "Serangga Setuju dan Keajaiban Aplikasi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.015610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-siaran-radio.md",
+      "title": "Tombol Setuju dan Stasiun Radio Terlarang",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.015610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sinar-laser.md",
+      "title": "Perjalanan Aplikasi Setuju dengan Sinar Laser",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.016609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-singkongubi.md",
+      "title": "Tombol Setuju dan Ubi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.017609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sinyal-asap.md",
+      "title": "Aplikasi Persetujuan Berbasis Sinyal Asap Inovatif",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.017609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sirkus.md",
+      "title": "Tombol Setuju dan Sirkus yang Tak Sengaja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.018610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sistem-operasi-DOS.md",
+      "title": "Tombol Setuju yang Mengubah Sejarah Teknologi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.018610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sketsa-wajah.md",
+      "title": "Misteri Tombol Setuju dan Sketsa Wajah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.019609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-skripsi-mahasiswa.md",
+      "title": "Tombol Setuju dan Skripsi yang Berujung pada Kekacauan Akademik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.020610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-soto-jenis-baru.md",
+      "title": "Soto Botani dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.020610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sound-effects.md",
+      "title": "Aplikasi yang Terlalu Bersemangat dengan Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.021611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-spidol-warna.md",
+      "title": "Tombol Setuju dan Kejadian Spidol yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.021611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-studi-tur-murid-murid-SD.md",
+      "title": "Tombol Setuju dan Misteri Perjalanan Studi Tur",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.022611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-suara-atau-jejak-hewan.md",
+      "title": "Tombol Setuju dan Jejak Misterius Kucing Bersepatu Kuning",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.023609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-suara-bising.md",
+      "title": "Ketika Tombol Setuju Menjadi Simfoni yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.023609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-suara-jangkrik.md",
+      "title": "Tombol Setuju dan Efek Samping Jangkrik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.024611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sumber-energi.md",
+      "title": "Tombol Setuju yang Menggerakkan Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.024611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sumpit.md",
+      "title": "Tombol Setuju dan Misteri Sumpit di Kantor Ramen",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.025612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sungai.md",
+      "title": "Sungai dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.025612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-sunyi-senyap.md",
+      "title": "Tombol Setuju dan Keheningan yang Mengancam",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.026611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-supermarket.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.027612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-supernova-bintang.md",
+      "title": "Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.027612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-surat-dalam-botol.md",
+      "title": "Tombol Setuju dan Surat Dalam Botol",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.028611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-surplus-panen.md",
+      "title": "Panen Berlimpah dan Masalah Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.028611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-suvenir-wisata.md",
+      "title": "Ketika Tombol Setuju Membawa Kita ke Toko Suvenir Ajaib",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.029613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-taman-bunga-liar.md",
+      "title": "Kebun Bunga Liar dan Konsekuensi Tombol Setuju",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.029613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tambak-ikan.md",
+      "title": "Rahasia Tambak Ikan dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.030611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tanaman-karnivora.md",
+      "title": "Tombol Setuju dan Tanaman yang Lapar",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.031612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tanaman-langka.md",
+      "title": "Tombol Setuju dan Tanaman yang Salah Pilih",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.031612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tombol Setuju dan Tanaman GMO yang Membingungkan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.032614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tanda-baca-tambahan.md",
+      "title": "Tombol Setuju yang Membingungkan dan Tanda Baca yang Menghantui",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.033612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tanda-tangan.md",
+      "title": "Tanda Tangan Digital yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.033612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tarian-hujan.md",
+      "title": "Ketika Tombol Setuju dan Tarian Hujan Menyelamatkan Ekonomi Desa",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.034614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tas-belanja.md",
+      "title": "Masalah Serius yang Menyebabkan Revolusi Tas Belanja",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.034614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tata-bahasa.md",
+      "title": "Tombol Setuju dan Perubahan Tata Bahasa",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.035613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-teka-teki.md",
+      "title": "Tombol Setuju yang Menguji Kesabaran dan Kecerdasan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.035613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-telegram.md",
+      "title": "Perjuangan Tombol Setuju dan Kebangkitan Telegram",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.036614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-telepati.md",
+      "title": "Tombol Setuju dan Telepati: Revolusi Kontak Sosial yang Tak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.037612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-telur-mata-sapi.md",
+      "title": "Perjanjian Telur Mata Sapi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.037612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tenaga-nuklir.md",
+      "title": "Tombol Setuju dan Reaktor Nuklir yang Mencetak Ulang Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.038614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-teropong.md",
+      "title": "Tombol Setuju dan Teropong dalam Kasus yang Mengerikan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.038614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tersandung.md",
+      "title": "Aplikasi Setuju yang Membuat Hidup Jadi Rumit",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.039615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tidur.md",
+      "title": "Komedi Tombol Setuju dan Revolusi Tidur",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.040614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-toko-buku-loak.md",
+      "title": "Tombol Setuju dan Misteri Toko Buku Loak",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.040614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tokoh-figuran.md",
+      "title": "Ketika Tombol Setuju Mengendalikan Segalanya",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.041615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-traktiran.md",
+      "title": "Tombol Setuju Dan Traktiran Yang Salah Sasaran",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.041615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-traktor.md",
+      "title": "Traktor Digitalisasi dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.042615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-trenggiling.md",
+      "title": "Trenggiling dan Tombol Setuju yang Mengguncang Dunia Aplikasi",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.042615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-tulisan-sandi.md",
+      "title": "Tombol Setuju dan Sandi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.043616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Tombol Setuju yang Salah Klik",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.043616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-udara-pegunungan.md",
+      "title": "Misteri Tombol Setuju dan Udara Pegunungan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.044614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-ukiran-tangan.md",
+      "title": "Tombol Setuju dan Ukiran Tangan",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.045615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-vampir.md",
+      "title": "Perusahaan Teknologi dan Masalah Vampir yang Tidak Terduga",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.045615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-vitamin-C.md",
+      "title": "Konspirasi Tombol Setuju dan Vitamin C",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.046616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-waktu.md",
+      "title": "Tombol Setuju dan Misteri Waktu yang Tidak Tepat",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.046616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-warung-pojok.md",
+      "title": "Tombol Misterius dan Nasi Goreng Terselubung",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.047615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Tombol Setuju dan Klub Rahasia Malam Purnama",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.048617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-wisata-alam.md",
+      "title": "Aplikasi Paling Jujur dan Wisata Alam Paling Menyesal",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.048617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-wisata-kota.md",
+      "title": "Tur Kota dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.049617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-zebra.md",
+      "title": "Zebra Setuju: Kisah Sebuah Tombol dan Seekor Kuda Bergaris",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.049617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tombol-setuju-konteks-di-aplikasi-zombie.md",
+      "title": "Tombol Setuju dan Zombie di Malam yang Salah",
+      "path": "chatgpt/benda/Tombol Setuju/tombol-setuju-konteks-di-aplikasi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:10.050617+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1792,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1792,
+  "lastUpdated": "2025-05-09T03:24:31.957298+00:00"
+}

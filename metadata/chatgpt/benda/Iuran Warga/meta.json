@@ -1,0 +1,3512 @@
+{
+  "name": "Iuran Warga",
+  "path": "chatgpt/benda/Iuran Warga",
+  "files": [
+    {
+      "name": "iuran-warga-Ayam.md",
+      "title": "Ketok Palu dan Ayam Berkeliaran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.378512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Balon-Udara.md",
+      "title": "Balon Udara untuk Keamanan Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.378512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Iuran Abadi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.379514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Bantal-Guling.md",
+      "title": "Persekongkolan Bantal Guling di Rapat Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.379514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Batu-Bata.md",
+      "title": "Ketika Batu Bata Menjadi Mata Uang Baru",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.380697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Bawang-Putih.md",
+      "title": "Konspirasi Bawang Putih dan Iuran Wajib Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.380697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Bebek.md",
+      "title": "Bebek dan Kegemparan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.381620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Beras.md",
+      "title": "Rapat Warga dan Insiden Beras Super Organik",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.381620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Botol-Kaca.md",
+      "title": "Botol Kaca dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.381620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Buku-Catatan.md",
+      "title": "Buku Catatan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.382885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Bunga-Mawar.md",
+      "title": "Mawar untuk Dana Sosial",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.382885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Cendol.md",
+      "title": "Revolusi Cendol di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.383886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Cermin.md",
+      "title": "Kaca Keajaiban di Rapat Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.383886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Cokelat-Batangan.md",
+      "title": "Kebijakan Cokelat Kolektif dan Revolusi Warga RT 47",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.383886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Daftar-belanja.md",
+      "title": "Ramai-Ramai Membayar Iuran untuk Sebuah Daftar Belanja",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.383886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.385214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Donat.md",
+      "title": "Revolusi Donat di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.386234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Drama-Radio.md",
+      "title": "Kekacauan Iuran dan Drama Radio di Balik Mikrofon",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.386234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Ember-air.md",
+      "title": "Ember Air dan Iuran Warga untuk Kesejahteraan yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.387246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Gamelan.md",
+      "title": "Harmoni dari Tanda Terima: Sebuah Gamelan dan Konflik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.388007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Gelas.md",
+      "title": "Komite Gelas dan Iuran Warga yang Nyaris Membawa Revolusi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.388007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Gudang.md",
+      "title": "Operasi Gudang dan Iuran yang Menyimpang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.388007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Halaman-rumah.md",
+      "title": "Drama Panitia Iuran dan Misteri Halaman yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.389567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Ikan-tuna.md",
+      "title": "Koperasi Tuna dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.389567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Jalan-Setapak.md",
+      "title": "Konspirasi Jalan Setapak dan iuran warga yang tak terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.390569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Jam-Dinding.md",
+      "title": "Kehebohan Jam Dinding di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.390970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Jendela.md",
+      "title": "Perang Dingin Jendela dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.390970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Jeruk.md",
+      "title": "Komunitas Jeruk dan Iuran yang Tak Pernah Dibayar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.391842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kacang.md",
+      "title": "Kacang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.391842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kalkulator.md",
+      "title": "Iuran Warga dan Kalkulator Ajaib yang Biasa Saja",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.391842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Kambing.md",
+      "title": "Kambing, Iuran Warga, dan Misteri di Balik Pagar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.393123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Kasur.md",
+      "title": "Revolusi Kasur di Rukun Warga 17",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.393123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Kebun-binatang.md",
+      "title": "Dana Gajah dan Misteri Kucing Bengal yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.394124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Keju.md",
+      "title": "Keju Berlubang dan Iuran Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.394124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Tragedi Iuran Warga yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.394124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kentang-Goreng.md",
+      "title": "Perjuangan Warga Dalam Krisis Kentang Goreng",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.395576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Kerajinan-tangan.md",
+      "title": "Ketika Iuran Warga Berubah Menjadi Kompetisi Kerajinan Tangan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.396037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Keranjang.md",
+      "title": "Perjuangan Iuran Warga dan Keranjang Sakral di Balik Rumah Pak RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.396582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Kereta-Api.md",
+      "title": "Kereta Api dan Persekutuan Iuran Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.397097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kertas.md",
+      "title": "Intrik di Balik Tumpukan Kertas Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.397586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kipas-Angin.md",
+      "title": "Kipas Angin Untuk Perdamaian Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.398065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kopi-Bubuk.md",
+      "title": "Misteri Iuran Warga dan Konspirasi Kopi Bubuk",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.398532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Korek-Api.md",
+      "title": "Korek Api dan Hutang Iuran yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.398532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kue-lebaran.md",
+      "title": "Rahasia Besar di Balik Kue Lebaran dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.399536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Kunci-Gembok.md",
+      "title": "Kunci Gembok yang Mengunci Keputusan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.399536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Lampu-Minyak.md",
+      "title": "Komite Lampu Minyak Demi Kemajuan Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.400730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Lem-Uhu.md",
+      "title": "Lem Uhu yang Menyatukan Kita Semua",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.401325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Lilin.md",
+      "title": "Persidangan Agung Lilin Desa Mandala",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.401865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Lonceng.md",
+      "title": "Lonceng yang Berbunyi untuk Semua",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.401865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Madu-Murni.md",
+      "title": "Konspirasi Madu Murni di Rapat Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.402930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Mainan-Anak-anak.md",
+      "title": "Kehebohan Dana Kolektif untuk Ayunan yang Melibatkan Perhitungan Matematika Tingkat Tinggi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.403783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Mangga.md",
+      "title": "Mangga, Iuran Warga, dan Misteri Surat Tertutup",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.403783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Meja.md",
+      "title": "Meja dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.404838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Menu-sarapan.md",
+      "title": "Sarapan Kolektif yang Mengubah Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.405841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Mie-Instan.md",
+      "title": "Konspirasi Mie Instan dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.406842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Nanas-Kaleng.md",
+      "title": "Revolusi Nanas Kaleng dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.407842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Nyamuk.md",
+      "title": "Perang Nyamuk dan Iuran Warga yang Menggelikan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.407842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Obeng.md",
+      "title": "Ketika Obeng Menjadi Simbol Perjuangan Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.408842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Oreo.md",
+      "title": "Perang Oreo di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.408842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Pakan-Ternak.md",
+      "title": "Komite Pakan Ternak dan Misteri Kolam Gabah yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.409842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Paku.md",
+      "title": "Paku yang Menyelamatkan Ketertiban Lingkungan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.409842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Panci.md",
+      "title": "Ketika Panci Menjadi Simbol Ketidakadilan Sosial",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.410843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Patung.md",
+      "title": "Patung Misterius di Tengah Lapangan Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.411843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Pelelangan.md",
+      "title": "Lelang Rahasia di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.411843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Permen-Karet.md",
+      "title": "Sekumpulan Warga dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.413316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Piring.md",
+      "title": "Perang Piring di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.413875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Pisang.md",
+      "title": "Pisang Premium dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.414367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Pohon-kelapa.md",
+      "title": "Kasus Aneh Iuran Warga dan Pohon Kelapa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.414904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Roti-Bakar.md",
+      "title": "Rapat Warga dan Misteri Roti Bakar yang Terbakar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.415477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Roti-Tawar.md",
+      "title": "Ketika Roti Tawar Menjadi Mata Uang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.416016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sabun.md",
+      "title": "Sabun, Iuran Warga, dan Konspirasi Khas Rapat RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.416016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Sandal-Jepit.md",
+      "title": "Sandal Jepit Revolusioner dan Komite Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.416016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sapi.md",
+      "title": "Sapi dan Iuran yang Menggelindingkan Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.417320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dan Iuran Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.417320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Selai-Kacang.md",
+      "title": "Konspirasi Selai Kacang di Rapat Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.418528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Selang-Air.md",
+      "title": "Pertempuran Iuran Selang Air",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.418528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Semangka.md",
+      "title": "Iuran Warga dan Konspirasi Besar Semangka",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.419655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sendok-garpu.md",
+      "title": "Revolusi Iuran Warga dan Sendok Garpu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.419655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sepatu.md",
+      "title": "Sepatu Warga dan Iuran Demi Masa Depan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.420758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Setrika.md",
+      "title": "Setrika Solidaritas dan Warga yang Bingung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.420758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Sikat-Gigi.md",
+      "title": "Sikat Gigi Berdaya Listrik dari Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.421779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Sisir.md",
+      "title": "Konspirasi Sisir dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.422996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sofa.md",
+      "title": "Sofa dan Iuran Warga yang Meresahkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.424143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sosis.md",
+      "title": "Warga, Iuran, dan Sosis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.424143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Sprei.md",
+      "title": "Iuran Sprei dan Warga yang Terjebak di Tengah Kain Kebijakan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.424143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Susu-Kaleng.md",
+      "title": "Revolusi Susu Kaleng di RT 17",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.425526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Tanaman-hias.md",
+      "title": "Pertemuan RT dan Misteri Tanaman Hias Luar Biasa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.425526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Tas-Sekolah.md",
+      "title": "Tas Sekolah Misterius dan Drama Iuran RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.425526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Teh-Hijau.md",
+      "title": "Koperasi Teh Hijau dan Revolusi Meja Bundar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.426957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.426957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Revolusi Keuangan RT 06",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.426957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Terompet.md",
+      "title": "Rapat Desa dan Kasus Terompet Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.428408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Topi-Jerami.md",
+      "title": "Topi Jerami dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.428408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Uang-receh.md",
+      "title": "Tabungan Miliaran Dalam Kaleng Biskuit",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.428408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.429846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-Wortel.md",
+      "title": "Konspirasi Wortel dan Rapat Warga yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.429846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-Yoghurt.md",
+      "title": "Revolusi Yoghurt di Lingkungan Pak Karta",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.431019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-action-figure.md",
+      "title": "Sekretariat Kompleks dan Krisis Action Figure",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.431557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-akrobat.md",
+      "title": "Akrobat Iuran dan Komite Warga Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.432214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-akuarium.md",
+      "title": "Kegelian Kolektif di Balik Akuarium Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.432754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-album-foto.md",
+      "title": "Pertemuan RT dan Misteri Album Foto",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.432754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-alien-miskroskopis.md",
+      "title": "Sumbangan untuk Koloni Alien dan Teka-Teki Lingkungan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.432754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-alternatif-dari-internet.md",
+      "title": "Revolusi Digital Tanpa Digital",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.434225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-alun-alun.md",
+      "title": "Misteri Besar Anggaran Pagar Alun-Alun",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.435438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-alur-cerita.md",
+      "title": "Kejadian Tak Terduga di Rapat Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.436001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-anggota-DPR.md",
+      "title": "Strategi Anggota DPR dan Iuran Warga yang Membingungkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.436564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-angin-ribut.md",
+      "title": "Kehebohan Iuran Warga dan Angin Ribut yang Berpendidikan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.437096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-angin.md",
+      "title": "Angin Yang Menjadi Alasan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.437577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-anjing-laut.md",
+      "title": "Ketika Iuran Warga Menjadi Pertemuan Diplomatik dengan Anjing Laut",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.438605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-arsip-digital.md",
+      "title": "Desa Tanpa Arsip dan Dilema Iuran Digital",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.438605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Koperasi Warga yang Nyaris Meledak",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.439625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-asam-cuka.md",
+      "title": "Revolusi Iuran Warga dan Asam Cuka",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.440127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Nyamuk dan Iuran Warga untuk Kepastian yang Tak Pasti",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.440682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-audisi-superhero.md",
+      "title": "Warga RT 03 dan Audisi Superhero dengan Anggaran Minim",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.441225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-awan-mendung.md",
+      "title": "Awan Mendung dan Iuran Warga: Sebuah Kronik yang Tak Terlupakan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.441794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ayam-goreng.md",
+      "title": "Komite Ayam Goreng dan Krisis Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.441794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-badai-salju.md",
+      "title": "Komite Salju dan Misteri Kehilangan Koper",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.442797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bajak-laut.md",
+      "title": "Bajak Laut dan Iuran Warga: Sebuah Komedi Administrasi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.442797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-baju-baru.md",
+      "title": "Rapat Warga dan Proporsi Baju Baru",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.442797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-baju-bekas.md",
+      "title": "Misteri Celana Kargo dan Kotak Amal Terlarang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.444168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-baju-hazmat.md",
+      "title": "Perdebatan Hebat di Balik Baju Hazmat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.444757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bakso.md",
+      "title": "Bakso Gratis dan Pajak Aroma Warga RT 008",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.445285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-balsem-gosok.md",
+      "title": "Iuran Warga dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.445285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-banjir.md",
+      "title": "Sebuah Desa yang Tenggelam dalam Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.445285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Komunitas yang Dipersatukan oleh Sendok Antik Tak Berguna",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.446672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-barang-retro.md",
+      "title": "Retro dan Dana Warga: Kisah Mesin Ketik yang Berbicara Lewat Kertas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.446672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-barang-teraneh-yang-dijual-online.md",
+      "title": "Kasus Iuran Warga dan Misteri Sendok Warna-Warni",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.447675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bayangan.md",
+      "title": "Bayangan Misterius dan Iuran Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.447675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bedak-talkum.md",
+      "title": "Kegaduhan Bedak Talkum dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.447675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bekal-makanan.md",
+      "title": "Hari Ketika Iuran Warga Berubah Menjadi Kompetisi Bekal Makanan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.448674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bekal-piknik.md",
+      "title": "Piknik Warga dan Dilema Iuran Sosis",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.448674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-belalang.md",
+      "title": "Belalang Deliberasi dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.449900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-belanja-bulanan.md",
+      "title": "Saat Warga Menemukan Bahwa Belanja Bulanan Adalah Konspirasi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.450389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-benda-luar-angkasa-supermassive.md",
+      "title": "Warga Desa dan Lubang Hitam yang Memakan Pajak",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.451139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-berenang.md",
+      "title": "Kolam Renang dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.451703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-berita-dunia.md",
+      "title": "Konferensi Rahasia untuk Mengatur Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.451703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-berjalan-mundur.md",
+      "title": "Desa Mundur dan Iuran Wajibnya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.451703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-berkedip.md",
+      "title": "Masalah Iuran Warga dan Konspirasi Kedipan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.453049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-berkemah.md",
+      "title": "Piknik Iuran Warga dan Misteri Tenda Berwarna Fuchsia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.453049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-berkeringat.md",
+      "title": "Keringat Kolektif dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.454008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-berlari.md",
+      "title": "Maraton Wajib Korban Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.454551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bernyanyi.md",
+      "title": "Paduan Suara dan Iuran Misteri",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.454551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bersih-bersih-mingguan.md",
+      "title": "Komedi Kepanikan di Balik Iuran Warga dan Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.455466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bersin.md",
+      "title": "Rapat Warga dan Bersin yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.455466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-beruang.md",
+      "title": "Beruang, Iuran, dan Misteri Sabun Mandi Komunal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.455466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bicara-cepat.md",
+      "title": "Rapat Warga dan Perdebatan Cepat untuk Iuran Paling Konyol",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.456906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bintang-jatuh.md",
+      "title": "Konspirasi Iuran dan Bintang Jatuh di Dusun Cemerlang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.456906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bintang-laut.md",
+      "title": "Konspirasi Bintang Laut dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.458054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-biografi.md",
+      "title": "Perjuangan Iuran Warga dan Biografi Tersembunyi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.458054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bioluminescence.md",
+      "title": "Kampanye Cahaya Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.459020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-biskuit.md",
+      "title": "Kue Biskuit dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.459522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bisnis-kripto-abal-abal.md",
+      "title": "Ketika Iuran Warga dan Kripto Abal-Abal Bertabrakan di Balai Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.460040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bola-plastik.md",
+      "title": "Bola Plastik dan Iuran Warga: Sebuah Drama Logis yang Tidak Terlalu Logis",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.460040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-bonus-pembelian.md",
+      "title": "Mitos Bonus Panci Emas di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.460040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-buah-ara.md",
+      "title": "Pertemuan Warga dan Insiden Buah Ara",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.461426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-buah-labu.md",
+      "title": "Pesta Labu dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.461426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-buah-segar.md",
+      "title": "Panik di Desa Jeruk Sempit",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.462450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-budaya-amerika-americana.md",
+      "title": "Klub Iuran Warga dan Misteri Taman Penuh Sofa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.463409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-budaya-jepang.md",
+      "title": "Iuran Warga dan Festival Ramen yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.463904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-budaya-mesir-kuno.md",
+      "title": "Ketika Piramida Menjadi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.463904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-budaya-mesopotamia-kuno.md",
+      "title": "Sekelumit Drama Iuran Warga dan Kehebohan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.464907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-budaya-viking.md",
+      "title": "Iuran Warga dan Klub Rekonstruksi Viking",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.464907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Berdasarkan Buku Manual Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.465974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-bulan-purnama.md",
+      "title": "Komite Bulan Purnama dan Masalah Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.467348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-burung-bangau.md",
+      "title": "Burung Bangau dan Iuran Warga yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.468366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-burung-merak.md",
+      "title": "Iuran Warga dan Misteri Burung Merak di Balik Pagar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.470380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Komite Iuran yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.470380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Iuran Kebahagiaan Warga Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.471692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-burung-unta.md",
+      "title": "Komite Iuran Warga dan Burung Unta yang Tidak Diundang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.472937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-cabai.md",
+      "title": "Pertemuan Warga dan Krisis Cabai Panas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.472937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.473988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-cegukan.md",
+      "title": "Musyawarah Tengah Malam dan Sindrom Cegukan Abadi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.473988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-cerita-The-Lord-of-the-Rings.md",
+      "title": "Komite Iuran Warga dan Cincin Serbaguna",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.475473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-cerita-pendek.md",
+      "title": "Kejadian Aneh di Rapat Iuran RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.476647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-cerobong-asap.md",
+      "title": "Cerobong Asap yang Menjadi Masalah Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.477648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu dan Ambisi Kolektif Warga Kompleks Melati Indah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.478678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-danau.md",
+      "title": "Danau Uang Koin dan Misteri yang Menggelegak",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.478678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-daur-ulang.md",
+      "title": "Revolusi Sampah dan Iuran Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.479685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-desain-font.md",
+      "title": "Warga Berfontasi: Perang Times New Roman dan Comic Sans",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.480688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-desain-logo.md",
+      "title": "Rapat Warga dan Logo Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.481837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-dinding-tembok.md",
+      "title": "Dinding Tembok yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.483021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-donasisumbangan.md",
+      "title": "Persekongkolan Kulkas dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.484252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-dosen-filsafat.md",
+      "title": "Komunitas Filosofis dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.485296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-drama-berseri.md",
+      "title": "Drama Iuran Warga dan Misteri Kalender Keabadian",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.486369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-drama-sekolah.md",
+      "title": "Ketika Iuran Warga Menjadi Plot Drama Sekolah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.487554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-drum-alat-musik.md",
+      "title": "Festival Drum dan Iuran Warga yang Ternyata Salah Paham",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.488611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ekonomi-global.md",
+      "title": "Sebuah Desa Kecil yang Mengatur Ekonomi Global",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.488611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-ensiklopedia.md",
+      "title": "Kampung Ensiklo dan Proyek Iuran Paling Absurd Sepanjang Sejarah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.489837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-es-krim.md",
+      "title": "Revolusi Es Krim dan Kebijakan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.490860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-es-teh.md",
+      "title": "Misteri Es Teh dan Rapat Warga yang Memusingkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.491910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-etalase-toko.md",
+      "title": "Iuran Warga dan Etalase yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.491910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-fairytaledongeng.md",
+      "title": "Kerajaan Iuran dan Dongeng Tentang Komisi Tertinggi Sendok",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.493322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-fans-club.md",
+      "title": "Iuran Warga dan Fans Club: Operasi Rahasia di Balik Pagar Tetangga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.494340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-fenomena-pasang-surut.md",
+      "title": "Komunitas Pesisir dan Misteri Iuran Pasang Surut",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.495393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-film-berbiaya-murah.md",
+      "title": "Sebuah Rencana Film yang Hampir Menelurkan Bencana",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.495393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-film-kartun.md",
+      "title": "Komedi yang Dimulai dari Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.496647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-firaun-mesir.md",
+      "title": "Strategi Tak Terduga Firaun dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.497706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-fosil.md",
+      "title": "Fosil yang Membebani Anggaran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.497706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-funitur-jenis-baru.md",
+      "title": "Persatuan Sofa dan Iuran Terakhir",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.499024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-galaksi-bintang.md",
+      "title": "Iuran Warga untuk Galaksi yang Membutuhkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.500285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-game-komputer.md",
+      "title": "Pengumpulan Iuran Teraneh di Dunia Digital",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.501343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gang-kecil.md",
+      "title": "Koperasi Gila di Gang Tanpa Nama",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.502708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-garam-himalaya.md",
+      "title": "Komunitas Garam Himalaya dan Rahasia Dibaliknya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.502708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-gas-mulia.md",
+      "title": "Misteri Iuran Warga dan Gas Mulia di Balik Kelestarian Kampung Rakyat Sentosa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.503761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-gaun-malam.md",
+      "title": "Malam Gaun dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.504778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gaya-hidup-alternatif.md",
+      "title": "Warga Kampung yang Menggugat Iuran dengan Yoga Goat dan Jamur Kombucha",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.505792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Kolektif yang Mengubah Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.506807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gedung-bertingkat.md",
+      "title": "Ketika Iuran Warga Berubah Jadi Kompetisi Gedung Bertingkat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.506807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Pajak Warga yang Menggelembung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.508011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-geografi.md",
+      "title": "Peta dan Iuran: Petualangan Warga Desa Paling Kacau",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.509043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gerakan-lambat.md",
+      "title": "Lambatnya Iuran untuk Kecepatan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.511066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.512091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gerimis.md",
+      "title": "Ketika Gerimis Menjadi Alibi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.513281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-gitar.md",
+      "title": "Rapat Warga dan Gitar Cinta yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.515076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.515076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gosip-selebriti.md",
+      "title": "Ketika Iuran Warga Menjadi Ajang Gosip yang Meresahkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.515076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-gunung-berapi.md",
+      "title": "Rapat Warga di Kaki Gunung Berceloteh Lava",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.516767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-halilintar.md",
+      "title": "Pertemuan Warga dan Proyek Halilintar yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.516767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-halte-bus.md",
+      "title": "Halte Bus dan Sekelompok Warga yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.517744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-hantu.md",
+      "title": "Iuran Warga dan Hantu yang Tak Tertagih",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.519278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-harapan.md",
+      "title": "Komite Kucing Liar dan Harapan Tanpa Akhir",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.519278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-harmonika.md",
+      "title": "Harmoni Iuran Warga dan Harmonika",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.520288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-harta-karun.md",
+      "title": "Harta Karun di Balik Iuran Sampah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.520288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-helm.md",
+      "title": "Revolusi Helm Wajib di Kompleks Melati",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.521843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-hewan-purba.md",
+      "title": "Dinosaurus dan Iuran Warga: Sebuah Komedi Administrasi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.521843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-hujan-es.md",
+      "title": "Hujan Es dan Iuran yang Mengguncang Warga Kompleks Taman Cerah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.522743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-hukum-fisika.md",
+      "title": "Ketika Iuran Warga Menemukan Hukum Gravitasi Baru",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.523358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-huruf-huruf-baru-di-alfabet.md",
+      "title": "Surat Iuran Alphabetik dan Huruf-Huruf yang Mengganggu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.523857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-hutan-lebat.md",
+      "title": "Konspirasi Hutan dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.523857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-hutan-yang-lebat.md",
+      "title": "Rapat Warga dan Misteri Hutan yang Memungut Pajak Sendiri",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.524859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ikan-asin.md",
+      "title": "Komedi Ikan Asin di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.524859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ikan-hias.md",
+      "title": "Kisah Iuran Warga dan Misteri Ikan Hias yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.525869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ikan-hiu.md",
+      "title": "Skema Iuran Warga untuk Asuransi Anti-Hiu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.526331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ikan-mas.md",
+      "title": "Ikan Mas yang Menjadi Alasan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.526830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-isi-dompet.md",
+      "title": "Komite Iuran Terhebat di Dunia yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.527325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-isi-kulkas.md",
+      "title": "Kekacauan Iuran Warga dan Misteri Kulkas Kosong",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.527325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-isyarat-tangan.md",
+      "title": "Rapat Iuran Warga dan Misteri Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.528327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-jalan-buntu.md",
+      "title": "Jalan Buntu dan Dilema Amplop Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.529435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-jasa-pencucian.md",
+      "title": "Revolusi Bisnis Laundry dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.530486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Iuran Lingkungan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.531505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-joged-dangdut.md",
+      "title": "Ketika Joged Dangdut Menjadi Solusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.532686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-junk-food.md",
+      "title": "Ketika Junk Food Menjadi Mata Uang Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.533209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kabut-tebal.md",
+      "title": "Komite Kabut dan Misteri Uang Lenyap",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.533209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kacamata-baca.md",
+      "title": "Kacamata Baca dan Dilema Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.533209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kacamata.md",
+      "title": "Misteri Lensa dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.534695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kaligrafi.md",
+      "title": "Ketika Iuran Warga Menjadi Proyek Seni Kaligrafi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.535182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kamus.md",
+      "title": "Kamus Iuran Warga dan Persatuan Absurditas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.535182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Iuran Warga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.536073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.536588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kapal-karam.md",
+      "title": "Bencana Iuran Warga dan Kapal Karam yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.537157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kapal-pesiar.md",
+      "title": "Demokrasi Kapal Pesiar dan Iuran Takdir Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.537711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kapal-selam.md",
+      "title": "Kapal Selam untuk Keamanan RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.537711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-karakter-NPC.md",
+      "title": "Ketika Iuran Warga Berubah Jadi Quest RPG",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.537711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kaset-pita.md",
+      "title": "Kaset Pita dan Iuran Warga yang Membingungkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.539230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-keadaan-distopia.md",
+      "title": "Kota Dengan Iuran Tidak Masuk Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.539798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-keadaan-utopia.md",
+      "title": "Revolusi Iuran Warga di Desa Sempurna",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.540297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kebahagiaan.md",
+      "title": "Kebahagiaan di Balik Iuran Warga yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.540297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kebijakan-pajak-baru.md",
+      "title": "Pajak untuk Udara Bersih dan Dampaknya pada Sepak Bola Kampung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.541282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kebingungan.md",
+      "title": "Kebijakan Iuran Warga dan Keajaiban Statistik",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.541777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kebosanan.md",
+      "title": "Komunitas yang Terlalu Bersemangat Mengelola Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.541777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kebun-sayur.md",
+      "title": "Ketika Iuran Warga Menjadi Ladang Sayur",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.541777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kecambah.md",
+      "title": "Rapat Warga dan Kecambah Revolusioner",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.542779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kedinginan.md",
+      "title": "Komedi Iuran Warga dan Misteri Kedinginan Abadi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.542779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kegalauan.md",
+      "title": "Rapat Warga dan Dilema Kepala RT yang Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.544089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kegiatan-merambah-pantai.md",
+      "title": "Komunitas Pinggiran Pantai dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.544089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kehabisan-persediaan.md",
+      "title": "Komite Iuran Warga dan Misteri Kehabisan Kentang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.545323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kehausan.md",
+      "title": "Komite Kehausan Tingkat Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.546024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kehidupan-santai.md",
+      "title": "Ketika Iuran Warga Menjadi Seni Tingkat Tinggi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.546619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kekenyangan.md",
+      "title": "Rapat Iuran Warga dan Bencana Kekenyangan Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.546619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kelaparan.md",
+      "title": "Penggalangan Dana dan Kue Tawar Abadi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.546619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kelelawar.md",
+      "title": "Kelelawar dan Iuran Warga yang Berujung pada Kekacauan Logis",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.548246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kelomanghermit-crab.md",
+      "title": "Kelomang Masyarakat dan Iuran Tanpa Batas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.548246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Iuran Warga yang Menggemparkan Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.549370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kepanasan.md",
+      "title": "Komite Payung Raksasa dan Misteri Kepanasan Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.549871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kepiting.md",
+      "title": "Kepiting-Kepiting dan Iuran Warga: Kegilaan di Pantai Utara",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.550438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Iuran Warga dan Kerang dengan Agenda Rahasia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.550994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-keripik.md",
+      "title": "Iuran Warga dan Misteri Keripik yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.551612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kerupuk.md",
+      "title": "Kerupuk untuk Masa Depan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.552162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kesepian.md",
+      "title": "Klub Kesepian dan Iuran Warga yang Tak Pernah Diterima",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.552162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kisah-petualangan.md",
+      "title": "Petualangan Memungut Iuran Demi Penyambung Hidup",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.553251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kliping-berita.md",
+      "title": "Persekutuan Iuran Warga dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.553678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-koboi.md",
+      "title": "Koboi dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.554179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-koleksi-perangko.md",
+      "title": "Komunitas Perangko dan Konspirasi Iuran Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.554179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kombinasi-warna.md",
+      "title": "Warna-Warni Keuangan Warga Kampung Pelangi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.555150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Kasus Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.555722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.556220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kosmetik.md",
+      "title": "Dana Kecantikan Warga dan Revolusi Lipstik",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.556220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.557223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kriteria-barang-mewah.md",
+      "title": "Ketika Iuran Warga Berubah Menjadi Diskusi Filosofis Barang Mewah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.558426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kuda-terbang.md",
+      "title": "Lomba Kuda Terbang dan Kegemparan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.558927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kuliner-ekstrim.md",
+      "title": "Festival Sate Maut dan Iuran Paling Tidak Masuk Akal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.558927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-kunang-kunang.md",
+      "title": "Fenomena Kunang-Kunang Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.560071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kura-kura.md",
+      "title": "Pertemuan Warga yang Nyaris Membahas Kura-Kura",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.560071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan Warga dan Konspirasi Iuran Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.560071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lagu-pengantar-tidur.md",
+      "title": "Operasi Kolektif dan Nyanyian Malam",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.561568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu dan Konsorsium Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.561568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-lapangan-kosong.md",
+      "title": "Misteri Uang Iuran dan Lapangan yang Selalu Kosong",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.562568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lauk-pauk.md",
+      "title": "Festival Lauk Pauknya Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.562951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-laut-dalam.md",
+      "title": "Komite Iuran Warga dan Proyek Laut Dalam",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.563453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lelucon.md",
+      "title": "Rapat Iuran dan Rahasia Besar di Balik Mie Instan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.563946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lemari-besi.md",
+      "title": "Operasi Rahasia Lemari Besi di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.564428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-libur-panjang.md",
+      "title": "Rapat Warga dan Perkara Iuran Libur Panjang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.564428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Iuran Warga yang Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.565360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lukisan-abstrak.md",
+      "title": "Warna-Warni Pajak Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.565360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lukisan-gua.md",
+      "title": "Komite Iuran Warga dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.565360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Iuran Warga di Desa Tepi Laut",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.566866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-lupa.md",
+      "title": "Hari Ketika Semua Orang Lupa Mereka Sudah Membayar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.567355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-makan.md",
+      "title": "Revolusi Kuliner di Kompleks Nusa Damai",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.567355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-makanan-fermentasi.md",
+      "title": "Komunitas Fermentasi dan Iuran Warga yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.568255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-mandi.md",
+      "title": "Mandi Kolektif dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.568745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-manusia-masa-depan.md",
+      "title": "Pertemuan Warga dan Kontribusi Masa Depan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.568745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-manusia-purba.md",
+      "title": "Komite Iuran Warga dan Misteri Fosil Purba",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.569708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-marketing.md",
+      "title": "Kampanye Panci Emas Desa Kacau Raya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.569708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-martabak.md",
+      "title": "Rapat RT dan Fenomena Martabak Lima Rasa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.569708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mata-uang-kuno.md",
+      "title": "Ketika Mata Uang Kuno Mengguncang Kas Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.571419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-matahari-terbenam.md",
+      "title": "Koperasi Matahari Terbenam dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.571419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-matahari-terbit.md",
+      "title": "Pagi yang Membingungkan di Desa Serbaguna",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.572541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-matematika.md",
+      "title": "Komite Iuran Warga dan Persamaan Tak Terpecahkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.572541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-memasak.md",
+      "title": "Kompor Kolektif dan Rahasia Besar Pak RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.573461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-membaca-terbalik.md",
+      "title": "Klub Membaca Terbalik dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.573982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-membaca.md",
+      "title": "Komite Aksara dan Kebijakan Iuran Terpadu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.573982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mengantuk.md",
+      "title": "Rapat Iuran Warga dan Misteri Kantuk Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.575069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mengetik.md",
+      "title": "Pertemuan Warga dan Misteri Mesin Ketik",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.575508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-menguap-ngantuk.md",
+      "title": "Rapat Warga yang Menguap",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.575508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mental-baja.md",
+      "title": "Revolusi Iuran Warga dan Filosofi Mental Baja",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.576509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-mikroskop.md",
+      "title": "Perjuangan Mikroskop dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.576509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mimpi-buruk.md",
+      "title": "Komedi Berbasis Iuran Warga dan Mimpi Buruk",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.577549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-mimpi.md",
+      "title": "Komite Mimpi dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.577549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-miniatur-hewan-plastik.md",
+      "title": "Koleksi Miniatur Hewan Plastik dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.578435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-minuman-non-alkohol.md",
+      "title": "Festival Soda dan Pajak Gas Air Mata",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.578435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-minuman-soda.md",
+      "title": "Kompetisi Soda dan Iuran Warga: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.579552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-minyak-angin.md",
+      "title": "Sekretariat Minyak Angin dan Konspirasi Aroma Eucalyptus",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.579915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-monitor-CRT-hitam-putih.md",
+      "title": "Kampanye Iuran Warga dan Monitor CRT Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.580411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa di Kompleks Melati",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.581006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-mumi-mesir.md",
+      "title": "Ketika Iuran Warga Membawa Pulang Mumi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.581552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-musik-instrumental.md",
+      "title": "Simfoni Kacau di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.582821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-musim-gugur.md",
+      "title": "Musim Gugur dan Iuran Daun",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.582821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-nada-musik.md",
+      "title": "Orkestra Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.583918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-nafsu-makan.md",
+      "title": "Komedi Iuran Warga dan Nafsu Makan yang Tak Terbendung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.584413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-nasi.md",
+      "title": "Misteri Besar di Balik Nasi Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.584992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.585772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-nelayan.md",
+      "title": "Drama Iuran Warga dan Nelayan yang Salah Kaprah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.586339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-nostalgia.md",
+      "title": "Nostalgia dan Iuran Warga yang Mengubah Takdir",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.586901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-novel-klasik.md",
+      "title": "Klub Sastra dan Iuran Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.586901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.587921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-obat-nyamuk.md",
+      "title": "Iuran Warga dan Misi Obat Nyamuk",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.587921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-olahraga-tinju.md",
+      "title": "Tinju Kolektif dan Kekacauan Dana Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.587921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-otak-yang-cerdas.md",
+      "title": "Pertemuan Warga yang Paling Absurd dalam Sejarah Kompleks",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.589504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Gajah Mini dan Dana Pagar Bambu Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.590079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-papan-reklame.md",
+      "title": "Warga Desaku dan Papan Reklame yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.590583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-paracetamol.md",
+      "title": "Rapat RT dan Misteri Iuran Paracetamol",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.590583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pasar-tradisional.md",
+      "title": "Musyawarah Pasar dan Misteri Iuran yang Tak Pernah Cukup",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.591497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pedang-plastik.md",
+      "title": "Keberadaan Pedang Plastik dalam Kekacauan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.591497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pejalan-kaki.md",
+      "title": "Siasat Iuran dan Misteri Pejalan Kaki",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.591497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pelangi-sore.md",
+      "title": "Komite Pelangi dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.592918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pembaca-berita.md",
+      "title": "Birokrasi Kacau dan Pesta Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.592918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-penemuan-bersejarah.md",
+      "title": "Misteri Iuran Warga dan Batu Bersejarah yang Tidak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.594057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pengetahuan-trivia.md",
+      "title": "Pertemuan Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.594469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-penggemukan-ternak.md",
+      "title": "Rapat Warga dan Seekor Sapi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.594469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-penghuni-apartemen.md",
+      "title": "Insiden Panci Listrik dan Komite Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.595470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-penghuni-gua.md",
+      "title": "Rapat Warga dan Wajah Misterius di Gua",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.595892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-penjual-kaki-lima.md",
+      "title": "Iuran Warga dan Misteri Pisang Goreng Berlapis Emas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.595892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-penyakit-karangan.md",
+      "title": "Sakit Menular yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.596803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-penyu.md",
+      "title": "Penyu dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.596803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perang-makanan.md",
+      "title": "Revolusi Soto Ayam di Balik Pagar Komplek",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.598060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-perayaan-tahun-baru.md",
+      "title": "Kompetisi Iuran Terheboh di Desa Cikal Jaya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.598403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-perbaikan-jalan.md",
+      "title": "Jalan Bolong dan Konspirasi Amplop Cokelat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.599183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perbaikan-rumah.md",
+      "title": "Kampung Tanggung Jawab Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.599742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-percabangan-jalan-yang-membingungkan.md",
+      "title": "Rapat Iuran dan Jalan yang Tak Pernah Berujung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.600300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perikanan.md",
+      "title": "Ketika Ikan Membutuhkan Administrasi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.600847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perisa-makanan-buatan.md",
+      "title": "Komite Rasa dan Aroma Warga Perumahan Ceria",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.600847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-perjalaman-antariksa.md",
+      "title": "Iuran Warga dan Kolonisasi Planet Pluto",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.600847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perjalanan-darat.md",
+      "title": "Perjalanan Kolektif Demi Sebuah Portal WiFi Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.602064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-perjalanan-laut.md",
+      "title": "Komite Kecil yang Mengatur Perjalanan Besar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.602064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-perjalanan-udara.md",
+      "title": "Tarif Udara, Iuran Warga, dan Keputusan Rapat yang Absurditasnya Mencapai Stratosfer",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.603106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-permainan-kartu.md",
+      "title": "Ketika Iuran Warga dan Permainan Kartu Bertemu di Balai RW",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.603601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-permainan-sulap.md",
+      "title": "Pertunjukan Sulap dan Iuran Warga: Sebuah Kekacauan yang Berencana",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.604167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-permainan-ular-tangga.md",
+      "title": "Iuran Warga dan Turnamen Ular Tangga Termegah Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.604665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-permen-coklat.md",
+      "title": "Ketika Iuran Warga Berujung pada Permen Coklat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.604665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-permen-rasa-baru.md",
+      "title": "Ketika Iuran Warga Bertemu Permen Rasa Baru",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.605594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-persaingan-antar-kementrian.md",
+      "title": "Iuran Warga dan Kompetisi Histeris Antar Kementerian",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.606165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-persilangan-hewan-antar-spesies.md",
+      "title": "Eksperimen Iuran Warga yang Terlalu Jauh",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.606165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perdebatan Panas di Balai Warga tentang Pohon Pisang Berjenggot",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.606165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pesawat-antik.md",
+      "title": "Pesawat Antik dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.607620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pesta-tidak-jelas.md",
+      "title": "Ketika Iuran Warga Berujung pada Pesta yang Sama Sekali Tidak Anda Inginkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.608671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-peta-dunia.md",
+      "title": "Ketika Peta Dunia Menjadi Alasan Kenaikan Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.610021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-petir-menyambar.md",
+      "title": "Pendanaan Petir untuk Sebuah Gapura",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.610021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-piano.md",
+      "title": "Komite Piano dan Iuran yang Mengguncang Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.611032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pikiran.md",
+      "title": "Komite Pikiran dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.611032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pintu-gerbang.md",
+      "title": "Revolusi Pintu Gerbang dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.612045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-piring-terbang.md",
+      "title": "Persekutuan Warga dan Piring Terbang Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.612612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pisau.md",
+      "title": "Pisau dalam Rapat Warga: Sebuah Komedi Absurd",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.613368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-pistol-air.md",
+      "title": "Pertempuran Pistol Air di Sidang RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.613368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-pizza.md",
+      "title": "Pizza Solidaritas dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.614373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-plester-luka.md",
+      "title": "Warga, Iuran, dan Plester yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.614996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-pohon-tertinggi.md",
+      "title": "Pohon, Iuran, dan Misteri Serius yang Tidak Serius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.616125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-politik-nasional.md",
+      "title": "Ketika Iuran Warga Menjadi Strategi Politik Nasional",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.616125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pomade.md",
+      "title": "Misteri Iuran Warga dan Pomade yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.617153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-poster-pengumuman.md",
+      "title": "Komite Warga dan Poster Pengumuman yang Mencuri Perhatian",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.617153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-printer-makanan-3D.md",
+      "title": "Revolusi Printer Makanan dan Pertemuan Iuran Yang Tak Terlupakan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.618156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-procrastination.md",
+      "title": "Rapat RT dan Misteri Iuran Warga yang Tertunda",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.618156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-protein-shake.md",
+      "title": "Sekretariat Protein Shake dan Kehebohan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.618156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-pupuk-kandang.md",
+      "title": "Konsorsium Pupuk dan Revolusi Sosial Warga Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.619159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-putri-duyung.md",
+      "title": "Komunitas Lautan dan Iuran Warga yang Aneh",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.619159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rakit.md",
+      "title": "Rakitan Dana dan Dana untuk Rakit",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.620162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Membingungkan Desa Balebinar",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.620162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.621180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ramuan-minuman.md",
+      "title": "Ramuan Ajaib Pak Carmin dan Iuran Warga Komplek",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.621180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-ransum-makanan.md",
+      "title": "Konspirasi Kulkas Kolektif di Kampung Halaman",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.622184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rasa-malas.md",
+      "title": "Warga dan Keajaiban Konstitusional Kulkas Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.622184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rasa-penasaran.md",
+      "title": "Misteri Iuran Warga yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.623187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rasi-bintang.md",
+      "title": "Kampung Zodiak dan Pajak Takdir",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.623187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Komunitas yang Kehilangan Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.625310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rejeki-nomplok.md",
+      "title": "Komite Iuran dan Misteri Celengan Emas",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.627321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-reklamasi-pantai.md",
+      "title": "Proyek Pantai Palsu dan Iuran yang Nyaris Sah",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.628323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rempah-rempah.md",
+      "title": "Rempah-Rempah untuk Sebuah Revolusi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.629326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-rental-kendaraan-aneh.md",
+      "title": "Kejadian Aneh di Pertemuan Warga Desa Kecoh Maju",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.630330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-resep-nenek.md",
+      "title": "Resep Rahasia Nenek untuk Membayar Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.632350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-restoran.md",
+      "title": "Restoran Bayar Pakai Iuran",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.633187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-ribuan-akun-gmail.md",
+      "title": "Komunitas Gmail dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.634201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-robot.md",
+      "title": "Robot dan Iuran Warga yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.635207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Iuran Warga yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.636324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-rusa.md",
+      "title": "Rusa dan Iuran Warga yang Kebingungan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.637669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.637669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Iuran Warga yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.638708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sarung-tangan.md",
+      "title": "Sarung Tangan dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.639711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-science-fiction.md",
+      "title": "Kolektor Iuran Antarplanet",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.640796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sejarah.md",
+      "title": "Misteri Iuran Warga dan Batu Prasasti Abadi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.641857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Warga yang Malang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.642397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-selfie.md",
+      "title": "Komite Selfie dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.642397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-semak-belukar.md",
+      "title": "Saat Semak Belukar Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.643714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-semboyan-perusahaan.md",
+      "title": "Perusahaan Iuran dan Revolusi Tertawa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.644758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-senapan-mainan.md",
+      "title": "Revolusi Iuran Warga dan Senapan Mainan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.645417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-seniman-jalanan.md",
+      "title": "Ketika Iuran Warga Bertemu dengan Seniman Jalanan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.646302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Iuran Warga yang Membingungkan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.647134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sepatu-roda.md",
+      "title": "Penggalangan Dana Sepatu Roda Desa Kepeles",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.647134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sepeda-onthel.md",
+      "title": "Revolusi Sepeda Onthel dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.648136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-serangan-hama.md",
+      "title": "Kesepakatan Warga Melawan Laron",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.649141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-serangga.md",
+      "title": "Ketika Serangga Menjadi Ahli Ekonomi",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.649141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-siaran-radio.md",
+      "title": "Siaran Radio dan Iuran yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.650788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sinar-laser.md",
+      "title": "Persekongkolan Iuran Warga dan Sinar Laser Supermarket",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.651662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-singkongubi.md",
+      "title": "Iuran Warga dan Misteri Ubi Tanpa Nama",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.652663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sinyal-asap.md",
+      "title": "Pendanaan Asap Warga Desa Asap Makmur",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.652663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sirkus.md",
+      "title": "Ketika Iuran Warga Menyelamatkan Sirkus",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.653692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sistem-operasi-DOS.md",
+      "title": "Komite DOS dan Misteri Iuran yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.654716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sketsa-wajah.md",
+      "title": "Misteri Potret Tak Terduga di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.656096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-skripsi-mahasiswa.md",
+      "title": "Dana Warga untuk Skripsi Terbaik Se-Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.656096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-soto-jenis-baru.md",
+      "title": "Misteri Iuran Warga dan Soto yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.657097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sound-effects.md",
+      "title": "Komite Iuran dan Konser Efek Suara",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.658112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-spidol-warna.md",
+      "title": "Konspirasi Sempurna di Balik Spidol Warna",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.658778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-studi-tur-murid-murid-SD.md",
+      "title": "Kekacauan Iuran dan Studi Tur yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.658778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak dan Suara untuk Dana Pengecatan Balai Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.659780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-suara-bising.md",
+      "title": "Ketika Iuran Warga Menjadi Konser Tak Diundang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.660581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-suara-jangkrik.md",
+      "title": "Suara Jangkrik Dan Iuran Warga Yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.661582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sumber-energi.md",
+      "title": "Revolusi Energi dan Iuran Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.661582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sumpit.md",
+      "title": "Kehebohan Sumpit dan Iuran Warga di Kampung Tertata",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.662602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-sungai.md",
+      "title": "Kejadian di Tepi Sungai dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.663260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-sunyi-senyap.md",
+      "title": "Ketika Sunyi Menjadi Mata Uang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.664142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-supermarket.md",
+      "title": "Rapat Warga dan Supermarket yang Gagal Paham",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.664142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-supernova-bintang.md",
+      "title": "Laporan Keuangan Desa dan Supernova di Langit",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.665397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Iuran Warga yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.666399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-surplus-panen.md",
+      "title": "Desa Panen Melimpah dan Iuran yang Menggila",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.666399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-suvenir-wisata.md",
+      "title": "Krisis Nasional: Patung Miniatur dan Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.667667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-taman-bunga-liar.md",
+      "title": "Ketika Taman Bunga Liar Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.667667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tambak-ikan.md",
+      "title": "Komite Tambak Ikan dan Keajaiban Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.669851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora yang Menagih Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.669851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-tanaman-langka.md",
+      "title": "Tanaman Langka dan Konspirasi Kas RT",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.670887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi GMO dan Iuran Warga yang Tak Pernah Cukup",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.671925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tanda-baca-tambahan.md",
+      "title": "Kekacauan Iuran Warga dan Misteri Tanda Baca",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.671925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tanda-tangan.md",
+      "title": "Kecelakaan Administrasi di Balik Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.673169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-tarian-hujan.md",
+      "title": "Rapat Desa dan Keajaiban Tarian Hujan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.673169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tas-belanja.md",
+      "title": "Tas Belanja dan Keajaiban Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.674350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-tata-bahasa.md",
+      "title": "Pertemuan Warga dan Tata Bahasa Berbahaya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.674350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-teka-teki.md",
+      "title": "Misteri Iuran Warga dan Kambing yang Hilang",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.675351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-telegram.md",
+      "title": "Telegram dan Iuran Warga yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.676358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-telepati.md",
+      "title": "Rapat Warga dan Telepati yang Tak Sengaja",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.676358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-telur-mata-sapi.md",
+      "title": "Klub Telur Mata Sapi dan Dilema Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.677639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tenaga-nuklir.md",
+      "title": "Ketika Iuran Warga Mengubah Dunia",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.678420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-teropong.md",
+      "title": "Kongres Warga dan Teropong Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.679260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tersandung.md",
+      "title": "Peristiwa Iuran Warga dan Misteri Sandal Licin",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.679260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tidur.md",
+      "title": "Iuran Warga dan Misteri Tidur Kolektif",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.680361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-toko-buku-loak.md",
+      "title": "Kekacauan di Balik Buku Loak dan Iuran Misterius",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.681407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-tokoh-figuran.md",
+      "title": "Lomba Iuran Terbaik di Desa Margacanggung",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.681407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Misteri Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.682448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-traktiran.md",
+      "title": "Ketika Iuran Warga Menjadi Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.682448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-traktor.md",
+      "title": "Traktor dan Iuran Warga: Sebuah Drama Ekonomi Desa yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.683617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-trenggiling.md",
+      "title": "Trenggiling dan Dana Sosial yang Tak Terduga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.683617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-tulisan-sandi.md",
+      "title": "Misteri Iuran Warga dan Kode Rahasia di Balik Papan Pengumuman",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.684618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-turis-dari-planet-lain.md",
+      "title": "Iuran Warga dan Turis Antarplanet di Desa Bintaro Jaya",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.684618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-udara-pegunungan.md",
+      "title": "Udara Pegunungan yang Terbajak dan Pajak Napas Desa",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.685963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-ukiran-tangan.md",
+      "title": "Revolusi Iuran dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.685963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-vampir.md",
+      "title": "Rapatan Warga dan Vampir dengan Tunggakan Listrik",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.686965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-vitamin-C.md",
+      "title": "Komite Vitamin C dan Konspirasi Jeruk di Desa Sendu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.687804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-waktu.md",
+      "title": "Pertemuan Warga Desa Jam yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.687804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "iuran-warga-warung-pojok.md",
+      "title": "Warung Pojok dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.688806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Komunitas Paling Aneh di Balik Desa Bulan Sabit",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.688806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-wisata-alam.md",
+      "title": "Perjalanan Mencari Dana untuk Wisata Alam yang Berujung Kacau",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.690094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-wisata-kota.md",
+      "title": "Ketika Iuran Warga Membawa Kota ke Puncak Ketidaklogisan",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.690094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-zebra.md",
+      "title": "Zebra Kolektif dan Perkara Pagar Tak Terlihat",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.691278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "iuran-warga-zombie.md",
+      "title": "Kampung Z dan Krisis Iuran Warga",
+      "path": "chatgpt/benda/Iuran Warga/iuran-warga-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.692221+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1845,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1845,
+  "lastUpdated": "2025-05-09T03:21:45.575133+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Kapal Selam",
+  "path": "chatgpt/benda/Kapal Selam",
+  "files": [
+    {
+      "name": "kapal-selam-Ayam.md",
+      "title": "Operasi Rahasia Ayam dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.433465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Balon-Udara.md",
+      "title": "Misi Menyelamatkan Balon Udara di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.433465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Ban-Bekas.md",
+      "title": "Proyek Kapal Selam Ban Bekas yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.434722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Bantal-Guling.md",
+      "title": "Operasi Bantal Guling di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.435317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Batu-Bata.md",
+      "title": "Misteri Kapal Selam dan Batu Bata",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.435842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Bawang-Putih.md",
+      "title": "Operasi Bawang Putih dan Kapal Selam Misterius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.435842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Bebek.md",
+      "title": "Kapal Selam Dan Bebek: Sebuah Investigasi yang Sama Sekali Tidak Direncanakan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.436704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Beras.md",
+      "title": "Operasi Rahasia Nasi Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.437176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Botol-Kaca.md",
+      "title": "Operasi Botol Kaca di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.437659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Buku-Catatan.md",
+      "title": "Kapal Selam Misterius dan Buku Catatan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.437659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Bunga-Mawar.md",
+      "title": "Kapal Selam Mawar yang Terlupakan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.438725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Cendol.md",
+      "title": "Cendol Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.438725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Cermin.md",
+      "title": "Rahasia Kapal Selam dengan Dinding Cermin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.438725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Cokelat-Batangan.md",
+      "title": "Operasi Rahasia Cokelat di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.440100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Daftar-belanja.md",
+      "title": "Kapal Selam di Antara Rak-Rak Diskon",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.440715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Dasi-Kupu-kupu.md",
+      "title": "Klub Kapal Selam dan Keabsurdan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.441283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Donat.md",
+      "title": "Kapal Selam, Donat, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.441283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Drama-Radio.md",
+      "title": "Kapal Selam yang Tidak Sengaja Menjadi Studio Drama Radio",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.441283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Ember-air.md",
+      "title": "Kapal Selam dan Ember Air yang Mengubah Sejarah Kelautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.442728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Gamelan.md",
+      "title": "Kapal Selam di Bawah Panggung Gamelan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.442728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Gelas.md",
+      "title": "Kapal Selam, Gelas, dan Sebuah Kompetisi yang Terlalu Serius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.444077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Gudang.md",
+      "title": "Kapal Selam di Gudang Karung Beras",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.444605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Halaman-rumah.md",
+      "title": "Kapal Selam di Halaman Belakang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.445169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Ikan-tuna.md",
+      "title": "Kapal Selam Tuna Tercanggih yang Pernah Ada",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.445169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Membawa ke Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.445169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Jam-Dinding.md",
+      "title": "Kapal Selam, Jam Dinding, dan Kekacauan Symposium Kelautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.446634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Jendela.md",
+      "title": "Kapal Selam dengan Pemandangan Indah yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.446634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Jeruk.md",
+      "title": "Misteri Kapal Selam Jeruk",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.446634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Kacang.md",
+      "title": "Kapten Kapal Selam dan Misteri Kacang yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.448061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kalkulator.md",
+      "title": "Revolusi Matematika Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.448567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Kambing.md",
+      "title": "Kapal Selam dan Kambing yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.448567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kasur.md",
+      "title": "Kasur Terapung dan Kapal Selam yang Hampir Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.449510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kebun-binatang.md",
+      "title": "Kapal Selam Kebun Binatang dan Kuda Nil yang Gagal Mengapung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.450338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Keju.md",
+      "title": "Operasi Keju dan Kapal Selam yang Menyusup",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.450898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kendi-Tanah-Liat.md",
+      "title": "Kapal Selam yang Terjebak dalam Diplomasi Keramik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.450898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kentang-Goreng.md",
+      "title": "Misi Rahasia Kentang Goreng dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.450898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kerajinan-tangan.md",
+      "title": "Kapal Selam Rajutan dan Rahasia Tersembunyi di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.452585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Keranjang.md",
+      "title": "Misi Rahasia Kapal Selam dan Keranjang Misterius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.453373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kereta-Api.md",
+      "title": "Kompetisi Transportasi Paling Tidak Masuk Akal Tahun Ini",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.453866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kertas.md",
+      "title": "Segelintir Kertas di Lautan Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.454436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Kipas-Angin.md",
+      "title": "Operasi Rahasia Kipas Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.454436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kopi-Bubuk.md",
+      "title": "Operasi Rahasia Kapal Selam dan Kopi Bubuk",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.455315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Korek-Api.md",
+      "title": "Korek Api dan Kapal Selam yang Kebetulan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.455315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kue-lebaran.md",
+      "title": "Kapal Selam, Kue Lebaran, dan Konspirasi Dapur Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.455315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Kunci-Gembok.md",
+      "title": "Misteri Kapal Selam dan Kunci Gembok yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.457032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Lampu-Minyak.md",
+      "title": "Kapal Selam, Lampu Minyak, dan Konspirasi Minyak Goreng",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.457032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Lem-Uhu.md",
+      "title": "Operasi Lem Uhu di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.458032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Lilin.md",
+      "title": "Pasukan Kapal Selam dan Misteri Lilin Aromaterapi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.458585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Lonceng.md",
+      "title": "Menguak Misteri Lonceng di Lautan Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.459081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Madu-Murni.md",
+      "title": "Operasi Rahasia Kapal Selam dan Madu Murni",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.459638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Kapal Selam Mainan dan Perburuan Bebek Karet",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.459638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Mangga.md",
+      "title": "Operasi Mangga di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.459638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Meja.md",
+      "title": "Konferensi Meja dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.461115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Menu-sarapan.md",
+      "title": "Misteri Omelet di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.461115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Mie-Instan.md",
+      "title": "Misi Kapal Selam dan Tekad Mie Instan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.462150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.462761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Nyamuk.md",
+      "title": "Operasi Nyamuk Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.463319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Obeng.md",
+      "title": "Obeng yang Menyelamatkan Armada",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.463851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Oreo.md",
+      "title": "Kapten, Kopi, dan Krisis Oreo di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.463851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Pakan-Ternak.md",
+      "title": "Kapal Selam dan Rahasia Pakan Ternak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.463851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Paku.md",
+      "title": "Misi Kapal Selam dan Misteri Paku",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.465117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Panci.md",
+      "title": "Konspirasi Panci di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.465117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Patung.md",
+      "title": "Misteri Patung yang Berlayar di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.466372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Pelelangan.md",
+      "title": "Kapal Selam, Pelelangan, dan Kopi yang Tidak Pernah Dingin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.467220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Permen-Karet.md",
+      "title": "Kapal Selam, Permen Karet, dan Rahasia di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.467822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Piring.md",
+      "title": "Konspirasi Kapal Selam dan Piring Makan Malam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.468364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Pisang.md",
+      "title": "Pisang dan Kapal Selam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.468987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Pohon-kelapa.md",
+      "title": "Operasi Kelapa dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.468987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Roti-Bakar.md",
+      "title": "Misteri Kapal Selam dan Roti Bakar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.468987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Roti-Tawar.md",
+      "title": "Kapal Selam Roti Tawar dan Konspirasi Misterius di Tengah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.470375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Sabun.md",
+      "title": "Operasi Pembersihan di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.470949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sandal-Jepit.md",
+      "title": "Strategi Terakhir Kapal Selam Sandal Jepit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.471439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sapi.md",
+      "title": "Operasi Rahasia Susu Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.472037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Sapu-Lidi.md",
+      "title": "Operasi Rahasia di Lautan dan Sapu Lidi yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.472525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Selai-Kacang.md",
+      "title": "Operasi Selai Kacang di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.473068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Selang-Air.md",
+      "title": "Kapal Selam dengan Selang Air yang Terlalu Panjang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.473068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Semangka.md",
+      "title": "Kapal Selam Semangka dan Masalah yang Tidak Pernah Anda Bayangkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.473068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sendok-garpu.md",
+      "title": "Perjamuan Bawah Laut yang Sangat Rahasia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.474568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sepatu.md",
+      "title": "Sepatu Berlayar di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.474568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Setrika.md",
+      "title": "Kapal Selam dan Setrika di Tengah Konspirasi Laundry Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.475702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Sikat-Gigi.md",
+      "title": "Operasi Kapal Selam dan Misteri Sikat Gigi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.476278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sisir.md",
+      "title": "Operasi Sisir di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.476278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Sofa.md",
+      "title": "Kapal Selam Sofa dan Misteri di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.476278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Sosis.md",
+      "title": "Operasi Kapal Selam Sosis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.477709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Sprei.md",
+      "title": "Operasi Sprei di Kedalaman Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.477709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Susu-Kaleng.md",
+      "title": "Kapal Selam Susu dan Teori Konspirasi Kalsium",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.478843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Tanaman-hias.md",
+      "title": "Misteri Kapal Selam dan Taman Mini di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.478843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Tas-Sekolah.md",
+      "title": "Kapal Selam dan Tas Sekolah Sang Penyelamat",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.480155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Teh-Hijau.md",
+      "title": "Kapal Selam Teh Hijau dan Misteri di Dasar Cangkir",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.480633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Telur-Asin.md",
+      "title": "Kapal Selam dan Operasi Rahasia Telur Asin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.481117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Tempe-Bacem.md",
+      "title": "Misteri Kapal Selam dan Kompetisi Tempe Bacem Terbaik Sejagad",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.481742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Terompet.md",
+      "title": "Simfoni Dasar Laut yang Tak Sengaja",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.482307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Topi-Jerami.md",
+      "title": "Rahasia Topi Jerami di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.482307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-Uang-receh.md",
+      "title": "Kapal Selam Rahasia dan Misi Uang Receh",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.482307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Udang-Goreng.md",
+      "title": "Operasi Udang Goreng di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.483751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Wortel.md",
+      "title": "Misteri Kapal Selam dan Konspirasi Wortel Besar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.483751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-Yoghurt.md",
+      "title": "Kapal Selam Yoghurt dan Misteri di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.484764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-action-figure.md",
+      "title": "Operasi Diam-Diam di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.484764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-akrobat.md",
+      "title": "Parade Kapal Selam dan Akrobat Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.485934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-akuarium.md",
+      "title": "Konspirasi Akuarium dan Kapal Selam Mini",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.485934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-album-foto.md",
+      "title": "Kapal Selam Nostalgia dan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.487150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-alien-miskroskopis.md",
+      "title": "Kapal Selam, Sup Alga, dan Alien yang Terlalu Kecil untuk Diperhatikan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.487755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-alternatif-dari-internet.md",
+      "title": "Ketika Kapal Selam Menjadi Solusi Internet yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.487755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-alun-alun.md",
+      "title": "Kapal Selam di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.488985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-alur-cerita.md",
+      "title": "Kebingungan di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.488985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-anggota-DPR.md",
+      "title": "Kapal Selam dan Rapat Darurat di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.489987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-angin-ribut.md",
+      "title": "Petualangan Kapal Selam di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.490703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-angin.md",
+      "title": "Kapal Selam dan Angin yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.490703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-anjing-laut.md",
+      "title": "Kapal Selam dan Invasi Anjing Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.491623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-arsip-digital.md",
+      "title": "Misteri Kapal Selam dan Arsip Digital yang Membingungkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.491623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-arsip-rahasia.md",
+      "title": "Operasi Rahasia di Laut dalam dengan Aroma Sup Lobak",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.492823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-asam-cuka.md",
+      "title": "Misteri Kapal Selam dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.492823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-asuransi-yang-tidak-umum.md",
+      "title": "Kapal Selam, Asuransi, dan Sebuah Kesalahpahaman yang Mahal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.492823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-audisi-superhero.md",
+      "title": "Kapal Selam Misterius dan Perekrutan Pahlawan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.494391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-awan-mendung.md",
+      "title": "Kapal Selam Dalam Awan Mendung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.494937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-ayam-goreng.md",
+      "title": "Operasi Rahasia Ayam Goreng Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.494937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-badai-salju.md",
+      "title": "Operasi Kapal Selam di Tengah Badai Salju",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.494937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bajak-laut.md",
+      "title": "Bajak Laut Perairan Dalam dan Kapal Selam dengan Masalah Identitas",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.496359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-baju-baru.md",
+      "title": "Kapal Selam Elegan dan Baju Baru yang Terlalu Baru",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.496359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-baju-bekas.md",
+      "title": "Kapal Selam dan Rahasia di Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.497406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-baju-hazmat.md",
+      "title": "Operasi Penyelamatan Krusial di Dasar Kolam Renang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.497986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bakso.md",
+      "title": "Operasi Rahasia Bakso Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.497986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-balsem-gosok.md",
+      "title": "Operasi Rahasia di Kedalaman Laut: Kasus Balsem Gosok",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.498933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-banjir.md",
+      "title": "Ketika Kapal Selam Menemukan Diri di Tengah Banjir",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.498933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kapal Selam dan Masalah Periuk Telur Otomatis di Lautan Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.498933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-barang-retro.md",
+      "title": "Kapal Selam Retro dan Misteri Jam Alarm yang Berdering di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.499936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-barang-teraneh-yang-dijual-online.md",
+      "title": "Penyelam, Kunci Pas, dan Ikan Hiu Bersepatu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.499936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bayangan.md",
+      "title": "Petualangan Kapal Selam dan Bayangan Misterius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.501169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bedak-talkum.md",
+      "title": "Kapal Selam dan Bedak Talkum dalam Operasi Rahasia yang Berdebu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.501169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bekal-makanan.md",
+      "title": "Kapal Selam dan Bekal Makanan: Sebuah Petualangan di Kedalaman yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.502347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bekal-piknik.md",
+      "title": "Piknik di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.502347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-belalang.md",
+      "title": "Kapal Selam, Belalang, dan Perseteruan di Laut Tenang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.503294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-belanja-bulanan.md",
+      "title": "Operasi Kapal Selam dan Diskon Detergen",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.503791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-benda-luar-angkasa-supermassive.md",
+      "title": "Kapal Selam yang Menyelam ke Dalam Kosmos",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.504290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-berenang.md",
+      "title": "Kursus Renang Kapal Selam dan Misteri Celana Renang yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.504788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-berita-dunia.md",
+      "title": "Kapal Selam dan Teka-Teki Parlemen",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.504788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-berjalan-mundur.md",
+      "title": "Kapal Selam Mundur dan Kapten yang Tidak Mau Mengaku Salah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.505789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-berkedip.md",
+      "title": "Kapal Selam yang Takut Berkedip",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.505789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-berkemah.md",
+      "title": "Liburan di Kapal Selam Bawah Danau",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.505789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-berkeringat.md",
+      "title": "Kapal Selam, Keringat, dan Misteri Mesin Pembuat Roti",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.505789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-berlari.md",
+      "title": "Lari di Dalam Kapal Selam dan Misteri Sepatu Anti-Aerodinamis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.507674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bernyanyi.md",
+      "title": "Kapal Selam Harmoni di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.507674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bersih-bersih-mingguan.md",
+      "title": "Kapal Selam dan Aroma Pembersih Lemon di Tengah Samudra",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.508676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bersin.md",
+      "title": "Misteri Bersin di Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.508676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-beruang.md",
+      "title": "Kapal Selam di Danau Beruang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.509692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bicara-cepat.md",
+      "title": "Konferensi Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.510926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bintang-jatuh.md",
+      "title": "Kapal Selam dan Pertemuan Tak Terduga dengan Bintang Jatuh",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.512268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bintang-laut.md",
+      "title": "Kapal Selam dan Kebijakan Diplomatik Bintang Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.512827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-biografi.md",
+      "title": "Biografi Kapten yang Pernah Mengira Kapal Selamnya Restoran Sushi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.513365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bioluminescence.md",
+      "title": "Perburuan Cahaya di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.513954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-biskuit.md",
+      "title": "Strategi Menyelam untuk Biskuit Terbaik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.513954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bisnis-kripto-abal-abal.md",
+      "title": "Kapal Selam dan Skema Kripto di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.514916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bola-plastik.md",
+      "title": "Penemuan Hebat di Kedalaman Laut yang Dangkal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.514916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-bonus-pembelian.md",
+      "title": "Petualangan Diskon di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.515935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-buah-ara.md",
+      "title": "Operasi Rahasia Buah Ara di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.516464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-buah-labu.md",
+      "title": "Kapal Selam, Buah Labu, dan Sebuah Kompetisi yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.516464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-buah-segar.md",
+      "title": "Kapal Selam dan Misteri Jeruk Tropis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.517542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-budaya-amerika-americana.md",
+      "title": "Kapal Selam, Pai Apel, dan Misteri Balon Udara di Danau Michigan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.518130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-budaya-jepang.md",
+      "title": "Operasi Sushi Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.518130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-budaya-mesir-kuno.md",
+      "title": "Misi Kapal Selam dan Perburuan Mumi Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.519131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kapal Selam di Sungai Tigris",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.519131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-budaya-viking.md",
+      "title": "Navigasi Kuno di Kapal Selam Modern",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.519131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kapal Selam dan Keajaiban Panduan Pengguna",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.520518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-bulan-purnama.md",
+      "title": "Malam Purnama dan Kapal Selam yang Salah Parkir",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.521005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-burung-bangau.md",
+      "title": "Operasi Rahasia Burung Bangau dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.521493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-burung-merak.md",
+      "title": "Misteri Kapal Selam dan Burung Merak di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.521973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-burung-merpati-pos.md",
+      "title": "Operasi Pos Lautan yang Nyaris Gagal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.522463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-burung-pemakan-bangkai.md",
+      "title": "Operasi Rahasia Kapal Selam dan Klub Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.522935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-burung-unta.md",
+      "title": "Operasi Rahasia Burung Unta dan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.523411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-cabai.md",
+      "title": "Cabai Pedas dan Kapal Selam Rahasia Kapten Sulaiman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.523411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-catatan-kecil.md",
+      "title": "Misteri Kapal Selam dan Catatan yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.524521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-cegukan.md",
+      "title": "Misi Kapal Selam dan Misteri Cegukan Tak Terbendung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.524521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Rahasia Kapal Selam dan Misteri Cincin di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.524521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-cerita-pendek.md",
+      "title": "Misteri Kapal Selam dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.525903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-cerobong-asap.md",
+      "title": "Misteri Kapal Selam dan Cerobong Asap Pabrik Kue",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.526386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-daging-sapi-wagyu-termahal.md",
+      "title": "Kapal Selam, Wagyu, dan Insiden di Lautan Dangkal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.526887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-danau.md",
+      "title": "Kapal Selam Miniatur dan Konferensi Rahasia Danau",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.527380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-daur-ulang.md",
+      "title": "Operasi Kapal Selam Plastik Ramah Lingkungan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.527871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-desain-font.md",
+      "title": "Kapal Selam Helvetica dan Misteri Tipografi Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.528360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-desain-logo.md",
+      "title": "Kapal Selam dan Dilema Logo yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.528852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-dinding-tembok.md",
+      "title": "Kapal Selam yang Salah Parkir",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.528852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-donasisumbangan.md",
+      "title": "Misi Amal Kapal Selam yang Terlalu Serius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.529905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-dosen-filsafat.md",
+      "title": "Seminar Filosofi di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.530407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-drama-berseri.md",
+      "title": "Kapten, Kucing, dan Rahasia Kapal Selam yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.530885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-drama-sekolah.md",
+      "title": "Akademi Kapal Selam dan Drama yang Mengguncang Lautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.530885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-drum-alat-musik.md",
+      "title": "Kapal Selam dan Konser di Dalam Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.531784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-ekonomi-global.md",
+      "title": "Konspirasi Rahasia Kapal Selam dan Pasar Kopi Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.532281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-ensiklopedia.md",
+      "title": "Operasi Ensiklopedia di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.532759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-es-krim.md",
+      "title": "Misteri Kapal Selam di Toko Es Krim",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.532759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-es-teh.md",
+      "title": "Kejadian Aneh di Kapal Selam yang Terjebak dengan Es Teh",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.533909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-etalase-toko.md",
+      "title": "Kapal Selam di Balik Etalase",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.534473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-fairytaledongeng.md",
+      "title": "Kapal Selam Kerajaan dan Pangeran yang Takut Air",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.534986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-fans-club.md",
+      "title": "Klub Kapal Selam yang Tidak Pernah Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.535501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-fenomena-pasang-surut.md",
+      "title": "Kapal Selam yang Terjebak dalam Pasang Surut Logika",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.536010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-film-berbiaya-murah.md",
+      "title": "Kapal Selam di Dasar Anggaran dan Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.536572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-film-kartun.md",
+      "title": "Kapal Selam yang Menolak Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.536572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-firaun-mesir.md",
+      "title": "Firaun, Kapal Selam, dan Misi Penyelamatan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.536572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-fosil.md",
+      "title": "Kapal Selam, Fosil, dan Misteri yang Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.538245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-funitur-jenis-baru.md",
+      "title": "Kursi Lipat Kapal Selam dan Insiden di Kedalaman 3000 Meter",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.538821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-galaksi-bintang.md",
+      "title": "Kapal Selam yang Tersesat di Langit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.539461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-game-komputer.md",
+      "title": "Kapal Selam Simulator dan Kucing Bernama Steve",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.539461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-gang-kecil.md",
+      "title": "Insiden Kapal Selam di Gang Sempit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.540465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-garam-himalaya.md",
+      "title": "Kapal Selam Garam Himalaya dan Misteri yang Tidak Terasa Asin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.540465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gas-mulia.md",
+      "title": "Kapal Selam Kebahagiaan: Kisah Gas Mulia dan Kapten yang Bingung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.540465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gaun-malam.md",
+      "title": "Gaun Malam di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.541941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-gaya-hidup-alternatif.md",
+      "title": "Kapal Selam dan Diet Vegan Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.541941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gaya-potongan-rambut.md",
+      "title": "Kapal Selam, Gaya Rambut, dan Teror di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.543162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-gedung-bertingkat.md",
+      "title": "Misteri Menara dan Kapal Selam di Tengah Kota",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.543659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gelembung-sabun.md",
+      "title": "Rahasia Kapal Selam dan Gelembung Sabun",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.543659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-geografi.md",
+      "title": "Misteri Peta Bawah Laut dan Kapal Selam Eksplorasi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.544639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gerakan-lambat.md",
+      "title": "Kapal Selam Tercepat yang Tak Suka Tergesa-Gesa",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.545249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Kapal Selam yang Bingung Orientasi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.545762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gerimis.md",
+      "title": "Kapal Selam dan Misteri Gerimis Tanpa Henti",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.545762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gitar.md",
+      "title": "Misteri Kapal Selam dan Gitar yang Tak Pernah Dinyanyikan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.545762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Kapal Selam dengan Lubang Ketujuh yang Meledakkan Logika",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.547354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gosip-selebriti.md",
+      "title": "Konspirasi Kapal Selam dan Rahasia Rambut Selebriti",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.547354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-gunung-berapi.md",
+      "title": "Fenomena Gelembung Lava dan Kapal Selam Paling Canggung di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.548424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-halilintar.md",
+      "title": "Kapal Selam yang Lupa Menjadi Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.548424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-halte-bus.md",
+      "title": "Kapal Selam dan Halte Bus Yang Tak Pernah Sinkron",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.549443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-hantu.md",
+      "title": "Petualangan Kapal Selam dan Hantu yang Terjebak di Kursi Kapten",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.550031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-harapan.md",
+      "title": "Harapan di Dasar Laut yang Penuh Kebingungan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.550031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-harmonika.md",
+      "title": "Harmoni di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.550031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-harta-karun.md",
+      "title": "Petualangan Kapal Selam dan Teko Perak yang Ternyata Bukan Teko",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.551682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-helm.md",
+      "title": "Helm Penyelamat dan Kapal Selam Paling Sempit di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.551682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-hewan-purba.md",
+      "title": "Misteri Kapal Selam dan Si Megalodon yang Malu-Malu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.551682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-hujan-es.md",
+      "title": "Kapal Selam dan Dilema Es Berjatuhan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.553018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-hukum-fisika.md",
+      "title": "Kapal Selam dan Misteri Fisika yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.553580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kapal Selam dan Konspirasi Huruf yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.553580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-hutan-lebat.md",
+      "title": "Perjalanan Kapal Selam di Hutan Tropis: Sebuah Kebetulan yang Sangat Tidak Disengaja",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.554533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-hutan-yang-lebat.md",
+      "title": "Kapal Selam di Tengah Hutan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.554533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ikan-asin.md",
+      "title": "Operasi Rahasia Kapal Selam dan Ikan Asin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.555579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ikan-hias.md",
+      "title": "Rahasia Tersembunyi dalam Akuarium Raksasa di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.556129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ikan-hiu.md",
+      "title": "Operasi Rahasia di Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.556129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ikan-mas.md",
+      "title": "Kapal Selam yang Nyaris Menenggelamkan Kompetisi Ikan Mas",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.556129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-isi-dompet.md",
+      "title": "Dompet Hilang di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.557766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-isi-kulkas.md",
+      "title": "Operasi Kulkas Nautilus",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.558307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-isyarat-tangan.md",
+      "title": "Kursus Kilat Bahasa Isyarat di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.558307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-iuran-warga.md",
+      "title": "Kapal Selam untuk Dana Kebersihan Lingkungan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.558307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-jalan-buntu.md",
+      "title": "Kapal Selam dan Jalan Buntu yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.559883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-jasa-pencucian.md",
+      "title": "Mesin Cuci Kapal Selam dan Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.560450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.561009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-joged-dangdut.md",
+      "title": "Operasi Rahasia Kapal Selam Dangdut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.561514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-junk-food.md",
+      "title": "Kapal Selam dan Burger yang Tidak Sengaja Meledak",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.561514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kabut-tebal.md",
+      "title": "Kabut Kebodohan dan Kapal Selam Paling Tak Berguna Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.562477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kacamata-baca.md",
+      "title": "Operasi Kacamata Baca di Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.562477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kacamata.md",
+      "title": "Konspirasi Kacamata di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.563590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kaligrafi.md",
+      "title": "Misteri Kapal Selam dan Kaligrafi yang Tak Terselamkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.563590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kamus.md",
+      "title": "Kamus Kapal Selam dan Konspirasi Air Tawar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.564634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kantin-sekolah.md",
+      "title": "Kapal Selam di Bawah Kantin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.565136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kantong-baju.md",
+      "title": "Misteri Kantong Baju di Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.565136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kapal-karam.md",
+      "title": "Misteri Kapal Selam dan Sandal Jangkar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.566138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kapal-pesiar.md",
+      "title": "Perang Dingin di Laut Tropis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.566516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-karakter-NPC.md",
+      "title": "Kapal Selam dan NPC yang Tidak Mau Diperintah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.567063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kaset-pita.md",
+      "title": "Perburuan Kaset Pita di Kedalaman Samudra",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.567556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-keadaan-distopia.md",
+      "title": "Hidup Santai di Kapal Selam Bawah Laut yang Tidak Santai",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.567556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-keadaan-utopia.md",
+      "title": "Kapal Selam Tersesat di Utopia Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.568558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kebahagiaan.md",
+      "title": "Kebahagiaan di Kedalaman Dua Ribu Meter",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.568558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kebijakan-pajak-baru.md",
+      "title": "Pajak Baru, Kapal Selam, dan Kebijakan yang Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.569749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kebingungan.md",
+      "title": "Kapal Selam Dan Kekacauan Menu Makan Siang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.569749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kebosanan.md",
+      "title": "Kapal Selam yang Terjebak dalam Kebosanan Abadi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.570710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kebun-sayur.md",
+      "title": "Misi Rahasia Kapten Tunas dan Kapal Selam Paling Tidak Praktis di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.570710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kecambah.md",
+      "title": "Pertemuan Rahasia Kecambah dan Kapal Selam di Teluk Kecil",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.571623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kedinginan.md",
+      "title": "Operasi Rahasia Sup Hangat di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.572119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kegalauan.md",
+      "title": "Kapal Selam dan Dilema Asmara di Lautan Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.572119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kegiatan-merambah-pantai.md",
+      "title": "Operasi Kapal Selam dan Pasir yang Tidak Bisa Diamankan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.573121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kehabisan-persediaan.md",
+      "title": "Ekspedisi Kapal Selam dan Misteri Inventaris yang Menguap",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.573121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kehausan.md",
+      "title": "Kapal Selam, Kehausan, dan Sebuah Kesalahan yang Sangat Logis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.574183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kehidupan-santai.md",
+      "title": "Klub Santai di Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.574717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kekenyangan.md",
+      "title": "Kapal Selam Itu Tenggelam Bukan Karena Air",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.574717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kelaparan.md",
+      "title": "Perjamuan Bawah Laut yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.575680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kelelawar.md",
+      "title": "Kapal Selam Kelelawar dan Konferensi Rahasia di Tengah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.576183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kelomanghermit-crab.md",
+      "title": "Misteri Kapal Selam dan Pernikahan Kelomang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.576683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kendang-alat-musik.md",
+      "title": "Operasi Kendang Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.576683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kepanasan.md",
+      "title": "Kapal Selam dan Misteri Matahari Tropis",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.577687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kepiting.md",
+      "title": "Kapal Selam, Kepiting, dan Rahasia Besar di Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.577687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kapal Selam dan Konspirasi Kerang yang Terlupakan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.578757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-keripik.md",
+      "title": "Misteri Kapal Selam dengan Camilan Rahasia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.579268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kerupuk.md",
+      "title": "Penyelamatan Renyah di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.579772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kesepian.md",
+      "title": "Kapal Selam yang Terjebak di Lautan Ketidakpastian",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.580270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kisah-petualangan.md",
+      "title": "Misi Rahasia Kapal Selam Kuning yang Tidak Begitu Rahasia Lagi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.580950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kliping-berita.md",
+      "title": "Skandal Kapal Selam dan Kliping Berita yang Terlalu Tertata Rapi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.581500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-koboi.md",
+      "title": "Duel di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.581500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-koleksi-perangko.md",
+      "title": "Misteri Kapal Selam dan Perangko Langka",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.581500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kombinasi-warna.md",
+      "title": "Kapal Selam Pelangi dan Konspirasi Warna-Warni",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.582963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-komputer-kuantum.md",
+      "title": "Kapal Selam, Komputer Kuantum, dan Kopi yang Tidak Pernah Dingin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.582963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kopi-instan.md",
+      "title": "Kopi Instan dan Kapal Selam: Petualangan di Kedalaman yang Tak Seberapa Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.584073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kosmetik.md",
+      "title": "Perusahaan Kosmetik Bawah Laut dan Kapal Selam yang Terjebak di Industri Kecantikan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.584535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kota-bawah-tanah.md",
+      "title": "Kapal Selam yang Tersesat di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.584535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kriteria-barang-mewah.md",
+      "title": "Kapal Selam Kaliber Mewah dan Pesanan Sabun Cokelat",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.585568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kuda-terbang.md",
+      "title": "Pergulatan Di Bawah Laut dan Langit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.585568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kuliner-ekstrim.md",
+      "title": "Kapal Selam dan Sup Krustasea Terpedas di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.585568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kunang-kunang.md",
+      "title": "Misteri Kapal Selam di Danau yang Tidak Ada di Peta",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.587277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-kura-kura.md",
+      "title": "Operasi Penyelamatan di Dasar Laut Bersama Kura-Kura",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.587277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-kursi-yg-nyaman.md",
+      "title": "Kapal Selam Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.588442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lagu-pengantar-tidur.md",
+      "title": "Kapal Selam, Lagu Pengantar Tidur, dan Misteri Mendengkur Malam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.588442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-lampu-hemat-energi.md",
+      "title": "Operasi Rahasia Kapal Selam dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.589432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lapangan-kosong.md",
+      "title": "Menyelam di Lapangan Kosong",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.590005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-lauk-pauk.md",
+      "title": "Operasi Tuna Sirip Kuning",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.590005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-laut-dalam.md",
+      "title": "Klub Kapal Selam yang Gagal Total",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.591177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lelucon.md",
+      "title": "Kapal Selam dan Kursus Serius yang Tidak Pernah Serius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.591740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lemari-besi.md",
+      "title": "Operasi Kapal Selam dan Lemari Besi yang Tak Terbuka",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.592316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-libur-panjang.md",
+      "title": "Kapal Selam Libur Panjang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.592316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lorong-bawah-tanah.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Kapal Selam Rahasia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.593305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-lukisan-abstrak.md",
+      "title": "Galeri Bawah Laut dan Misi Menyelamatkan Warna",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.593305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lukisan-gua.md",
+      "title": "Penemuan Luar Biasa di Dasar Danau",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.593305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-lumba-lumba.md",
+      "title": "Kapal Selam yang Terlalu Cepat untuk Seekor Lumba-Lumba",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.594737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-lupa.md",
+      "title": "Kapal Selam dan Kebiasaan Lupa Kapten Marvin",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.594737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-makan.md",
+      "title": "Restoran Ekstrim di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.594737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-makanan-fermentasi.md",
+      "title": "Konspirasi Kapal Selam dan Rahasia Makanan Fermentasi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.596164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-mandi.md",
+      "title": "Mandi di Kapal Selam Terbesar Dunia yang Tak Pernah Melaut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.597011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-manusia-masa-depan.md",
+      "title": "Kapal Selam yang Tak Pernah Tenggelam dan Manusia Masa Depan yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.597506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-manusia-purba.md",
+      "title": "Kapal Selam dan Fosil yang Bernafas",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.597992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-marketing.md",
+      "title": "Strategi Marketing Kapal Selam dan Masalah yang Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.598478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-martabak.md",
+      "title": "Martabak di Kedalaman 3000 Meter",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.598478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-mata-uang-kuno.md",
+      "title": "Misteri Kapal Selam dan Mata Uang Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.599480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-matahari-terbenam.md",
+      "title": "Kapal Selam Terjebak di Matahari Terbenam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.599480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-matahari-terbit.md",
+      "title": "Matahari Terbit di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.599480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-matematika.md",
+      "title": "Persamaan Kuadrat di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.600923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-memasak.md",
+      "title": "Resep Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.601421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-membaca-terbalik.md",
+      "title": "Kapal Selam yang Membaca Terbalik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.601940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-membaca.md",
+      "title": "Klub Buku Bawah Laut: Ketika Kapal Selam dan Sastra Bertemu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.602435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-mengantuk.md",
+      "title": "Kapal Selam Insomnia dan Misteri di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.602435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-mengetik.md",
+      "title": "Ketikanku Hilang di Palung Mariana",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.603436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-menguap-ngantuk.md",
+      "title": "Kapal Selam Insomnia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.603436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-mental-baja.md",
+      "title": "Kapal Selam dan Seminar Mental Baja di Tengah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.604595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-mikroskop.md",
+      "title": "Kapal Selam di Dasar Cawan Petri",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.604595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-mimpi-buruk.md",
+      "title": "Kapal Selam dan Mimpi Buruk yang Terlalu Nyata",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.605605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-mimpi.md",
+      "title": "Mimpi Kapal Selam dan Rahasia Sandwich Basah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.606178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Kapal Selam dan Kebun Miniatur Plastik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.606178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-minuman-non-alkohol.md",
+      "title": "Kapal Selam dan Rahasia Soda Jeruk Tanpa Gelembung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.607080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-minuman-soda.md",
+      "title": "Strategi Kapal Selam Soda",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.607586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-minyak-angin.md",
+      "title": "Rahasia Kapal Selam dan Minyak Angin di Lautan Kacau",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.607586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-monitor-CRT-hitam-putih.md",
+      "title": "Perjalanan Kapal Selam yang Terganggu oleh Teknologi Abad Lalu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.608589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-msg-monosodium-glutamat.md",
+      "title": "Kapten Kapal Selam dan Rahasia Sup Mi Raksasa",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.608589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-mumi-mesir.md",
+      "title": "Kapal Selam Pharaoh dan Proyek Rahasia di Laut Merah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.608589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-musik-instrumental.md",
+      "title": "Orkestra di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.609952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-musim-gugur.md",
+      "title": "Musim Gugur dan Kapal Selam Misterius di Danau Kecil",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.610462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-nada-musik.md",
+      "title": "Serenada di Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.611011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-nafsu-makan.md",
+      "title": "Selam Ke Dalam Perut: Sebuah Petualangan Rasa dan Kedalaman",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.611011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-nasi.md",
+      "title": "Kapal Selam yang Kehilangan Nasi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.611921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-naskah-kuno.md",
+      "title": "Misteri Kapal Selam dan Naskah Kuno",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.611921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-nelayan.md",
+      "title": "Kapal Selam dan Nelayan yang Terjebak dalam Kesalahpahaman Besar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.612824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-nostalgia.md",
+      "title": "Kapal Selam Nostalgia dan Misteri Klub Sandwich",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.612824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-novel-klasik.md",
+      "title": "Misteri Buku Hilang di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.612824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-obat-batuk-sirup.md",
+      "title": "Kapal Selam, Sirup Batuk, dan Konspirasi di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.613956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-obat-nyamuk.md",
+      "title": "Operasi Nyamuk Nautilus: Kapal Selam yang Tersesat di Ladang Nyamuk",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.613956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-olahraga-tinju.md",
+      "title": "Tinju Bawah Laut dan Kesalahan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.615208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-otak-yang-cerdas.md",
+      "title": "Kapal Selam yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.615208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Tercepat di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.616188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-papan-reklame.md",
+      "title": "Kapal Selam yang Mengejar Diskon",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.616675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-paracetamol.md",
+      "title": "Misteri Kapal Selam dan Paracetamol dalam Misi Penyelamatan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.616675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pasar-tradisional.md",
+      "title": "Kapal Selam di Balik Pasar Ikan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.617677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pedang-plastik.md",
+      "title": "Duel di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.617677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pejalan-kaki.md",
+      "title": "Kapal Selam di Trotoar Kota",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.618678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pelangi-sore.md",
+      "title": "Kapal Selam yang Memburu Ujung Pelangi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.618678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pembaca-berita.md",
+      "title": "Kapal Selam yang Mengudara di Berita Jam Tujuh",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.620053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-penemuan-bersejarah.md",
+      "title": "Misteri Kapal Selam dan Kue Bolu Napoleon",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.620053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pengetahuan-trivia.md",
+      "title": "Klub Kapal Selam dan Trivia di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.621156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-penggemukan-ternak.md",
+      "title": "Kapal Selam dan Sapi yang Terlalu Santai",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.621834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-penghuni-apartemen.md",
+      "title": "Misteri Kapal Selam di Basement Apartemen",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.622339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-penghuni-gua.md",
+      "title": "Kapal Selam yang Tersesat di Gua Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.622339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-penjual-kaki-lima.md",
+      "title": "Petualangan Kapal Selam di Tengah Pasar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.622339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-penyakit-karangan.md",
+      "title": "Kapal Selam dan Epidemi Paling Aneh di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.623762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-penyu.md",
+      "title": "Operasi Penyu yang Hampir Tidak Sengaja",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.623762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perang-makanan.md",
+      "title": "Kapal Selam dan Kekacauan Perang Pasta",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.623762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.625056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perbaikan-jalan.md",
+      "title": "Kapal Selam dan Kegaduhan Perbaikan Jalan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.625056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Di Tengah Lautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.625975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-percabangan-jalan-yang-membingungkan.md",
+      "title": "Navigasi Superkompleks Kapal Selam di Jalan Raya Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.625975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-perikanan.md",
+      "title": "Pemberontakan Kapal Selam Dan Komunitas Ikan Herring",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.625975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perisa-makanan-buatan.md",
+      "title": "Operasi Rahasia Kapal Selam Aroma Vanilla",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.627293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perjalaman-antariksa.md",
+      "title": "Kapal Selam Menuju Bintang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.627758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perjalanan-darat.md",
+      "title": "Perjalanan Kapal Selam di Jalan Raya",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.627758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-perjalanan-laut.md",
+      "title": "Konspirasi Kecil di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.628768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-perjalanan-udara.md",
+      "title": "Perusahaan Kapal Selam Penerbangan Pertama di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.628768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-permainan-kartu.md",
+      "title": "Turnamen Poker di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.629852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-permainan-sulap.md",
+      "title": "Kapal Selam dan Pertunjukan Sulap di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.630270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-permainan-ular-tangga.md",
+      "title": "Strategi Ular-Tangga di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.630815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-permen-coklat.md",
+      "title": "Kapal Selam dan Konspirasi Permen Coklat",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.630815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-permen-rasa-baru.md",
+      "title": "Kapal Selam dan Misi Rahasia Permen Rasa Baru",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.631801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-persaingan-antar-kementrian.md",
+      "title": "Diplomasi di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.631801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-persilangan-hewan-antar-spesies.md",
+      "title": "Kapal Selam dan Kebun Binatang Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.632802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Proyek Rahasia di Dasar Samudra",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.632802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pesawat-antik.md",
+      "title": "Misteri Tersembunyi di Kedalaman dan Langit Tua",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.632802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pesta-tidak-jelas.md",
+      "title": "Kapal Selam, Pesta, dan Kentang Goreng yang Nyaris Epik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.634207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-peta-dunia.md",
+      "title": "Navigasi Absurd Kapal Selam dan Peta Dunia yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.634780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-petir-menyambar.md",
+      "title": "Keajaiban Insinyur Kapal Selam dan Petir yang Tak Sengaja",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.634780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-piano.md",
+      "title": "Konser Bawah Laut Kapal Selam dan Piano",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.635694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pikiran.md",
+      "title": "Pikiran Kapal Selam yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.636195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pintu-gerbang.md",
+      "title": "Misteri Kapal Selam dan Pintu Gerbang yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.636679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-piring-terbang.md",
+      "title": "Konspirasi Rahasia Klub Kapal Selam Terbang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.637173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pisau.md",
+      "title": "Kapal Selam Pisau dan Misteri Sandwich Yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.637173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pistol-air.md",
+      "title": "Pertempuran Hebat di Kedalaman Kolam Renang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.638210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-pizza.md",
+      "title": "Operasi Rahasia Pizza Nautilus",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.638210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-plester-luka.md",
+      "title": "Operasi Kapal Selam dan Plester Luka yang Membingungkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.638210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pohon-tertinggi.md",
+      "title": "Operasi Penyelamatan di Dasar Pohon",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.639697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-politik-nasional.md",
+      "title": "Kapal Selam Diplomasi dan Kacang Polong Misterius",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.640362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pomade.md",
+      "title": "Konspirasi Pomade di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.640926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-poster-pengumuman.md",
+      "title": "Kapal Selam dan Poster yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.641482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-printer-makanan-3D.md",
+      "title": "Revolusi Sandwich di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.641482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-procrastination.md",
+      "title": "Perundingan Kapal Selam yang Tertunda",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.642439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-protein-shake.md",
+      "title": "Kapal Selam yang Mencari Makna Protein Shake",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.642439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-pupuk-kandang.md",
+      "title": "Operasi Rahasia Kapal Selam dan Pupuk Kandang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.642439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-putri-duyung.md",
+      "title": "Misteri Rencana Induk Garam Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.644100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-rakit.md",
+      "title": "Menyelamatkan Dunia dengan Kapal Selam dan Rakit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.644667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Kapal Selam yang Mengatur Jalan Perkotaan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.645232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rambut-palsu.md",
+      "title": "Operasi Rahasia di Kedalaman Wigistan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.645792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-ramuan-minuman.md",
+      "title": "Bar Kecil di Dasar Laut dengan Kapal Selam Sewa",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.646309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-ransum-makanan.md",
+      "title": "Misi Kapal Selam dan Misteri Ransum dengan Tanggal Kedaluwarsa Abadi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.646309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rasa-malas.md",
+      "title": "Kapal Selam Santai dan Revolusi Dunia Kemalasan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.646309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-rasa-penasaran.md",
+      "title": "Misteri Kapal Selam yang Tersangkut di Kolam Renang Hotel",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.647704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rasi-bintang.md",
+      "title": "Kapal Selam Terakhir dan Konspirasi Zodiak Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.647704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-rawa-yang-seram.md",
+      "title": "Kapal Selam di Tengah Rawa yang Menolak Logika",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.648904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-rejeki-nomplok.md",
+      "title": "Kapal Selam dan Uang Kaget di Tengah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.648904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-reklamasi-pantai.md",
+      "title": "Kapal Selam dan Pasir yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.648904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rempah-rempah.md",
+      "title": "Kapal Selam Rempah dan Strategi Memasak di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.650378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rental-kendaraan-aneh.md",
+      "title": "Kapal Selam di Jalan Raya dan Misteri Rental Kendaraan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.650927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-resep-nenek.md",
+      "title": "Resep Nenek dan Misi Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.650927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-restoran.md",
+      "title": "Restoran Kapal Selam Terhebat di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.651929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ribuan-akun-gmail.md",
+      "title": "Konspirasi Kapal Selam dan Gmail yang Mengapung di Dasar Samudra",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.651929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-robot.md",
+      "title": "Kapal Selam di Laut Dangkal Bersama Robot yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.652957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-rumah-kosong.md",
+      "title": "Misteri Kapal Selam di Ruang Tamu",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.653496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-rusa.md",
+      "title": "Perburuan Rusa di Kedalaman Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.653998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sambal-pedas.md",
+      "title": "Rahasia Sambal Kapal Selam dan Pertarungan Rasa Pedas di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.654620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja di Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.655196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sarung-tangan.md",
+      "title": "Kapal Selam, Sarung Tangan, dan Teori Konspirasi Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.655710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-science-fiction.md",
+      "title": "Proyek Kapal Selam Rahasia yang Salah Perhitungan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.655710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sejarah.md",
+      "title": "Kapal Selam yang Mengungkap Rahasia Sandwich Napoleon",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.656960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Dasar Laut untuk Penjahat yang Ingin Menguasai Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.656960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-selfie.md",
+      "title": "Selfie di Palung Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.656960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-semak-belukar.md",
+      "title": "Misteri Kapal Selam yang Terkurung di Semak Belukar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.658411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-semboyan-perusahaan.md",
+      "title": "Kapal Selam dan Semboyan Perusahaan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.659030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-senapan-mainan.md",
+      "title": "Operasi Penyelamatan di Kolam Renang Umum",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.659540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-seniman-jalanan.md",
+      "title": "Kapal Selam Grafiti dan Misteri Warna Tersembunyi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.660094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sepatu-berhak-tinggi.md",
+      "title": "Operasi Sepatu Berhak Tinggi di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.660654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Bawah Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.661518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sepeda-onthel.md",
+      "title": "Penyelidikan Kapal Selam di Gang Sempit",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.662533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-serangan-hama.md",
+      "title": "Operasi Pengusiran Rayap di Dasar Samudra",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.663103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-serangga.md",
+      "title": "Operasi Rahasia Kapal Selam dan Serangga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.663664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-siaran-radio.md",
+      "title": "Kapal Selam yang Siarannya Tidak Sengaja Menjadi Viral",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.663664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sinar-laser.md",
+      "title": "Sebuah Kapal Selam, Sinar Laser, dan Persekutuan yang Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.664666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-singkongubi.md",
+      "title": "Misteri Kapal Selam Dan Revolusi Singkong",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.664666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sinyal-asap.md",
+      "title": "Sinyal Asap di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.664666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sirkus.md",
+      "title": "Kapal Selam dan Sirkus di Tengah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.666013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sistem-operasi-DOS.md",
+      "title": "Kapal Selam dan DOS 6.22 Menuju Kejayaan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.666013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sketsa-wajah.md",
+      "title": "Misteri Sketsa Wajah di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.667294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-skripsi-mahasiswa.md",
+      "title": "Skripsi Kapal Selam dan Kecelakaan Akademik",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.667857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-soto-jenis-baru.md",
+      "title": "Petualangan Kapal Selam dan Rahasia Soto Lautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.668386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sound-effects.md",
+      "title": "Harmoni di Kedalaman Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.668386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-spidol-warna.md",
+      "title": "Spidol Warna untuk Keamanan Nasional",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.668386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-studi-tur-murid-murid-SD.md",
+      "title": "Kapal Selam Misterius dan Anak-Anak yang Penuh Pertanyaan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.669885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suara di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.669885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-suara-bising.md",
+      "title": "Kapal Selam dan Orkestra Paling Bising di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.671165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-suara-jangkrik.md",
+      "title": "Kapal Selam yang Kehilangan Suara",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.671165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sumber-energi.md",
+      "title": "Kapal Selam Eksperimental dan Misteri Energi Tak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.672490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sumpit.md",
+      "title": "Kapal Selam dan Dilema Sumpit di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.672490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-sungai.md",
+      "title": "Kapal Selam Sungai dan Misteri Perahu Dayung yang Tersingkirkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.673869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-sunyi-senyap.md",
+      "title": "Kapal Selam dan Rahasia Sunyi di Lautan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.673869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-supermarket.md",
+      "title": "Diskon Besar di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.675142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-supernova-bintang.md",
+      "title": "Kapal Selam dan Supernova yang Tidak Berkompromi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.675142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-surat-dalam-botol.md",
+      "title": "Kapal Selam Kapten Bambang dan Misteri Surat dalam Botol",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.676605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-surplus-panen.md",
+      "title": "Misteri Kapal Selam dan Gudang Tomat yang Meluap",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.677188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-suvenir-wisata.md",
+      "title": "Kapal Selam dan Magnet Kulkas Termahal di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.677757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-taman-bunga-liar.md",
+      "title": "Kapal Selam di Tengah Bunga Liar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.678363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tambak-ikan.md",
+      "title": "Operasi Rahasia di Tambak Ikan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.678863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tanaman-karnivora.md",
+      "title": "Misteri Kapal Selam dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.679370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tanaman-langka.md",
+      "title": "Tanaman Langka di Kedalaman Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.679370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kapal Selam dan Kale GMO yang Menghebohkan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.679370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tanda-baca-tambahan.md",
+      "title": "Kapal Selam dan Tanda Baca yang Berjalan ke Arah Kebingungan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.680609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tanda-tangan.md",
+      "title": "Operasi Tanda Tangan Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.680609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tarian-hujan.md",
+      "title": "Kapal Selam dan Tarian Hujan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.682111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tas-belanja.md",
+      "title": "Operasi Tas Belanja yang Nyaris Menyelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.682111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tata-bahasa.md",
+      "title": "Kapal Selam dan Konferensi Tata Bahasa yang Terlalu Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.683156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-teka-teki.md",
+      "title": "Misteri Kapal Selam dan Teka-Teki Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.683156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-telegram.md",
+      "title": "Telegram Rahasia Kapal Selam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.683156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-telepati.md",
+      "title": "Operasi Kapal Selam Berbasis Pikiran",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.684803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-telur-mata-sapi.md",
+      "title": "Kegagalan Epik Sebuah Kapal Selam dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.684803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tenaga-nuklir.md",
+      "title": "Kapal Selam, Nuklir, dan Konspirasi Cangkir Kopi",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.685921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-teropong.md",
+      "title": "Misteri Teropong Kapal Selam dan Klub Pecinta Burung",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.686474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tersandung.md",
+      "title": "Kapal Selam yang Terjebak di Lantai Dansa",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.686968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-tidur.md",
+      "title": "Kapal Selam Insomnia dan Misteri Dengkuran Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.687472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-toko-buku-loak.md",
+      "title": "Misteri Kapal Selam dan Buku-buku yang Tenggelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.687472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tokoh-figuran.md",
+      "title": "Petualangan Kapal Selam dan Figuran Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.688389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kapal Selam dan Tombol Setuju di Aplikasi Layanan Penyewaan Keputusan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.688389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-traktiran.md",
+      "title": "Kapal Selam dan Traktiran di Dasar Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.688389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-traktor.md",
+      "title": "Petualangan Traktor dan Kapal Selam di Lahan Basah",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.690066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-trenggiling.md",
+      "title": "Kapal Selam, Trenggiling, dan Misteri Kacang Pistachio yang Hilang",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.690785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-tulisan-sandi.md",
+      "title": "Misteri Kapal Selam dan Sandi Salad Caesar",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.691294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-turis-dari-planet-lain.md",
+      "title": "Wisata Bawah Laut dan Konflik Antarplanet",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.691801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-udara-pegunungan.md",
+      "title": "Operasi Kapal Selam Gunung Tertinggi Dunia",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.691801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-ukiran-tangan.md",
+      "title": "Kapal Selam dan Ukiran Tangan: Skandal di Bawah Laut",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.692798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-vampir.md",
+      "title": "Misteri Kapal Selam dan Klub Vampir Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.692798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-vitamin-C.md",
+      "title": "Operasi Jeruk di Laut Dalam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.693988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-waktu.md",
+      "title": "Waktu yang Tenggelam di Kapal Selam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.694620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-warung-pojok.md",
+      "title": "Rahasia Kapal Selam di Bawah Warung Pojok",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.694620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kapal Selam dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.695552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-wisata-alam.md",
+      "title": "Kapal Selam dan Taman Nasional Bawah Air yang Penuh Tekanan",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.696065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-wisata-kota.md",
+      "title": "Tur Kapal Selam Perkotaan dan Misteri Jalanan yang Tidak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.696065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kapal-selam-zebra.md",
+      "title": "Kapal Selam Zebra dan Masalah Garis Pantai yang Tidak Terduga",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.697077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal-selam-zombie.md",
+      "title": "Kapal Selam Zeta dan Kebangkitan Para Penyelam",
+      "path": "chatgpt/benda/Kapal Selam/kapal-selam-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.697077+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1753,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1753,
+  "lastUpdated": "2025-05-09T03:21:56.883300+00:00"
+}

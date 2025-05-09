@@ -1,0 +1,3512 @@
+{
+  "name": "Kaset Pita",
+  "path": "chatgpt/benda/Kaset Pita",
+  "files": [
+    {
+      "name": "kaset-pita-Ayam.md",
+      "title": "Revolusi Kaset Pita dan Ayam di Desa Pinggir Hutan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.952895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Balon-Udara.md",
+      "title": "Misi Rahasia Kaset Pita dan Balon Udara",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.953386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Ban-Bekas.md",
+      "title": "Misteri Rekaman dan Ban Bekas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.953921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Bantal-Guling.md",
+      "title": "Operasi Rahasia Bantal Guling dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.954401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Batu-Bata.md",
+      "title": "Klub Kaset Pita dan Batu Bata",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.954861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Bawang-Putih.md",
+      "title": "Konspirasi Aroma: Kaset Pita dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.955350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Bebek.md",
+      "title": "Operasi Kaset Pita dan Bebek yang Memusingkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.955350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Beras.md",
+      "title": "Konspirasi Beras dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.956352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Botol-Kaca.md",
+      "title": "Operasi Kaset Pita dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.956352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Buku-Catatan.md",
+      "title": "Misteri Kaset Pita dan Buku Catatan di Ruang Arsip",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.956352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Bunga-Mawar.md",
+      "title": "Kaset Pita, Bunga Mawar, dan Misteri Sang Tukang Reparasi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.957683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Cendol.md",
+      "title": "Kaset Pita dan Cendol sebagai Solusi Masalah Parkir",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.958111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Cermin.md",
+      "title": "Kaset Pita dan Rahasia di Balik Cermin",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.958111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Cokelat-Batangan.md",
+      "title": "Konspirasi Manis di Balik Kaset Pita dan Cokelat Batangan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.959029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.959491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.959966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Donat.md",
+      "title": "Operasi Rahasia Donat dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.960452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Drama-Radio.md",
+      "title": "Akibat Fatal dari Kaset Pita yang Salah Label",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.960452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Ember-air.md",
+      "title": "Konspirasi Ember dan Simfoni Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.961454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Gamelan.md",
+      "title": "Kaset Pita yang Mengubah Alur Kompetisi Gamelan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.961454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Gelas.md",
+      "title": "Konvensi Kaset Pita dan Gelas yang Melampaui Logika Sehari-Hari",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.962998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Gudang.md",
+      "title": "Gudang, Kaset Pita, dan Misteri Suara yang Menghilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.963482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Halaman-rumah.md",
+      "title": "Misteri Kaset Pita dan Rumput yang Tak Pernah Dipangkas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.963956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Ikan-tuna.md",
+      "title": "Tuna, Kaset Pita, dan Misteri Kantin Kampus",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.964442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Jalan-Setapak.md",
+      "title": "Konspirasi Misterius di Jalan Setapak Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.964906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Jam-Dinding.md",
+      "title": "Kode Rahasia di Antara Detik dan Putaran Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.965399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Jendela.md",
+      "title": "Kaset Pita dan Jendela Kaca yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.965869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Jeruk.md",
+      "title": "Kaset Pita Jeruk dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.965869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kacang.md",
+      "title": "Misteri Kaset Pita dan Kacang Kenari yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.966871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kalkulator.md",
+      "title": "Perhitungan Kaset Pita yang Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.966871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kambing.md",
+      "title": "Misteri Kaset Pita dan Kambing Bernama Bob",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.966871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kasur.md",
+      "title": "Operasi Rahasia Kaset dan Kasur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.968285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kebun-binatang.md",
+      "title": "Kebun Binatang Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.968823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Keju.md",
+      "title": "Operasi Rahasia Kaset Pita dan Keju",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.969304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kaset Pita di Dalam Kendi Tanah Liat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.969304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kentang-Goreng.md",
+      "title": "Kentang Goreng, Kaset Pita, dan Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.970179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kerajinan-tangan.md",
+      "title": "Kaset Pita Dan Revolusi Kerajinan Tangan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.970654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Keranjang.md",
+      "title": "Misteri Keranjang dan Kaset Pita yang Mengubah Sejarah Lokal",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.971151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kereta-Api.md",
+      "title": "Misteri Kaset Pita dan Kereta Api Ekspres Lintas Hutan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.971151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Kertas.md",
+      "title": "Rencana Rahasia Kaset Pita dan Kertas yang Kacau",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.972314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kipas-Angin.md",
+      "title": "Konspirasi Kaset Pita dan Kipas Angin di Ruang Arsip",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.972314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kopi-Bubuk.md",
+      "title": "Misteri Kaset Pita dan Kopi Bubuk di Warung Sederhana",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.973315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Korek-Api.md",
+      "title": "Kompetisi Kaset Pita dan Korek Api",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.973684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kue-lebaran.md",
+      "title": "Kaset Pita dan Rahasia Kue Nastar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.973684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Kunci-Gembok.md",
+      "title": "Misteri Kaset Pita yang Terkunci",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.974685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Lampu-Minyak.md",
+      "title": "Konspirasi Klub Kaset dan Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.974685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Lem-Uhu.md",
+      "title": "Operasi Rahasia Kaset Pita dan Lem Uhu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.974685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Lilin.md",
+      "title": "Misteri Lilin Beraroma Kenangan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.976074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Lonceng.md",
+      "title": "Kaset Pita dan Lonceng di Balik Misteri Klub Musik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.976074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Madu-Murni.md",
+      "title": "Kaset Pita dan Rahasia Madu Murni",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.976074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Kaset Pita dan Mainan Tersembunyi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.977589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Mangga.md",
+      "title": "Operasi Rahasia Kaset Mangga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.978123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Meja.md",
+      "title": "Konspirasi Meja Kayu dan Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.978123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Menu-sarapan.md",
+      "title": "Konspirasi Kaset Pita di Restoran Sarapan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.979009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Mie-Instan.md",
+      "title": "Misteri Kaset Pita dan Resep Rahasia Mie Instan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.979493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Nanas-Kaleng.md",
+      "title": "Konser Nanas dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.979973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Nyamuk.md",
+      "title": "Operasi Kaset Pita dan Nyamuk: Misi yang Nyaris Logis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.980442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Obeng.md",
+      "title": "Kaset Pita, Obeng, dan Misteri di Balik Radio Kuno",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.980442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Oreo.md",
+      "title": "Misi Rahasia Operasi Oreo dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.981443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Pakan-Ternak.md",
+      "title": "Revolusi Bisnis Ternak dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.981443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Paku.md",
+      "title": "Misteri Alat Perkakas dan Simfoni yang Menghilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.981443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Panci.md",
+      "title": "Simfoni Panci dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.982831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Patung.md",
+      "title": "Misteri Kaset Pita dan Patung di Museum Kota Kecil",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.983334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Pelelangan.md",
+      "title": "Keajaiban Kaset Pita yang Tidak Terduga di Balai Lelang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.983855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Permen-Karet.md",
+      "title": "Misi Rahasia Kaset Pita dan Permen Karet",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.984401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Piring.md",
+      "title": "Misteri Kaset Pita dan Piring Berbunyi di Toko Barang Antik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.984874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Pisang.md",
+      "title": "Strategi Pisang dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.985332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Pohon-kelapa.md",
+      "title": "Revolusi Musik Tropis yang Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.985799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Roti-Bakar.md",
+      "title": "Kaset Pita dan Roti Bakar: Sebuah Revolusi Sarapan yang Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.985799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Roti-Tawar.md",
+      "title": "Sandwich Kaset Pita dan Filosofi Sarapan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.986834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sabun.md",
+      "title": "Konspirasi Sabun dan Kaset Pita di Balik Layar Laundry",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.987213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sandal-Jepit.md",
+      "title": "Misteri Kaset Pita yang Mengubah Sandal Jepit",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.987703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sapi.md",
+      "title": "Sapi DJ dan Kaset Pita yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.987703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sapu-Lidi.md",
+      "title": "Kaset Pita dan Sapu Lidi di Balik Misi Rahasia Desa Sukamaju",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.988589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Selai-Kacang.md",
+      "title": "Kaset Pita dan Teori Konspirasi Selai Kacang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.989132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Selang-Air.md",
+      "title": "Teknologi Baru yang Mengubah Dunia: Kaset Pita dan Selang Air",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.989605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Semangka.md",
+      "title": "Misteri Kaset Pita dan Bibit Semangka yang Mengancam Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.990076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sendok-garpu.md",
+      "title": "Perjamuan Kaset Pita dan Sendok Garpu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.990076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Sepatu.md",
+      "title": "Kaset Pita, Sepatu, dan Konspirasi Klub Lari",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.990076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Setrika.md",
+      "title": "Misteri Setrika Berpita di Ruang Laundry",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.991492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Sikat-Gigi.md",
+      "title": "Misteri Besar di Balik Kaset Pita dan Sikat Gigi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.991492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Sisir.md",
+      "title": "Perang Dingin di Salon Rambut \"Retrofonik\"",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.992494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Sofa.md",
+      "title": "Misteri Kaset Pita dan Sofa yang Tak Pernah Duduk",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.993515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Sosis.md",
+      "title": "Sosis, Kaset Pita, dan Konspirasi Dapur Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.994086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Sprei.md",
+      "title": "Persekutuan Kaset dan Sprei: Misteri Laundry yang Tidak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.994086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Susu-Kaleng.md",
+      "title": "Konspirasi Kaset Pita dan Susu Kaleng di Desa Lupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.994086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Tanaman-hias.md",
+      "title": "Misteri Anggrek Kaset yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.995646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Tas-Sekolah.md",
+      "title": "Misteri Kaset Pita dan Tas Sekolah yang Tidak Pernah Penuh",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.996169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Teh-Hijau.md",
+      "title": "Misteri Kaset Pita dan Upaya Menyeduh Teh Hijau yang Sempurna",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.996169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Telur-Asin.md",
+      "title": "Misteri Kaset Pita dan Telur Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.997130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Tempe-Bacem.md",
+      "title": "Kompetisi Kaset Pita dan Tempe Bacem Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.997685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Terompet.md",
+      "title": "Simfoni Kacau di Tengah Kota",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.998238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Topi-Jerami.md",
+      "title": "Misteri Kaset Pita dan Topi Jerami di Festival Panen",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.998238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Uang-receh.md",
+      "title": "Perang Receh dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.998238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-Udang-Goreng.md",
+      "title": "Kaset Pita yang Mengubah Dunia Udang Goreng",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.999864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Wortel.md",
+      "title": "Kaset Pita dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:49.999864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-Yoghurt.md",
+      "title": "Kaset Pita dan Yoghurt Rasa Konspirasi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.000839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-action-figure.md",
+      "title": "Misi Rahasia Kaset Pita dan Pasukan Miniatur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.001400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-akrobat.md",
+      "title": "Sirkus Kaset Pita dan Kecelakaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.001942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-akuarium.md",
+      "title": "Konspirasi Akuarium dan Kaset Pita di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.002516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-album-foto.md",
+      "title": "Kaset Pita yang Berisi Suara Masa Lalu Keluarga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.002516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-alien-miskroskopis.md",
+      "title": "Konspirasi Kaset Pita dan Koloni Alien Miniatur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.002516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-alternatif-dari-internet.md",
+      "title": "Revolusi Digital yang Terjebak di Gulungan Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.003996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-alun-alun.md",
+      "title": "Misteri Kaset Pita yang Menyandera Alun-Alun",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.004564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-alur-cerita.md",
+      "title": "Petualangan Kaset Pita yang Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.004564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-anggota-DPR.md",
+      "title": "Kaset Pita dan Anggota DPR yang Menyusun Ulang Sejarah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.005450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-angin-ribut.md",
+      "title": "Kaset Pita dan Angin Ribut di Balik Konspirasi Pemilu Desa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.005945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-angin.md",
+      "title": "Angin, Kaset Pita, dan Konspirasi di Lapangan Tenis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.006553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-anjing-laut.md",
+      "title": "Operasi Rahasia \"Pita Laut Club\"",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.006553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Kaset Pita yang Terlupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.006553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kaset Pita yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.007999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-asam-cuka.md",
+      "title": "Rahasia Revolusi Kaset Pita dan Asam Cuka",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.007999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-asuransi-yang-tidak-umum.md",
+      "title": "Kaset Pita, Asuransi, dan Penghancuran Reputasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.009069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.009859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-awan-mendung.md",
+      "title": "Revolusi Cuaca dan Nostalgia Analog",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.010468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ayam-goreng.md",
+      "title": "Ayam Goreng dan Kaset Pita: Petualangan di Restoran Tape Fried Chicken",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.010468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-badai-salju.md",
+      "title": "Kaset Pita Terakhir di Dunia dan Badai Salju Abadi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.010468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Kaset Pita Abadi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.011854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-baju-baru.md",
+      "title": "Pemburu Kaset Pita dalam Toko Baju Baru",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.011854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-baju-bekas.md",
+      "title": "Misteri Tempat Laundry dan Kaset Lagu Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.013047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-baju-hazmat.md",
+      "title": "Operasi Rahasia Divisi Pemulihan Memori",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.013047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bakso.md",
+      "title": "Misteri Kaset Pita dan Bakso Terlarang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.013992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-balsem-gosok.md",
+      "title": "Juru Kaset dan Balsem Rahasia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.014498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-banjir.md",
+      "title": "Misteri Kaset Pita dan Banjir yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.015066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kaset Pita dan Festival Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.015619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-barang-retro.md",
+      "title": "Klub Rekonstruksi Masa Lalu yang Tidak Berfungsi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.015619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-barang-teraneh-yang-dijual-online.md",
+      "title": "Kaset Pita Dan Penemuan Teraneh di Dunia Online",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.015619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bayangan.md",
+      "title": "Rekaman Misteri Klub Bayangan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.017050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bedak-talkum.md",
+      "title": "Misteri Kaset Pita dan Bedak Talkum di Ruang Karaoke",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.017050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bekal-makanan.md",
+      "title": "Bekal Makanan dan Kaset Pita Penentu Nasib",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.017050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bekal-piknik.md",
+      "title": "Piknik Kaset Pita dan Petualangan Menuju Nostalgia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.018546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-belalang.md",
+      "title": "Konspirasi Kaset Pita dan Perlawanan Belalang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.019081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-belanja-bulanan.md",
+      "title": "Sebuah Toko Kelontong, Kaset Pita, dan Teori Konspirasi Belanja Bulanan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.019644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-benda-luar-angkasa-supermassive.md",
+      "title": "Sebuah Kaset Pita dan Lubang Hitam yang Sangat, Sangat Tidak Perlu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.019644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-berenang.md",
+      "title": "Kolam Renang Klub Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.020634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-berita-dunia.md",
+      "title": "Kaset Pita dan Ramalan Berita Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.020634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-berjalan-mundur.md",
+      "title": "Konser Berjalan Mundur dan Misteri Kaset Pita Terbalik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.021595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-berkedip.md",
+      "title": "Fenomena Kaset Pita Berkedip dan Misteri DJ Purba",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.021595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-berkemah.md",
+      "title": "Misteri Kaset Pita dan Tenda Kemah Berbisik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.021595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-berkeringat.md",
+      "title": "Konser Kaset Pita dan Keringat Kolektif",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.022990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-berlari.md",
+      "title": "Lomba Maraton Kaset Pita Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.023567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara dengan Teknologi Jadul",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.023567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bersih-bersih-mingguan.md",
+      "title": "Rahasia Kaset Pita dan Ritual Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.023567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bersin.md",
+      "title": "Sebuah Konspirasi Kedai Kaset dan Alergi Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.024987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-beruang.md",
+      "title": "Operasi Rahasia Kaset Pita dan Beruang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.025481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bicara-cepat.md",
+      "title": "Klub Kolektor Kaset Pita dan Perdebatan Secepat Angin",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.025781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bintang-jatuh.md",
+      "title": "Konser Akbar di Bawah Langit Jatuh",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.026897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bintang-laut.md",
+      "title": "Misteri Kaset Pita dan Klub Penyuka Bintang Laut",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.027948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-biografi.md",
+      "title": "Biografi Kaset Pita dan Rahasia yang Menggelikan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.028962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bioluminescence.md",
+      "title": "Simfoni Cahaya dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.028962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-biskuit.md",
+      "title": "Lomba Makan Biskuit dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.029965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kaset Pita dan Mata Uang Digital yang Melelahkan Logika",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.029965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bola-plastik.md",
+      "title": "Kompetisi Kaset Pita dan Bola Plastik Terbesar di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.030968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.030968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-buah-ara.md",
+      "title": "Operasi Rahasia Buah Ara dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.031971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-buah-labu.md",
+      "title": "Misteri Kaset Pita dan Klub Labu Eksklusif",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.031971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-buah-segar.md",
+      "title": "Klub Rahasia Penikmat Kaset Pita dan Buah Segar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.032977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-budaya-amerika-americana.md",
+      "title": "Misteri Agung Kaset Pita yang Memutar Masa Lalu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.032977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-budaya-jepang.md",
+      "title": "Kaset Pita Samurai dan Misteri Lagu Tak Berujung",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.033979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-budaya-mesir-kuno.md",
+      "title": "Konspirasi Kaset Pita dalam Piramida",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.033979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kaset Pita yang Mengungkap Rahasia Ziggurat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.034982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-budaya-viking.md",
+      "title": "Rahasia Tersembunyi di Balik Desa dengan Teknologi Kaset",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.035985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Instalasi Kaset Pita untuk Hidup Lebih Mudah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.035985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-bulan-purnama.md",
+      "title": "Klub Kaset Pita di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.036988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-burung-bangau.md",
+      "title": "Kaset Pita dan Burung Bangau dalam Misi Penyelamatan yang Mustahil",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.036988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-burung-merak.md",
+      "title": "Misteri Kaset Pita yang Menghipnotis Burung Merak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.037991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-burung-merpati-pos.md",
+      "title": "Operasi Kaset Pita dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.037991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-burung-pemakan-bangkai.md",
+      "title": "Kaset Pita Misterius dan Burung Yang Terobsesi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.038994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-burung-unta.md",
+      "title": "Burung Unta dan Pita Kenangan: Sebuah Proyek Eksentrik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.038994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-cabai.md",
+      "title": "Misteri Kaset Pita dan Cabai Supernova",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.039997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-catatan-kecil.md",
+      "title": "Misteri Kaset Pita dan Catatan Kecil di Laci Kantor",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.039997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-cegukan.md",
+      "title": "Klub Kaset Pita dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.041951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Epik Menuju Toko Elektronik Bekas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.042513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-cerita-pendek.md",
+      "title": "Kaset Pita yang Merekam Hal yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.042513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-cerobong-asap.md",
+      "title": "Revolusi Kaset Pita dan Cerobong Asap yang Nyaris Membakar Kota",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.042513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-daging-sapi-wagyu-termahal.md",
+      "title": "Kaset Pita Wagyu dan Konspirasi Panggang Sempurna",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.044000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-danau.md",
+      "title": "Misteri Kaset Pita Danau Sampurna",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.044000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-daur-ulang.md",
+      "title": "Kampung Pemutar Ulang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.044000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-desain-font.md",
+      "title": "Misteri Kaset Pita Helvetica",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.045405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-desain-logo.md",
+      "title": "Kaset Pita dan Desain Logo dalam Misi Rahasia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.045756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-dinding-tembok.md",
+      "title": "Misteri Tembok dengan Sistem Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.046267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-donasisumbangan.md",
+      "title": "Kaset Pita untuk Kemanusiaan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.046740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Misteri Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.046740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-drama-berseri.md",
+      "title": "Serial Misteri Terselubung di Balik Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.047742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-drama-sekolah.md",
+      "title": "Audisi Drama Sekolah dan Konspirasi Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.047742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-drum-alat-musik.md",
+      "title": "Konspirasi Kaset Pita dan Drum Ghoib di Studio 47",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.048925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-ekonomi-global.md",
+      "title": "Kaset Pita dan Teori Konspirasi Ekonomi Global",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.050038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-ensiklopedia.md",
+      "title": "Misteri Kaset Pita Hilang di Perpustakaan Desa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.050569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-es-krim.md",
+      "title": "Misteri Kaset Pita dan Es Krim Rasa Pahit",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.051096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-es-teh.md",
+      "title": "Revolusi Es Teh Dalam Dunia Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.051600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-etalase-toko.md",
+      "title": "Toko Kaset Pita yang Menjual Masa Lalu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.051600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-fairytaledongeng.md",
+      "title": "Putri Kaset dan Kutukan Ulang-Putar Tanpa Akhir",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.051600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-fans-club.md",
+      "title": "Klub Pemuja Kaset Pita dan Misteri Lagu yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.053294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-fenomena-pasang-surut.md",
+      "title": "Kaset Pita dan Misteri Pasang Surut di Pantai Kembar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.053843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-film-berbiaya-murah.md",
+      "title": "Kaset Pita dan Konspirasi Film Murah di Balik Layar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.054349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-film-kartun.md",
+      "title": "Misteri Kaset Pita dan Raja Film Kartun yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.054349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-firaun-mesir.md",
+      "title": "Rahasia Kaset Pita yang Mengubah Sejarah Mesir",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.054349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-fosil.md",
+      "title": "Misteri Fosil yang Bernyanyi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.055819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-funitur-jenis-baru.md",
+      "title": "Revolusi Furnitur Suara yang Mengubah Ruang Tamu Jadi Studio Musik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.055819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-galaksi-bintang.md",
+      "title": "Misteri Kaset Pita Terakhir di Galaksi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.055819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-game-komputer.md",
+      "title": "Konspirasi Kaset yang Mengubah Masa Depan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.057285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gang-kecil.md",
+      "title": "Misteri Kaset Pita dan Gang yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.058602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-garam-himalaya.md",
+      "title": "Konspirasi Kaset Pita dan Garam Himalaya di Balik Layar Musik Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.058602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gas-mulia.md",
+      "title": "Kaset Pita dan Gas Mulia di Tengah Skandal Konser Terbesar Tahun Ini",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.059621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gaun-malam.md",
+      "title": "Festival Gaun Malam dan Kaset Pita Terlarang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.060243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gaya-hidup-alternatif.md",
+      "title": "Kaset Pita dan Manifesto Gaya Hidup Vegan Punk",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.060243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-gaya-potongan-rambut.md",
+      "title": "Revolusi Gaya Rambut dan Kaset Pita di Desa Cukanglintang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.060243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gedung-bertingkat.md",
+      "title": "Konser Kaset Pita di Atas Gedung Lantai 88",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.061728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gelembung-sabun.md",
+      "title": "Misteri Kaset Pita dan Gelembung Sabun",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.062360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-geografi.md",
+      "title": "Peta Kaset dan Petualangan Geografi yang Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.063155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gerakan-lambat.md",
+      "title": "Club Gerakan Lambat dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.063649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gerhana-bulan.md",
+      "title": "Konspirasi Kaset Pita dan Gerhana Bulan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.064201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-gerimis.md",
+      "title": "Misteri Akhir Pekan Basah dan Pita Kaset Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.064783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-gitar.md",
+      "title": "Konser Kaset Pita yang Gagal Total",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.064783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kaset Pita dan Klub Golf Termahal di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.064783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-gosip-selebriti.md",
+      "title": "Rekaman Pita yang Mengubah Dunia Hiburan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.066326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-gunung-berapi.md",
+      "title": "Operasi Rahasia di Gunung Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.066887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-halilintar.md",
+      "title": "Simfoni Halilintar dan Kaset Pita yang Terlupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.067384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-halte-bus.md",
+      "title": "Misteri Kaset Pita di Halte Bus",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.067993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-hantu.md",
+      "title": "Misteri Magnetik di Balik Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.067993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-harapan.md",
+      "title": "Kaset Pita dan Harapan yang Tak Pernah Terputus",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.069034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-harmonika.md",
+      "title": "Sekolah Musik Rahasia di Bawah Toko Kaset",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.069034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-harta-karun.md",
+      "title": "Misteri Kaset Pita dan Peta Harta Karun",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.069034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-helm.md",
+      "title": "Helm Pintar dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.070590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-hewan-purba.md",
+      "title": "Misteri Arkeopteryx dan Kaset Pita yang Terlupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.071186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-hujan-es.md",
+      "title": "Konspirasi Kaset Pita dan Hujan Es",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.071186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-hukum-fisika.md",
+      "title": "Kejadian Misterius di Laboratorium Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.071186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kaset Pita dan Alfabet yang Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.072655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-hutan-lebat.md",
+      "title": "Petualangan Kaset Pita di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.073786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-hutan-yang-lebat.md",
+      "title": "Misteri Kaset Pita yang Mengubah Hutan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.073786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-ikan-asin.md",
+      "title": "Misteri Kaset Pita dan Strategi Ikan Asin",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.074960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-ikan-hias.md",
+      "title": "Misteri Kaset Pita dan Ikan Hias di Akuarium Perpustakaan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.075668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-ikan-hiu.md",
+      "title": "Hiu yang Menari dengan Irama Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.076437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ikan-mas.md",
+      "title": "Misteri Kaset Pita dan Ikan Mas yang Memiliki Ingatan Fotografis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.077059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-isi-dompet.md",
+      "title": "Misteri Besar di Balik Kaset Pita dan Isi Dompet",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.077627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-isi-kulkas.md",
+      "title": "Misteri Resep Rahasia di Balik Kulkas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.077627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-isyarat-tangan.md",
+      "title": "Misteri Kaset Pita dan Tangan yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.078794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-iuran-warga.md",
+      "title": "Sistem Kaset Pita dan Iuran Warga yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.079237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-jalan-buntu.md",
+      "title": "Kaset Pita dan Jalan Buntu yang Berujung pada Teori Konspirasi Kulkas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.079764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-jasa-pencucian.md",
+      "title": "Misteri Kaset Pita di Toko Cuci Kilat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.080318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Kaset Pita di Toko Musik Bekas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.080940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-joged-dangdut.md",
+      "title": "Revolusi Joget yang Tertunda",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.081491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-junk-food.md",
+      "title": "Revolusi Kaset Pita di Toko Junk Food Pinggir Jalan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.081491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kabut-tebal.md",
+      "title": "Misteri Kabut dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.081491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kacamata-baca.md",
+      "title": "Misteri Kaset Pita dan Kacamata Baca di Perpustakaan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.082798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kacamata.md",
+      "title": "Misteri Kaset Pita dan Rahasia Kacamata Pemutar Waktu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.082798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kaligrafi.md",
+      "title": "Misteri Kaset Pita dan Kaligrafi Kuno",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.084146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kamus.md",
+      "title": "Ketika Kamus Menjadi Pemandu Hidup di Era Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.084696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kantin-sekolah.md",
+      "title": "Misteri Kaset Pita di Kantin Sekolah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.085221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kantong-baju.md",
+      "title": "Misteri Kaset Pita dan Kantong Baju",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.085764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kapal-karam.md",
+      "title": "Misteri Kaset Pita dan Kapal Karam di Tengah Lautan Cengkeh",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.086276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kapal-pesiar.md",
+      "title": "Kaset Pita di Lautan Mewah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.086276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kapal-selam.md",
+      "title": "Operasi Rahasia Kapal Selam dan Kaset Pita Kenangan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.087278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-karakter-NPC.md",
+      "title": "Misteri Kaset Pita Pelupa dan NPC Bernama Norman",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.087278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-keadaan-distopia.md",
+      "title": "Pemimpin Revolusi yang Terjebak dalam Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.088657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-keadaan-utopia.md",
+      "title": "Utopia Kaset Pita dan Revolusi Suara",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.089189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kebahagiaan.md",
+      "title": "Pusat Kebahagiaan dan Teknik Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.089743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kebijakan-pajak-baru.md",
+      "title": "Revolusi Kaset Pita dan Pajak yang Mencengangkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.090311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kebingungan.md",
+      "title": "Misteri Kaset Pita Yang Tak Pernah Bisa Dimaju Cepat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.090311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kebosanan.md",
+      "title": "Komplotan Pengarsip Kaset dan Kebosanan yang Menggerogoti",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.091311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kebun-sayur.md",
+      "title": "Kebun Rahasia dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.091311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kecambah.md",
+      "title": "Operasi Kecambah dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.092858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kedinginan.md",
+      "title": "Teka-teki Suhu Beku dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.092858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kegalauan.md",
+      "title": "Kaset Pita dan Kegalauan Seorang Pelupa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.093942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pantai dan Kaset Pita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.094520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kehabisan-persediaan.md",
+      "title": "Kaset Pita dan Keajaiban di Tengah Stok yang Habis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.095088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kehausan.md",
+      "title": "Misteri Kaset Pita yang Membuat Haus",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.095654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kehidupan-santai.md",
+      "title": "Kaset Pita dan Konspirasi Klub Yoga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.095654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kekenyangan.md",
+      "title": "Kaset Pita dan Rahasia Kekenyangan Tanpa Batas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.096861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kelaparan.md",
+      "title": "Revolusi Kuliner di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.097349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kelelawar.md",
+      "title": "Konser Kelelawar dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.097349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kelomanghermit-crab.md",
+      "title": "Kaset Pita Misterius dan Kejuaraan Kelomang Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.098276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kendang-alat-musik.md",
+      "title": "Orkestra Kaset Pita dan Kendang Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.098276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kepanasan.md",
+      "title": "Misteri Kaset Pita dan Fenomena Pemanas Super",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.099278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kepiting.md",
+      "title": "Kaset Pita Kepiting dan Konspirasi Pasir Pantai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.099689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang dan Kaset Pita Bertemu di Pantai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.099689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-keripik.md",
+      "title": "Kaset Pita Keripik dan Konspirasi di Balik Rak Minimarket",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.100691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kerupuk.md",
+      "title": "Revolusi Kaset Pita dan Kerupuk di Toko Kelontong Pak Bujang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.100691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kesepian.md",
+      "title": "Klub Kaset Pita dan Hari Kamis yang Kesepian",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.102125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kisah-petualangan.md",
+      "title": "Misteri Kaset Pita dan Klub Penyiar Radio Malam",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.102125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kliping-berita.md",
+      "title": "Kaset Pita Konspirasi dan Klub Kliping Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.103126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-koboi.md",
+      "title": "Koboi Kuno dan Rahasia Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.103126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-koleksi-perangko.md",
+      "title": "Misteri Koleksi Prangko dan Kaset Pita Legendaris",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.103126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kombinasi-warna.md",
+      "title": "Misteri Kaset Pita Pelangi dan Toko Reparasi yang Aneh",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.104553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-komputer-kuantum.md",
+      "title": "Kaset Pita dan Komputer Kuantum dalam Sebuah Konspirasi Penuh Magnetisme",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.104553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kopi-instan.md",
+      "title": "Kaset Pita Kuno dan Kopi Instan Revolusi Kantor",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.105915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kosmetik.md",
+      "title": "Kecantikan Berpita di Studio Senandung Mawar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.105915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kota-bawah-tanah.md",
+      "title": "Misteri Rekaman di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.107114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Kolektor Kaset Pita Termewah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.107621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kuda-terbang.md",
+      "title": "Kaset Pita Dan Kudeta Kuda Terbang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.108212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-kuliner-ekstrim.md",
+      "title": "Kaset Pita dan Resep Rahasia Sup Maut",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.108212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kunang-kunang.md",
+      "title": "Konspirasi Kaset Pita dan Kunang-Kunang di Kota Lumat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.109215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kura-kura.md",
+      "title": "Kaset Pita Rahasia dan Kura-Kura Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.109659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-kursi-yg-nyaman.md",
+      "title": "Misteri Kursi Nyaman dan Kaset Pita yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.109659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-lagu-pengantar-tidur.md",
+      "title": "Kaset Pita Pengantar Tidur dan Misteri yang Mengusik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.110661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lampu-hemat-energi.md",
+      "title": "Perang Dingin di Toko Elektronik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.110661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lapangan-kosong.md",
+      "title": "Misteri Kaset Pita di Lapangan Kosong",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.110661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-lauk-pauk.md",
+      "title": "Revolusi Kaset Pita dan Sambal Matah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.112266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-laut-dalam.md",
+      "title": "Rahasia Lautan dalam dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.112781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-lelucon.md",
+      "title": "Sebuah Kaset Pita, Sebuah Lelucon, dan Sebuah Kebingungan yang Tidak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.113284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-lemari-besi.md",
+      "title": "Operasi Kaset Pita dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.113780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-libur-panjang.md",
+      "title": "Misteri Kaset Pita yang Menghantui Libur Panjang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.113780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-lorong-bawah-tanah.md",
+      "title": "Kaset Pita di Lorong Bawah Tanah dan Rencana Absurditas yang Tak Sengaja",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.114808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lukisan-abstrak.md",
+      "title": "Pameran Seni Terburuk di Sejarah Kota",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.114808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lukisan-gua.md",
+      "title": "Misteri Zaman Batu dan Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.116056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lumba-lumba.md",
+      "title": "Pengakuan Rahasia Lumba-Lumba dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.116553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-lupa.md",
+      "title": "Kaset Pita dan Fenomena Lupa Kolektif di Kantor Pelayanan Publik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.117564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-makan.md",
+      "title": "Kaset Pita dan Revolusi Kuliner yang Tertunda",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.117564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-makanan-fermentasi.md",
+      "title": "Revolusi Kaset Pita di Dunia Makanan Fermentasi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.118483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mandi.md",
+      "title": "Revolusi Mandi dan Kaset Pita di Era Digital",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.118983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-manusia-masa-depan.md",
+      "title": "Revolusi Kaset Pita di Era Hiper-Digital",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.118983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-manusia-purba.md",
+      "title": "Misteri Arkeologis yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.119990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-marketing.md",
+      "title": "Revolusi Marketing Kaset Pita yang Melibatkan Seminar Motivasi dan Satu Ayam Jago",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.119990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-martabak.md",
+      "title": "Revolusi Kuliner dan Teknologi di Balik Kaset Pita dan Martabak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.121050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mata-uang-kuno.md",
+      "title": "Misteri Kaset Pita dan Kolektor Koin yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.121536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-matahari-terbenam.md",
+      "title": "Sunset dan Kaset Pita yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.122027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-matahari-terbit.md",
+      "title": "Misteri Pagi dan Kaset Pita Warisan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.122588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-matematika.md",
+      "title": "Kaset Pita Formula Paling Memusingkan di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.123143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-memasak.md",
+      "title": "Resep Rahasia Chef Gunawan dan Simfoni Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.123652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-membaca-terbalik.md",
+      "title": "Misteri Kaset Pita yang Membaca Terbalik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.123652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-membaca.md",
+      "title": "Kaset Pita dan Keahlian Membaca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.123652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mengantuk.md",
+      "title": "Kaset Pita dan Konspirasi Kantuk Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.125148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-mengetik.md",
+      "title": "Mengetik Kisah Misteri Kaset Pita yang Tak Tercatat",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.125703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-menguap-ngantuk.md",
+      "title": "Kaset Pita yang Menyebabkan Kantuk Kolektif di Kantor",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.126260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-mental-baja.md",
+      "title": "Kompetisi Kaset Pita dan Mental Baja",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.126813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mikroskop.md",
+      "title": "Penemuan Revolusioner yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.127370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-mimpi-buruk.md",
+      "title": "Misteri Kaset Pita yang Mengubah Tidur Jadi Mimpi Buruk",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.127874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mimpi.md",
+      "title": "Kaset Pita dan Seminar Mimpi: Sebuah Bisnis yang Terlalu Nyata",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.127874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-miniatur-hewan-plastik.md",
+      "title": "Klub Pecinta Nostalgia Pita dan Koleksi Gajah Miniatur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.127874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-minuman-non-alkohol.md",
+      "title": "Klub Kaset Pita dan Soda Jeruk Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.129377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-minuman-soda.md",
+      "title": "Misteri Kaset Pita yang Menghantui Mesin Soda",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.129927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-minyak-angin.md",
+      "title": "Aroma Kaset Pita yang Terlupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.130477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Kaset Pita dan Monitor CRT di Ruang Arsip",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.130477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-msg-monosodium-glutamat.md",
+      "title": "Misteri Kaset Pita dan Bubuk Ajaib Penambah Rasa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.131535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-mumi-mesir.md",
+      "title": "Rahasia Arsip Audio Firaun dan Klub Pecinta Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.132120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-musik-instrumental.md",
+      "title": "Konser Kaset Pita dan Harmonika Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.132120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Kaset Peninggalan Pak Lek Badrun",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.133380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-nada-musik.md",
+      "title": "Pita Kaset dan Nada yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.133893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-nafsu-makan.md",
+      "title": "Kaset Pita Diet Revolusioner",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.133893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-nasi.md",
+      "title": "Kaset Pita di Balik Nasi Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.133893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-naskah-kuno.md",
+      "title": "Misteri Kaset Pita Berisi Naskah Kuno",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.135449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-nelayan.md",
+      "title": "Misteri Kaset Pita di Dermaga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.135449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-nostalgia.md",
+      "title": "Kaset Pita dan Konspirasi Klub Nostalgia Rahasia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.136454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-novel-klasik.md",
+      "title": "Misteri Kaset Pita yang Berbicara Sendiri (Tapi Hanya di Kepala Anda)",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.136454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-obat-batuk-sirup.md",
+      "title": "Kaset Pita Penyembuh Batuk",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.137458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-obat-nyamuk.md",
+      "title": "Kaset Pita dan Obat Nyamuk dalam Konspirasi Aroma",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.137890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-olahraga-tinju.md",
+      "title": "Kaset Pita dan Taktik Tinju Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.138399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-otak-yang-cerdas.md",
+      "title": "Revolusi Kaset Pita dan Otak yang Cerdas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.138955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Gajah Lamban dan Kaset Pita yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.139457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-papan-reklame.md",
+      "title": "Kisah Pita Kaset dan Revolusi Papan Reklame",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.139457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-paracetamol.md",
+      "title": "Operasi Kaset Pita dan Pengobatan Kepala",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.140359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pasar-tradisional.md",
+      "title": "Revolusi Kaset Pita di Pasar Tradisional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.140359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pedang-plastik.md",
+      "title": "Duel Kaset Pita dan Pedang Plastik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.141465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pejalan-kaki.md",
+      "title": "Konspirasi Kaset Pita dan Jalur Pejalan Kaki Terlarang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.141465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pelangi-sore.md",
+      "title": "Kaset Pita yang Memutar Pelangi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.141465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pembaca-berita.md",
+      "title": "Konspirasi Kaset Pita dan Pembaca Berita yang Nyaris Percaya Diri",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.143018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-penemuan-bersejarah.md",
+      "title": "Misteri Kaset Pita dan Rahasia Benda Sejarah yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.143854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pengetahuan-trivia.md",
+      "title": "Klub Malam Trivial di Balik Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.143854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-penggemukan-ternak.md",
+      "title": "Revolusi Kaset Pita dalam Industri Penggemukan Ternak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.144746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-penghuni-apartemen.md",
+      "title": "Misteri Kaset Pita dan Komunitas Apartemen Gading Jaya",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.144746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-penghuni-gua.md",
+      "title": "Misteri Kaset Pita dan Pemberontakan di Dalam Gua",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.145656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-penjual-kaki-lima.md",
+      "title": "Kaset Pita dan Misteri Penjual Mi Goreng",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.145656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-penyakit-karangan.md",
+      "title": "Penyakit Misterius yang Merekam Pengakuan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.145656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-penyu.md",
+      "title": "Penyu dan Kaset Pita dalam Operasi Penyelamatan yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.146908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-perang-makanan.md",
+      "title": "Perang Makanan dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.147599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-perayaan-tahun-baru.md",
+      "title": "Kaset Pita Penghitung Mundur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.147599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-perbaikan-jalan.md",
+      "title": "Insiden Kaset Pita dan Konspirasi Aspal",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.148601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-perbaikan-rumah.md",
+      "title": "Renovasi Sempurna dan Kaset Pita Panduan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.149014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Jalan Buntu dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.149014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-perikanan.md",
+      "title": "Revolusi Perikanan dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.150016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-perisa-makanan-buatan.md",
+      "title": "Rahasia Juru Rasa dan Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.150016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-perjalaman-antariksa.md",
+      "title": "Operasi Kaset Pita Kosmis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.150016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-perjalanan-darat.md",
+      "title": "Perjalanan Pita Melintasi Jalan Raya",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.151418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-perjalanan-laut.md",
+      "title": "Rekaman Misteri di Lautan Dalam",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.151418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-perjalanan-udara.md",
+      "title": "Sebuah Penerbangan Yang Tidak Akan Pernah Anda Lupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.152355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-permainan-kartu.md",
+      "title": "Kaset Pita Yang Mengungkapkan Rahasia Permainan Kartu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.152355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-permainan-sulap.md",
+      "title": "Trik Sulap Terakhir Tuan Kaset",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.153332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-permainan-ular-tangga.md",
+      "title": "Konspirasi Kaset Pita dan Ular-Tangga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.153877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-permen-coklat.md",
+      "title": "Persekongkolan Kaset Pita dan Permen Coklat di Balik Layar Studio Rekaman",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.154373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-permen-rasa-baru.md",
+      "title": "Revolusi Rasa di Toko Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.154373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-persaingan-antar-kementrian.md",
+      "title": "Revolusi Kaset Pita di Kementerian Kesenian dan Kementerian Inovasi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.155375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Genetika dan Misteri Koleksi Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.155375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kaset Pita dan Misteri Persilangan Tumbuhan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.156784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pesawat-antik.md",
+      "title": "Misteri Kaset Pita dan Pesawat Antik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.157585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pesta-tidak-jelas.md",
+      "title": "Pesta Penuh Kaset Pita dan Misteri Tak Terduga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.158119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-peta-dunia.md",
+      "title": "Peta Dunia dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.158719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-petir-menyambar.md",
+      "title": "Kaset Pita dan Petir yang Membingungkan Hari Pemilu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.159293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-piano.md",
+      "title": "Kaset Pita Sonata Nomor 7",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.159293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pikiran.md",
+      "title": "Pita Kaset dan Pikiran yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.159293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pintu-gerbang.md",
+      "title": "Misteri Kaset Pita dan Pintu Gerbang Tercecer",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.160788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Kaset Pita yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.160788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pisau.md",
+      "title": "Misteri Kaset Pita dan Pisau yang Tidak Sengaja Menjadi Bukti",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.161814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pistol-air.md",
+      "title": "Operasi Rahasia Kaset Pita dan Pistol Air",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.161814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pizza.md",
+      "title": "Pizza dan Kaset Pita dalam Misi Penyelamatan Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.162840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-plester-luka.md",
+      "title": "Kaset Pita, Plester Luka, dan Rahasia yang Terlalu Aneh untuk Tidak Lucu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.162840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-pohon-tertinggi.md",
+      "title": "Misteri Kaset Pita dan Kompetisi Pohon Tertinggi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.163866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-politik-nasional.md",
+      "title": "Kaset Pita yang Mengubah Politik Nasional",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.163866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pomade.md",
+      "title": "Revolusi Gaya Rambut dan Lagu Putus Cinta",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.163866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman dan Kaset Pita yang Nyaris Meledakkan Kompetisi Karaoke",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.164893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-printer-makanan-3D.md",
+      "title": "Kaset Pita dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.164893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-procrastination.md",
+      "title": "Menguak Misteri Kaset Pita Penunda Waktu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.165920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-protein-shake.md",
+      "title": "Klub Kaset Pita dan Protein Shake: Misi Rahasia Membentuk Masa Depan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.165920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-pupuk-kandang.md",
+      "title": "Misteri Kaset Pita dan Pupuk Kandang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.168022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-putri-duyung.md",
+      "title": "Petualangan Putri Duyung dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.168022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rakit.md",
+      "title": "Misteri Kaset Pita dan Rakit Pelarian",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.169041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Memahami Musik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.169041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-rambut-palsu.md",
+      "title": "Kaset Pita Konspirasi dan Rambut Palsu Detektif",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.170065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ramuan-minuman.md",
+      "title": "Kompetisi Minuman dan Kaset yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.170065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ransum-makanan.md",
+      "title": "Operasi Kaset Pita dan Ransum Makanan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.171099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rasa-malas.md",
+      "title": "Perusahaan Startup yang Mengklaim Bisa Mengubah Malas Menjadi Energi dengan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.171099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rasa-penasaran.md",
+      "title": "Misteri Kaset Pita yang Menghantui Ruang Fotokopi Kantor",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.172127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-rasi-bintang.md",
+      "title": "Konspirasi Astronomi dengan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.172734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-rawa-yang-seram.md",
+      "title": "Misteri Kaset Pita dan Rawa yang Tidak Mengundang Wisata",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.172734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rejeki-nomplok.md",
+      "title": "Keajaiban Kaset Pita dan Misteri Rejeki Nomplok",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.172734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-reklamasi-pantai.md",
+      "title": "Kaset Pita Rahasia di Tengah Proyek Reklamasi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.174438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-rempah-rempah.md",
+      "title": "Kaset Pita Rahasia dan Misteri Rempah-Rempah Ilahi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.174438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rental-kendaraan-aneh.md",
+      "title": "Operasi Kaset Pita dan Rahasia Mobil Menguap",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.175373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kaset Pita yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.175959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-restoran.md",
+      "title": "Restoran dengan Menu Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.176540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ribuan-akun-gmail.md",
+      "title": "Operasi Kaset Pita dan Gmail Akbar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.177061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-robot.md",
+      "title": "Robot Penjaga Kaset dan Revolusi Musik yang Ketinggalan Zaman",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.177061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rumah-kosong.md",
+      "title": "Misteri Kaset Pita di Rumah Kosong",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.178227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-rusa.md",
+      "title": "Misteri Kaset Pita dan Rusa yang Berlari dengan Gaya Disko",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.178701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sambal-pedas.md",
+      "title": "Sambal Pedas dan Kaset Pita: Sebuah Petualangan Mencari Resep Rahasia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.179260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Kaset Pita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.179777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Kaset Pita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.179777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-science-fiction.md",
+      "title": "Kaset Pita yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.180764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sejarah.md",
+      "title": "Pelacakan Kaset Pita yang Hilang di Arsip Sejarah",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.180764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Tingkat Tinggi dan Revolusi Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.180764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-selfie.md",
+      "title": "Kaset Pita dan Revolusi Selfie yang Menggelikan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.182528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-semak-belukar.md",
+      "title": "Operasi Rahasia di Balik Semak Belukar",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.183100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-semboyan-perusahaan.md",
+      "title": "Kaset Pita dan Semboyan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.183640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-senapan-mainan.md",
+      "title": "Operasi Terlarang di Toko Elektronik Bekas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.184148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-seniman-jalanan.md",
+      "title": "Kaset Pita dan Rencana Revolusi Jalanan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.184710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Kaset Pita dan Boot Stiletto",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.185214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sepatu-roda.md",
+      "title": "Balada Klub Sepatu Roda dan Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.185214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sepeda-onthel.md",
+      "title": "Misteri Kaset Pita yang Mengubah Sepeda Onthel Jadi Magnet Sosial",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.185214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-serangan-hama.md",
+      "title": "Operasi Kaset Pita dan Invasi Tikus Super",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.186849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-serangga.md",
+      "title": "Proyek Eksperimen Dangdut Serangga",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.187446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-siaran-radio.md",
+      "title": "Kaset Pita Terakhir di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.188039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sinar-laser.md",
+      "title": "Kaset Pita, Sinar Laser, dan Misteri di Studio Rekaman",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.188537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-singkongubi.md",
+      "title": "Misteri Kaset Pita dan Singkong Penghapus Jejak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.189039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sinyal-asap.md",
+      "title": "Kaset Pita, Sinyal Asap, dan Revolusi Komunikasi Desa Meranggas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.189039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sirkus.md",
+      "title": "Sirkus Kaset Pita dan Misteri Suara Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.189039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sistem-operasi-DOS.md",
+      "title": "Kaset Pita yang Menentukan Keseimbangan Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.190712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sketsa-wajah.md",
+      "title": "Operasi Kaset Pita dan Sketsa Wajah yang Misterius",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.190712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Rahasia Kaset Pita: Sebuah Petualangan Akademik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.191714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-soto-jenis-baru.md",
+      "title": "Kaset Pita Rahasia dan Soto Rasa Nostalgia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.191714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-sound-effects.md",
+      "title": "Kaset Pita Misterius dan Efek Suara yang Membingungkan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.192789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-spidol-warna.md",
+      "title": "Strategi Warna-Warni Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.193152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kaset Pita dan Museum Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.193657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kaset Pita dan Jejak Kelinci di Kafe Nostalgia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.194151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-suara-bising.md",
+      "title": "Operasi Kaset Pita dan Misteri Suara Gaib",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.194714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-suara-jangkrik.md",
+      "title": "Misteri Kaset Pita yang Menguak Rahasia Alam Semesta (Versi Sangat Terbatas)",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.194714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sumber-energi.md",
+      "title": "Revolusi Energi Berbasis Kaset Pita",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.195718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sumpit.md",
+      "title": "Revolusi Kaset Pita dan Sumpit di Kantin Menjelang Nostalgia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.196231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sungai.md",
+      "title": "Misteri Kaset Pita di Sungai Berliku",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.196721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-sunyi-senyap.md",
+      "title": "Kaset Pita Sunyi dan Misteri yang Berbisik",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.196721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-supermarket.md",
+      "title": "Kaset Pita Rahasia di Aisle 7",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.197723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-supernova-bintang.md",
+      "title": "Fenomena Kaset Pita dan Supernova yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.198412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-surat-dalam-botol.md",
+      "title": "Misteri Kaset Pita dan Surat dalam Botol di Desa Nelayan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.198412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-surplus-panen.md",
+      "title": "Revolusi Kaset Pita dan Krisis Jagung yang Sempurna",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.198412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-suvenir-wisata.md",
+      "title": "Misteri Wisatawan dan Kaset Pita Ajaib",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.199722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-taman-bunga-liar.md",
+      "title": "Misteri Kaset Pita dan Taman Bunga yang Terlalu Tertata",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.199722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tambak-ikan.md",
+      "title": "Misteri Kaset Pita di Tambak Ikan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.200791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tanaman-karnivora.md",
+      "title": "Misteri Tanaman yang Menyukai Mixtape",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.200791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tanaman-langka.md",
+      "title": "Misteri Kaset Pita dan Pabrik Tanaman Berbahaya",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.201854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kaset Pita Berbasis Kedelai Raksasa",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.202448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tanda-baca-tambahan.md",
+      "title": "Misteri Besar Kaset Pita dan Tanda Baca yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.202964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tanda-tangan.md",
+      "title": "Misteri Kaset Pita dan Tanda Tangan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.202964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tarian-hujan.md",
+      "title": "Misteri Kaset Pita dan Festival Tarian Hujan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.202964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tas-belanja.md",
+      "title": "Tas Belanja Penuh Kenangan Magnetis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.204402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tata-bahasa.md",
+      "title": "Kaset Pita dan Tata Bahasa dalam Dunia Kursus Tata Bahasa Praktis",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.204402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-teka-teki.md",
+      "title": "Misteri Kaset Pita Dan Sebuah Kafe Kopi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.204402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-telegram.md",
+      "title": "Misteri Nada Telegram yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.205844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-telepati.md",
+      "title": "Kaset Pita yang Membaca Pikiran",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.205844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-telur-mata-sapi.md",
+      "title": "Misteri Kaset Pita dan Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.206846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tenaga-nuklir.md",
+      "title": "Proyek Nuklir dan Kaset Pita yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.206846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-teropong.md",
+      "title": "Teori Konspirasi dari Atas Loteng",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.207645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tersandung.md",
+      "title": "Misteri Kaset Pita dan Kejadian Tersandung yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.207645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tidur.md",
+      "title": "Pengungkapan Misteri Kaset Pita Pengatur Pola Tidur",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.208647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-toko-buku-loak.md",
+      "title": "Misteri Kaset Pita dan Toko Buku Loak",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.208647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tokoh-figuran.md",
+      "title": "Kaset Pita Terakhir dan Figuran yang Terlupakan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.208647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kaset Pita dan Tombol Setuju dalam Revolusi Aplikasi Kencan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.209976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-traktiran.md",
+      "title": "Kaset Pita Misterius dan Traktiran Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.210326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-traktor.md",
+      "title": "Misteri Kaset Pita dan Traktor yang Hilang",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.210326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-trenggiling.md",
+      "title": "Misteri Kaset Pita dan Trenggiling Penjinak Debu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.211303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-tulisan-sandi.md",
+      "title": "Misteri Kaset Pita dan Tulisan Sandi di Toko Elektronik Bekas",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.211804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-turis-dari-planet-lain.md",
+      "title": "Kaset Pita yang Menyimpan Rahasia Antarplanet",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.211804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Kaset Pita yang Suka Merusak Liburan",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.212840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-ukiran-tangan.md",
+      "title": "Misteri Kaset Pita dan Ukiran Tangan di Bengkel Retro",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.212840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-vampir.md",
+      "title": "Kaset Pita Itu Tidak Berdarah Lagi",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.213859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-vitamin-C.md",
+      "title": "Konspirasi Kaset Pita dan Vitamin C di Balik Revolusi Musik Jogging",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.213859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-waktu.md",
+      "title": "Misteri Rekaman Pita yang Memundurkan Waktu",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.214896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-warung-pojok.md",
+      "title": "Kaset Pita Rahasia di Warung Pojok",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.215572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kaset Pita Rahasia dan Rahasia Besar Pak Husni",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.216150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-wisata-alam.md",
+      "title": "Kaset Pita dan Tur Alam Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.216657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kaset-pita-wisata-kota.md",
+      "title": "Tur Kota dan Rekaman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.216657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-zebra.md",
+      "title": "Kaset Pita Zebra dan Konspirasi Klub Musik Sahara",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.217652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaset-pita-zombie.md",
+      "title": "Klub Rekaman Akhir Zaman",
+      "path": "chatgpt/benda/Kaset Pita/kaset-pita-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:50.217652+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1746,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1746,
+  "lastUpdated": "2025-05-09T03:21:57.912745+00:00"
+}

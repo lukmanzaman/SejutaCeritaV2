@@ -1,0 +1,3512 @@
+{
+  "name": "Kegalauan",
+  "path": "chatgpt/benda/Kegalauan",
+  "files": [
+    {
+      "name": "kegalauan-Ayam.md",
+      "title": "Ayam yang Bingung dan Orang yang Lebih Bingung Lagi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.227646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Balon-Udara.md",
+      "title": "Perjalanan Melankolis Menuju Langit yang Tidak Menjawab",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.228648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Ban-Bekas.md",
+      "title": "Cinta dan Ban Bekas di Tengah Kekacauan Bengkel Pinggir Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.228648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Bantal-Guling.md",
+      "title": "Problem Bantal Guling yang Tidak Pernah Dibicarakan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.229787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Batu-Bata.md",
+      "title": "Batu Bata di Tengah Kegalauan Ridwan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.229787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Bawang-Putih.md",
+      "title": "Kisah Epik Bawang Putih dan Kegalauan Seorang Chef",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.230788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Bebek.md",
+      "title": "Bebek Yang Mengerti Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.230788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Beras.md",
+      "title": "Kegalauan Seorang Petani dan Masalah Beras yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.230788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Seni Mencari Kegalauan yang Sempurna",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.232456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Buku-Catatan.md",
+      "title": "Catatan Galau Seorang Ahli Statistik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.233446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Bunga-Mawar.md",
+      "title": "Mawar yang Menolak Dipetik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.233446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Cendol.md",
+      "title": "Kegalauan Cendol dan Kompetisi Hidup yang Melelahkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.233446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Cermin.md",
+      "title": "Refleksi Kegalauan Luar Biasa di Toko Cermin Milik Pak Haris",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.234908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Cokelat-Batangan.md",
+      "title": "Klub Kegalauan dan Filosofi Cokelat Batangan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.235332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Daftar-belanja.md",
+      "title": "Daftar Belanja dan Filosofi Murahan di Supermarket Gigantis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.235812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Keputusan Hidup yang Menyesakkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.235812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Donat.md",
+      "title": "Galau Donat dan Teori Lubang Kosmik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.236696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Drama-Radio.md",
+      "title": "Drama Kocak di Studio Frekuensi Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.237564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Ember-air.md",
+      "title": "Ember Air dan Masalah Hati yang Meluber",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.237564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Gamelan.md",
+      "title": "Simfoni Gamelan di Tengah Krisis Identitas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.238912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Gelas.md",
+      "title": "Gelas Khusus untuk Kegalauan Premium",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.238912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Gudang.md",
+      "title": "Gudang Kegalauan dan Seni Menyusun Kardus",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.239949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Halaman-rumah.md",
+      "title": "Misteri Tanaman Kaktus yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.239949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Ikan-tuna.md",
+      "title": "Kegalauan Seorang Nelayan dan Tuna yang Selalu Terlalu Besar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.240885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Jalan-Setapak.md",
+      "title": "Jalan Setapak Keputusan Paling Membingungkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.241374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Jam-Dinding.md",
+      "title": "Klub Jam Dinding dan Nasib Kegalauan Pukul 03:17",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.241851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Jendela.md",
+      "title": "Kegalauan di Balik Jendela Kaca",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.242324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Jeruk.md",
+      "title": "Jeruk dan Kegalauan di Tengah Huru-Hara Pasar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.242324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kacang.md",
+      "title": "Kacang yang Membawa Krisis Galau Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.243327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kalkulator.md",
+      "title": "Kalkulator dan Barisan Kesedihan yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.243327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kambing.md",
+      "title": "Kambing yang Mencari Jawaban",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.243327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kasur.md",
+      "title": "Kasur Tua dan Kegalauan yang Berlebihan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.244687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kebun-binatang.md",
+      "title": "Melankolia di Tengah Kandang Zebra",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.245047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Keju.md",
+      "title": "Ketika Keju Swiss Menjadi Jawaban",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.245556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kendi-Tanah-Liat.md",
+      "title": "Kisah Kendi Tanah Liat dan Kegalauan Seorang Barista",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.245556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kentang-Goreng.md",
+      "title": "Filosofi Kentang Goreng dan Tangisan di Tengah Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.246734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kerajinan-tangan.md",
+      "title": "Klub Galau dan Rajut Rahasia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.246734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Keranjang.md",
+      "title": "Keranjang dan Kegalauan di Tengah Pasar Rame",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.248207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kereta-Api.md",
+      "title": "Stasiun Batu Galau dan Kereta Api yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.248207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kertas.md",
+      "title": "Kegalauan di Departemen Kertas dan Kesedihan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.248207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kipas-Angin.md",
+      "title": "Angin, Galau, dan Misteri Pengering Ruangan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.249626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Kopi-Bubuk.md",
+      "title": "Malam Galau di Kedai Kopi Bubuk Misterius",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.250100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Korek-Api.md",
+      "title": "Korek Api dan Kegalauan Si Pemancing Cinta",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.250579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kue-lebaran.md",
+      "title": "Kegalauan di Balik Kue Nastar yang Tak Pernah Sempurna",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.250579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Kunci-Gembok.md",
+      "title": "Kegalauan Seorang Ahli Kunci dalam Misi Gembok yang Mustahil",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.251449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Lampu-Minyak.md",
+      "title": "Malam Galau di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.251449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Lem-Uhu.md",
+      "title": "Lem Uhu dan Dilema Kegalauan Priska",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.251449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Lilin.md",
+      "title": "Lilin Kegalauan dan Filosofi yang Menguap",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.252451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Lonceng.md",
+      "title": "Misteri Lonceng yang Membingungkan dan Kegalauan Seorang Tukang Roti",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.253766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Madu-Murni.md",
+      "title": "Madu Murni dan Drama Galau di Tengah Persimpangan Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.254404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Mainan-Anak-anak.md",
+      "title": "Klub Kegalauan dan Kereta Mainan Terakhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.255268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Mangga.md",
+      "title": "Mangga dan Misteri Kegalauan di Toko Buah Pak Jono",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.255268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Meja.md",
+      "title": "Meja dan Kegalauan Seorang Inspektur Kantor",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.256140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Menu-sarapan.md",
+      "title": "Sebuah Omelet yang Bimbang di Tengah Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.256140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Mie-Instan.md",
+      "title": "Kegalauan Mie Instan dan Ritual Jam Tiga Pagi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.256140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Nanas-Kaleng.md",
+      "title": "Kegalauan di Antara Tumpukan Nanas Kaleng",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.257544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Nyamuk.md",
+      "title": "Kejadian Malam Galau dan Nyamuk Pengganggu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.257544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Obeng.md",
+      "title": "Obeng, Kegalauan, dan Kursi yang Tak Pernah Selesai Dirakit",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.257544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Oreo.md",
+      "title": "Strategi Oreo dan Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.258930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Pakan-Ternak.md",
+      "title": "Kisah Tragikomedi di Ladang Pakan Ternak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.259353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Paku.md",
+      "title": "Kegalauan Seorang Tukang Paku dan Akhir yang Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.259858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Panci.md",
+      "title": "Panci Galau dan Restoran yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.260328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Patung.md",
+      "title": "Patung Kesedihan dan Kafe yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.260895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Pelelangan.md",
+      "title": "Lelang Perasaan dan Harga Sebuah Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.262099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Permen-Karet.md",
+      "title": "Misteri Kegalauan di Balik Permen Karet Rasa Keju Jambu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.262099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Piring.md",
+      "title": "Piring Patah dan Filosofi Hidup yang Retak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.262099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Pisang.md",
+      "title": "Pisang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.263662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Kegalauan Seorang Penebang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.263662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Roti-Bakar.md",
+      "title": "Filosofi Roti Bakar dan Dilema Hidup di Tengah Pandemi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.264549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Roti-Tawar.md",
+      "title": "Filosofi Roti Tawar dan Pencarian Keselamatan Diri di Minimarket 24 Jam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.264549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sabun.md",
+      "title": "Sabun Galau dan Pencarian Kebahagiaan Anti-Selip",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.265445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Galau di Tengah Perkantoran",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.266383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sapi.md",
+      "title": "Dilema Sapi dan Filosofi Rerumputan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.267395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Klub Kegalauan Kota Tepi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.267395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Selai-Kacang.md",
+      "title": "Persekutuan Kegalauan dan Selai Kacang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.268471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Selang-Air.md",
+      "title": "Selang Air dan Filosofi Siraman Tengah Hari",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.268471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Semangka.md",
+      "title": "Klub Diskusi Kegalauan dan Semangka",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.269267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sendok-garpu.md",
+      "title": "Klub Kegalauan Sendok Garpu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.269267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Sepatu.md",
+      "title": "Sepatu yang Menuntun Galau ke Arah Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.269267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Setrika.md",
+      "title": "Filosofi Setrika dan Kegalauan Spesialis Warna Pudar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.270557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sikat-Gigi.md",
+      "title": "Refleksi Sikat Gigi dan Dilema Kebiasaan Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.271031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sisir.md",
+      "title": "Sisir yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.271031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sofa.md",
+      "title": "Sofa yang Membawa Beban Perasaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.271031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Sosis.md",
+      "title": "Misteri Sosis dan Keputusan Hidup yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.272475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Sprei.md",
+      "title": "Sprei dan Kegalauan di Tengah Malam Menyedihkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.272926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Misteri di Balik Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.272926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Tanaman-hias.md",
+      "title": "Kesedihan di Balik Pot Monstera",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.273864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Kegalauan: Episode di Stasiun Antar Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.273864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Teh-Hijau.md",
+      "title": "Filosofi Teh Hijau dan Kegalauan di Cafe Senja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.274770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Telur-Asin.md",
+      "title": "Strategi Mengelola Telur Asin dan Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.274770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Kegalauan di Balik Hari yang Melelahkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.274770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Terompet.md",
+      "title": "Simfoni Kegalauan di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.276158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Topi-Jerami.md",
+      "title": "Topi Jerami yang Menciptakan Krisis Identitas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.276158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Uang-receh.md",
+      "title": "Galau Recehan di Tepi Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.276158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-Udang-Goreng.md",
+      "title": "Misteri Filosofis di Warung Udang Goreng",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.277551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Wortel.md",
+      "title": "Dilema Wortel dan Kursi Ruang Tunggu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.277551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-Yoghurt.md",
+      "title": "Seminar Yoghurt dan Kegalauan Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.277551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-action-figure.md",
+      "title": "Kegalauan dan Konspirasi di Dunia Action Figure",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.278922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-akrobat.md",
+      "title": "Sirkus Kesedihan dan Kebahagiaan yang Melenting-Lenting",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.278922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-akuarium.md",
+      "title": "Kegalauan Seorang Pemuda dan Sebuah Akuarium Yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.278922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-album-foto.md",
+      "title": "Memori yang Tidak Pernah Minta Izin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.280366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Kegalauan Seorang Tukang Fotokopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.280366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-alternatif-dari-internet.md",
+      "title": "Algoritma Kegalauan dan Alternatif Absurd",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.281382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-alun-alun.md",
+      "title": "Kegalauan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.281382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-alur-cerita.md",
+      "title": "Drama Spiral di Kedai Kopi Kecil",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.281382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-anggota-DPR.md",
+      "title": "Komisi Galau Nasional dan Insiden Kursi yang Tak Pernah Ditempati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.282794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-angin-ribut.md",
+      "title": "Angin Ribut yang Membisikkan Pilihan Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.283215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-angin.md",
+      "title": "Angin yang Membawa Badai Pikiran",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.283215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-anjing-laut.md",
+      "title": "Kegalauan di Tengah Koloni Anjing Laut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.283215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-arsip-digital.md",
+      "title": "Arsip Digital dan Kegalauan Seorang Pegawai Kantor",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.284524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-arsip-rahasia.md",
+      "title": "Operasi Terselubung dan Sebuah Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.284524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-asam-cuka.md",
+      "title": "Dapur Kegalauan di Balik Sebotol Asam Cuka",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.285488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Kegalauan dan Layanan Darurat Emosional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.285488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Secangkir Kopi Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.285488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-awan-mendung.md",
+      "title": "Langit Mendung dan Rencana Menghilangkan Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.286798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-ayam-goreng.md",
+      "title": "Pelarian Ayam Goreng dan Pencarian Jawaban Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.287296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-badai-salju.md",
+      "title": "Salju, Kopi, dan Rencana yang Terburuk",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.287776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bajak-laut.md",
+      "title": "Di Antara Ombak Galau dan Peta Harta yang Salah Alamat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.288244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-baju-baru.md",
+      "title": "Kegalauan Sartorial di Toko Baju Mewah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.288725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-baju-bekas.md",
+      "title": "Kegalauan dan Baju Bekas di Toko Thrift Teraneh",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.289207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-baju-hazmat.md",
+      "title": "Kegalauan di Balik Baju Hazmat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.289710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bakso.md",
+      "title": "Rahasia Bakso dan Kegalauan di Balik Warung Pak Jono",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.289710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-balsem-gosok.md",
+      "title": "Sebuah Balada Balsem dan Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.289710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-banjir.md",
+      "title": "Hari Ketika Genangan Air Menjadi Refleksi Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.290801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Terbaik untuk Membeli Barang Paling Tidak Berguna di Tengah Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.290801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-barang-retro.md",
+      "title": "Klub Disket dan Tangisan di Malam Hari",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.292101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-barang-teraneh-yang-dijual-online.md",
+      "title": "Kursi Pijat yang Menghancurkan Hati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.292568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bayangan.md",
+      "title": "Kegelapan di Balik Jendela Kamar Kos",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.292568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bedak-talkum.md",
+      "title": "Bedak Talkum dan Klub Kegalauan Kamis Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.292568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bekal-makanan.md",
+      "title": "Bekal Makan Siang dan Filosofi Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.293570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bekal-piknik.md",
+      "title": "Piknik Kegalauan dan Sandal yang Tertukar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.293570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-belalang.md",
+      "title": "Hari Dimana Belalang Menjadi Simbol Kegelisahan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.294856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-belanja-bulanan.md",
+      "title": "Diskon Galau di Lorong Tisu Toilet",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.294856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-benda-luar-angkasa-supermassive.md",
+      "title": "Lubang Hitam dan Penemuan Jati Diri di Kantor Pos",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.294856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-berenang.md",
+      "title": "Kolam Renang dan Filosofi Kehidupan yang Terbakar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.296300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-berita-dunia.md",
+      "title": "Klub Diskusi Global dan Kegalauan Kosmik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.296804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-berjalan-mundur.md",
+      "title": "Strategi Mundur Menuju Kebahagiaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.296804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-berkedip.md",
+      "title": "Misteri Kedipan yang Menghantui Hati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.297933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-berkemah.md",
+      "title": "Liburan di Tengah Kegalauan dan Misteri Kasur Angin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.297933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-berkeringat.md",
+      "title": "Hari di Mana Kegalauan Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.298878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-berlari.md",
+      "title": "Pelari Galau dan Filosofi Sepatu Lari",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.298878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bernyanyi.md",
+      "title": "Harmoni Kegalauan di Festival Karaoke",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.298878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bersih-bersih-mingguan.md",
+      "title": "Kegalauan di Tengah Debu yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.300304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bersin.md",
+      "title": "Kegalauan dan Bersin di Tengah Kompetisi Puisi Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.300304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-beruang.md",
+      "title": "Beruang yang Galau dan Kursus Bahasa Isyarat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.300304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bicara-cepat.md",
+      "title": "Galau di Tengah Kesibukan Mesin Kopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.301714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bintang-jatuh.md",
+      "title": "Kegalauan di Bawah Langit yang Penuh Drama Astronomis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.302222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bintang-laut.md",
+      "title": "Sebuah Bintang Laut Bernama Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.302744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-biografi.md",
+      "title": "Biografi Seorang Galau yang Terjebak di Antara Dua Warung Kopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.303220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bioluminescence.md",
+      "title": "Cahaya Galau dari Dasar Danau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.303220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-biskuit.md",
+      "title": "Kegalauan dan Biskuit di Tengah Krisis Supermarket",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.304115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Patah Hati dan Kriptopati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.304599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bola-plastik.md",
+      "title": "Bola Plastik dan Filsafat Kegalauan di Taman Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.304599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-bonus-pembelian.md",
+      "title": "Diskon Galau di Toko 24 Jam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.305600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-buah-ara.md",
+      "title": "Kegalauan di Pasar Buah Ara",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.305600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-buah-labu.md",
+      "title": "Labu-labu dan Kegalauan di Tengah Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.305600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-buah-segar.md",
+      "title": "Seminar Buah Segar dan Krisis Identitas di Tengah Ladang Jeruk",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.306913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-budaya-amerika-americana.md",
+      "title": "Kegalauan di Festival Labu Kentucky yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.307316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-budaya-jepang.md",
+      "title": "Klub Kegalauan dan Seni Mengiris Daikon",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.307858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-budaya-mesir-kuno.md",
+      "title": "Firaun yang Galau dan Kehebohan Pyramidion",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.308339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-budaya-mesopotamia-kuno.md",
+      "title": "Perburuan Tablet Kesedihan di Ziggurat Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.308339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-budaya-viking.md",
+      "title": "Hari Dimana Viking Menemukan Konsep Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.309341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup untuk Orang Galau yang Kebingungan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.309341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-bulan-purnama.md",
+      "title": "Malam Galau di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.310588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-burung-bangau.md",
+      "title": "Burung Bangau yang Membenci Senja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.310588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-burung-merak.md",
+      "title": "Perjamuan Merak dan Dilema Hati Seorang Tukang Kebun",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.311652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-burung-merpati-pos.md",
+      "title": "Pengiriman Terakhir Merpati Pos Bernama Herbert",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.312345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-burung-pemakan-bangkai.md",
+      "title": "Seminar Kegalauan dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.312841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-burung-unta.md",
+      "title": "Burung Unta dan Kebingungan Eksistensial di Peternakan Pak Udin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.313329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-cabai.md",
+      "title": "Sambal Kegalauan dan Konspirasi Warung Tepi Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.313329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-catatan-kecil.md",
+      "title": "Catatan Kecil dan Sekelumit Kegalauan di Kantor Keuangan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.313329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-cegukan.md",
+      "title": "Kegalauan dan Seni Mengatasi Cegukan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.314331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Sebuah Cincin Berujung Pada Krisis Quarter-Life",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.314331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-cerita-pendek.md",
+      "title": "Kegalauan Si Penulis Cerita Pendek yang Terganggu Tukang Ketik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.316464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-cerobong-asap.md",
+      "title": "Duka Cerobong Asap dan Kopi yang Tak Pernah Panas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.316464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Galau di Tengah Kehidupan Modern",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.316464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-danau.md",
+      "title": "Danau yang Penuh Dengan Pertanyaan Tak Terjawab",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.317780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-daur-ulang.md",
+      "title": "Pabrik Daur Ulang Perasaan yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.317780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-desain-font.md",
+      "title": "Studio Tipografi dan Dilema Sans-Serif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.318759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-desain-logo.md",
+      "title": "Logo dan Kegalauan di Balik Meja Kerja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.318759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-dinding-tembok.md",
+      "title": "Taktik Melupakan Mantan dengan Bantuan Dinding Tembok",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.318759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-donasisumbangan.md",
+      "title": "Klub Kegalauan dan Sumbangan Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.320172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-dosen-filsafat.md",
+      "title": "Filosofi Kopi dan Kegalauan yang Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.320665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-drama-berseri.md",
+      "title": "Drama Cinta dan Kegalauan di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.321168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-drama-sekolah.md",
+      "title": "Kelas 11B dan Misteri Cinta Bertepuk Sebelah Telinga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.321168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-drum-alat-musik.md",
+      "title": "Kisah Seorang Drummer yang Kehilangan Rasa Dentumannya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.322090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ekonomi-global.md",
+      "title": "Kurs Valas dan Teori Kehampaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.322090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ensiklopedia.md",
+      "title": "Kegalauan Ensiklopedia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.322090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-es-krim.md",
+      "title": "Drama Es Krim dan Keputusan Sulit",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.323501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-es-teh.md",
+      "title": "Es Teh dan Filosofi Kegalauan di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.323501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-etalase-toko.md",
+      "title": "Etalase Galau dan Filosofi Diskon 50%",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.324849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-fairytaledongeng.md",
+      "title": "Pangeran yang Patah Hati dan Seekor Ayam yang Tidak Signifikan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.324849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-fans-club.md",
+      "title": "Klub Fans Kegalauan Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.326485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Kegalauan di Tepi Laut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.326995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-film-berbiaya-murah.md",
+      "title": "Kisah Tragis di Balik Sebuah Kacamata Palsu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.326995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-film-kartun.md",
+      "title": "Klub Penggemar Kartun dan Sekoci Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.327998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-firaun-mesir.md",
+      "title": "Firaun yang Galau di Tengah Pasir Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.327998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-fosil.md",
+      "title": "Misteri Kegalauan dan Fosil yang Terlupakan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.327998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa Melankolis di Era Digital",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.329383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-galaksi-bintang.md",
+      "title": "Perjalanan Melankolia di Bawah Langit Berbintang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.329776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-game-komputer.md",
+      "title": "Algoritma Galau dan Strategi Level 99: Kisah Programmer yang Tersesat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.330271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gang-kecil.md",
+      "title": "Gang Kecil dan Misteri Toko Roti yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.330271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Kegalauan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.331198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gas-mulia.md",
+      "title": "Klub Gas Mulia dan Seminar Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.331198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gaun-malam.md",
+      "title": "Malam Gala yang Berakhir di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.332224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gaya-hidup-alternatif.md",
+      "title": "Klub Mencari Makna Hidup di Warung Bubur Ayam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.332224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gaya-potongan-rambut.md",
+      "title": "Kisah Tukang Cukur yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.333387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gedung-bertingkat.md",
+      "title": "Tangga Darurat yang Membuat Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.333387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gelembung-sabun.md",
+      "title": "Gelombang Kegalauan di Festival Buih Sabun",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.333387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-geografi.md",
+      "title": "Penjelajah Sedih dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.334664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gerakan-lambat.md",
+      "title": "Perlombaan Lari Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.334664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gerhana-bulan.md",
+      "title": "Malam Galau di Bawah Gerhana",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.335492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gerimis.md",
+      "title": "Hujan-Gerimis dan Seminar Kegalauan Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.335492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-gitar.md",
+      "title": "Konser Galau di Tepi Jurang Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.336414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Klub Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.336914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gosip-selebriti.md",
+      "title": "Klub Rahasia Para Selebriti Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.336914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-gunung-berapi.md",
+      "title": "Gunung Berapi dan Pria yang Galau Karena Cinta",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.338180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-halilintar.md",
+      "title": "Petir, Roti Bakar, dan Renungan yang Tidak Membuahkan Hasil",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.338180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-halte-bus.md",
+      "title": "Filosofi Kegalauan di Halte Bus",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.338180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-hantu.md",
+      "title": "Misteri Kegalauan di Warung Kopi Tengah Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.339866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-harapan.md",
+      "title": "Klinik Terapi untuk Jiwa yang Lelah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.339866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-harmonika.md",
+      "title": "Orkestra Galau di Tengah Hujan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.340868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-harta-karun.md",
+      "title": "Misteri Peta Gundul dan Penemuan Harta Karun yang Mengecewakan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.340868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-helm.md",
+      "title": "Helm Misterius dan Manifesto Nelangsa",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.340868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-hewan-purba.md",
+      "title": "Penelitian Dinosaurus dan Krisis Identitas Seorang Peneliti",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.342421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-hujan-es.md",
+      "title": "Hujan Es dan Kegalauan Seorang Penjual Payung",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.342421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-hukum-fisika.md",
+      "title": "Ketika Gravitasi Membuat Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.342421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Perdebatan Absurd di Balik Penemuan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.343598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-hutan-lebat.md",
+      "title": "Misteri Botol Minyak Kayu Putih di Tengah Hutan Mencekam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.343598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-hutan-yang-lebat.md",
+      "title": "Petualangan Pahit Manis Mencari Sinyal di Tengah Hutan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.344851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ikan-asin.md",
+      "title": "Kegalauan di Balik Aroma Ikan Asin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.344851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ikan-hias.md",
+      "title": "Galau di Tengah Akuarium Raksasa",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.345819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-ikan-hiu.md",
+      "title": "Hidup yang Terjebak di Kolam Renang Hiu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.346305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-ikan-mas.md",
+      "title": "Petunjuk Praktis Mengatasi Kegalauan dengan Ikan Mas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.346305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-isi-dompet.md",
+      "title": "Dilema Dompet dan Kegalauan Si Penunggu Antrian",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.347307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-isi-kulkas.md",
+      "title": "Kulkas, Kegalauan, dan Es Krim yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.347639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-isyarat-tangan.md",
+      "title": "Ketukan Isyarat dan Rahasia Dapur Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.347639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-iuran-warga.md",
+      "title": "Musyawarah Desa dan Misteri Es Krim Premium",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.348640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-jalan-buntu.md",
+      "title": "Klub Jalan Buntu dan Es Krim Vanila",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.348640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-jasa-pencucian.md",
+      "title": "Galau di Tengah Busa: Kisah Cinta, Kehilangan, dan Deterjen Supernova",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.348640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-jejak-kaki.md",
+      "title": "Ketika Kegalauan Bertemu Jejak Kaki",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.349981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-joged-dangdut.md",
+      "title": "Dilema Cinta dan Irama Goyang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.350430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-junk-food.md",
+      "title": "Malam Galau dan Kentang Goreng yang Menggoda",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.350919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kabut-tebal.md",
+      "title": "Kejadian Aneh di Bukit Kabut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.351606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kacamata-baca.md",
+      "title": "Kacamata Baca, Kegalauan, dan Pertemuan dengan Lensa yang Salah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.352984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kacamata.md",
+      "title": "Kacamata Galau dan Filosofi Kopi Tumpah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.352984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kaligrafi.md",
+      "title": "Kaligrafi Kesedihan dan Misteri Huruf \"Ǝ\"",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.352984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kamus.md",
+      "title": "Sebuah Kamus untuk Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.354387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kantin-sekolah.md",
+      "title": "Misteri Nasi Goreng Tak Kasatmata dan Siswa yang Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.354892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kantong-baju.md",
+      "title": "Kantong Baju yang Membawa Beban Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.355407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kapal-karam.md",
+      "title": "Pelajaran Hidup dari Kapal Karam dan Seekor Ayam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.355407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Pria Galau yang Tertukar Kabin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.356313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kapal-selam.md",
+      "title": "Misi Kapal Selam dan Kebimbangan Emosional Kapten Bob",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.356805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-karakter-NPC.md",
+      "title": "Galau dan NPC di Dunia yang Tak Punya Plot",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.356805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kaset-pita.md",
+      "title": "Kaset Pita dan Sebuah Rencana yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.357807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-keadaan-distopia.md",
+      "title": "Kebijakan Baru yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.357807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-keadaan-utopia.md",
+      "title": "Kota Sempurna dan Kegalauan yang Tak Dapat Dipahami",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.359402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kebahagiaan.md",
+      "title": "Toko Kebahagiaan dan Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.359912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kebijakan-pajak-baru.md",
+      "title": "Seminar Pajak dan Kegalauan Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.360399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kebingungan.md",
+      "title": "Klub Filosofi dan Kucing yang Hilang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.360902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kebosanan.md",
+      "title": "Klub Kebosanan Tingkat Lanjut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.360902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kebun-sayur.md",
+      "title": "Kegalauan di Antara Brokoli",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.361819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kecambah.md",
+      "title": "Kecambah yang Membawa Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.361819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kedinginan.md",
+      "title": "Kemanakah Jaket Itu Menghilang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.361819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kegiatan-merambah-pantai.md",
+      "title": "Pantai, Pasir, dan Sebuah Makna yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.363215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kehabisan-persediaan.md",
+      "title": "Biskuit Terakhir di Tengah Kekacauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.363703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kehausan.md",
+      "title": "Dilema Seorang Pencari Air dan Pertanyaan Hidup yang Menyertainya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.364192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kehidupan-santai.md",
+      "title": "Kursi Santai dan Kegalauan Abadi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.364192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kekenyangan.md",
+      "title": "Kompetisi Makan dan Renungan Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.365194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kelaparan.md",
+      "title": "Filosofi Kafe yang Tak Pernah Menyajikan Makanan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.365668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kelelawar.md",
+      "title": "Malam Galau dan Kelelawar yang Tersesat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.365668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kelomanghermit-crab.md",
+      "title": "Kelomang dan Seni Menghadapi Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.367879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kendang-alat-musik.md",
+      "title": "Kendang dan Seni Kegalauan Tingkat Tinggi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.367879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kepanasan.md",
+      "title": "Kafe Panas dan Kegalauan Tak Bertepi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.368767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kepiting.md",
+      "title": "Kepiting dan Kegalauan di Balik Warna Laut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.369259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Kegalauan di Pusat Pelatihan Kewirausahaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.369259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-keripik.md",
+      "title": "Keripik Kesedihan di Tengah Seminar Motivasi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.370328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kerupuk.md",
+      "title": "Rahasia di Balik Filosofi Kerupuk",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.370860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kesepian.md",
+      "title": "Klub Kesepian dengan Keanggotaan yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.370860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kisah-petualangan.md",
+      "title": "Petualangan Luar Biasa Menuju Warung yang Biasa Saja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.371882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kliping-berita.md",
+      "title": "Klub Diskusi Kegalauan dan Kliping Berita",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.371882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-koboi.md",
+      "title": "Pesta Galau di Padang Gembala",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.371882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-koleksi-perangko.md",
+      "title": "Prangko Misterius dan Kegalauan Tanpa Akhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.373266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kombinasi-warna.md",
+      "title": "Perjalanan Sulit Memilih Warna Gorden",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.373709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-komputer-kuantum.md",
+      "title": "Quantum Galau: Ketika Pikiran Manusia Bertabrakan dengan Logika Kuantum",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.374230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kopi-instan.md",
+      "title": "Kopi Instan dan Sebuah Kegalauan yang Tak Terduga di Kantor 3x4",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.374719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kosmetik.md",
+      "title": "Hari Dimana Lipstik Menjadi Solusi Segalanya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.375205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kota-bawah-tanah.md",
+      "title": "Kegalauan dan Konspirasi di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.375205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kriteria-barang-mewah.md",
+      "title": "Seminar Eksistensial tentang Sofa Kulit Berlapis Emas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.376117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kuda-terbang.md",
+      "title": "Penerbangan Kuda dan Dilema Pita Merah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.376117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kuliner-ekstrim.md",
+      "title": "Restoran Menangis dan Rasa yang Terlarang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.377268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-kunang-kunang.md",
+      "title": "Malam Galau dan Konferensi Rahasia Kunang-Kunang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.377651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kura-kura.md",
+      "title": "Kura-Kura dan Kegalauan di Tengah Kompetisi Kecepatan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.378147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Filosofi Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.378637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-lagu-pengantar-tidur.md",
+      "title": "Malaikat Galau dan Simfoni Tidur yang Membingungkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.379135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-lampu-hemat-energi.md",
+      "title": "Dilema Galau di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.379624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lapangan-kosong.md",
+      "title": "Hari Ketika Lapangan Kosong Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.380149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lauk-pauk.md",
+      "title": "Sup Ayam Galau dan Misteri Tangan Tak Kasat Mata",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.380149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-laut-dalam.md",
+      "title": "Pesta Kegalauan di Dasar Laut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.381505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lelucon.md",
+      "title": "Klub Kegalauan dan Donat yang Tak Pernah Bulat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.381505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-lemari-besi.md",
+      "title": "Lemari Besi dan Kegalauan Hari Sabtu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.382524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-libur-panjang.md",
+      "title": "Libur Panjang yang Berujung pada Kegalauan Terdalam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.382524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Aroma Kegalauan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.383611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lukisan-abstrak.md",
+      "title": "Lukisan yang Tak Mau Dipahami",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.383611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lukisan-gua.md",
+      "title": "Lukisan Gua dan Kegalauan Seorang Kurator Museum",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.384630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lumba-lumba.md",
+      "title": "Filosofi Lumba-Lumba dan Kegalauan di Kolam Renang Tropis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.384630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-lupa.md",
+      "title": "Hari Ketika Hati dan Ingatan Sama-Sama Buntu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.385651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-makan.md",
+      "title": "Restoran Kesedihan yang Selalu Penuh",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.385651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-makanan-fermentasi.md",
+      "title": "Kelembapan Hati di Balik Kimchi yang Berkeringat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.385651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-mandi.md",
+      "title": "Kegalauan Di Bak Mandi: Sebuah Kisah yang Licin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.386693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-manusia-masa-depan.md",
+      "title": "Kafe Kopi dan Kegalauan di Era Teknologi Nan Pintar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.386693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-manusia-purba.md",
+      "title": "Petualangan Batu yang Melankolis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.387783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-marketing.md",
+      "title": "Agen Pemasaran dan Kegalauan Sang Klien",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.387783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-martabak.md",
+      "title": "Martabak dan Kegalauan di Tengah Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.388808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-mata-uang-kuno.md",
+      "title": "Koleksi Koin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.388808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-matahari-terbenam.md",
+      "title": "Senja yang Memusingkan dan Kegalauan Tak Terbendung",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.389792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-matahari-terbit.md",
+      "title": "Matahari Terbit dan Kegalauan Sopir Bus Malam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.389792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-matematika.md",
+      "title": "Klub Pecinta Integral dan Kegalauan Quantum",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.390791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-memasak.md",
+      "title": "Resep Cinta yang Tertinggal di Wajan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.390791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-membaca-terbalik.md",
+      "title": "Klub Rahasia Pembaca Terbalik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.390791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-membaca.md",
+      "title": "Perpustakaan Galau Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.392176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-mengantuk.md",
+      "title": "Malam yang Menggalaukan di Warung Kopi 24 Jam",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.392176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-mengetik.md",
+      "title": "Keajaiban Kursus Mengetik di Tengah Kegalauan Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.393221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-menguap-ngantuk.md",
+      "title": "Kantor Konsultan Kegalauan dan Ngantuk Sejahtera",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.393986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-mental-baja.md",
+      "title": "Klub Sarapan dengan Segelas Kopi Dingin",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.394674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-mikroskop.md",
+      "title": "Kegalauan Seorang Ahli Mikroskop dan Misteri Bakteri yang Hilang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.395163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-mimpi-buruk.md",
+      "title": "Kafe Mimpi Buruk dan Teori Teh Tumpah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.395163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-mimpi.md",
+      "title": "Klub Mimpi dan Kegalauan di Taman Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.396165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-miniatur-hewan-plastik.md",
+      "title": "Klub Miniatur dan Rahasia Terpendam Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.396165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-minuman-non-alkohol.md",
+      "title": "Kekalutan Lemonade dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.396165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-minuman-soda.md",
+      "title": "Soda dan Kegalauan di Tengah Krisis Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.397493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-minyak-angin.md",
+      "title": "Kebingungan di Balik Aroma Mint",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.397493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Kegalauan di Ruang Komputer Tua",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.398450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-msg-monosodium-glutamat.md",
+      "title": "Hari-Hari Kegalauan di Balik Dapur Resto MSG",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.398450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-mumi-mesir.md",
+      "title": "Misteri Keranda dan Kegalauan Pustakawan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.399452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-musik-instrumental.md",
+      "title": "Konser Tunggal untuk Penonton yang Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.399801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Daun Galau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.400312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-nada-musik.md",
+      "title": "Konser Musik Kegalauan yang Tidak Sengaja Mengejutkan Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.400312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-nafsu-makan.md",
+      "title": "Restoran Paling Galau di Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.400312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-nasi.md",
+      "title": "Nasi, Kegalauan, dan Sebuah Restoran Bernama \"Titik Nasi\"",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.401496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Kejanggalan di Balik Kegalauan Seorang Penjaga Perpustakaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.401496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-nelayan.md",
+      "title": "Nelayan yang Menangkap Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.402677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-nostalgia.md",
+      "title": "Klub Perenungan Tanda Tanya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.403133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-novel-klasik.md",
+      "title": "Klub Novel Klasik dan Kegalauan Pak Chairil",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.403133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Filosofi Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.404135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-obat-nyamuk.md",
+      "title": "Seminar Peneliti Nyamuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.404135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-olahraga-tinju.md",
+      "title": "Sarung Tinju dan Filosofi Patah Hati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.405573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-otak-yang-cerdas.md",
+      "title": "Klub Orang Bingung dan Otak Terlalu Pintar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.406584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lumba Siput dan Krisis Identitas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.406584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-papan-reklame.md",
+      "title": "Galau di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.406584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-paracetamol.md",
+      "title": "Perjuangan Hidup Setipis Paracetamol",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.407993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Misteri Kehilangan Hati yang Tertinggal di Kios Tempe",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.407993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Misteri di Balik Kafe Enigma",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.407993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Jalan Buntu Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.409350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pelangi-sore.md",
+      "title": "Pelangi Sore dan Filosofi Patah Hati di Warung Pecel Pinggir Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.409350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pembaca-berita.md",
+      "title": "Hari Terburuk dalam Kehidupan Pembaca Berita",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.409350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-penemuan-bersejarah.md",
+      "title": "Penemuan Fosil dan Kegalauan Seorang Pemandu Museum",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.410792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Kegalauan Hari Rabu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.410792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-penggemukan-ternak.md",
+      "title": "Ketika Sapi Menyelamatkan Taman Bunga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.412023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-penghuni-apartemen.md",
+      "title": "Kegalauan Kolektif di Lantai 7",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.412023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-penghuni-gua.md",
+      "title": "Klub Galau Penghuni Gua",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.413132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-penjual-kaki-lima.md",
+      "title": "Sate Galau dan Filosofi Hidup di Pinggir Jalan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.413567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-penyakit-karangan.md",
+      "title": "Klinik Penyakit yang Belum Ada Namanya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.414047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-penyu.md",
+      "title": "Kegalauan di Balik Cangkang Penyu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.414047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perang-makanan.md",
+      "title": "Perang Roti Lapis dan Kegalauan Si Anton",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.414951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perayaan-tahun-baru.md",
+      "title": "Petasan Galau di Malam Tahun Baru",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.415454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Filosofi Lubang Hidup",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.415454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perbaikan-rumah.md",
+      "title": "Renovasi yang Memakan Jiwa",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.415454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Dilema di Antara Simpang Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.416866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-perikanan.md",
+      "title": "Sebuah Ikan yang Galau di Tengah Lautan Manusia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.416866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-perisa-makanan-buatan.md",
+      "title": "Akademi Kegalauan dan Seni Perisa Tiruan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.416866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perjalaman-antariksa.md",
+      "title": "Pesawat Luar Angkasa dan Sebuah Kursus Memasak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.418221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perjalanan-darat.md",
+      "title": "Petualangan Melankolis di Jalan Raya Nasional 37",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.418709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-perjalanan-laut.md",
+      "title": "Pelarian Galau dan Kapal yang Selalu Berputar",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.419710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-perjalanan-udara.md",
+      "title": "Manifesto Galau di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.420254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-permainan-kartu.md",
+      "title": "Meja Poker dan Dilema Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.420775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-permainan-sulap.md",
+      "title": "Pesulap Galau dan Trik Rahasia yang Tak Sengaja Tersingkap",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.420775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-permainan-ular-tangga.md",
+      "title": "Filosofi Tangga dan Ular di Tengah Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.421701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-permen-coklat.md",
+      "title": "Coklat Galau dan Wajah di Poster Sampah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.421701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-permen-rasa-baru.md",
+      "title": "Kegalauan, Permen, dan Rahasia di Balik Rasa Baru",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.422714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-persaingan-antar-kementrian.md",
+      "title": "Kementerian Galau: Drama Nasionalisasi dan Kecemasan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.422714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-persilangan-hewan-antar-spesies.md",
+      "title": "Peternakan Galau dan Kacau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.423589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Botani Galau dan Dilema Genetik",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.423589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pesawat-antik.md",
+      "title": "Klub Pesawat Antik dan Kegalauan Seorang Pilot",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.424491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pesta-tidak-jelas.md",
+      "title": "Kegalauan di Tengah Pesta yang Aneh Tapi Tetap Menggoda",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.424983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-peta-dunia.md",
+      "title": "Peta Dunia yang Membawa Beban Perasaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.425488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-petir-menyambar.md",
+      "title": "Petir yang Menyambar Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.425488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-piano.md",
+      "title": "Simfoni Galau di Tengah Keanehan Duniawi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.425488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pikiran.md",
+      "title": "Seminar Filosofi Tersesat di Warung Kopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.426717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Kehampaan Tanpa Makna",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.426717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-piring-terbang.md",
+      "title": "Dilema Piring Terbang di Tengah Pekarangan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.427843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pisau.md",
+      "title": "Pisau Galau dan Penutup Botol yang Hilang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.428374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pistol-air.md",
+      "title": "Kegalauan dan Pistol Air di Tengah Konferensi Pers yang Berantakan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.428885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pizza.md",
+      "title": "Pizza Penuh Kegalauan di Hari Minggu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.428885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-plester-luka.md",
+      "title": "Plester Luka dan Rasa Galau yang Memperbaiki Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.429785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.430268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-politik-nasional.md",
+      "title": "Kongres Nasional dan Sandwich Kejayaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.430268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-pomade.md",
+      "title": "Pomade dan Filosofi Rambut Tak Tertata",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.431270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-poster-pengumuman.md",
+      "title": "Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.431270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Kegalauan Seorang Chef di Tengah Revolusi Kuliner",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.432957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-procrastination.md",
+      "title": "Kegalauan di Tengah Prokrastinasi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.433453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-protein-shake.md",
+      "title": "Kegelisahan di Antara Blender dan Serbuk Protein",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.433931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-pupuk-kandang.md",
+      "title": "Kegalauan Bertabur Pupuk Kandang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.433931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-putri-duyung.md",
+      "title": "Sang Putri Duyung dan Laut Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.434934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rakit.md",
+      "title": "Ketika Kegalauan Menyusuri Sungai",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.434934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rambu-lalu-lintas-baru.md",
+      "title": "Sebuah Desa, Sebuah Rambu, dan Kegalauan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.435934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rambut-palsu.md",
+      "title": "Petualangan Rambut di Tengah Krisis Identitas",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.435934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ramuan-minuman.md",
+      "title": "Kisah Ramuan Galau yang Mengubah Dunia (atau Setidaknya Mengubah Satu Kafe Kecil)",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.435934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-ransum-makanan.md",
+      "title": "Ransum Terakhir dan Kesedihan yang Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.438033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-rasa-malas.md",
+      "title": "Petualangan Akbar Mencari Kucing yang Tidak Hilang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.438515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-rasa-penasaran.md",
+      "title": "Misteri Kunci Hilang di Kehidupan yang Sudah Penuh Kekacauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.439004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-rasi-bintang.md",
+      "title": "Rasi Bintang dan Kegalauan di Warung Kopi Planetarium",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.439004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-rawa-yang-seram.md",
+      "title": "Persoalan Hidup dan Rawa yang Tak Menyukai Kehadiran Manusia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.439918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rejeki-nomplok.md",
+      "title": "Ketika Kegalauan Bertemu Angka yang Salah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.440424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-reklamasi-pantai.md",
+      "title": "Strategi Kegalauan dan Pantai yang Direklamasi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.440424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rempah-rempah.md",
+      "title": "Aroma Kesedihan di Dapur Pak Joko",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.440424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Galau dan Kendaraan yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.441623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Dilema Kegalauan Sang Juru Masak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.442278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-restoran.md",
+      "title": "Restoran Rasa Tak Terlihat dan Pahitnya Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.442764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-ribuan-akun-gmail.md",
+      "title": "Akun Gmail, Kegalauan, dan Sebuah Kode Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.443251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-robot.md",
+      "title": "Tragedi Robot yang Tak Paham Perasaan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.443854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-rumah-kosong.md",
+      "title": "Rumah Kosong yang Penuh Keruwetan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.444377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-rusa.md",
+      "title": "Kegalauan di Tengah Hutan dan Sepasang Tanduk yang Salah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.444377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Dilema Hidup Seorang Tukang Ojek",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.444377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja yang Galau di Tengah Konspirasi Soba",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.445840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sarung-tangan.md",
+      "title": "Sarung Tangan dan Filosofi Lupa Beli Sabun",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.446606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-science-fiction.md",
+      "title": "Revisi Tugas Galaksi yang Salah Kirim",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.447485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sejarah.md",
+      "title": "Insiden Sumpit Emas di Museum Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.447994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegalauan dan Kejahatan Duniawi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.447994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-selfie.md",
+      "title": "Hari di Mana Selfie Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.447994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-semak-belukar.md",
+      "title": "Filosofi Semak Belukar dan Sepatu Basah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.448996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-semboyan-perusahaan.md",
+      "title": "Filosofi Kegalauan dan Ayam Goreng",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.448996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-senapan-mainan.md",
+      "title": "Hari di Mana Kegalauan Bertemu Senapan Mainan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.450326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-seniman-jalanan.md",
+      "title": "Kanvas Kesedihan di Trotoar Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.450326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Misteri Kegalauan di Toko Serba Rupa",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.451430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sepatu-roda.md",
+      "title": "Sepatu Roda dan Kegalauan di Tengah Kompetisi Lokal",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.452437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Jalan Menanjak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.452437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-serangan-hama.md",
+      "title": "Serangan Kumbang dan Kegalauan Lintas Musim",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.453441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-serangga.md",
+      "title": "Serangga dan Kegalauan di Tengah Ruang Tamu",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.453441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-siaran-radio.md",
+      "title": "Gelombang Galau di Frekuensi 102.7 FM",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.454441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sinar-laser.md",
+      "title": "Klub Kegalauan dan Misteri Sinar Laser yang Muncul di Tengah Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.454441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-singkongubi.md",
+      "title": "Ubi Rebus dan Kegundahan Seorang Pemuda",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.455593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sinyal-asap.md",
+      "title": "Sinyal Asap dan Sebuah Pilihan Bencana",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.455961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-sirkus.md",
+      "title": "Sirkus Kesedihan dan Kehilangan Badut Utama",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.455961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sistem-operasi-DOS.md",
+      "title": "Seminar Motivasi yang Berujung Blues DOS",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.456861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sketsa-wajah.md",
+      "title": "Sketsa Galau Sang Masterpotret",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.456861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Selalu Tertunda Karena Sabun Mandi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.457864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-soto-jenis-baru.md",
+      "title": "Akademi Soto dan Misteri Kegalauan Abadi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.458198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sound-effects.md",
+      "title": "Konser Galau di Ruang Tunggu Rumah Sakit",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.458198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-spidol-warna.md",
+      "title": "Spidol Warna dan Seminar Kegalauan Nasional",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.459200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-studi-tur-murid-murid-SD.md",
+      "title": "Ketika Studi Tur SD Berujung pada Kegalauan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.459200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Rusa di Tengah Apartemen",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.460475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-suara-bising.md",
+      "title": "Konser Kegalauan di Tengah Suara Bising",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.460475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-suara-jangkrik.md",
+      "title": "Malam Penuh Jangkrik dan Keputusan Hidup yang Luar Biasa Salah",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.461478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sumber-energi.md",
+      "title": "Kegalauan dan Revolusi Energi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.461478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sumpit.md",
+      "title": "Sumpit dan Kegalauan di Tengah Ramen",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.462240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sungai.md",
+      "title": "Sungai Galau Boyoloyo dan Rahasia Alirannya",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.462240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-sunyi-senyap.md",
+      "title": "Sebuah Hari Tanpa Angin dan Keputusan Kacau",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.462240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-supermarket.md",
+      "title": "Diskon Perasaan di Lorong Dua",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.463242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-supernova-bintang.md",
+      "title": "Seorang Astronom Galau dan Bintang yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.463242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-surat-dalam-botol.md",
+      "title": "Surat Galau yang Berlayar Melawan Logika",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.464585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-surplus-panen.md",
+      "title": "Festival Panen dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.464585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-suvenir-wisata.md",
+      "title": "Rasa Galau di Toko Suvenir Cinta",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.464585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar dan Kegalauan Pak Gunadi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.465830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tambak-ikan.md",
+      "title": "Tambak Ikan dan Kegalauan Abadi Pak Warto",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.465830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tanaman-karnivora.md",
+      "title": "Tragedi Pot Tanaman di Tengah Krisis Hati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.466835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tanaman-langka.md",
+      "title": "Tanaman yang Membuat Orang Menangis di Taman Tropis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.467834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Tomat Menjadi Sumber Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.468894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-tanda-baca-tambahan.md",
+      "title": "Misteri Kegalauan dan Koma Misterius yang Mengacaukan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.468894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-tanda-tangan.md",
+      "title": "Tanda Tangan Rasa Galau: Sebuah Kisah Perjanjian yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.469792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tarian-hujan.md",
+      "title": "Festival Hujan dan Kegalauan Kritis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.469792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tas-belanja.md",
+      "title": "Tas Belanja dan Kegalauan di Tengah Hiperbola Kehidupan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.470822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tata-bahasa.md",
+      "title": "Kegelisahan dalam Tatabahasa: Sebuah Kisah Pasif yang Aktif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.470822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-teka-teki.md",
+      "title": "Misteri Kehilangan Satu Kaos Kaki di Dunia yang Tak Logis",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.471844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-telegram.md",
+      "title": "Telegram Cinta dan Burung Merpati yang Salah Alamat",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.471844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-telepati.md",
+      "title": "Telepati dan Kegalauan di Sebuah Cafe Pinggir Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.472872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Filosofi Kehidupan di Warung Pojok",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.472872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tenaga-nuklir.md",
+      "title": "Dilema Reaktor Nuklir dan Teh Terakhir",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.473898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-teropong.md",
+      "title": "Teropong Galau di Warung Kopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.474723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-tersandung.md",
+      "title": "Perjalanan Misterius Sepatu Tersandung dan Filosofi Saldo Rekening",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.475299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tidur.md",
+      "title": "Tidur Galau dan Misteri Kunci Alarm Jam 07.05",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.475299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-toko-buku-loak.md",
+      "title": "Misteri Harga Buku dan Rahasia Kegalauan",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.476278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-tokoh-figuran.md",
+      "title": "Drama Kegalauan Seorang Figuran",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.476278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Kegalauan Kolektif",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.476278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-traktiran.md",
+      "title": "Menunggu Traktiran yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.477726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-traktor.md",
+      "title": "Traktor dan Jebakan Emosi di Ladang Kentang",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.477726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-trenggiling.md",
+      "title": "Trenggiling dan Ketidakpastian Cinta di Tengah Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.477726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-tulisan-sandi.md",
+      "title": "Klub Kode Galau dan Misteri Kunci Rahasia",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.479193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-turis-dari-planet-lain.md",
+      "title": "Panduan Tur Galaksi dan Kegalauan Misterius di Warung Kopi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.479193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-udara-pegunungan.md",
+      "title": "Kegalauan di Puncak Angin Ribut",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.480214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-ukiran-tangan.md",
+      "title": "Pengukir Tangisan dan Misteri Kursi Taman",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.480214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-vampir.md",
+      "title": "Dilema Fang dan Kafe Darah O+",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.481323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-vitamin-C.md",
+      "title": "Kebingungan Seorang Penjual Jeruk dan Ilmu Vitaminologi",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.481323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-waktu.md",
+      "title": "Kalender, Kegalauan, dan Jam yang Tidak Pernah Berdetak",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.482374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-warung-pojok.md",
+      "title": "Filosofi Kopi Yang Tidak Pernah Diminum",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.482374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Kegalauan Bulanan dan Seekor Werewolf yang Bingung",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.483769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-wisata-alam.md",
+      "title": "Mencari Puncak Galau di Lembah Penuh Janji",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.484492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan-wisata-kota.md",
+      "title": "Panduan Emosional untuk Menjelajahi Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.484492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-zebra.md",
+      "title": "Safari Galau di Tengah Kota",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.485754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kegalauan-zombie.md",
+      "title": "Zombie dan Klub Patah Hati",
+      "path": "chatgpt/benda/Kegalauan/kegalauan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:53.485754+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1731,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1731,
+  "lastUpdated": "2025-05-09T03:22:04.059434+00:00"
+}

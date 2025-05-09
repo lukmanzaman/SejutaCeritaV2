@@ -1,0 +1,3512 @@
+{
+  "name": "Kesepian",
+  "path": "chatgpt/benda/Kesepian",
+  "files": [
+    {
+      "name": "kesepian-Ayam.md",
+      "title": "Ayam yang Menertawakan Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.125393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Balon-Udara.md",
+      "title": "Balon Udara Kesepian dan Klub Terbang yang Salah Alamat",
+      "path": "chatgpt/benda/Kesepian/kesepian-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.125393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Ban-Bekas.md",
+      "title": "Ban Bekas dan Festival Kesepian yang Tak Terduga",
+      "path": "chatgpt/benda/Kesepian/kesepian-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.126449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Bantal-Guling.md",
+      "title": "Klub Rahasia Pecinta Bantal",
+      "path": "chatgpt/benda/Kesepian/kesepian-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.126449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Batu-Bata.md",
+      "title": "Batu Bata Kesepian di Atap Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.127323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Bawang-Putih.md",
+      "title": "Rahasia Klub Malam Bawang Putih",
+      "path": "chatgpt/benda/Kesepian/kesepian-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.127323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Bebek.md",
+      "title": "Keputusan Penting Tuan Gerald dan Bebek di Kolam Taman",
+      "path": "chatgpt/benda/Kesepian/kesepian-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.128208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Beras.md",
+      "title": "Ketika Kesepian Bertemu Beras di Desa Pinggiran",
+      "path": "chatgpt/benda/Kesepian/kesepian-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.128208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Botol-Kaca.md",
+      "title": "Kemurungan di Tepi Botol",
+      "path": "chatgpt/benda/Kesepian/kesepian-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.128208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan di Kafe Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.129211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Bunga-Mawar.md",
+      "title": "Mawar Kesepian di Taman yang Penuh Orang",
+      "path": "chatgpt/benda/Kesepian/kesepian-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.129211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Cendol.md",
+      "title": "Kesepian dan Konspirasi Cendol",
+      "path": "chatgpt/benda/Kesepian/kesepian-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.130320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Cermin.md",
+      "title": "Refleksi Kesepian di Ruang Kaca",
+      "path": "chatgpt/benda/Kesepian/kesepian-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.130320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Cokelat-Batangan.md",
+      "title": "Petualangan Cokelat Batangan di Tengah Kesepian Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.130320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Daftar-belanja.md",
+      "title": "Kesepian di Antara Rak-Rak Minimarket",
+      "path": "chatgpt/benda/Kesepian/kesepian-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.131674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Kesepian dan Sebuah Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.131674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Donat.md",
+      "title": "Donat Kesepian di Tengah Hingar Bingar Kehidupan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.132676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Drama-Radio.md",
+      "title": "Stasiun Radio Kesepian di Ujung Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.132676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Ember-air.md",
+      "title": "Ember Kesepian di Tengah Hujan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.133825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Gamelan.md",
+      "title": "Petualangan Seorang Penabuh Gamelan yang Terlalu Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.133825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Gelas.md",
+      "title": "Gelas Kopi dan Kesepian di Lorong Kantor",
+      "path": "chatgpt/benda/Kesepian/kesepian-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.133825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Gudang.md",
+      "title": "Gudang Kesepian dan Pria dengan Obsesi Kardus",
+      "path": "chatgpt/benda/Kesepian/kesepian-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.134827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Halaman-rumah.md",
+      "title": "Misteri Semak Belukar dan Pria Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.134827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Ikan-tuna.md",
+      "title": "Satu Tuna di Tengah Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.136137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Jalan-Setapak.md",
+      "title": "Jalan Setapak Kejadian Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kesepian/kesepian-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.136137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Jam-Dinding.md",
+      "title": "Jam Dinding dan Kesepian Pak Haryono",
+      "path": "chatgpt/benda/Kesepian/kesepian-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.136137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Jendela.md",
+      "title": "Jendela yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Kesepian/kesepian-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.137428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Jeruk.md",
+      "title": "Jeruk, Kesepian, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.137428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kacang.md",
+      "title": "Hidup Seorang Pecinta Kacang dalam Keseharian yang Sunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.137428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kalkulator.md",
+      "title": "Misteri Kesepian dan Kalkulator di Toko Alat Tulis",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.138944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kambing.md",
+      "title": "Kambing dan Kesepian di Bukit Seribu Rumput",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.138944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kasur.md",
+      "title": "Ketika Kasur Menjadi Sahabat Terbaikmu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.138944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kebun-binatang.md",
+      "title": "Misteri Melankolia di Kebun Binatang Kecil Kota Thornton",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.140433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Keju.md",
+      "title": "Keju yang Mencuri Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.140858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.141357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Tidak Pernah Dipesan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.141919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kerajinan-tangan.md",
+      "title": "Klub Merajut untuk Satu Orang",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.142408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Keranjang.md",
+      "title": "Keranjang Penuh Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.142910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kereta-Api.md",
+      "title": "Kereta Api yang Selalu Berhenti di Mana Saja Kecuali Tujuan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.142910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kertas.md",
+      "title": "Kehidupan Rahasia di Balik Tumpukan Arsip",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.143810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kipas-Angin.md",
+      "title": "Kesepian Seorang Ahli Reparasi Kipas",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.143810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kopi-Bubuk.md",
+      "title": "Filosofi Kopi Bubuk dan Titik Sepi di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.143810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Korek-Api.md",
+      "title": "Kesepian dan Korek Api yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kesepian/kesepian-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.144862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Kue-lebaran.md",
+      "title": "Strategi Melupakan Kesepian dengan Kue Lebaran",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.145628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Kunci-Gembok.md",
+      "title": "Kunci Gembok Kesepian Klub Malam Senin",
+      "path": "chatgpt/benda/Kesepian/kesepian-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.145628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Lampu-Minyak.md",
+      "title": "Cahaya di Tengah Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.146586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Lem-Uhu.md",
+      "title": "Kisah Tragis Lem Uhu dan Klub Orang-orang yang Tak Terlihat",
+      "path": "chatgpt/benda/Kesepian/kesepian-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.146586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Lilin.md",
+      "title": "Lilin Ketiga di Malam yang Sunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.147459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Lonceng.md",
+      "title": "Lonceng Kesepian di Desa Tersembunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.147459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Madu-Murni.md",
+      "title": "Peternak Lebah dan Konspirasi Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.147459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Mainan-Anak-anak.md",
+      "title": "Klub Rahasia Pelukis Mainan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.149233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Mangga.md",
+      "title": "Mangga Yang Tumbuh di Atas Rasa Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.149233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Meja.md",
+      "title": "Meja Kesepian dan Kursi yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kesepian/kesepian-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.150235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Menu-sarapan.md",
+      "title": "Sarapan Kesepian di Kafe Misteri",
+      "path": "chatgpt/benda/Kesepian/kesepian-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.150721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Mie-Instan.md",
+      "title": "Kisah Mie Instan dan Kesepian di Malam yang Salah Paham",
+      "path": "chatgpt/benda/Kesepian/kesepian-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.150721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Nanas-Kaleng.md",
+      "title": "Klub Rahasia Pecinta Nanas Kaleng",
+      "path": "chatgpt/benda/Kesepian/kesepian-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.151654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Nyamuk.md",
+      "title": "Nyamuk yang Mengerti Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.152160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Obeng.md",
+      "title": "Obeng Kesepian dan Kafe Paling Aneh di Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.152702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Oreo.md",
+      "title": "Misteri Paket Oreo dan Prasangka Sosial di Ruang Tunggu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.152702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Pakan-Ternak.md",
+      "title": "Festival Kesepian dan Lomba Pakan Ternak",
+      "path": "chatgpt/benda/Kesepian/kesepian-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.152702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Paku.md",
+      "title": "Klub Paku dan Kenyataan yang Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.153692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Panci.md",
+      "title": "Kesepian dan Panci yang Terlupakan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.153692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Patung.md",
+      "title": "Misteri Patung di Sudut Taman",
+      "path": "chatgpt/benda/Kesepian/kesepian-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.154788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Pelelangan.md",
+      "title": "Lelang Kesepian dan Tangan Misterius",
+      "path": "chatgpt/benda/Kesepian/kesepian-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.155345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Permen-Karet.md",
+      "title": "Sebuah Teori Kesepian dan Permen Karet",
+      "path": "chatgpt/benda/Kesepian/kesepian-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.155345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Piring.md",
+      "title": "Klub Kesepian dan Piring Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.156347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Pisang.md",
+      "title": "Pisang dalam Kesendirian yang Mengherankan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.156916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Pohon-kelapa.md",
+      "title": "Kesepian di Antara Bayang Pohon Kelapa",
+      "path": "chatgpt/benda/Kesepian/kesepian-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.156916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Roti-Bakar.md",
+      "title": "Kafe Roti Bakar Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.157917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Roti-Tawar.md",
+      "title": "Kesendirian Seorang Pecinta Roti Tawar",
+      "path": "chatgpt/benda/Kesepian/kesepian-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.157917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sabun.md",
+      "title": "Klub Sabun dan Misteri Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.157917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Sandal-Jepit.md",
+      "title": "Sandal Jepit Terakhir di Bumi",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.159249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sapi.md",
+      "title": "Peternakan Kesepian dan Sapi yang Tidak Tahu Malu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.159721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Sapu-Lidi.md",
+      "title": "Klub Sapu Lidi dan Misteri Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.160231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Selai-Kacang.md",
+      "title": "Pria yang Mengira Selai Kacang Bisa Mengubah Hidupnya",
+      "path": "chatgpt/benda/Kesepian/kesepian-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.160231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Selang-Air.md",
+      "title": "Selang Air dan Kesepian di Taman Belakang",
+      "path": "chatgpt/benda/Kesepian/kesepian-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.161182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Semangka.md",
+      "title": "Semangka dan Kesepian di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Kesepian/kesepian-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.161182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sendok-garpu.md",
+      "title": "Perjamuan Sunyi dan Misteri Sendok Garpu",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.162083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sepatu.md",
+      "title": "Sepatu Kesepian di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.162083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Setrika.md",
+      "title": "Kehidupan Sosial dan Setrika Bernama Kevin",
+      "path": "chatgpt/benda/Kesepian/kesepian-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.163253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Sikat-Gigi.md",
+      "title": "Klub Sikat Gigi dan Kesepian Non-Filosofis",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.163253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Sisir.md",
+      "title": "Sisir yang Tak Pernah Dipinjamkan",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.164100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sofa.md",
+      "title": "Kesepian dan Sofa yang Terlalu Serius",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.164645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Sosis.md",
+      "title": "Sosis Kesepian di Kota yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.164645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Sprei.md",
+      "title": "Sprei Kesepian dan Misteri Panggilan yang Tak Terjawab",
+      "path": "chatgpt/benda/Kesepian/kesepian-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.164645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Susu-Kaleng.md",
+      "title": "Klub Kesepian dan Susu Kaleng",
+      "path": "chatgpt/benda/Kesepian/kesepian-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.165648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Tanaman-hias.md",
+      "title": "Perjuangan Seorang Kolektor Daun Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.165648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Filosofi Jam Istirahat",
+      "path": "chatgpt/benda/Kesepian/kesepian-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.166820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Teh-Hijau.md",
+      "title": "Klub Teh Hijau dan Misteri Kesendirian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.166820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Telur-Asin.md",
+      "title": "Misteri Kesepian di Balik Telur Asin",
+      "path": "chatgpt/benda/Kesepian/kesepian-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.166820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Tempe-Bacem.md",
+      "title": "Kesepian di Tengah Festival Tempe Bacem",
+      "path": "chatgpt/benda/Kesepian/kesepian-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.167822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Terompet.md",
+      "title": "Orkestra Kesepian di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.167822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Topi-Jerami.md",
+      "title": "Klub Topi Jerami dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.169091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Uang-receh.md",
+      "title": "Ketika Kesepian dan Uang Receh Menjadi Masalah Serius",
+      "path": "chatgpt/benda/Kesepian/kesepian-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.169091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Udang-Goreng.md",
+      "title": "Kafe Udang Goreng dan Misteri Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.169886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-Wortel.md",
+      "title": "Kesepian di Antara Ladang Wortel",
+      "path": "chatgpt/benda/Kesepian/kesepian-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.169886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-Yoghurt.md",
+      "title": "Yogurt di Tengah Kesendirian",
+      "path": "chatgpt/benda/Kesepian/kesepian-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.170888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-action-figure.md",
+      "title": "Strategi Kesepian Seorang Kolektor di Tengah Kegilaan",
+      "path": "chatgpt/benda/Kesepian/kesepian-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.170888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-akrobat.md",
+      "title": "Akrobat Kesepian di Atas Tali Kehidupan",
+      "path": "chatgpt/benda/Kesepian/kesepian-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.170888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-akuarium.md",
+      "title": "Penemuan Revolusioner di Balik Akuarium Kantor yang Sepele",
+      "path": "chatgpt/benda/Kesepian/kesepian-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.172242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-album-foto.md",
+      "title": "Foto-Foto yang Kehilangan Nama",
+      "path": "chatgpt/benda/Kesepian/kesepian-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.172755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-alien-miskroskopis.md",
+      "title": "Mikroba yang Kesepian di Puncak Evolusi",
+      "path": "chatgpt/benda/Kesepian/kesepian-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.172755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-alternatif-dari-internet.md",
+      "title": "Klub Perpustakaan Sunyi dan Revolusi Anti-Internet",
+      "path": "chatgpt/benda/Kesepian/kesepian-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.172755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-alun-alun.md",
+      "title": "Misteri Alun-Alun dan Pesta Kesepian Kolektif",
+      "path": "chatgpt/benda/Kesepian/kesepian-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.173756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-alur-cerita.md",
+      "title": "Klub Kesepian Paling Tidak Relevan di Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.174477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-anggota-DPR.md",
+      "title": "Sidang Kesepian di Ruang Ber-AC",
+      "path": "chatgpt/benda/Kesepian/kesepian-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.174477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-angin-ribut.md",
+      "title": "Strategi Bertahan Hidup di Tengah Kesepian dan Angin Ribut",
+      "path": "chatgpt/benda/Kesepian/kesepian-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.174477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-angin.md",
+      "title": "Misteri Kursi Angin dan Kesepian yang Tak Diundang",
+      "path": "chatgpt/benda/Kesepian/kesepian-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.175479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-anjing-laut.md",
+      "title": "Anjing Laut, Kesepian, dan Kejadian yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Kesepian/kesepian-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.175479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-arsip-digital.md",
+      "title": "Arsip Kesepian dan Perjalanan Mencari File yang Hilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.176929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-arsip-rahasia.md",
+      "title": "Arsip Kesepian di Lantai Empat Belas",
+      "path": "chatgpt/benda/Kesepian/kesepian-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.176929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-asam-cuka.md",
+      "title": "Klub Penyeduh Asam Cuka dan Misteri Salad Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.177888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Kesepian dan Kucing yang Terkait",
+      "path": "chatgpt/benda/Kesepian/kesepian-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.177888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-audisi-superhero.md",
+      "title": "Audisi Superhero di Kota Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.177888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-awan-mendung.md",
+      "title": "Klub Kesepian dan Awan Mendung",
+      "path": "chatgpt/benda/Kesepian/kesepian-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.179193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-ayam-goreng.md",
+      "title": "Ayam Goreng dan Klub Kesepian Rahasia",
+      "path": "chatgpt/benda/Kesepian/kesepian-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.179193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-badai-salju.md",
+      "title": "Salju Kesepian dan Koleksi Jaket yang Melawan Logika",
+      "path": "chatgpt/benda/Kesepian/kesepian-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.180196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bajak-laut.md",
+      "title": "Bajak Laut Penjaga Pulau Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.180196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-baju-baru.md",
+      "title": "Pakaian Kesepian Klub Eksklusif",
+      "path": "chatgpt/benda/Kesepian/kesepian-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.180196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-baju-bekas.md",
+      "title": "Toko Baju Bekas dan Perasaan yang Tersangkut di Saku",
+      "path": "chatgpt/benda/Kesepian/kesepian-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.181468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-baju-hazmat.md",
+      "title": "Baju Hazmat dan Kesepian di Balik Kaca",
+      "path": "chatgpt/benda/Kesepian/kesepian-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.181468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bakso.md",
+      "title": "Bakso Kesepian dan Malapetaka di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Kesepian/kesepian-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.182371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-balsem-gosok.md",
+      "title": "Balsem Gosok dan Strategi Melawan Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.182371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-banjir.md",
+      "title": "Banjir Kesepian di Desa Tergenang",
+      "path": "chatgpt/benda/Kesepian/kesepian-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.182371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Pemburu Kesunyian dan Gelas Anti-Gravitasi yang Tidak Berfungsi",
+      "path": "chatgpt/benda/Kesepian/kesepian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.183787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-barang-retro.md",
+      "title": "Klub Kesepian dan Mesin Ketik Tua",
+      "path": "chatgpt/benda/Kesepian/kesepian-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.183787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-barang-teraneh-yang-dijual-online.md",
+      "title": "Pria yang Membeli Sahabat dalam Botol",
+      "path": "chatgpt/benda/Kesepian/kesepian-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.184845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bayangan.md",
+      "title": "Bayangan Tuan Rimba yang Ingin Hidup Sendiri",
+      "path": "chatgpt/benda/Kesepian/kesepian-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.184845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bedak-talkum.md",
+      "title": "Kisah Pria Kesepian dan Bedak Talkum yang Memecahkan Masalah Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.184845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bekal-makanan.md",
+      "title": "Bekal Misterius dan Klub Kesepian Kantin",
+      "path": "chatgpt/benda/Kesepian/kesepian-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.186291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bekal-piknik.md",
+      "title": "Piknik Sendirian dan Misteri Sandwich Menghilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.186753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-belalang.md",
+      "title": "Kebun Belalang dan Kesunyian yang Menggelitik",
+      "path": "chatgpt/benda/Kesepian/kesepian-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.187277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-belanja-bulanan.md",
+      "title": "Hari Belanja yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.187782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-benda-luar-angkasa-supermassive.md",
+      "title": "Manusia yang Kesepian dan Lubang Hitam yang Terlalu Ramah",
+      "path": "chatgpt/benda/Kesepian/kesepian-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.187782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-berenang.md",
+      "title": "Kolam Renang Paling Sepi Sedunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.187782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-berita-dunia.md",
+      "title": "Klub Kesepian Internasional dan Konferensi Pers Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.189138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-berjalan-mundur.md",
+      "title": "Klub Pelancong Mundur yang Tak Terduga",
+      "path": "chatgpt/benda/Kesepian/kesepian-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.189138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-berkedip.md",
+      "title": "Seminar Sains yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Kesepian/kesepian-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.190140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-berkemah.md",
+      "title": "Perkemahan Terakhir Si Mizan",
+      "path": "chatgpt/benda/Kesepian/kesepian-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.190140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-berkeringat.md",
+      "title": "Klub Berkeringat di Tengah Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.191240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-berlari.md",
+      "title": "Marathon Melankolia dan Sepatu yang Hampir Normal",
+      "path": "chatgpt/benda/Kesepian/kesepian-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.191879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bernyanyi.md",
+      "title": "Paduan Suara Kesepian di Kota Tak Bernyanyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.191879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bersih-bersih-mingguan.md",
+      "title": "Klub Debu dan Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.192882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bersin.md",
+      "title": "Klub Bersin yang Misterius",
+      "path": "chatgpt/benda/Kesepian/kesepian-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.192882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-beruang.md",
+      "title": "Beruang Kesepian di Tepi Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.193712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bicara-cepat.md",
+      "title": "Diskusi Filosofis di Antara Rak-rak Supermarket",
+      "path": "chatgpt/benda/Kesepian/kesepian-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.193712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bintang-jatuh.md",
+      "title": "Klub Penonton Bintang Jatuh yang Tak Pernah Lihat Bintang Jatuh",
+      "path": "chatgpt/benda/Kesepian/kesepian-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.193712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bintang-laut.md",
+      "title": "Bintang Laut dan Kesepian di Kafe Tepi Pantai",
+      "path": "chatgpt/benda/Kesepian/kesepian-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.195090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-biografi.md",
+      "title": "Kisah Hidup Seorang Penulis Memoar yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.195090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bioluminescence.md",
+      "title": "Cahaya Kesepian di Danau Berkedip",
+      "path": "chatgpt/benda/Kesepian/kesepian-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.195090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-biskuit.md",
+      "title": "Klub Kesepian dan Biskuit",
+      "path": "chatgpt/benda/Kesepian/kesepian-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.196628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bisnis-kripto-abal-abal.md",
+      "title": "Pelajaran Berharga dari Koin Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.197183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Tengah Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.197735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-bonus-pembelian.md",
+      "title": "Promosi Sepi dan Paket Misterius",
+      "path": "chatgpt/benda/Kesepian/kesepian-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.197735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-buah-ara.md",
+      "title": "Sebuah Kesepian yang Tumbuh di Kebun Buah Ara",
+      "path": "chatgpt/benda/Kesepian/kesepian-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.198653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-buah-labu.md",
+      "title": "Klub Labu yang Tak Punya Anggota",
+      "path": "chatgpt/benda/Kesepian/kesepian-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.199216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-buah-segar.md",
+      "title": "Klub Mangga Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.199216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-budaya-amerika-americana.md",
+      "title": "Barisan Kursi Kosong dan Seorang Pria Bernama Earl",
+      "path": "chatgpt/benda/Kesepian/kesepian-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.199216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-budaya-jepang.md",
+      "title": "Klub Mie Ramen Kesepian di Kyoto",
+      "path": "chatgpt/benda/Kesepian/kesepian-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.200687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Firaun yang Tertukar",
+      "path": "chatgpt/benda/Kesepian/kesepian-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.201664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-budaya-mesopotamia-kuno.md",
+      "title": "Perjalanan Pahit Seorang Ahli Pahat yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.201664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-budaya-viking.md",
+      "title": "Saga Kopi Dingin dan Kerinduan Viking",
+      "path": "chatgpt/benda/Kesepian/kesepian-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.202628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Sendiri Tanpa Instruksi",
+      "path": "chatgpt/benda/Kesepian/kesepian-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.203192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-bulan-purnama.md",
+      "title": "Malam di Bawah Terang Bulan",
+      "path": "chatgpt/benda/Kesepian/kesepian-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.203192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-burung-bangau.md",
+      "title": "Burung Bangau dan Kesepian di Tepi Danau",
+      "path": "chatgpt/benda/Kesepian/kesepian-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.203192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-burung-merak.md",
+      "title": "Burung Merak di Balkon Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.204691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Kerajaan Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.204691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-burung-pemakan-bangkai.md",
+      "title": "Pelatih Burung Pemakan Bangkai yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.204691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-burung-unta.md",
+      "title": "Burung Unta yang Kehilangan Arah",
+      "path": "chatgpt/benda/Kesepian/kesepian-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.206292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-cabai.md",
+      "title": "Cabai, Kesepian, dan Klub Rahasia di Bawah Tanah",
+      "path": "chatgpt/benda/Kesepian/kesepian-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.206873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-catatan-kecil.md",
+      "title": "Strategi Catatan Kecil dan Kesepian yang Tak Pernah Disangka",
+      "path": "chatgpt/benda/Kesepian/kesepian-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.207469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-cegukan.md",
+      "title": "Klub Cegukan Terisolasi dan Misteri yang Menggelegak",
+      "path": "chatgpt/benda/Kesepian/kesepian-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.208057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-cerita-The-Lord-of-the-Rings.md",
+      "title": "Klub Kesepian dan Cincin yang Terlalu Berat",
+      "path": "chatgpt/benda/Kesepian/kesepian-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.208566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-cerita-pendek.md",
+      "title": "Ketika Laba-Laba Menjadi Konsultan Kehidupan",
+      "path": "chatgpt/benda/Kesepian/kesepian-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.209123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-cerobong-asap.md",
+      "title": "Cerobong Asap dan Pria yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Kesepian/kesepian-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.209123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-daging-sapi-wagyu-termahal.md",
+      "title": "Petualangan Sepotong Wagyu dan Lelaki Kesepian di Sebuah Restoran Mewah",
+      "path": "chatgpt/benda/Kesepian/kesepian-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.209123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-danau.md",
+      "title": "Petunjuk Misterius di Danau Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.210509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-daur-ulang.md",
+      "title": "Petualangan Tukang Sampah yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.210946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-desain-font.md",
+      "title": "Klub Tipografi dan Kesepian Seorang Typomaniac",
+      "path": "chatgpt/benda/Kesepian/kesepian-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.211536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-desain-logo.md",
+      "title": "Logo Kesepian di Kota yang Sibuk",
+      "path": "chatgpt/benda/Kesepian/kesepian-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.212096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-dinding-tembok.md",
+      "title": "Kisah Dinding Tembok dan Lelaki yang Mencintai Jarak",
+      "path": "chatgpt/benda/Kesepian/kesepian-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.212676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-donasisumbangan.md",
+      "title": "Klub Kesepian dan Koin Amal",
+      "path": "chatgpt/benda/Kesepian/kesepian-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.213182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-dosen-filsafat.md",
+      "title": "Seminar Kesepian di Tengah Keramaian",
+      "path": "chatgpt/benda/Kesepian/kesepian-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.213182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-drama-berseri.md",
+      "title": "Kesedihan Tidak Pernah Naik Lift",
+      "path": "chatgpt/benda/Kesepian/kesepian-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.213182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-drama-sekolah.md",
+      "title": "Klub Rahasia untuk Orang-Orang yang Tidak Pernah Dibutuhkan",
+      "path": "chatgpt/benda/Kesepian/kesepian-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.214513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-drum-alat-musik.md",
+      "title": "Drummer yang Terjebak dalam Ruang Hening",
+      "path": "chatgpt/benda/Kesepian/kesepian-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.214513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ekonomi-global.md",
+      "title": "Kesepian Seorang Konsultan Ekonomi dan Keberadaan Sandwich yang Tidak Layak",
+      "path": "chatgpt/benda/Kesepian/kesepian-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.215543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-ensiklopedia.md",
+      "title": "Pustakawan Kesepian dan Ensiklopedia Terlarang",
+      "path": "chatgpt/benda/Kesepian/kesepian-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.215543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-es-krim.md",
+      "title": "Kesunyian di Balik Kedai Es Krim Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.216609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-es-teh.md",
+      "title": "Peristiwa Aneh di Kafe Pojok Jalan",
+      "path": "chatgpt/benda/Kesepian/kesepian-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.216609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-etalase-toko.md",
+      "title": "Kaca Etalase dan Kesepian Pak Roni",
+      "path": "chatgpt/benda/Kesepian/kesepian-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.217672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-fairytaledongeng.md",
+      "title": "Pangeran Kesepian dan Klub Dongeng yang Tidak Nyata",
+      "path": "chatgpt/benda/Kesepian/kesepian-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.217672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-fans-club.md",
+      "title": "Klub Pengagum Satu Orang yang Terlalu Antusias",
+      "path": "chatgpt/benda/Kesepian/kesepian-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.218699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Kesepian di Pantai Waiska",
+      "path": "chatgpt/benda/Kesepian/kesepian-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.218699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-film-berbiaya-murah.md",
+      "title": "Produksi Film dan Kursi Kosong yang Tidak Pernah Berbohong",
+      "path": "chatgpt/benda/Kesepian/kesepian-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.219854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-film-kartun.md",
+      "title": "Klub Kartun dan Kesepian yang Tak Terduga",
+      "path": "chatgpt/benda/Kesepian/kesepian-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.220351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-firaun-mesir.md",
+      "title": "Firaun Sepi Dalam Tanah Liat",
+      "path": "chatgpt/benda/Kesepian/kesepian-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.220843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-fosil.md",
+      "title": "Fosil yang Mengintip Masa Kini",
+      "path": "chatgpt/benda/Kesepian/kesepian-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.220843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-funitur-jenis-baru.md",
+      "title": "Sebuah Kursi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kesepian/kesepian-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.221745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-galaksi-bintang.md",
+      "title": "Layanan Konsultasi Bintang Kecewa",
+      "path": "chatgpt/benda/Kesepian/kesepian-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.222307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-game-komputer.md",
+      "title": "Game yang Selalu Bisa Menangis",
+      "path": "chatgpt/benda/Kesepian/kesepian-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.222307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-gang-kecil.md",
+      "title": "Misteri Tidak Penting di Gang Terpencil",
+      "path": "chatgpt/benda/Kesepian/kesepian-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.222307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-garam-himalaya.md",
+      "title": "Perburuan Garam Himalaya yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.223907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gas-mulia.md",
+      "title": "Gas Bangsawan dan Klub Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.224407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gaun-malam.md",
+      "title": "Gaun Malam Biru dan Kesepian Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.224906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gaya-hidup-alternatif.md",
+      "title": "Klub Kesepian dan Sandal Terbang",
+      "path": "chatgpt/benda/Kesepian/kesepian-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.225415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gaya-potongan-rambut.md",
+      "title": "Salon Sunyi dan Potongan Rambut Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.225415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dan Kesepian yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kesepian/kesepian-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.226396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-gelembung-sabun.md",
+      "title": "Kesunyian di Balik Festival Sabun Tahunan",
+      "path": "chatgpt/benda/Kesepian/kesepian-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.226894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-geografi.md",
+      "title": "Peta Kesepian dan Kota Datar",
+      "path": "chatgpt/benda/Kesepian/kesepian-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.226894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-gerakan-lambat.md",
+      "title": "Klub Orang Terlambat yang Terlalu Cepat",
+      "path": "chatgpt/benda/Kesepian/kesepian-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.227895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-gerhana-bulan.md",
+      "title": "Klub Bulan dan Gerhana yang Salah Jadwal",
+      "path": "chatgpt/benda/Kesepian/kesepian-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.227895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gerimis.md",
+      "title": "Gerimis yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kesepian/kesepian-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.227895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gitar.md",
+      "title": "Gitar yang Mengubah Nasib (Tapi Tidak Bicara, Tenang Saja)",
+      "path": "chatgpt/benda/Kesepian/kesepian-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.229444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Celana Khaki",
+      "path": "chatgpt/benda/Kesepian/kesepian-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.229977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gosip-selebriti.md",
+      "title": "Klub Rahasia Tukang Gosip dan Orang-Orang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.230524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-gunung-berapi.md",
+      "title": "Seorang Pria dan Gunung Berapi yang Salah Paham",
+      "path": "chatgpt/benda/Kesepian/kesepian-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.230524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-halilintar.md",
+      "title": "Petir Kesepian di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Kesepian/kesepian-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.230524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-halte-bus.md",
+      "title": "Halte Bus dan Kegagalan Percakapan Cinta",
+      "path": "chatgpt/benda/Kesepian/kesepian-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.232178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-hantu.md",
+      "title": "Klub Hantu yang Tidak Laku",
+      "path": "chatgpt/benda/Kesepian/kesepian-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.232790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-harapan.md",
+      "title": "Sebuah Toko Sepi di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.232790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-harmonika.md",
+      "title": "Harmoni Kesepian di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Kesepian/kesepian-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.232790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-harta-karun.md",
+      "title": "Pulau Kesepian dan Peta yang Suka Bersembunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.234183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-helm.md",
+      "title": "Helm Kesepian di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.234632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-hewan-purba.md",
+      "title": "Dino di Sudut Taman, Kesepian yang Tak Terduga",
+      "path": "chatgpt/benda/Kesepian/kesepian-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.235194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-hujan-es.md",
+      "title": "Kedai Kopi yang Selalu Salah Menyebut Nama Pelanggan",
+      "path": "chatgpt/benda/Kesepian/kesepian-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.235741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-hukum-fisika.md",
+      "title": "Ketika Hukum Gravitasi Membuatmu Merasa Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.235741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet yang Kehilangan Identitas",
+      "path": "chatgpt/benda/Kesepian/kesepian-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.236745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-hutan-lebat.md",
+      "title": "Petualangan Luar Biasa Pak Gun di Hutan Lebat",
+      "path": "chatgpt/benda/Kesepian/kesepian-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.236745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-hutan-yang-lebat.md",
+      "title": "Petualangan Sendu Seorang Tukang Peta di Hutan yang Tidak Pernah Beres",
+      "path": "chatgpt/benda/Kesepian/kesepian-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.236745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ikan-asin.md",
+      "title": "Hari Ketika Kesepian Bertemu dengan Ikan Asin",
+      "path": "chatgpt/benda/Kesepian/kesepian-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.238187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-ikan-hias.md",
+      "title": "Akuarium Kosong dan Lelaki yang Memesan Empati",
+      "path": "chatgpt/benda/Kesepian/kesepian-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.238700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-ikan-hiu.md",
+      "title": "Hiu di Kolam Renang yang Salah",
+      "path": "chatgpt/benda/Kesepian/kesepian-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.239278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ikan-mas.md",
+      "title": "Hidup Kesepian Seorang Penghuni Akuarium",
+      "path": "chatgpt/benda/Kesepian/kesepian-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.239863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-isi-dompet.md",
+      "title": "Dompet Kosong dan Kafe Paling Sepi di Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.239863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-isi-kulkas.md",
+      "title": "Isi Kulkas dan Sebuah Rencana yang Gagal Total",
+      "path": "chatgpt/benda/Kesepian/kesepian-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.240842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-isyarat-tangan.md",
+      "title": "Kursus Isyarat Tangan untuk Kaum Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.240842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-iuran-warga.md",
+      "title": "Klub Kesepian dan Iuran Warga",
+      "path": "chatgpt/benda/Kesepian/kesepian-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.240842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-jalan-buntu.md",
+      "title": "Klub Diskusi Tak Ada Jalan Keluar",
+      "path": "chatgpt/benda/Kesepian/kesepian-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.242190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-jasa-pencucian.md",
+      "title": "Pelanggan Terakhir di Laundry Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.242190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Kesepian Tuan Fadli",
+      "path": "chatgpt/benda/Kesepian/kesepian-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.243416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-joged-dangdut.md",
+      "title": "Dangdut dan Kesepian di Balik Kaca Spion",
+      "path": "chatgpt/benda/Kesepian/kesepian-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.243924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-junk-food.md",
+      "title": "Strategi Rahasia Melawan Kesepian di Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Kesepian/kesepian-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.244441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kabut-tebal.md",
+      "title": "Kabut Misterius di Desa Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.244441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kacamata-baca.md",
+      "title": "Klub Kacamata yang Melihat Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.245388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kacamata.md",
+      "title": "Kacamata Kesepian dan Klub Rahasia Orang-Orang Rabun",
+      "path": "chatgpt/benda/Kesepian/kesepian-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.245388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kaligrafi.md",
+      "title": "Guru Kaligrafi yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Kesepian/kesepian-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.245388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kamus.md",
+      "title": "Kamus Besar Kesepian dan Keabsurdan",
+      "path": "chatgpt/benda/Kesepian/kesepian-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.246390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Teori Kesepian Besar-Besaran",
+      "path": "chatgpt/benda/Kesepian/kesepian-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.246390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kantong-baju.md",
+      "title": "Kegelisahan Pria Berkantong Banyak",
+      "path": "chatgpt/benda/Kesepian/kesepian-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.247689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kapal-karam.md",
+      "title": "Petualangan Kesendirian di Pulau Dengan Satu Penduduk",
+      "path": "chatgpt/benda/Kesepian/kesepian-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.248130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Keanehan Kursus Mencari Teman",
+      "path": "chatgpt/benda/Kesepian/kesepian-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.248130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kapal-selam.md",
+      "title": "Kapal Selam dan Kesepian di Dasar Laut",
+      "path": "chatgpt/benda/Kesepian/kesepian-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.248130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-karakter-NPC.md",
+      "title": "Klub Kesepian NPC di Taman Digital",
+      "path": "chatgpt/benda/Kesepian/kesepian-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.249132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kaset-pita.md",
+      "title": "Klub Kaset Pita yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.249936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-keadaan-distopia.md",
+      "title": "Mencicipi Kesepian di Kota yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Kesepian/kesepian-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.249936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-keadaan-utopia.md",
+      "title": "Kota yang Terlalu Bahagia",
+      "path": "chatgpt/benda/Kesepian/kesepian-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.250938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kebahagiaan.md",
+      "title": "Klub Pecinta Kesendirian yang Penuh Kehangatan",
+      "path": "chatgpt/benda/Kesepian/kesepian-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.250938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kebijakan-pajak-baru.md",
+      "title": "Pajak Kesepian dan Kursi yang Tak Pernah Ditempati",
+      "path": "chatgpt/benda/Kesepian/kesepian-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.250938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kebingungan.md",
+      "title": "Konspirasi Kucing di Tengah Kesendirian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.252273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kebosanan.md",
+      "title": "Komunitas Perokok Udara dan Kursi yang Tak Pernah Diduduki",
+      "path": "chatgpt/benda/Kesepian/kesepian-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.252273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kebun-sayur.md",
+      "title": "Kesepian di Balik Pagar Taman",
+      "path": "chatgpt/benda/Kesepian/kesepian-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.252273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kecambah.md",
+      "title": "Kecambah Kesepian di Tengah Kafe Vegan",
+      "path": "chatgpt/benda/Kesepian/kesepian-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.253640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kedinginan.md",
+      "title": "Klub Mantel di Tengah Gurun Salju",
+      "path": "chatgpt/benda/Kesepian/kesepian-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.253640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kegalauan.md",
+      "title": "Petualangan Melankolis di Toko Roti yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.254643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kegiatan-merambah-pantai.md",
+      "title": "Kisah Kesepian dan Ketidakmungkinan di Pantai Pasir Biru",
+      "path": "chatgpt/benda/Kesepian/kesepian-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.255091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kehabisan-persediaan.md",
+      "title": "Toko Kelontong Terakhir dan Kejutan di Rak Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.255091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kehausan.md",
+      "title": "Kehausan yang Nyaris Filosofis",
+      "path": "chatgpt/benda/Kesepian/kesepian-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.256093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kehidupan-santai.md",
+      "title": "Klub Kesepian di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Kesepian/kesepian-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.256093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kekenyangan.md",
+      "title": "Restoran Penuh, Hati Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.256093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kelaparan.md",
+      "title": "Klub Makan Siang yang Tak Pernah Makan Siang",
+      "path": "chatgpt/benda/Kesepian/kesepian-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.257094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kelelawar.md",
+      "title": "Seminar Kesepian dan Kelelawar",
+      "path": "chatgpt/benda/Kesepian/kesepian-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.257912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kelomanghermit-crab.md",
+      "title": "Kisah Herman dan Kegelisahan Tempurungnya",
+      "path": "chatgpt/benda/Kesepian/kesepian-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.257912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kendang-alat-musik.md",
+      "title": "Kesepian Seorang Tukang Kendang di Kota Tanpa Irama",
+      "path": "chatgpt/benda/Kesepian/kesepian-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.257912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kepanasan.md",
+      "title": "Panasnya Kesendirian dan Keajaiban Es Krim yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kesepian/kesepian-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.258914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kepiting.md",
+      "title": "Kepiting dan Kesepian di Pantai yang Salah",
+      "path": "chatgpt/benda/Kesepian/kesepian-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.259703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Sepi di Warung Pinggir Pantai",
+      "path": "chatgpt/benda/Kesepian/kesepian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.259703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-keripik.md",
+      "title": "Misteri Besar di Balik Keripik yang Selalu Sendirian",
+      "path": "chatgpt/benda/Kesepian/kesepian-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.259703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kerupuk.md",
+      "title": "Strategi Rahasia Kerupuk Malam Minggu",
+      "path": "chatgpt/benda/Kesepian/kesepian-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.261133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kisah-petualangan.md",
+      "title": "Klub Pecinta Kesepian dan Kambing yang Hilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.261133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kliping-berita.md",
+      "title": "Klub Kliping yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.262134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-koboi.md",
+      "title": "Koboi Kesepian dan Kode Etik Paling Absurd di Gurun Kaktus",
+      "path": "chatgpt/benda/Kesepian/kesepian-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.262134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-koleksi-perangko.md",
+      "title": "Klub Perangko Kesepian dan Misteri Amplop yang Tidak Pernah Terkirim",
+      "path": "chatgpt/benda/Kesepian/kesepian-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.262134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kombinasi-warna.md",
+      "title": "Klub Rahasia Cat Dinding",
+      "path": "chatgpt/benda/Kesepian/kesepian-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.263134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-komputer-kuantum.md",
+      "title": "Kesendirian Seorang Teknisi dan Rahasia Komputer Kuantum",
+      "path": "chatgpt/benda/Kesepian/kesepian-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.263927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kopi-instan.md",
+      "title": "Kopi Instan dan Klub Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.263927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kosmetik.md",
+      "title": "Lipstik Merah dan Kafe Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.264930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kota-bawah-tanah.md",
+      "title": "Kota Sepi di Bawah Tanah yang Selalu Ramai",
+      "path": "chatgpt/benda/Kesepian/kesepian-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.264930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kriteria-barang-mewah.md",
+      "title": "Kursi Emas dan Kesepian yang Elegan",
+      "path": "chatgpt/benda/Kesepian/kesepian-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.264930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kuda-terbang.md",
+      "title": "Kesepian di Langit dan Misteri Kuda Terbang",
+      "path": "chatgpt/benda/Kesepian/kesepian-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.266157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kuliner-ekstrim.md",
+      "title": "Resep Rahasia di Tengah Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.266157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kunang-kunang.md",
+      "title": "Kesepian di Tengah Festival Kunang-Kunang",
+      "path": "chatgpt/benda/Kesepian/kesepian-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.267160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-kura-kura.md",
+      "title": "Kura-Kura yang Tidak Tergesa-Tergesa Menjelajahi Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.267644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Kesepian yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kesepian/kesepian-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.267644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lagu-pengantar-tidur.md",
+      "title": "Lembaga Penelitian Kesepian dan Kasur Bernyanyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.268646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-lampu-hemat-energi.md",
+      "title": "Rahasia Lampu Hemat Energi dan Kehidupan Sosial yang Hilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.268997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Hampir Mempunyai Tujuan",
+      "path": "chatgpt/benda/Kesepian/kesepian-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.268997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lauk-pauk.md",
+      "title": "Kesepian, Sambal, dan Sepiring Nasi Panas",
+      "path": "chatgpt/benda/Kesepian/kesepian-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.269999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-laut-dalam.md",
+      "title": "Penyelam yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Kesepian/kesepian-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.269999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-lelucon.md",
+      "title": "Klub Kesepian di Kursi Pijat",
+      "path": "chatgpt/benda/Kesepian/kesepian-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.269999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lemari-besi.md",
+      "title": "Kesepian di Dalam Lemari Besi dan Teori Sepatu Hilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.270999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-libur-panjang.md",
+      "title": "Libur Panjang yang Memalukan",
+      "path": "chatgpt/benda/Kesepian/kesepian-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.271670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-lorong-bawah-tanah.md",
+      "title": "Lorong Panjang Bernama Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.271670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lukisan-abstrak.md",
+      "title": "Seorang Pelukis dan Kursi Kosong di Pameran Seni",
+      "path": "chatgpt/benda/Kesepian/kesepian-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.271670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Kesepian Abadi",
+      "path": "chatgpt/benda/Kesepian/kesepian-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.273002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-lumba-lumba.md",
+      "title": "Klub Lumba-Lumba dan Kesepian yang Tak Terduga",
+      "path": "chatgpt/benda/Kesepian/kesepian-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.273516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-lupa.md",
+      "title": "Klub Pecinta Kaktus yang Tak Pernah Ingat Pertemuan",
+      "path": "chatgpt/benda/Kesepian/kesepian-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.273516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-makan.md",
+      "title": "Klub Makan Sendiri Tanpa Rasa Bersalah",
+      "path": "chatgpt/benda/Kesepian/kesepian-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.273516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-makanan-fermentasi.md",
+      "title": "Klub Keju Sunyi di Bawah Tanah",
+      "path": "chatgpt/benda/Kesepian/kesepian-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.275003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mandi.md",
+      "title": "Shower dan Sebuah Panduan Filosofis yang Tidak Diminta",
+      "path": "chatgpt/benda/Kesepian/kesepian-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.275003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-manusia-masa-depan.md",
+      "title": "Petualangan Satu-Satunya Manusia dengan Banyak Teman Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.275003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-manusia-purba.md",
+      "title": "Sebuah Gua dan Seorang Lelaki yang Tidak Mengerti Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.276262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-marketing.md",
+      "title": "Strategi Pemasaran Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.276262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-martabak.md",
+      "title": "Martabak dan Rencana Besar Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.277264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mata-uang-kuno.md",
+      "title": "Koin Keramat di Kafe Paling Sepi Sedunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.277264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-matahari-terbenam.md",
+      "title": "Lembayung Kesepian di Bukit Pelipur Lara",
+      "path": "chatgpt/benda/Kesepian/kesepian-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.277264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-matahari-terbit.md",
+      "title": "Sarapan Kesepian di Tepi Matahari Terbit",
+      "path": "chatgpt/benda/Kesepian/kesepian-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.278756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-matematika.md",
+      "title": "Persamaan Kesepian X dan Y",
+      "path": "chatgpt/benda/Kesepian/kesepian-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.278756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-memasak.md",
+      "title": "Ketika Kesepian Bertemu Dapur",
+      "path": "chatgpt/benda/Kesepian/kesepian-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.278756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-membaca-terbalik.md",
+      "title": "Misteri Membaca dari Akhir ke Awal",
+      "path": "chatgpt/benda/Kesepian/kesepian-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.280301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-membaca.md",
+      "title": "Perpustakaan Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.280301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-mengantuk.md",
+      "title": "Klub Insomnia dan Misteri Kantin 24 Jam",
+      "path": "chatgpt/benda/Kesepian/kesepian-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.281287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mengetik.md",
+      "title": "Kesepian Typis di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.281287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-menguap-ngantuk.md",
+      "title": "Klub Rahasia untuk Orang-Orang yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Kesepian/kesepian-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.282320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-mental-baja.md",
+      "title": "Dalam Sepi Ada Kursus Keberanian",
+      "path": "chatgpt/benda/Kesepian/kesepian-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.282320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mikroskop.md",
+      "title": "Mikroskop di Ruang Tunggu Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.282320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-mimpi-buruk.md",
+      "title": "Klub Mimpi Buruk dan Kursi Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.283322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mimpi.md",
+      "title": "Klub Insomnia dan Rahasia di Balik Mimpi",
+      "path": "chatgpt/benda/Kesepian/kesepian-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.283322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-miniatur-hewan-plastik.md",
+      "title": "Pertemuan Tak Disengaja di Klub Kolektor Miniatur",
+      "path": "chatgpt/benda/Kesepian/kesepian-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.284635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-minuman-non-alkohol.md",
+      "title": "Klub Minuman Tanpa Kesedihan",
+      "path": "chatgpt/benda/Kesepian/kesepian-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.285147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-minuman-soda.md",
+      "title": "Kesepian yang Berkarbonasi",
+      "path": "chatgpt/benda/Kesepian/kesepian-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.285147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-minyak-angin.md",
+      "title": "Petualangan Minyak Angin dan Pencari Teman",
+      "path": "chatgpt/benda/Kesepian/kesepian-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.286105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Kesepian di Ruang Tunggu Reparasi",
+      "path": "chatgpt/benda/Kesepian/kesepian-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.286105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-msg-monosodium-glutamat.md",
+      "title": "MSG dan Keajaiban di Kafe Paling Sepi Sedunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.287049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-mumi-mesir.md",
+      "title": "Ketika Kesepian Bertemu Mumi",
+      "path": "chatgpt/benda/Kesepian/kesepian-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.287638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-musik-instrumental.md",
+      "title": "Sonata Kesepian di Ruang Tunggu",
+      "path": "chatgpt/benda/Kesepian/kesepian-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.287638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-musim-gugur.md",
+      "title": "Daun Gugur dan Klub Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.288641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-nada-musik.md",
+      "title": "Konser Tunggal di Antara Ketiadaan",
+      "path": "chatgpt/benda/Kesepian/kesepian-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.289005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-nafsu-makan.md",
+      "title": "Program Diet Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Kesepian/kesepian-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.289005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-nasi.md",
+      "title": "Nasi dan Keheningan yang Terlalu Nyaring",
+      "path": "chatgpt/benda/Kesepian/kesepian-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.290007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-naskah-kuno.md",
+      "title": "Manuskrip Kesepian di Lantai Dua Perpustakaan",
+      "path": "chatgpt/benda/Kesepian/kesepian-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.290411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-nelayan.md",
+      "title": "Misteri Nelayan dan Laut yang Tidak Pernah Tenang",
+      "path": "chatgpt/benda/Kesepian/kesepian-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.290411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-nostalgia.md",
+      "title": "Klub Rahasia Para Mantan Pemilik Payung",
+      "path": "chatgpt/benda/Kesepian/kesepian-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.291394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-novel-klasik.md",
+      "title": "Klub Kesepian dan Kejahatan Sastra yang Tidak Terpecahkan",
+      "path": "chatgpt/benda/Kesepian/kesepian-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.291978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-obat-batuk-sirup.md",
+      "title": "Klub Sirup Batuk dan Kesunyian yang Membahana",
+      "path": "chatgpt/benda/Kesepian/kesepian-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.291978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-obat-nyamuk.md",
+      "title": "Seorang Pria dan Obat Nyamuk di Tengah Kesepian Eksistensial yang Sederhana",
+      "path": "chatgpt/benda/Kesepian/kesepian-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.293008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-olahraga-tinju.md",
+      "title": "Klub Tinju di Pojok yang Sunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.293008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-otak-yang-cerdas.md",
+      "title": "Diskusi Rahasia di Balik Rak Buku",
+      "path": "chatgpt/benda/Kesepian/kesepian-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.293008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Keong Super Cepat dan Misteri Kesepian di Tengah Desa",
+      "path": "chatgpt/benda/Kesepian/kesepian-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.294406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-papan-reklame.md",
+      "title": "Ketika Kesepian Menyewa Sebuah Billboard",
+      "path": "chatgpt/benda/Kesepian/kesepian-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.294974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-paracetamol.md",
+      "title": "Sendok Takdir di Pintu Apotek",
+      "path": "chatgpt/benda/Kesepian/kesepian-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.294974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pasar-tradisional.md",
+      "title": "Strategi Pasar Sunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.295888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pedang-plastik.md",
+      "title": "Kesedihan Seorang Ksatria Plastik di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.296455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pejalan-kaki.md",
+      "title": "Sebuah Jalan Raya untuk Satu Orang",
+      "path": "chatgpt/benda/Kesepian/kesepian-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.296455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pelangi-sore.md",
+      "title": "Petualangan Tidak Disengaja di Klub Peminat Pelangi Sore",
+      "path": "chatgpt/benda/Kesepian/kesepian-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.296455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pembaca-berita.md",
+      "title": "Pembaca Berita dengan Keheningan yang Keras",
+      "path": "chatgpt/benda/Kesepian/kesepian-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.297937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-penemuan-bersejarah.md",
+      "title": "Kebohongan Arkeolog dan Kursi Lapangannya",
+      "path": "chatgpt/benda/Kesepian/kesepian-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.298506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pengetahuan-trivia.md",
+      "title": "Klub Trivia Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.298506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-penggemukan-ternak.md",
+      "title": "Peternakan Sunyi dan Misteri Daging Kembar",
+      "path": "chatgpt/benda/Kesepian/kesepian-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.299501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-penghuni-apartemen.md",
+      "title": "Misteri Lonceng yang Tak Pernah Berbunyi",
+      "path": "chatgpt/benda/Kesepian/kesepian-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.299501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-penghuni-gua.md",
+      "title": "Gua Kesepian dan Rahasia Tamu Tak Diundang",
+      "path": "chatgpt/benda/Kesepian/kesepian-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.300503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-penjual-kaki-lima.md",
+      "title": "Penjual Bakso yang Menjual Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.300503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-penyakit-karangan.md",
+      "title": "Klub Penyakit Langka dan Kesepian Kolektif",
+      "path": "chatgpt/benda/Kesepian/kesepian-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.300503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-penyu.md",
+      "title": "Kisah Penyu dan Pria yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Kesepian/kesepian-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.301739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-perang-makanan.md",
+      "title": "Kesunyian di Tengah Perang Sendok dan Garpu",
+      "path": "chatgpt/benda/Kesepian/kesepian-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.301739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.301739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-perbaikan-jalan.md",
+      "title": "Pertemuan di Jalan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Kesepian/kesepian-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.303198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-perbaikan-rumah.md",
+      "title": "Sebuah Rumah dan Seorang Pria yang Terlalu Serius",
+      "path": "chatgpt/benda/Kesepian/kesepian-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.303198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-percabangan-jalan-yang-membingungkan.md",
+      "title": "Ketika Jalan Berbicara dalam Bahasa Tanda",
+      "path": "chatgpt/benda/Kesepian/kesepian-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.304220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-perikanan.md",
+      "title": "Kesepian di Tengah Kerajaan Umpan",
+      "path": "chatgpt/benda/Kesepian/kesepian-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.304741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-perisa-makanan-buatan.md",
+      "title": "Aroma Kesepian dan Rahasia Perisa Buatan",
+      "path": "chatgpt/benda/Kesepian/kesepian-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.305250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-perjalaman-antariksa.md",
+      "title": "Kapten Tersesat di Lintasan Antariksa",
+      "path": "chatgpt/benda/Kesepian/kesepian-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.305250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-perjalanan-darat.md",
+      "title": "Petualangan Sebuah Mobil yang Tidak Pernah Ingin Sampai",
+      "path": "chatgpt/benda/Kesepian/kesepian-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.306253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-perjalanan-laut.md",
+      "title": "Kapal Penjelajah Sunyi dan Misi Mencari Warna Biru",
+      "path": "chatgpt/benda/Kesepian/kesepian-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.306253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-perjalanan-udara.md",
+      "title": "Kesepian di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Kesepian/kesepian-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.306253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-permainan-kartu.md",
+      "title": "Klub Solitaire dan Pepaya Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.307836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-permainan-sulap.md",
+      "title": "Pesulap di Tengah Ketiadaan Penonton",
+      "path": "chatgpt/benda/Kesepian/kesepian-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.307836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-permainan-ular-tangga.md",
+      "title": "Ular Tangga Kesepian dan Strategi yang Tidak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Kesepian/kesepian-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.308838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-permen-coklat.md",
+      "title": "Perjalanan Coklat yang Terlalu Sendu",
+      "path": "chatgpt/benda/Kesepian/kesepian-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.308838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-permen-rasa-baru.md",
+      "title": "Pabrik Permen dan Kesepian Rasa Lemon",
+      "path": "chatgpt/benda/Kesepian/kesepian-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.308838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-persaingan-antar-kementrian.md",
+      "title": "Strategi Mengatasi Kesepian dengan Kompetisi Kementerian",
+      "path": "chatgpt/benda/Kesepian/kesepian-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.310169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Persatuan Antara Bebek dan Kucing",
+      "path": "chatgpt/benda/Kesepian/kesepian-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.310169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Botani Patah Hati dan Keajaiban Pisang-Kaktus",
+      "path": "chatgpt/benda/Kesepian/kesepian-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.311172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pesawat-antik.md",
+      "title": "Petualangan Terisolasi di Tengah Mesin Melankolis",
+      "path": "chatgpt/benda/Kesepian/kesepian-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.311172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pesta-tidak-jelas.md",
+      "title": "Undangan Misterius di Malam yang Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.312237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-peta-dunia.md",
+      "title": "Petualangan Kartografis yang Sangat Tidak Disengaja",
+      "path": "chatgpt/benda/Kesepian/kesepian-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.312237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-petir-menyambar.md",
+      "title": "Klub Petir dan Kesepian di Puncak Bukit",
+      "path": "chatgpt/benda/Kesepian/kesepian-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.313217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-piano.md",
+      "title": "Konser Tunggal di Tengah Kesunyian",
+      "path": "chatgpt/benda/Kesepian/kesepian-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.313217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pikiran.md",
+      "title": "Pikiran Sunyi di Tengah Konferensi Kopi",
+      "path": "chatgpt/benda/Kesepian/kesepian-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.314129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Klub Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.314129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-piring-terbang.md",
+      "title": "Piring Terbang dan Sepi di Tepi Ladang Jagung",
+      "path": "chatgpt/benda/Kesepian/kesepian-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.314129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pisau.md",
+      "title": "Pisau yang Membuat Orang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.315131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pistol-air.md",
+      "title": "Kisah Kesepian dan Duel Pistol Air di Taman Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.315131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-pizza.md",
+      "title": "Pizza dan Kursus Mengatasi Kesepian untuk Orang-Orang yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Kesepian/kesepian-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.316353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-plester-luka.md",
+      "title": "Plester Super dan Toko Kelontong yang Melankolis",
+      "path": "chatgpt/benda/Kesepian/kesepian-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.316353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Pria yang Tak Pernah Diajak Ngobrol",
+      "path": "chatgpt/benda/Kesepian/kesepian-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.316353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-politik-nasional.md",
+      "title": "Pemimpin Kesepian dan Kursi yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kesepian/kesepian-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.317681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pomade.md",
+      "title": "Kesepian Seorang Tukang Pomade",
+      "path": "chatgpt/benda/Kesepian/kesepian-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.317681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-poster-pengumuman.md",
+      "title": "Kampanye Kesepian dan Poster Misterius di Kios Roti",
+      "path": "chatgpt/benda/Kesepian/kesepian-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.318704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Rasa Sepi yang Tumbuh",
+      "path": "chatgpt/benda/Kesepian/kesepian-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.318704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-procrastination.md",
+      "title": "Hari Ketika Procrastination Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.318704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-protein-shake.md",
+      "title": "Kesendirian di Tengah Pesta Protein Shake",
+      "path": "chatgpt/benda/Kesepian/kesepian-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.320016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-pupuk-kandang.md",
+      "title": "Sebuah Kesunyian di Ladang Berlumpur",
+      "path": "chatgpt/benda/Kesepian/kesepian-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.320016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-putri-duyung.md",
+      "title": "Putri Duyung dan Kursus Keterampilan Sosial di Kolam Renang Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.321018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rakit.md",
+      "title": "Rakit Kesepian yang Menolak Tenggelam",
+      "path": "chatgpt/benda/Kesepian/kesepian-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.321018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Baru dan Pria Paling Sepi di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.322019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-rambut-palsu.md",
+      "title": "Klub Rahasia Rambut Palsu dan Kesepian yang Menggila",
+      "path": "chatgpt/benda/Kesepian/kesepian-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.322476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ramuan-minuman.md",
+      "title": "Minuman Kesepian dan Klub Rahasia Penikmat Rasa",
+      "path": "chatgpt/benda/Kesepian/kesepian-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.322476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ransum-makanan.md",
+      "title": "Toko Ransum dan Filosofi Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.323390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rasa-malas.md",
+      "title": "Klub Malas yang Terlalu Lelah untuk Merasa Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.323948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-rasa-penasaran.md",
+      "title": "Kopi, Kesepian, dan Kucing Misterius",
+      "path": "chatgpt/benda/Kesepian/kesepian-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.323948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rasi-bintang.md",
+      "title": "Bintang yang Tidak Peduli",
+      "path": "chatgpt/benda/Kesepian/kesepian-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.323948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rawa-yang-seram.md",
+      "title": "Rawa Kesunyian dan Rahasia Sepatu Perunggu",
+      "path": "chatgpt/benda/Kesepian/kesepian-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.325392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rejeki-nomplok.md",
+      "title": "Kursi di Taman dan Sekoper Uang",
+      "path": "chatgpt/benda/Kesepian/kesepian-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.326519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-reklamasi-pantai.md",
+      "title": "Pantai dan Kesepian di Tengah Segala Kekacauan",
+      "path": "chatgpt/benda/Kesepian/kesepian-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.326519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rempah-rempah.md",
+      "title": "Resep Rahasia Pengusir Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.327576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-rental-kendaraan-aneh.md",
+      "title": "Sepeda Raksasa Bernama Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.327576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-resep-nenek.md",
+      "title": "Resep Rahasia Nenek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kesepian/kesepian-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.327576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-restoran.md",
+      "title": "Restoran dengan Kursi yang Selalu Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.328955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-ribuan-akun-gmail.md",
+      "title": "Klub Kesepian dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Kesepian/kesepian-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.328955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-robot.md",
+      "title": "Robot yang Menulis Surat Cinta untuk Dirinya Sendiri",
+      "path": "chatgpt/benda/Kesepian/kesepian-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.329976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-rumah-kosong.md",
+      "title": "Rumah yang Tidak Sepenuhnya Kosong",
+      "path": "chatgpt/benda/Kesepian/kesepian-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.329976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-rusa.md",
+      "title": "Rusa dan Kebosanan Seorang Tukang Kebun",
+      "path": "chatgpt/benda/Kesepian/kesepian-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.329976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sambal-pedas.md",
+      "title": "Sambal Pedas dan Kesepian di Balik Warung",
+      "path": "chatgpt/benda/Kesepian/kesepian-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.331346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Tidak Sengaja Jadi Ahli Cukur",
+      "path": "chatgpt/benda/Kesepian/kesepian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.331346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sarung-tangan.md",
+      "title": "Sebuah Kisah Tentang Sarung Tangan dan Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.332431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-science-fiction.md",
+      "title": "Klub Kesepian Antarplanet",
+      "path": "chatgpt/benda/Kesepian/kesepian-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.332431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sejarah.md",
+      "title": "Ketika Sejarah Menjadi Teman Bicara yang Buruk",
+      "path": "chatgpt/benda/Kesepian/kesepian-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.333526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Tragedi Sandwich Satu-Satunya",
+      "path": "chatgpt/benda/Kesepian/kesepian-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.333526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-selfie.md",
+      "title": "Seorang Pria dan Selfie Kesepian di Tepi Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.334739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-semak-belukar.md",
+      "title": "Pria yang Berbicara dengan Semak Belukar (Tapi Tidak dengan Suara)",
+      "path": "chatgpt/benda/Kesepian/kesepian-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.334739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-semboyan-perusahaan.md",
+      "title": "Perusahaan Kopi yang Tidak Bisa Menyeduh",
+      "path": "chatgpt/benda/Kesepian/kesepian-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.335790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-senapan-mainan.md",
+      "title": "Kesepian di Tengah Kompetisi Senapan Mainan",
+      "path": "chatgpt/benda/Kesepian/kesepian-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.335790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-seniman-jalanan.md",
+      "title": "Lukisan yang Tidak Pernah Dilihat Siapapun",
+      "path": "chatgpt/benda/Kesepian/kesepian-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.335790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi di Toko Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.337137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sepatu-roda.md",
+      "title": "Sepatu Roda dan Kesepian di Taman Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.337137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kesunyian di Taman Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.337137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-serangan-hama.md",
+      "title": "Serangan Hama dan Kesepian di Balik Tirai",
+      "path": "chatgpt/benda/Kesepian/kesepian-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.338494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-serangga.md",
+      "title": "Kesepian Seekor Kecoa di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.338494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-siaran-radio.md",
+      "title": "DJ Malam dan Panggilan yang Tak Pernah Terjawab",
+      "path": "chatgpt/benda/Kesepian/kesepian-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.339560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sinar-laser.md",
+      "title": "Lampu Merah Kesepian di Tengah Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.339560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-singkongubi.md",
+      "title": "Ketika Kesepian Bertemu Singkong",
+      "path": "chatgpt/benda/Kesepian/kesepian-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.340719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sinyal-asap.md",
+      "title": "Asap Kesepian di Bukit Lemu",
+      "path": "chatgpt/benda/Kesepian/kesepian-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.340719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sirkus.md",
+      "title": "Tenda Raksasa dan Kesunyian Pribadi",
+      "path": "chatgpt/benda/Kesepian/kesepian-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.341792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sistem-operasi-DOS.md",
+      "title": "Sendu di Era DOS dan Kebingungan Disket",
+      "path": "chatgpt/benda/Kesepian/kesepian-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.343197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Kafe Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.343197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Kesepian di Tengah Konspirasi Kantin Kampus",
+      "path": "chatgpt/benda/Kesepian/kesepian-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.344209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-soto-jenis-baru.md",
+      "title": "Resep Kesepian dan Soto Pencerahan, Sebuah Kisah di Warung Pinggir Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.345222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sound-effects.md",
+      "title": "Simfoni Kesepian di Kota Sepele",
+      "path": "chatgpt/benda/Kesepian/kesepian-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.345222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-spidol-warna.md",
+      "title": "Spidol Warna dan Misteri Kesepian di Ruang Rapat",
+      "path": "chatgpt/benda/Kesepian/kesepian-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.346319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Misteri di Museum Kacau",
+      "path": "chatgpt/benda/Kesepian/kesepian-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.347329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kesepian/kesepian-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.348336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-suara-bising.md",
+      "title": "Klub Sunyi di Tengah Kebisingan",
+      "path": "chatgpt/benda/Kesepian/kesepian-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.349345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-suara-jangkrik.md",
+      "title": "Jangkrik Kesepian di Malam yang Salah",
+      "path": "chatgpt/benda/Kesepian/kesepian-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.349345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sumber-energi.md",
+      "title": "Pembangkit Listrik Kesepian dan Layanan Konseling Gratis",
+      "path": "chatgpt/benda/Kesepian/kesepian-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.350454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sumpit.md",
+      "title": "Sumpit Terakhir di Dunia",
+      "path": "chatgpt/benda/Kesepian/kesepian-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.351468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-sungai.md",
+      "title": "Sungai yang Selalu Mengalir ke Sana",
+      "path": "chatgpt/benda/Kesepian/kesepian-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.351468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-sunyi-senyap.md",
+      "title": "Kursi Kosong di Tengah Taman",
+      "path": "chatgpt/benda/Kesepian/kesepian-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.352477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-supermarket.md",
+      "title": "Petualangan Kesepian di Lorong 4",
+      "path": "chatgpt/benda/Kesepian/kesepian-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.353483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-supernova-bintang.md",
+      "title": "Klub Tunggal dan Supernova yang Sedang Marah",
+      "path": "chatgpt/benda/Kesepian/kesepian-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.353483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol di Teluk Pelik",
+      "path": "chatgpt/benda/Kesepian/kesepian-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.354582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-surplus-panen.md",
+      "title": "Koperasi Kesepian dan Kentang yang Tak Terjual",
+      "path": "chatgpt/benda/Kesepian/kesepian-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.354582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-suvenir-wisata.md",
+      "title": "Toko Suvenir Kesepian dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Kesepian/kesepian-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.354582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-taman-bunga-liar.md",
+      "title": "Taman Kesepian dan Misteri Bunga Liar",
+      "path": "chatgpt/benda/Kesepian/kesepian-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.355589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tambak-ikan.md",
+      "title": "Ketika Kesepian dan Tambak Ikan Berkolaborasi Menghancurkan Logika",
+      "path": "chatgpt/benda/Kesepian/kesepian-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.356618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tanaman-karnivora.md",
+      "title": "Kesepian Ganda di Rumah Kecil Terakhir di Ujung Desa",
+      "path": "chatgpt/benda/Kesepian/kesepian-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.356618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tanaman-langka.md",
+      "title": "Kebun Rahasia Pak Gunadi",
+      "path": "chatgpt/benda/Kesepian/kesepian-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.357683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Janji Mulia dan Kebun Terkutuk",
+      "path": "chatgpt/benda/Kesepian/kesepian-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.357683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tanda-baca-tambahan.md",
+      "title": "Tanda Tanya yang Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.358775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tanda-tangan.md",
+      "title": "Klub Tanda Tangan dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Kesepian/kesepian-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.358775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tarian-hujan.md",
+      "title": "Festival Hujan yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Kesepian/kesepian-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.359782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tas-belanja.md",
+      "title": "Kisah Pria Kesepian dan Tas Belanja yang Terlalu Besar",
+      "path": "chatgpt/benda/Kesepian/kesepian-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.359782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tata-bahasa.md",
+      "title": "Kesepian di Balik Tanda Koma",
+      "path": "chatgpt/benda/Kesepian/kesepian-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.360789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-teka-teki.md",
+      "title": "Misteri Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/benda/Kesepian/kesepian-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.360789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-telegram.md",
+      "title": "Surat Telegram di Tengah Kesendirian",
+      "path": "chatgpt/benda/Kesepian/kesepian-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.361798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-telepati.md",
+      "title": "Pikiran yang Berisik",
+      "path": "chatgpt/benda/Kesepian/kesepian-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.361798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-telur-mata-sapi.md",
+      "title": "Sepi di Antara Telur-telur",
+      "path": "chatgpt/benda/Kesepian/kesepian-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.362895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tenaga-nuklir.md",
+      "title": "Para Ahli Nuklir yang Kesepian di Tepi Jurang Logika",
+      "path": "chatgpt/benda/Kesepian/kesepian-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.363906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-teropong.md",
+      "title": "Misteri Lensa Tetangga",
+      "path": "chatgpt/benda/Kesepian/kesepian-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.363906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tersandung.md",
+      "title": "Malam di Toko Roti dan Sepatu",
+      "path": "chatgpt/benda/Kesepian/kesepian-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.364916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tidur.md",
+      "title": "Insomnia dan Sepucuk Surat dari Tetangga Tak Terlihat",
+      "path": "chatgpt/benda/Kesepian/kesepian-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.364916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-toko-buku-loak.md",
+      "title": "Misteri Buku-Buku yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Kesepian/kesepian-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.365926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-tokoh-figuran.md",
+      "title": "Klub Anti-Protagonis: Sebuah Kisah Tentang Orang-Orang yang Tidak Pernah Jadi Tokoh Utama",
+      "path": "chatgpt/benda/Kesepian/kesepian-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.367012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Kesepian di Dunia Digital",
+      "path": "chatgpt/benda/Kesepian/kesepian-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.367012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-traktiran.md",
+      "title": "Traktiran Misteri di Restoran Sepi",
+      "path": "chatgpt/benda/Kesepian/kesepian-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.368021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-traktor.md",
+      "title": "Traktor yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kesepian/kesepian-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.368021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-trenggiling.md",
+      "title": "Trenggiling dalam Labirin Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.369030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-tulisan-sandi.md",
+      "title": "Kode Kesepian di Rumah Nomor 42",
+      "path": "chatgpt/benda/Kesepian/kesepian-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.370040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-turis-dari-planet-lain.md",
+      "title": "Turis Dari Planet Lain yang Kesepian di Tengah Festival Kembang Api",
+      "path": "chatgpt/benda/Kesepian/kesepian-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.370040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-udara-pegunungan.md",
+      "title": "Seminar Motivasi di Puncak Kesepian",
+      "path": "chatgpt/benda/Kesepian/kesepian-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.371169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-ukiran-tangan.md",
+      "title": "Ukiran Tangan dan Kesepian di Sudut yang Salah",
+      "path": "chatgpt/benda/Kesepian/kesepian-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.371169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-vampir.md",
+      "title": "Klub Malam yang Terlupakan",
+      "path": "chatgpt/benda/Kesepian/kesepian-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.372178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-vitamin-C.md",
+      "title": "Paradoks Jeruk dan Kesepian di Toko Obat",
+      "path": "chatgpt/benda/Kesepian/kesepian-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.372178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-waktu.md",
+      "title": "Konspirasi Jam Tangan yang Membunuh Waktu",
+      "path": "chatgpt/benda/Kesepian/kesepian-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.373323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-warung-pojok.md",
+      "title": "Warung Pojok dan Kursi Kosong Misterius",
+      "path": "chatgpt/benda/Kesepian/kesepian-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.373323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Hari-hari Sepi Si Bangau Malam",
+      "path": "chatgpt/benda/Kesepian/kesepian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.374330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-wisata-alam.md",
+      "title": "Lembah Kesepian dan Sepeda Lipat Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Kesepian/kesepian-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.375448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kesepian-wisata-kota.md",
+      "title": "Panduan Tur Kota untuk Orang yang Tidak Mau Ditemani",
+      "path": "chatgpt/benda/Kesepian/kesepian-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.376459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-zebra.md",
+      "title": "Kesepian Zebra di Taman Kota",
+      "path": "chatgpt/benda/Kesepian/kesepian-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.376459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian-zombie.md",
+      "title": "Klub Zombie yang Terlalu Sibuk untuk Menggigit",
+      "path": "chatgpt/benda/Kesepian/kesepian-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.377471+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1769,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1769,
+  "lastUpdated": "2025-05-09T03:22:15.349165+00:00"
+}

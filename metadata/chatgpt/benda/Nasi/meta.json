@@ -1,0 +1,3512 @@
+{
+  "name": "Nasi",
+  "path": "chatgpt/benda/Nasi",
+  "files": [
+    {
+      "name": "nasi-Ayam.md",
+      "title": "Konspirasi Nasi Ayam di Desa Seribu Piring",
+      "path": "chatgpt/benda/Nasi/nasi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.098013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Balon-Udara.md",
+      "title": "Petualangan Nasi dan Balon Udara yang Tidak Disengaja",
+      "path": "chatgpt/benda/Nasi/nasi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.098013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Nasi Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.099015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Bantal-Guling.md",
+      "title": "Nasi, Bantal Guling, dan Klub Malam Rahasia di Balik Gudang Beras",
+      "path": "chatgpt/benda/Nasi/nasi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.099015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Batu-Bata.md",
+      "title": "Konspirasi Nasi dan Batu Bata di Desa Tembok Lapar",
+      "path": "chatgpt/benda/Nasi/nasi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.099015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Bawang-Putih.md",
+      "title": "Revolusi Nasi dan Bawang Putih: Sebuah Konspirasi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.100333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Bebek.md",
+      "title": "Bebek yang Memimpin Revolusi Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.100333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Beras.md",
+      "title": "Kompetisi Makan Nasi di Desa Beras Tumpah",
+      "path": "chatgpt/benda/Nasi/nasi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.101079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Botol-Kaca.md",
+      "title": "Botol Kaca dan Rahasia Resep Nasi Abadi",
+      "path": "chatgpt/benda/Nasi/nasi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.101554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Buku-Catatan.md",
+      "title": "Misteri Nasi Tak Pernah Salah",
+      "path": "chatgpt/benda/Nasi/nasi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.102018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Bunga-Mawar.md",
+      "title": "Perjamuan Rahasia di Warung Mawar Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.102018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Cendol.md",
+      "title": "Misteri Lomba Kuliner Nasi dan Cendol",
+      "path": "chatgpt/benda/Nasi/nasi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.102018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Cermin.md",
+      "title": "Keajaiban Nasi Reflektif di Restoran Mimpi",
+      "path": "chatgpt/benda/Nasi/nasi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.103255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Cokelat-Batangan.md",
+      "title": "Nasi, Cokelat Batangan, dan Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.103255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Daftar-belanja.md",
+      "title": "Misteri di Balik Nasi dan Daftar Belanja",
+      "path": "chatgpt/benda/Nasi/nasi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.103255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Dasi-Kupu-kupu.md",
+      "title": "Misteri Nasi dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Nasi/nasi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.104336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Donat.md",
+      "title": "Donat Nasi dan Revolusi Kuliner yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.104336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Drama-Radio.md",
+      "title": "Radio Nasi dan Konspirasi Tepian Piring",
+      "path": "chatgpt/benda/Nasi/nasi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.105471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Ember-air.md",
+      "title": "Sekolah Memasak untuk Para Penyiram Padi Profesional",
+      "path": "chatgpt/benda/Nasi/nasi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.105471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Gamelan.md",
+      "title": "Misteri Nasi Pulen dan Alunan Gamelan",
+      "path": "chatgpt/benda/Nasi/nasi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.105471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Gelas.md",
+      "title": "Operasi Rahasia Nasi dan Gelas",
+      "path": "chatgpt/benda/Nasi/nasi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.106473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Gudang.md",
+      "title": "Misteri Nasi yang Hilang di Gudang Pusat",
+      "path": "chatgpt/benda/Nasi/nasi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.106473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Halaman-rumah.md",
+      "title": "Misteri Nasi yang Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Nasi/nasi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.107677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Ikan-tuna.md",
+      "title": "Kompetisi Nasi Tuna Terbaik Sejagad",
+      "path": "chatgpt/benda/Nasi/nasi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.107677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Jalan-Setapak.md",
+      "title": "Nasi Jalan Setapak dan Keajaiban Kuliner Desa Singkat",
+      "path": "chatgpt/benda/Nasi/nasi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.108680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Jam-Dinding.md",
+      "title": "Misteri Nasi yang Tidak Pernah Matang",
+      "path": "chatgpt/benda/Nasi/nasi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.108680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Jendela.md",
+      "title": "Jendela Nasi dan Kompetisi Makan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.108680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Jeruk.md",
+      "title": "Nasi Jeruk dan Revolusi Kulinari",
+      "path": "chatgpt/benda/Nasi/nasi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.110103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kacang.md",
+      "title": "Nasi Dan Kacang Dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.110103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kalkulator.md",
+      "title": "Penghitungan Nasi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Nasi/nasi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.110975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kambing.md",
+      "title": "Festival Nasi dan Kambing yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.111459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kasur.md",
+      "title": "Hari Nasi Kasur Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.111459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kebun-binatang.md",
+      "title": "Ketika Kebun Binatang Menyediakan Nasi Sebagai Atraksi Utama",
+      "path": "chatgpt/benda/Nasi/nasi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.112313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Keju.md",
+      "title": "Kompetisi Kuliner Nasi dan Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.112766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Memasak Kendi Tanah Liat dan Nasi yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.112766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kentang-Goreng.md",
+      "title": "Restoran Harapan Terselip di Antara Butiran Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.113782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kerajinan-tangan.md",
+      "title": "Rantai Kreativitas dan Konflik Nasi Origami",
+      "path": "chatgpt/benda/Nasi/nasi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.113782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Keranjang.md",
+      "title": "Misteri Keranjang Nasi yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Nasi/nasi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.114753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kereta-Api.md",
+      "title": "Misteri Kereta Nasi Ekspres",
+      "path": "chatgpt/benda/Nasi/nasi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.115225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kertas.md",
+      "title": "Akademi Seni Melipat Kertas dan Nasi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Nasi/nasi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.115726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kipas-Angin.md",
+      "title": "Rahasia Nasi Dingin dan Kekuatan Angin di Kota Angin Ceria",
+      "path": "chatgpt/benda/Nasi/nasi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.116258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Kopi-Bubuk.md",
+      "title": "Ketika Nasi Bertemu Kopi Bubuk di Kompetisi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.116717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Korek-Api.md",
+      "title": "Klub Kolektor Nasi dan Korek Api",
+      "path": "chatgpt/benda/Nasi/nasi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.116717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kue-lebaran.md",
+      "title": "Misteri Nasi dan Kue Lebaran yang Memakan Diri Sendiri",
+      "path": "chatgpt/benda/Nasi/nasi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.117719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Kunci-Gembok.md",
+      "title": "Misteri Nasi Terkunci di Kantin Pak Jamal",
+      "path": "chatgpt/benda/Nasi/nasi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.117719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Lampu-Minyak.md",
+      "title": "Misteri Nasi yang Bercahaya",
+      "path": "chatgpt/benda/Nasi/nasi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.117719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Lem-Uhu.md",
+      "title": "Keajaiban Nasi Perekat Peradaban",
+      "path": "chatgpt/benda/Nasi/nasi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.119055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Lilin.md",
+      "title": "Resep Revolusi Nasi dan Lilin",
+      "path": "chatgpt/benda/Nasi/nasi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.119055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Lonceng.md",
+      "title": "Sekolah Memasak dengan Sistem Lonceng Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.119790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Madu-Murni.md",
+      "title": "Konspirasi di Balik Nasi dan Madu Murni",
+      "path": "chatgpt/benda/Nasi/nasi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.120259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Mainan-Anak-anak.md",
+      "title": "Strategi Bertahan Hidup di Kompetisi Memasak Anak-Anak",
+      "path": "chatgpt/benda/Nasi/nasi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.120259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Mangga.md",
+      "title": "Dilema Nasi dan Mangga di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.121190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Meja.md",
+      "title": "Nasi dan Meja dalam Kompetisi Kuliner Paling Aneh Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.121650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Menu-sarapan.md",
+      "title": "Sarapan di Warung Nasi Pagi Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.121650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Mie-Instan.md",
+      "title": "Perang Dingin di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Nasi/nasi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.121650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Nanas-Kaleng.md",
+      "title": "Misi Rahasia di Balik Nasi dan Nanas Kaleng",
+      "path": "chatgpt/benda/Nasi/nasi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.123058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Nyamuk.md",
+      "title": "Nasi dan Nyamuk di Balik Konspirasi Kantin Sekolah",
+      "path": "chatgpt/benda/Nasi/nasi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.123446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Obeng.md",
+      "title": "Rahasia di Balik Obeng yang Selalu Hilang Saat Makan Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.123909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Oreo.md",
+      "title": "Nasi dan Oreo dalam Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Nasi/nasi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.124390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Pakan-Ternak.md",
+      "title": "Peternakan Inovatif dan Nasi Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.124860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Paku.md",
+      "title": "Kompetisi Kuliner Paku Berbumbu Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.124860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Panci.md",
+      "title": "Strategi Menuju Nasi yang Tidak Pernah Lengket",
+      "path": "chatgpt/benda/Nasi/nasi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.125732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Patung.md",
+      "title": "Misteri Lelang Patung Nasi Termahal Sedunia",
+      "path": "chatgpt/benda/Nasi/nasi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.125732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Pelelangan.md",
+      "title": "Nasi Termahal di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.125732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Permen-Karet.md",
+      "title": "Kejadian Aneh di Workshop Nasi Permen Karet",
+      "path": "chatgpt/benda/Nasi/nasi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.127062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Piring.md",
+      "title": "Restoran Rahasia yang Melatih Imajinasi",
+      "path": "chatgpt/benda/Nasi/nasi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.127062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Pisang.md",
+      "title": "Konferensi Agung Nasi dan Pisang",
+      "path": "chatgpt/benda/Nasi/nasi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.128541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Pohon-kelapa.md",
+      "title": "Misteri Nasi dan Pohon Kelapa yang Gagal Menjadi Detektif",
+      "path": "chatgpt/benda/Nasi/nasi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.129059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Roti-Bakar.md",
+      "title": "Akademi Nasi dan Roti Bakar: Revolusi Sarapan yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Nasi/nasi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.129059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Roti-Tawar.md",
+      "title": "Misteri Kompetisi Nasi vs Roti Tawar",
+      "path": "chatgpt/benda/Nasi/nasi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.129941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sabun.md",
+      "title": "Nasi, Sabun, dan Sebuah Kompetisi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.130453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sandal-Jepit.md",
+      "title": "Misteri Hidangan Nasi dan Sandal Jepit Berlapis Sambal",
+      "path": "chatgpt/benda/Nasi/nasi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.130911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sapi.md",
+      "title": "Restoran Nasi dan Filosofi Sapi",
+      "path": "chatgpt/benda/Nasi/nasi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.130911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sapu-Lidi.md",
+      "title": "Festival Nasi dan Sapu Lidi yang Hampir Membawa Bencana",
+      "path": "chatgpt/benda/Nasi/nasi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.131913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Selai-Kacang.md",
+      "title": "Perdebatan Epik Nasi dan Selai Kacang di Kantin Sekolah",
+      "path": "chatgpt/benda/Nasi/nasi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.131913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Selang-Air.md",
+      "title": "Strategi Nasi dan Selang Air di Tengah Krisis Kantin",
+      "path": "chatgpt/benda/Nasi/nasi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.131913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Semangka.md",
+      "title": "Nasi Semangka dan Seni Kuliner Terlarang",
+      "path": "chatgpt/benda/Nasi/nasi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.133328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Sendok-garpu.md",
+      "title": "Revolusi Kuliner di Tangan Nasi dan Sendok Garpu",
+      "path": "chatgpt/benda/Nasi/nasi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.133723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sepatu.md",
+      "title": "Sepatu, Nasi, dan Konspirasi Kantin Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.134184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Setrika.md",
+      "title": "Misteri Besar Nasi Gosong dan Setrika Pengantin",
+      "path": "chatgpt/benda/Nasi/nasi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.134184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sikat-Gigi.md",
+      "title": "Komunitas Nasi dan Sikat Gigi",
+      "path": "chatgpt/benda/Nasi/nasi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.134184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sisir.md",
+      "title": "Strategi Sisir dan Nasi di Tengah Kekacauan Kantin Universitas",
+      "path": "chatgpt/benda/Nasi/nasi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.135443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sofa.md",
+      "title": "Persekutuan Sofa dan Nasi: Sebuah Epik yang Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.135443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sosis.md",
+      "title": "Konspirasi Nasi dan Sosis Terbesar di Dunia Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.136330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Sprei.md",
+      "title": "Sekolah Nasi dan Sprei",
+      "path": "chatgpt/benda/Nasi/nasi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.136330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Susu-Kaleng.md",
+      "title": "Revolusi Kuliner di Desa Dempul",
+      "path": "chatgpt/benda/Nasi/nasi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.136330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Tanaman-hias.md",
+      "title": "Misteri Nasi yang Hilang di Taman Hias",
+      "path": "chatgpt/benda/Nasi/nasi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.137787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Tas-Sekolah.md",
+      "title": "Revolusi Tas Sekolah dan Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.137787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Teh-Hijau.md",
+      "title": "Seminar Sains Palsu dan Nasi Teh Hijau",
+      "path": "chatgpt/benda/Nasi/nasi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.137787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Telur-Asin.md",
+      "title": "Misteri Besar di Warung Telur Asin",
+      "path": "chatgpt/benda/Nasi/nasi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.139137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Tempe-Bacem.md",
+      "title": "Kursus Kuliner Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.139137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Terompet.md",
+      "title": "Festival Nasi dan Terompet di Desa Sunyi",
+      "path": "chatgpt/benda/Nasi/nasi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.139137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Topi-Jerami.md",
+      "title": "Misteri Nasi yang Selalu Menghilang",
+      "path": "chatgpt/benda/Nasi/nasi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.140451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Uang-receh.md",
+      "title": "Warisan Uang Receh dan Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.140451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.140451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-Wortel.md",
+      "title": "Ketika Nasi dan Wortel Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.141453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-Yoghurt.md",
+      "title": "Perang Dingin di Antara Nasi dan Yoghurt",
+      "path": "chatgpt/benda/Nasi/nasi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.141453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-action-figure.md",
+      "title": "Petualangan Nasi dan Kolektor Action Figure",
+      "path": "chatgpt/benda/Nasi/nasi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.142636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-akrobat.md",
+      "title": "Akrobat Semangkuk Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.142636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-akuarium.md",
+      "title": "Misteri di Balik Akuarium dan Nasi Goreng Level Delapan",
+      "path": "chatgpt/benda/Nasi/nasi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.142636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-album-foto.md",
+      "title": "Misteri Album Foto dan Nasi Tak Pernah Usai",
+      "path": "chatgpt/benda/Nasi/nasi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.143871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-alien-miskroskopis.md",
+      "title": "Nasi dan Alien Mikroskopis di Balik Revolusi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.143871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-alternatif-dari-internet.md",
+      "title": "Revolusi Nasi Digital",
+      "path": "chatgpt/benda/Nasi/nasi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.144752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-alun-alun.md",
+      "title": "Perburuan Nasi di Alun-Alun",
+      "path": "chatgpt/benda/Nasi/nasi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.144752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-alur-cerita.md",
+      "title": "Misteri Nasi yang Selalu Hilang",
+      "path": "chatgpt/benda/Nasi/nasi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.144752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-anggota-DPR.md",
+      "title": "Nasi dan Anggota DPR dalam Rapat Paling Aneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Nasi/nasi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.145754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-angin-ribut.md",
+      "title": "Kompetisi Nasi Tertahan Angin Ribut",
+      "path": "chatgpt/benda/Nasi/nasi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.145754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-angin.md",
+      "title": "Angin yang Membumbui Hidangan",
+      "path": "chatgpt/benda/Nasi/nasi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.146932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-anjing-laut.md",
+      "title": "Festival Nasi Internasional dan Anjing Laut Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.147409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Nasi yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Nasi/nasi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.147409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-arsip-rahasia.md",
+      "title": "Misteri Nasi dan Arsip Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.147409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-asam-cuka.md",
+      "title": "Misteri Kertas Resep dan Klub Nasi Liar",
+      "path": "chatgpt/benda/Nasi/nasi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.148683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-asuransi-yang-tidak-umum.md",
+      "title": "Polis Nasi dan Misteri Asuransi Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.148683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Nasi dalam Piring Kosong",
+      "path": "chatgpt/benda/Nasi/nasi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.148683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-awan-mendung.md",
+      "title": "Hujan Nasi dan Layanan Cuaca Premium",
+      "path": "chatgpt/benda/Nasi/nasi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.149685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-ayam-goreng.md",
+      "title": "Akademi Ayam Goreng dan Nasi Takdir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.149685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-badai-salju.md",
+      "title": "Sekolah Kuliner Nasi di Tengah Badai Salju",
+      "path": "chatgpt/benda/Nasi/nasi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.150895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bajak-laut.md",
+      "title": "Perang Nasi di Kapal Bajak Laut",
+      "path": "chatgpt/benda/Nasi/nasi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.150895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-baju-baru.md",
+      "title": "Strategi Nasi dan Baju Baru di Tengah Upaya Menghindari Malu",
+      "path": "chatgpt/benda/Nasi/nasi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.150895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-baju-bekas.md",
+      "title": "Kompetisi Nasi dan Gaun Bekas Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.150895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-baju-hazmat.md",
+      "title": "Konspirasi Nasi dan Baju Hazmat di Balik Laboratorium Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.152584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bakso.md",
+      "title": "Perkara Bakso dan Nasi yang Menguji Logika",
+      "path": "chatgpt/benda/Nasi/nasi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.152584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-balsem-gosok.md",
+      "title": "Strategi Nasi dan Balsem Gosok di Balik Lomba Memasak Paling Aneh",
+      "path": "chatgpt/benda/Nasi/nasi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.153585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-banjir.md",
+      "title": "Banjir, Nasi, dan Perkara yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Nasi/nasi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.153585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Nasi dan Sandal Berbentuk Ikan Bertemu di Dunia Nyata",
+      "path": "chatgpt/benda/Nasi/nasi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.153585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-barang-retro.md",
+      "title": "Restoran Retro Nasi dan Kebodohan yang Direncanakan",
+      "path": "chatgpt/benda/Nasi/nasi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.154943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Nasi dan Perburuan Barang Teraneh",
+      "path": "chatgpt/benda/Nasi/nasi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.154943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bayangan.md",
+      "title": "Misteri Bayangan Nasi di Restoran Tiga Warna",
+      "path": "chatgpt/benda/Nasi/nasi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.155945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bedak-talkum.md",
+      "title": "Revolusi Kuliner Nasi Talkum",
+      "path": "chatgpt/benda/Nasi/nasi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.155945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bekal-makanan.md",
+      "title": "Petualangan Nasi yang Terhormat",
+      "path": "chatgpt/benda/Nasi/nasi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.156944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bekal-piknik.md",
+      "title": "Piknik di Tengah Ladang Nasi yang Mengecoh",
+      "path": "chatgpt/benda/Nasi/nasi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.156944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-belalang.md",
+      "title": "Persekutuan Rahasia Nasi dan Belalang",
+      "path": "chatgpt/benda/Nasi/nasi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.157788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-belanja-bulanan.md",
+      "title": "Misteri Nasi yang Tidak Pernah Dibeli",
+      "path": "chatgpt/benda/Nasi/nasi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.157788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Nasi Galaksi dan Lubang Hitam Terbesar",
+      "path": "chatgpt/benda/Nasi/nasi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.157788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-berenang.md",
+      "title": "Kejadian Tak Terduga di Kolam Renang dan Nasi Goreng Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.158790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-berita-dunia.md",
+      "title": "Konferensi Pers Internasional dan Krisis Nasi Global",
+      "path": "chatgpt/benda/Nasi/nasi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.159479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-berjalan-mundur.md",
+      "title": "Akademi Pelatihan Berjalan Mundur dan Seni Makan Nasi yang Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.159479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-berkedip.md",
+      "title": "Klub Kedip Penyantap Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.159479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-berkemah.md",
+      "title": "Petualangan Nasi Instan di Tengah Hutan",
+      "path": "chatgpt/benda/Nasi/nasi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.159479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-berkeringat.md",
+      "title": "Kompetisi Memasak Terpanas di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.160948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-berlari.md",
+      "title": "Marathon Nasi dan Misteri Pelari Tak Terlihat",
+      "path": "chatgpt/benda/Nasi/nasi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.160948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bernyanyi.md",
+      "title": "Festival Nasi dan Paduan Suara: Sebuah Eksperimen Kebisingan Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.160948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bersih-bersih-mingguan.md",
+      "title": "Klub Bersih-Bersih dan Nasi Tanpa Batas",
+      "path": "chatgpt/benda/Nasi/nasi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.162191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bersin.md",
+      "title": "Misteri Nasi yang Tak Pernah Tumpah",
+      "path": "chatgpt/benda/Nasi/nasi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.162872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-beruang.md",
+      "title": "Misteri Beruang dan Nasi di Warung Pinggir Hutan",
+      "path": "chatgpt/benda/Nasi/nasi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.162872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bicara-cepat.md",
+      "title": "Kompetisi Nasi dan Kecepatan Bicara di Kota Piring",
+      "path": "chatgpt/benda/Nasi/nasi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.162872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bintang-jatuh.md",
+      "title": "Kompetisi Nasi dan Bintang Jatuh di Desa Dataran Langit",
+      "path": "chatgpt/benda/Nasi/nasi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.163873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bintang-laut.md",
+      "title": "Misteri Nasi dan Bintang Laut di Pantai Pematang Renyah",
+      "path": "chatgpt/benda/Nasi/nasi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.164571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-biografi.md",
+      "title": "Biografi Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.164571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bioluminescence.md",
+      "title": "Kenapa Nasi Ini Menyala di Dalam Gelap?",
+      "path": "chatgpt/benda/Nasi/nasi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.164571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-biskuit.md",
+      "title": "Kompetisi Nasi dan Biskuit: Sebuah Perang Dingin Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.165945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bisnis-kripto-abal-abal.md",
+      "title": "Nasi dan Koin: Petualangan Kripto Abal-Abal",
+      "path": "chatgpt/benda/Nasi/nasi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.165945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bola-plastik.md",
+      "title": "Misteri Nasi dan Bola Plastik di Festival Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.165945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-bonus-pembelian.md",
+      "title": "Misteri Layanan Spesial Nasi Gratis",
+      "path": "chatgpt/benda/Nasi/nasi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.167339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-buah-ara.md",
+      "title": "Menjelajahi Mitos Nasi dan Buah Ara di Desa Langit-Langit",
+      "path": "chatgpt/benda/Nasi/nasi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.167712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-buah-labu.md",
+      "title": "Perseteruan Nasi dan Buah Labu di Festival Kuliner Desa",
+      "path": "chatgpt/benda/Nasi/nasi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.167712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-buah-segar.md",
+      "title": "Misteri Nasi dan Buah Segar di Restoran Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.168589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-budaya-amerika-americana.md",
+      "title": "Misteri Nasi dan Jati Diri Amerika",
+      "path": "chatgpt/benda/Nasi/nasi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.168589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-budaya-jepang.md",
+      "title": "Persaingan Restoran Nasi Paling Misterius di Tokyo",
+      "path": "chatgpt/benda/Nasi/nasi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.168589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-budaya-mesir-kuno.md",
+      "title": "Misteri Nasi Piramida dan Firaun yang Terlalu Lapar",
+      "path": "chatgpt/benda/Nasi/nasi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.169977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Besar Nasi Mesopotamia",
+      "path": "chatgpt/benda/Nasi/nasi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.169977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-budaya-viking.md",
+      "title": "Festival Nasi dan Helm Bertanduk",
+      "path": "chatgpt/benda/Nasi/nasi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.169977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Mengatur Nasi yang Berontak",
+      "path": "chatgpt/benda/Nasi/nasi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.169977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-bulan-purnama.md",
+      "title": "Malam Bulan Purnama dan Konspirasi Nasi Tak Berujung",
+      "path": "chatgpt/benda/Nasi/nasi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.171724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-burung-bangau.md",
+      "title": "Konspirasi Kuliner Bangau dan Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.171724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-burung-merak.md",
+      "title": "Nasi dan Burung Merak di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.171724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-burung-merpati-pos.md",
+      "title": "Burung Merpati dan Program Pengiriman Nasi Terbang",
+      "path": "chatgpt/benda/Nasi/nasi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.173033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-burung-pemakan-bangkai.md",
+      "title": "Restoran Nasi dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Nasi/nasi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.173033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-burung-unta.md",
+      "title": "Petualangan Nasi dan Burung Unta di Balik Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.173966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-cabai.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.173966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-catatan-kecil.md",
+      "title": "Seminar Rahasia di Balik Butiran Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.173966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-cegukan.md",
+      "title": "Misteri Nasi yang Selalu Cegukan",
+      "path": "chatgpt/benda/Nasi/nasi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.175375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Nasi dan Gulungan Misteri",
+      "path": "chatgpt/benda/Nasi/nasi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.175375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-cerita-pendek.md",
+      "title": "Hidangan Misteri di Desa Nasiwangi",
+      "path": "chatgpt/benda/Nasi/nasi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.175375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-cerobong-asap.md",
+      "title": "Misteri Asap dan Nasi yang Hilang di Desa Langit Asap",
+      "path": "chatgpt/benda/Nasi/nasi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.176610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Nasi, dan Sekolah Masak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.176610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-danau.md",
+      "title": "Nasi yang Mengubah Segalanya di Desa Danau Tenang",
+      "path": "chatgpt/benda/Nasi/nasi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.177506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-daur-ulang.md",
+      "title": "Nasi dan Revolusi Ekologi di Kantin Pak Gundul",
+      "path": "chatgpt/benda/Nasi/nasi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.177986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-desain-font.md",
+      "title": "Tipografi Nasi dan Dilema Papan Menu",
+      "path": "chatgpt/benda/Nasi/nasi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.178509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-desain-logo.md",
+      "title": "Nasi dan Logo Paling Mengguncang Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.178509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-dinding-tembok.md",
+      "title": "Dinding Tembok dan Revolusi Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.179375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-donasisumbangan.md",
+      "title": "Kampanye Amal Nasi Tak Terlihat",
+      "path": "chatgpt/benda/Nasi/nasi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.179375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-dosen-filsafat.md",
+      "title": "Seminar Filsafat Nasi dan Krisis Identitas Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.179375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-drama-berseri.md",
+      "title": "Nasi dan Rahasia Kepala Kantin",
+      "path": "chatgpt/benda/Nasi/nasi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.180678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-drama-sekolah.md",
+      "title": "Nasi, Rahasia Besar di Balik Drama Sekolah",
+      "path": "chatgpt/benda/Nasi/nasi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.180678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-drum-alat-musik.md",
+      "title": "Kompetisi Nasi dan Drum yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.181682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ekonomi-global.md",
+      "title": "Konspirasi Beras Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.182064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ensiklopedia.md",
+      "title": "Nasi yang Mengubah Ensiklopedia Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.182534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-es-krim.md",
+      "title": "Misteri Nasi dan Es Krim di Pesta Pernikahan",
+      "path": "chatgpt/benda/Nasi/nasi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.182534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-es-teh.md",
+      "title": "Kehidupan Rahasia Penilai Nasi dan Es Teh",
+      "path": "chatgpt/benda/Nasi/nasi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.182534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-etalase-toko.md",
+      "title": "Misteri Nasi di Etalase Toko",
+      "path": "chatgpt/benda/Nasi/nasi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.183949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-fairytaledongeng.md",
+      "title": "Rahasia Nasi yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Nasi/nasi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.183949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-fans-club.md",
+      "title": "Klub Penggemar Butiran Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.183949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-fenomena-pasang-surut.md",
+      "title": "Misteri Pantai Pasang Surut Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.184951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-film-berbiaya-murah.md",
+      "title": "Ketika Nasi Menjadi Sutradara",
+      "path": "chatgpt/benda/Nasi/nasi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.184951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-film-kartun.md",
+      "title": "Misteri Nasi Tak Bergambar dan Dunia Kartun yang Hilang",
+      "path": "chatgpt/benda/Nasi/nasi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.186092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-firaun-mesir.md",
+      "title": "Misteri Nasi yang Hilang dari Piramida",
+      "path": "chatgpt/benda/Nasi/nasi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.186092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-fosil.md",
+      "title": "Misteri Fosil Nasi yang Mengguncang Dunia Arkeologi",
+      "path": "chatgpt/benda/Nasi/nasi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.186092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-funitur-jenis-baru.md",
+      "title": "Revolusi Nasi dan Furnitur: Petualangan di Ruang Makan Modern",
+      "path": "chatgpt/benda/Nasi/nasi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.187462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-galaksi-bintang.md",
+      "title": "Nasi dan Galaksi yang Membingungkan",
+      "path": "chatgpt/benda/Nasi/nasi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.187462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-game-komputer.md",
+      "title": "Ketika Nasi Menjadi Mata Uang Virtual",
+      "path": "chatgpt/benda/Nasi/nasi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.187462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gang-kecil.md",
+      "title": "Misteri Nasi Hilang di Gang Cilik",
+      "path": "chatgpt/benda/Nasi/nasi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.188466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Balik Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.188466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gas-mulia.md",
+      "title": "Strategi Revolusioner Restoran Nasi Helium",
+      "path": "chatgpt/benda/Nasi/nasi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.189737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gaun-malam.md",
+      "title": "Gaun Malam dan Nasi yang Penuh Ambisi",
+      "path": "chatgpt/benda/Nasi/nasi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.189737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gaya-hidup-alternatif.md",
+      "title": "Klub Nasi dan Perjuangan Veganisme Filosofis",
+      "path": "chatgpt/benda/Nasi/nasi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.190503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gaya-potongan-rambut.md",
+      "title": "Salon Nasi dan Revolusi Gaya Potongan Rambut",
+      "path": "chatgpt/benda/Nasi/nasi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.190503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gedung-bertingkat.md",
+      "title": "Misteri Nasi yang Jatuh dari Lantai 35",
+      "path": "chatgpt/benda/Nasi/nasi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.191505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gelembung-sabun.md",
+      "title": "Revolusi Hidangan Sabun di Restoran Taman Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.191867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-geografi.md",
+      "title": "Konferensi Nasi Internasional di Titik Nol Bumi",
+      "path": "chatgpt/benda/Nasi/nasi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.191867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gerakan-lambat.md",
+      "title": "Kontes Nasi Tercepat di Dunia yang Menjadi Gerakan Lambat",
+      "path": "chatgpt/benda/Nasi/nasi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.192868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gerhana-bulan.md",
+      "title": "Restoran Nasi di Bawah Gerhana",
+      "path": "chatgpt/benda/Nasi/nasi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.192868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gerimis.md",
+      "title": "Nasi yang Selalu Basah",
+      "path": "chatgpt/benda/Nasi/nasi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.192868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gitar.md",
+      "title": "Konser Pemusik Nasi di Festival Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.194243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Ketika Golf Bertemu Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.194243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-gosip-selebriti.md",
+      "title": "Skandal Nasi Terkutuk di Festival Gastronomi",
+      "path": "chatgpt/benda/Nasi/nasi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.194243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-gunung-berapi.md",
+      "title": "Legenda Nasi Vulkanik dan Klub Kuliner Tertutup",
+      "path": "chatgpt/benda/Nasi/nasi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.195630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-halilintar.md",
+      "title": "Hujan Nasi di Tengah Halilintar",
+      "path": "chatgpt/benda/Nasi/nasi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.195630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-halte-bus.md",
+      "title": "Misteri Nasi di Halte Bus",
+      "path": "chatgpt/benda/Nasi/nasi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.196563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-hantu.md",
+      "title": "Misteri Nasi Tak Pernah Masak",
+      "path": "chatgpt/benda/Nasi/nasi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.196563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-harapan.md",
+      "title": "Harapan yang Terkubur di Dalam Sepiring Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.196563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-harmonika.md",
+      "title": "Festival Nasi dan Harmonika di Desa Serba-Aneh",
+      "path": "chatgpt/benda/Nasi/nasi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.197943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-harta-karun.md",
+      "title": "Misteri Peta Nasi dan Kuali Emas",
+      "path": "chatgpt/benda/Nasi/nasi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.197943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-helm.md",
+      "title": "Rahasia Besar di Balik Helm dan Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.197943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-hewan-purba.md",
+      "title": "Nasi Purba dan Misteri Fosil yang Mengenyangkan",
+      "path": "chatgpt/benda/Nasi/nasi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.199323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-hujan-es.md",
+      "title": "Hujan Es dan Nasi di Desa Cendol",
+      "path": "chatgpt/benda/Nasi/nasi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.199323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-hukum-fisika.md",
+      "title": "Nasi yang Jatuh Tidak Pernah Jatuh Begitu Saja",
+      "path": "chatgpt/benda/Nasi/nasi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.200209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Keberadaan Nasi yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Nasi/nasi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.200719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-hutan-lebat.md",
+      "title": "Misteri Nasi yang Tersembunyi di Hutan Lebat",
+      "path": "chatgpt/benda/Nasi/nasi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.200719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-hutan-yang-lebat.md",
+      "title": "Nasi Parabola dan Hutan Tropis yang Terlalu Serius",
+      "path": "chatgpt/benda/Nasi/nasi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.200719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-ikan-asin.md",
+      "title": "Revolusi Nasi dan Ikan Asin di Kantin Sekolah",
+      "path": "chatgpt/benda/Nasi/nasi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.202128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-ikan-hias.md",
+      "title": "Misteri Nasi dan Ikan Hias di Festival Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.202128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ikan-hiu.md",
+      "title": "Rahasia Nasi Hiu di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Nasi/nasi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.202128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-ikan-mas.md",
+      "title": "Misteri Besar di Festival Nasi dan Ikan Mas",
+      "path": "chatgpt/benda/Nasi/nasi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.203458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-isi-dompet.md",
+      "title": "Nasi dan Filosofi Dompet Kosong",
+      "path": "chatgpt/benda/Nasi/nasi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.203458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-isi-kulkas.md",
+      "title": "Konspirasi di Balik Tutup Kulkas yang Terbuka",
+      "path": "chatgpt/benda/Nasi/nasi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.204557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-isyarat-tangan.md",
+      "title": "Kompetisi Nasi dan Isyarat Tangan yang Mengubah Hidangan menjadi Drama",
+      "path": "chatgpt/benda/Nasi/nasi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.204557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-iuran-warga.md",
+      "title": "Misteri Nasi Premium dan Iuran Warga",
+      "path": "chatgpt/benda/Nasi/nasi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.205455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Nasi yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Nasi/nasi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.205455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-jasa-pencucian.md",
+      "title": "Nasi Mencuci Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.205455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Atas Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.206457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-joged-dangdut.md",
+      "title": "Festival Dangdut dan Misteri Nasi Tak Pernah Habis",
+      "path": "chatgpt/benda/Nasi/nasi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.206457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-junk-food.md",
+      "title": "Perang Besar di Antara Nasi dan Nugget Ayam",
+      "path": "chatgpt/benda/Nasi/nasi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.207654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kabut-tebal.md",
+      "title": "Restoran Kabut Nasi: Sebuah Pengalaman Kuliner di Antara Ketidakpastian",
+      "path": "chatgpt/benda/Nasi/nasi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.208086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kacamata-baca.md",
+      "title": "Misteri Nasi yang Tak Terbaca",
+      "path": "chatgpt/benda/Nasi/nasi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.208560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kacamata.md",
+      "title": "Misteri Nasi dan Kacamata yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Nasi/nasi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.208560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kaligrafi.md",
+      "title": "Seni Nasi dan Kaligrafi di Desa Padi Luhur",
+      "path": "chatgpt/benda/Nasi/nasi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.209483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kamus.md",
+      "title": "Nasi, Kamus, dan Konspirasi Padu Padan Kata",
+      "path": "chatgpt/benda/Nasi/nasi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.209958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kantin-sekolah.md",
+      "title": "Misteri Nasi Kantin dan Rahasia Pak Minto",
+      "path": "chatgpt/benda/Nasi/nasi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.209958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kantong-baju.md",
+      "title": "Kantong Baju Ajaib dan Nasi Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.209958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kapal-karam.md",
+      "title": "Rahasia Resep Nasi di Tengah Kapal Karam",
+      "path": "chatgpt/benda/Nasi/nasi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.210960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kapal-pesiar.md",
+      "title": "Konspirasi Nasi di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Nasi/nasi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.210960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Nasi Yang Tak Pernah Basi",
+      "path": "chatgpt/benda/Nasi/nasi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.212133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-karakter-NPC.md",
+      "title": "Rahasia Nasi Misterius di Kota NPC",
+      "path": "chatgpt/benda/Nasi/nasi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.212133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kaset-pita.md",
+      "title": "Misteri Nasi dan Kaset Pita yang Hilang",
+      "path": "chatgpt/benda/Nasi/nasi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.212956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-keadaan-distopia.md",
+      "title": "Republik Nasi: Sebuah Distopia Berasap",
+      "path": "chatgpt/benda/Nasi/nasi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.213461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-keadaan-utopia.md",
+      "title": "Republik Agung Nasi dan Kenyataan yang Terlalu Matang",
+      "path": "chatgpt/benda/Nasi/nasi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.213962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kebahagiaan.md",
+      "title": "Filosofi Nasi dan Kebahagiaan di Desa Sumber Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.214440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kebijakan-pajak-baru.md",
+      "title": "Revolusi Nasi dan Pajak yang Tidak Disangka-Sangka",
+      "path": "chatgpt/benda/Nasi/nasi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.214440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kebingungan.md",
+      "title": "Misteri Nasi Tak Kunjung Matang",
+      "path": "chatgpt/benda/Nasi/nasi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.215442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kebosanan.md",
+      "title": "Akademi Menghitung Nasi dan Seni Mengatasi Bosan",
+      "path": "chatgpt/benda/Nasi/nasi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.215442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kebun-sayur.md",
+      "title": "Misteri Besar di Ladang Sayur dan Persaingan Nasi Tersembunyi",
+      "path": "chatgpt/benda/Nasi/nasi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.215442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kecambah.md",
+      "title": "Kompetisi Nasi dan Kecambah Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.216932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kedinginan.md",
+      "title": "Misteri Nasi yang Membeku di Musim Panas",
+      "path": "chatgpt/benda/Nasi/nasi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.217350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kegalauan.md",
+      "title": "Nasi dan Kegalauan di Tengah Hujan yang Salah Arah",
+      "path": "chatgpt/benda/Nasi/nasi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.217350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kegiatan-merambah-pantai.md",
+      "title": "Kumpulan Orang Aneh yang Berburu Nasi di Pantai",
+      "path": "chatgpt/benda/Nasi/nasi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.217350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kehabisan-persediaan.md",
+      "title": "Drama Nasi Terakhir di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.218353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kehausan.md",
+      "title": "Kompetisi Makan Nasi Terakhir di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.218353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kehidupan-santai.md",
+      "title": "Filosofi Nasi dan Kursi Lipat di Warung Pak Gendut",
+      "path": "chatgpt/benda/Nasi/nasi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.219534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kekenyangan.md",
+      "title": "Misteri Nasi yang Terus Bertambah",
+      "path": "chatgpt/benda/Nasi/nasi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.219534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kelaparan.md",
+      "title": "Misteri Lomba Nasi Terbesar Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.220684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kelelawar.md",
+      "title": "Misteri Nasi Goreng Kelelawar",
+      "path": "chatgpt/benda/Nasi/nasi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.220684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kelomanghermit-crab.md",
+      "title": "Kejadian Aneh di Warung Nasi dan Kelomang",
+      "path": "chatgpt/benda/Nasi/nasi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.221785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kendang-alat-musik.md",
+      "title": "Orkestra Hidangan dan Kendang",
+      "path": "chatgpt/benda/Nasi/nasi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.221785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kepanasan.md",
+      "title": "Panas Nasi dan Teori Konspirasi Dapur",
+      "path": "chatgpt/benda/Nasi/nasi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.221785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kepiting.md",
+      "title": "Misteri Kompetisi Nasi Kepiting Terbesar di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.223071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Festival Nasi dan Kerang Tak Terlihat",
+      "path": "chatgpt/benda/Nasi/nasi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.223071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-keripik.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.223071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kerupuk.md",
+      "title": "Perang Nasi dan Kerupuk di Kantin SMA Harapan Bangsa",
+      "path": "chatgpt/benda/Nasi/nasi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.224481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kesepian.md",
+      "title": "Misteri Nasi dan Malam Sepi",
+      "path": "chatgpt/benda/Nasi/nasi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.224481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kisah-petualangan.md",
+      "title": "Misteri Nasi Tak Berujung di Desa Lembah Gubris",
+      "path": "chatgpt/benda/Nasi/nasi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.224481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kliping-berita.md",
+      "title": "Klub Nasi dan Kliping Berita: Kisah Absurd di Balik Sepiring Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.225792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-koboi.md",
+      "title": "Koboi Nasi dan Misteri Besar di Lembah Butiran",
+      "path": "chatgpt/benda/Nasi/nasi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.225792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-koleksi-perangko.md",
+      "title": "Klub Nasi dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.225792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kombinasi-warna.md",
+      "title": "Warna Nasi dan Sekte Kuning Hangat",
+      "path": "chatgpt/benda/Nasi/nasi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.227136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-komputer-kuantum.md",
+      "title": "Nasi Kuantum dan Paradoks Sendok yang Hilang",
+      "path": "chatgpt/benda/Nasi/nasi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.227136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kopi-instan.md",
+      "title": "Konspirasi Besar di Kantin Perusahaan",
+      "path": "chatgpt/benda/Nasi/nasi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.227136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kosmetik.md",
+      "title": "Kompetisi Kecantikan Kuliner: Antara Wajah dan Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.228138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kota-bawah-tanah.md",
+      "title": "Misteri Nasi dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Nasi/nasi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.228138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kriteria-barang-mewah.md",
+      "title": "The Nasi Aristokratis: Ketika Butir Beras Menjadi Lambang Kemewahan",
+      "path": "chatgpt/benda/Nasi/nasi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.228138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kuda-terbang.md",
+      "title": "Ketika Nasi Bertemu Kuda Terbang",
+      "path": "chatgpt/benda/Nasi/nasi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.229314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-kuliner-ekstrim.md",
+      "title": "Nasi Pemicu Revolusi Kuliner Paling Ekstrim",
+      "path": "chatgpt/benda/Nasi/nasi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.229314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kunang-kunang.md",
+      "title": "Festival Nasi dan Kunang-Kunang yang Gagal Total",
+      "path": "chatgpt/benda/Nasi/nasi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.230631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kura-kura.md",
+      "title": "Akademi Kura-Kura dan Seni Nasi Tak Pernah Basi",
+      "path": "chatgpt/benda/Nasi/nasi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.230631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan dan Kontroversi Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.230631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lagu-pengantar-tidur.md",
+      "title": "Sebuah Akademi untuk Nasi yang Mengantarkan Tidur",
+      "path": "chatgpt/benda/Nasi/nasi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.231875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lampu-hemat-energi.md",
+      "title": "Kehebohan di Kompetisi Nasi Hemat Energi",
+      "path": "chatgpt/benda/Nasi/nasi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.231875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong Beraroma Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.232875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-lauk-pauk.md",
+      "title": "Perjamuan Nasi dan Lauk Pauk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.232875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-laut-dalam.md",
+      "title": "Misteri Nasi di Dasar Laut",
+      "path": "chatgpt/benda/Nasi/nasi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.232875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lelucon.md",
+      "title": "Perjamuan Agung Nasi Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.233919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-lemari-besi.md",
+      "title": "Nasi dan Lemari Besi: Kisah Kompetisi Kuliner Luar Biasa",
+      "path": "chatgpt/benda/Nasi/nasi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.233919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-libur-panjang.md",
+      "title": "Libur Panjang dan Sekte Nasi Dewa",
+      "path": "chatgpt/benda/Nasi/nasi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.235224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lorong-bawah-tanah.md",
+      "title": "Misteri Nasi yang Hilang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Nasi/nasi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.235224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-lukisan-abstrak.md",
+      "title": "Kompetisi Nasi Abstrak di Galeri Seni Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.235224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lukisan-gua.md",
+      "title": "Perburuan Nasi Purba",
+      "path": "chatgpt/benda/Nasi/nasi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.236502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lumba-lumba.md",
+      "title": "Misteri Nasi di Kolam Lumba-Lumba",
+      "path": "chatgpt/benda/Nasi/nasi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.236502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-lupa.md",
+      "title": "Restoran dengan Menu yang Selalu Dilupakan",
+      "path": "chatgpt/benda/Nasi/nasi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.236502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-makan.md",
+      "title": "Restoran Eksklusif Nasi Kosong",
+      "path": "chatgpt/benda/Nasi/nasi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.237812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-makanan-fermentasi.md",
+      "title": "Festival Nasi dan Fermentasi: Sebuah Kekacauan Gastronomi",
+      "path": "chatgpt/benda/Nasi/nasi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.237812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mandi.md",
+      "title": "Misteri Kocak di Warung Nasi dan Tempat Mandi Umum",
+      "path": "chatgpt/benda/Nasi/nasi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.238814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-manusia-masa-depan.md",
+      "title": "Nasi sebagai Mata Uang Baru Manusia Masa Depan",
+      "path": "chatgpt/benda/Nasi/nasi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.238814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-manusia-purba.md",
+      "title": "Penemuan Nasi oleh Manusia Purba yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.238814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-marketing.md",
+      "title": "Strategi Marketing Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.238814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-martabak.md",
+      "title": "Kompetisi Kuliner Paling Aneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Nasi/nasi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.240565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mata-uang-kuno.md",
+      "title": "Perburuan Nasi dengan Nilai Tukar Mistis",
+      "path": "chatgpt/benda/Nasi/nasi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.240565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-matahari-terbenam.md",
+      "title": "Rahasia Nasi Berpendar di Balik Senja",
+      "path": "chatgpt/benda/Nasi/nasi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.240565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-matahari-terbit.md",
+      "title": "Nasi dan Matahari Terbit yang Dikelola Dinas Pertanian",
+      "path": "chatgpt/benda/Nasi/nasi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.241908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-matematika.md",
+      "title": "Persamaan Nasi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Nasi/nasi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.241908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-memasak.md",
+      "title": "Rahasia Nasi Tak Terlihat dan Seni Memasak yang Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.243095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-membaca-terbalik.md",
+      "title": "Kompetisi Membaca Nasi Terbalik",
+      "path": "chatgpt/benda/Nasi/nasi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.243095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-membaca.md",
+      "title": "Klub Baca Nasi: Petualangan Literasi dan Butiran Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.244262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mengantuk.md",
+      "title": "Klub Kebangkitan Nasi dan Fenomena Mengantuk Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.244262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mengetik.md",
+      "title": "Seminar Mengetik Cepat dan Rahasia Nasi yang Tak Lekang Waktu",
+      "path": "chatgpt/benda/Nasi/nasi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.245554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-menguap-ngantuk.md",
+      "title": "Misteri Nasi yang Membuat Menguap",
+      "path": "chatgpt/benda/Nasi/nasi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.247554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-mental-baja.md",
+      "title": "Nasi Baja dan Kompetisi Kuliner Paling Keras di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.248545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mikroskop.md",
+      "title": "Misteri Nasi yang Tidak Terlihat di Laboratorium Mikroskop",
+      "path": "chatgpt/benda/Nasi/nasi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.248545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mimpi-buruk.md",
+      "title": "Akademi Nasi dan Psikologi Tidur",
+      "path": "chatgpt/benda/Nasi/nasi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.249557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mimpi.md",
+      "title": "Rahasia Nasi Tak Kasatmata dan Mimpi Para Penikmatnya",
+      "path": "chatgpt/benda/Nasi/nasi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.250800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Nasi dan Miniatur Hewan Plastik Teraneh di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.250800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-minuman-non-alkohol.md",
+      "title": "Restoran Nasi dan Minuman yang Hampir Sempurna",
+      "path": "chatgpt/benda/Nasi/nasi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.251804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-minuman-soda.md",
+      "title": "Nasi, Soda, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.252678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-minyak-angin.md",
+      "title": "Petualangan Kuliner di Balik Penguapan Minyak Angin",
+      "path": "chatgpt/benda/Nasi/nasi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.252678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-monitor-CRT-hitam-putih.md",
+      "title": "Rahasia Nasi dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Nasi/nasi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.253681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-msg-monosodium-glutamat.md",
+      "title": "Klub Penghuni Nasi dan Misteri MSG",
+      "path": "chatgpt/benda/Nasi/nasi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.253681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-mumi-mesir.md",
+      "title": "Misteri Nasi Fir'aun",
+      "path": "chatgpt/benda/Nasi/nasi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.255039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-musik-instrumental.md",
+      "title": "Orkestra Nasi dan Simfoni Ketidakpastian",
+      "path": "chatgpt/benda/Nasi/nasi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.256044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-musim-gugur.md",
+      "title": "Perburuan Nasi Misterius di Tengah Daun Gugur",
+      "path": "chatgpt/benda/Nasi/nasi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.256044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-nada-musik.md",
+      "title": "Orkestra Rahasia di Dapur Kampung",
+      "path": "chatgpt/benda/Nasi/nasi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.257338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-nafsu-makan.md",
+      "title": "Konferensi Besar Nasi dan Nafsu Makan",
+      "path": "chatgpt/benda/Nasi/nasi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.257338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Nasi yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Nasi/nasi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.258342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-nelayan.md",
+      "title": "Nasi Nelayan dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.259698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-nostalgia.md",
+      "title": "Nasi yang Mengingatkan pada Masa Lalu",
+      "path": "chatgpt/benda/Nasi/nasi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.259698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-novel-klasik.md",
+      "title": "Klub Nasi dan Sastra Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.260826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-obat-batuk-sirup.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.261922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-obat-nyamuk.md",
+      "title": "Nasi Obat Nyamuk dan Konspirasi Dapur Tengah Malam",
+      "path": "chatgpt/benda/Nasi/nasi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.261922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-olahraga-tinju.md",
+      "title": "Nasi dan Tinju: Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.262937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-otak-yang-cerdas.md",
+      "title": "Akademi Nasi Terpintar di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.265156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Nasi dan Kura-Kura Berkecepatan Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.272633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-papan-reklame.md",
+      "title": "Misteri Papan Reklame dan Nasi yang Menginspirasi Revolusi",
+      "path": "chatgpt/benda/Nasi/nasi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.272633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-paracetamol.md",
+      "title": "Misi Nasi dan Pil Ajaib di Balik Meja Kantin",
+      "path": "chatgpt/benda/Nasi/nasi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.274083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pasar-tradisional.md",
+      "title": "Misteri Nasi yang Tak Pernah Lengkap di Pasar Tradisional",
+      "path": "chatgpt/benda/Nasi/nasi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.274083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pedang-plastik.md",
+      "title": "Duel Legendaris di Tengah Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.275085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pejalan-kaki.md",
+      "title": "Nasi dan Pejalan Kaki: Sebuah Komedi Lintas Zebra",
+      "path": "chatgpt/benda/Nasi/nasi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.276103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-pelangi-sore.md",
+      "title": "Pelangi Sore dan Nasi yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.276788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-pembaca-berita.md",
+      "title": "Nasi dan Kepala Berita: Sebuah Investigasi Penuh Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.276788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-penemuan-bersejarah.md",
+      "title": "Misteri Nasi dan Rahasia Revolusi",
+      "path": "chatgpt/benda/Nasi/nasi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.277789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pengetahuan-trivia.md",
+      "title": "Klub Nasi Trivia dan Misteri Lauk yang Hilang",
+      "path": "chatgpt/benda/Nasi/nasi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.278529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-penggemukan-ternak.md",
+      "title": "Revolusi Nasi untuk Ternak yang Sudah Terlalu Bahagia",
+      "path": "chatgpt/benda/Nasi/nasi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.278529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-penghuni-apartemen.md",
+      "title": "Misteri Nasi yang Hilang di Apartemen Lantai Tiga",
+      "path": "chatgpt/benda/Nasi/nasi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.279532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-penghuni-gua.md",
+      "title": "Nasi Misterius dan Revolusi Kuliner Penghuni Gua",
+      "path": "chatgpt/benda/Nasi/nasi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.280566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-penjual-kaki-lima.md",
+      "title": "Nasi yang Mengubah Takdir Manusia",
+      "path": "chatgpt/benda/Nasi/nasi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.280566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-penyakit-karangan.md",
+      "title": "Epidemik Misterius dan Nasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Nasi/nasi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.282124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-penyu.md",
+      "title": "Misteri Besar di Festival Nasi dan Penyu",
+      "path": "chatgpt/benda/Nasi/nasi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.282124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perang-makanan.md",
+      "title": "Pertempuran Besar Nasi Bungkus: Ketika Rasa Jadi Senjata",
+      "path": "chatgpt/benda/Nasi/nasi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.283549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru dan Kompetisi Nasi Terakhirmu",
+      "path": "chatgpt/benda/Nasi/nasi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.283549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-perbaikan-jalan.md",
+      "title": "Infrastruktur Rasa: Kisah Nasi dan Lubang Jalan Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.284570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Dilema Beras Tak Pernah Usai",
+      "path": "chatgpt/benda/Nasi/nasi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.284570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Nasi dan Dilema Hati",
+      "path": "chatgpt/benda/Nasi/nasi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.286089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perikanan.md",
+      "title": "Misteri Nasi dan Perikanan di Desa Tepi Danau",
+      "path": "chatgpt/benda/Nasi/nasi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.286089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-perisa-makanan-buatan.md",
+      "title": "Nasi dan Perisa Buatan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.287090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-perjalaman-antariksa.md",
+      "title": "Perjalanan Terlalu Jauh Demi Sepiring Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.287992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perjalanan-darat.md",
+      "title": "Perjalanan Luar Biasa Menuju Warung Nasi Tepi Jalan",
+      "path": "chatgpt/benda/Nasi/nasi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.288752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perjalanan-laut.md",
+      "title": "Petualangan Kapal Kargo Nasi Terbesar di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.289772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-perjalanan-udara.md",
+      "title": "Nasi, Turbulensi, dan Misteri di Udara",
+      "path": "chatgpt/benda/Nasi/nasi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.290826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-permainan-kartu.md",
+      "title": "Turnamen Nasi dan Strategi Kartu",
+      "path": "chatgpt/benda/Nasi/nasi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.291631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-permainan-sulap.md",
+      "title": "Rahasia Sulap Nasi di Balik Kuali Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.291631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-permainan-ular-tangga.md",
+      "title": "Kompetisi Nasi Tangga Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.292633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-permen-coklat.md",
+      "title": "Restoran Nasi Coklat dan Kegagalan yang Mengenyangkan",
+      "path": "chatgpt/benda/Nasi/nasi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.293651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-permen-rasa-baru.md",
+      "title": "Perdebatan Besar di Festival Inovasi Makanan",
+      "path": "chatgpt/benda/Nasi/nasi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.293651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-persaingan-antar-kementrian.md",
+      "title": "Nasi di Balik Konspirasi Kementerian",
+      "path": "chatgpt/benda/Nasi/nasi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.294699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-persilangan-hewan-antar-spesies.md",
+      "title": "Penelitian Nasi dan Dilema Ayam-Gajah",
+      "path": "chatgpt/benda/Nasi/nasi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.294699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Sekolah Tinggi Rekayasa Nasi dan Tanaman Lintas Spesies",
+      "path": "chatgpt/benda/Nasi/nasi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.295718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pesawat-antik.md",
+      "title": "Festival Nasi Terbang dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Nasi/nasi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.295718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-pesta-tidak-jelas.md",
+      "title": "Pesta Nasi Misterius di Balik Tenda Merah",
+      "path": "chatgpt/benda/Nasi/nasi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.297235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-peta-dunia.md",
+      "title": "Misteri Konferensi Nasi Global",
+      "path": "chatgpt/benda/Nasi/nasi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.297235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-petir-menyambar.md",
+      "title": "Petir di Tengah Ladang Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.297235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-piano.md",
+      "title": "Simfoni Nasi dan Ketukan Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.298702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pikiran.md",
+      "title": "Hubungan Misterius Nasi dan Pikiran",
+      "path": "chatgpt/benda/Nasi/nasi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.299718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Nasi dengan Takdir yang Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.300250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-piring-terbang.md",
+      "title": "Nasi yang Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.300250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pisau.md",
+      "title": "Misteri Pisau yang Selalu Dingin",
+      "path": "chatgpt/benda/Nasi/nasi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.300250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-pistol-air.md",
+      "title": "Kompetisi Menembak Nasi Tingkat Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.301943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pizza.md",
+      "title": "Restoran dengan Dua Tuhan Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.302718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-plester-luka.md",
+      "title": "Misteri Nasi dan Plester Luka di Kantin Kampus",
+      "path": "chatgpt/benda/Nasi/nasi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.302718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pohon-tertinggi.md",
+      "title": "Misteri Nasi yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Nasi/nasi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.304637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-politik-nasional.md",
+      "title": "Strategi Politik Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.305528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pomade.md",
+      "title": "Rahasia Besar di Balik Kompetisi Nasi Goreng dan Pomade",
+      "path": "chatgpt/benda/Nasi/nasi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.305528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-poster-pengumuman.md",
+      "title": "Teori Konspirasi Nasi dan Poster Pengumuman Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.307626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-printer-makanan-3D.md",
+      "title": "Revolusi Nasi di Era Printer Makanan 3D",
+      "path": "chatgpt/benda/Nasi/nasi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.308820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-procrastination.md",
+      "title": "Nasi yang Menunggu Takdirnya",
+      "path": "chatgpt/benda/Nasi/nasi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.309594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-protein-shake.md",
+      "title": "Kompetisi Masak Khusus untuk Makhluk yang Punya Waktu Terbatas",
+      "path": "chatgpt/benda/Nasi/nasi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.310311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-pupuk-kandang.md",
+      "title": "Misteri di Balik Nasi Organik dan Pupuk Kandang Murni",
+      "path": "chatgpt/benda/Nasi/nasi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.310311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-putri-duyung.md",
+      "title": "Misteri Seminar Nasi dan Putri Duyung di Pantai Gading",
+      "path": "chatgpt/benda/Nasi/nasi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.310311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rakit.md",
+      "title": "Petualangan Nasi di Atas Rakit",
+      "path": "chatgpt/benda/Nasi/nasi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.311313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-rambu-lalu-lintas-baru.md",
+      "title": "Perjalanan Nasi ke Persimpangan yang Membingungkan",
+      "path": "chatgpt/benda/Nasi/nasi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.311313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rambut-palsu.md",
+      "title": "Kompetisi Nasi dan Rambut Palsu Terheboh di Desa Tersembunyi",
+      "path": "chatgpt/benda/Nasi/nasi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.311313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ramuan-minuman.md",
+      "title": "Ramuan Terlarang dan Sindikat Nasi Rahasia",
+      "path": "chatgpt/benda/Nasi/nasi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.312593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ransum-makanan.md",
+      "title": "Petualangan Tak Terduga di Kamp Pelatihan Ransum",
+      "path": "chatgpt/benda/Nasi/nasi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.312593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-rasa-malas.md",
+      "title": "Nasi yang Tak Pernah Beranjak",
+      "path": "chatgpt/benda/Nasi/nasi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.313936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-rasa-penasaran.md",
+      "title": "Misteri Nasi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Nasi/nasi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.314362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-rasi-bintang.md",
+      "title": "Bintang Nasi dan Ramalan Sisa Makan Malam",
+      "path": "chatgpt/benda/Nasi/nasi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.314362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-rawa-yang-seram.md",
+      "title": "Misteri Rawa yang Memakan Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.315364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rejeki-nomplok.md",
+      "title": "Ketika Nasi Menjadi Mata Uang dan Rejeki Nomplok Menjadi Kutukan",
+      "path": "chatgpt/benda/Nasi/nasi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.315364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-reklamasi-pantai.md",
+      "title": "Misteri Nasi yang Menyelamatkan Pantai",
+      "path": "chatgpt/benda/Nasi/nasi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.316178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rempah-rempah.md",
+      "title": "Konspirasi Besar di Balik Nasi dan Rempah-Rempah",
+      "path": "chatgpt/benda/Nasi/nasi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.316178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rental-kendaraan-aneh.md",
+      "title": "Petualangan di Rental Kendaraan dan Nasi Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.316178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-resep-nenek.md",
+      "title": "Kompetisi Nasi Tak Terlihat dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Nasi/nasi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.317180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-restoran.md",
+      "title": "Misteri Nasi Tak Pernah Bohong",
+      "path": "chatgpt/benda/Nasi/nasi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.317180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Nasi dan Gmail",
+      "path": "chatgpt/benda/Nasi/nasi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.318379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-robot.md",
+      "title": "Kompetisi Nasi Goreng Robotik Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.318379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Nasi yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Nasi/nasi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.318379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-rusa.md",
+      "title": "Misteri Bubur Nasi dan Rusa yang Berlari",
+      "path": "chatgpt/benda/Nasi/nasi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.319587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Nasi/nasi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.319587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pertempuran Nasi di Lembah Sakura",
+      "path": "chatgpt/benda/Nasi/nasi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.320588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sarung-tangan.md",
+      "title": "Sarung Tangan Emas dan Misi Nasi Tak Berujung",
+      "path": "chatgpt/benda/Nasi/nasi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.321271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-science-fiction.md",
+      "title": "Revolusi Nasi: Petualangan Padi di Era Teknologi",
+      "path": "chatgpt/benda/Nasi/nasi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.321271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sejarah.md",
+      "title": "Misteri Resep Nasi Legendaris yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Nasi/nasi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.321271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Nasi Villain: Sekolah untuk Penjahat Masa Depan yang Mengenyangkan",
+      "path": "chatgpt/benda/Nasi/nasi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.322383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-selfie.md",
+      "title": "Kompetisi Nasi Selfie Terheboh",
+      "path": "chatgpt/benda/Nasi/nasi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.322383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-semak-belukar.md",
+      "title": "Misi Rahasia Nasi dan Semak Belukar",
+      "path": "chatgpt/benda/Nasi/nasi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.323538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-semboyan-perusahaan.md",
+      "title": "Revolusi Nasi dan Slogan Perusahaan",
+      "path": "chatgpt/benda/Nasi/nasi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.323538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-senapan-mainan.md",
+      "title": "Revolusi Nasi di Balik Lensa Senapan Mainan",
+      "path": "chatgpt/benda/Nasi/nasi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.324541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-seniman-jalanan.md",
+      "title": "Nasi dan Seniman Jalanan dalam Drama Sehari-Hari yang Tidak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.325062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Rahasia Resep Nasi Super",
+      "path": "chatgpt/benda/Nasi/nasi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.325062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sepatu-roda.md",
+      "title": "Kompetisi Nasi dan Sepatu Roda",
+      "path": "chatgpt/benda/Nasi/nasi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.325062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sepeda-onthel.md",
+      "title": "Misteri Nasi dan Sepeda Onthel di Desa Sumber Padi",
+      "path": "chatgpt/benda/Nasi/nasi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.326064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-serangan-hama.md",
+      "title": "Nasi dan Invasi Hama yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.326064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-serangga.md",
+      "title": "Strategi Mengelola Kafe Nasi Serangga Terbaik di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.327260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-siaran-radio.md",
+      "title": "Operasi Nasi Frekuensi Tinggi",
+      "path": "chatgpt/benda/Nasi/nasi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.327260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sinar-laser.md",
+      "title": "Restoran Laser dan Misteri Nasi yang Menguap",
+      "path": "chatgpt/benda/Nasi/nasi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.327260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-singkongubi.md",
+      "title": "Perang Nasi dan Singkong di Festival Kuliner Desa Cekikikan",
+      "path": "chatgpt/benda/Nasi/nasi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.328612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sinyal-asap.md",
+      "title": "Operasi Rahasia Nasi dan Sinyal Asap",
+      "path": "chatgpt/benda/Nasi/nasi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.328612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sirkus.md",
+      "title": "Nasi dan Sirkus: Sebuah Kombinasi yang Tak Terduga",
+      "path": "chatgpt/benda/Nasi/nasi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.329835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sistem-operasi-DOS.md",
+      "title": "Nasi Goreng DOS dan Revolusi Teknologi Kantin",
+      "path": "chatgpt/benda/Nasi/nasi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.330875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sketsa-wajah.md",
+      "title": "Misteri Festival Nasi Sketsa",
+      "path": "chatgpt/benda/Nasi/nasi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.331359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-skripsi-mahasiswa.md",
+      "title": "Perang Nasi dan Skripsi di Tengah Malam",
+      "path": "chatgpt/benda/Nasi/nasi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.331359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-soto-jenis-baru.md",
+      "title": "Resep Rahasia Nasi Soto Menaklukkan Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.331359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sound-effects.md",
+      "title": "Konser Orkestra Nasi: Sebuah Pengalaman Kuliner Akustik",
+      "path": "chatgpt/benda/Nasi/nasi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.332809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-spidol-warna.md",
+      "title": "Petualangan Nasi Berwarna di Kelas Seni Kuliner Eksperimental",
+      "path": "chatgpt/benda/Nasi/nasi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.333293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-studi-tur-murid-murid-SD.md",
+      "title": "Kejadian Aneh di Pabrik Nasi Instan",
+      "path": "chatgpt/benda/Nasi/nasi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.333779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-suara-atau-jejak-hewan.md",
+      "title": "Rahasia Nasi yang Menghilang Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.334276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-suara-bising.md",
+      "title": "Restoran Nasi Hening dan Orkestra Bising",
+      "path": "chatgpt/benda/Nasi/nasi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.334968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-suara-jangkrik.md",
+      "title": "Nasi Jangkrik dan Filosofi Kedai Pinggir Jalan",
+      "path": "chatgpt/benda/Nasi/nasi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.334968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sumber-energi.md",
+      "title": "Ketika Nasi Menjadi Sumber Energi Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.334968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-sumpit.md",
+      "title": "Kompetisi Menggunakan Sumpit yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Nasi/nasi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.336347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sungai.md",
+      "title": "Misteri Sungai yang Mengubah Nasi Menjadi Bubur",
+      "path": "chatgpt/benda/Nasi/nasi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.336347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-sunyi-senyap.md",
+      "title": "Sunyi Senyap dan Sepiring Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.337411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-supermarket.md",
+      "title": "Persekongkolan Rahasia Nasi Supermarket",
+      "path": "chatgpt/benda/Nasi/nasi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.337811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-supernova-bintang.md",
+      "title": "Rahasia Nasi Kosmik dan Supernova Restoran Galaxy",
+      "path": "chatgpt/benda/Nasi/nasi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.338289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-surat-dalam-botol.md",
+      "title": "Surat dalam Botol dan Nasi yang Terjebak di Perairan Misterius",
+      "path": "chatgpt/benda/Nasi/nasi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.338762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-surplus-panen.md",
+      "title": "Festival Nasi Abadi dan Dilema Warga Desa Padi",
+      "path": "chatgpt/benda/Nasi/nasi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.339241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-suvenir-wisata.md",
+      "title": "Misteri Nasi Suvenir",
+      "path": "chatgpt/benda/Nasi/nasi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.339716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-taman-bunga-liar.md",
+      "title": "Misteri Nasi dan Kebun Bunga Liar",
+      "path": "chatgpt/benda/Nasi/nasi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.340228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tambak-ikan.md",
+      "title": "Misteri Nasi di Tambak Ikan",
+      "path": "chatgpt/benda/Nasi/nasi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.340228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tanaman-karnivora.md",
+      "title": "Misteri Tanaman Karnivora yang Mengidam Nasi",
+      "path": "chatgpt/benda/Nasi/nasi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.340228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tanaman-langka.md",
+      "title": "Kompetisi Nasi dan Tanaman Langka",
+      "path": "chatgpt/benda/Nasi/nasi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.341415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Nasi Patriotik dan Petani dengan Obsesi Genetik",
+      "path": "chatgpt/benda/Nasi/nasi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.341415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tanda-baca-tambahan.md",
+      "title": "Nasi dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.342588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tanda-tangan.md",
+      "title": "Restoran Tekenan: Saat Nasi dan Tanda Tangan Jadi Hidangan Utama",
+      "path": "chatgpt/benda/Nasi/nasi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.342588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tarian-hujan.md",
+      "title": "Nasi dan Tarian Hujan di Festival Kebingungan Desa Kenyangan",
+      "path": "chatgpt/benda/Nasi/nasi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.343573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tas-belanja.md",
+      "title": "Tas Belanja dan Nasi yang Melebihi Kapasitas Normal",
+      "path": "chatgpt/benda/Nasi/nasi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.343573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tata-bahasa.md",
+      "title": "Seminar Nasi dan Tata Bahasa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.343573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-teka-teki.md",
+      "title": "Misteri Nasi Tak Terpecahkan",
+      "path": "chatgpt/benda/Nasi/nasi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.344906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-telegram.md",
+      "title": "Petualangan Nasi dalam Era Telegram",
+      "path": "chatgpt/benda/Nasi/nasi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.344906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-telepati.md",
+      "title": "Konspirasi Telepatik di Warung Nasi Uduk",
+      "path": "chatgpt/benda/Nasi/nasi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.345907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-telur-mata-sapi.md",
+      "title": "Kafe Nasi dan Telur Mata Sapi Terbaik di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.345907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tenaga-nuklir.md",
+      "title": "Nasi Reaktor dan Revolusi Dapur Energi",
+      "path": "chatgpt/benda/Nasi/nasi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.345907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-teropong.md",
+      "title": "Detektif Nasi dan Teropong di Desa Cempluk",
+      "path": "chatgpt/benda/Nasi/nasi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.347281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tersandung.md",
+      "title": "Ketika Nasi Menjadi Pusat Kehidupan",
+      "path": "chatgpt/benda/Nasi/nasi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.347281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tidur.md",
+      "title": "Akademi Tidur dan Nasi Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.348324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-toko-buku-loak.md",
+      "title": "Misteri Resep Nasi di Toko Buku Loak",
+      "path": "chatgpt/benda/Nasi/nasi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.348872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-tokoh-figuran.md",
+      "title": "Nasi Sebagai Pemain Utama di Balik Layar",
+      "path": "chatgpt/benda/Nasi/nasi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.348872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Nasi Instan dan Filosofi Tombol Setuju",
+      "path": "chatgpt/benda/Nasi/nasi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.349768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-traktiran.md",
+      "title": "Traktiran Misterius di Festival Nasi Nasional",
+      "path": "chatgpt/benda/Nasi/nasi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.349768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-traktor.md",
+      "title": "Misteri Nasi yang Selalu Hilang di Ladang Traktor",
+      "path": "chatgpt/benda/Nasi/nasi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.349768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-trenggiling.md",
+      "title": "Trenggiling yang Jatuh Cinta pada Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.350770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-tulisan-sandi.md",
+      "title": "Misteri Nasi dan Sandi Tak Terpecahkan",
+      "path": "chatgpt/benda/Nasi/nasi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.350770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Nasi Goreng",
+      "path": "chatgpt/benda/Nasi/nasi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.352110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-udara-pegunungan.md",
+      "title": "Rahasia Nasi Angin Gunung",
+      "path": "chatgpt/benda/Nasi/nasi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.352110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-ukiran-tangan.md",
+      "title": "Lomba Ukiran Tangan di Atas Nasi dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/benda/Nasi/nasi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.352110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-vampir.md",
+      "title": "Klub Nasi Bawang Putih dan Vampir Vegetarian",
+      "path": "chatgpt/benda/Nasi/nasi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.353111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-vitamin-C.md",
+      "title": "Misi Rahasia Nasi dan Vitamin C",
+      "path": "chatgpt/benda/Nasi/nasi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.353699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-waktu.md",
+      "title": "Misteri Nasi yang Matang Sebelum Dimakan",
+      "path": "chatgpt/benda/Nasi/nasi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.353699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-warung-pojok.md",
+      "title": "Misteri Nasi Paling Laris di Dunia",
+      "path": "chatgpt/benda/Nasi/nasi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.353699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Besar Nasi dan Werewolf di Desa Karbohidrat",
+      "path": "chatgpt/benda/Nasi/nasi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.354992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nasi-wisata-alam.md",
+      "title": "Misteri Nasi di Bukit Tersembunyi",
+      "path": "chatgpt/benda/Nasi/nasi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.354992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-wisata-kota.md",
+      "title": "Wisata Kuliner Kota yang Hanya Memiliki Satu Jenis Hidangan",
+      "path": "chatgpt/benda/Nasi/nasi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.354992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-zebra.md",
+      "title": "Zebra dan Misteri Nasi yang Tak Tertandingi",
+      "path": "chatgpt/benda/Nasi/nasi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.356280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nasi-zombie.md",
+      "title": "Kejayaan Nasi di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Nasi/nasi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.356280+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1659,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1659,
+  "lastUpdated": "2025-05-09T03:22:55.005477+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Kereta Api",
+  "path": "chatgpt/benda/Kereta Api",
+  "files": [
+    {
+      "name": "Kereta-Api-Ayam.md",
+      "title": "Misteri Kereta Ayam Express",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.990634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Balon-Udara.md",
+      "title": "Konspirasi Besar di Stasiun dan Langit",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.990634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Ban-Bekas.md",
+      "title": "Konspirasi Ban Bekas di Jalur Kereta Tercepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.991894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Bantal-Guling.md",
+      "title": "Kereta Api Tengah Malam dan Persekongkolan Bantal Guling",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.991894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Batu-Bata.md",
+      "title": "Batu Bata yang Menyelamatkan Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.992988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Bawang-Putih.md",
+      "title": "Rahasia Jalur Bawang Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.993421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Bebek.md",
+      "title": "Perjalanan Kereta Api Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.993421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Beras.md",
+      "title": "Kegilaan Stasiun Kereta Beras",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.994411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Botol-Kaca.md",
+      "title": "Masinis yang Terjebak di Stasiun Botol",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.994411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Buku-Catatan.md",
+      "title": "Kereta Api Menuju Janji yang Lupa Dicatat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.995263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Bunga-Mawar.md",
+      "title": "Mawar-Mawar di Kereta Tengah Malam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.995726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Cendol.md",
+      "title": "Kereta Api Cendol Express dan Misteri Tiket Hijau",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.995726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Cermin.md",
+      "title": "Masinis yang Tak Suka Dirinya Sendiri",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.996728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Cokelat-Batangan.md",
+      "title": "Misteri Kereta Api dan Revolusi Cokelat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.996728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Daftar-belanja.md",
+      "title": "Kereta Belanja Menuju Keberangkatan yang Tidak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.996728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Dasi-Kupu-kupu.md",
+      "title": "Kereta Api Dan Dasi Kupu-Kupu Amnesia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.998067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Donat.md",
+      "title": "Kereta Api Menuju Donatopia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.998067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Drama-Radio.md",
+      "title": "Stasiun Radio di Rel yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.999629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Ember-air.md",
+      "title": "Kereta Api yang Selalu Haus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:57.999629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Gamelan.md",
+      "title": "Konduktor Kereta, Gamelan, dan Rahasia Suara Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.000637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Gelas.md",
+      "title": "Kereta Api dengan Gelas-Gelas yang Tak Biasa",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.000637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Gudang.md",
+      "title": "Gudang yang Terlalu Dekat dengan Rel Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.000637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Halaman-rumah.md",
+      "title": "Kereta Api yang Menuntut Halaman Parkir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.002120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Ikan-tuna.md",
+      "title": "Komplotan Ikan Tuna dan Kereta Api ke Stasiun yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.002120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Jalan-Setapak.md",
+      "title": "Kereta Api yang Tidak Pernah Tiba di Jalan Setapak yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.002120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Jam-Dinding.md",
+      "title": "Misteri Waktu yang Selalu Telat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.003584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Jendela.md",
+      "title": "Perjalanan Kereta yang Tidak Pernah Menuju ke Mana Pun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.003584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Jeruk.md",
+      "title": "Misteri Jeruk Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.004464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kacang.md",
+      "title": "Kacang dan Kereta Api dalam Sebuah Misi Mengubah Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.004464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Kalkulator.md",
+      "title": "Ketika Kereta Api dan Kalkulator Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.005356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kambing.md",
+      "title": "Stasiun Kambing Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.005836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Kasur.md",
+      "title": "Perjalanan Kasur yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.006295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kebun-binatang.md",
+      "title": "Masinis, Harimau, dan Jalur yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.006295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Keju.md",
+      "title": "Misteri Kereta Keju Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.006295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi di Stasiun Tengah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.007588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kentang-Goreng.md",
+      "title": "Kereta Api Kentang Goreng Express Sang Penyelamat Lapar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.007588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kerajinan-tangan.md",
+      "title": "Kereta Api Pembuat Miniatur yang Hampir Membuat Semua Orang Gila",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.008741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Keranjang.md",
+      "title": "Misteri Kereta Api dan Keranjang Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.009527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kertas.md",
+      "title": "Kertas Berharga di Kereta Api Cepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.009989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Kipas-Angin.md",
+      "title": "Konspirasi Rantai Angin dan Rel Baja",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.010464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Kereta Api Lintas Logika",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.010464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Korek-Api.md",
+      "title": "Masinis dan Korek Api yang Tidak Berfungsi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.011466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Kue-lebaran.md",
+      "title": "Rahasia Jalur Kue Lebaran Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.011466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Kunci-Gembok.md",
+      "title": "Masalah Kunci Gembok di Jalur 3",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.011466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Lampu-Minyak.md",
+      "title": "Kereta Api Minyak dan Misteri Lampu yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.013124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Lem-Uhu.md",
+      "title": "Persatuan Pelatih Lem Nasional dan Masalah Stasiun Timur",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.013697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Lilin.md",
+      "title": "Lilin yang Menunggu Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.014609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Lonceng.md",
+      "title": "Misteri Kereta Api dan Lonceng yang Tak Pernah Berbunyi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.015095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Madu-Murni.md",
+      "title": "Kereta Api Madu dan Konspirasi Besar-besaran di Desa Lebah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.016169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Mainan-Anak-anak.md",
+      "title": "Misteri Rel Mini dan Konspirasi Mainan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.016169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Mangga.md",
+      "title": "Perjalanan Ekspres Mangga dan Kereta Api yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.017771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Meja.md",
+      "title": "Misteri Meja di Gerbong Lima",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.018284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Menu-sarapan.md",
+      "title": "Sarapan di Kereta Ekspres Omelet",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.018284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Mie-Instan.md",
+      "title": "Perjalanan Epik ke Kota Tanpa Nama di Atas Kereta Api Beraroma Mie Instan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.018284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Nanas-Kaleng.md",
+      "title": "Misteri Kereta Api dan Konspirasi Kaleng Nanas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.019607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Nyamuk.md",
+      "title": "Kereta Api Nyamuk dan Konspirasi Besar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.020091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Obeng.md",
+      "title": "Kereta Api yang Selalu Tepat Waktu Tapi Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.020091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Oreo.md",
+      "title": "Revolusi Oreo di Jalur Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.021210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Pakan-Ternak.md",
+      "title": "Konspirasi Kandang Berjalan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.021210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Paku.md",
+      "title": "Misteri Paku yang Menyelamatkan Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.022009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Panci.md",
+      "title": "Kereta 56 dan Panci Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.022505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Patung.md",
+      "title": "Patung Misterius di Gerbong Ekspres 101",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.022505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Pelelangan.md",
+      "title": "Lelang Tiket Kereta Api Tercepat di Dunia yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.023506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Permen-Karet.md",
+      "title": "Permen Karet dan Masinis Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.023506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Piring.md",
+      "title": "Rapat Rahasia di Gerbong Restoran",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.023506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Pisang.md",
+      "title": "Kereta Api Pisang Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.024933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Pohon-kelapa.md",
+      "title": "Kereta Api dan Pohon Kelapa dalam Kegagalan Sistematis yang Nyaris Brilian",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.026139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Roti-Bakar.md",
+      "title": "Roti Bakar Tercepat di Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.026139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Roti-Tawar.md",
+      "title": "Petualangan Kereta Api Paling Roti di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.027540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sabun.md",
+      "title": "Perjalanan Kereta Api yang Licin dengan Sabun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.027540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Kereta Api Ekspres Jalur Selatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.028425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sapi.md",
+      "title": "Konduktor Kereta Api yang Takut Sapi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.028425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Sapu-Lidi.md",
+      "title": "Konduktor Kereta dan Misi Sapu Lidi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.029427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Selai-Kacang.md",
+      "title": "Kereta Api Dan Rahasia Selai Kacang yang Tak Pernah Terungkap",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.029427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Selang-Air.md",
+      "title": "Kereta Api yang Melawan Kehausan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.030478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Semangka.md",
+      "title": "Semangka Ekspres dan Misteri Kursi Nomor 17",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.030478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sendok-garpu.md",
+      "title": "Konduktor Kereta Cepat dan Misteri Sendok Garpu yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.031357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sepatu.md",
+      "title": "Sepatu yang Menghentikan Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.031852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Setrika.md",
+      "title": "Kereta Api Kecebur Sungai dan Setrika yang Menyelesaikan Masalah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.032362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Sikat-Gigi.md",
+      "title": "Kereta Api Jam 07.05 dan Konspirasi Sikat Gigi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.032362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Sisir.md",
+      "title": "Petualangan Kereta Api dan Sisir Terakhir di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.033664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sofa.md",
+      "title": "Sofa yang Berangkat Naik Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.033664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sosis.md",
+      "title": "Misteri Kereta Api Sosis Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.035276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Sprei.md",
+      "title": "Misteri Kereta Api dan Sprei yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.035276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Susu-Kaleng.md",
+      "title": "Susu Kaleng dan Masinis yang Hampir Terlambat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.036279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Tanaman-hias.md",
+      "title": "Kereta Api, Tanaman Hias, dan Misteri Pot Pecah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.036701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Tas-Sekolah.md",
+      "title": "Kereta Terakhir dan Tas Sekolah Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.036701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Teh-Hijau.md",
+      "title": "Konduktor Teh Hijau dan Kereta Api Rahasia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.037595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Telur-Asin.md",
+      "title": "Perjalanan Kereta Api yang Tertunda Karena Telur Asin",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.037595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Tempe-Bacem.md",
+      "title": "Petualangan Tempe Bacem di Atas Rel Kehidupan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.037595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Terompet.md",
+      "title": "Kekacauan Trompet di Stasiun Jalur 19",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.038981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Gerbong Ketiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.038981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Uang-receh.md",
+      "title": "Kereta Api Receh dan Misteri Orang Bertopi Hijau",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.039983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng Ekspres Malam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.039983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-Wortel.md",
+      "title": "Kereta Api Wortel Express dan Misteri Tiket Tak Terlihat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.039983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-Yoghurt.md",
+      "title": "Persekutuan Yoghurt dan Rel Baja",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.041347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-action-figure.md",
+      "title": "Konspirasi Miniatur di Jalur Rel Nomor Lima",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.041347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-akrobat.md",
+      "title": "Sirkus Kereta Api dan Filosofi Menyetrika Pakaian",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.042435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-akuarium.md",
+      "title": "Perjalanan Kereta ke Akuarium yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.042435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-album-foto.md",
+      "title": "Misteri Stasiun Tengah dan Seratus Album Foto",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.043575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Kereta Api yang Hampir Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.044286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-alternatif-dari-internet.md",
+      "title": "Kereta Api Sebagai Jaringan Sosial Tercepat di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.044286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-alun-alun.md",
+      "title": "Misteri Kereta Api yang Tidak Pernah Berhenti di Alun-Alun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.045288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-alur-cerita.md",
+      "title": "Misteri Kereta Api dan Tiket yang Tidak Pernah Dibayar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.045623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-anggota-DPR.md",
+      "title": "Rapat Anggota DPR di Gerbong Kelas Ekonomi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.046097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-angin-ribut.md",
+      "title": "Kereta Api yang Selalu Tertunda",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.046097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-angin.md",
+      "title": "Perjalanan Angin dan Kereta Api Menuju Stasiun yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.046097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-anjing-laut.md",
+      "title": "Petualangan Anjing Laut di Jalur Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.046097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-arsip-digital.md",
+      "title": "Tamasya Kereta Api Menuju Arsip Digital yang Tak Pernah Terhapus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.047578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Gerbong Keempat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.047578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-asam-cuka.md",
+      "title": "Misteri Asam Cuka di Kereta Ekspres Jalur Selatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.048813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Kereta Api yang Terlalu Spesifik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.048813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-audisi-superhero.md",
+      "title": "Audisi Superhero di Gerbong Kelas Ekonomi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.049725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-awan-mendung.md",
+      "title": "Petualangan Kereta Api Menuju Stasiun Awan Mendung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.050270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-ayam-goreng.md",
+      "title": "Stasiun Ayam Goreng dan Kereta Api yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.050744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-badai-salju.md",
+      "title": "Perjalanan Kereta Api Menuju Stasiun Dimana-Mana",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.051243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bajak-laut.md",
+      "title": "Bajak Laut di Rel Besi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.051749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-baju-baru.md",
+      "title": "Kereta Api dan Baju Baru yang Membawa Perjalanan Hidup",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.051749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-baju-bekas.md",
+      "title": "Perjalanan Kereta Api Menuju Pasar Baju Bekas yang Absurditasnya Tak Terelakkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.052816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-baju-hazmat.md",
+      "title": "Perjalanan Kereta Menuju Depo Steril",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.052816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bakso.md",
+      "title": "Kereta Api Menuju Bakso Abadi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.052816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-balsem-gosok.md",
+      "title": "Masalah Kulit Panas di Gerbong Khusus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.054089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-banjir.md",
+      "title": "Kereta Api Dalam Lintasan Air Bah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.054569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perjalanan Ajaib Kelas Ekonomi Rute Barang Tak Berguna",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.055044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-barang-retro.md",
+      "title": "Misteri Kereta Api dan Radio Jadul yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.055044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-barang-teraneh-yang-dijual-online.md",
+      "title": "Perjalanan Menuju Pasar Online Teraneh di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.056046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bayangan.md",
+      "title": "Stasiun Bayangan yang Melompati Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.056046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bedak-talkum.md",
+      "title": "Konduktor Kereta Api Dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.057738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bekal-makanan.md",
+      "title": "Bekal Makanan Paling Dicari di Kereta Api Paling Tidak Efisien",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.058311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bekal-piknik.md",
+      "title": "Piknik di Kereta Cepat dengan Kecepatan Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.058786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-belalang.md",
+      "title": "Belalang dan Kereta Api: Sebuah Petualangan yang Sangat Tidak Diharapkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.059286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-belanja-bulanan.md",
+      "title": "Rasionalisasi Logistik Belanja Bulanan di Atas Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.059775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-benda-luar-angkasa-supermassive.md",
+      "title": "Insiden Kereta Api di Tepian Lubang Hitam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.059775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-berenang.md",
+      "title": "Petualangan di Kolam Renang Stasiun Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.060777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berita-dunia.md",
+      "title": "Kereta Api Internasional dan Konferensi Pers Teraneh di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.060777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berjalan-mundur.md",
+      "title": "Kereta Api di Stasiun Peron Terbalik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.060777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berkedip.md",
+      "title": "Misteri Kereta Api yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.062068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berkemah.md",
+      "title": "Camping di Stasiun Tanpa Tujuan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.062068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berkeringat.md",
+      "title": "Konduktor yang Berkeringat dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.062920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-berlari.md",
+      "title": "Pelari dan Kereta yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.062920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bernyanyi.md",
+      "title": "Konduktor Bernyanyi dan Kereta Menuju Stasiun yang Tak Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.063825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bersih-bersih-mingguan.md",
+      "title": "Misteri Besar di Gerbong Kebersihan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.064320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bersin.md",
+      "title": "Kereta Api Menuju Stasiun Bersin",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.064795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-beruang.md",
+      "title": "Beruang, Kereta Api, dan Konduktor yang Terlalu Serius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.064795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bicara-cepat.md",
+      "title": "Kereta Cepat dan Klub Debat Penumpang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.064795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bintang-jatuh.md",
+      "title": "Kereta Api Menuju Bintang Jatuh",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.066269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bintang-laut.md",
+      "title": "Masinis yang Menyukai Bintang Laut",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.066269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-biografi.md",
+      "title": "Kehidupan Lain di Rel yang Sama",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.067173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bioluminescence.md",
+      "title": "Kereta Api Glowworm Express dan Konspirasi Cahaya di Malam Gelap",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.067656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-biskuit.md",
+      "title": "Kehidupan Rahasia Penjaga Biskuit di Stasiun Tengah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.068458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-bisnis-kripto-abal-abal.md",
+      "title": "Kereta Api Menuju Kekayaan Virtual",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.069014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bola-plastik.md",
+      "title": "Stasiun Bola Plastik dan Masalah Peron yang Aneh",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.069014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bonus-pembelian.md",
+      "title": "Rantai Rel dan Bonus yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.070272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-buah-ara.md",
+      "title": "Buah Ara dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.070272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-buah-labu.md",
+      "title": "Kereta Api Labu Ekspres dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.071149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-buah-segar.md",
+      "title": "Buah Segar Terakhir di Gerbong Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.071149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-budaya-amerika-americana.md",
+      "title": "Kereta Api dan Misteri Pancake Terbesar di Nebraska",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.071149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-budaya-jepang.md",
+      "title": "Kereta Ekspres Sushi Abadi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.072275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-budaya-mesir-kuno.md",
+      "title": "Kereta Pharaoh dan Misteri Tiket Emas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.072275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kereta Api Babel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.073278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-budaya-viking.md",
+      "title": "Saga Kereta Api Viking: Rel Menuju Valhalla",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.073278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Kereta Api Antar-Kota yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.074627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-bulan-purnama.md",
+      "title": "Kereta Api yang Selalu Melihat Bulan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.074627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-burung-bangau.md",
+      "title": "Stasiun Bangau dan Kereta Api yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.074627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-burung-merak.md",
+      "title": "Kereta Api Burung Merak dan Misteri yang Tidak Perlu Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.075866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-burung-merpati-pos.md",
+      "title": "Jalur Cepat Menuju Kekacauan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.075866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-burung-pemakan-bangkai.md",
+      "title": "Rencana Besar Kereta Api dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.076792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-burung-unta.md",
+      "title": "Burung Unta dan Kereta Api yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.077309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-cabai.md",
+      "title": "Kereta Api dan Teori Konspirasi Cabai Terlarang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.077309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-catatan-kecil.md",
+      "title": "Misteri Kereta Api dan Catatan Kecil yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.077309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-cegukan.md",
+      "title": "Kereta Api dan Cegukan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.078631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Misterius ke Mordor via Kereta Api Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.079684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-cerita-pendek.md",
+      "title": "Kereta Api Menuju Stasiun yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.079684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-cerobong-asap.md",
+      "title": "Misteri Asap yang Tidak Pernah Naik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.080432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Ekspres dan Konspirasi Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.080432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-danau.md",
+      "title": "Danau Warna-Warni dan Kereta yang Selalu Tertinggal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.081343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-daur-ulang.md",
+      "title": "Kereta Api Limbah dan Revolusi Tangan Kedua",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.082213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-desain-font.md",
+      "title": "Stasiun Tipografi: Perjalanan Font di Rel Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.082213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-desain-logo.md",
+      "title": "Logo Kereta Api dan Misteri Pemesanan Ulang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.083215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-donasisumbangan.md",
+      "title": "Kereta Amal dan Masinis yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.084459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-dosen-filsafat.md",
+      "title": "Kelas Filsafat di Gerbong Kereta yang Selalu Berputar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.084951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-drama-berseri.md",
+      "title": "Kereta Api yang Selalu Terlambat Tapi Tidak Pernah Kehilangan Penumpang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.085432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-drama-sekolah.md",
+      "title": "Drama Rel dan Teater",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.085432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-drum-alat-musik.md",
+      "title": "Konduktor Kereta dan Simfoni Drum yang Nyaris Meledak",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.086434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ekonomi-global.md",
+      "title": "Kereta Api yang Menentukan Nasib Pasar Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.086434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ensiklopedia.md",
+      "title": "Kereta Api dan Ensiklopedia yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.086434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-es-krim.md",
+      "title": "Es Krim dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.087920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-es-teh.md",
+      "title": "Petualangan Kereta Api dan Es Teh yang Tidak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.087920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-etalase-toko.md",
+      "title": "Etalase Toko yang Menuju Ke Stasiun Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.089013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-fairytaledongeng.md",
+      "title": "Kereta Api yang Selalu Terlambat di Negeri Dongeng",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.089580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-fans-club.md",
+      "title": "Klub Rahasia Penghuni Gerbong Ketiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.090197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-fenomena-pasang-surut.md",
+      "title": "Kereta Api Pasang Surut dan Misteri Rel yang Menghilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.090794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-film-berbiaya-murah.md",
+      "title": "Perjalanan Menuju Kegagalan Monumental",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.090794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-film-kartun.md",
+      "title": "Kereta Api Lintas Kartun dan Kekuatan Misterius Tiket Berlubang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.091746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-firaun-mesir.md",
+      "title": "Firaun, Rel, dan Teka-Teki di Tengah Gurun Pasir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.091746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-fosil.md",
+      "title": "Kereta Api Fosil dan Konspirasi Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.091746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi Pijat di Jalur Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.093017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-galaksi-bintang.md",
+      "title": "Kereta Api Antar Galaksi dan Masalah Tiket Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.093776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-game-komputer.md",
+      "title": "Stasiun Tertunda dan Level Game yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.094253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gang-kecil.md",
+      "title": "Gang Kecil Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.094253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-garam-himalaya.md",
+      "title": "Kereta Api Bermuatan Garam yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.095182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-gas-mulia.md",
+      "title": "Perjalanan Kereta Api Neon Helium Express",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.095182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-gaun-malam.md",
+      "title": "Skandal Kereta Malam Menuju Gading Timur",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.096131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gaya-hidup-alternatif.md",
+      "title": "Hidup di Jalur Ketiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.096131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gaya-potongan-rambut.md",
+      "title": "Kereta Api Cepat dan Rahasia Gaya Rambut Revolusioner",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.098035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gedung-bertingkat.md",
+      "title": "Kereta Api Pencakar Langit",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.098035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-gelembung-sabun.md",
+      "title": "Perjalanan Epik Kereta Sabun dan Dilema Penumpang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.098959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-geografi.md",
+      "title": "Rel Lintas Tiga Zona Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.099457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gerakan-lambat.md",
+      "title": "Stasiun Kereta Api Terlambat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.099457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gerhana-bulan.md",
+      "title": "Malam Kereta Api dan Gerhana Bulan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.100459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gerimis.md",
+      "title": "Tiket ke Kehilangan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.100459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gitar.md",
+      "title": "Konduktor Kereta Api yang Tak Bisa Dimainkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.100459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Olahraga Rel dan Pukulan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.101890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-gosip-selebriti.md",
+      "title": "Skandal di Gerbong Kelas Ekonomi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.102258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-gunung-berapi.md",
+      "title": "Jalur Kereta Api Menuju Kawah Kehancuran: Sebuah Studi Ekonomi yang Menggelikan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.102258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-halilintar.md",
+      "title": "Petualangan Kereta Cepat dan Halilintar yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.103259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-halte-bus.md",
+      "title": "Menunggu Kereta di Halte Bus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.103810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-hantu.md",
+      "title": "Kereta Malam dan Hantu yang Sangat Sibuk",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.104925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-harapan.md",
+      "title": "Kereta Api Menuju Stasiun Harapan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.104925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-harmonika.md",
+      "title": "Kereta Api Menuju Harmoni",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.105939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-harta-karun.md",
+      "title": "Misteri Kereta Api yang Tidak Pernah Sampai di Stasiun Akhir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.105939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-helm.md",
+      "title": "Helm Helm Hujan di Gerbong Ketiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.106947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-hewan-purba.md",
+      "title": "Komplotan Dinosaurus dan Kereta yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.106947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-hujan-es.md",
+      "title": "Kereta Api Es dan Balada Penumpang yang Bingung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.107952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-hukum-fisika.md",
+      "title": "Kereta Api yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.107952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kereta Api yang Berhenti di Peron Huruf Baru",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.108954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-hutan-lebat.md",
+      "title": "Kereta Api dalam Hutan yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.108954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-hutan-yang-lebat.md",
+      "title": "Kereta Api dan Misteri Hutan yang Selalu Hijau",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.109957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ikan-asin.md",
+      "title": "Misteri Kereta Api dan Aroma Ikan Asin yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.110960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-ikan-hias.md",
+      "title": "Stasiun Ikan Hias dan Teka-Teki Kereta yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.110960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-ikan-hiu.md",
+      "title": "Kereta Cepat Hiu Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.111978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ikan-mas.md",
+      "title": "Kisah Kereta Api dengan Kolam Renang Ikan Mas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.111978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-isi-dompet.md",
+      "title": "Dompet yang Kehilangan Keretanya",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.112980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-isi-kulkas.md",
+      "title": "Kereta Api yang Tertunda Karena Keju Mozarella",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.112980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-isyarat-tangan.md",
+      "title": "Konduktor yang Lupa Isyarat Tangan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.113983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-iuran-warga.md",
+      "title": "Komite Kereta Api Desa dan Misteri Iuran yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.114985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-jalan-buntu.md",
+      "title": "Stasiun Terakhir yang Selalu di Tengah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.114985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-jasa-pencucian.md",
+      "title": "Rahasia Di Balik Lokomotif yang Bersih Mengilat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.115989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius di Peron 13",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.115989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-joged-dangdut.md",
+      "title": "Stasiun Dangdut dan Misteri Kereta Api Cepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.116992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-junk-food.md",
+      "title": "Restoran Cepat Saji di Rel Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.117457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kabut-tebal.md",
+      "title": "Misteri Kabut Paling Sopan di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.117457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Kereta Ekspres Tersandung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.118459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kacamata.md",
+      "title": "Kereta Api yang Tidak Pernah Berhenti dan Kacamata yang Tidak Pernah Jelas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.118459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kaligrafi.md",
+      "title": "Lelang Kaligrafi di Kereta Ekspres Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.119761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kamus.md",
+      "title": "Kamus yang Mengubah Rel Kehidupan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.120338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Kereta Api Bekas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.120338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kantong-baju.md",
+      "title": "Konduktor Kereta dan Misteri Kantong Baju yang Tak Berujung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.121305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kapal-karam.md",
+      "title": "Konduktor Kereta Api dan Kapal Karam yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.121874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kapal-pesiar.md",
+      "title": "Misteri Katering Kereta Api dan Kapal Pesiar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.121874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kapal-selam.md",
+      "title": "Rencana Besar Kereta Api Bawah Laut",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.121874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-karakter-NPC.md",
+      "title": "Stasiun Yang Hanya Ada Dalam Jadwal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.123271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kaset-pita.md",
+      "title": "Kaset Pita di Tengah Kekacauan Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.123271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kebahagiaan.md",
+      "title": "Kebahagiaan di Kereta Komuter Jalur Tersesat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.124365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kebijakan-pajak-baru.md",
+      "title": "Kereta Api dan Pajak: Kebijakan yang Berangkat Tanpa Penumpang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.125110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kebingungan.md",
+      "title": "Kekacauan di Jalur Tiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.125110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kebosanan.md",
+      "title": "Kereta Api yang Berangkat Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.125110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kebun-sayur.md",
+      "title": "Stasiun Terakhir Sebelum Tomat Panen",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.126600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kecambah.md",
+      "title": "Perjalanan Luar Biasa Menuju Stasiun Brokoli",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.126600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kedinginan.md",
+      "title": "Perjalanan Kereta Api yang Membeku dalam Logika yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.127949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kegalauan.md",
+      "title": "Kereta Api Masalah dan Kursi Galau",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.127949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kegiatan-merambah-pantai.md",
+      "title": "Kereta Api Pantai dan Misi Menyelamatkan Pasir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.129200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kehabisan-persediaan.md",
+      "title": "Kereta Api Menuju Kekacauan Logistik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.130252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kehausan.md",
+      "title": "Kereta Api yang Menghapus Dahaga dengan Cara yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.130745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kehidupan-santai.md",
+      "title": "Rel Santai dan Misteri Terselubung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.131248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kekenyangan.md",
+      "title": "Masinis yang Kenyang dan Kereta yang Terlalu Lambat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.131754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kelaparan.md",
+      "title": "Stasiun Lapar yang Tak Pernah Dijanjikan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.131754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kelelawar.md",
+      "title": "Kereta, Kelelawar, dan Klub Jazz Rahasia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.131754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kelomanghermit-crab.md",
+      "title": "Stasiun Kelomang dan Kereta Tanpa Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.133204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kendang-alat-musik.md",
+      "title": "Konduktor Kereta Api dan Orkestra Kendang yang Tak Sengaja",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.133204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kepanasan.md",
+      "title": "Perjalanan Kereta Api Menuju Stasiun Ketidaksabaran",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.134710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kepiting.md",
+      "title": "Kepiting, Kereta, dan Konferensi yang Salah Paham",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.135713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kereta Api Menuju Pantai Kerang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.136452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-keripik.md",
+      "title": "Kereta Api dan Misteri Keripik Terlarang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.137595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kerupuk.md",
+      "title": "Kereta Api yang Melaju Demi Kerupuk",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.137595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kesepian.md",
+      "title": "Stasiun Keheningan dan Tiket ke Mana Saja",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.138596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kisah-petualangan.md",
+      "title": "Misteri Kereta Api dengan Kursi yang Selalu Hangat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.139055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kliping-berita.md",
+      "title": "Misteri Kliping Berita di Kereta 09:13 ke Bogor",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.139541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-koboi.md",
+      "title": "Lokomotif Terakhir dan Koboi Bersertifikat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.140030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-koleksi-perangko.md",
+      "title": "Perjalanan Kereta Api dan Perangko Misterius Klub Philatelis Stasiun Ketiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.140030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kombinasi-warna.md",
+      "title": "Misteri Kereta Api dengan Kode Warna",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.141032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-komputer-kuantum.md",
+      "title": "Kereta Api Kuantum dan Dilema Kondektur Tak Kasatmata",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.141032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kopi-instan.md",
+      "title": "Stasiun Kopi Instan dan Kereta Api Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.142347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kosmetik.md",
+      "title": "Lipstik Jalur Cepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.142890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kota-bawah-tanah.md",
+      "title": "Stasiun Terakhir yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.143398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kriteria-barang-mewah.md",
+      "title": "Kereta Api Mewah dan Misteri Bantal Berlapis Emas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.143398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kuda-terbang.md",
+      "title": "Relasi Kereta Api dan Kuda Terbang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.144331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kuliner-ekstrim.md",
+      "title": "Restoran Berjalan dan Kereta Api Rasa Domba Panggang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.144851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kunang-kunang.md",
+      "title": "Kereta Api Malam dan Konferensi Kunang-Kunang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.145346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-kura-kura.md",
+      "title": "Kura-Kura di Jalur Cepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.145346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kereta yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.146350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lagu-pengantar-tidur.md",
+      "title": "Kereta yang Membisikkan Lagu Tidur",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.146350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lampu-hemat-energi.md",
+      "title": "Kereta Api Hemat Energi dan Misteri Cahaya Redup",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.146350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lapangan-kosong.md",
+      "title": "Stasiun Tengah Lapangan dan Masalah Tiket yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.147762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lauk-pauk.md",
+      "title": "Restoran Berjalan dan Misteri Nasi Bungkus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.148257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-laut-dalam.md",
+      "title": "Kereta Api yang Tenggelam dengan Anggun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.148257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lelucon.md",
+      "title": "Kereta Lintas Tepat Waktu yang Selalu Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.149260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-lemari-besi.md",
+      "title": "Misteri Kereta Peluru dan Lemari Besi yang Berjalan Sendiri (Tapi Tidak Secara Harfiah)",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.149794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-libur-panjang.md",
+      "title": "Libur Panjang dan Kereta yang Tak Sampai-Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.150285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Kereta Api yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.150285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-lukisan-abstrak.md",
+      "title": "Kereta Api yang Mengantar Seni ke Tujuan yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.151287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lukisan-gua.md",
+      "title": "Rahasia Kereta Api Menuju Zaman Batu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.151287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-lumba-lumba.md",
+      "title": "Kereta Api Lumba-Lumba Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.152337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-lupa.md",
+      "title": "Misteri Kereta Api yang Mengitari Kota tapi Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.152777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-makan.md",
+      "title": "Restoran Rel Kereta: Ketika Lapar Berhadapan dengan Jadwal Keberangkatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.153320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-makanan-fermentasi.md",
+      "title": "Kereta Api Kejuaraan Kimchi dan Rahasia Stasiun Nomor Tiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.153320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mandi.md",
+      "title": "Dilema Mandi di Kereta Cepat Nusantara",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.154289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-manusia-masa-depan.md",
+      "title": "Kereta Api yang Selalu Tepat Waktu di Era Masa Depan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.154289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-manusia-purba.md",
+      "title": "Kereta Api Menuju Zaman Batu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.155337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-marketing.md",
+      "title": "Stasiun Dengan Filosofi Terlalu Ambisius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.155337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-martabak.md",
+      "title": "Martabak Kereta dan Misteri Stasiun Tengah Malam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.156340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mata-uang-kuno.md",
+      "title": "Kereta Api, Koin Emas, dan Lelaki dengan Kumis Tak Masuk Akal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.156983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-matahari-terbenam.md",
+      "title": "Kereta Api yang Selalu Mengejar Matahari",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.157465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-matahari-terbit.md",
+      "title": "Kereta Api Menuju Matahari yang Tak Mau Terbit",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.158028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-matematika.md",
+      "title": "Kereta Api Menuju Teorema Paling Rumit",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.158589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-memasak.md",
+      "title": "Kereta Api Tercepat Menuju Dapur Gagal Total",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.158589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-membaca-terbalik.md",
+      "title": "Misteri Kereta Api Bacaan Terbalik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.159601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-membaca.md",
+      "title": "Perpustakaan Bergerak dan Misteri Buku yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.159601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mengantuk.md",
+      "title": "Rangkaian Kereta dan Konspirasi Ngantuk Nasional",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.160691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mengetik.md",
+      "title": "Stasiun Tipewriter dan Masinis dengan Sertifikat Mengetik Sepuluh Jari",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.160691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-menguap-ngantuk.md",
+      "title": "Keajaiban Kereta yang Selalu Membuat Ngantuk",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.160691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-mental-baja.md",
+      "title": "Kereta Api dan Mental Baja: Kisah Masinis yang Tak Patah oleh Logika",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.162081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-mikroskop.md",
+      "title": "Misteri Mikroskop dan Kereta Api yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.162579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mimpi-buruk.md",
+      "title": "Kereta Api Paling Tepat Waktu di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.162579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-mimpi.md",
+      "title": "Kereta Api Menuju Stasiun yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.162579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-miniatur-hewan-plastik.md",
+      "title": "Rel Hewan Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.164027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-minuman-non-alkohol.md",
+      "title": "Kereta Api dan Revolusi Soda Jeruk di Stasiun Kecil Penuh Drama",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.164027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-minuman-soda.md",
+      "title": "Perjalanan Kereta Soda Ekspres yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.165368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-minyak-angin.md",
+      "title": "Rahasia Jalur Rahasia dan Aroma Minyak Angin",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.165979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT di Stasiun Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.166529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-msg-monosodium-glutamat.md",
+      "title": "Perjalanan Luar Biasa Kereta Api MSG Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.167043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-mumi-mesir.md",
+      "title": "Kereta Api Menuju Karnak dan Rahasia Sarung Tangan Berbulu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.167043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-musik-instrumental.md",
+      "title": "Orkestra Rel Menuju Ketidakpastian",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.168016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-musim-gugur.md",
+      "title": "Petualangan Tiket Kereta Menuju Daun Gugur",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.168016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-nada-musik.md",
+      "title": "Kereta Api Simfoni Harapan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.169127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-nafsu-makan.md",
+      "title": "Menu Terakhir di Kereta Makan Jalur 17",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.169127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-nasi.md",
+      "title": "Kereta Api Nasi Ekspres dan Misteri Aroma",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.170017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Kereta Api Tercepat Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.170521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-nelayan.md",
+      "title": "Nelayan yang Kehilangan Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.171076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-nostalgia.md",
+      "title": "Rel Waktu dan Jamur Stroganoff",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.171684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-novel-klasik.md",
+      "title": "Novel Klasik di Gerbong Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.171684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-obat-batuk-sirup.md",
+      "title": "Tersedak di Atas Rel: Sebuah Petualangan Sirup",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.171684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-obat-nyamuk.md",
+      "title": "Kereta Api, Obat Nyamuk, dan Persaingan yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.173131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-olahraga-tinju.md",
+      "title": "Tinju di Gerbong Eksekutif",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.173131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-otak-yang-cerdas.md",
+      "title": "Misteri Kereta Api dan Otak yang Selalu Benar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.174447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lari Landak dan Kereta Api Pengikut Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.174447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-papan-reklame.md",
+      "title": "Jadwal Kereta Api yang Dimusuhi Papan Reklame",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.175469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-paracetamol.md",
+      "title": "Stasiun Kereta Api dan Misteri Paracetamol Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.175983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pasar-tradisional.md",
+      "title": "Rencana Besar Kereta Api Sayur",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.176496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pedang-plastik.md",
+      "title": "Duel di Peron Lima",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.177052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pelangi-sore.md",
+      "title": "Kereta Api dengan Tiket Menuju Pelangi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.177052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pembaca-berita.md",
+      "title": "Kereta Api Menuju Stasiun Tak Pernah Tiba",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.177052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-penemuan-bersejarah.md",
+      "title": "Penemuan Besar di Rel yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.178271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pengetahuan-trivia.md",
+      "title": "Misteri di Gerbong Keempat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.178271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-penggemukan-ternak.md",
+      "title": "Revolusi Kereta Api dan Ternak Super Jumbo",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.179528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-penghuni-apartemen.md",
+      "title": "Kereta Api yang Tidak Pernah Lewat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.179528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-penghuni-gua.md",
+      "title": "Kereta Api Menuju Gua yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.179528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-penjual-kaki-lima.md",
+      "title": "Menunggu Kereta dan Rahasia Sambal Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.181012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-penyakit-karangan.md",
+      "title": "Kereta Api Menuju Klinik Ilusi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.181012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-penyu.md",
+      "title": "Penyu Penumpang Tercepat di Jalur Kereta Selatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.181012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-perang-makanan.md",
+      "title": "Kereta Api Cepat dan Perang Spaghetti di Gerbong Makan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.182274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perayaan-tahun-baru.md",
+      "title": "Kereta Api Menuju Tahun Baru yang Serba Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.182274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perbaikan-jalan.md",
+      "title": "Konduktor Kereta dan Insinyur Jalan yang Salah Paham",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.183530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perbaikan-rumah.md",
+      "title": "Renovasi Rel dan Rumah yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.184119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-percabangan-jalan-yang-membingungkan.md",
+      "title": "Stasiun yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.184631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perikanan.md",
+      "title": "Kereta Api Tuna Ekspres yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.185187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perisa-makanan-buatan.md",
+      "title": "Stasiun Rasa: Petualangan Perisa di Rel Raksasa",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.185701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perjalaman-antariksa.md",
+      "title": "Kereta Antariksa dan Konduktor yang Terlalu Optimis",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.185701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-perjalanan-darat.md",
+      "title": "Kereta Api yang Tidak Pernah Tepat Waktu Tapi Selalu Tiba Tepat Saat Dibutuhkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.186703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perjalanan-laut.md",
+      "title": "Petualangan Lintas Moda dengan Tiket yang Salah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.186703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-perjalanan-udara.md",
+      "title": "Ketika Kereta Api dan Pesawat Beradu Rute",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.186703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-permainan-kartu.md",
+      "title": "Kasino Berjalan di Rel Besi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.188108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-permainan-sulap.md",
+      "title": "Rahasia Kereta Api dan Pesulap dengan Jubah Terbalik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.188108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-permainan-ular-tangga.md",
+      "title": "Rel Kenangan dan Tangga Kesempatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.189046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-permen-coklat.md",
+      "title": "Masinis Permen Coklat dan Perjalanan yang Mengguncang Logika",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.189614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-permen-rasa-baru.md",
+      "title": "Kereta Api dan Kebangkitan Permen Rasa Gado-Gado",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.190177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-persaingan-antar-kementrian.md",
+      "title": "Jalur Kereta Ekspres Komedi Politik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.190177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-persilangan-hewan-antar-spesies.md",
+      "title": "Tikus Bermoncong Bebek dan Kereta Api Malam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.191110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani di Stasiun Tanah Hijau",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.191110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pesawat-antik.md",
+      "title": "Komplotan Kereta Api dan Pesawat Antik di Balik Lomba Masak Terbang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.192118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pesta-tidak-jelas.md",
+      "title": "Kereta Api Menuju Pesta yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.192118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-peta-dunia.md",
+      "title": "Peta Dunia Kereta Api Internasional: Proyek Paling Mustahil yang Nyaris Sukses",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.192118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-petir-menyambar.md",
+      "title": "Stasiun Petir dan Fenomena Tiket Bolak-Balik",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.193509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-piano.md",
+      "title": "Sonata Rel dan Jalur Ganda",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.193509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pikiran.md",
+      "title": "Pikiran di Rel yang Tak Berujung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.194567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pintu-gerbang.md",
+      "title": "Misteri Gerbang Tertutup di Stasiun Kecil",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.194567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Jalur Kereta Api Selatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.194567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pisau.md",
+      "title": "Masinis yang Selalu Membawa Pisau Roti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.196046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pistol-air.md",
+      "title": "Petualangan Kereta Api dan Pistol Air di Balik Misteri Paling Basah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.196046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pizza.md",
+      "title": "Misteri Kereta Pizza Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.197046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-plester-luka.md",
+      "title": "Kereta Api, Plester Luka, dan Kekacauan di Ruang Tunggu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.197619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-pohon-tertinggi.md",
+      "title": "Misteri Kereta Api yang Tak Pernah Mampir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.198130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-politik-nasional.md",
+      "title": "Lobi Politik di Gerbong Tiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.198644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pomade.md",
+      "title": "Pomade Terlarang di Jalur Rel Selatan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.198644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-poster-pengumuman.md",
+      "title": "Stasiun Kereta Api dan Misteri Poster Ajaib",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.198644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-printer-makanan-3D.md",
+      "title": "Misteri Sarapan di Kereta Cepat Lintas Nusantara",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.200101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-procrastination.md",
+      "title": "Sebuah Hari di Jalur Rel yang Tak Pernah Bergerak",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.200101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-protein-shake.md",
+      "title": "Stasiun Protein & Kereta Ekspres Kalori",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.201267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-pupuk-kandang.md",
+      "title": "Masinis yang Terjebak Aroma Ambisi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.201267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-putri-duyung.md",
+      "title": "Stasiun Kereta Api dan Putri Duyung yang Tidak Mengerti Jadwal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.202268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rakit.md",
+      "title": "Kereta Api Menuju Rakit Tanpa Tujuan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.202665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Membingungkan dan Kereta Api yang Bingung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.203187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Gerbong Prioritas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.203678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ramuan-minuman.md",
+      "title": "Stasiun Teh Celup Tercepat di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.204192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-ransum-makanan.md",
+      "title": "Konduktor dan Penyihir Ransum di Kereta Api",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.204192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rasa-malas.md",
+      "title": "Kereta Api Menuju Ketidakberuntungan yang Malas",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.204192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rasa-penasaran.md",
+      "title": "Misteri Kereta Api Lintas Kecil",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.205573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-rasi-bintang.md",
+      "title": "Konduktor Kereta Lintas Rasi dan Konstelasi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.206077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-rawa-yang-seram.md",
+      "title": "Misteri Kereta Api Rute Rawa Runcing",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.206077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Gerbong Nomor 9",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.206997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-reklamasi-pantai.md",
+      "title": "Kereta Api Menuju Pantai yang Tidak Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.206997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rempah-rempah.md",
+      "title": "Rencana Nikmat di Rel Besi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.207946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rental-kendaraan-aneh.md",
+      "title": "Waktu Tunggu Kereta Terlalu Lama dan Rental Kendaraan Tersulit di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.207946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kereta Api yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.207946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-restoran.md",
+      "title": "Restoran Makan Cepat Sambil Berlari",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.209361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-ribuan-akun-gmail.md",
+      "title": "Masinis, Gmail, dan Konspirasi yang Melaju Cepat",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.209361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-robot.md",
+      "title": "Kereta Api Kecepatannya Tak Penting",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.210363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-rumah-kosong.md",
+      "title": "Misteri Kereta Api yang Tidak Mau Berhenti",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.210363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-rusa.md",
+      "title": "Perjalanan Kereta Api Menuju Keheningan Rusa",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.210363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sambal-pedas.md",
+      "title": "Kereta Api dan Sambal Pedas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.211748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kereta Ekspres dan Samurai yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.212207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Kereta Api Bawah Tanah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.212717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-science-fiction.md",
+      "title": "Kereta Api yang Berlari Lebih Cepat dari Logika",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.213207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sejarah.md",
+      "title": "Misteri Kereta Api yang Melintasi Tahun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.213207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sekolah-bagi-calon-supervillain.md",
+      "title": "Kereta Api Menuju Kejahatan: Akademi Supervillain dan Jalur Rel yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.214210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-selfie.md",
+      "title": "Perjalanan Terakhir dan Selfie Terlarang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.214210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-semak-belukar.md",
+      "title": "Kereta yang Tidak Pernah Berhenti dan Semak Belukar Berduri",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.214210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-semboyan-perusahaan.md",
+      "title": "Revolusi Semboyan Kereta Api dan Perusahaan Sabun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.214210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-senapan-mainan.md",
+      "title": "Teka-Teki Kereta Api dan Senapan Mainan di Stasiun Terkutuk",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.215962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-seniman-jalanan.md",
+      "title": "Stasiun Kereta Api dan Opera Jalanan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.215962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sepatu-berhak-tinggi.md",
+      "title": "Konduktor Kereta dan Sepatu Hak Tinggi: Sebuah Petualangan Logis yang Tidak Logis",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.216865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sepatu-roda.md",
+      "title": "Lintasan Sepatu Roda dan Kereta Api Tercepat di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.216865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Kereta Api yang Berkejaran di Jalur Tunggal",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.217835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-serangan-hama.md",
+      "title": "Misteri Kereta Api dan Invasi Kecoa yang Terorganisir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.218322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-serangga.md",
+      "title": "Kereta Api, Serangga, dan Misteri Stasiun Tanpa Nama",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.218812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-siaran-radio.md",
+      "title": "Stasiun Kereta Radio 105.9 FM",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.218812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sinar-laser.md",
+      "title": "Kereta Api Cepat Menuju Kebingungan Total",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.218812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-singkongubi.md",
+      "title": "Kereta Api, Singkong, dan Konspirasi Besar di Stasiun Tengah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.219965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sinyal-asap.md",
+      "title": "Sinyal Asap dan Kereta Api yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.220626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sirkus.md",
+      "title": "Pertunjukan Sirkus di Tengah Rel Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.221128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sistem-operasi-DOS.md",
+      "title": "Kereta Api DOS Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.221128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sketsa-wajah.md",
+      "title": "Detektif Kereta Api dan Kasus Sketsa Wajah yang Tidak Mewakili Apa-Apa",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.221128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-skripsi-mahasiswa.md",
+      "title": "Penumpang Terakhir dan Skripsi Abadi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.222451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-soto-jenis-baru.md",
+      "title": "Kereta Api Soto Ekspres",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.222451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sound-effects.md",
+      "title": "Stasiun Kereta dengan Konduktor yang Menyuarakan Segalanya",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.222451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-spidol-warna.md",
+      "title": "Misteri Kereta Api dan Spidol Warna yang Tak Terduga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.223453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-studi-tur-murid-murid-SD.md",
+      "title": "Kereta Api Menuju Kejayaan Makanan Kantin Sekolah",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.223453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-suara-atau-jejak-hewan.md",
+      "title": "Perjalanan Kereta Api dan Misteri Jejak Tapir",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.224454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-suara-bising.md",
+      "title": "Misteri Stasiun Hening yang Menggelegar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.225052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-suara-jangkrik.md",
+      "title": "Konduktor Kereta dan Orkestra Jangkrik yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.225052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sumber-energi.md",
+      "title": "Kereta Api Tenaga Roti Bakar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.225052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sumpit.md",
+      "title": "Perjalanan Luar Biasa Kereta Api dan Sumpit",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.226454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-sungai.md",
+      "title": "Di Sini Kereta Api Berakhir dan Sungai Dimulai",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.226454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-sunyi-senyap.md",
+      "title": "Kereta Api yang Tidak Pernah Berhenti di Stasiun Mana Pun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.226454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-supermarket.md",
+      "title": "Kereta Supermarket yang Tidak Diharapkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.227877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-supernova-bintang.md",
+      "title": "Misteri Kereta Api Menuju Supernova",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.227877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-surat-dalam-botol.md",
+      "title": "Misteri Botol di Peron Tujuh",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.228877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-surplus-panen.md",
+      "title": "Kereta Api Surplus Panen dan Masalah Paling Logis yang Pernah Ada",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.229230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-suvenir-wisata.md",
+      "title": "Suvenir Kereta yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.229230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-taman-bunga-liar.md",
+      "title": "Kereta Api dan Taman Bunga Liar yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.230232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tambak-ikan.md",
+      "title": "Kereta Api Menuju Tambak Ikan Penuh Misteri",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.230623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tanaman-karnivora.md",
+      "title": "Petualangan Kereta Api Tercepat dan Tanaman Pemakan Segala",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.230623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tanaman-langka.md",
+      "title": "Misteri Percakapan di Kereta Api Menuju Kebun Botani",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.231545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kereta Api Paling Cepat dan Tanaman GMO yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.231545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Menguasai Rel",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.231545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tanda-tangan.md",
+      "title": "Misteri Manifest Penumpang dan Tanda Tangan Nomor 7",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.233054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tarian-hujan.md",
+      "title": "Kereta Api yang Kebingungan dan Penari Hujan yang Terlalu Serius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.233580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tas-belanja.md",
+      "title": "Kereta Api dan Tas Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.234079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tata-bahasa.md",
+      "title": "Pelatih Tata Bahasa di Kereta Api Menuju Kekacauan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.234079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-teka-teki.md",
+      "title": "Misteri Kereta Api dan Kunci yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.234997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-telegram.md",
+      "title": "Telegram Misterius di Gerbong Tiga",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.234997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-telepati.md",
+      "title": "Kereta Api Pikiran yang Melaju Tak Terbendung",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.234997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-telur-mata-sapi.md",
+      "title": "Jalur Ototan dan Misteri Telur Mata Sapi",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.235999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tenaga-nuklir.md",
+      "title": "Kereta Api Nuklir dan Klub Pecinta Teh",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.235999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-teropong.md",
+      "title": "Stasiun Kereta dan Teropong Misterius",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.237322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tersandung.md",
+      "title": "Korban Tersandung yang Mengubah Jadwal Kereta",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.237322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tidur.md",
+      "title": "Kereta Tidur dan Konspirasi Bantal Nonstandar",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.238240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-toko-buku-loak.md",
+      "title": "Perjalanan Lintas Stasiun dan Rahasia Buku Loak",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.238724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tokoh-figuran.md",
+      "title": "Ketika Figuran Jadi Pahlawan di Kereta Jam 7",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.239206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kereta Api yang Tidak Pernah Berhenti dan Tombol Setuju yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.239755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-traktiran.md",
+      "title": "Traktiran di Kereta Tercepat Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.239755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-traktor.md",
+      "title": "Warisan Rel dan Ladang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.240758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-trenggiling.md",
+      "title": "Misteri Kereta Api dan Trenggiling yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.240758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-tulisan-sandi.md",
+      "title": "Misteri Kereta Api dan Rahasia Sandwich Kalkun",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.240758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-turis-dari-planet-lain.md",
+      "title": "Perjalanan Kereta Api dan Turis Intergalaksi yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.242159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-udara-pegunungan.md",
+      "title": "Kereta Api Menuju Udara yang Tidak Pernah Berembus",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.242159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-ukiran-tangan.md",
+      "title": "Misteri Ukir Rel: Seni dan Perjalanan Menuju Kegagalan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.242159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-vampir.md",
+      "title": "Kereta Malam Menuju Kegigitan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.243426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-vitamin-C.md",
+      "title": "Vitamin C Ekspres dan Misteri Jeruk yang Hilang",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.243426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-waktu.md",
+      "title": "Jadwal Kereta yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.244512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-warung-pojok.md",
+      "title": "Petualangan Absurd di Jalur Kereta dan Warung Kopi Pojok",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.244512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Balada Kereta Malam dan Lelaki Berbulu Lebih dari Sewajarnya",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.244512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta-Api-wisata-alam.md",
+      "title": "Petualangan Kereta Api Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.245874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-wisata-kota.md",
+      "title": "Tur Kereta Api yang Membingungkan",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.245874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-zebra.md",
+      "title": "Zebra di Jalur Kereta Express",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.245874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kereta-Api-zombie.md",
+      "title": "Kereta Api Menuju Keabadian",
+      "path": "chatgpt/benda/Kereta Api/Kereta-Api-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.247326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sosis-Halaman-rumah.md",
+      "title": "Misteri Sosis yang Mengatur Lalu Lintas di Halaman Rumah",
+      "path": "chatgpt/benda/Kereta Api/Sosis-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.247326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sosis-Jendela.md",
+      "title": "Misteri Sosis yang Meluncur dari Jendela",
+      "path": "chatgpt/benda/Kereta Api/Sosis-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.248153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sosis-Jeruk.md",
+      "title": "Perjamuan Pagi Teraneh di Dunia",
+      "path": "chatgpt/benda/Kereta Api/Sosis-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.248153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sosis-kebun-sayur.md",
+      "title": "Misteri Besar Sosis Terakhir di Kebun Pak Gino",
+      "path": "chatgpt/benda/Kereta Api/Sosis-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:58.248153+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1751,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1751,
+  "lastUpdated": "2025-05-09T03:22:13.342025+00:00"
+}

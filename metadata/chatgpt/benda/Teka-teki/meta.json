@@ -1,0 +1,3512 @@
+{
+  "name": "Teka-teki",
+  "path": "chatgpt/benda/Teka-teki",
+  "files": [
+    {
+      "name": "teka-teki-Ayam.md",
+      "title": "Misteri Ayam dan Pemburu Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.970198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Teka-Teki yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.971674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Teka-Teki di Jalan Raya Ngawur",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.971674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.972879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Klub Teka-Teki Terlarang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.972879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.974055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Bebek.md",
+      "title": "Klub Bebek dan Misteri Teka-Teki yang Menguap",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.974055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Beras.md",
+      "title": "Misteri Beras yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.974055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Botol-Kaca.md",
+      "title": "Teka-Teki Botol Kaca dan Kucing Bersepatu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.975428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Tak Berguna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.976516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Bunga-Mawar.md",
+      "title": "Misteri Mawar dan Klub Teka-Teki Terselubung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.977520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Cendol.md",
+      "title": "Misteri Cendol Hilang di Pasar Rakyat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.977520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Cermin.md",
+      "title": "Misteri Cermin dan Teka-Teki di Ruang Ganti",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.977520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat dan Perburuan Jawaban",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.978937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Daftar-belanja.md",
+      "title": "Misteri Besar di Supermarket Bawah Tanah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.978937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Tidak Pernah Terikat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.980214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Donat.md",
+      "title": "Misteri Donat dan Teka-Teki Tak Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.980214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Drama-Radio.md",
+      "title": "Misteri Frekuensi yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.981451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Ember-air.md",
+      "title": "Misteri Ember Air di Desa Cemplung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.982619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Gamelan.md",
+      "title": "Konser Gamelan dan Misteri Gong yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.982619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Gelas.md",
+      "title": "Misteri Gelas Tak Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.982619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Gudang.md",
+      "title": "Misteri Gudang Nomor 7",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.984020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Halaman-rumah.md",
+      "title": "Misteri Halaman Dengan Labirin Rumput Ajaib",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.984020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Ikan-tuna.md",
+      "title": "Misteri Besar di Pasar Ikan Tuna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.985100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Jalan-Setapak.md",
+      "title": "Misteri Menggelikan di Jalan Setapak yang Tersesat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.985100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.986287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Jendela.md",
+      "title": "Teka-Teki Jendela dan Misteri Sore Hari",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.986287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Jeruk.md",
+      "title": "Misteri Jeruk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.987612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kacang.md",
+      "title": "Kacang Pintar dan Misteri Klub Senin Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.988616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kalkulator.md",
+      "title": "Misteri Kalkulator Profesor dan Angka yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.988616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kambing.md",
+      "title": "Misteri Kambing dan Teka-Teki di Bukit Tersembunyi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.989680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kasur.md",
+      "title": "Misteri Kasur dan Teka-Teki yang Menakjubkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.989680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kebun-binatang.md",
+      "title": "Misteri Jerapah yang Hilang dan Cacing Crossword",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.990790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Keju.md",
+      "title": "Misteri Keju yang Hilang di Desa Gouda",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.991962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Terlalu Rumit untuk Dibahas di Jamuan Teh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.992965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kentang-Goreng.md",
+      "title": "Misteri Potongan Kentang yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.992965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kerajinan-tangan.md",
+      "title": "Misteri Kursi Rotan dan Klub Pemecah Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.992965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Keranjang.md",
+      "title": "Misteri Teka-Teki Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.994458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kereta-Api.md",
+      "title": "Misteri Kereta Api yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.994458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kertas.md",
+      "title": "Misteri Kertas Tak Berujung di Kantor Pengangguran",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.995574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin dan Klub Teka-Teki Selasa Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.995574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.996657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Korek-Api.md",
+      "title": "Misteri Korek Api di Balai Kota",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.996657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran dan Klub Pemecah Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.997759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Klub Pecinta Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.997759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Klub Teka-Teki Malam Jumat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.998857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Lem-Uhu.md",
+      "title": "Misteri Ruang Rapat dan Lem Uhu yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.998857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Lilin.md",
+      "title": "Misteri Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.999920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Lonceng.md",
+      "title": "Misteri di Balik Lonceng yang Tidak Pernah Berdentang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.001092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Madu-Murni.md",
+      "title": "Misteri Madu Murni dan Lebah yang Terlalu Pintar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.001092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Mainan-Anak-anak.md",
+      "title": "Teka-Teki di Taman Bermain",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.002146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Mangga.md",
+      "title": "Misteri Mangga dan Klub Puzzle Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.002146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Meja.md",
+      "title": "Perjamuan Meja dan Teka-Teki yang Tak Terurai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.003263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Menu-sarapan.md",
+      "title": "Misteri Omelet yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.003263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Mie-Instan.md",
+      "title": "Kompetisi Mie Instan dan Teka-Teki Abadi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.003263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Toko Serba Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.004695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Nyamuk.md",
+      "title": "Misteri Nyamuk dan Teka-Teki di Balik Rumah Pak Sugianto",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.004695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Obeng.md",
+      "title": "Obeng, Teka-Teki, dan Sebuah Konspirasi yang Terbengkalai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.005696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Oreo.md",
+      "title": "Misteri Oreo yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.005696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Pakan-Ternak.md",
+      "title": "Misteri Besar di Ladang Pakan Ternak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.006838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Paku.md",
+      "title": "Misteri Paku yang Tidak Menancap",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.006838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Panci.md",
+      "title": "Misteri Hilangnya Panci Emas di Festival Sup Nasional",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.007839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Patung.md",
+      "title": "Mitos Patung Misterius dan Teka-Teki Tukang Gigi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.007839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Pelelangan.md",
+      "title": "Misteri Meja Pelelangan yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.008955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Permen-Karet.md",
+      "title": "Misteri Permen Karet yang Tak Kunjung Meletus",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.009959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Piring.md",
+      "title": "Misteri Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.010961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Pisang.md",
+      "title": "Misteri Pisang dan Kode Rahasia di Kafe Ujung Jalan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.010961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Pohon-kelapa.md",
+      "title": "Teka-Teki di Bawah Naungan Pohon Kelapa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.012043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.012043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar yang Tidak Pernah Berujung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.012043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sabun.md",
+      "title": "Konspirasi Sabun dan Teka-Teki di Balik Pintu Kamar Mandi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.013509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Balik Kebijakan Parkir",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.013509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sapi.md",
+      "title": "Misteri Sapi dan Teka-Teki Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.014513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Klub Teka-Teki Rabu Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.014513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang di Balik Pintu Kulkas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.015603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Selang-Air.md",
+      "title": "Misteri Selang Air yang Menolak Mengalir",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.015603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Semangka.md",
+      "title": "Misteri Semangka dan Klub Pecinta Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.016607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu di Restoran Terselubung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.016607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Sepatu.md",
+      "title": "Misteri Sepatu yang Terlalu Pintar untuk Dipakai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.017705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Setrika.md",
+      "title": "Misteri Setrika yang Hilang di Ruang Tertutup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.017705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi yang Hilang di Hotel Orkestra",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.018753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sisir.md",
+      "title": "Misteri Sisir Keramat di Salon Pinggiran Kota",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.018753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Sofa.md",
+      "title": "Sofa dan Misteri Teka-Teki di Ruang Tamu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.020052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Sosis.md",
+      "title": "Misteri Sosis Hilang di Festival Kuliner",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.020052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Sprei.md",
+      "title": "Misteri Sprei yang Menghilang di Malam Hari",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.020052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Susu-Kaleng.md",
+      "title": "Misteri Besar Susu Kaleng dan Klub Puzzle Hari Senin",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.021518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Tanaman-hias.md",
+      "title": "Misteri Pot Tanaman dan Teka-Teki Uang Kembalian",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.021518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Teka-Teki Terlarang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.022545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Klub Teka-Teki Jumat Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.022545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Balik Kompetisi Teka-Teki Nasional",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.023554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Tempe-Bacem.md",
+      "title": "Misteri Hilangnya Resep Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.023554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Terompet.md",
+      "title": "Misteri Terompet yang Memercikkan Air Mata",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.024558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Desa Sempit",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.024558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Uang-receh.md",
+      "title": "Misteri Receh di Balik Mesin Penjual Otomatis",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.024558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Udang-Goreng.md",
+      "title": "Udang Goreng dan Misteri di Restoran Tepian Pantai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.025965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Wortel.md",
+      "title": "Misteri Wortel yang Tidak Disukai Kelinci",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.025965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-Yoghurt.md",
+      "title": "Misteri Yoghurt yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.027056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-action-figure.md",
+      "title": "Misteri Lomba Teka-Teki di Toko Mainan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.027056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-akrobat.md",
+      "title": "Sirkus Misteri dan Teka-Teki Akrobatik",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.028094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-akuarium.md",
+      "title": "Misteri Karang Neon dan Teka-Teki Akuarium",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.028094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-album-foto.md",
+      "title": "Sekilas tentang Album Foto yang Mengungkap Misteri Sandwich",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.029131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-alien-miskroskopis.md",
+      "title": "Misteri Paling Kecil di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.029131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-alternatif-dari-internet.md",
+      "title": "Kompetisi Teka-Teki Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.029131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-alun-alun.md",
+      "title": "Misteri Teka-Teki di Alun-Alun Kota",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.030561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-alur-cerita.md",
+      "title": "Misteri Kunci Kamar Mandi yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.030561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-anggota-DPR.md",
+      "title": "Misteri Kotak Hitam di Ruang Rapat DPR",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.030561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-angin-ribut.md",
+      "title": "Misteri Angin Ribut di Balik Klub Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.032068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-angin.md",
+      "title": "Angin yang Mengurai Misteri",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.032068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-anjing-laut.md",
+      "title": "Misteri Anjing Laut dan Teka-Teki Sarden di Tempat Spa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.032068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Kursi yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.033470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Misteri Teka-Teki di Kantor Pemadam Kebakaran",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.033470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-asam-cuka.md",
+      "title": "Misteri Cuka Beras dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.034816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polis Asuransi Makhluk Mitologis yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.034816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-audisi-superhero.md",
+      "title": "Perekrutan Superhero dan Misteri Satu Kursi Kosong",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.036154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-awan-mendung.md",
+      "title": "Misteri Teka-Teki Langit Kelabu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.036154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.037497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-badai-salju.md",
+      "title": "Misteri Klub Pemecah Teka-Teki di Tengah Badai Salju",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.037497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bajak-laut.md",
+      "title": "Misteri Peta Harta Karun dan Rumus Pythagoras yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.038504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-baju-baru.md",
+      "title": "Misteri Kancing Emas yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.038504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-baju-bekas.md",
+      "title": "Misteri Lemari Baju Bekas dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.039600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-baju-hazmat.md",
+      "title": "Teka-Teki di Balik Gudang Hazmat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.040606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bakso.md",
+      "title": "Misteri Bakso Berbentuk Tanda Tanya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.041611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Teka-Teki Penuh Aroma",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.042615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-banjir.md",
+      "title": "Misteri Banjir dan Klub Teka-Teki Pinggir Sungai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.042615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Bantal Anti-Gravitasi yang Tak Anti Gravitasi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.043650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-barang-retro.md",
+      "title": "Keajaiban Jam Radio Antik dan Misteri Teka-Teki Kertas Kuning",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.043650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-barang-teraneh-yang-dijual-online.md",
+      "title": "Teka-teki Kunci dari Sendokan Antik Elektrik",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.044724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bayangan.md",
+      "title": "Misteri Sendok yang Hilang di Kantin Kantor",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.044724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bedak-talkum.md",
+      "title": "Bedak Talkum dan Misteri Penguasa Kamar Mandi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.045728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bekal-makanan.md",
+      "title": "Misteri Bekal Sandwich yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.045728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bekal-piknik.md",
+      "title": "Piknik Misterius di Bukit Labirin",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.045728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-belalang.md",
+      "title": "Misteri Belalang dan Peternak Sial",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.047181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-belanja-bulanan.md",
+      "title": "Misteri Keranjang Belanja yang Tidak Pernah Penuh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.047181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Lubang Hitam Paling Tidak Profesional di Jagat Raya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.048254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-berenang.md",
+      "title": "Misteri Kolam Renang yang Melibatkan Seekor Ayam Mengambang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.048254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-berita-dunia.md",
+      "title": "Misteri Kambing Hilang di Tengah Konferensi Perubahan Iklim",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.049753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-berjalan-mundur.md",
+      "title": "Misteri Sandal yang Hilang di Toko Pakaian Bekas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.049753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-berkedip.md",
+      "title": "Misteri Kedipan Misterius di Halte Bus",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.049753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-berkemah.md",
+      "title": "Misteri Tenda Hilang di Perkemahan Ujung Sepi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.051176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-berkeringat.md",
+      "title": "Klub Teka-teki Minggu Siang yang Menguras Daki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.051176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-berlari.md",
+      "title": "Lari di Tengah Kebingungan Teka-Teki Sandwich",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.052223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bernyanyi.md",
+      "title": "Kompetisi Karaoke Misteri di Kafe Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.052223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bersih-bersih-mingguan.md",
+      "title": "Misteri Debu yang Tak Pernah Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.053232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bersin.md",
+      "title": "Misteri Bersin dan Kode Rahasia di Perpustakaan Kota",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.053232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-beruang.md",
+      "title": "Misteri Beruang dan Kue yang Menghilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.054353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bicara-cepat.md",
+      "title": "Misteri Teh Hijau yang Tidak Pernah Hangat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.054353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bintang-jatuh.md",
+      "title": "Misteri Layanan Meteor dan Kue Keju Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.055589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Pantai Tanpa Nama",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.056698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-biografi.md",
+      "title": "Misteri Biografi dan Koper Berisi Kaus Kaki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.056698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bioluminescence.md",
+      "title": "Misteri Cahaya Biru di Desa Langka",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.057822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-biskuit.md",
+      "title": "Misteri Biskuit yang Tidak Pernah Renyah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.057822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bisnis-kripto-abal-abal.md",
+      "title": "Misteri Kripto dan Kafe Kopi Terkutuk",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.059027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-bola-plastik.md",
+      "title": "Klub Bola Plastik dan Misteri Kunci Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.059027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bonus-pembelian.md",
+      "title": "Teka-Teki Absurd di Toko Diskon Serba Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.060205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-buah-ara.md",
+      "title": "Misteri Buah Ara yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.060205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-buah-labu.md",
+      "title": "Misteri Labu dan Kompetisi Teka-Teki Teraneh di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.061234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-buah-segar.md",
+      "title": "Misteri Jeruk yang Menolak Tumbuh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.061234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-budaya-amerika-americana.md",
+      "title": "Misteri Kupon Diskon dan Ikan Lele yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.062370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-budaya-jepang.md",
+      "title": "Klub Teh Hijau dan Misteri Kotak Bento yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.062370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Pharaoh: Sebuah Petualangan yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.063563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Sumeria dan Kucing yang Tidak Peduli",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.063563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-budaya-viking.md",
+      "title": "Misteri Helm Emas dan Teka-Teki Para Viking",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.064656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Tak Terpecahkan di Buku Panduan Pembuka Kaleng",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.064656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-bulan-purnama.md",
+      "title": "Malam Purnama dan Misteri Kunci Gading",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.066104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-burung-bangau.md",
+      "title": "Misteri Bangau dan Teka-Teki yang Menggelikan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.066104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-burung-merak.md",
+      "title": "Konspirasi Burung Merak dan Teka-Teki yang Tak Terjawab",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.067117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-burung-merpati-pos.md",
+      "title": "Misteri Surat yang Hilang dan Merpati yang Terlalu Pintar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.067117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-burung-pemakan-bangkai.md",
+      "title": "Misteri Kuis Burung Pemakan Bangkai di Bukit Sunyi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.068275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-burung-unta.md",
+      "title": "Burung Unta dan Misteri Teka-Teki di Pasar Minggu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.068275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-cabai.md",
+      "title": "Misteri Cabai dan Teka-Teki yang Membakar Lidah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.068275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-catatan-kecil.md",
+      "title": "Catatan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.069717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-cegukan.md",
+      "title": "Klub Teka-Teki dan Misteri Cegukan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.069717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cincin yang Salah Alamat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.070772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-cerita-pendek.md",
+      "title": "Misteri Kunci yang Tak Bisa Dibuka",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.070772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap yang Tidak Pernah Berhenti Merokok",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.071901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.071901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-danau.md",
+      "title": "Misteri Danau yang Terbalik Logikanya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.073057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-daur-ulang.md",
+      "title": "Misteri Daur Ulang dan Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.073057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-desain-font.md",
+      "title": "Misteri Huruf Helvetica yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.074058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-desain-logo.md",
+      "title": "Misteri Logo Klub Teka-teki yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.074058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-dinding-tembok.md",
+      "title": "Misteri Sang Tukang Cat dan Dinding yang Tidak Mau Selesai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.075144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-donasisumbangan.md",
+      "title": "Klub Amal dan Misteri Teh Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.075144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-dosen-filsafat.md",
+      "title": "Misteri Kopi yang Menghilang di Ruang Dosen",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.076254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-drama-berseri.md",
+      "title": "Misteri Kunci yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.076254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-drama-sekolah.md",
+      "title": "Misteri Pisang yang Hilang di Kantin Sekolah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.076254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-drum-alat-musik.md",
+      "title": "Klub Drum dan Misteri Ketukan yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.077753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ekonomi-global.md",
+      "title": "Konspirasi Kopi Pahit dan Kurs Mata Uang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.077753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia yang Hilang di Perpustakaan Terganjal Logika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.078832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-es-krim.md",
+      "title": "Misteri Rasa Es Krim yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.078832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-es-teh.md",
+      "title": "Misteri Es Teh dan Teka-Teki Terselubung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.079881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-etalase-toko.md",
+      "title": "Toko Teka-Teki dan Misteri Ulasan Kacamata",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.080890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-fairytaledongeng.md",
+      "title": "Raja Labirin dan Ujian Roti Panggang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.080890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-fans-club.md",
+      "title": "Klub Penggemar dan Misteri Sandal Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.080890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Teka-Teki Sepatu Basah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.082338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-film-berbiaya-murah.md",
+      "title": "Sekuel yang Tak Pernah Direkam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.082338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-film-kartun.md",
+      "title": "Klub Detektif Gambar Gerak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.083342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-firaun-mesir.md",
+      "title": "Misteri Firaun dan Teka-Teki Sandal yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.083342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-fosil.md",
+      "title": "Misteri Fosil dan Kursi yang Tidak Nyaman",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.084530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-funitur-jenis-baru.md",
+      "title": "Kafe Misteri Kursi Bermuka Dua",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.084530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-galaksi-bintang.md",
+      "title": "Klub Astrofisika yang Terperangkap dalam Teka-Teki Kosmik",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.085540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-game-komputer.md",
+      "title": "Game Misteri di Toko Kelontong 24 Jam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.085540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gang-kecil.md",
+      "title": "Misteri Gang Pelik dan Teka-Teki Kotak Bekas Pizza",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.087046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Bau Teka-Teki di Dapur Agus",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.087046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-gas-mulia.md",
+      "title": "Misteri Gas Mulia di Ruang Bawah Tanah yang Tidak Mulia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.088053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-gaun-malam.md",
+      "title": "Gaun Rahasia dan Teka-teki di Balik Pesta Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.089056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gaya-hidup-alternatif.md",
+      "title": "Klub Teka-Teki dan Salad Telur Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.089056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut dan Teka-Teki di Salon Hening",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.090402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gedung-bertingkat.md",
+      "title": "Misteri Lift Kejutan di Menara Sepuluh Teka-teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.090402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.091463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-geografi.md",
+      "title": "Misteri Peta yang Tidak Sengaja Dimakan Kambing",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.091463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gerakan-lambat.md",
+      "title": "Kucing, Krayon, dan Misteri Gerakan Lambat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.091463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-gerhana-bulan.md",
+      "title": "Misteri Gerhana Bulan dan Teka-teki Kunci Pintu Perpustakaan Desa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.092943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-gerimis.md",
+      "title": "Hujan Teka-Teki di Kota Gerimis",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.092943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gitar.md",
+      "title": "Misteri Nada Hilang di Festival Gitar Tersembunyi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.092943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf, Teka-Teki, dan Keberadaan Misterius Bola Emas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.094330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gosip-selebriti.md",
+      "title": "Misteri Pecahan Cermin dan Gosip Ala Papan Atas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.095379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-gunung-berapi.md",
+      "title": "Misteri Gunung Api dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.095379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-halilintar.md",
+      "title": "Misteri Kilatan Halilintar dan Teka-Teki di Balik Layar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.096641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-halte-bus.md",
+      "title": "Teka-Teki di Halte Bus yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.096641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-hantu.md",
+      "title": "Misteri Hantu di Hotel Bintang Tiga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.097837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-harapan.md",
+      "title": "Misteri Jamur yang Selalu Menghadap Utara",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.097837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-harmonika.md",
+      "title": "Misteri Harmonika yang Tidak Pernah Dimainkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.097837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-harta-karun.md",
+      "title": "Klub Teka-Teki di Balik Jendela Gudang Tua",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.099052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-helm.md",
+      "title": "Teka-Teki Helm dan Kursi di Pusat Kebugaran",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.099052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-hewan-purba.md",
+      "title": "Misteri Gajah Purba yang Menyukai Teh Hijau",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.100292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-hujan-es.md",
+      "title": "Misteri Hujan Es dan Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.100292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-hukum-fisika.md",
+      "title": "Misteri Ketimun yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.100292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf yang Lupa Mereka Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.101688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-hutan-lebat.md",
+      "title": "Misteri Kartu Pos di Tengah Hutan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.101688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-hutan-yang-lebat.md",
+      "title": "Misteri Klorofil dan Sandal Jepit di Tengah Hutan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.102912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ikan-asin.md",
+      "title": "Misteri Ikan Asin di Ruang Rapat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.102912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ikan-hias.md",
+      "title": "Misteri Lomba Ikan Hias di Balik Akuarium Tertutup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.104115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-ikan-hiu.md",
+      "title": "Misteri Sirip yang Tidak Terjawab",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.104115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-ikan-mas.md",
+      "title": "Misteri Kompetisi Memancing yang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.105357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-isi-dompet.md",
+      "title": "Misteri Dompet Berlubang dan Teka-Teki Tanpa Jawaban",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.105357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-isi-kulkas.md",
+      "title": "Misteri Rak Kulkas yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.105357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-isyarat-tangan.md",
+      "title": "Klub Teka-Teki Rahasia di Balik Toko Roti",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.106596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-iuran-warga.md",
+      "title": "Klub Teka-Teki dan Iuran Warga Desa Cangkang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.106596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-jalan-buntu.md",
+      "title": "Misteri Keju Hilang di Ruang Tertutup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.107703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-jasa-pencucian.md",
+      "title": "Misteri Kaos Hilang dan Jasa Cuci yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.107703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Lapangan Salak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.108799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-joged-dangdut.md",
+      "title": "Festival Dangdut dan Misteri Buku Teka-Teki Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.108799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-junk-food.md",
+      "title": "Misteri Kentang Goreng yang Tersesat di Karung Teka-teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.110122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kabut-tebal.md",
+      "title": "Misteri Kabut dan Klub Pecinta Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.110122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Klub Teka-Teki Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.110122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kacamata.md",
+      "title": "Misteri Kacamata yang Hilang dan Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.111535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kaligrafi.md",
+      "title": "Misteri Kaligrafi dan Kunci Lima Huruf",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.111535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kamus.md",
+      "title": "Perburuan Kata yang Hilang di Kamus Langka",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.111535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kantin-sekolah.md",
+      "title": "Misteri Sup Pahit dan Teka-Teki Kantin",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.112944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Mengecoh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.112944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kapal-karam.md",
+      "title": "Misteri Pulau Penuh Teka-Teki dan Kapal Karam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.113945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kapal-pesiar.md",
+      "title": "Misteri Horor Manajemen Buffet Kapal Pesiar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.113945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Para Ahli Penghitung Kacang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.113945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-karakter-NPC.md",
+      "title": "Teka-Teki di Toko Sepatu yang Tidak Menjual Sepatu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.115313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kaset-pita.md",
+      "title": "Misteri Kaset Pita dan Klub Penggemar Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.115313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-keadaan-distopia.md",
+      "title": "Misteri Kucing-Kucingan di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.116530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-keadaan-utopia.md",
+      "title": "Kota Tanpa Celah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.116530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kebahagiaan.md",
+      "title": "Kebahagiaan yang Hilang di Balik Teka-Teki Warung Kopi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.117994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kebijakan-pajak-baru.md",
+      "title": "Labirin Pajak dan Misteri Teka-Teki Penghasilan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.119003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kebingungan.md",
+      "title": "Misteri Lorong Kantor yang Tak Pernah Berujung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.119003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kebosanan.md",
+      "title": "Misteri Pintu yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.119003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kebun-sayur.md",
+      "title": "Misteri Kubis yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.120397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kecambah.md",
+      "title": "Misteri Teka-Teki Kecambah yang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.120397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kedinginan.md",
+      "title": "Misteri Kedinginan di Balik Teka-Teki Mesin Es Krim",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.121442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kegalauan.md",
+      "title": "Teka-Teki Kursi yang Selalu Pindah Tempat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.121442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kegiatan-merambah-pantai.md",
+      "title": "Misteri di Pantai Pasir Kuning",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.121442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kehabisan-persediaan.md",
+      "title": "Hari Ketika Teka-Teki Menyelamatkan Dunia dari Kekurangan Stroberi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.122797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kehausan.md",
+      "title": "Misteri Kran Air yang Tak Pernah Mengalir",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.122797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kehidupan-santai.md",
+      "title": "Teka-Teki di Warung Kopi Pak Sumaji",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.122797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kekenyangan.md",
+      "title": "Teka Teki Restoran All You Can Eat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.124205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kelaparan.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.124205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kelelawar.md",
+      "title": "Misteri Kelelawar dan Teka-Teki Kacau",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.125208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Teka-teki Pantai Terselubung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.125208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kendang-alat-musik.md",
+      "title": "Misteri Kendang Hilang dan Teka-Teki Irama",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.126332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kepanasan.md",
+      "title": "Misteri Kipas Angin yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.126332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kepiting.md",
+      "title": "Misteri Kepiting dan Teka-Teki Lucu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.126332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Perlu Ditekan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.127743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-keripik.md",
+      "title": "Misteri Keripik Kacang Rasa Stroberi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.127743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kerupuk.md",
+      "title": "Misteri Kerupuk di Ruang Tertutup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.127743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kesepian.md",
+      "title": "Misteri Kesepian di Apartemen Nomor 42",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.129184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kisah-petualangan.md",
+      "title": "Klub Teka-Teki dan Kode Rahasia Kakek",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.129184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kliping-berita.md",
+      "title": "Misteri Teka-Teki Burung Kenari dan Kliping Koran Tua",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.129184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-koboi.md",
+      "title": "Misteri Koboi di Balik Teka-Teki Kaktus Ular",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.130184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-koleksi-perangko.md",
+      "title": "Misteri Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.130184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kombinasi-warna.md",
+      "title": "Klub Teka-Teki dan Misteri Cat Minyak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.131387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-komputer-kuantum.md",
+      "title": "Paradox Spin dan Labirin Teka-Teki Kuantum",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.131387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kopi-instan.md",
+      "title": "Kopi Instan Misteri dan Puzzle yang Mengubah Hidup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.131387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kosmetik.md",
+      "title": "Kasus Bedak yang Menghilang di Salon Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.132839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kota-bawah-tanah.md",
+      "title": "Misteri Tersembunyi di Kota Bawah Tanah yang Absurd",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.132839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif dan Misteri Warna Sepatu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.133864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang dan Ujian Paling Rumit di Desa Lelta",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.133864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kuliner-ekstrim.md",
+      "title": "Misteri Resep Rahasia di Restoran Terkutuk",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.133864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang dan Kode Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.135224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Teka-Teki Teraneh di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.135224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Misteri Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.136483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lagu-pengantar-tidur.md",
+      "title": "Misteri Lagu Nina Bobo dan Teka-Teki yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.136483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi dan Teka-Teki yang Mengguncang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.136483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lapangan-kosong.md",
+      "title": "Misteri Teka-Teki Lapangan yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.137894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lauk-pauk.md",
+      "title": "Misteri Tumisan Ayam yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.137894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-laut-dalam.md",
+      "title": "Misteri Karang yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.138894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-lelucon.md",
+      "title": "Klub Teka-Teki Rahasia di Balik Toko Roti",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.138894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-lemari-besi.md",
+      "title": "Lemari Besi dan Misteri Peninggalan Paman Kamil",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.139930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-libur-panjang.md",
+      "title": "Misteri Kamar 47 dan Liburan yang Hampir Tak Pernah Usai",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.139930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-lorong-bawah-tanah.md",
+      "title": "Labirin Mitos yang Lebih Sempit dari Pikiran Paman Bob",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.139930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lukisan-abstrak.md",
+      "title": "Misteri Lukisan Abstrak di Balik Teka-Teki Kopi Pahit",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.141327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lukisan-gua.md",
+      "title": "Penemuan Gua dan Kejadian yang Tidak Disengaja",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.141327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba Yang Mengerti Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.141327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-lupa.md",
+      "title": "Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.142689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-makan.md",
+      "title": "Misteri Omelet yang Tak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.142689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-makanan-fermentasi.md",
+      "title": "Misteri Kimchi dan Rahasia Kesesuaian Rasa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.142689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mandi.md",
+      "title": "Misteri Busa Sabun yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.144127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-manusia-masa-depan.md",
+      "title": "Manusia Masa Depan dan Teka-Teki Kunci Lemari",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.144127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-manusia-purba.md",
+      "title": "Misteri Tulang Belakang Sang Homo Puzzleensis",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.144127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-marketing.md",
+      "title": "Kompetisi Teka-Teki Paling Aneh yang Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.145403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-martabak.md",
+      "title": "Misteri Martabak Rahasia di Balik Toko Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.145403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mata-uang-kuno.md",
+      "title": "Klub Teka-Teki dan Uang Kuno yang Hampir Menghancurkan Perekonomian Desa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.145403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Atas Misteri Teka-Teki yang Terlalu Rumit",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.146880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-matahari-terbit.md",
+      "title": "Sarapan di Ujung Fajar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.146880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-matematika.md",
+      "title": "Kantor Detektif dan Misteri Misterius Bilangan Prima",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.148122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-memasak.md",
+      "title": "Misteri Resep Tersembunyi di Dapur Restoran Tepi Laut",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.148122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-membaca-terbalik.md",
+      "title": "Misteri Terbalik di Warung Kopi Tepi Rel",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.149271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-membaca.md",
+      "title": "Klub Pembaca dan Misteri Kalimat Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.149271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mengantuk.md",
+      "title": "Misteri di Klub Teka-Teki Insomnia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.150347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mengetik.md",
+      "title": "Misteri Layar Kunci yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.150347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-menguap-ngantuk.md",
+      "title": "Klub Teh Sore dan Misteri Menguap Kolektif",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.151687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mental-baja.md",
+      "title": "Klub Teka-Teki Terlarang dan Cangkir Teh Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.151687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mikroskop.md",
+      "title": "Misteri Mikroskop dan Teka-Teki Gelandangan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.152831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mimpi-buruk.md",
+      "title": "Labirin Kopi yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.152831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-mimpi.md",
+      "title": "Pemimpi yang Tidak Sengaja Menjadi Detektif",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.152831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-miniatur-hewan-plastik.md",
+      "title": "Misteri Patung Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.154235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-minuman-non-alkohol.md",
+      "title": "Misteri di Kafe Senyap",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.154235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-minuman-soda.md",
+      "title": "Misteri Soda dengan Gelembung Tak Berujung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.154235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-minyak-angin.md",
+      "title": "Minyak Angin dan Misteri Klub Kamis Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.155562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-monitor-CRT-hitam-putih.md",
+      "title": "Misteri CRT dan Teka-Teki Kode Tak Terpecahkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.155562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-msg-monosodium-glutamat.md",
+      "title": "Misteri Bubuk Lezat di Balik Restoran Paling Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.155562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-mumi-mesir.md",
+      "title": "Misteri Mumi dan Teka-Teki Sarung Tangan Berkeringat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.156964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-musik-instrumental.md",
+      "title": "Konser Jazz dan Misteri Kunci Piano yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.156964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-musim-gugur.md",
+      "title": "Daun Maple dan Misteri Tanda Panah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.157975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-nada-musik.md",
+      "title": "Orkestra yang Tidak Pernah Dimainkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.157975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-nafsu-makan.md",
+      "title": "Misteri Menu Rahasia Restoran Tiga Bumbu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.159061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-nasi.md",
+      "title": "Teka-Teki Nasi dan Klub Pecinta Karbohidrat",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.159061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Klub Teka-Teki Paling Menyebalkan di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.160372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-nelayan.md",
+      "title": "Misteri Hilangnya Umpan Ikan Terhebat di Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.160372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-nostalgia.md",
+      "title": "Klub Misteri dan Sepatu Lari Berlubang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.160372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-novel-klasik.md",
+      "title": "Misteri Teh Earl Grey dan Klub Sastra Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.161679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-obat-batuk-sirup.md",
+      "title": "Misteri Sirup Batuk dan Teka-Teki yang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.161679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-obat-nyamuk.md",
+      "title": "Misteri Aroma dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.161679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-olahraga-tinju.md",
+      "title": "Misteri di Balik Sarung Tinju Emas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.163034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-otak-yang-cerdas.md",
+      "title": "Kota Kecil dan Misteri Pintu yang Selalu Terkunci",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.163034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput Dengan Misteri di Balik Garis Finish",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.164081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-papan-reklame.md",
+      "title": "Misteri Papan Reklame yang Menyebalkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.164081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-paracetamol.md",
+      "title": "Misteri Pil Ajaib di Balik Klinik 24 Jam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.166257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pasar-tradisional.md",
+      "title": "Misteri Pisang Hilang dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.166257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pedang-plastik.md",
+      "title": "Misteri Kastil Kartu dan Pedang Plastik",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.166257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pejalan-kaki.md",
+      "title": "Misteri Pejalan Kaki dan Teka-Teki Sepasang Sepatu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.167647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Teka-Teki Warna-Warni",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.167647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pembaca-berita.md",
+      "title": "Teka-Teki yang Membuat Pembaca Berita Hampir Kehilangan Pekerjaan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.168745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-penemuan-bersejarah.md",
+      "title": "Misteri Patung Tangan Kiri yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.168745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pengetahuan-trivia.md",
+      "title": "Klub Teka-Teki dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.169833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-penggemukan-ternak.md",
+      "title": "Misteri Teka-Teki Sapi-Sapi Tambun",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.169833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-penghuni-apartemen.md",
+      "title": "Misteri Kunci yang Bisa Membuka Seluruh Apartemen",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.170884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-penghuni-gua.md",
+      "title": "Misteri Guha dan Sang Penghuni yang Tak Pandai Matematika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.170884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-penjual-kaki-lima.md",
+      "title": "Misteri Gorengan dan Teka-Teki Kriminal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.171994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-penyakit-karangan.md",
+      "title": "Klinik Penyakit Fiktif dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.171994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-penyu.md",
+      "title": "Misteri Penyu dan Teka-Teki yang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.173016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perang-makanan.md",
+      "title": "Perang Puding di Aula Para Pecinta Logika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.173016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perayaan-tahun-baru.md",
+      "title": "Misteri Kacang Polong di Pesta Tahun Baru",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.173016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perbaikan-jalan.md",
+      "title": "Misteri Lubang Jalan dan Klub Teorema Tak Berguna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.174441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perbaikan-rumah.md",
+      "title": "Renovasi Misteri di Jalan Kutilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.174441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Peta Warung Kopi dan Jalan-Jalan Tanpa Ujung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.174441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-perikanan.md",
+      "title": "Misteri di Tengah Danau Ikan Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.175944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perisa-makanan-buatan.md",
+      "title": "Misteri Rasa Tak Terduga di Akademi Kuliner Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.175944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-perjalaman-antariksa.md",
+      "title": "Teka-Teki Terakhir di Kapal Kosmik Bercat Hijau",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.177010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perjalanan-darat.md",
+      "title": "Misteri Memancing di Jalan Raya Nasional",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.177010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perjalanan-laut.md",
+      "title": "Misteri Teka-Teki di Lautan yang Menguji Akal dan Logika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.178051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-perjalanan-udara.md",
+      "title": "Misteri Kursi 13B yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.178051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-permainan-kartu.md",
+      "title": "Klub Kartu dan Misteri Teka-Teki yang Melelahkan Akal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.179102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-permainan-sulap.md",
+      "title": "Misteri Sulap dan Kue yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.179102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-permainan-ular-tangga.md",
+      "title": "Misteri Ular-Tangga di Balik Pintu Tertutup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.180201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-permen-coklat.md",
+      "title": "Misteri Kotak Coklat dan Klub Kuis Paling Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.181223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-permen-rasa-baru.md",
+      "title": "Misteri Luar Biasa di Warung Permen Pak Jono",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.181223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-persaingan-antar-kementrian.md",
+      "title": "Misteri Amplop Lavender dan Kompetisi Absurditas Antar Kementerian",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.182304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Genetik di Ladang Mangga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.182304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kacang Polong Bermata Dua dan Teka-Teki Botani",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.183652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Kode Rahasia yang Tidak Pantas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.183652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pesta-tidak-jelas.md",
+      "title": "Sebuah Pesta yang Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.184748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-peta-dunia.md",
+      "title": "Misteri Peta Dunia dan Klub Teh Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.184748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-petir-menyambar.md",
+      "title": "Misteri Petir dan Kunci yang Menghilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.185878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-piano.md",
+      "title": "Piano yang Tahu Segalanya Tapi Tidak Bicara",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.185878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pikiran.md",
+      "title": "Klub Teka-Teki dan Misteri Labirin Kopi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.186961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pintu-gerbang.md",
+      "title": "Gerbang Misterius di Tengah Kebun Botani",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.186961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-piring-terbang.md",
+      "title": "Teka-Teki Piring Terbang di Atas Warung Mie Ayam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.186961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pisau.md",
+      "title": "Pisau Misterius di Festival Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.188421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pistol-air.md",
+      "title": "Misteri Pistol Air di Balik Toko Kain",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.188421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pizza.md",
+      "title": "Misteri Pizza dengan Topping Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.189494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-plester-luka.md",
+      "title": "Misteri Plester Luka di Lantai Dansa",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.190505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pohon-tertinggi.md",
+      "title": "Misteri di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.190505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-politik-nasional.md",
+      "title": "Pengumuman Hilangnya Sandal Nasional",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.191509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-pomade.md",
+      "title": "Misteri Pomade dan Klub Bulanan Para Pecinta Rambut Licin",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.191509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-poster-pengumuman.md",
+      "title": "Poster Hilang dan Riddle yang Menggila",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.192735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-printer-makanan-3D.md",
+      "title": "Misteri Piring Kosong dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.192735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-procrastination.md",
+      "title": "Klub Teka-Teki dan Persekongkolan Prokrastinasi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.193739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-protein-shake.md",
+      "title": "Misteri Protein Shake yang Hampir Membunuh",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.193739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-pupuk-kandang.md",
+      "title": "Misteri Ladang dan Tumpukan Pupuk Kandang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.193739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-putri-duyung.md",
+      "title": "Misteri Sisir Emas di Laut Utara",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.195163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rakit.md",
+      "title": "Misteri Rakit dan Perburuan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.195163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rambu-lalu-lintas-baru.md",
+      "title": "Petualangan Teka-Teki Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.196626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Balik Teka-Teki Toko Wig",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.196626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-ramuan-minuman.md",
+      "title": "Klub Teka-Teki dan Ramuan Sempurna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.197627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ransum-makanan.md",
+      "title": "Misteri Ransum Militer dan Bukti yang Tak Terbaca",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.198749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rasa-malas.md",
+      "title": "Klub Teka-Teki dan Misteri yang Hampir Tidak Bergerak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.198749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rasa-penasaran.md",
+      "title": "Misteri Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.199757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rasi-bintang.md",
+      "title": "Konspirasi Langit Tengah Malam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.199757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Kode Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.200887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rejeki-nomplok.md",
+      "title": "Misteri Jam Kuno dan Uang Tak Terduga",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.200887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-reklamasi-pantai.md",
+      "title": "Misteri Pasir yang Menolak Diuruk",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.201890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rempah-rempah.md",
+      "title": "Misteri Bubuk Kayu Manis dan Klub Detektif Sampingan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.201890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rental-kendaraan-aneh.md",
+      "title": "Misteri Rental Kendaraan dan Teka-teki Rute Sempurna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.201890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Misteri Sup yang Menghilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.203309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-restoran.md",
+      "title": "Restoran Teka-Teki yang Mengocok Akal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.203309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-ribuan-akun-gmail.md",
+      "title": "Misteri Sentral Gmail dan Parade Akun yang Tak Terhitung",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.204315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-robot.md",
+      "title": "Robot dan Teka-Teki Piala Kopi yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.204315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kunci yang Tidak Cocok",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.205317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-rusa.md",
+      "title": "Misteri Rusa yang Tidak Pernah Menyelesaikan Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.205317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Tukang Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.205317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tebasan Pedang dan Teka-Teki yang Mustahil",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.206707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Klub Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.206707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-science-fiction.md",
+      "title": "Teka-Teki Panci Quantum dan Konspirasi Katering Antarplanet",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.206707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sejarah.md",
+      "title": "Misteri Jam Tangan Napoleon dan Kode Rahasia Sandwich Ayam",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.208160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Rencana Jahat dan Teka-Teki Menuju Dominasi Dunia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.208160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-selfie.md",
+      "title": "Misteri Selfie yang Tak Pernah Terjawab",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.209217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-semak-belukar.md",
+      "title": "Misteri di Antara Semak Belukar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.209217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-semboyan-perusahaan.md",
+      "title": "Teka-Teki di Balik Semboyan Perusahaan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.210586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-senapan-mainan.md",
+      "title": "Misteri Senapan Mainan dan Klub Teka-teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.210586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-seniman-jalanan.md",
+      "title": "Misteri Gambar yang Hilang di Trotoar",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.211831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Misteri Hilangnya Kunci Lemari Besi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.211831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda dan Teka-Teki Klub Kuning",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.213204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Teka-Teki Warung Kopi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.214213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-serangan-hama.md",
+      "title": "Misteri Besar di Balik Invasi Belalang dan Teka-Teki Lift Rusak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.214213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-serangga.md",
+      "title": "Misteri Lebah yang Menyukai Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.214213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-siaran-radio.md",
+      "title": "Klub Pecinta Teka-Teki dan Misteri Frekuensi FM",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.215643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sinar-laser.md",
+      "title": "Misteri Kode Laser di Balik Pintu Klub Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.215643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-singkongubi.md",
+      "title": "Misteri Ubi Hilang di Desa Singkong Lestari",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.216804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sinyal-asap.md",
+      "title": "Misteri Asap dan Pesan Rahasia di Bukit Gondrong",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.216804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sirkus.md",
+      "title": "Misteri Kebab Sirkus dan Teka-Teki Sang Direktur",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.216804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sistem-operasi-DOS.md",
+      "title": "Misteri File Biner Tersembunyi di Kantor IT",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.218286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sketsa-wajah.md",
+      "title": "Misteri Wajah yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.218286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Misteri Teka-Teki Tersembunyi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.219289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-soto-jenis-baru.md",
+      "title": "Misteri Soto Omega yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.219289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sound-effects.md",
+      "title": "Kompetisi Teka-Teki dan Suara Misterius di Warung Kopi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.219289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-spidol-warna.md",
+      "title": "Misteri Spidol Hilang yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.220733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-studi-tur-murid-murid-SD.md",
+      "title": "Misteri di Balik Museum Pisang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.220733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing Bermotif Polkadot",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.221734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-suara-bising.md",
+      "title": "Misteri Dapur Bising di Restoran Tiga Bintang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.221734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-suara-jangkrik.md",
+      "title": "Teka-Teki yang Mengantar Malam Jangkrik",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.221734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sumber-energi.md",
+      "title": "Misteri Energi dari Mesin Kopi Kosong",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.223035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sumpit.md",
+      "title": "Sumpit dan Misteri Restoran Tiga Kursi",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.223035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-sungai.md",
+      "title": "Misteri Sungai yang Selalu Berbalik Arah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.224076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-sunyi-senyap.md",
+      "title": "Misteri Piringan Keju di Tengah Hutan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.224076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-supermarket.md",
+      "title": "Misteri Teka-Teki yang Menggantung di Lorong Sereal",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.225463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-supernova-bintang.md",
+      "title": "Misteri Bintang Mati dan Klub Pecinta Sudoku",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.225463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Teka-Teki di Pantai Kecil",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.225463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-surplus-panen.md",
+      "title": "Misteri di Desa Kubis Melimpah",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.226888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-suvenir-wisata.md",
+      "title": "Misteri Suvenir yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.226888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-taman-bunga-liar.md",
+      "title": "Misteri Mawar Berbisik di Taman Kusut",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.228143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tambak-ikan.md",
+      "title": "Misteri Teka-Teki di Tambak Ikan Pak Jono",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.228143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tanaman-karnivora.md",
+      "title": "Kompetisi Tanaman yang Memakan Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.229277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tanaman-langka.md",
+      "title": "Misteri Kaktus yang Tidak Pernah Berduri",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.229277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Kubis Unggul yang Membingungkan Dunia Pertanian",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.230296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca dan Klub Teka-Teki Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.230296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Tidak Konsisten",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.230296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tarian-hujan.md",
+      "title": "Tarian Hujan dan Misteri Di Balik Kursi Plastik yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.231796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tas-belanja.md",
+      "title": "Misteri Tas Belanja di Toko Serba Ada",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.231796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tata-bahasa.md",
+      "title": "Klub Teka-Teki dan Tata Bahasa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.232851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-telegram.md",
+      "title": "Misteri Telegram yang Menggoda Logika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.232851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-telepati.md",
+      "title": "Teka-Teki Kopi Telepati di Kafe Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.233902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Desa Sumbersari",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.233902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir dan Misteri Angka 42",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.233902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-teropong.md",
+      "title": "Misteri Teropong yang Mengarahkan Hidup",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.235355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tersandung.md",
+      "title": "Misteri Sandal yang Selalu Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.235355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-tidur.md",
+      "title": "Misteri Ranjang Tidur dan Kombinasi Lembar Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.235355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-toko-buku-loak.md",
+      "title": "Misteri Buku dan Rahasia Toko Loak",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.236806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tokoh-figuran.md",
+      "title": "Kasus Piring Saus yang Hilang di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.237938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Misteri Tombol Setuju dan Konsekuensinya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.237938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-traktiran.md",
+      "title": "Misteri Kue Biskuit yang Tergigit Sebelum Waktunya",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.239178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-traktor.md",
+      "title": "Misteri Traktor yang Hilang dan Terlalu Banyak Teka-Teki",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.240230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-trenggiling.md",
+      "title": "Klub Teka-Teki dan Trenggiling yang Misterius",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.240230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-tulisan-sandi.md",
+      "title": "Klub Pecinta Sandwich dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.241248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-turis-dari-planet-lain.md",
+      "title": "Turis Galaksi dan Teka-Teki Tersulit di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.242501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-udara-pegunungan.md",
+      "title": "Misteri Udara Tipis dan Teka-Teki Kunci Edelweiss",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.242501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan dan Teka-Teki Kacang Mede",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.243635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-vampir.md",
+      "title": "Klub Malam Misteri dan Vampir yang Kesulitan Matematika",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.243635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-vitamin-C.md",
+      "title": "Misteri Jeruk Kusuma dan Klub Teka-Teki Sabtu",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.244714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-waktu.md",
+      "title": "Jam Kuno di Ruang Tunggu Rumah Sakit",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.245878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Teka-Teki Es Teh yang Hilang",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.246882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Piring Tanda Cakar di Desa Cenderawasih",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.246882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-wisata-alam.md",
+      "title": "Misteri Teka-Teki di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.247909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-wisata-kota.md",
+      "title": "Misteri Kota Dengan Panduan Yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.247909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "teka-teki-zebra.md",
+      "title": "Zebra yang Tersesat di Antara Teka-Teki Kehidupan",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.248910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "teka-teki-zombie.md",
+      "title": "Misteri Otak yang Hilang di Desa Zombington",
+      "path": "chatgpt/benda/Teka-teki/teka-teki-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.248910+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1768,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1768,
+  "lastUpdated": "2025-05-09T03:24:24.915294+00:00"
+}

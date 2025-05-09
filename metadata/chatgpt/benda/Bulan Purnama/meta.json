@@ -1,0 +1,3512 @@
+{
+  "name": "Bulan Purnama",
+  "path": "chatgpt/benda/Bulan Purnama",
+  "files": [
+    {
+      "name": "bulan-purnama-Ayam.md",
+      "title": "Ketika Ayam dan Bulan Purnama Bertemu di Desa Kluk-Kluk",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.944187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Balon-Udara.md",
+      "title": "Malam Bulan Purnama dan Balon Udara yang Berulah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.944187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Ban-Bekas.md",
+      "title": "Banjir Ban Bekas di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.945778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Bantal-Guling.md",
+      "title": "Malam Purnama dan Kompetisi Bantal Guling",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.945778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Bulan Purnama di Gang Kecil",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.945778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Bawang-Putih.md",
+      "title": "Konspirasi Aroma di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.946788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Bebek.md",
+      "title": "Malam Purnama dan Bebek yang Menantang Logika",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.946788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Beras.md",
+      "title": "Malam Beras di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.947796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Botol-Kaca.md",
+      "title": "Misteri Bulan Purnama dan Botol Kaca Kosong di Tepi Bukit",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.947796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Buku-Catatan.md",
+      "title": "Catatan Rahasia di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.948761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Bunga-Mawar.md",
+      "title": "Malam Bulan Purnama dan Mawar yang Salah Alamat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.949426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Cendol.md",
+      "title": "Malam Purnama dan Misteri Cendol yang Menghilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.949426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Cermin.md",
+      "title": "Malam Purnama dan Kehancuran Rencana Cermin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.950407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Cokelat-Batangan.md",
+      "title": "Purnama dan Misteri Cokelat Batangan yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.950407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Daftar-belanja.md",
+      "title": "Misteri Bulan Purnama dan Daftar Belanja yang Aneh",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.950407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Dasi-Kupu-kupu.md",
+      "title": "Persekongkolan Di Balik Bulan Purnama dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.951800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Donat.md",
+      "title": "Misteri Bulan Purnama dan Lubang Donat yang Sempurna",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.951800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Drama-Radio.md",
+      "title": "Malam Bulan Purnama dan Misteri Siaran Radio",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.952862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Ember-air.md",
+      "title": "Malam Ember dan Misteri Langit Terbalik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.953636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Gamelan.md",
+      "title": "Konspirasi Bulan Purnama dan Kompetisi Gamelan Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.953636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Gelas.md",
+      "title": "Misteri Bulan Purnama dan Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.953636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Gudang.md",
+      "title": "Misteri Gudang Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.954913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Halaman-rumah.md",
+      "title": "Halaman Rumah dan Misteri Bulan Purnama yang Terlalu Serius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.955383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Ikan-tuna.md",
+      "title": "Malam Purnama dan Konferensi Tuna",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.955383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Jalan-Setapak.md",
+      "title": "Malam Purnama dan Ilusi Jalan Setapak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.955383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Jam-Dinding.md",
+      "title": "Malam di Mana Jam Dinding Menentukan Nasib",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.955383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Jendela.md",
+      "title": "Malam di Balik Jendela dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.957175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Jeruk.md",
+      "title": "Jeruk, Bulan Purnama, dan Konspirasi di Desa Kecil",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.957736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kacang.md",
+      "title": "Bulan Purnama dan Revolusi Kacang di Desa Buncis",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.958292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Kalkulator.md",
+      "title": "Malam Matematika di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.958841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kambing.md",
+      "title": "Konspirasi Keju Lunar dan Kambing yang Mengetahui Terlalu Banyak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.958841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Kasur.md",
+      "title": "Malam Purnama di Atas Kasur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.958841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kebun-binatang.md",
+      "title": "Malam Penuh Bulan di Kebun Binatang dan Teori Cakar Kucing Tertutup",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.960301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Keju.md",
+      "title": "Rahasia Keju Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.960301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Kendi-Tanah-Liat.md",
+      "title": "Konspirasi Bulan Purnama dan Kendi Warisan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.961424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kentang-Goreng.md",
+      "title": "Malam Penuh Kentang dan Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.961978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kerajinan-tangan.md",
+      "title": "Klub Merajut Bulan Purnama dan Misteri Benang Keabadian",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.962884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Keranjang.md",
+      "title": "Bulan Purnama dan Keranjang yang Tak Pernah Sebanding",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.962884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Kereta-Api.md",
+      "title": "Bulan Purnama dan Misteri Kereta Ekspres Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.963921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kertas.md",
+      "title": "Rahasia Bulan Purnama dan Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.963921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Kipas-Angin.md",
+      "title": "Malam Bulan Purnama dan Teori Kipas Angin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.963921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kopi-Bubuk.md",
+      "title": "Konspirasi Kopi Bubuk dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.964923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Korek-Api.md",
+      "title": "Malam Korek Api di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.964923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kue-lebaran.md",
+      "title": "Bulan Purnama dan Misteri Kue Lebaran yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.966244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Kunci-Gembok.md",
+      "title": "Bulan Purnama dan Upaya Membuka Kunci Gembok Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.966244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Lampu-Minyak.md",
+      "title": "Malam Purnama dan Kompetisi Lampu Minyak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.967122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Lem-Uhu.md",
+      "title": "Lem Uhu dan Bulan Purnama: Sebuah Malam yang Lengket",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.967122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Lilin.md",
+      "title": "Lilin, Bulan Purnama, dan Kompetisi Paling Membingungkan di Desa Lembah Kuning",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.968126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Lonceng.md",
+      "title": "Konspirasi Lonceng di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.968126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Madu-Murni.md",
+      "title": "Rahasia Madu Murni di Bawah Cahaya Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.968126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Mainan-Anak-anak.md",
+      "title": "Pasukan Bulan Purnama dan Keajaiban Balok Plastik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.969128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Mangga.md",
+      "title": "Konspirasi Mangga di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.969128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Meja.md",
+      "title": "Malam di Bawah Bulan Purnama dan Meja Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.970128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Menu-sarapan.md",
+      "title": "Pancake di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.970128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Mie-Instan.md",
+      "title": "Mie Instan, Purnama, dan Klub Rahasia Pemecah Misteri",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.971224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Nanas-Kaleng.md",
+      "title": "Malam Purnama dan Konspirasi Nanas Kaleng",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.971224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Nyamuk.md",
+      "title": "Malam Bulan Purnama yang Membingungkan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.972043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Obeng.md",
+      "title": "Malam Purnama dan Obeng yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.972043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Oreo.md",
+      "title": "Malam Purnama dan Kasus Hilangnya Oreo",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.973045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Pakan-Ternak.md",
+      "title": "Konspirasi Pakan Ternak di Bawah Sinar Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.973045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Paku.md",
+      "title": "Strategi Bulan Purnama dan Paku: Sebuah Keputusan yang Nyaris Brilian",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.974081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Panci.md",
+      "title": "Malam Panik di Balik Panci dan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.974081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Patung.md",
+      "title": "Malam di Mana Patung Itu Tersipu",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.974081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Pelelangan.md",
+      "title": "Malam Purnama di Balai Lelang Bulan Raya",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.975227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Permen-Karet.md",
+      "title": "Malam ketika Bulan Purnama Mengunyah Permen Karet",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.975227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Piring.md",
+      "title": "Restoran dengan Bulan Purnama sebagai Piring",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.976409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Pisang.md",
+      "title": "Purnama Pisang dan Konspirasi Klub Tengah Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.976409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Pohon-kelapa.md",
+      "title": "Malam Purnama di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.977412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Roti-Bakar.md",
+      "title": "Malam Purnama dan Roti Bakar yang Nyaris Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.977412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Roti-Tawar.md",
+      "title": "Rahasia Roti Tawar dan Klub Pencinta Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.977412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sabun.md",
+      "title": "Malam Sabun dan Rahasia Buih Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.978861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sandal-Jepit.md",
+      "title": "Malam Purnama dan Misteri Sandal Jepit yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.978861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sapi.md",
+      "title": "Kisah Sapi dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.978861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sapu-Lidi.md",
+      "title": "Malam Purnama dan Kejadian Luar Biasa di Warung Bu Lastri",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.980278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Selai-Kacang.md",
+      "title": "Malam Saat Bulan Menginginkan Selai Kacang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.980278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Selang-Air.md",
+      "title": "Malam Bulan Purnama dan Selang yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.981637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Semangka.md",
+      "title": "Malam Semangka di Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.982178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sendok-garpu.md",
+      "title": "Kegilaan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.982738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sepatu.md",
+      "title": "Sepatu Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.982738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Setrika.md",
+      "title": "Misteri Klub Setrika Kala Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.982738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sikat-Gigi.md",
+      "title": "Konspirasi Bulan dan Sikat Gigi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.984123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sisir.md",
+      "title": "Konspirasi Bulan Purnama dan Sisir Emas",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.984123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sofa.md",
+      "title": "Malam Bulan Purnama dan Sofa Kuno yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.985126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sosis.md",
+      "title": "Sosis yang Mengatur Kalender Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.985126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Sprei.md",
+      "title": "Malam Purnama dan Misteri Sprei yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.985126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Susu-Kaleng.md",
+      "title": "Rahasia Malam Purnama dan Susu Kaleng Antipeluru",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.986454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Tanaman-hias.md",
+      "title": "Konspirasi Bulan Purnama dan Tanaman Hias",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.986454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Malam Bulan Purnama yang Membingungkan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.987286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Teh-Hijau.md",
+      "title": "Ritual Rahasia di Balik Klub Teh Hijau",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.987286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-Telur-Asin.md",
+      "title": "Klub Malam Bulan Purnama dan Telur Asin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.988288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Tempe-Bacem.md",
+      "title": "Rapat Rahasia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.988288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Terompet.md",
+      "title": "Festival Bulan Purnama dan Kompetisi Terompet yang Sial",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.989079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Topi-Jerami.md",
+      "title": "Malam Purnama dan Misteri Topi Jerami Terbang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.989079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Uang-receh.md",
+      "title": "Malam yang Membingungkan di Pinggir Kota",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.989079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Udang-Goreng.md",
+      "title": "Ketika Udang Goreng Menjadi Kunci di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.990457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Wortel.md",
+      "title": "Rahasia Wortel yang Bersinar di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.990457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-Yoghurt.md",
+      "title": "Purnama Yogurt dan Konferensi Rahasia di Balik Bukit",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.991461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-action-figure.md",
+      "title": "Konspirasi Bulan Purnama dan Kolektor Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.991461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-akrobat.md",
+      "title": "Akrobat yang Tidak Bisa Melompati Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.991461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-akuarium.md",
+      "title": "Akuarium Bulan Purnama yang Membingungkan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.992837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-album-foto.md",
+      "title": "Misteri Album Foto di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.992837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-alien-miskroskopis.md",
+      "title": "Malam Purnama dan Koloni Alien di Sela Kuku",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.992837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-alternatif-dari-internet.md",
+      "title": "Keajaiban Wi-Fi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.993840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-alun-alun.md",
+      "title": "Perayaan Bulan Purnama dan Misteri Si Pencuri Sandal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.993840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-alur-cerita.md",
+      "title": "Malam Purnama dan Kasus Hilangnya Sandal Kiri",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.995140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-anggota-DPR.md",
+      "title": "Malam Purnama dan Sidang Terpenting Abad Ini",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.995140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-angin-ribut.md",
+      "title": "Konspirasi Bulan Purnama dan Angin Ribut di Desa Angin Ngamuk",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.995140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-angin.md",
+      "title": "Malam Purnama dan Kompetisi Angin Paling Lembut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.996560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-anjing-laut.md",
+      "title": "Malam Anjing Laut dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.996560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.997442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-arsip-rahasia.md",
+      "title": "Malam Saat Bulan Purnama Membocorkan Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.997442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-asam-cuka.md",
+      "title": "Misteri Bulan Purnama dan Aroma Asam Cuka yang Menggelegar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.998445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Bulan Purnama dan Kejadian Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.998445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-audisi-superhero.md",
+      "title": "Malam Audisi Paling Aneh",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.999332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-awan-mendung.md",
+      "title": "Malam Purnama dan Agenda Rahasia Klub Awan Mendung",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.999332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ayam-goreng.md",
+      "title": "Malam Ayam Goreng di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:19.999332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-badai-salju.md",
+      "title": "Bulan Purnama di Tengah Kesialan Meteorologi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.000564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bajak-laut.md",
+      "title": "Bajak Laut Sepi Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.000564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-baju-baru.md",
+      "title": "Persekutuan Bulan Purnama dan Dasi Hijau Neon",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.001567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-baju-bekas.md",
+      "title": "Perkara Jaket Bekas dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.001567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-baju-hazmat.md",
+      "title": "Malam Purnama dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.002568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bakso.md",
+      "title": "Bulan Purnama dan Misteri Bakso Menghilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.003085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-balsem-gosok.md",
+      "title": "Misteri Bau Menthol di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.003085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-banjir.md",
+      "title": "Banjir di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.004087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Malam Bulan Purnama dan Penemuan Barang Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.004087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-barang-retro.md",
+      "title": "Misteri Klub Pemantau Bulan dan Radio Antik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.004087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-barang-teraneh-yang-dijual-online.md",
+      "title": "Malam Purnama dan Sandal Berbulu Alpaka",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.005400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bayangan.md",
+      "title": "Malam Bulan Purnama dan Bayangan yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.005400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bedak-talkum.md",
+      "title": "Ritual Rahasia di Toko Kelontong Tengah Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.005400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bekal-makanan.md",
+      "title": "Piknik Rahasia di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.006738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bekal-piknik.md",
+      "title": "Strategi Piknik di Bawah Cahaya Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.006738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-belalang.md",
+      "title": "Malam Purnama dan Seminar Belalang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.007740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-belanja-bulanan.md",
+      "title": "Bulan Purnama dan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.007740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-benda-luar-angkasa-supermassive.md",
+      "title": "Purnama dan Rahasia Lubang Hitam Kantin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.007740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berenang.md",
+      "title": "Malam di Kolam Renang yang Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.009051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-berita-dunia.md",
+      "title": "Konferensi Pers Internasional di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.009051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berjalan-mundur.md",
+      "title": "Malam Bulan Purnama dan Misteri Jalan Mundur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.010054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berkedip.md",
+      "title": "Satu Malam di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.010054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berkemah.md",
+      "title": "Malam Purnama dan Misteri Sup Kalengan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.010054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berkeringat.md",
+      "title": "Malam Berkeringat di Balik Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.011528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-berlari.md",
+      "title": "Malam Purnama dan Kompetisi Lari Paling Konyol",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.011528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bernyanyi.md",
+      "title": "Kompetisi Nyanyi Antar Desa yang Diwarnai Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.012309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bersih-bersih-mingguan.md",
+      "title": "Malam Purnama dan Tirai Debu yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.012309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bersin.md",
+      "title": "Malam Bulan Purnama dan Dilema Bersin Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.012309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-beruang.md",
+      "title": "Beruang di Bawah Cahaya Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.013311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bicara-cepat.md",
+      "title": "Malam Purnama dan Klub Debat Tercepat di Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.014015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bintang-jatuh.md",
+      "title": "Malam Purnama dan Pesta Bintang Jatuh yang Tak Direncanakan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.014015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bintang-laut.md",
+      "title": "Konspirasi Bulan Purnama dan Klub Rahasia Bintang Laut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.014015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-biografi.md",
+      "title": "Bulan Purnama dan Biografi Sang Penulis Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.015017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-bioluminescence.md",
+      "title": "Bulan Purnama dan Misteri Ikan yang Bersinar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.015017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-biskuit.md",
+      "title": "Malam di Mana Biskuit Menentukan Takdir",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.016301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bisnis-kripto-abal-abal.md",
+      "title": "Bulan Purnama dan Klub Investasi Kripto Bulanan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.016301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.017303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-bonus-pembelian.md",
+      "title": "Misteri Bonus Pembelian di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.017727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-buah-ara.md",
+      "title": "Festival Buah Ara dan Revolusi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.017727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-buah-labu.md",
+      "title": "Misteri Bulan Purnama dan Kompetisi Labu Terbesar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.018730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-buah-segar.md",
+      "title": "Rahasia Bulan Purnama dan Pasar Buah Tengah Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.018730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-budaya-amerika-americana.md",
+      "title": "Misteri Besar di Malam Purnama BBQ Festival",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.018730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-budaya-jepang.md",
+      "title": "Samurai, Bulan Purnama, dan Kompetisi Takoyaki",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.020090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-budaya-mesir-kuno.md",
+      "title": "Misteri Bulan Purnama dan Sandal Mesir Kuno",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.020090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-budaya-mesopotamia-kuno.md",
+      "title": "Malam Bulan Purnama dan Dewa yang Lupa Jadwal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.020090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-budaya-viking.md",
+      "title": "Rapat Rahasia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.021092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petunjuk Bulan untuk Para Pemula",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.021092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-burung-bangau.md",
+      "title": "Pertemuan Tak Terduga di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.021092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-burung-merak.md",
+      "title": "Misteri Klub Bulan Purnama dan Parade Merak yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.022335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-burung-merpati-pos.md",
+      "title": "Konspirasi Purnama dan Kurir Bersayap",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.023064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Misteri Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.023064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-burung-unta.md",
+      "title": "Konspirasi Bulan Purnama dan Burung Unta di Taman Kota",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.023064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-cabai.md",
+      "title": "Malam Purnama dan Cabai Tunggul Merah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.024339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-catatan-kecil.md",
+      "title": "Malam Purnama dan Misteri Catatan yang Memusingkan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.024339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-cegukan.md",
+      "title": "Konspirasi Cegukan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.025352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konspirasi Lembaga Pemantau Bulan di Tengah Middle-Earth",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.025834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-cerita-pendek.md",
+      "title": "Malam Purnama dan Klub Cerita Pendek Teraneh",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.026470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap Berdansa di Bawah Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.027138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Rahasia di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.027138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-danau.md",
+      "title": "Malam Purnama di Danau Lingkaran Ajaib",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.027138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-daur-ulang.md",
+      "title": "Klub Bulan Purnama dan Revolusi Sampah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.028140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-desain-font.md",
+      "title": "Keajaiban Tipografi di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.028140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-desain-logo.md",
+      "title": "Klub Rahasia Pecinta Bulan dan Dilema Desain Logo",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.029446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-dinding-tembok.md",
+      "title": "Misteri Bulan Purnama dan Dinding yang Dipertanyakan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.029446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-donasisumbangan.md",
+      "title": "Malam Purnama dan Konser Amal untuk Kucing Berbulu Dua",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.029446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-dosen-filsafat.md",
+      "title": "Purnama di Atas Seminar Filsafat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.030734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-drama-berseri.md",
+      "title": "Malam Purnama dan Rahasia Serial Drama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.030734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-drama-sekolah.md",
+      "title": "Misteri Sepatu Hilang di Tengah Pentas Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.031736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-drum-alat-musik.md",
+      "title": "Kompetisi Drum Paling Absurd di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.031736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ekonomi-global.md",
+      "title": "Akibat Bulan Purnama pada Pasar Saham dan Kebijakan Moneter",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.031736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-ensiklopedia.md",
+      "title": "Bulan Purnama dan Misteri Ensiklopedia Edisi Terbatas",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.033000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-es-krim.md",
+      "title": "Konspirasi Es Krim di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.033000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-es-teh.md",
+      "title": "Konspirasi Bulan Purnama dan Es Teh di Warung Pak Sastro",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.033000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-etalase-toko.md",
+      "title": "Malam Bulan Purnama di Toko Serba Ada Pak Zul",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.034003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-fairytaledongeng.md",
+      "title": "Kisah Sang Pangeran dan Rapat Bulanan Para Serigala",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.034003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-fans-club.md",
+      "title": "Klub Bulan Purnama dan Kekacauan Kalender Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.035003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-fenomena-pasang-surut.md",
+      "title": "Bulan Purnama dan Konspirasi Pasang Surut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.035003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-film-berbiaya-murah.md",
+      "title": "Produksi Film Horor Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.036003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-film-kartun.md",
+      "title": "Malam Purnama dan Konspirasi Kartun",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.036003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-firaun-mesir.md",
+      "title": "Rahasia Kalender Firaun dan Perayaan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.036003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-fosil.md",
+      "title": "Konspirasi Fosil dan Bulan Purnama di Desa Lembah Luna",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.037004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-funitur-jenis-baru.md",
+      "title": "Bulan Purnama dan Revolusi Sofa Pelurus Hidup",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.037004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-galaksi-bintang.md",
+      "title": "Klub Astronomi dan Malam yang Meledak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.038206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-game-komputer.md",
+      "title": "Ketika Bulan Purnama Mengontrol Level Game",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.038206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gang-kecil.md",
+      "title": "Misteri Gang Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.039319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-garam-himalaya.md",
+      "title": "Klub Garam Himalaya dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.039319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-gas-mulia.md",
+      "title": "Malam Ketika Bulan Purnama Membenci Neon",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.040768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-gaun-malam.md",
+      "title": "Misteri Gaun Malam yang Menghilang di Terang Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.040768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gaya-hidup-alternatif.md",
+      "title": "Klub Terapi Cahaya Bulan dan Revolusi Tanpa Wi-Fi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.041770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gaya-potongan-rambut.md",
+      "title": "Salon Bulan Purnama dan Misteri Rambut Asimetris",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.041770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat, Bulan Purnama, dan Seekor Ayam yang Cukup Marah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.042782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gelembung-sabun.md",
+      "title": "Bulan Purnama dan Klub Gelembung Sabun",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.042782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-geografi.md",
+      "title": "Peta Aneh di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.042782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-gerakan-lambat.md",
+      "title": "Malam di Mana Semua Orang Tersandung",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.043782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-gerhana-bulan.md",
+      "title": "Klub Astronomi dan Misteri Penghuni Toko Roti Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.043782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gerimis.md",
+      "title": "Malam Strategi Rahasia dan Gerimis yang Mengganggu",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.044775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gitar.md",
+      "title": "Konser Rahasia di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.044775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kehebohan Klub Golf Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.045777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gosip-selebriti.md",
+      "title": "Bulan Purnama dan Ambisi Selebriti",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.045777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-gunung-berapi.md",
+      "title": "Malam Purnama di Lereng Gunung Lava",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.045777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-halilintar.md",
+      "title": "Malam Purnama dan Sekrup Halilintar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.047078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-halte-bus.md",
+      "title": "Malam Halte dan Konspirasi Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.047078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-hantu.md",
+      "title": "Malam Purnama dan Klub Hantu Pensiunan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.047078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-harapan.md",
+      "title": "Bulan Purnama dan Harapan di Atas Lapangan Sepak Bola",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.048336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-harmonika.md",
+      "title": "Malam Purnama dan Harmoni yang Salah Nada",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.048336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-harta-karun.md",
+      "title": "Malam Bulan Purnama dan Emas yang Tertanam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.049338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-helm.md",
+      "title": "Malam Helm dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.049338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-hewan-purba.md",
+      "title": "Rahasia Fosil dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.049338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-hujan-es.md",
+      "title": "Serigala, Hujan Es, dan Rahasia Klub Bulan Penuh",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.050834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-hukum-fisika.md",
+      "title": "Purnama Cakram Raksasa dan Fenomena Gravitasi Lupa Diri",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.050834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-huruf-huruf-baru-di-alfabet.md",
+      "title": "Malam Ketika Bulan Purnama Mengubah Alfabet",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.052314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-hutan-lebat.md",
+      "title": "Konspirasi Purnama di Hutan Lebat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.052701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-hutan-yang-lebat.md",
+      "title": "Rahasia Bulan dan Hutan yang Lupa dengan Sendirinya",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.052701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-ikan-asin.md",
+      "title": "Malam di Bawah Bulan Purnama dengan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.052701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ikan-hias.md",
+      "title": "Misteri Bulan Purnama dan Klub Pecinta Ikan Hias",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.053703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ikan-hiu.md",
+      "title": "Misteri Kolam Renang di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.053703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ikan-mas.md",
+      "title": "Malam Purnama dan Misteri Ikan Mas Berpijar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.054703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-isi-dompet.md",
+      "title": "Misteri Bulan Purnama dan Dompet yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.054703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-isi-kulkas.md",
+      "title": "Malam Purnama dan Misi Kulkas yang Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.055835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-isyarat-tangan.md",
+      "title": "Persekutuan Rahasia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.055835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-iuran-warga.md",
+      "title": "Malam Purnama dan Perdebatan Iuran Warga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.057261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-jalan-buntu.md",
+      "title": "Pertemuan Aneh di Jalan Buntu Saat Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.057261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-jasa-pencucian.md",
+      "title": "Bulan Purnama dan Dilema Sabun Cair",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.058263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-jejak-kaki.md",
+      "title": "Malam Jejak Misterius di Desa Bulan Sabit",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.058263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-joged-dangdut.md",
+      "title": "Malam Purnama dan Joged Dangdut yang Mengubah Takdir Desa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.059179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-junk-food.md",
+      "title": "Malam di Bawah Cahaya Burger Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.059179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kabut-tebal.md",
+      "title": "Malam di Desa Kabut Lunak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.059179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kacamata-baca.md",
+      "title": "Kacamata Baca dan Masalah Lunar yang Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.060182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kacamata.md",
+      "title": "Bulan Purnama, Kacamata, dan Dilema Seorang Tukang Cukur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.060182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kaligrafi.md",
+      "title": "Malam Purnama dan Kaligrafi Kompetitif",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.061181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kamus.md",
+      "title": "Kamus Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.061181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Konspirasi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.062181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kantong-baju.md",
+      "title": "Malam Purnama dan Kejadian di Kantong Kemeja",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.062611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kapal-karam.md",
+      "title": "Malam Kapal Karam yang Tidak Berdosa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.062611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kapal-pesiar.md",
+      "title": "Kapal Pesiar, Bulan Purnama, dan Klub Detektif Setengah Hati",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.063613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kapal-selam.md",
+      "title": "Malam Purnama dan Konspirasi Kapal Selam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.063985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-karakter-NPC.md",
+      "title": "Malam di Warung Kopi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.063985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kaset-pita.md",
+      "title": "Kaset Pita dan Persekutuan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.064987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-keadaan-distopia.md",
+      "title": "Kota Bulan Purnama dan Klub Lampion Anti-Distopia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.064987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-keadaan-utopia.md",
+      "title": "Bulan Purnama dan Kegilaan di Kota Ideal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.066133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kebahagiaan.md",
+      "title": "Festival Bulan Purnama dan Rahasia Kue Keju",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.066133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kebijakan-pajak-baru.md",
+      "title": "Bulan Purnama dan Tarif Pajak yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.066133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kebingungan.md",
+      "title": "Misteri Klub Astronomi dan Purnama yang Salah Jadwal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.067133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kebosanan.md",
+      "title": "Malam Bulan Purnama dan Pesta Kucing yang Membosankan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.067133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kebun-sayur.md",
+      "title": "Misteri Cahaya Bayam di Kebun Malam Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.068134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kecambah.md",
+      "title": "Malam Purnama dan Konspirasi Kecambah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.068134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kedinginan.md",
+      "title": "Klub Rahasia Pecinta Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.068134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kegalauan.md",
+      "title": "Malam Purnama dan Klub Rahasia Orang Galau",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.069575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kegiatan-merambah-pantai.md",
+      "title": "Malam Bulan Purnama dan Misteri Sandal Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.069575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kehabisan-persediaan.md",
+      "title": "Malam Purnama dan Krisis Sup Kalengan Keluarga Badrun",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.069575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kehausan.md",
+      "title": "Bulan Purnama dan Kehausan di Malam yang Salah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.070577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kehidupan-santai.md",
+      "title": "Bulan Purnama dan Piknik yang Hampir Membingungkan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.070577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kekenyangan.md",
+      "title": "Malam Bulan Purnama dan Perut yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.071943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kelaparan.md",
+      "title": "Konspirasi Kue di Bawah Sinar Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.071943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kelelawar.md",
+      "title": "Malam Bulan Purnama dan Seminar Rahasia Kelelawar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.072877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Klub Pengamat Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.072877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kendang-alat-musik.md",
+      "title": "Malam Kendang dan Rahasia Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.073880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kepanasan.md",
+      "title": "Malam Purnama di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.073880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kepiting.md",
+      "title": "Misteri Kepiting dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.073880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Malam di Tepi Pantai dan Kompetisi Kerang Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.075282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-keripik.md",
+      "title": "Keripik di Tengah Cahaya Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.075679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kerupuk.md",
+      "title": "Kerupuk, Bulan Purnama, dan Kompetisi yang Gagal Total",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.075679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kesepian.md",
+      "title": "Malam Bulan Purnama dan Sepotong Keju Biru",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.076615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kisah-petualangan.md",
+      "title": "Malam Purnama dan Perburuan Keju yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.076615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kliping-berita.md",
+      "title": "Malam Panik di Balik Kliping Berita",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.077616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-koboi.md",
+      "title": "Koboi yang Kehilangan Bulannya",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.077616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-koleksi-perangko.md",
+      "title": "Klub Filatelis dan Misteri Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.077616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kombinasi-warna.md",
+      "title": "Kompetisi Palet Bulan Purnama yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.079058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-komputer-kuantum.md",
+      "title": "Fenomena Purnama dan Kode Rahasia Kuantum",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.079058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kopi-instan.md",
+      "title": "Malam Kopi Instan di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.079058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kosmetik.md",
+      "title": "Rahasia Purnama dan Lipstik Anti-Transfer",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.080060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kota-bawah-tanah.md",
+      "title": "Misteri Bulan Purnama dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.080060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kriteria-barang-mewah.md",
+      "title": "Malam Bulan Purnama dan Sepatu Berlian yang Melolong",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.081302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kuda-terbang.md",
+      "title": "Kuda Terbang dan Bulan Purnama: Sebuah Malam yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.081302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kuliner-ekstrim.md",
+      "title": "Restoran Lunar dan Rahasia Sup Vulkanik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.081302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kunang-kunang.md",
+      "title": "Konspirasi Lunar dan Kunang-Kunang yang Gelisah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.082302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.082302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-kursi-yg-nyaman.md",
+      "title": "Malam Purnama dan Kursi Revolusi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.083302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lagu-pengantar-tidur.md",
+      "title": "Malam Purnama dan Konspirasi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.083302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lampu-hemat-energi.md",
+      "title": "Malam Purnama dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.083302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lapangan-kosong.md",
+      "title": "Malam Purnama di Lapangan Kribo",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.084801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lauk-pauk.md",
+      "title": "Malam Bulan Purnama dan Konspirasi Soto Ayam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.084801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-laut-dalam.md",
+      "title": "Konser Rahasia di Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.085601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-lelucon.md",
+      "title": "Klub Rahasia Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.085601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-lemari-besi.md",
+      "title": "Malam Purnama dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.085601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-libur-panjang.md",
+      "title": "Libur Panjang dan Efek Samping Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.086604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-lorong-bawah-tanah.md",
+      "title": "Operasi Lorong Bawah Tanah dan Efek Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.086604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lukisan-abstrak.md",
+      "title": "Malam Bulan Purnama dan Kompetisi Lukisan Absurd",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.087946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-lukisan-gua.md",
+      "title": "Malam Purnama dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.087946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-lumba-lumba.md",
+      "title": "Konspirasi Purnama dan Seruling Lumba-Lumba",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.087946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-lupa.md",
+      "title": "Klub Lupa Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.089547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-makan.md",
+      "title": "Restoran Bulan Purnama dan Menu Terlarang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.089547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-makanan-fermentasi.md",
+      "title": "Malam Bulan Purnama dan Misteri Tempe Berbicara di Perut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.090549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mandi.md",
+      "title": "Malam Mandi yang Tak Terduga di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.090549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-manusia-masa-depan.md",
+      "title": "Bulan Purnama dan Revolusi Masalah Tak Berguna di Abad 31",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.091422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-manusia-purba.md",
+      "title": "Malam Bulan Purnama dan Manusia Purba yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.091422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-marketing.md",
+      "title": "Strategi Marketing di Bawah Terang Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.092423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-martabak.md",
+      "title": "Misteri Malam Martabak dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.092423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mata-uang-kuno.md",
+      "title": "Konspirasi Bulan Purnama dan Koin Emas Romawi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.092423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-matahari-terbenam.md",
+      "title": "Kompetisi Nasional Antara Matahari dan Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.093760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-matahari-terbit.md",
+      "title": "Pertemuan Tak Sengaja di Ujung Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.093760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-matematika.md",
+      "title": "Malam Purnama dan Teorema Pisang Kosinus",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.093760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-memasak.md",
+      "title": "Resep Rahasia di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.095062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-membaca-terbalik.md",
+      "title": "Perpustakaan Tengah Malam dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.095062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-membaca.md",
+      "title": "Klub Membaca di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.096064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mengantuk.md",
+      "title": "Malam Purnama dan Kafein yang Tertunda",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.096064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mengetik.md",
+      "title": "Malam Purnama dan Rahasia Ketikan Tanpa Suara",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.096944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-menguap-ngantuk.md",
+      "title": "Klub Malam Purnama dan Misteri Menguap Kolektif",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.096944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-mental-baja.md",
+      "title": "Malam Ketika Bulan Purnama Tertawa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.097946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mikroskop.md",
+      "title": "Klub Rahasia Pengamat Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.097946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mimpi-buruk.md",
+      "title": "Ketika Purnama Menggila dan Toko Roti Kehilangan Akal",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.097946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-mimpi.md",
+      "title": "Klub Insomnia dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.098946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-miniatur-hewan-plastik.md",
+      "title": "Malam Bulan Purnama dan Konspirasi Miniatur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.098946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-minuman-non-alkohol.md",
+      "title": "Minuman Tanpa Aroma di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.099946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-minuman-soda.md",
+      "title": "Malam Soda dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.100470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-minyak-angin.md",
+      "title": "Aroma Misteri di Malam Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.101001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-monitor-CRT-hitam-putih.md",
+      "title": "Malam Purnama dan Monitor CRT yang Berderak",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.101001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-msg-monosodium-glutamat.md",
+      "title": "Misteri Bulan Purnama dan Konspirasi MSG",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.102003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-mumi-mesir.md",
+      "title": "Malam Purnama dan Klub Peminat Mumi Mesir",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.102003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-musik-instrumental.md",
+      "title": "Orkestra Tengah Malam di Tepi Danau",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.103016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-musim-gugur.md",
+      "title": "Bulan Purnama di Tengah Kompetisi Daun Gugur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.103016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-nada-musik.md",
+      "title": "Simfoni Malam di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.103016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-nafsu-makan.md",
+      "title": "Klub Diet Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.104018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-nasi.md",
+      "title": "Malam di Mana Bulan Purnama Membuat Nasi Jadi Masalah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.105019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-naskah-kuno.md",
+      "title": "Misteri Bulan Purnama dan Naskah Kuno Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.105019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-nelayan.md",
+      "title": "Malam Nelayan dan Kompetisi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.106019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-nostalgia.md",
+      "title": "Nostalgia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.106019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-novel-klasik.md",
+      "title": "Klub Bacaan Bulan Purnama dan Misteri Novelis yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.107020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-obat-batuk-sirup.md",
+      "title": "Malam Purnama dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.107020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-obat-nyamuk.md",
+      "title": "Ketika Bulan Purnama Menginspirasi Perang Obat Nyamuk",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.108020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-olahraga-tinju.md",
+      "title": "Tinju di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.108020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-otak-yang-cerdas.md",
+      "title": "Malam Purnama dan Klub Otak Super",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.109095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Siput di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.109095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-papan-reklame.md",
+      "title": "Bulan Purnama dan Rahasia di Balik Papan Reklame",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.110111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-paracetamol.md",
+      "title": "Malam Purnama dan Paracetamol di Desa Gerojokan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.110111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-pasar-tradisional.md",
+      "title": "Bulan Purnama dan Rahasia Cabe Rawit Pasar Tengah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.111108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pedang-plastik.md",
+      "title": "Malam Purnama dan Pedang Plastik yang Lembut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.111108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-pejalan-kaki.md",
+      "title": "Petualangan Sepatu dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.111108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pelangi-sore.md",
+      "title": "Konspirasi Klub Lunar dan Pelangi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.112108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pembaca-berita.md",
+      "title": "Malam di Mana Bulan Purnama Menyandera Siaran Berita",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.112108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-penemuan-bersejarah.md",
+      "title": "Penemuan Rahasia di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.113118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.113118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-penggemukan-ternak.md",
+      "title": "Bulan Purnama dan Rahasia Sapi Super Diet",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.114464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-penghuni-apartemen.md",
+      "title": "Bulan Purnama di Balkon 12B",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.114464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-penghuni-gua.md",
+      "title": "Malam Purnama dan Seminar Para Penghuni Gua",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.114464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-penjual-kaki-lima.md",
+      "title": "Malam Keramat dan Rahasia Bakso Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.115466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-penyakit-karangan.md",
+      "title": "Dokter Bulan dan Epidemi Lupa Nama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.115466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-penyu.md",
+      "title": "Penyu yang Melawan Ketentuan Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.116467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-perang-makanan.md",
+      "title": "Perang Makanan di Taman Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.116467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Tertunda Karena Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.117554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perbaikan-jalan.md",
+      "title": "Bulan Purnama dan Jalan yang Tak Pernah Rampung",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.117906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perbaikan-rumah.md",
+      "title": "Malam Purnama dan Kunci Pas yang Hilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.117906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-percabangan-jalan-yang-membingungkan.md",
+      "title": "Malam Tersesat di Simpang Entah Berakhir Dimana",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.118908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perikanan.md",
+      "title": "Malam di Mana Bulan Purnama Memancing",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.118908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perisa-makanan-buatan.md",
+      "title": "Rahasia Bulan Purnama dan Perisa Buatan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.118908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-perjalaman-antariksa.md",
+      "title": "Perusahaan Transportasi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.120345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-perjalanan-darat.md",
+      "title": "Malam Purnama dan Misteri Rest Area Kilometer 67",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.120345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perjalanan-laut.md",
+      "title": "Perahu, Bulan Purnama, dan Konspirasi Kacang Mete",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.121160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-perjalanan-udara.md",
+      "title": "Malam Purnama dan Maskapai Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.121160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-permainan-kartu.md",
+      "title": "Malam Bulan Purnama dan Kartu Bertuah di Desa Kaprikornus",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.122162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-permainan-sulap.md",
+      "title": "Malam Bulan Purnama dan Misteri Topi Ajaib",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.122162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-permainan-ular-tangga.md",
+      "title": "Malam Purnama di Lintasan Papan Takdir",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.122946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-permen-coklat.md",
+      "title": "Malam Purnama dan Operasi Permen Coklat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.122946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-permen-rasa-baru.md",
+      "title": "Malam Bulan Purnama dan Permen Rasa Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.122946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-persaingan-antar-kementrian.md",
+      "title": "Malam Purnama dan Kementerian yang Gagal Paham",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.124348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-persilangan-hewan-antar-spesies.md",
+      "title": "Malam di Balik Laboratorium Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.124348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Konspirasi Botani di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.124348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pesawat-antik.md",
+      "title": "Pesawat Antik dan Misteri di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.125808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pesta-tidak-jelas.md",
+      "title": "Malam Purnama dan Undangan Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.126300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-peta-dunia.md",
+      "title": "Bulan Purnama dan Peta Dunia Judi Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.127073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-petir-menyambar.md",
+      "title": "Rencana Listrik di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.127073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-piano.md",
+      "title": "Sonata Bulan dan Konspirasi Suling",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.128075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pikiran.md",
+      "title": "Misteri Pikiran dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.128075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pintu-gerbang.md",
+      "title": "Gerbang Bulan dan Teka-teki Jalan Buntu",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.128075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-piring-terbang.md",
+      "title": "Misteri Lelang Kecap di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.129480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-pisau.md",
+      "title": "Misteri Pisau yang Selalu Hilang di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.129480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pistol-air.md",
+      "title": "Strategi Rahasia di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.129480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pizza.md",
+      "title": "Malam Purnama dan Pizza Paling Sempurna",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.130482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-plester-luka.md",
+      "title": "Plester Luka di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.130482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pohon-tertinggi.md",
+      "title": "Malam Pohon Tertinggi dan Perburuan Bulan yang Nyaris Logis",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.131799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-politik-nasional.md",
+      "title": "Malam Purnama dan Konspirasi Peraturan Dasar Negara",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.131799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-pomade.md",
+      "title": "Malam Pomade dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.132557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-poster-pengumuman.md",
+      "title": "Lomba Poster Berhadiah Rahasia di Bawah Sinar Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.132557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-printer-makanan-3D.md",
+      "title": "Purnama dan Revolusi Steak Virtual",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.133559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-procrastination.md",
+      "title": "Malam Purnama dan Filosofi Menunda",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.133559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-protein-shake.md",
+      "title": "Shake di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.133559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-pupuk-kandang.md",
+      "title": "Malam Bulan Purnama dan Misteri Aroma Amonia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.134862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-putri-duyung.md",
+      "title": "Malam Purnama dan Insiden Putri Duyung di Kolam Renang Kota",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.134862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-rakit.md",
+      "title": "Rakit Bulan Purnama dan Misteri Perahu yang Tak Mau Tenggelam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.135864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rambu-lalu-lintas-baru.md",
+      "title": "Bulan Purnama dan Rambu Lalu Lintas yang Mengubah Takdir",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.136401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rambut-palsu.md",
+      "title": "Misteri Klub Wig di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.136401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ramuan-minuman.md",
+      "title": "Rahasia Bulan Purnama dan Klub Ramuan Terlarang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.137403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-ransum-makanan.md",
+      "title": "Malam Purnama dan Ransum Ayam Instan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.137403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rasa-malas.md",
+      "title": "Bulan Purnama dan Revolusi Sofa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.137403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rasa-penasaran.md",
+      "title": "Bulan Purnama Dan Misteri Kucing yang Menghilang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.138715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rasi-bintang.md",
+      "title": "Malam Purnama dan Rahasia yang Dikodekan Rasi Bintang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.138715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-rawa-yang-seram.md",
+      "title": "Di Balik Rawa dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.138715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-rejeki-nomplok.md",
+      "title": "Bulan Purnama di Tengah Lelang Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.140218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-reklamasi-pantai.md",
+      "title": "Malam Reklamasi dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.140218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rempah-rempah.md",
+      "title": "Malam Rempah-Rempah dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.141220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-rental-kendaraan-aneh.md",
+      "title": "Malam Purnama di Balik Kemudi Sepeda Motor Beroda Lima",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.141220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-resep-nenek.md",
+      "title": "Rahasia Sup Kacang Merah di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.142042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-restoran.md",
+      "title": "Malam Spesial di Restoran Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.142042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-ribuan-akun-gmail.md",
+      "title": "Konspirasi Bulan Purnama dan Email Tak Terbaca",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.143045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-robot.md",
+      "title": "Malam di Mana Robot Mengambil Kursus Menjadi Manusia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.143045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-rumah-kosong.md",
+      "title": "Malam Bulan Purnama di Rumah Kosong",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.143045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-rusa.md",
+      "title": "Konspirasi Kebangsawanan Rusa di Bawah Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.144323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sambal-pedas.md",
+      "title": "Sambal Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.144323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Tersesat di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.144323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sarung-tangan.md",
+      "title": "Malam Bulan Purnama dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.145687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-science-fiction.md",
+      "title": "Malam Bulan Purnama di Kantor Pusat Pengendali Pasang Surut",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.145687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sejarah.md",
+      "title": "Bulan Purnama dan Rahasia Sejarah yang Terselip di Warung Kopi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.146689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sekolah-bagi-calon-supervillain.md",
+      "title": "Malam Bulan Purnama di Akademi Kejahatan Terencana",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.146689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-selfie.md",
+      "title": "Selfie Malam Bulan Purnama dan Tragedi Celana Sobek",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.146689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-semak-belukar.md",
+      "title": "Misteri Semak Belukar yang Tak Pernah Dipangkas",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.148078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-semboyan-perusahaan.md",
+      "title": "Malam Purnama dan Strategi Pemasaran yang Tersesat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.148078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-senapan-mainan.md",
+      "title": "Konspirasi Senapan Mainan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.148078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-seniman-jalanan.md",
+      "title": "Malam di Bawah Bulan Purnama dan Misteri Kapur Warna-Warni",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.149081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Misteri Transformasi di Malam Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.149081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sepatu-roda.md",
+      "title": "Petualangan Sepatu Roda di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.150389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-sepeda-onthel.md",
+      "title": "Petualangan Epik Tukang Reparasi Sepeda dan Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.150389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-serangan-hama.md",
+      "title": "Malam Purnama dan Invasi Kumbang yang Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.151582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-serangga.md",
+      "title": "Rapat Rahasia Serangga di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.151582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-siaran-radio.md",
+      "title": "Kepanikan di Frekuensi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.151582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sinar-laser.md",
+      "title": "Lembaga Penelitian Bulan Purnama dan Sinar Laser yang Tak Sengaja Menjadi Fakta",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.152899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-singkongubi.md",
+      "title": "Misteri Bulan Purnama dan Singkong yang Tak Pernah Direbus",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.152899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sinyal-asap.md",
+      "title": "Festival Asap dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.152899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sirkus.md",
+      "title": "Malam Purnama dan Rahasia Sirkus Pirolini",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.154247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sistem-operasi-DOS.md",
+      "title": "Malam Bulan Purnama dan Perintah DOS yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.154247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sketsa-wajah.md",
+      "title": "Malam Purnama dan Wajah yang Lupa Dikenali",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.154247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-skripsi-mahasiswa.md",
+      "title": "Malam Purnama dan Skripsi yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.155584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-soto-jenis-baru.md",
+      "title": "Rahasia Di Balik Soto Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.155584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sound-effects.md",
+      "title": "Konduktor Bulan dan Orkestra Malam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.156585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-spidol-warna.md",
+      "title": "Konspirasi Bulan Purnama dan Klub Spidol Warna",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.156585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-studi-tur-murid-murid-SD.md",
+      "title": "Tur Studi Purnama dan Misteri Peternakan Keju",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.156585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir di Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.157908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-suara-bising.md",
+      "title": "Malam di Balik Kebisingan Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.157908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-suara-jangkrik.md",
+      "title": "Malam Purnama dan Kompetisi Jangkrik Terhebat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.157908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-sumber-energi.md",
+      "title": "Malam Purnama dan Revolusi Energi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.159250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sumpit.md",
+      "title": "Malam Sumpit di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.159250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sungai.md",
+      "title": "Misteri Tawa di Tepi Sungai Malam Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.160252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-sunyi-senyap.md",
+      "title": "Ketika Bulan Purnama Menjadi Alasan untuk Kesunyian",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.160252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-supermarket.md",
+      "title": "Malam Bulan Purnama di Lorong Deterjen",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.161074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-supernova-bintang.md",
+      "title": "Langit Malam Yang Penuh Kesalahpahaman Kosmik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.161074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-surat-dalam-botol.md",
+      "title": "Malam Purnama dan Botol yang Salah Alamat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.161074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-surplus-panen.md",
+      "title": "Panen Terlalu Banyak, Bulan Terlalu Bulat",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.162483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-suvenir-wisata.md",
+      "title": "Malam Purnama dan Patung Miniatur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.162483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Liar di Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.163894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.163894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tanaman-karnivora.md",
+      "title": "Misteri Botani dan Fenomena Lunar",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.163894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tanaman-langka.md",
+      "title": "Penemuan Tanaman yang Menghargai Privasi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.165296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Taman Bulan Purnama dan Kacang Polong Supernova",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.165296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tanda-baca-tambahan.md",
+      "title": "Malam Saat Bulan Purnama Mempengaruhi Tata Bahasa",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.166298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tanda-tangan.md",
+      "title": "Konspirasi Bulan Purnama dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.166298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tarian-hujan.md",
+      "title": "Misteri Celana Basah di Malam Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.166298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tas-belanja.md",
+      "title": "Malam Bulan Purnama dan Tas Belanja Bermotif Stroberi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.167708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-tata-bahasa.md",
+      "title": "Malam Purnama dan Seminar Tata Bahasa yang Berakhir dengan Bencana Linguistik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.167708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-teka-teki.md",
+      "title": "Misteri Purnama di Atas Desa Canggung",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.167708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-telegram.md",
+      "title": "Telegram Rahasia di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.169062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-telepati.md",
+      "title": "Klub Diskusi Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.169062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-telur-mata-sapi.md",
+      "title": "Bulan Purnama dan Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.169062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tenaga-nuklir.md",
+      "title": "Malam Bulan Purnama Dan Reaktor Nuklir yang Terlalu Jujur",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.170361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-teropong.md",
+      "title": "Malam Bulan Purnama dan Misteri Teropong Berhantu",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.170361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tersandung.md",
+      "title": "Malam Purnama dan Misteri Ubin Licin",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.171363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-tidur.md",
+      "title": "Malam Insomnia di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.171363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-toko-buku-loak.md",
+      "title": "Malam Purnama dan Misteri Harga Buku",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.171363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tokoh-figuran.md",
+      "title": "Fenomena Bulan Purnama dan Pengakuan Figuran yang Nyaris Penting",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.172674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Malam Purnama dan Persetujuan Aplikasi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.172674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-traktiran.md",
+      "title": "Makan Malam di Bawah Bulan Purnama dengan Kejutan yang Tak Terduga",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.172674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-traktor.md",
+      "title": "Traktor yang Membenci Cahaya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.173962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-trenggiling.md",
+      "title": "Trenggiling yang Merasa Dituduh Mencuri Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.173962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-tulisan-sandi.md",
+      "title": "Malam Purnama dan Sandi Sudoku yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.174964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-turis-dari-planet-lain.md",
+      "title": "Malam Bulan Purnama dan Turis Intergalaksi",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.174964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-udara-pegunungan.md",
+      "title": "Kompetisi Menghirup Udara Pegunungan di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.175983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-ukiran-tangan.md",
+      "title": "Misteri Ukiran di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.175983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-vampir.md",
+      "title": "Konferensi Vampir dan Dilema Bulan Purnama",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.176985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-vitamin-C.md",
+      "title": "Malam Purnama dan Jeruk yang Tak Pernah Bersalah",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.176985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-waktu.md",
+      "title": "Jam Bulan Purnama dan Misteri Tukang Jam",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.176985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bulan-purnama-warung-pojok.md",
+      "title": "Warung Pojok dan Konspirasi Lunatik",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.178327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Purnama dan Klub Transformasi Tak Sengaja",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.178327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-wisata-alam.md",
+      "title": "Purnama di Tengah Kacau-Balau",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.179329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-wisata-kota.md",
+      "title": "Malam Purnama dan Pemandu Kota yang Malang",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.179704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-zebra.md",
+      "title": "Zebra di Bawah Sinarnya Bulan",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.179704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bulan-purnama-zombie.md",
+      "title": "Bulan Purnama dan Teori Konspirasi Zombie",
+      "path": "chatgpt/benda/Bulan Purnama/bulan-purnama-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:20.180706+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1821,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1821,
+  "lastUpdated": "2025-05-09T03:21:00.394026+00:00"
+}

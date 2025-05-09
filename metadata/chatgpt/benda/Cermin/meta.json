@@ -1,0 +1,3526 @@
+{
+  "name": "Cermin",
+  "path": "chatgpt/benda/Cermin",
+  "files": [
+    {
+      "name": "Cermin-Ayam.md",
+      "title": "Misteri Refleksi Ayam di Sebuah Desa Tua",
+      "path": "chatgpt/benda/Cermin/Cermin-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.484992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Balon-Udara.md",
+      "title": "Refleksi Awan dan Balon yang Terjebak",
+      "path": "chatgpt/benda/Cermin/Cermin-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.486182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Ban-Bekas.md",
+      "title": "Refleksi Ban Bekas dan Ambisi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Cermin/Cermin-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.486182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Bantal-Guling.md",
+      "title": "Teka-teki Cermin di Penginapan Kusut",
+      "path": "chatgpt/benda/Cermin/Cermin-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.487373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Batu-Bata.md",
+      "title": "Refleksi yang Memecahkan Batas Logika",
+      "path": "chatgpt/benda/Cermin/Cermin-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.488203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Bawang-Putih.md",
+      "title": "Operasi Rahasia di Balik Cermin Toko Kelontong Pak Munir",
+      "path": "chatgpt/benda/Cermin/Cermin-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.488203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Bebek.md",
+      "title": "Refleksi Bebek di Balik Kaca",
+      "path": "chatgpt/benda/Cermin/Cermin-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.489205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Beras.md",
+      "title": "Refleksi Beras di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.489205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Botol-Kaca.md",
+      "title": "Sebuah Pertemuan yang Memantulkan Kekacauan",
+      "path": "chatgpt/benda/Cermin/Cermin-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.490223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Buku-Catatan.md",
+      "title": "Rahasia Dua Wajah di Toko Barang Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.491256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Bunga-Mawar.md",
+      "title": "Kebun Reflektif dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Cermin/Cermin-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.491256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Cendol.md",
+      "title": "Misteri Cermin dan Cendol di Toko Pak Juhari",
+      "path": "chatgpt/benda/Cermin/Cermin-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.492289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan dan Cermin Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.492289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Daftar-belanja.md",
+      "title": "Refleksi Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.493215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dan Cermin Berwarna Sepia",
+      "path": "chatgpt/benda/Cermin/Cermin-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.493215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Donat.md",
+      "title": "Donat yang Hilang di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.495158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Drama-Radio.md",
+      "title": "Refleksi di Balik Siaran: Sebuah Drama Radio yang Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.495158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Ember-air.md",
+      "title": "Misteri Cermin di Kamar Mandi Umum",
+      "path": "chatgpt/benda/Cermin/Cermin-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.496664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Gamelan.md",
+      "title": "Refleksi Gamelan yang Berbunyi Terbalik",
+      "path": "chatgpt/benda/Cermin/Cermin-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.497693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Gelas.md",
+      "title": "Misteri Refleksi dan Refraksi",
+      "path": "chatgpt/benda/Cermin/Cermin-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.497693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Gudang.md",
+      "title": "Cermin Gudang dan Misteri Tanpa Akhir",
+      "path": "chatgpt/benda/Cermin/Cermin-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.498871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Halaman-rumah.md",
+      "title": "Misteri Refleksi di Halaman Rumah",
+      "path": "chatgpt/benda/Cermin/Cermin-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.499847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Ikan-tuna.md",
+      "title": "Ketika Cermin dan Ikan Tuna Memutuskan Nasib Turnamen Memasak",
+      "path": "chatgpt/benda/Cermin/Cermin-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.499847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Jalan-Setapak.md",
+      "title": "Refleksi yang Menyesatkan di Jalan Setapak",
+      "path": "chatgpt/benda/Cermin/Cermin-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.500848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Jam-Dinding.md",
+      "title": "Misteri Jam dan Cermin yang Tak Pernah Sinkron",
+      "path": "chatgpt/benda/Cermin/Cermin-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.500848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Jendela.md",
+      "title": "Refleksi Jendela dan Jendela Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.501862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Jeruk.md",
+      "title": "Jeruk di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.502869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kacang.md",
+      "title": "Misteri Tertundanya Reuni Kacang",
+      "path": "chatgpt/benda/Cermin/Cermin-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.503890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kalkulator.md",
+      "title": "Refleksi Angka dan Kesalahan Logis",
+      "path": "chatgpt/benda/Cermin/Cermin-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.503890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kambing.md",
+      "title": "Refleksi Kambing dan Misteri Cermin yang Terlalu Bersih",
+      "path": "chatgpt/benda/Cermin/Cermin-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.504942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kasur.md",
+      "title": "Petualangan Seorang Tukang Kasur dan Ahli Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.504942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kebun-binatang.md",
+      "title": "Refleksi di Kandang Flamingo",
+      "path": "chatgpt/benda/Cermin/Cermin-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.506260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Keju.md",
+      "title": "Skandal Keju di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.506894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat, Cermin, dan Misteri Salon Kecantikan",
+      "path": "chatgpt/benda/Cermin/Cermin-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.507925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kentang-Goreng.md",
+      "title": "Misteri Cermin Kentang Goreng di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Cermin/Cermin-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.507925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kerajinan-tangan.md",
+      "title": "Klub Kerajinan Tangan dan Misteri Cermin Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.508943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Keranjang.md",
+      "title": "Misteri Keranjang Reflektif di Pasar Minggu",
+      "path": "chatgpt/benda/Cermin/Cermin-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.509713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kereta-Api.md",
+      "title": "Misteri Cermin di Gerbong Ketiga",
+      "path": "chatgpt/benda/Cermin/Cermin-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.510347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Kertas.md",
+      "title": "Refleksi dan Resolusi di Toko Fotokopi",
+      "path": "chatgpt/benda/Cermin/Cermin-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.511348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Kipas-Angin.md",
+      "title": "Teka-Teki Angin dan Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.511348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Refleksi yang Mengkhawatirkan",
+      "path": "chatgpt/benda/Cermin/Cermin-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.512502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Korek-Api.md",
+      "title": "Refleksi yang Membakar Logika",
+      "path": "chatgpt/benda/Cermin/Cermin-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.512502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Kue-lebaran.md",
+      "title": "Kue Lebaran yang Tak Pernah Terlihat di Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.513626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Cermin di Ruang Latihan Yoga",
+      "path": "chatgpt/benda/Cermin/Cermin-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.513626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Lampu-Minyak.md",
+      "title": "Keajaiban Kesalahan Reflektif di Toko Barang Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.514969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Lem-Uhu.md",
+      "title": "Lem Uhu dan Cermin Besar di Lorong Kantor Polisi",
+      "path": "chatgpt/benda/Cermin/Cermin-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.515610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Lilin.md",
+      "title": "Misteri Refleksi dan Cahaya Lilin",
+      "path": "chatgpt/benda/Cermin/Cermin-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.515610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Lonceng.md",
+      "title": "Misteri Kiamat Cermin dan Lonceng",
+      "path": "chatgpt/benda/Cermin/Cermin-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.516894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Madu-Murni.md",
+      "title": "Petualangan di Balik Cermin dan Setetes Madu",
+      "path": "chatgpt/benda/Cermin/Cermin-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.517638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Mainan-Anak-anak.md",
+      "title": "Refleksi Tak Terduga di Toko Mainan Barokah",
+      "path": "chatgpt/benda/Cermin/Cermin-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.517638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Mangga.md",
+      "title": "Misteri Mangga yang Memantulkan",
+      "path": "chatgpt/benda/Cermin/Cermin-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.519834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Meja.md",
+      "title": "Sebuah Cermin yang Tidak Memberikan Jawaban",
+      "path": "chatgpt/benda/Cermin/Cermin-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.520632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Menu-sarapan.md",
+      "title": "Refleksi Sarapan di Dunia yang Tidak Sempurna",
+      "path": "chatgpt/benda/Cermin/Cermin-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.521869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Mie-Instan.md",
+      "title": "Refleksi Mie Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cermin/Cermin-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.521869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Nanas-Kaleng.md",
+      "title": "Misteri Cermin dan Konspirasi Nanas Kaleng",
+      "path": "chatgpt/benda/Cermin/Cermin-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.522893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Nyamuk.md",
+      "title": "Misteri Nyamuk dan Cermin Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.522893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Obeng.md",
+      "title": "Misteri Cermin dan Obeng yang Menguji Logika Sehari-hari",
+      "path": "chatgpt/benda/Cermin/Cermin-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.522893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Oreo.md",
+      "title": "Misteri Oreo dan Cermin di Toko Kelontong Bu Rukiyem",
+      "path": "chatgpt/benda/Cermin/Cermin-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.524288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Pakan-Ternak.md",
+      "title": "Misteri Cermin Ajaib dan Persediaan Jagung Hilang",
+      "path": "chatgpt/benda/Cermin/Cermin-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.524288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Paku.md",
+      "title": "Misteri Cermin yang Selalu Miring",
+      "path": "chatgpt/benda/Cermin/Cermin-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.525290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Panci.md",
+      "title": "Insiden Cermin dan Panci yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Cermin/Cermin-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.525963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Patung.md",
+      "title": "Refleksi Palsu dan Marmer Bermuka Dua",
+      "path": "chatgpt/benda/Cermin/Cermin-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.525963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Pelelangan.md",
+      "title": "Lelang Cermin dan Misteri Keju yang Menghilang",
+      "path": "chatgpt/benda/Cermin/Cermin-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.526889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Permen-Karet.md",
+      "title": "Refleksi Permen Karet di Balik Kaca",
+      "path": "chatgpt/benda/Cermin/Cermin-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.526889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Piring.md",
+      "title": "Misteri Besar di Balik Piring Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.526889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Pisang.md",
+      "title": "Refleksi Pisang di Kamar Ganti",
+      "path": "chatgpt/benda/Cermin/Cermin-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.528339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Pohon-kelapa.md",
+      "title": "Pantulan Di Tengah Kebun Kelapa",
+      "path": "chatgpt/benda/Cermin/Cermin-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.528339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Roti-Bakar.md",
+      "title": "Ketika Cermin dan Roti Bakar Menyelamatkan Reputasi Kafe",
+      "path": "chatgpt/benda/Cermin/Cermin-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.528339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Roti-Tawar.md",
+      "title": "Roti Tawar dan Cermin yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Cermin/Cermin-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.529751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sabun.md",
+      "title": "Sabun dan Cermin dalam Konspirasi Klub Kebersihan",
+      "path": "chatgpt/benda/Cermin/Cermin-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.530229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Cermin Kacau",
+      "path": "chatgpt/benda/Cermin/Cermin-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.530723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sapi.md",
+      "title": "Sapi di Dalam Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.530723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sapu-Lidi.md",
+      "title": "Misteri Refleksi dan Pembersihan yang Tak Sia-Sia",
+      "path": "chatgpt/benda/Cermin/Cermin-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.531591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Selai-Kacang.md",
+      "title": "Teori Konspirasi Cermin dan Selai Kacang",
+      "path": "chatgpt/benda/Cermin/Cermin-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.531591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Selang-Air.md",
+      "title": "Misteri Cermin dan Selang Air di Taman Kota",
+      "path": "chatgpt/benda/Cermin/Cermin-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.532458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Semangka.md",
+      "title": "Misteri Cermin dan Semangka di Toko Kelontong Pak Harto",
+      "path": "chatgpt/benda/Cermin/Cermin-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.532458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sendok-garpu.md",
+      "title": "Perjamuan Refleksi dan Dilema Peralatan Makan",
+      "path": "chatgpt/benda/Cermin/Cermin-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.532458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sepatu.md",
+      "title": "Misteri Sepatu yang Melintas di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.533755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sepeda.md",
+      "title": "Misteri Cermin dan Sepeda di Tengah Kota",
+      "path": "chatgpt/benda/Cermin/Cermin-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.534310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Setrika.md",
+      "title": "Strategi Meluruskan Diri di Tengah Kekacauan Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.534310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sikat-Gigi.md",
+      "title": "Kisah Heboh di Balik Sikat Gigi dan Cermin Kamar Mandi",
+      "path": "chatgpt/benda/Cermin/Cermin-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.535169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sisir.md",
+      "title": "Misteri Refleksi dan Rambut Licin",
+      "path": "chatgpt/benda/Cermin/Cermin-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.535169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sofa.md",
+      "title": "Misteri Sofa yang Mencurigakan",
+      "path": "chatgpt/benda/Cermin/Cermin-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.536042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Sosis.md",
+      "title": "Sosis yang Tertukar di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.536042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Sprei.md",
+      "title": "Misteri Sprei yang Tidak Pernah Terlipat Sempurna",
+      "path": "chatgpt/benda/Cermin/Cermin-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.536042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Susu-Kaleng.md",
+      "title": "Misteri Refleksi Susu Kaleng",
+      "path": "chatgpt/benda/Cermin/Cermin-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.537424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Tanaman-hias.md",
+      "title": "Persekutuan Rahasia Antara Cermin dan Tanaman Hias",
+      "path": "chatgpt/benda/Cermin/Cermin-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.537424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Tas-Sekolah.md",
+      "title": "Misteri Cermin dan Tas Sekolah yang Memalukan",
+      "path": "chatgpt/benda/Cermin/Cermin-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.537424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Refleksi yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.538863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Telur-Asin.md",
+      "title": "Refleksi Diri dan Rasa Asin di Balik Warung Kopi",
+      "path": "chatgpt/benda/Cermin/Cermin-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.538863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Tempe-Bacem.md",
+      "title": "Misteri Cermin dan Tempe Bacem di Warung Mbak Sumi",
+      "path": "chatgpt/benda/Cermin/Cermin-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.539757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Terompet.md",
+      "title": "Refleksi dan Resonansi",
+      "path": "chatgpt/benda/Cermin/Cermin-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.539757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Topi-Jerami.md",
+      "title": "Misteri Refleksi dan Jerami di Pasar Loak",
+      "path": "chatgpt/benda/Cermin/Cermin-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.539757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Uang-receh.md",
+      "title": "Kekacauan Reflektif di Toko Barang Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.541032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-Udang-Goreng.md",
+      "title": "Teori Cermin dan Udang Goreng: Sebuah Eksperimen Kuliner yang Berhasil Tragis",
+      "path": "chatgpt/benda/Cermin/Cermin-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.541524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Wortel.md",
+      "title": "Refleksi Wortel dan Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.541524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-Yoghurt.md",
+      "title": "Refleksi Yoghurt yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Cermin/Cermin-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.541524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-action-figure.md",
+      "title": "Cermin dan Legenda Superhero Plastik",
+      "path": "chatgpt/benda/Cermin/Cermin-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.542866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-akrobat.md",
+      "title": "Akrobat Cermin dan Kegagalan yang Direncanakan",
+      "path": "chatgpt/benda/Cermin/Cermin-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.542866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-akuarium.md",
+      "title": "Akuarium dan Cermin dalam Misteri Pencurian Ikan Tropis",
+      "path": "chatgpt/benda/Cermin/Cermin-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.542866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-album-foto.md",
+      "title": "Cermin dan Album Foto yang Mengungkap Rahasia Keluarga",
+      "path": "chatgpt/benda/Cermin/Cermin-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.544283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-alien-miskroskopis.md",
+      "title": "Refleksi Alien yang Terlalu Suka Debat",
+      "path": "chatgpt/benda/Cermin/Cermin-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.544283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-alternatif-dari-internet.md",
+      "title": "Refleksi Digital dan Cermin yang Terlalu Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.544283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-alun-alun.md",
+      "title": "Refleksi dan Revolusi di Alun-Alun",
+      "path": "chatgpt/benda/Cermin/Cermin-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.545721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-alur-cerita.md",
+      "title": "Refleksi yang Menyesatkan",
+      "path": "chatgpt/benda/Cermin/Cermin-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.546285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-anggota-DPR.md",
+      "title": "Sidang Cermin yang Berantakan",
+      "path": "chatgpt/benda/Cermin/Cermin-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.546285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-angin-ribut.md",
+      "title": "Angin Ribut dan Refleksi yang Terlalu Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.547198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-angin.md",
+      "title": "Refleksi Angin yang Tidak Sengaja Mendunia",
+      "path": "chatgpt/benda/Cermin/Cermin-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.547198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-anjing-laut.md",
+      "title": "Refleksi yang Membingungkan di Pinggir Dermaga",
+      "path": "chatgpt/benda/Cermin/Cermin-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.547198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-arsip-digital.md",
+      "title": "Misteri Refleksi Digital yang Sangat Tidak Penting",
+      "path": "chatgpt/benda/Cermin/Cermin-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.548287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-arsip-rahasia.md",
+      "title": "Rahasia Cermin dan Arsip yang Menggelikan",
+      "path": "chatgpt/benda/Cermin/Cermin-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.548287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-asam-cuka.md",
+      "title": "Misteri Asam Cuka dan Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.549450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-asuransi-yang-tidak-umum.md",
+      "title": "Cermin Perjanjian dan Asuransi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.549450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Cermin Tidak Pernah Bohong",
+      "path": "chatgpt/benda/Cermin/Cermin-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.550353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-awan-mendung.md",
+      "title": "Refleksi Mendung di Balik Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Cermin/Cermin-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.550846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-ayam-goreng.md",
+      "title": "Misteri Cermin Ayam Goreng dan Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Cermin/Cermin-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.550846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-badai-salju.md",
+      "title": "Refleksi dalam Kepingan Salju",
+      "path": "chatgpt/benda/Cermin/Cermin-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.551720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bajak-laut.md",
+      "title": "Saat Kapten Bajak Laut dan Cermin Menyusun Revolusi",
+      "path": "chatgpt/benda/Cermin/Cermin-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.552203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-baju-baru.md",
+      "title": "Refleksi yang Salah Tafsir dan Baju Baru Misterius",
+      "path": "chatgpt/benda/Cermin/Cermin-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.552203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-baju-bekas.md",
+      "title": "Rahasia Gelap di Balik Toko Barang Bekas",
+      "path": "chatgpt/benda/Cermin/Cermin-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.553205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-baju-hazmat.md",
+      "title": "Refleksi Tidak Lazim di Lab Keamanan Tingkat Tinggi",
+      "path": "chatgpt/benda/Cermin/Cermin-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.553205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bakso.md",
+      "title": "Misteri Bakso di Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.553205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-balsem-gosok.md",
+      "title": "Persekongkolan Cermin dan Balsem Gosok di Klinik Alternatif Pak Bimo",
+      "path": "chatgpt/benda/Cermin/Cermin-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.554650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-banjir.md",
+      "title": "Misteri Cermin dan Banjir di Kamar Ganti",
+      "path": "chatgpt/benda/Cermin/Cermin-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.554650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Refleksi Tanpa Fungsi",
+      "path": "chatgpt/benda/Cermin/Cermin-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.555507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-barang-retro.md",
+      "title": "Rahasia Cermin Vintage dan Radio Butut",
+      "path": "chatgpt/benda/Cermin/Cermin-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.555507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-barang-teraneh-yang-dijual-online.md",
+      "title": "Refleksi yang Tidak Memberi Diskon",
+      "path": "chatgpt/benda/Cermin/Cermin-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.556447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bayangan.md",
+      "title": "Refleksi yang Salah Sasaran",
+      "path": "chatgpt/benda/Cermin/Cermin-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.556447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Cermin Yang Tidak Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.557389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bekal-makanan.md",
+      "title": "Bekal Makanan yang Tak Pernah Ada di Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.557389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bekal-piknik.md",
+      "title": "Piknik di Tepi Kesalahan Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.557389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-belalang.md",
+      "title": "Misteri Cermin yang Menggandakan Belalang",
+      "path": "chatgpt/benda/Cermin/Cermin-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.558655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-belanja-bulanan.md",
+      "title": "Cermin Misterius dan Keranjang Belanja yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Cermin/Cermin-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.558655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-benda-luar-angkasa-supermassive.md",
+      "title": "Refleksi Kosmis di Tengah Kekacauan Orbit",
+      "path": "chatgpt/benda/Cermin/Cermin-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.558655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-berenang.md",
+      "title": "Refleksi di Kolam Renang Tanpa Dasar",
+      "path": "chatgpt/benda/Cermin/Cermin-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.559968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-berita-dunia.md",
+      "title": "Refleksi Berita dan Kehebohan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.559968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-berjalan-mundur.md",
+      "title": "Kaca-Kaca Kehidupan dan Langkah Mundur Menuju Kejelasan",
+      "path": "chatgpt/benda/Cermin/Cermin-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.559968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-berkedip.md",
+      "title": "Misteri Cermin dan Klub Kedipan",
+      "path": "chatgpt/benda/Cermin/Cermin-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.561449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-berkemah.md",
+      "title": "Misteri Refleksi di Kemah Bukit Kaca",
+      "path": "chatgpt/benda/Cermin/Cermin-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.561449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-berkeringat.md",
+      "title": "Akhir Pekan yang Berkeringat di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.562881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-berlari.md",
+      "title": "Refleksi Terlarang dan Lari Tak Berujung",
+      "path": "chatgpt/benda/Cermin/Cermin-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.562881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bernyanyi.md",
+      "title": "Festival Cermin dan Lagu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cermin/Cermin-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.563886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bersih-bersih-mingguan.md",
+      "title": "Hari Ketika Cermin Mengubah Segalanya",
+      "path": "chatgpt/benda/Cermin/Cermin-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.563886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bersin.md",
+      "title": "Rahasia Refleksi dan Bersin yang Fatal",
+      "path": "chatgpt/benda/Cermin/Cermin-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.565085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-beruang.md",
+      "title": "Misteri Beruang yang Terjebak dalam Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.565557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bicara-cepat.md",
+      "title": "Refleksi Cermin yang Tak Diundang",
+      "path": "chatgpt/benda/Cermin/Cermin-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.565557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bintang-jatuh.md",
+      "title": "Rahasia Refleksi dan Komet yang Salah Sasaran",
+      "path": "chatgpt/benda/Cermin/Cermin-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.566467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bintang-laut.md",
+      "title": "Rahasia Tersembunyi di Balik Refleksi dan Tentakel",
+      "path": "chatgpt/benda/Cermin/Cermin-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.566467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-biografi.md",
+      "title": "Biografi Reflektif Sang Tukang Cukur",
+      "path": "chatgpt/benda/Cermin/Cermin-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.567336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bioluminescence.md",
+      "title": "Refleksi Cahaya dan Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Cermin/Cermin-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.567336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-biskuit.md",
+      "title": "Misteri Cermin Berbiskuit di Toko Samping Taman",
+      "path": "chatgpt/benda/Cermin/Cermin-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.567336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Reflektif di Era Digital",
+      "path": "chatgpt/benda/Cermin/Cermin-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.568740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bola-plastik.md",
+      "title": "Klub Refleksi dan Misteri Bola Plastik",
+      "path": "chatgpt/benda/Cermin/Cermin-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.568740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-bonus-pembelian.md",
+      "title": "Refleksi dan Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cermin/Cermin-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.569782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-buah-ara.md",
+      "title": "Sebuah Cermin dan Sepiring Buah Ara",
+      "path": "chatgpt/benda/Cermin/Cermin-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.570104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-buah-labu.md",
+      "title": "Labu dan Cermin yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Cermin/Cermin-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.570104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-buah-segar.md",
+      "title": "Buah Segar dan Masalah Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.571007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-budaya-amerika-americana.md",
+      "title": "Refleksi yang Tidak Terlalu Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.571007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-budaya-jepang.md",
+      "title": "Misteri Cermin yang Membenci Sushi",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.571954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-budaya-mesir-kuno.md",
+      "title": "Misteri Pantulan Sphinx",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.571954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Cermin dan Tablet Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.571954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-budaya-mseopotamia-kuno.md",
+      "title": "Pantulan Misteri di Ziggurat",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.573345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-budaya-viking.md",
+      "title": "Cermin Mitos dan Dilema Jenggot Viking",
+      "path": "chatgpt/benda/Cermin/Cermin-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.573345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cermin Anti-Ketidakpastian",
+      "path": "chatgpt/benda/Cermin/Cermin-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.573345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-bulan-purnama.md",
+      "title": "Malam Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.574737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-burung-bangau.md",
+      "title": "Bangau di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.574737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-burung-merak.md",
+      "title": "Misteri Merak dan Cermin Ajaib yang Tak Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.575535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-burung-merpati-pos.md",
+      "title": "Lomba Kaca dan Kecepatan Merpati",
+      "path": "chatgpt/benda/Cermin/Cermin-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.575535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-burung-pemakan-bangkai.md",
+      "title": "Kejadian Burung Pemakan Bangkai di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.575535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-burung-unta.md",
+      "title": "Misteri Burung Unta dan Cermin Tak Berdosa",
+      "path": "chatgpt/benda/Cermin/Cermin-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.576740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-cabai.md",
+      "title": "Refleksi Cabai Berujung Malapetaka",
+      "path": "chatgpt/benda/Cermin/Cermin-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.577478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-catatan-kecil.md",
+      "title": "Misteri Refleksi dan Pesan Rahasia",
+      "path": "chatgpt/benda/Cermin/Cermin-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.577478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-cegukan.md",
+      "title": "Siapa yang Sebenarnya Cegukan?",
+      "path": "chatgpt/benda/Cermin/Cermin-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.577478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-cerita-The-Lord-of-the-Rings.md",
+      "title": "Refleksi Kedua dalam Sebuah Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.578743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-cerita-pendek.md",
+      "title": "Refleksi yang Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.578743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-cerobong-asap.md",
+      "title": "Misteri Cermin dan Cerobong Asap",
+      "path": "chatgpt/benda/Cermin/Cermin-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.579777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-daging-sapi-wagyu-termahal.md",
+      "title": "Refleksi Wagyu dan Misteri Restoran Tersembunyi",
+      "path": "chatgpt/benda/Cermin/Cermin-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.580203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-danau.md",
+      "title": "Misteri Refleksi dan Danau yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Cermin/Cermin-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.580932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-daur-ulang.md",
+      "title": "Refleksi Daur Ulang dan Misteri Kotak Kardus",
+      "path": "chatgpt/benda/Cermin/Cermin-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.581466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-desain-font.md",
+      "title": "Misteri Refleksi Font yang Salah Kaprah",
+      "path": "chatgpt/benda/Cermin/Cermin-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.581466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-desain-logo.md",
+      "title": "Cermin Terbalik dan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.582345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-dinding-tembok.md",
+      "title": "Refleksi yang Terjebak di Tembok",
+      "path": "chatgpt/benda/Cermin/Cermin-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.582345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-donasisumbangan.md",
+      "title": "Refleksi Amal dan Cermin yang Mengganggu",
+      "path": "chatgpt/benda/Cermin/Cermin-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.582345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-dosen-filsafat.md",
+      "title": "Refleksi yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Cermin/Cermin-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.583781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-drama-berseri.md",
+      "title": "Cermin Cinta dan Kaset Drama",
+      "path": "chatgpt/benda/Cermin/Cermin-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.584164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-drama-sekolah.md",
+      "title": "Refleksi Tertunda di Aula Drama",
+      "path": "chatgpt/benda/Cermin/Cermin-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.584164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-drum-alat-musik.md",
+      "title": "Simfoni Cermin dan Kegagalan Ritmis",
+      "path": "chatgpt/benda/Cermin/Cermin-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.585061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ekonomi-global.md",
+      "title": "Refleksi Ekonomi Global di Balik Cermin Toko Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.585061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-ensiklopedia.md",
+      "title": "Kegilaan Reflektif di Perpustakaan Kota",
+      "path": "chatgpt/benda/Cermin/Cermin-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.585952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-es-krim.md",
+      "title": "Petualangan Sebungkus Es Krim dan Refleksi yang Salah",
+      "path": "chatgpt/benda/Cermin/Cermin-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.585952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-es-teh.md",
+      "title": "Refleksi Dingin di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.585952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-etalase-toko.md",
+      "title": "Refleksi yang Menjual",
+      "path": "chatgpt/benda/Cermin/Cermin-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.587369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-fairytaledongeng.md",
+      "title": "Cermin Ajaib yang Salah Fokus",
+      "path": "chatgpt/benda/Cermin/Cermin-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.587369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-fans-club.md",
+      "title": "Klub Pecinta Refleksi dan Cermin yang Aneh",
+      "path": "chatgpt/benda/Cermin/Cermin-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.587369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Kebingungan dan Cermin yang Kurang Ajar",
+      "path": "chatgpt/benda/Cermin/Cermin-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.588621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-film-berbiaya-murah.md",
+      "title": "Misteri Cermin Murah dan Film yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Cermin/Cermin-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.588621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-film-kartun.md",
+      "title": "Refleksi Lucu di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.589504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-firaun-mesir.md",
+      "title": "Rahasia Cermin Firaun di Balik Sandal yang Hilang",
+      "path": "chatgpt/benda/Cermin/Cermin-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.589504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-fosil.md",
+      "title": "Misteri Fosil di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.590424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-funitur-jenis-baru.md",
+      "title": "Perang Batin di Ruang Pamer",
+      "path": "chatgpt/benda/Cermin/Cermin-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.590424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-galaksi-bintang.md",
+      "title": "Sekarat di Bawah Pancaran Cermin Kosmik",
+      "path": "chatgpt/benda/Cermin/Cermin-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.590424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-game-komputer.md",
+      "title": "Turnamen Dunia Cermin Level 99",
+      "path": "chatgpt/benda/Cermin/Cermin-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.591825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gang-kecil.md",
+      "title": "Cermin di Gang Kecil yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Cermin/Cermin-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.591825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Cermin Kaca Cembung",
+      "path": "chatgpt/benda/Cermin/Cermin-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.591825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gas-mulia.md",
+      "title": "Misteri Kaca Sekarat dan Helium yang Melayang",
+      "path": "chatgpt/benda/Cermin/Cermin-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.593294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gaun-malam.md",
+      "title": "Cermin dan Gaun Malam",
+      "path": "chatgpt/benda/Cermin/Cermin-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.593294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-gaya-hidup-alternatif.md",
+      "title": "Refleksi Gaya Hidup dan Cermin Kamar Kosong",
+      "path": "chatgpt/benda/Cermin/Cermin-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.594331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gaya-potongan-rambut.md",
+      "title": "Salon Refleksi dan Dilema Guntingan",
+      "path": "chatgpt/benda/Cermin/Cermin-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.594331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-gedung-bertingkat.md",
+      "title": "Kaca-Pandangan dan Gedung yang Bertanya-tanya",
+      "path": "chatgpt/benda/Cermin/Cermin-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.595139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gelembung-sabun.md",
+      "title": "Misteri Cermin Bergema dan Gelembung Sabun yang Menghilang",
+      "path": "chatgpt/benda/Cermin/Cermin-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.595139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-geografi.md",
+      "title": "Selimut Geografi dan Cermin Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.596057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gerakan-lambat.md",
+      "title": "Misteri Cermin di Gym Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.596057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-gerhana-bulan.md",
+      "title": "Klub Rahasia Cermin Bulan",
+      "path": "chatgpt/benda/Cermin/Cermin-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.596057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gerimis.md",
+      "title": "Drama Gerimis di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.597298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-gitar.md",
+      "title": "Refleksi Gitar dan Keajaiban Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.597298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Refleksi yang Tidak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.598503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-gosip-selebriti.md",
+      "title": "Cermin Selebriti dan Rahasia yang Terlalu Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.598503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-gunung-berapi.md",
+      "title": "Dilema Reflektif di Lereng Gunung Api",
+      "path": "chatgpt/benda/Cermin/Cermin-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.599361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-halilintar.md",
+      "title": "Refleksi Guntur di Salon Kebugaran",
+      "path": "chatgpt/benda/Cermin/Cermin-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.599361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-halte-bus.md",
+      "title": "Misteri Refleksi di Halte Bus",
+      "path": "chatgpt/benda/Cermin/Cermin-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.600242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hantu.md",
+      "title": "Refleksi Hantu dan Cermin di Kamar yang Salah",
+      "path": "chatgpt/benda/Cermin/Cermin-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.600242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-harapan.md",
+      "title": "Refleksi Harapan di Cermin Toko Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.601384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-harmonika.md",
+      "title": "Refleksi Harmoni dan Kejanggalan",
+      "path": "chatgpt/benda/Cermin/Cermin-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.601384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-harta-karun.md",
+      "title": "Cermin Tua dan Peta Harta yang Melawan Ekspektasi",
+      "path": "chatgpt/benda/Cermin/Cermin-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.602507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-helm.md",
+      "title": "Rahasia Helm Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.602507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hewan-purba.md",
+      "title": "Misteri Refleksi dan Dinosaurus di Balik Bukit",
+      "path": "chatgpt/benda/Cermin/Cermin-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.602507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hujan-es.md",
+      "title": "Refleksi Es dan Kejadian Aneh di Parkiran Mall",
+      "path": "chatgpt/benda/Cermin/Cermin-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.603513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hukum-fisika.md",
+      "title": "Refleksi yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Cermin/Cermin-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.604119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sistem Cermin dan Kebangkitan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Cermin/Cermin-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.604119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hutan-lebat.md",
+      "title": "Refleksi Kehidupan di Hutan Terbalik",
+      "path": "chatgpt/benda/Cermin/Cermin-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.605004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-hutan-yang-lebat.md",
+      "title": "Hutan Refleksi dan Filosofi Pramuka",
+      "path": "chatgpt/benda/Cermin/Cermin-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.605004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-ikan-asin.md",
+      "title": "Cermin dan Misteri Pasar Ikan Asin",
+      "path": "chatgpt/benda/Cermin/Cermin-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.605884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ikan-hias.md",
+      "title": "Refleksi yang Membingungkan di Akuarium Bu Bening",
+      "path": "chatgpt/benda/Cermin/Cermin-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.606358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ikan-hiu.md",
+      "title": "Hiu di Dalam Pantulan",
+      "path": "chatgpt/benda/Cermin/Cermin-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.606358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ikan-mas.md",
+      "title": "Kejadian Luar Biasa di Toko Cermin dan Ikan Mas",
+      "path": "chatgpt/benda/Cermin/Cermin-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.607360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-isi-dompet.md",
+      "title": "Refleksi Dompet dan Refleksi Hidup",
+      "path": "chatgpt/benda/Cermin/Cermin-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.607360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-isi-kulkas.md",
+      "title": "Misteri Cermin yang Tahu Isi Kulkas",
+      "path": "chatgpt/benda/Cermin/Cermin-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.607360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-isyarat-tangan.md",
+      "title": "Misteri Tangan yang Berbicara dalam Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.608726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-iuran-warga.md",
+      "title": "Cermin dan Iuran Warga",
+      "path": "chatgpt/benda/Cermin/Cermin-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.608726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-jalan-buntu.md",
+      "title": "Misteri Cermin di Lorong Tak Berujung",
+      "path": "chatgpt/benda/Cermin/Cermin-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.609726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-jasa-pencucian.md",
+      "title": "Refleksi Kotor di Jasa Pencucian",
+      "path": "chatgpt/benda/Cermin/Cermin-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.610206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Depan Cermin Tua",
+      "path": "chatgpt/benda/Cermin/Cermin-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.610206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-joged-dangdut.md",
+      "title": "Misteri Joged Dangdut di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.611106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-junk-food.md",
+      "title": "Misteri Cermin dan Junk Food di Supermarket Malam",
+      "path": "chatgpt/benda/Cermin/Cermin-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.611106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kabut-tebal.md",
+      "title": "Misteri Cermin Berlapis dan Kabut yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Cermin/Cermin-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.611106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kacamata-baca.md",
+      "title": "Konspirasi Optik di Balik Optik Marta",
+      "path": "chatgpt/benda/Cermin/Cermin-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.612527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kacamata.md",
+      "title": "Misteri Cermin Bengkok dan Kacamata Tersesat",
+      "path": "chatgpt/benda/Cermin/Cermin-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.612527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kaligrafi.md",
+      "title": "Seni Kaligrafi dan Rahasia Cermin Kuno",
+      "path": "chatgpt/benda/Cermin/Cermin-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.613582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kamus.md",
+      "title": "Kamus Kerepotan dan Cermin Kesalahan",
+      "path": "chatgpt/benda/Cermin/Cermin-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.613582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kantin-sekolah.md",
+      "title": "Misteri Cermin Kantin dan Mitos Makanan Terbalik",
+      "path": "chatgpt/benda/Cermin/Cermin-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.613582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kantong-baju.md",
+      "title": "Kantong Baju yang Menggugurkan Harapan",
+      "path": "chatgpt/benda/Cermin/Cermin-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.614942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kapal-karam.md",
+      "title": "Pelajaran Dari Kapal yang Tidak Mau Tenggelam",
+      "path": "chatgpt/benda/Cermin/Cermin-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.614942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Cermin yang Menyebar Kebotakan",
+      "path": "chatgpt/benda/Cermin/Cermin-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.616028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kapal-selam.md",
+      "title": "Refleksi Bawah Laut yang Bergelombang",
+      "path": "chatgpt/benda/Cermin/Cermin-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.616614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-karakter-NPC.md",
+      "title": "Misi Rahasia di Ruang Tunggu Tukang Cukur",
+      "path": "chatgpt/benda/Cermin/Cermin-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.616614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kaset-pita.md",
+      "title": "Kaset Pita dan Cermin di Tengah Kasus Pergelutan Identitas",
+      "path": "chatgpt/benda/Cermin/Cermin-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.616614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-keadaan-distopia.md",
+      "title": "Refleksi di Kota Tanpa Wajah",
+      "path": "chatgpt/benda/Cermin/Cermin-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.618013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-keadaan-utopia.md",
+      "title": "Refleksi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Cermin/Cermin-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.618013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kebahagiaan.md",
+      "title": "Refleksi Kebahagiaan di Toko Cermin Pak Harjo",
+      "path": "chatgpt/benda/Cermin/Cermin-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.618813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kebijakan-pajak-baru.md",
+      "title": "Refleksi Pajak dan Bisnis Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.619313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kebingungan.md",
+      "title": "Refleksi Kacau di Toko Kaca",
+      "path": "chatgpt/benda/Cermin/Cermin-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.619871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kebosanan.md",
+      "title": "Refleksi dalam Kebosanan yang Menggila",
+      "path": "chatgpt/benda/Cermin/Cermin-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.619871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kebun-sayur.md",
+      "title": "Cermin Ajaib di Kebun Bok Choy",
+      "path": "chatgpt/benda/Cermin/Cermin-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.620764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kecambah.md",
+      "title": "Kecambah Ajaib dan Cermin Pemantul Masalah",
+      "path": "chatgpt/benda/Cermin/Cermin-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.620764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kedinginan.md",
+      "title": "Strategi Kaca Es di Ruang Tunggu Bank",
+      "path": "chatgpt/benda/Cermin/Cermin-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.620764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kegalauan.md",
+      "title": "Refleksi Buram di Toilet Restoran",
+      "path": "chatgpt/benda/Cermin/Cermin-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.622152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kegiatan-merambah-pantai.md",
+      "title": "Misteri Cermin dan Rempah Misterius di Pantai",
+      "path": "chatgpt/benda/Cermin/Cermin-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.622152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kehabisan-persediaan.md",
+      "title": "Panduan Bertahan Hidup di Depan Cermin yang Menipu",
+      "path": "chatgpt/benda/Cermin/Cermin-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.623153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kehausan.md",
+      "title": "Refleksi Haus di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.623153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kehidupan-santai.md",
+      "title": "Refleksi Hidup yang Menggelikan",
+      "path": "chatgpt/benda/Cermin/Cermin-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.623153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kekenyangan.md",
+      "title": "Ketika Cermin Menatap Balik",
+      "path": "chatgpt/benda/Cermin/Cermin-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.624481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kelaparan.md",
+      "title": "Diet Reflektif dan Rahasia Cermin Kamar Mandi",
+      "path": "chatgpt/benda/Cermin/Cermin-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.624481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kelelawar.md",
+      "title": "Cermin yang Tidak Berfungsi Sebagaimana Mestinya",
+      "path": "chatgpt/benda/Cermin/Cermin-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.625410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kelomanghermit-crab.md",
+      "title": "Misteri Cermin di Koloni Kelomang",
+      "path": "chatgpt/benda/Cermin/Cermin-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.625410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kendang-alat-musik.md",
+      "title": "Misteri Refleksi yang Menggebuk",
+      "path": "chatgpt/benda/Cermin/Cermin-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.625410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kepanasan.md",
+      "title": "Kaca, Kepanasan, dan Konspirasi Pendinginan",
+      "path": "chatgpt/benda/Cermin/Cermin-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.626805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kepiting.md",
+      "title": "Kepiting yang Tak Suka Bayangannya Sendiri",
+      "path": "chatgpt/benda/Cermin/Cermin-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.626805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang dan Cermin di Pantai Konsistensi",
+      "path": "chatgpt/benda/Cermin/Cermin-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.626805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-keripik.md",
+      "title": "Misteri Refleksi Cermin dan Keripik yang Mengganggu",
+      "path": "chatgpt/benda/Cermin/Cermin-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.628287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kerupuk.md",
+      "title": "Misteri Kerupuk yang Hilang di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.628287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kesepian.md",
+      "title": "Refleksi yang Tidak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.629185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kisah-petualangan.md",
+      "title": "Cermin Ajaib yang Tidak Benar-Benar Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.629185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kliping-berita.md",
+      "title": "Cermin yang Membuktikan Segalanya",
+      "path": "chatgpt/benda/Cermin/Cermin-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.630061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-koboi.md",
+      "title": "Duel di Saloon Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.630061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-koleksi-perangko.md",
+      "title": "Refleksi Sang Kolektor",
+      "path": "chatgpt/benda/Cermin/Cermin-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.630992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kombinasi-warna.md",
+      "title": "Fenomena Komisi Warna dan Refleksi Misterius",
+      "path": "chatgpt/benda/Cermin/Cermin-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.630992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-komputer-kuantum.md",
+      "title": "Refleksi Kuantum di Ruang Tunggu Kantor Notaris",
+      "path": "chatgpt/benda/Cermin/Cermin-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.630992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kopi-instan.md",
+      "title": "Kopi Instan dan Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.632381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kosmetik.md",
+      "title": "Klub Kosmetik yang Terobsesi dengan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.632381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kota-bawah-tanah.md",
+      "title": "Misteri Refleksi di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Cermin/Cermin-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.633383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kriteria-barang-mewah.md",
+      "title": "Cermin dan Tas Kulit Ikan Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.633779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kuda-terbang.md",
+      "title": "Refleksi Kuda Terbang dan Keabsurdan Kehidupan",
+      "path": "chatgpt/benda/Cermin/Cermin-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.633779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kuliner-ekstrim.md",
+      "title": "Dapur Reflektif dan Kompetisi Kuliner Menantang Akal Sehat",
+      "path": "chatgpt/benda/Cermin/Cermin-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.634716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kunang-kunang.md",
+      "title": "Malam di Mana Kunang-Kunang Menyebabkan Krisis Identitas",
+      "path": "chatgpt/benda/Cermin/Cermin-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.634716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-kura-kura.md",
+      "title": "Misteri Cermin Kura-Kura yang Menolak Jalan Cepat",
+      "path": "chatgpt/benda/Cermin/Cermin-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.635620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Cermin yang Menipu",
+      "path": "chatgpt/benda/Cermin/Cermin-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.635620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lagu-pengantar-tidur.md",
+      "title": "Refleksi Tidur yang Terlalu Dalam",
+      "path": "chatgpt/benda/Cermin/Cermin-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.635620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lampu-hemat-energi.md",
+      "title": "Cermin Cerdas dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Cermin/Cermin-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.637016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lapangan-kosong.md",
+      "title": "Refleksi yang Tak Berbatas di Lapangan Kosong",
+      "path": "chatgpt/benda/Cermin/Cermin-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.637016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lauk-pauk.md",
+      "title": "Misteri Cermin dan Dapur Restoran Pak Karto",
+      "path": "chatgpt/benda/Cermin/Cermin-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.637016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-laut-dalam.md",
+      "title": "Misteri Cermin yang Kehilangan Pantulan",
+      "path": "chatgpt/benda/Cermin/Cermin-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.638415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lelucon.md",
+      "title": "Refleksi Ganda di Salon Mewah",
+      "path": "chatgpt/benda/Cermin/Cermin-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.638415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Cermin di Ruang Kecil",
+      "path": "chatgpt/benda/Cermin/Cermin-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.638415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-libur-panjang.md",
+      "title": "Refleksi Libur Panjang yang Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.639915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong dan Refleksi yang Tak Bisa Diandalkan",
+      "path": "chatgpt/benda/Cermin/Cermin-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.640388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-lukisan-abstrak.md",
+      "title": "Galeri Refleksi yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.640388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lukisan-gua.md",
+      "title": "Misteri Cermin Tertawa di Gua Peninggalan Prasejarah",
+      "path": "chatgpt/benda/Cermin/Cermin-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.641368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Membenci Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.641368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-lupa.md",
+      "title": "Pengalaman Buruk di Salon dan Misteri Lupa",
+      "path": "chatgpt/benda/Cermin/Cermin-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.642418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-makan.md",
+      "title": "Restoran Tanpa Pantulan",
+      "path": "chatgpt/benda/Cermin/Cermin-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.642418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-makanan-fermentasi.md",
+      "title": "Kejadian Lucu di Balik Cermin Fermentasi",
+      "path": "chatgpt/benda/Cermin/Cermin-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.642418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-mandi.md",
+      "title": "Refleksi Mandiri yang Tidak Sengaja",
+      "path": "chatgpt/benda/Cermin/Cermin-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.643756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-manusia-masa-depan.md",
+      "title": "Refleksi Masa Depan yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.644187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-manusia-purba.md",
+      "title": "Refleksi Rahasia di Gua Prasejarah",
+      "path": "chatgpt/benda/Cermin/Cermin-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.644187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-marketing.md",
+      "title": "Kampanye Cermin yang Mengguncang Pasar",
+      "path": "chatgpt/benda/Cermin/Cermin-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.645096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-martabak.md",
+      "title": "Misteri Cermin dan Martabak di Warung Pojok",
+      "path": "chatgpt/benda/Cermin/Cermin-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.645096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-mata-uang-kuno.md",
+      "title": "Refleksi Kuno yang Tidak Menguntungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.646014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-matahari-terbenam.md",
+      "title": "Refleksi Senja yang Terlalu Memusingkan",
+      "path": "chatgpt/benda/Cermin/Cermin-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.646014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-matahari-terbit.md",
+      "title": "Refleksi Pagi dan Pertempuran dengan Matahari",
+      "path": "chatgpt/benda/Cermin/Cermin-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.646014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-matematika.md",
+      "title": "Refleksi Sejuta Bilangan",
+      "path": "chatgpt/benda/Cermin/Cermin-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.647412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-memasak.md",
+      "title": "Kelas Memasak dan Masalah Cermin Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.647412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-membaca-terbalik.md",
+      "title": "Klub Rahasia Inspeksi Huruf Terbalik",
+      "path": "chatgpt/benda/Cermin/Cermin-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.647412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-membaca.md",
+      "title": "Perpustakaan Refleksi dan Misteri Buku Terbalik",
+      "path": "chatgpt/benda/Cermin/Cermin-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.648814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-mengantuk.md",
+      "title": "Insiden Cermin dan Kantuk di Toko Barang Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.648814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-mengetik.md",
+      "title": "Refleksi yang Salah Ketik",
+      "path": "chatgpt/benda/Cermin/Cermin-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.649634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-menguap-ngantuk.md",
+      "title": "Klub Refleksi dan Lomba Menguap Terlama",
+      "path": "chatgpt/benda/Cermin/Cermin-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.649634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-mental-baja.md",
+      "title": "Refleksi Mental dan Dilema Baja",
+      "path": "chatgpt/benda/Cermin/Cermin-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.650548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-mikroskop.md",
+      "title": "Ketika Refleksi dan Perbesaran Menimbulkan Kekacauan",
+      "path": "chatgpt/benda/Cermin/Cermin-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.650548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-mimpi-buruk.md",
+      "title": "Refleksi Absurd di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.651790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-mimpi.md",
+      "title": "Refleksi Mimipi dan Logika yang Kacau",
+      "path": "chatgpt/benda/Cermin/Cermin-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.651790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-miniatur-hewan-plastik.md",
+      "title": "Misteri Klub Refleksi dan Kolektor Miniatur",
+      "path": "chatgpt/benda/Cermin/Cermin-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.652817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-minuman-non-alkohol.md",
+      "title": "Kafe Refleksi: Ketika Minuman dan Cermin Memunculkan Filosofi Konyol",
+      "path": "chatgpt/benda/Cermin/Cermin-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.652817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-minuman-soda.md",
+      "title": "Keanehan Minuman Soda di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.652817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-minyak-angin.md",
+      "title": "Refleksi Minyak Angin dan Misteri Ruang Ganti",
+      "path": "chatgpt/benda/Cermin/Cermin-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.654218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-monitor-CRT-hitam-putih.md",
+      "title": "Kaca, Monitor, dan Misteri Pemanggangan Roti yang Gagal",
+      "path": "chatgpt/benda/Cermin/Cermin-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.654218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-msg-monosodium-glutamat.md",
+      "title": "Rahasia di Balik Cermin Restoran dan Monosodium Glutamat yang Hilang",
+      "path": "chatgpt/benda/Cermin/Cermin-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.654218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-mumi-mesir.md",
+      "title": "Misteri Refleksi dan Mumi yang Gelisah",
+      "path": "chatgpt/benda/Cermin/Cermin-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.655565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-musik-instrumental.md",
+      "title": "Konser Refleksi yang Tersesat",
+      "path": "chatgpt/benda/Cermin/Cermin-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.656104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-musim-gugur.md",
+      "title": "Refleksi Musim Gugur dan Misteri Daun yang Jatuh",
+      "path": "chatgpt/benda/Cermin/Cermin-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.656104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-nada-musik.md",
+      "title": "Konser Refleksi dan Nada yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.657059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-nafsu-makan.md",
+      "title": "Refleksi di Meja Makan",
+      "path": "chatgpt/benda/Cermin/Cermin-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.657059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-nasi.md",
+      "title": "Misteri Cermin yang Tidak Makan Nasi",
+      "path": "chatgpt/benda/Cermin/Cermin-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.657059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-naskah-kuno.md",
+      "title": "Misteri Cermin Tua dan Naskah yang Tertukar",
+      "path": "chatgpt/benda/Cermin/Cermin-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.658223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-nelayan.md",
+      "title": "Nelayan dan Rahasia Cermin Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Cermin/Cermin-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.658958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-nostalgia.md",
+      "title": "Cermin Nostalgia dan Kejadian Aneh di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Cermin/Cermin-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.659437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-novel-klasik.md",
+      "title": "Misteri Toko Cermin dan Buku yang Tak Boleh Dibuka",
+      "path": "chatgpt/benda/Cermin/Cermin-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.659437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-obat-batuk-sirup.md",
+      "title": "Misteri Cermin Apotek dan Sirup Batuk Tidak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.660344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-obat-nyamuk.md",
+      "title": "Misteri Cermin dan Obat Nyamuk di Toko Serbaguna Pak Jon",
+      "path": "chatgpt/benda/Cermin/Cermin-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.660344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-olahraga-tinju.md",
+      "title": "Pertandingan Tinju Reflektif yang Tak Terduga",
+      "path": "chatgpt/benda/Cermin/Cermin-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.660344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-otak-yang-cerdas.md",
+      "title": "Seminar Refleksi Diri dan Cermin Pembawa Masalah",
+      "path": "chatgpt/benda/Cermin/Cermin-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.661746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Refleksi dan Rahasia Kuda Kumbang",
+      "path": "chatgpt/benda/Cermin/Cermin-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.661746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-papan-reklame.md",
+      "title": "Rahasia Refleksi dan Papan Reklame",
+      "path": "chatgpt/benda/Cermin/Cermin-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.661746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-paracetamol.md",
+      "title": "Misteri Refleksi dan Parasetamol yang Memusingkan",
+      "path": "chatgpt/benda/Cermin/Cermin-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.663160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pasar-tradisional.md",
+      "title": "Refleksi Murah di Tengah Pasar",
+      "path": "chatgpt/benda/Cermin/Cermin-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.663160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pedang-plastik.md",
+      "title": "Duel Reflektif di Toko Barang Murah",
+      "path": "chatgpt/benda/Cermin/Cermin-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.664054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pejalan-kaki.md",
+      "title": "Refleksi Tak Terduga di Trotoar Kota",
+      "path": "chatgpt/benda/Cermin/Cermin-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.664608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pelangi-sore.md",
+      "title": "Misteri Refleksi Pelangi di Taman Kota",
+      "path": "chatgpt/benda/Cermin/Cermin-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.665239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pembaca-berita.md",
+      "title": "Refleksi yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Cermin/Cermin-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.665239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-penemuan-bersejarah.md",
+      "title": "Misteri Cermin dan Rahasia Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Cermin/Cermin-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.665239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pengetahuan-trivia.md",
+      "title": "Petualangan Trivia di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.666704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-penggemukan-ternak.md",
+      "title": "Refleksi Ajaib dan Sapi Super Gemuk",
+      "path": "chatgpt/benda/Cermin/Cermin-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.666704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-penghuni-apartemen.md",
+      "title": "Apartemen dan Cermin yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Cermin/Cermin-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.666704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-penghuni-gua.md",
+      "title": "Refleksi di Gua yang Salah Kaprah",
+      "path": "chatgpt/benda/Cermin/Cermin-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.668121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-penjual-kaki-lima.md",
+      "title": "Refleksi yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Cermin/Cermin-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.668121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-penyakit-karangan.md",
+      "title": "Misteri Cermin di Klinik Penyakit Aneh",
+      "path": "chatgpt/benda/Cermin/Cermin-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.669041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-penyu.md",
+      "title": "Refleksi Penyu dan Misteri Salon Kecantikan",
+      "path": "chatgpt/benda/Cermin/Cermin-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.669530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perang-makanan.md",
+      "title": "Perang Makanan di Aula Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.669530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perayaan-tahun-baru.md",
+      "title": "Refleksi Tahun Baru yang Terlalu Harfiah",
+      "path": "chatgpt/benda/Cermin/Cermin-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.670532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-perbaikan-jalan.md",
+      "title": "Proyek Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Cermin/Cermin-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.670532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perbaikan-rumah.md",
+      "title": "Refleksi Renovasi yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.670532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Cermin dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Cermin/Cermin-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.670532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perikanan.md",
+      "title": "Refleksi Ikan dan Realita yang Terjungkir",
+      "path": "chatgpt/benda/Cermin/Cermin-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.672020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-perisa-makanan-buatan.md",
+      "title": "Teka-Teki Rasa di Kerajaan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.674189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perjalaman-antariksa.md",
+      "title": "Refleksi Kosmis dan Kebodohan Spesies",
+      "path": "chatgpt/benda/Cermin/Cermin-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.674793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-perjalanan-darat.md",
+      "title": "Petualangan Reflektif di Jalan Raya",
+      "path": "chatgpt/benda/Cermin/Cermin-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.675732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-perjalanan-laut.md",
+      "title": "Kapal Pesiar Cermin Absurditas",
+      "path": "chatgpt/benda/Cermin/Cermin-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.675732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-perjalanan-udara.md",
+      "title": "Petualangan Tuan Bing dan Cermin yang Tak Pernah Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.675732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-permainan-kartu.md",
+      "title": "Cermin dan Strategi Kartu: Sebuah Komedi Absurd",
+      "path": "chatgpt/benda/Cermin/Cermin-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.677144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-permainan-sulap.md",
+      "title": "Refleksi Sulap dan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.677637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-permainan-ular-tangga.md",
+      "title": "Labirin Cermin dan Dadu yang Tidak Jujur",
+      "path": "chatgpt/benda/Cermin/Cermin-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.678141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-permen-coklat.md",
+      "title": "Misteri Coklat dan Refleksi yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.678141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-permen-rasa-baru.md",
+      "title": "Misteri Cermin dan Permen Rasa Pahit Manis",
+      "path": "chatgpt/benda/Cermin/Cermin-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.679040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-persaingan-antar-kementrian.md",
+      "title": "Kementerian Refleksi dan Misteri Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.679562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Laboratorium dan Kucing Berwajah Bebek",
+      "path": "chatgpt/benda/Cermin/Cermin-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.679562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Refleksi Botani yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.680695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pesawat-antik.md",
+      "title": "Refleksi di Kabin Pesawat Antik",
+      "path": "chatgpt/benda/Cermin/Cermin-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.680695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pesta-tidak-jelas.md",
+      "title": "Malam Mencurigakan di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.680695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-peta-dunia.md",
+      "title": "Sebuah Keajaiban Kartografi di Meja Rias",
+      "path": "chatgpt/benda/Cermin/Cermin-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.680695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-petir-menyambar.md",
+      "title": "Refleksi Petir dan Keajaiban Listrik",
+      "path": "chatgpt/benda/Cermin/Cermin-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.682435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-piano.md",
+      "title": "Konspirasi Refleksi di Studio Piano",
+      "path": "chatgpt/benda/Cermin/Cermin-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.682951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pikiran.md",
+      "title": "Cermin dan Pikiran yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Cermin/Cermin-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.682951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pintu-gerbang.md",
+      "title": "Rahasia Pintu Gerbang dan Cermin di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Cermin/Cermin-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.682951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-piring-terbang.md",
+      "title": "Refleksi yang Terbang-Terbang",
+      "path": "chatgpt/benda/Cermin/Cermin-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.684584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pisau.md",
+      "title": "Misteri Pisau dan Cermin di Toko Barang Bekas",
+      "path": "chatgpt/benda/Cermin/Cermin-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.684584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pistol-air.md",
+      "title": "Rencana Brilian yang Tumpah Ruah",
+      "path": "chatgpt/benda/Cermin/Cermin-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.685587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pizza.md",
+      "title": "Pizza Reflektif dan Misteri Restoran Dua Sisi",
+      "path": "chatgpt/benda/Cermin/Cermin-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.685587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-plester-luka.md",
+      "title": "Refleksi Terpecah dan Plester Penyambung",
+      "path": "chatgpt/benda/Cermin/Cermin-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.686749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pohon-tertinggi.md",
+      "title": "Reuni di Bawah Pohon Kesombongan",
+      "path": "chatgpt/benda/Cermin/Cermin-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.687839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-politik-nasional.md",
+      "title": "Cermin Kebenaran dan Konferensi Nasional yang Berantakan",
+      "path": "chatgpt/benda/Cermin/Cermin-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.688246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-pomade.md",
+      "title": "Rahasia Cermin dan Pomade di Salon Paling Misterius",
+      "path": "chatgpt/benda/Cermin/Cermin-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.688763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-poster-pengumuman.md",
+      "title": "Pengumuman Penting di Depan Cermin Bermasalah",
+      "path": "chatgpt/benda/Cermin/Cermin-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.689235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Refleksi Sempurna",
+      "path": "chatgpt/benda/Cermin/Cermin-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.689235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-procrastination.md",
+      "title": "Refleksi Tugas yang Selalu Ditunda",
+      "path": "chatgpt/benda/Cermin/Cermin-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.690237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-protein-shake.md",
+      "title": "Strategi Protein Shake dan Cermin di Gym Eksperimental",
+      "path": "chatgpt/benda/Cermin/Cermin-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.690237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-pupuk-kandang.md",
+      "title": "Kaca, Kotoran, dan Konspirasi di Pertanian Tepi Bukit",
+      "path": "chatgpt/benda/Cermin/Cermin-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.690237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-putri-duyung.md",
+      "title": "Misteri Cermin yang Membingungkan di Pantai Pasir Luar",
+      "path": "chatgpt/benda/Cermin/Cermin-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.691514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rakit.md",
+      "title": "Refleksi di Tengah Danau: Kisah Rakit, Cermin, dan Kebingungan Abadi",
+      "path": "chatgpt/benda/Cermin/Cermin-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.691936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Kekacauan Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.691936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Cermin yang Memantulkan Kebohongan",
+      "path": "chatgpt/benda/Cermin/Cermin-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.692838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ramuan-minuman.md",
+      "title": "Misteri Ramuan Minuman dan Cermin yang Bersih Terlalu Sempurna",
+      "path": "chatgpt/benda/Cermin/Cermin-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.693490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ransum-makanan.md",
+      "title": "Restoran Cermin dan Ransum Misterius",
+      "path": "chatgpt/benda/Cermin/Cermin-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.694138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-rasa-malas.md",
+      "title": "Refleksi Yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Cermin/Cermin-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.694138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rasa-penasaran.md",
+      "title": "Misteri Cermin dan Klub Penasaran Hari Rabu",
+      "path": "chatgpt/benda/Cermin/Cermin-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.694138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rasi-bintang.md",
+      "title": "Konspirasi Reflektif Klub Pengamat Bintang",
+      "path": "chatgpt/benda/Cermin/Cermin-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.695518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rawa-yang-seram.md",
+      "title": "Misteri Rawa Cermin dan Sepatu yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Cermin/Cermin-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.695518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rejeki-nomplok.md",
+      "title": "Cermin dan Keajaiban Rejeki Nomplok",
+      "path": "chatgpt/benda/Cermin/Cermin-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.695518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-reklamasi-pantai.md",
+      "title": "Pantai, Cermin, dan Rahasia di Balik Pasir",
+      "path": "chatgpt/benda/Cermin/Cermin-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.696985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-rempah-rempah.md",
+      "title": "Misteri Kacau Resepsi Rempah dan Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.697464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-rental-kendaraan-aneh.md",
+      "title": "Misteri Reflektif di Balik Rental Kendaraan Teraneh di Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.697464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Cermin di Dapur",
+      "path": "chatgpt/benda/Cermin/Cermin-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.698373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-restoran.md",
+      "title": "Restoran yang Hanya Ada di Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.698373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-ribuan-akun-gmail.md",
+      "title": "Refleksi Gmail dan Kekacauan Terselubung",
+      "path": "chatgpt/benda/Cermin/Cermin-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.699274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-robot.md",
+      "title": "Refleksi yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Cermin/Cermin-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.699274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rumah-kosong.md",
+      "title": "Penghuni Misterius di Rumah Kosong",
+      "path": "chatgpt/benda/Cermin/Cermin-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.699274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-rusa.md",
+      "title": "Cermin Ajaib di Taman Rusa",
+      "path": "chatgpt/benda/Cermin/Cermin-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.700700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sambal-pedas.md",
+      "title": "Tragedi Pedas di Salon Kecantikan",
+      "path": "chatgpt/benda/Cermin/Cermin-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.700700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kaca Ajaib di Dojo Samurai",
+      "path": "chatgpt/benda/Cermin/Cermin-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.700700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sarung-tangan.md",
+      "title": "Misteri Cermin Ganda dan Sarung Tangan yang Tertukar",
+      "path": "chatgpt/benda/Cermin/Cermin-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.702151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-science-fiction.md",
+      "title": "Misteri Cermin Pemindai Identitas",
+      "path": "chatgpt/benda/Cermin/Cermin-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.702151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sejarah.md",
+      "title": "Refleksi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Cermin/Cermin-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.703152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sekolah-bagi-calon-supervillain.md",
+      "title": "Pelajaran Fatal di Akademi Reflektif untuk Calon Supervillain",
+      "path": "chatgpt/benda/Cermin/Cermin-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.704280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-selfie.md",
+      "title": "Misteri Selfie dan Cermin yang Terbalik Logika",
+      "path": "chatgpt/benda/Cermin/Cermin-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.705286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-semak-belukar.md",
+      "title": "Misteri Refleksi di Tengah Belukar",
+      "path": "chatgpt/benda/Cermin/Cermin-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.705286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-semboyan-perusahaan.md",
+      "title": "Refleksi Diri yang Tak Terduga di Ruang Rapat",
+      "path": "chatgpt/benda/Cermin/Cermin-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.706290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-senapan-mainan.md",
+      "title": "Refleksi yang Menggelegar: Sebuah Insiden di Toko Mainan",
+      "path": "chatgpt/benda/Cermin/Cermin-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.706290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-seniman-jalanan.md",
+      "title": "Refleksi Jalanan dan Misteri Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.707464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Refleksi yang Berlebihan",
+      "path": "chatgpt/benda/Cermin/Cermin-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.708098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sepatu-roda.md",
+      "title": "Sepatu Roda di Depan Cermin yang Tidak Pernah Bohong",
+      "path": "chatgpt/benda/Cermin/Cermin-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.708604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Cermin yang Menyimpan Misteri",
+      "path": "chatgpt/benda/Cermin/Cermin-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.708604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-serangan-hama.md",
+      "title": "Cermin Ajaib dan Perang Tikus Super Konstruktif",
+      "path": "chatgpt/benda/Cermin/Cermin-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.709535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-serangga.md",
+      "title": "Hari Ketika Cermin Menyimpan Rahasia Lebah",
+      "path": "chatgpt/benda/Cermin/Cermin-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.709535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-siaran-radio.md",
+      "title": "Kebijakan Radio Nasional dan Misteri Cermin di Studio Tiga",
+      "path": "chatgpt/benda/Cermin/Cermin-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.710457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sinar-laser.md",
+      "title": "Operasi Rahasia di Balik Salon Kecantikan",
+      "path": "chatgpt/benda/Cermin/Cermin-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.710457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-singkongubi.md",
+      "title": "Misteri Cermin dan Ubi yang Dipertaruhkan",
+      "path": "chatgpt/benda/Cermin/Cermin-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.711467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sinyal-asap.md",
+      "title": "Misteri Sinyal Asap di Depan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.711467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sirkus.md",
+      "title": "Refleksi Keliru di Balik Tirai Sirkus",
+      "path": "chatgpt/benda/Cermin/Cermin-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.711467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sistem-operasi-DOS.md",
+      "title": "Refleksi Perintah DOS yang Hilang",
+      "path": "chatgpt/benda/Cermin/Cermin-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.712825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sketsa-wajah.md",
+      "title": "Pengacara yang Tidak Sengaja Membela Dirinya Sendiri",
+      "path": "chatgpt/benda/Cermin/Cermin-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.713259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-skripsi-mahasiswa.md",
+      "title": "Cermin Ajaib dan Penghancuran Skripsi oleh Realitas",
+      "path": "chatgpt/benda/Cermin/Cermin-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.713259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-soto-jenis-baru.md",
+      "title": "Misteri Soto Reflektif di Warung Pak Joyo",
+      "path": "chatgpt/benda/Cermin/Cermin-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.714158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sound-effects.md",
+      "title": "Misteri Cermin di Salon Rambut Sunyi",
+      "path": "chatgpt/benda/Cermin/Cermin-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.714158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-spidol-warna.md",
+      "title": "Konspirasi Cermin dan Spidol Warna di Ruang Rapat",
+      "path": "chatgpt/benda/Cermin/Cermin-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.715054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Pabrik Cermin dengan Kesimpulan yang Menggelikan",
+      "path": "chatgpt/benda/Cermin/Cermin-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.715054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-suara-atau-jejak-hewan.md",
+      "title": "Misteri Cermin Berkabut dan Suara Tapak Misterius di Toko Hewan",
+      "path": "chatgpt/benda/Cermin/Cermin-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.715054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-suara-bising.md",
+      "title": "Kafe Cermin dan Simfoni Kunci Gembok",
+      "path": "chatgpt/benda/Cermin/Cermin-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.716456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-suara-jangkrik.md",
+      "title": "Malam yang Terlalu Hening di Ruang Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.716456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sumber-energi.md",
+      "title": "Misteri Listrik yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Cermin/Cermin-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.716456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-sumpit.md",
+      "title": "Pertemuan Aneh di Balik Cermin Sushi",
+      "path": "chatgpt/benda/Cermin/Cermin-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.717882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sungai.md",
+      "title": "Misteri Cermin Sungai dan Orang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Cermin/Cermin-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.717882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-sunyi-senyap.md",
+      "title": "Cermin, Sunyi Senyap, dan Sebuah Kesalahpahaman yang Berlarut-Larut",
+      "path": "chatgpt/benda/Cermin/Cermin-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.717882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-supermarket.md",
+      "title": "Cermin Supermarket dan Misteri Diskon Tak Tertembus Logika",
+      "path": "chatgpt/benda/Cermin/Cermin-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.719186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-supernova-bintang.md",
+      "title": "Refleksi Kosmis di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.719617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-surat-dalam-botol.md",
+      "title": "Misteri Cermin di Toko Barang Antik Pak Jalu",
+      "path": "chatgpt/benda/Cermin/Cermin-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.719617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-surplus-panen.md",
+      "title": "Festival Cermin dan Panen Surplus",
+      "path": "chatgpt/benda/Cermin/Cermin-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.720867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-suvenir-wisata.md",
+      "title": "Misteri Kecil di Toko Cermin dan Suvenir Wisata",
+      "path": "chatgpt/benda/Cermin/Cermin-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.720867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-taman-bunga-liar.md",
+      "title": "Taman Bunga dan Cermin Penuh Pertanyaan",
+      "path": "chatgpt/benda/Cermin/Cermin-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.721885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tambak-ikan.md",
+      "title": "Misteri Cermin dan Tambak Ikan yang Berujung pada Kebingungan Massal",
+      "path": "chatgpt/benda/Cermin/Cermin-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.721885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tanaman-karnivora.md",
+      "title": "Refleksi Fatal di Toko Tanaman Hias",
+      "path": "chatgpt/benda/Cermin/Cermin-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.721885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tanaman-langka.md",
+      "title": "Refleksi Tanaman dan Misteri Taman Botani",
+      "path": "chatgpt/benda/Cermin/Cermin-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.723239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Tanaman yang Terobsesi dengan Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.723239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tanda-baca-tambahan.md",
+      "title": "Misteri Cermin dan Tanda Baca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cermin/Cermin-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.723239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tanda-tangan.md",
+      "title": "Konspirasi Refleksi di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.724462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tarian-hujan.md",
+      "title": "Sebuah Cermin dan Tarian yang Membawa Hujan",
+      "path": "chatgpt/benda/Cermin/Cermin-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.724968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tas-belanja.md",
+      "title": "Refleksi Tas Belanja yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Cermin/Cermin-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.725450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tata-bahasa.md",
+      "title": "Ketika Cermin Mengoreksi Tata Bahasa",
+      "path": "chatgpt/benda/Cermin/Cermin-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.725920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-teka-teki.md",
+      "title": "Misteri Si Cermin dan Teka-Teki yang Membuat Kopi Dingin",
+      "path": "chatgpt/benda/Cermin/Cermin-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.725920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-telegram.md",
+      "title": "Refleksi Telegram yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.725920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-telepati.md",
+      "title": "Cermin Telepati Klub Senin Malam",
+      "path": "chatgpt/benda/Cermin/Cermin-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.727242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-telur-mata-sapi.md",
+      "title": "Cermin dan Telur Mata Sapi di Tengah Kekacauan Dapur Hotel Bintang Tiga",
+      "path": "chatgpt/benda/Cermin/Cermin-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.727242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tenaga-nuklir.md",
+      "title": "Refleksi Nuklir dan Sains yang Tergelincir",
+      "path": "chatgpt/benda/Cermin/Cermin-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.728156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-teropong.md",
+      "title": "Kompetisi Cermin Teropong di Festival Kacau",
+      "path": "chatgpt/benda/Cermin/Cermin-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.728643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tersandung.md",
+      "title": "Refleksi dan Kejatuhan yang Menyingkap Realitas",
+      "path": "chatgpt/benda/Cermin/Cermin-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.728643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tidur.md",
+      "title": "Refleksi Tengah Malam dan Teori Tidur yang Tak Berguna",
+      "path": "chatgpt/benda/Cermin/Cermin-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.729543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-toko-buku-loak.md",
+      "title": "Misteri Cermin di Toko Buku Loak",
+      "path": "chatgpt/benda/Cermin/Cermin-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.729543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tokoh-figuran.md",
+      "title": "Cermin dan Tokoh Figuran",
+      "path": "chatgpt/benda/Cermin/Cermin-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.729543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Refleksi yang Menyesatkan",
+      "path": "chatgpt/benda/Cermin/Cermin-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.730974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-traktiran.md",
+      "title": "Refleksi Makan Gratis",
+      "path": "chatgpt/benda/Cermin/Cermin-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.730974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-traktor.md",
+      "title": "Traktor yang Membelah Diri di Hadapan Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.730974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-trenggiling.md",
+      "title": "Misteri Refleksi dan Trenggiling Berlapis Logika",
+      "path": "chatgpt/benda/Cermin/Cermin-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.732437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-tulisan-sandi.md",
+      "title": "Misteri Sandal yang Tertukar di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.732437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dan Misteri Cermin Super Reflektif",
+      "path": "chatgpt/benda/Cermin/Cermin-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.733315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-udara-pegunungan.md",
+      "title": "Refleksi Tak Terduga di Udara Tipis",
+      "path": "chatgpt/benda/Cermin/Cermin-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.733315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-ukiran-tangan.md",
+      "title": "Misteri Refleksi dan Ukiran Tangan",
+      "path": "chatgpt/benda/Cermin/Cermin-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.734440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-vampir.md",
+      "title": "Sang Vampir yang Membenci Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.734944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-vitamin-C.md",
+      "title": "Refleksi Vitamin C dan Misteri Kesehatan",
+      "path": "chatgpt/benda/Cermin/Cermin-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.734944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-waktu.md",
+      "title": "Refleksi Waktu di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.734944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-warung-pojok.md",
+      "title": "Cermin dan Warung Pojok yang Melampaui Kenyataan",
+      "path": "chatgpt/benda/Cermin/Cermin-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.736441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Cermin-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kebingungan di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.736441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-wisata-alam.md",
+      "title": "Petualangan Cermin di Lembah Refleksi",
+      "path": "chatgpt/benda/Cermin/Cermin-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.736441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-wisata-kota.md",
+      "title": "Refleksi Kota yang Hilang",
+      "path": "chatgpt/benda/Cermin/Cermin-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.738250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-zebra.md",
+      "title": "Zebra di Balik Cermin",
+      "path": "chatgpt/benda/Cermin/Cermin-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.738250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cermin-zombie.md",
+      "title": "Refleksi yang Membingungkan",
+      "path": "chatgpt/benda/Cermin/Cermin-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:23.739253+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1764,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1764,
+  "lastUpdated": "2025-05-09T03:21:07.090419+00:00"
+}

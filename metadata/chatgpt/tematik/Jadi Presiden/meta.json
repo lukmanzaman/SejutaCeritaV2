@@ -1,0 +1,3519 @@
+{
+  "name": "Jadi Presiden",
+  "path": "chatgpt/tematik/Jadi Presiden",
+  "files": [
+    {
+      "name": "ketika-ini-menjadi-presiden-Angket-Yang-Aneh.md",
+      "title": "Presiden dan Angket yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.985242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Ayam.md",
+      "title": "Ayam di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.985242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Balon-Udara.md",
+      "title": "Presiden Balon Udara dan Proklamasi di Angkasa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.986416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Ban-Bekas.md",
+      "title": "Larangan Ban Bekas dan Presiden dengan Sepatu Roda",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.986416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Bantal-Guling.md",
+      "title": "Revolusi Lembut di Negeri Bermimpi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.987418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Batu-Bata.md",
+      "title": "Batu Bata yang Dipilih Secara Demokratis",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.987418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Bawang-Putih.md",
+      "title": "Ketika Kongres Membahas Aroma Kebijakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.988187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Bebek.md",
+      "title": "Bebek yang Mengubah Dunia Politik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.988187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Beras.md",
+      "title": "Presiden Beras dan Demokrasi Butiran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.988187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Botol-Kaca.md",
+      "title": "Botol Kaca yang Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.989189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Buah-Mangga.md",
+      "title": "Revolusi Mangga dan Dilema Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.989189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Buah-Nanas.md",
+      "title": "Presiden dan Fenomena Buah Nanas",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.989189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Buku-Catatan.md",
+      "title": "Presiden yang Tersandung Buku Catatan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.990462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Bunga-Mawar.md",
+      "title": "Kampanye Mawar dan Kebijakan Beraroma Wangi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.991247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Cendol.md",
+      "title": "Revolusi Cendol dan Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.991768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Cermin.md",
+      "title": "Presidensi dan Sebuah Cermin yang Sangat Menyesatkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.991768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Cokelat-Batangan.md",
+      "title": "Ketika Cokelat Batangan Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.991768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Daftar-belanja.md",
+      "title": "Presiden dan Daftar Belanja yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.993101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Dasi-Kupu-kupu.md",
+      "title": "Presiden dan Dasi Kupu-Kupu: Sebuah Era Baru Kepemimpinan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.993101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Donat.md",
+      "title": "Donat dan Komedi Politik Tingkat Tinggi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.994102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Drama-Radio.md",
+      "title": "Presiden di Studio Siaran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.994102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Ember-air.md",
+      "title": "Presiden dan Ember Air yang Menuai Kekacauan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.994102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Gamelan.md",
+      "title": "Presiden Gamelan dan Simfoni Ketidakmungkinan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.995577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Gelas.md",
+      "title": "Kampanye Presiden dan Gelas Misterius",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.995577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Gudang.md",
+      "title": "Jalan Menuju Kursi Kekuasaan Gudang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.995577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Halaman-rumah.md",
+      "title": "Pemilu Paling Dramatis di Halaman Rumah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.996927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Ikan-tuna.md",
+      "title": "Presiden Tuna Pertama dalam Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.996927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.998143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Jam-Dinding.md",
+      "title": "Jam Dinding di Balik Pemilu: Sebuah Komedi Politik yang Berputar",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.998143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Jendela.md",
+      "title": "Jendela Kebenaran di Istana Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.999160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Jeruk.md",
+      "title": "Jeruk di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.999160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kacang.md",
+      "title": "Presiden Kacang dan Tantangan Legislatif yang Menggelitik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:54.999160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kalkulator.md",
+      "title": "Pemilu yang Menentukan Takdir Teknologi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.000257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kambing.md",
+      "title": "Kekacauan di Balik Pemilu Kambing",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.000257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kasur.md",
+      "title": "Kasur yang Membawa Beban Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.001274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kebun-binatang.md",
+      "title": "Pemilu di Kebun Binatang: Kisah Kepemimpinan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.001274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Keju.md",
+      "title": "Kisah Lembut Tapi Penuh Lubang di Balik Pemimpin Berbasis Susu",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.002295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kendi-Tanah-Liat.md",
+      "title": "Presiden dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.002295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kentang-Goreng.md",
+      "title": "Revolusi Kentang Goreng di Istana Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.003319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kerajinan-tangan.md",
+      "title": "Presiden dan Revolusi Lem Tembak",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.003319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Keranjang.md",
+      "title": "Presiden Keranjang dan Krisis Nasional Keju Parut",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.003319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kereta-Api.md",
+      "title": "Pemimpin Rel yang Redup",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.004344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kipas-Angin.md",
+      "title": "Revolusi Angin Sejuk",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.004344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kopi-Bubuk.md",
+      "title": "Presiden Bubuk Kopi dan Revolusi Aroma",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.005374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Korek-Api.md",
+      "title": "Korek Api Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.005374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kue-lebaran.md",
+      "title": "Kekacauan Diplomasi Kue Lebaran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.006619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Kunci-Gembok.md",
+      "title": "Ketika Kunci Gembok Menentukan Nasib Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.006619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Lampu-Minyak.md",
+      "title": "Presiden Lampu Minyak dan Dilema Keadilan Minyak Goreng",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.006619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Lauk-pauk.md",
+      "title": "Presiden dan Krisis Nasional Lauk Pauk",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.007621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Lem-Super.md",
+      "title": "Lem Super dan Revolusi Lem Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.007621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Lilin.md",
+      "title": "Presiden dan Lilinnya yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.008867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Lonceng.md",
+      "title": "Presiden dan Lonceng Yang Tidak Pernah Berdenting",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.009316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Madu-Lebah.md",
+      "title": "Presiden Kerajaan Madu Lebah dan Manual Pemilu yang Tersesat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.009316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Mainan-Anak-anak.md",
+      "title": "Presiden dari Plastik yang Menaklukkan Dunia Politik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.010214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Meja.md",
+      "title": "Ketika Meja Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.010214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Menu-sarapan.md",
+      "title": "Presiden dan Menu Sarapan Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.010214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Mie-Instan.md",
+      "title": "Presiden Baru dan Krisis Kuah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.011216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Nyamuk.md",
+      "title": "Revolusi Berdengung: Kisah Seekor Nyamuk di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.011216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Obeng.md",
+      "title": "Euforia Nasional dan Obeng Sang Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.012543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Oreo.md",
+      "title": "Pemilu Krisis: Ketika Menjadi Presiden Oreo",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.012543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Pakan-Ternak.md",
+      "title": "Presiden Pakan Ternak dan Dilema Suplemen Mineral",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.013544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Paku.md",
+      "title": "Presiden yang Tidak Pernah Tersandung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.014552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Panci.md",
+      "title": "Panci yang Naik Tahta",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.014552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Patung.md",
+      "title": "Patung yang Menjadi Presiden karena Kesalahan Administrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.015560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Pelelangan.md",
+      "title": "Lelang Presiden dan Kursi yang Tak Pernah Dimenangkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.015560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Permen-Karet.md",
+      "title": "Pemilu Terbesar Sepanjang Sejarah Dunia Permen Karet",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.016628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Piring.md",
+      "title": "Pemilu Piring dan Seni Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.016628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Pisang.md",
+      "title": "Pisang di Balik Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.017630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Pohon-kelapa.md",
+      "title": "Hari Ketika Pohon Kelapa Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.017979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Roti-Bakar.md",
+      "title": "Ketika Roti Bakar Menjadi Pusat Perhatian Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.017979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Roti-Tawar.md",
+      "title": "Presiden Roti Tawar dan Proklamasi Tanpa Selai",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.018981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sabun.md",
+      "title": "Pemilu Terbasuh: Ketika Sabun Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.018981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit di Negeri Demokrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.019756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sapi.md",
+      "title": "Kepemimpinan Tak Tertebak di Balik Kandang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.020252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Strategi Kepresidenan yang Luar Biasa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.020252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Selai-Kacang.md",
+      "title": "Presiden dan Krisis Selai Kacang Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.021257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Selang-Air.md",
+      "title": "Sekolah Kepemimpinan untuk Perangkat Taman",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.021257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Semangka.md",
+      "title": "Kampanye Politik yang Menggetarkan Dunia Buah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.022294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sendok-garpu.md",
+      "title": "Presiden yang Berjuang dengan Sendok Garpu",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.022294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sepatu.md",
+      "title": "Ketika Sepatu Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.023294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Setrika.md",
+      "title": "Presiden Setrika dan Revolusi Besar Anti-Kerut",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.023665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sikat-Gigi.md",
+      "title": "Sikat Gigi dan Kebijakan Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.024254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sisir.md",
+      "title": "Strategi Sisir dan Keputusan Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.024812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sofa.md",
+      "title": "Presiden Sofa dan Diplomasi Bantal",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.025312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sosis.md",
+      "title": "Sosis yang Terpilih",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.025312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Sprei.md",
+      "title": "Presiden Sprei yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.026593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Susu-Kaleng.md",
+      "title": "Revolusi Susu Kaleng dan Hari-hari Aneh Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.026593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Tanaman-hias.md",
+      "title": "Pemilu Terheboh Sepanjang Sejarah Pot di Kantor",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.026593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Tas-Sekolah.md",
+      "title": "Pemilu di Dunia Tas Sekolah: Sebuah Komedi Kepemimpinan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.027944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Teh-Hijau.md",
+      "title": "Presiden Teh Hijau dan Keajaiban Cairan Hangat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.027944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Telur-Asin.md",
+      "title": "Kandidat Presiden Telur Asin dan Revolusi di Kota Kuliner",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.029119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tempe Jadi Presiden dan Drama Nasional di Warung Kopi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.029119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Terompet.md",
+      "title": "Presiden dan Terompet Hari Kiamat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.030158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Topi.md",
+      "title": "Ketika Topi Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.030158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Uang-receh.md",
+      "title": "Presiden dan Krisis Uang Receh Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.031193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Udang-Goreng.md",
+      "title": "Presidensi Udang Goreng dan Revolusi Renyah Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.031767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Wortel.md",
+      "title": "Kampanye Wortel yang Memukau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.031767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-Yoghurt.md",
+      "title": "Yoghurt dan Pemilu yang Tak Lazim",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.032769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-action-figure.md",
+      "title": "Presiden dengan Kabinet Miniatur Plastik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.032769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-akrobat.md",
+      "title": "Presiden dan Trapeze: Kisah Kepemimpinan yang Berayun",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.033540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-akuarium.md",
+      "title": "Ketika Jabatan Presiden Akuarium Menjadi Karier yang Sah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.033540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-album-foto.md",
+      "title": "Presiden dan Album Foto Terlarang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.034542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-alien-miskroskopis.md",
+      "title": "Presiden dan Persekongkolan Alien Mikroskopis",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.034542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-alternatif-dari-internet.md",
+      "title": "Pemilu Internet dan Kejayaan Presiden Wi-Fi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.034542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-alun-alun.md",
+      "title": "Presiden di Alun-Alun yang Kebetulan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.035942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-alur-cerita.md",
+      "title": "Ketika Kopi Dingin Membentuk Kebijakan Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.035942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-anggota-DPR.md",
+      "title": "Presiden yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.035942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-angin-ribut.md",
+      "title": "Angin Ribut dan Keputusan Terbesar Seorang Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.037270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-angin.md",
+      "title": "Revolusi Angin yang Berkuasa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.037270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-anjing-laut.md",
+      "title": "Ketika Seekor Anjing Laut Memimpin Negeri",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.038271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-arsip-digital.md",
+      "title": "Presiden dan Arsip Digital yang Menyabotase Diri Sendiri",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.038271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-arsip-rahasia.md",
+      "title": "Presiden dan Arsip Rahasia yang Membingungkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.038271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-asam-cuka.md",
+      "title": "Presiden dan Revolusi Asam Cuka",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.039546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-asuransi-yang-tidak-umum.md",
+      "title": "Presiden dan Asuransi Anti-Kejatuhan dari Kursi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.039546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-audisi-superhero.md",
+      "title": "Seleksi Superhero dan Kursi Kekuasaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.040548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-awan-mendung.md",
+      "title": "Presiden Langit Murung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.040948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ayam-goreng.md",
+      "title": "Presiden Ayam Goreng yang Membuat Dunia Terbumbui",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.040948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-badai-salju.md",
+      "title": "Hari Pertama Sebagai Presiden dan Badai Salju yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.040948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bajak-laut.md",
+      "title": "Bagaimana Menjadi Presiden Bajak Laut Adalah Ide yang Lebih Buruk dari Membuka Kursus Tari di Laut Lepas",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.041950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-baju-baru.md",
+      "title": "Misteri Jas Kebesaran yang Tak Terlihat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.041950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-baju-bekas.md",
+      "title": "Presiden dengan Jas Bekas yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.043212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-baju-hazmat.md",
+      "title": "Presiden dalam Baju Hazmat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.043212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bakso.md",
+      "title": "Bakso dan Demokrasi di Era Kegilaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.044362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-balsem-gosok.md",
+      "title": "Pemilu, Balsem Gosok, dan Misteri Aroma Menthol",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.045368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-banjir.md",
+      "title": "Presiden dan Banjir yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.045368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Presiden dan Plakat \"Kucing Pintar Bermain Sudoku\"",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.045368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-barang-retro.md",
+      "title": "Pemilu Paling Retro Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.046368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-barang-teraneh-yang-dijual-online.md",
+      "title": "Presiden dan Toko Online Anti-Mainstream",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.047387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bayangan.md",
+      "title": "Bayangan yang Jadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.047387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bedak-talkum.md",
+      "title": "Presiden Bedak Talkum dan Kekacauan Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.048389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bekal-makanan.md",
+      "title": "Presiden dan Bekal Misterius yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.048389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bekal-piknik.md",
+      "title": "Presiden dan Sandwich yang Menentukan Nasib Bangsa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.048389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-belalang.md",
+      "title": "Belalang Dan Manifesto Demokrasi Daun Hijau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.049661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-belanja-bulanan.md",
+      "title": "Presiden dan Tantangan Belanja Bulanan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.049661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-benda-luar-angkasa-supermassive.md",
+      "title": "Huru-Hara Presiden Lubang Hitam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.050663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berenang.md",
+      "title": "Presiden dan Kolam Renang Diplomatik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.051084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berita-dunia.md",
+      "title": "Bagaimana Tidak Sengaja Menjadi Presiden dan Menyelesaikan Krisis Dunia dengan Teh Hijau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.051084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berjalan-mundur.md",
+      "title": "Presiden yang Berjalan Mundur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.052086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berkedip.md",
+      "title": "Ketika Berkedip Jadi Masalah Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.052086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berkemah.md",
+      "title": "Presiden dan Tenda Diplomasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.052086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berkeringat.md",
+      "title": "Presiden Berkeringat dan Konferensi Terpanas di Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.053344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-berlari.md",
+      "title": "Lomba Lari Menuju Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.053344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bernyanyi.md",
+      "title": "Presiden yang Bernyanyi Demi Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.054469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bersih-bersih-mingguan.md",
+      "title": "Ketika Presiden Harus Mengelola Bersih-Bersih Mingguan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.054915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bersin.md",
+      "title": "Hari Ketika Bersin Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.054915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-beruang.md",
+      "title": "Beruang yang Memimpin Bangsa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.055917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bicara-cepat.md",
+      "title": "Dalam Kabinet Penuh Paradoks",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.055917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bintang-jatuh.md",
+      "title": "Langit Jatuh di Ruang Oval",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.056736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bintang-laut.md",
+      "title": "Kepresidenan yang Lengket tapi Visioner",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.056736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-biografi.md",
+      "title": "Presiden yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.057738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bioluminescence.md",
+      "title": "Cahaya Kepresidenan yang Berkilau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.057738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-biskuit.md",
+      "title": "Revolusi Politik di Balik Sebuah Kaleng Biskuit",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.057738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bisnis-kripto-abal-abal.md",
+      "title": "Presiden Kripto dan Keajaiban Sabun Cair",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.059034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bola-plastik.md",
+      "title": "Presiden dan Bola Plastik yang Terlalu Penting",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.059034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bonus-pembelian.md",
+      "title": "Presiden Diskon Akhir Pekan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.059034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-buah-ara.md",
+      "title": "Presiden Buah Ara dan Rapat Dewan yang Mustahil",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.060513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-buah-labu.md",
+      "title": "Pemilu Paling Absurd Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.060513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-buah-segar.md",
+      "title": "Strategi Politik Buah Tropis",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.061519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-budaya-amerika-americana.md",
+      "title": "Strategi Kampanye Paling Nyeleneh di Amerika",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.061519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-budaya-jepang.md",
+      "title": "Ketika Sushi Menjadi Strategi Diplomasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.062522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-budaya-mesir-kuno.md",
+      "title": "Firaun dan Pemilu: Ketika Demokrasi Kuno Menjadi Kekacauan Modern",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.063524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-budaya-mesopotamia-kuno.md",
+      "title": "Kacau Balau Mesopotamia di Tangan Sang Pemimpin Modern",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.063524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-budaya-viking.md",
+      "title": "Kisah Presiden Viking Modern yang Membingungkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.063524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pemula Menjadi Presiden dan Kenapa Ini Semua Terasa Seperti Membaca Manual Blender",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.065330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-bulan-purnama.md",
+      "title": "Presiden Bulan Purnama dan Kebijakan Celana Panjang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.065330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-burung-bangau.md",
+      "title": "Burung Bangau dan Revolusi Kertas Suara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.066699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-burung-merak.md",
+      "title": "Burung Merak di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.066699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-burung-merpati-pos.md",
+      "title": "Pemilu Paling Aneh di Dunia Burung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.067731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-burung-pemakan-bangkai.md",
+      "title": "Pemilihan Presiden Burung Pemakan Bangkai yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.067731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-burung-unta.md",
+      "title": "Burung Unta di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.069212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-cabai.md",
+      "title": "Cabai, Presiden yang Menyengat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.069212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-catatan-kecil.md",
+      "title": "Presiden dan Catatan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.070153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-cegukan.md",
+      "title": "Presiden yang Mengatur Dunia dengan Cegukan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.070153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kancah Politik Gondor dalam Gaya Absurd",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.070153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-cerita-pendek.md",
+      "title": "Hari Pertama Jadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.071605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-cerobong-asap.md",
+      "title": "Presiden dan Cerobong Asap yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.071605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-daging-sapi-wagyu-termahal.md",
+      "title": "Presiden Wagyu dan Kebijakan Ekonomi Berdasarkan Marbling",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.071605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-danau.md",
+      "title": "Presiden Danau dan Diplomasi yang Tidak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.073236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-daur-ulang.md",
+      "title": "Presiden yang Mencintai Sampah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.073236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-desain-font.md",
+      "title": "Presiden dan Kode Rahasia Helvetica Bold",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.074239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-desain-logo.md",
+      "title": "Rapat Tertutup dan Logo Burung Kenari",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.074239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-dinding-tembok.md",
+      "title": "Presiden Baru dan Dinding yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.075248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-donasisumbangan.md",
+      "title": "Presiden dan Sumbangan Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.075248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-dosen-filsafat.md",
+      "title": "Dosen Filsafat Jadi Presiden: Sebuah Tragedi dalam Tiga Babak Komedi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.075965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-drama-berseri.md",
+      "title": "Presiden di Tengah Kekacauan Kacang Polong",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.076969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-drama-sekolah.md",
+      "title": "Perjuangan Politik di Panggung Drama Sekolah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.076969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-drum-alat-musik.md",
+      "title": "Presiden yang Hanya Percaya pada Ketukan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.078078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ekonomi-global.md",
+      "title": "Presiden dan Ekonomi Global dalam Simfoni Perjuangan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.078078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ensiklopedia.md",
+      "title": "Presiden dan Ensiklopedia Kehidupan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.079105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-es-krim.md",
+      "title": "Presiden Es Krim dan Masalah Nasional yang Meleleh",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.079105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-es-teh.md",
+      "title": "Presiden Es Teh dan Krisis Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.079105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-etalase-toko.md",
+      "title": "Pemilihan Umum yang Membingungkan di Kota Sepi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.080131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-fairytaledongeng.md",
+      "title": "Pelantikan Presiden di Negeri Tiga Jamur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.080131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-fans-club.md",
+      "title": "Klub Penggemar Presiden dengan Kalender yang Salah Cetak",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.081180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-fenomena-pasang-surut.md",
+      "title": "Presiden Pasang Surut",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.081180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-film-berbiaya-murah.md",
+      "title": "Presiden Karton dan Kursi Lipat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.082207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-film-kartun.md",
+      "title": "Presiden Kartun yang Tersasar di Dunia Nyata",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.082207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-firaun-mesir.md",
+      "title": "Ketika Firaun Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.083241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-fosil.md",
+      "title": "Presiden Fosil dan Kebijakan Geologis yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.083241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-funitur-jenis-baru.md",
+      "title": "Kursi Kepresidenan yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.084267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-galaksi-bintang.md",
+      "title": "Pemilu Paling Aneh di Galaksi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.084267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-game-komputer.md",
+      "title": "Presiden Pixel dan Kebijakan Anti-NPC",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.085293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gang-kecil.md",
+      "title": "Presiden Gang Kecil yang Mencalonkan Diri untuk Ulang Tahun",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.085293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-garam-himalaya.md",
+      "title": "Ketika Garam Himalaya Memimpin Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.085293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gas-mulia.md",
+      "title": "Presiden Gas Mulia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.086320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gaun-malam.md",
+      "title": "Gaun Malam dan Konstitusi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.086320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gaya-hidup-alternatif.md",
+      "title": "Presiden dan Revolusi Sandal Jepit",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.087354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gaya-potongan-rambut.md",
+      "title": "Presiden dan Potongan Rambut yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.087354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gedung-bertingkat.md",
+      "title": "Kisah Presiden Gedung Bertingkat yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.088382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gelembung-sabun.md",
+      "title": "Presiden dan Gelembung Sabun yang Menyelamatkan Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.088382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-geografi.md",
+      "title": "Peta Dunia yang Menggulingkan Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.089409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gerakan-lambat.md",
+      "title": "Hari Pelantikan yang Berjalan Sangat Lambat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.089409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gerhana-bulan.md",
+      "title": "Kekacauan Kepresidenan dan Misteri Gerhana Bulan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.090483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gerimis.md",
+      "title": "Presiden dan Gerimis yang Tak Bisa Diprediksi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.090483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gitar.md",
+      "title": "Presiden dengan Senar-Senar Kekuasaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.091517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-golf-atau-olahraga-mahal-lain.md",
+      "title": "Presiden dan Pukulan Golf yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.091517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gosip-selebriti.md",
+      "title": "Presidensi yang Terjebak Gosip",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.092528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-gunung-berapi.md",
+      "title": "Pemilihan Presiden Gunung Berapi dan Kekacauan yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.093527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-halilintar.md",
+      "title": "Presiden Halilintar dan Kebijakan Cuaca Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.093527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-halte-bus.md",
+      "title": "Pemilu di Halte Bus dengan Latar Penuh Drama",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.094729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hantu.md",
+      "title": "Hari-Hari Gila di Istana Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.094729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-harapan.md",
+      "title": "Presiden dan Seni Menyalakan Harapan yang Tak Pernah Padam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.095872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-harmonika.md",
+      "title": "Presiden dan Harmonika yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.095872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-harta-karun.md",
+      "title": "Presiden dan Harta Karun Sumbangan Terkutuk",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.096884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-helm.md",
+      "title": "Presiden dengan Helm Kebesaran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.096884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hewan-purba.md",
+      "title": "Presiden dan Dinosaurus di Balik Keputusan Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.097907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hujan-es.md",
+      "title": "Presiden, Payung, dan Hujan Es",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.097907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hukum-fisika.md",
+      "title": "Ketika Presiden Harus Mematuhi Hukum Gravitasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.098934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-huruf-huruf-baru-di-alfabet.md",
+      "title": "Pengumuman Nasional dan Huruf Baru yang Menggemparkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.098934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hutan-lebat.md",
+      "title": "Pemilu di Hutan dan Kejayaan Sang Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.098934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-hutan-yang-lebat.md",
+      "title": "Presiden dan Demokrasi Para Pohon",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.099968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ikan-asin.md",
+      "title": "Kekuasaan Besar dengan Aroma Ikan Asin",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.099968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ikan-hias.md",
+      "title": "Komedi Politik di Akuarium: Kisah Kepemimpinan Ikan Hias",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.100996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ikan-hiu.md",
+      "title": "Ketika Hiu Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.100996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ikan-mas.md",
+      "title": "Presiden Ikan Mas dan Kebijakan Kolam Renang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.102023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-isi-dompet.md",
+      "title": "Kepresidenan dan Dompet yang Tersesat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.102023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-isi-kulkas.md",
+      "title": "Presiden dan Dilema Strategis Mengisi Kulkas",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.103051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-isyarat-tangan.md",
+      "title": "Presiden Isyarat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.103051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-iuran-warga.md",
+      "title": "Perjalanan Luar Biasa Menjadi Presiden Iuran Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.103051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-jalan-buntu.md",
+      "title": "Presiden dan Dilema Sepatu Bot di Kabinet",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.104085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-jasa-pencucian.md",
+      "title": "Presiden yang Terjebak dalam Dilema Detergen",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.104085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius di Karpet Oval",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.105113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-joged-dangdut.md",
+      "title": "Presiden Dangdut dan Konferensi Pers yang Menentukan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.106326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-junk-food.md",
+      "title": "Presiden dan Krisis Nasional Junk Food",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.106326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kabut-tebal.md",
+      "title": "Presiden Kabut yang Tak Terlihat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.106326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kacamata-baca.md",
+      "title": "Presiden dan Kacamata yang Terlalu Cerdas untuk Kebaikannya Sendiri",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.107553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kacamata.md",
+      "title": "Kampanye Kacamata dan Kekuasaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.108486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kaligrafi.md",
+      "title": "Presiden dan Seni Tulis yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.108486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kamus.md",
+      "title": "Presiden dan Kamus yang Menentukan Nasib Bangsa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.109523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kantin-sekolah.md",
+      "title": "Revolusi Nasi Goreng dan Politik Kantin",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.109523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kantong-baju.md",
+      "title": "Presiden Kantong Baju Yang Terlalu Sibuk",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.109523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kapal-karam.md",
+      "title": "Tidak Semua Kapal Karam Membutuhkan Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.110548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kapal-pesiar.md",
+      "title": "Presiden Kapal Pesiar dan Revolusi Jamur Portobello",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.110548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kapal-selam.md",
+      "title": "Presiden Kapal Selam dan Simfoni Kekacauan di Bawah Laut",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.111595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kapsul-obat.md",
+      "title": "Presiden dan Fenomena Kapsul Obat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.111595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-karakter-NPC.md",
+      "title": "Kampanye Politik dan NPC di Dunia Nyata",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.112630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kaset-pita.md",
+      "title": "Presiden dalam Era Kaset Pita",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.112630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-keadaan-distopia.md",
+      "title": "Presiden yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.113656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-keadaan-utopia.md",
+      "title": "Presiden Utopia dan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.113656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kebahagiaan.md",
+      "title": "Strategi Presiden Paling Bahagia Sedunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.113656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kebijakan-pajak-baru.md",
+      "title": "Presiden dan Pajak Untuk Setiap Kata yang Diucapkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.114683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kebingungan.md",
+      "title": "Hari Pertama Jadi Presiden Adalah Bencana Logistik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.114683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kebosanan.md",
+      "title": "Presiden dan Kebosanan yang Tidak Terelakkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.115710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kebun-sayur.md",
+      "title": "Presiden Kebun Sayur dan Konstitusi Daun Selada",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.115710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kecambah.md",
+      "title": "Ketika Kecambah Memimpin Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.116744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kedinginan.md",
+      "title": "Presiden dan Selimut Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.116744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kegalauan.md",
+      "title": "Hari Dimana Presiden Tidak Bisa Memilih Makan Siang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.117770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kegiatan-merambah-pantai.md",
+      "title": "Kampanye di Atas Pasir: Presiden dan Sandal Jepit yang Kehilangan Tujuan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.117770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kehabisan-persediaan.md",
+      "title": "Krisis Kacang Tanah di Istana",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.117770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kehausan.md",
+      "title": "Presiden dan Masalah Gelas Tak Berujung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.118797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kehidupan-santai.md",
+      "title": "Presiden yang Menemukan Rahasia Santai di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.118797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kekenyangan.md",
+      "title": "Presiden yang Kelewat Lapar",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.119824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kelaparan.md",
+      "title": "Presiden dan Krisis Kelaparan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.119824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kelelawar.md",
+      "title": "Ketika Kelelawar Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.120858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kelomanghermit-crab.md",
+      "title": "Ketika Kelomang Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.121930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kepanasan.md",
+      "title": "Ketika Presiden Memutuskan Mengenakan Jaket Berpendingin Listrik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.122930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kepiting.md",
+      "title": "Kepiting di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.122930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Meja Makan: Kerang Jadi Pemimpin!",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.123929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-keripik.md",
+      "title": "Presiden Keripik dan Kebijakan Rasa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.124932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kertas-kosong.md",
+      "title": "Presiden dan Kertas Kosong yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.124932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kerupuk.md",
+      "title": "Kerupuk di Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.124932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kesepian.md",
+      "title": "Strategi Menangani Kesepian Presidensial",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.125931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kisah-petualangan.md",
+      "title": "Presiden yang Terjebak dalam Diplomasi Sarapan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.126931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kliping-berita.md",
+      "title": "Presiden yang Tersandung Kliping Koran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.126931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-koboi.md",
+      "title": "Koboi yang Mengejutkan Dunia Politik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.127933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-koleksi-perangko.md",
+      "title": "Presiden dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.127933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kombinasi-warna.md",
+      "title": "Presiden dan Komite Warna yang Menentukan Nasib Bangsa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.128932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-komputer-kuantum.md",
+      "title": "Presiden yang Tersandera oleh Algoritma Kuantum",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.128932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kopi-instan.md",
+      "title": "Kopi Instan dan Kursi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.129932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kosmetik.md",
+      "title": "Strategi Lipstik dan Kekuasaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.129932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kota-bawah-tanah.md",
+      "title": "Presiden Kota Bawah Tanah dan Kebijakan Lampu Bohlam Abadi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.130931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kriteria-barang-mewah.md",
+      "title": "Kursi Presiden dan Sepatu Berlian untuk Kambing",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.131932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kuda-terbang.md",
+      "title": "Presiden dan Kuda Terbang yang Mencuri Perhatian Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.131932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kuliner-ekstrim.md",
+      "title": "Presiden dan Sup Rasa Nebula",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.132932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kunang-kunang.md",
+      "title": "Ketika Kunang-Kunang Memimpin Desa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.132932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kura-kura.md",
+      "title": "Strategi Kepemimpinan Kura-Kura yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.132932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-kursi-yg-nyaman.md",
+      "title": "Presiden dan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.133931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lagu-pengantar-tidur.md",
+      "title": "Presiden yang Tertidur di Tengah Kebijakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.133931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lampu-hemat-energi.md",
+      "title": "Presiden yang Terang Tapi Hemat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.134932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lapangan-kosong.md",
+      "title": "Presiden Lapangan Kosong",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.134932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-laut-dalam.md",
+      "title": "Presiden Republik Moluska Laut Dalam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.135933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lelucon.md",
+      "title": "Ketika Sandwich Menentukan Kebijakan Luar Negeri",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.135933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lemari-besi.md",
+      "title": "Ketika Pemilu Menciptakan Presiden yang Tak Pernah Diduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.136932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-libur-panjang.md",
+      "title": "Presiden dan Libur Panjang yang Tak Terlupakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.136932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lorong-bawah-tanah.md",
+      "title": "Presiden Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.137934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lukisan-abstrak.md",
+      "title": "Presiden dan Lukisan yang Membingungkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.138933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lukisan-gua.md",
+      "title": "Presiden dan Strategi Kampanye Lukisan Gua",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.138933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lumba-lumba.md",
+      "title": "Presiden Lumba-Lumba dan Keputusan yang Mengguncang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.138933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-lupa.md",
+      "title": "Presiden yang Terlupa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.139934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-makan.md",
+      "title": "Presiden dan Roti Panggang yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.140934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-makanan-fermentasi.md",
+      "title": "Presiden dan Revolusi Fermentasi Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.140934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mandi.md",
+      "title": "Presiden yang Terjebak dalam Ritual Mandi Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.141935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-manusia-masa-depan.md",
+      "title": "Presiden Masa Depan dan Kaus Kaki yang Tak Pernah Cocok",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.141935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-manusia-purba.md",
+      "title": "Presiden Purba dan Kaus Kaki Kebangsaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.142934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-marketing.md",
+      "title": "Rahasia Sukses Presiden yang Memasarkan Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.142934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-martabak.md",
+      "title": "Ketika Martabak Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.143934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mata-uang-kuno.md",
+      "title": "Presiden dan Konspirasi Koin Kuno",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.143934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-matahari-terbenam.md",
+      "title": "Sang Presiden dan Kerisauan Matahari Terbenam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.144935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-matahari-terbit.md",
+      "title": "Presiden Fajar dan Konferensi Ayam Jago",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.145935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-matematika.md",
+      "title": "Kalkulus Presiden dan Persamaan yang Sempurna",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.146935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-memasak.md",
+      "title": "Presiden dan Resep Rahasia Sup Demokrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.146935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-membaca-terbalik.md",
+      "title": "Presiden dan Seni Membaca Buku Terbalik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.147936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-membaca.md",
+      "title": "Presiden yang Tidak Sengaja Membaca Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.147936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mengantuk.md",
+      "title": "Hari Pertama Presiden yang Mengantuk Secara Logis",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.148936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mengetik.md",
+      "title": "Presiden yang Tak Sengaja Mengetik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.148936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-menguap-ngantuk.md",
+      "title": "Kelelahan Demokrasi: Sebuah Kisah Mengantuk di Istana Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.149936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mental-baja.md",
+      "title": "Presiden Logam Baja dan Dilema Koperasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.149936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mikroskop.md",
+      "title": "Tekad Seorang Presiden dan Mikroskop Misterius",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.150937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mimpi-buruk.md",
+      "title": "Ketika Kursi Presiden Menjadi Kursi Panas",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.150937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mimpi.md",
+      "title": "Surat Keputusan Tertidur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.151937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-miniatur-hewan-plastik.md",
+      "title": "Presiden dan Koleksi Miniatur Hewan Plastik yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.151937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-minuman-non-alkohol.md",
+      "title": "Ketika Sang Presiden Membuat Kebijakan Lemonade Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.152937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-minuman-soda.md",
+      "title": "Presiden dan Perang Soda: Kisah yang Berbuih",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.152937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-minyak-angin.md",
+      "title": "Presiden Minyak Angin dan Krisis Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.153937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-monitor-CRT-hitam-putih.md",
+      "title": "Presiden dengan Monitor CRT",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.154937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-msg-monosodium-glutamat.md",
+      "title": "Ketika Monosodium Glutamat Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.155937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-mumi-mesir.md",
+      "title": "Revolusi Firaun di Gedung Putih",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.156937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-musik-instrumental.md",
+      "title": "Simfoni Kepresidenan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.156937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-musim-gugur.md",
+      "title": "Presiden Musim Gugur dan Konspirasi Daun Gugur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.157937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-nada-musik.md",
+      "title": "Simfoni Presiden yang Tak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.157937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-nafsu-makan.md",
+      "title": "Presiden dan Kegentingan Sosis Sarapan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.158937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-nasi.md",
+      "title": "Ketika Nasi Menjadi Perdebatan Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.158937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-naskah-kuno.md",
+      "title": "Presiden dan Misteri Naskah Kuno",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.159938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-nelayan.md",
+      "title": "Nelayan dan Konstitusi yang Tersangkut Jala",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.159938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-nostalgia.md",
+      "title": "Presiden dan Roti Isi Keju Abadi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.160939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-novel-klasik.md",
+      "title": "Pemilu dan Novel di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.160939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Ambisi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.161938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-obat-nyamuk.md",
+      "title": "Ketika Nyamuk Memilih Pemimpin",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.161938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-olahraga-tinju.md",
+      "title": "Presiden yang Berjibaku di Atas Ring",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.162939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-otak-yang-cerdas.md",
+      "title": "Presiden dengan Otak yang Sangat Cerdas dan Sebuah Masalah yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.162939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ketika Presiden Ditentukan Oleh Seekor Lemur yang Berlari Mundur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.163938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-papan-reklame.md",
+      "title": "Presiden dan Papan Reklame yang Ruam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.163938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-paracetamol.md",
+      "title": "Presiden Paracetamol dan Kebijakan Anti Sakit Kepala Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.164939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pasar-tradisional.md",
+      "title": "Presiden dan Pasar Tradisional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.165939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pedang-mainan.md",
+      "title": "Pedang Mainan dan Perjalanan Menuju Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.165939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pejalan-kaki.md",
+      "title": "Presiden yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.166939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pelangi-sore.md",
+      "title": "Presiden di Bawah Pelangi: Fakta dan Fantasi Politik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.166939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pembaca-berita.md",
+      "title": "Presiden Dadakan dan Pembaca Berita yang Tak Pernah Salah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.167940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penemuan-bersejarah.md",
+      "title": "Presiden dan Penemuan Sendok Terakhir",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.167940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pengetahuan-trivia.md",
+      "title": "Presiden Trivia dan Kobaran Kecerdasan yang Mengacaukan Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.168940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penggemukan-ternak.md",
+      "title": "Revolusi Kambing di Kantor Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.169941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penghuni-apartemen.md",
+      "title": "Kampanye Politik di Balik Jemuran",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.170940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penghuni-gua.md",
+      "title": "Presiden Gua: Ketika Batu Menjadi Kekuasaan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.171940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penjual-kaki-lima.md",
+      "title": "Kue Odading dan Kursi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.171940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penyakit-karangan.md",
+      "title": "Presiden yang Terjangkit Sindrom \"Berpikir Terlalu Jauh\"",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.172940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-penyu.md",
+      "title": "Kepemimpinan Lambat Tapi Pasti",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.172940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perang-makanan.md",
+      "title": "Presiden, Puding, dan Politik yang Mengental",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.173942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Keputusan Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.173942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perbaikan-jalan.md",
+      "title": "Ketika Presiden dan Jalan Berlubang Jadi Masalah Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.174942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perbaikan-rumah.md",
+      "title": "Dilema Presiden dan Pipa Bocor",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.174942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-percabangan-jalan-yang-membingungkan.md",
+      "title": "Presiden dan Simpul Jalan Tak Berujung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.175941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perikanan.md",
+      "title": "Menjadi Presiden Perikanan dan Keseruan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.175941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perisa-makanan-buatan.md",
+      "title": "Aroma Keputusan dan Tanah Air Rasa Ayam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.176942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perjalaman-antariksa.md",
+      "title": "Kursi Kepresidenan dan Roket yang Salah Tujuan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.176942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perjalanan-darat.md",
+      "title": "Presiden dan Perjalanan Darat yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.177942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perjalanan-laut.md",
+      "title": "Presiden dan Kapal Pesiar Demokrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.177942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-perjalanan-udara.md",
+      "title": "Presiden dan Insiden di Udara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.178944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-permainan-kartu.md",
+      "title": "Presiden dan Meja Poker Diplomasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.178944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-permainan-sulap.md",
+      "title": "Presiden Sang Pesulap dan Trik yang Gagal Total",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.179943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-permainan-ular-tangga.md",
+      "title": "Presiden Ular Tangga dan Revolusi Tangga 45 Derajat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.179943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-permen-coklat.md",
+      "title": "Pemilu Presiden Coklat yang Mencair di Mulut, Bukan di Tangan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.180944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-permen-rasa-baru.md",
+      "title": "Presiden Permen dan Revolusi Rasa Sepat",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.180944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-persaingan-antar-kementrian.md",
+      "title": "Persaingan Absurd Antara Kementerian dan Jam Istirahat Kopi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.181943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-persilangan-hewan-antar-spesies.md",
+      "title": "Kebijakan Revolusioner Presiden dan Kegemparan Ayam-Kuda di Alun-Alun",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.181943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Presiden dan Persilangan Tumbuhan yang Memusingkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.182943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pesawat-antik.md",
+      "title": "Presiden yang Terjebak di Kokpit Histori",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.182943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pesta-tidak-jelas.md",
+      "title": "Presiden dan Pesta Misterius di Balik Buku Manual",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.183944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-peta-dunia.md",
+      "title": "Peta Dunia dan Presiden yang Terjebak di Simpul Logika",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.183944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-petir-menyambar.md",
+      "title": "Presiden dalam Kilatan Takdir",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.184944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-piano.md",
+      "title": "Presiden Dan Piano Yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.186008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pikiran.md",
+      "title": "Kursi Presiden dan Kacamatanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.186008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Jabatan Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.186008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-piring-terbang.md",
+      "title": "Piring Terbang Presiden dan Rahasia Nasional yang Terlupakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.187026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pisau.md",
+      "title": "Pisau di Balik Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.188029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pistol-air.md",
+      "title": "Presiden dan Diplomasi Pistol Air",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.188029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pizza.md",
+      "title": "Presiden Pizza dan Keputusan Renyah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.189035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pohon-tertinggi.md",
+      "title": "Pemilu Pohon dan Pohon yang Tidak Bisa Bicara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.189035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-politik-nasional.md",
+      "title": "Presiden yang Mengatur Negara dengan Kalender Kue",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.190038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pomade.md",
+      "title": "Era Baru Kepemimpinan dan Rambut yang Berkilau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.190038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-poster-pengumuman.md",
+      "title": "Kampanye Presiden yang Terlalu Sempurna",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.190038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-printer-makanan-3D.md",
+      "title": "Ketika Presiden Memutuskan Semua Makanan Harus Dicetak",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.191041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-procrastination.md",
+      "title": "Presiden Penunda-Tunda yang Nyaris Melupakan Hari Pelantikannya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.191041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-protein-shake.md",
+      "title": "Presiden dan Protein Shake: Sebuah Kisah Kepemimpinan yang Mengguncang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.192043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang dan Presiden yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.192043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-putri-duyung.md",
+      "title": "Putri Duyung di Kursi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.193048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rakit.md",
+      "title": "Presiden Rakit dan Kebijakan Mendayung Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.194050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rambu-lalu-lintas-baru.md",
+      "title": "Presiden dan Rambu Lalu Lintas Nyeleneh",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.194050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rambut-palsu.md",
+      "title": "Presiden Rambut Palsu: Sebuah Kisah Kepemimpinan yang Terselip di Tempat yang Salah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.195299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ramuan-minuman.md",
+      "title": "Ramuan Ajaib dan Sidang Kabinet yang Mengerikan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.196346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ransum-makanan.md",
+      "title": "Ransum Kepresidenan dan Krisis Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.197349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rasa-malas.md",
+      "title": "Presiden yang Malas dan Agenda Nasional yang Tertidur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.197349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rasa-penasaran.md",
+      "title": "Kepresidenan dan Misteri Kotak Keju Berlubang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.198358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rasi-bintang.md",
+      "title": "Presiden dan Rasi Bintang dalam Drama Ruang Oval",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.199361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rawa-yang-seram.md",
+      "title": "Presiden Rawa yang Tidak Diduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.199361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rejeki-nomplok.md",
+      "title": "Presiden dan Kejutan Uang Kaget",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.200364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-reklamasi-pantai.md",
+      "title": "Presiden dan Reklamasi Pantai yang Tak Pernah Dipikirkan Sebelumnya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.200364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rempah-rempah.md",
+      "title": "Resep Rahasia Kepresidenan dan Misteri Kunyit Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.202216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rental-kendaraan-aneh.md",
+      "title": "Presiden Sepeda Roda Lima dan Kebijakan Luar Jalur",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.202216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-resep-nenek.md",
+      "title": "Presiden dan Sup Rahasia Nenek",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.203218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-restoran.md",
+      "title": "Presiden Restoran dan Politik Sup Ayam",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.203218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ribuan-akun-gmail.md",
+      "title": "Segala Kekacauan Presidensi Gmail",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.205223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-robot.md",
+      "title": "Presiden Robot dan Dilema Logika Kacau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.206227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rumah-kosong.md",
+      "title": "Kekosongan Demokrasi di Rumah Kosong",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.207228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-rusa.md",
+      "title": "Rusa yang Dipilih oleh Demokrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.207228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.208981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Presiden Ninja dan Konspirasi Kantin Rahasia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.208981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sarung-tangan.md",
+      "title": "Presiden dengan Sarung Tangan yang Melegenda",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.208981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-science-fiction.md",
+      "title": "Presiden dan Kucing Laser di Tengah Krisis Planet Plastik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.210231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sejarah.md",
+      "title": "Presiden Terpilih Karena Salah Paham Besar",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.210231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah untuk Penjahat Super dan Kacamatanya yang Selalu Hilang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.211464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-selfie.md",
+      "title": "Selfie Perdana Menteri yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.212697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-semak-belukar.md",
+      "title": "Presiden di Tengah Semak Belukar",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.212697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-semboyan-perusahaan.md",
+      "title": "Presiden yang Mengubah Dunia dengan Semboyan Kacau",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.214438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-senapan-mainan.md",
+      "title": "Presiden dan Kekuatan Senapan Mainan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.214438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-seniman-jalanan.md",
+      "title": "Presiden yang Terjebak dalam Coretan Tembok",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.215456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi Dan Keputusan Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.216472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sepatu-roda.md",
+      "title": "Presiden dan Sepatu Roda yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.218642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sepeda-onthel.md",
+      "title": "Presiden Sepeda Onthel dan Revolusi Pedal Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.218642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-serangan-hama.md",
+      "title": "Kepresidenan dan Masalah Kecoak Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.219794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-serangga.md",
+      "title": "Kepresidenan Seekor Serangga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.220797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-siaran-radio.md",
+      "title": "Presiden Radio dan Mic yang Melawan Kebijakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.222176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sinar-laser.md",
+      "title": "Presiden dan Sinar Laser yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.222176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-singkongubi.md",
+      "title": "Revolusi Ubi untuk Negeri yang Lebih Bahagia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.224005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sinyal-asap.md",
+      "title": "Presiden dan Sinyal Asap yang Melanggar Protokol",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.224005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sirkus.md",
+      "title": "Pemimpin Besar dan Masalah Kecil di Sirkus",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.224809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sistem-operasi-DOS.md",
+      "title": "Presiden yang Terjebak di Era DOS",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.226292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sketsa-wajah.md",
+      "title": "Presiden dan Malapetaka Sketsa Wajah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.226292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-skripsi-mahasiswa.md",
+      "title": "Presidensi dalam Skripsi yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.227294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-soto-jenis-baru.md",
+      "title": "Presiden Soto: Sebuah Era Baru Kuah dan Kebijakan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.228227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sound-effects.md",
+      "title": "Deru dan Dentam di Balik Kursi Kepresidenan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.229290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-spidol-warna.md",
+      "title": "Kisah Presiden dengan Spidol Warna",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.229290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-studi-tur-murid-murid-SD.md",
+      "title": "Presiden Anak SD dan Studi Tur yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.230313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-suara-atau-jejak-hewan.md",
+      "title": "Presiden dengan Jejak Misterius",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.230313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-suara-bising.md",
+      "title": "Presiden dan Misteri Mesin Fotokopi yang Tak Henti Berdengung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.233615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-suara-jangkrik.md",
+      "title": "Presiden dengan Suara Jangkrik",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.235699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sumber-energi.md",
+      "title": "Presiden dan Keajaiban Energi dari Mesin Kopi Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.236713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sumpit.md",
+      "title": "Presiden dan Sumpit: Diplomasi Kala Makan Siang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.237735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sungai.md",
+      "title": "Presiden Sungai dan Diplomasi dengan Ikan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.238751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-sunyi-senyap.md",
+      "title": "Presiden yang Berbisik di Tengah Keheningan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.238751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-supermarket.md",
+      "title": "Pemilu yang Mengubah Lorong Diskon",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.239819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-supernova-bintang.md",
+      "title": "Kampanye Pemilu Bintang: Supernova Butuh Pemimpin",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.239819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-surat-dalam-botol.md",
+      "title": "Presiden dan Botol yang Menentukan Segalanya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.240844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-surplus-panen.md",
+      "title": "Presiden dan Krisis Kebanjiran Jagung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.240844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-suvenir-wisata.md",
+      "title": "Suvenir Misterius yang Mengubah Kebijakan Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.241868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-taman-bunga-liar.md",
+      "title": "Presiden Taman Bunga Liar yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.241868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tambak-ikan.md",
+      "title": "Presiden Tambak Ikan dan Pertempuran Melawan Komplotan Udang Nakal",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.241868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tanaman-karnivora.md",
+      "title": "Presiden Tanaman Karnivora dan Musyawarah Daun Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.242893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tanaman-langka.md",
+      "title": "Presiden dan Tanaman yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.242893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ketika Tanaman GMO Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.243983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tanda-baca-tambahan.md",
+      "title": "Pemilu Presiden dan Revolusi Tanda Baca Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.243983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tanda-tangan.md",
+      "title": "Tanda Tangan Presiden dan Dilema Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.245008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tarian-hujan.md",
+      "title": "Presiden dan Konspirasi Tarian Hujan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.245008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tas-belanja.md",
+      "title": "Tas, Presiden, dan Misteri Kantong Tak Berujung",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.246032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tata-bahasa.md",
+      "title": "Presiden dan Tata Bahasa yang Bikin Bingung Satu Negara",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.246032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-teka-teki.md",
+      "title": "Presiden Secara Tidak Sengaja",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.246032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-telegram.md",
+      "title": "Presiden Telegram dan Keajaiban 280 Karakter",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.247077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-telepati.md",
+      "title": "Presiden yang Mendengar Pikiran dan Masalahnya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.247077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Tragedi Demokrasi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.248178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tenaga-nuklir.md",
+      "title": "Presiden dan Isu Kebocoran Nuklir yang Tak Terduga",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.248178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-teropong.md",
+      "title": "Presiden dan Teropong yang Menentukan Hidup Matinya Hukum Parkir",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.249336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tersandung.md",
+      "title": "Presiden yang Tersandung dan Revolusi Sepatu Licin",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.250129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tidur.md",
+      "title": "Presiden Tidur dan Republik yang Nyaris Sempurna",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.250129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-toko-buku-loak.md",
+      "title": "Presiden Toko Buku Loak yang Tak Pernah Tidur Siang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.251090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tokoh-figuran.md",
+      "title": "Figurannya Jadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.251090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Menjadi Presiden dan Misteri Tombol Setuju",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.252132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-traktiran.md",
+      "title": "Strategi Presiden untuk Traktiran Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.252132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-traktor.md",
+      "title": "Traktor dan Konstitusi: Sebuah Kisah Kepresidenan yang Berjalan di Ladang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.252132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-trenggiling.md",
+      "title": "Trenggiling Memimpin Negeri dengan Martabatnya",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.253234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-tulisan-sandi.md",
+      "title": "Presiden dan Kode Rahasia yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.253234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-turis-dari-planet-lain.md",
+      "title": "Presiden dengan Paspor Wisata",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.254259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-udara-pegunungan.md",
+      "title": "Presiden di Era Udara Pegunungan",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.254259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-ukiran-tangan.md",
+      "title": "Seni Kepresidenan dan Ukiran yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.255284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-vampir.md",
+      "title": "Pemilu Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.255284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-vitamin-C.md",
+      "title": "Revolusi Jeruk: Vitamin C Menjadi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.255284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-waktu.md",
+      "title": "Waktu dan Presiden yang Terjebak dalam Konsep Jam Makan Siang",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.256309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-warung-pojok.md",
+      "title": "Presiden Warung Pojok dan Kebijakan Strategis Nasi Uduk",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.256309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Presiden Serigala di Balik Kebijakan Luar Biasa",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.257392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-wisata-alam.md",
+      "title": "Presiden yang Terjebak dalam Seminar Ekologi",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.257392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-wisata-kota.md",
+      "title": "Panduan Menjadi Presiden dan Wisata Kota dalam Satu Hari",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.258420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-zebra.md",
+      "title": "Zebra di Kursi Presiden",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.258420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-ini-menjadi-presiden-zombie.md",
+      "title": "Presiden dan Zombifikasi Kebijakan Nasional",
+      "path": "chatgpt/tematik/Jadi Presiden/ketika-ini-menjadi-presiden-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:55.259439+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1664,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1664,
+  "lastUpdated": "2025-05-09T03:27:38.288015+00:00"
+}

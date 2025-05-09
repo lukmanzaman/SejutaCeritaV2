@@ -1,0 +1,3512 @@
+{
+  "name": "Yoghurt",
+  "path": "chatgpt/benda/Yoghurt",
+  "files": [
+    {
+      "name": "Yoghurt-Ayam.md",
+      "title": "Yoghurt Ayam dan Rahasia Restoran Terhebat di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.463266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Balon-Udara.md",
+      "title": "Balon Udara dan Misi Yoghurt Terlarang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.463266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Ban-Bekas.md",
+      "title": "Klub Pecinta Yoghurt dan Ban Bekas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.464292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Bantal-Guling.md",
+      "title": "Bantal Guling di Tengah Krisis Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.464292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Batu-Bata.md",
+      "title": "Yoghurt di Antara Bata Bata",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.465317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Bawang-Putih.md",
+      "title": "Konferensi Rahasia Yoghurt dan Bawang Putih",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.465317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Bebek.md",
+      "title": "Misteri Yoghurt dan Bebek di Desa Tepi Danau",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.466344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Beras.md",
+      "title": "Misteri Resep Rahasia Yoghurt dan Beras",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.466344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Botol-Kaca.md",
+      "title": "Kompetisi Yoghurt dan Botol Kaca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.466344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Buku-Catatan.md",
+      "title": "Misteri Yoghurt yang Menguap di Tangan Ahli Buku Catatan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.467378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Bunga-Mawar.md",
+      "title": "Sebuah Kompetisi Yoghurt dan Mawar yang Hampir Memicu Perang Dunia Ketiga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.467378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Cendol.md",
+      "title": "Perang Dingin di Kedai Mangkuk Tropis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.468405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Cermin.md",
+      "title": "Misteri Yoghurt yang Tak Terlihat di Depan Cermin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.468405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Cokelat-Batangan.md",
+      "title": "Strategi Yogurt dan Cokelat Batangan di Tengah Krisis Supermarket",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.468405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Daftar-belanja.md",
+      "title": "Ketika Yoghurt Menjadi Bukti Sebuah Kejahatan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.469432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Dasi-Kupu-kupu.md",
+      "title": "Klub Pecinta Dasi Kupu-Kupu dan Krisis Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.469432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Donat.md",
+      "title": "Pelarian Besar dari Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.470566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Drama-Radio.md",
+      "title": "Misteri Yogurt di Balik Studio Drama Radio",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.471319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Ember-air.md",
+      "title": "Konferensi Yoghurt Nasional dan Ember Air Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.471786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Gamelan.md",
+      "title": "Konser Gamelan dan Misteri Yoghurt yang Tumpah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.472281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Gelas.md",
+      "title": "Yoghurt Di Balik Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.472736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Gudang.md",
+      "title": "Gudang Yoghurt dan Rencana Logistik yang Membingungkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.473193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Halaman-rumah.md",
+      "title": "Misteri Besar Yogurt di Halaman Rumah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.473193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Ikan-tuna.md",
+      "title": "Operasi Rahasia: Yogurt dan Ikan Tuna",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.474195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.474195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Jam-Dinding.md",
+      "title": "Sebuah Kompetisi Epik di Antara Yoghurt dan Jam Dinding",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.474195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Jendela.md",
+      "title": "Misteri Jendela yang Terlalu Bersih dan Yoghurt yang Terlalu Tumpah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.475195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Jeruk.md",
+      "title": "Misi Rahasia di Balik Yogurt dan Jeruk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.475195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kacang.md",
+      "title": "Fenomena Yoghurt Kacang dan Keajaiban di Kantin Kantor",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.476373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kalkulator.md",
+      "title": "Kalkulator dan Yoghurt yang Mengubah Dunia Bisnis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.476373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kambing.md",
+      "title": "Kambing Yoghurt dan Revolusi Rasa yang Tidak Diduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.477113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kasur.md",
+      "title": "Yoghurt dan Kasur dalam Kompetisi Tidur Paling Nyenyak",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.477113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kebun-binatang.md",
+      "title": "Yoghurt dan Kebun Binatang yang Hampir Merevolusi Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.477113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Keju.md",
+      "title": "Revolusi Yoghurt dan Keju di Desa Kramat Lumer",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.478115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kompetisi Kendi Yoghurt Tahunan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.478115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kentang-Goreng.md",
+      "title": "Pelajaran Berharga dari Kentang Goreng dan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.479331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kerajinan-tangan.md",
+      "title": "Ilmu Sakti Yogurt dan Seni Rajut",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.479802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Keranjang.md",
+      "title": "Misteri Keranjang Yoghurt Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.479802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kereta-Api.md",
+      "title": "Perjalanan Kereta Api dan Misteri Yoghurt Beraroma Stroberi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.480662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Kertas.md",
+      "title": "Akademi Lelehan Yoghurt dan Seni Kertas Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.480662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kipas-Angin.md",
+      "title": "Revolusi Yoghurtnesia dan Kipas Angin Takdir",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.480662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Kopi-Bubuk.md",
+      "title": "Perang Dingin di Kedai Kopi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.481664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Korek-Api.md",
+      "title": "Misteri Kompetisi Yoghurt Terpanas Sedunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.482375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kue-lebaran.md",
+      "title": "Revolusi Rasa di Kampung Kue",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.482375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Yoghurt Terlarang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.483565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Lampu-Minyak.md",
+      "title": "Akademi Yoghurt dan Lampu Minyak: Revolusi Kuliner yang Tidak Diminta",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.483565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Lem-Uhu.md",
+      "title": "Strategi Yogurt dan Lem Uhu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.484341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Lilin.md",
+      "title": "Festival Yoghurt dan Lilin yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.484341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Lonceng.md",
+      "title": "Pertemuan Rahasia Klub Yoghurt dan Lonceng",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.484341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Madu-Murni.md",
+      "title": "Revolusi Yogurt dan Madu yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.485343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Mainan-Anak-anak.md",
+      "title": "Misteri Yoghurt yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.486050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Mangga.md",
+      "title": "Kompetisi Yoghurt Mangga Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.486050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Meja.md",
+      "title": "Seminar Revolusi Yogurt di Atas Meja",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.486050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Menu-sarapan.md",
+      "title": "Yoghurt dan Insiden Menu Sarapan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.487052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Mie-Instan.md",
+      "title": "Perusahaan Yoghurt dan Mie Instan yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.487052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Nanas-Kaleng.md",
+      "title": "Persekutuan Rahasia Yoghurt dan Nanas Kaleng",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.488257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Nyamuk.md",
+      "title": "Revolusi Yoghurt dan Nyamuk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.488257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Obeng.md",
+      "title": "Yoghurt dan Obeng Menciptakan Revolusi Sarapan Pagi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.488257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Oreo.md",
+      "title": "Konspirasi Besar di Balik Yoghurt dan Oreo",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.489431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Pakan-Ternak.md",
+      "title": "Sekilas Tentang Yoghurt dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.489431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Paku.md",
+      "title": "Sekolah Kuliner Yoghurt dan Paku",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.490698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Panci.md",
+      "title": "Kejadian di Balik Kompetisi Yoghurt Paling Elegan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.490698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Patung.md",
+      "title": "Misteri Kompetisi Patung dan Yoghurt Terhebat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.490698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Pelelangan.md",
+      "title": "Lelang Yoghurt dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.492112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Permen-Karet.md",
+      "title": "Strategi Revolusi Sarapan Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.492112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Piring.md",
+      "title": "Yoghurt dan Piring dalam Insiden Festival Sarapan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.492112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Pisang.md",
+      "title": "Konspirasi Pisang dan Yoghurt di Balik Lomba Lari Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.493138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Pohon-kelapa.md",
+      "title": "Petualangan Kokoh Nurdin dan Misteri Yoghurt Pohon Kelapa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.493138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Roti-Bakar.md",
+      "title": "Klub Yoghurt dan Liga Roti Bakar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.494163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Roti-Tawar.md",
+      "title": "Drama di Antara Yoghurt dan Roti Tawar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.494908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sabun.md",
+      "title": "Pertemuan Rahasia Yoghurt dan Sabun",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.495580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sandal-Jepit.md",
+      "title": "Misteri Turnamen Yoghurt dan Sandal Jepit",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.495580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sapi.md",
+      "title": "Petualangan Laktosa dan Misteri Sapi Bernama Douglas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.495580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sapu-Lidi.md",
+      "title": "Misi Rahasia Yoghurt dan Sapu Lidi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.496583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Selai-Kacang.md",
+      "title": "Perang Besar di Antara Rak Supermarket",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.496583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Selang-Air.md",
+      "title": "Keajaiban Yoghurt di Tengah Kekacauan Selang Air",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.497742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Semangka.md",
+      "title": "Misteri Besar di Balik Kompetisi Yoghurt dan Semangka",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.497742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sendok-garpu.md",
+      "title": "Sekolah Rahasia Memanipulasi Yoghurt untuk Revolusi Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.497742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sepatu.md",
+      "title": "Sepatu, Yoghurt, dan Konspirasi di Balik Kedai Sarapan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.498909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Setrika.md",
+      "title": "Insiden Setrika dan Yoghurt di Konferensi Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.498909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Sikat-Gigi.md",
+      "title": "Pertemuan Tak Terduga di Toko Serba Ada",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.499911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sisir.md",
+      "title": "Konspirasi Yoghurt dan Sisir di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.499911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sofa.md",
+      "title": "Sofa yang Menjadi Saksi Yoghurt Termahal Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.500628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sosis.md",
+      "title": "Kompetisi Kuliner Yoghurt dan Sosis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.500628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Sprei.md",
+      "title": "Petualangan Epik Seorang Ahli Sprei dan Yoghurt yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.500628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Susu-Kaleng.md",
+      "title": "Kejuaraan Nasional Yoghurt vs Susu Kaleng",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.501745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Tanaman-hias.md",
+      "title": "Revolusi Yoghurt dan Tanaman Hias di Kantor Lantai Tiga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.502413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Yoghurt Abadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.502413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Teh-Hijau.md",
+      "title": "Ketika Yoghurt dan Teh Hijau Menyelamatkan Hari",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.502413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Telur-Asin.md",
+      "title": "Misteri Kompetisi Kuliner Paling Aneh Se-Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.503414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Tempe-Bacem.md",
+      "title": "Perang Dingin di Pasar Bunder",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.504057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Terompet.md",
+      "title": "Konspirasi Yoghurt dan Terompet di Balik Festival Lingkaran Sapi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.504057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Topi-Jerami.md",
+      "title": "Perang Dingin di Kafe Tropis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.504057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Uang-receh.md",
+      "title": "Strategi Memenangkan Perang Yoghurt dan Uang Receh",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.505059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-Udang-Goreng.md",
+      "title": "Konspirasi Yoghurt dan Udang Goreng di Kantin Universitas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.505059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-Wortel.md",
+      "title": "Konspirasi Yoghurt dan Wortel: Sebuah Petualangan di Pasar Minggu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.506352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-action-figure.md",
+      "title": "Perang Dingin Yoghurt dan Koleksi Action Figure",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.506746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-akrobat.md",
+      "title": "Yogurt dan Akrobat: Kisah di Balik Festival Mangkuk Licin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.507754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-akuarium.md",
+      "title": "Yogurt vs Akuarium dan Konspirasi yang Tidak Perlu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.507754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-album-foto.md",
+      "title": "Petualangan Yoghurt dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.508764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-alien-miskroskopis.md",
+      "title": "Yogurt dan Koloni Alien Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.508764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-alternatif-dari-internet.md",
+      "title": "Revolusi Yoghurt di Era Internet Alternatif",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.509769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-alun-alun.md",
+      "title": "Revolusi Yoghurt di Alun-Alun Kota",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.509769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-alur-cerita.md",
+      "title": "Rahasia Yoghurt dan Klub Rahasia Paling Bodoh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.509769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-anggota-DPR.md",
+      "title": "Perdebatan Yoghurt di Gedung Parlemen",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.510773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-angin-ribut.md",
+      "title": "Strategi Bertahan Hidup di Tengah Angin Ribut dan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.510773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-angin.md",
+      "title": "Misteri Angin dan Yoghurt di Desa Lembah Berbisik",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.511778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-anjing-laut.md",
+      "title": "Operasi Rahasia di Pabrik Yoghurt Arktik",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.511778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Yoghurt yang Memusingkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.512782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-arsip-rahasia.md",
+      "title": "Misteri Dingin di Kantor Arsip",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.512782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-asam-cuka.md",
+      "title": "Perang Dingin di Laboratorium Rasa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.513784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-asuransi-yang-tidak-umum.md",
+      "title": "Polisi Yoghurt dan Dilema Asuransi Aneh",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.513784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-audisi-superhero.md",
+      "title": "Yoghurt yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.514787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-awan-mendung.md",
+      "title": "Dilema Yoghurt di Tengah Langit Mendung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.514787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ayam-goreng.md",
+      "title": "Ayam Goreng dan Filosofi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.514787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-badai-salju.md",
+      "title": "Sekolah Yoghurt dan Misteri Salju yang Menyebalkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.515791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bajak-laut.md",
+      "title": "Petualangan Bajak Laut dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.515791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-baju-baru.md",
+      "title": "Yogurt, Baju Baru, dan Insiden di Hari Rabu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.516795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-baju-bekas.md",
+      "title": "Yogurt Bekas dan Revolusi Fashion",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.516795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-baju-hazmat.md",
+      "title": "Sekte Yoghurt dan Pemberontakan Baju Hazmat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.517798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bakso.md",
+      "title": "Persekutuan Rahasia Bakso dan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.517798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-balsem-gosok.md",
+      "title": "Konspirasi Yogurt dan Balsem Gosok di Balik Lomba Lari Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.517798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-banjir.md",
+      "title": "Banjir Yoghurtnado di Kota Sejuk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.518800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Super Canggih yang Membuat Yoghurt Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.519803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-barang-retro.md",
+      "title": "Klub Yoghurt dan Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.519803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia Besar di Balik Yoghurt dan Sendok yang Menyanyikan Lagu Pop Tahun 80-an",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.519803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bayangan.md",
+      "title": "Misteri Bayangan Yoghurt di Festival Makanan Desa Kembang Kapas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.520815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.520815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-bekal-makanan.md",
+      "title": "Revolusi Yoghurt dalam Dunia Bekal Makanan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.521840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-bekal-piknik.md",
+      "title": "Piknik di Taman dengan Misteri Yoghurt Tak Berujung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.521840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-belalang.md",
+      "title": "Yoghurt Belalang dan Misteri Komunitas Vegan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.522894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-belanja-bulanan.md",
+      "title": "Drama Yoghurt di Lorong Supermarket",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.522894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-benda-luar-angkasa-supermassive.md",
+      "title": "Yoghurt Kosmik dan Misteri Lubang Hitam Terbesar di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.522894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-berenang.md",
+      "title": "Kompetisi Renang Yoghurt Internasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.523919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-berita-dunia.md",
+      "title": "Konferensi Pers Yoghurt untuk Perdamaian Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.523919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-berjalan-mundur.md",
+      "title": "Yoghurt yang Membalikkan Arah Waktu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.524950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-berkedip.md",
+      "title": "Konspirasi Yoghurt dan Misteri Berkedip",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.524950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-berkemah.md",
+      "title": "Misteri Tenda Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.525975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-berkeringat.md",
+      "title": "Kejadian Mengejutkan di Akademi Yoghurt Berkeringat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.526382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-berlari.md",
+      "title": "Kompetisi Lari Yoghurt Tercepat di Desa Cindil Wangi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.526382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bernyanyi.md",
+      "title": "Konser Yoghurt dalam Kegelapan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.526382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bersih-bersih-mingguan.md",
+      "title": "Revolusi Yoghurt di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.527385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bersin.md",
+      "title": "Yoghurt dan Bersin di Tengah Konferensi Ilmiah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.527385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-beruang.md",
+      "title": "Konspirasi Yoghurt dan Beruang di Balik Layar Supermarket",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.528609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-bicara-cepat.md",
+      "title": "Yoghurt dan Bicara Cepat di Balik Persekongkolan Dapur Rahasia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.528609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-bintang-jatuh.md",
+      "title": "Bintang Jatuh di Tepi Ladang Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.529612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-bintang-laut.md",
+      "title": "Penemuan Yoghurt Bintang Laut yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.530122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-biografi.md",
+      "title": "Kisah Epik Yoghurt dan Biografi yang Salah Paham",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.530122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bioluminescence.md",
+      "title": "Persaingan Yogurt Bioluminesensi yang Mengguncang Dunia Kecil",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.530122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-biskuit.md",
+      "title": "Kompetisi Yoghurt dan Biskuit yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.531411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bisnis-kripto-abal-abal.md",
+      "title": "Yoghurtcoin dan Skema MLM Paling Mengguncang Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.531411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bola-plastik.md",
+      "title": "Antara Yoghurt dan Bola Plastik: Sebuah Petualangan di Klub Bowling",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.532612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bonus-pembelian.md",
+      "title": "Petualangan Yoghurt dengan Bonus Pembelian Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.532612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-buah-ara.md",
+      "title": "Kompetisi Kuliner Yoghurt Buah Ara dan Misteri Aroma Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.532612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-buah-labu.md",
+      "title": "Revolusi Kuliner di Tangan Yogurt dan Buah Labu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.533827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-buah-segar.md",
+      "title": "Kafe Yogurt dan Misteri Buah Segar yang Terlarang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.533827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-budaya-amerika-americana.md",
+      "title": "Festival Yoghurt dan Nostalgia Amerika",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.533827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-budaya-jepang.md",
+      "title": "Kompetisi Yoghurt Santai di Matsuyama",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.534828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-budaya-mesir-kuno.md",
+      "title": "Misteri Yoghurt Firaun",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.535526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Resep Yoghurt yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.535526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-budaya-viking.md",
+      "title": "Invasi Viking dan Misteri Yoghurt Teragung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.535526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Penggunaan Yoghurt yang Membingungkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.536616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-bulan-purnama.md",
+      "title": "Restoran Yoghurt dan Fenomena Bulan Purnama",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.536616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-burung-bangau.md",
+      "title": "Konspirasi Yoghurt Bangau di Tepi Danau",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.537790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-burung-merak.md",
+      "title": "Burung Merak yang Terobsesi dengan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.537790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-burung-merpati-pos.md",
+      "title": "Revolusi Yogurt dan Merpati Pos",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.537790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-burung-pemakan-bangkai.md",
+      "title": "Misteri Yogurt dan Burung Pemakan Bangkai di Kafe Tengah Gurun",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.539018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-burung-unta.md",
+      "title": "Klub Yoghurt dan Burung Unta: Sebuah Komedi Probabilitas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.539018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-cabai.md",
+      "title": "Drama Pedas di Kafe Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.539018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-catatan-kecil.md",
+      "title": "Kasus Rahasia Yoghurt yang Menghilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.540019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-cegukan.md",
+      "title": "Klub Yoghurt dan Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.540019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Yoghurt dan Misteri Gandalf yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.541215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-cerita-pendek.md",
+      "title": "Sebuah Kompetisi Yoghurt yang Mengubah Hidup",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.541215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Yoghurt yang Menggumpal",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.541215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Resep Rahasia Wagyu-Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.542449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-danau.md",
+      "title": "Misteri Danau dan Yogurt yang Terlupakan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.542936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-daur-ulang.md",
+      "title": "Revolusi Yoghurt dan Daur Ulang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.542936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-desain-font.md",
+      "title": "Perang Yoghurt dan Tipografi di Kota Fontopolis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.543938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-desain-logo.md",
+      "title": "Yoghurt dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.543938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-dinding-tembok.md",
+      "title": "Yoghurt dan Tembok: Sebuah Konspirasi yang Tidak Pernah Terpikirkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.543938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-donasisumbangan.md",
+      "title": "Keajaiban Yoghurt Amal di Desa Lembah Sumbing",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.545423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-dosen-filsafat.md",
+      "title": "Seminar Filsafat Yoghurtnalisis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.545423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-drama-berseri.md",
+      "title": "Serial Yoghurt yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.546213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-drama-sekolah.md",
+      "title": "Perang Yoghurt di Akademi Kejujuran",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.546213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-drum-alat-musik.md",
+      "title": "Simfoni Yoghurt di Festival Rasa Kacau",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.546213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ekonomi-global.md",
+      "title": "Krisis Yoghurt yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.547215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ensiklopedia.md",
+      "title": "Misteri Yoghurt yang Hilang di Perpustakaan Besar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.547215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-es-krim.md",
+      "title": "Perang Dingin di Toko Yogurt dan Es Krim",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.548426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-es-teh.md",
+      "title": "Konspirasi Segar di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.548426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-etalase-toko.md",
+      "title": "Misteri Yoghurt dan Etalase Toko yang Membingungkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.548426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-fairytaledongeng.md",
+      "title": "Kerajaan Yoghurt dan Pencarian Putri Susu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.549848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-fans-club.md",
+      "title": "Kegilaan Klub Penggemar Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.549848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Yoghurt di Pantai Lumut Biru",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.550642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-film-berbiaya-murah.md",
+      "title": "Yoghurt Sebagai Bintang Utama dalam Film Paling Murah Tahun Ini",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.550642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-film-kartun.md",
+      "title": "Konspirasi Yoghurt dan Episode Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.551520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-firaun-mesir.md",
+      "title": "Rahasia Yoghurt Abadi Firaun Ramses",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.551520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-fosil.md",
+      "title": "Penemuan Fosil Yoghurt Tertua dan Dilema Arkeologi Modern",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.551520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-funitur-jenis-baru.md",
+      "title": "Ketika Yogurt Bertemu Kursi Multifungsi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.552522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-galaksi-bintang.md",
+      "title": "Perjalanan Yoghurt Kosmik ke Dunia Rasa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.552522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-game-komputer.md",
+      "title": "Kompetisi Yoghurt Terhebat di Dunia Virtual",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.553771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gang-kecil.md",
+      "title": "Konspirasi Yoghurt di Gang Mbah Rejo",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.553771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-garam-himalaya.md",
+      "title": "Perang Dingin di Antara Yoghurt dan Garam Himalaya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.553771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-gas-mulia.md",
+      "title": "Revolusi Yogurt Neon di Tengah Laboratorium Kacau",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.555364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gaun-malam.md",
+      "title": "Gaun Biru dan Misteri Yoghurt Termahal Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.555364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-gaya-hidup-alternatif.md",
+      "title": "Klub Yoghurt dan Rahasia Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.556366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gaya-potongan-rambut.md",
+      "title": "Persekutuan Rahasia Tukang Cukur dan Kultus Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.556366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gedung-bertingkat.md",
+      "title": "Fenomena Gedung Bertingkat dan Yogurt yang Mengubah Dunia Perkantoran",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.557109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-gelembung-sabun.md",
+      "title": "Kompetisi Yoghurt dan Gelembung Sabun Teraneh Sedunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.557109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-geografi.md",
+      "title": "Peta Yoghurt dan Misteri Pegunungan Tropis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.557109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gerakan-lambat.md",
+      "title": "Lomba Yoghurt Gerakan Lambat di Desa Bungah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.558111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gerhana-bulan.md",
+      "title": "Ketika Yogurt Menyelamatkan Malam Gerhana",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.558111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-gerimis.md",
+      "title": "Misteri Gerimis Asam Yoghurt di Kota Buntaria",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.559365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gitar.md",
+      "title": "Simfoni Yoghurt dan Akord yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.559365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Yoghurt yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.559365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gosip-selebriti.md",
+      "title": "Yoghurt dan Skandal di Balik Dapur Selebriti",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.560771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-gunung-berapi.md",
+      "title": "Gunung Berapi Yoghurtonika dan Desa yang Terobsesi Kesehatan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.560771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-halilintar.md",
+      "title": "Yoghurt Halilintar dan Misteri Kejuaraan Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.561772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-halte-bus.md",
+      "title": "Yogurt dan Halte Bus yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.561772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-hantu.md",
+      "title": "Misteri Yoghurt di Dapur Tengah Malam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.561772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-harapan.md",
+      "title": "Yoghurt dan Pabrik Harapan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.563014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-harmonika.md",
+      "title": "Harmoni Yoghurt di Festival Suara Rendah Lemak",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.563014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-harta-karun.md",
+      "title": "Misteri Peta Yoghurt dan Ladang Harta Karun",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.563014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-helm.md",
+      "title": "Helm Yoghurt untuk Keselamatan Rasa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.564017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-hewan-purba.md",
+      "title": "Yogurt dan Misteri Fosil Kuno",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.564017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-hujan-es.md",
+      "title": "Yoghurt Hujan Es dan Misteri di Cangkang Dapur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.565216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-hukum-fisika.md",
+      "title": "Yogurt dan Misteri Kecepatan Cahaya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.565216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Peran Yoghurt dalam Kekacauan Baru",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.565998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-hutan-lebat.md",
+      "title": "Misteri Yoghurt yang Membeku dalam Keheningan Hutan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.566514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-hutan-yang-lebat.md",
+      "title": "Misteri Yoghurt di Hutan Tropis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.566514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ikan-asin.md",
+      "title": "Kompetisi Kuliner Yoghurt dan Ikan Asin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.567517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ikan-hias.md",
+      "title": "Revolusi Yoghurt Akuarium",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.567517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ikan-hiu.md",
+      "title": "Yoghurt Laut Dalam dan Perburuan Hiu yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.568567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ikan-mas.md",
+      "title": "Misteri Kompetisi Yoghurt dan Ikan Mas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.568567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-isi-dompet.md",
+      "title": "Misteri Yogurt dan Keajaiban Isi Dompet",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.568567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-isi-kulkas.md",
+      "title": "Kulkas dan Konspirasi Rasa Yoghurt yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.569874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-isyarat-tangan.md",
+      "title": "Kompetisi Isyarat Tangan Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.569874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-iuran-warga.md",
+      "title": "Revolusi Yogurt di Kompleks Cempaka Indah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.570921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Yoghurt Bermasalah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.571944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-jasa-pencucian.md",
+      "title": "Sebuah Bisnis Yoghurt Penuh Busa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.573055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pabrik Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.574136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-joged-dangdut.md",
+      "title": "Revolusi Joged Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.574136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-junk-food.md",
+      "title": "Perang Rahasia Antara Yoghurt dan Junk Food",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.575173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kabut-tebal.md",
+      "title": "Misteri Kabut dan Persekutuan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.576237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kacamata-baca.md",
+      "title": "Petualangan Yoghurt dan Kacamata di Supermarket Tersibuk Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.577246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kacamata.md",
+      "title": "Misteri Yoghurt dan Kacamata Hilang di Kota Bingkah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.577246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kaligrafi.md",
+      "title": "Misteri Kaligrafi Yoghurt di Desa Sumber Asam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.578279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kamus.md",
+      "title": "Misteri Yoghurt yang Hilang di Perpustakaan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.578279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kantin-sekolah.md",
+      "title": "Konspirasi Besar di Balik Yoghurt Kantin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.579549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kantong-baju.md",
+      "title": "The Yoghurt Incident di Kantong Baju",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.580575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kapal-karam.md",
+      "title": "Yoghurt, Mesin Pendingin, dan Balada Kapal Karam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.581648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kekacauan Yoghurt yang Tak Diduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.582675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kapal-selam.md",
+      "title": "Rahasia Kapal Selam Yoghurt Terbesar Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.582675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-karakter-NPC.md",
+      "title": "Persekutuan Yogurt dan NPC Bertopi Fedora",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.583738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kaset-pita.md",
+      "title": "Konspirasi Yoghurt dan Penyanyi Kaset Pita",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.584875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-keadaan-distopia.md",
+      "title": "Revolusi Yogurt di Era Kiamat Pelan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.585950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-keadaan-utopia.md",
+      "title": "Revolusi Yoghurt dan Paradoks Utopia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.585950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kebahagiaan.md",
+      "title": "Festival Yoghurt Bahagia dan Misteri Sendok Emas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.586972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kebijakan-pajak-baru.md",
+      "title": "Yoghurt Pajak dan Sebuah Kebijakan yang Terlalu Kental",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.588211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kebingungan.md",
+      "title": "Yoghurt dan Kebingungan di Balik Sebuah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.588211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kebosanan.md",
+      "title": "Klub Yoghurt dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.589332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kebun-sayur.md",
+      "title": "Perang Dingin di Kebun Sayur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.590340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kecambah.md",
+      "title": "Pertempuran Epik di Pasar Petani: Yoghurt vs Kecambah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.590340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kedinginan.md",
+      "title": "Yoghurt dalam Dinginnya Akhir Pekan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.591395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kegalauan.md",
+      "title": "Ketika Yoghurt Menjadi Jawaban Segala Kegalauan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.591395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kegiatan-merambah-pantai.md",
+      "title": "Misteri Yogurt dan Perburuan Kerang di Pantai Kecil",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.592744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kehabisan-persediaan.md",
+      "title": "Krisis Yoghurt di Desa Kaleng Kosong",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.593749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kehausan.md",
+      "title": "Yoghurt dan Kehausan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.594816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kehidupan-santai.md",
+      "title": "Yoghurt dan Rahasia Klub Santai",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.594816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kekenyangan.md",
+      "title": "Revolusi Yoghurt dan Perut yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.595832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kelaparan.md",
+      "title": "Revolusi Yoghurt di Desa Kalap-Kelap",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.595832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kelelawar.md",
+      "title": "Revolusi Yoghurt di Gua Kelelawar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.597151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Yoghurt yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.597151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kendang-alat-musik.md",
+      "title": "Simfoni Yoghurt dan Kendang: Sebuah Kompetisi Kuliner yang Menggelegar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.598199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kepanasan.md",
+      "title": "Kompetisi Yoghurt Paling Panas di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.599248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kepiting.md",
+      "title": "Kepiting yang Membenci Yogurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.600268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Persekutuan Rahasia Yoghurt dan Kerang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.601533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-keripik.md",
+      "title": "Misteri Kompetisi Camilan Abad Ini",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.601533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kerupuk.md",
+      "title": "Kompetisi Yoghurt dan Kerupuk yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.602537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kesepian.md",
+      "title": "Yoghurt dalam Kesendirian",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.602537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kisah-petualangan.md",
+      "title": "Petualangan Hebat Demi Yoghurt Terlangka Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.603541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kliping-berita.md",
+      "title": "Konspirasi Yoghurt dan Kliping Berita yang Menghebohkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.603898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-koboi.md",
+      "title": "Revolusi Koboi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.604603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-koleksi-perangko.md",
+      "title": "Misteri Yoghurt Dan Perangko yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.604603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kombinasi-warna.md",
+      "title": "Revolusi Yoghurt Warna-Warni",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.605605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-komputer-kuantum.md",
+      "title": "Revolusi Yoghurt Kuantum",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.605605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kopi-instan.md",
+      "title": "Perpaduan Ambisius di Balik Kafe Dengan Dua Bahan Rahasia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.606382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kosmetik.md",
+      "title": "Perang Yoghurt Antara Wajah dan Perut",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.606382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kota-bawah-tanah.md",
+      "title": "Misteri Fermentasi di Bawah Tanah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.606382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Yoghurt Platinum",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.607544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kuda-terbang.md",
+      "title": "Kuda Terbang dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.607544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-kuliner-ekstrim.md",
+      "title": "Kompetisi Yogurt Paling Ekstrem Sedunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.608605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kunang-kunang.md",
+      "title": "Ketika Yogurt dan Kunang-Kunang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.608605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kura-kura.md",
+      "title": "Misteri Kompetisi Yoghurt dan Kura-Kura",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.608605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-kursi-yg-nyaman.md",
+      "title": "Perang Dingin di Yoghurtsville",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.609875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lagu-pengantar-tidur.md",
+      "title": "Konser Yoghurt dan Kode Rahasia Tidur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.609875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-lampu-hemat-energi.md",
+      "title": "Misteri Besar di Gudang Yoghurt dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.609875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-lapangan-kosong.md",
+      "title": "Kompetisi Yoghurt di Lapangan Kosong",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.610877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lauk-pauk.md",
+      "title": "Perang Dingin di Meja Makan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.610877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-laut-dalam.md",
+      "title": "Misteri Yoghurt di Palung Mariana",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.612128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-lelucon.md",
+      "title": "Klub Yoghurt dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.612128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lemari-besi.md",
+      "title": "Lemari Besi dan Yoghurt yang Menentukan Nasib Peradaban",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.612128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-libur-panjang.md",
+      "title": "Strategi Libur Panjang Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.613371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lorong-bawah-tanah.md",
+      "title": "Lorong Yoghurt Bawah Tanah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.613371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-lukisan-abstrak.md",
+      "title": "Perang Yoghurt dan Palet Warna",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.613371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lukisan-gua.md",
+      "title": "Rahasia Yoghurt di Gua Purba",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.614373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Kekuatan Diplomasi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.614373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-lupa.md",
+      "title": "Yoghurt yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.615576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-makan.md",
+      "title": "Perjamuan Yoghurt: Sebuah Revolusi Kuliner yang Salah Langkah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.616061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-makanan-fermentasi.md",
+      "title": "Konspirasi di Balik Pabrik Keju",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.616061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-mandi.md",
+      "title": "Yoghurt dan Mandi: Sebuah Revolusi Kebersihan Aroma Stroberi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.617064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-manusia-masa-depan.md",
+      "title": "Revolusi Yoghurt di Era Nano-Protein",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.617064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-manusia-purba.md",
+      "title": "Penemuan Revolusioner Yoghurt di Zaman Batu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.618132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-marketing.md",
+      "title": "Strategi Marketing Yoghurt dengan Sentuhan Absurd",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.618132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-martabak.md",
+      "title": "Yoghurt dan Martabak dalam Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.618926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mata-uang-kuno.md",
+      "title": "Misteri Yoghurt Bermata Uang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.618926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-matahari-terbenam.md",
+      "title": "Matahari Terbenam, Yoghurt, dan Kompetisi yang Tidak Ada Gunanya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.618926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-matahari-terbit.md",
+      "title": "Festival Yoghurt Pagi di Kota Sinar Mentega",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.619928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-matematika.md",
+      "title": "Yoghurt dan Persamaan Tak Terpecahkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.620636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-memasak.md",
+      "title": "Keajaiban Resep Yoghurt Tersembunyi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.620636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-membaca-terbalik.md",
+      "title": "Konspirasi Yoghurt dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.620636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-membaca.md",
+      "title": "Klub Membaca Yoghurt: Catatan Absurd dari Sebuah Perpustakaan Pinggir Kota",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.620636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mengantuk.md",
+      "title": "Hari Ketika Yoghurt Mengubah Dunia Tidur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.622450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mengetik.md",
+      "title": "Misteri Keyboard Yoghurt dan Keajaiban Typo Abadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.622450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-menguap-ngantuk.md",
+      "title": "Fenomena Misterius di Toko Yoghurt dan Klub Ngantuk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.623452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-mental-baja.md",
+      "title": "Operasi Yoghurt Baja",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.623452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mikroskop.md",
+      "title": "Penemuan Revolusioner di Laboratorium Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.624192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mimpi-buruk.md",
+      "title": "Kejadian Aneh di Festival Yoghurt Nasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.624192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mimpi.md",
+      "title": "Akademi Yoghurt dan Ilmu Mimpi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.625194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-miniatur-hewan-plastik.md",
+      "title": "Misteri Kompetisi Yoghurt Terhebat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.625194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-minuman-non-alkohol.md",
+      "title": "Rahasia Kompetisi Yoghurt dan Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.625194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-minuman-soda.md",
+      "title": "Pemberontakan Minuman Yogurt Soda di Pabrik Minuman",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.626513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-minyak-angin.md",
+      "title": "Yogurt, Minyak Angin, dan Insiden di Ruang Rapat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.626513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-monitor-CRT-hitam-putih.md",
+      "title": "Yoghurt dan Monitor CRT: Sebuah Konspirasi Putih-Hitam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.627369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-msg-monosodium-glutamat.md",
+      "title": "Rahasia Klub Penikmat Rasa Ke-Umami-an Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.628044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-mumi-mesir.md",
+      "title": "Rahasia Kuno di Balik Yoghurt Abadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.628044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-musik-instrumental.md",
+      "title": "Orkestra Yoghurt dan Konduktor Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.628044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-musim-gugur.md",
+      "title": "Kompetisi Yoghurt Nasional yang Mengubah Takdir Daun-daun Gugur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.629046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-nada-musik.md",
+      "title": "Konser Kacau dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.629046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-nafsu-makan.md",
+      "title": "Yoghurt Penentu Nasib dan Nafsu Makan yang Diuji",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.630269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-nasi.md",
+      "title": "Yoghurt Nasi dan Misteri di Balik Restoran Paling Populer di Kampung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.630269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-naskah-kuno.md",
+      "title": "Misteri Yoghurt yang Mengubah Takdir",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.630269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-nelayan.md",
+      "title": "Nelayan Yoghurt dan Misteri Angin Aneh di Pelabuhan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.631271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-nostalgia.md",
+      "title": "Kenangan Manis di Toko Yoghurt Paling Aneh di Kota",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.631271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-novel-klasik.md",
+      "title": "Klub Sastra dan Yoghurt Terakhir di Bumi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.631271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-obat-batuk-sirup.md",
+      "title": "Konspirasi Yoghurt dan Sirup Batuk di Toko Kelontong Pak Rudi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.632642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-obat-nyamuk.md",
+      "title": "Yoghurt Obat Nyamuk dan Teori Konspirasi Kantin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.632642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-olahraga-tinju.md",
+      "title": "Turnamen Tinju dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.633856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-otak-yang-cerdas.md",
+      "title": "Misteri Otak Cerdas dan Yoghurt yang Membingungkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.633856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Yogurt, Yak dan Balapan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.633856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-papan-reklame.md",
+      "title": "Kampanye Papan Reklame dan Insiden Yoghurt Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.634858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-paracetamol.md",
+      "title": "Yogisme dan Pusing di Toko Serba Ada",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.634858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-pasar-tradisional.md",
+      "title": "Perang Yoghurt di Pasar Kebon Jeruk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.634858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pedang-plastik.md",
+      "title": "Duel Terakhir di Festival Dairy",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.636115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pejalan-kaki.md",
+      "title": "Misteri Yogurt dan Jalanan yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.636835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pelangi-sore.md",
+      "title": "Misteri Yoghurt Pelangi di Taman Sore",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.636835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-pembaca-berita.md",
+      "title": "Konspirasi Besar Yoghurt dan Pembaca Berita",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.637767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penemuan-bersejarah.md",
+      "title": "Misteri Yoghurt Alexander Agung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.637767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pengetahuan-trivia.md",
+      "title": "Klub Yoghurt dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.638727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penggemukan-ternak.md",
+      "title": "Revolusi Yoghurt dan Sapi yang Tidak Mau Gemuk",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.638727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penghuni-apartemen.md",
+      "title": "Yoghurt Penyebab Kekacauan di Apartemen Taman Sutera",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.638727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penghuni-gua.md",
+      "title": "Revolusi Yoghurt di Zaman Batu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.640119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penjual-kaki-lima.md",
+      "title": "Yoghurt Misterius dan Perjuangan Penjual Kaki Lima",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.640809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penyakit-karangan.md",
+      "title": "Misteri Penyakit Yoghurtik yang Menggemparkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.640809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-penyu.md",
+      "title": "Misteri Yoghurt di Pantai Penyu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.640809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perang-makanan.md",
+      "title": "Perang Yoghurt yang Tak Terkendali",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.641811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.642553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perbaikan-jalan.md",
+      "title": "Skandal Yoghurt di Proyek Perbaikan Jalan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.642553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Insiden Yoghurt yang Mengubah Hidup",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.643555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kekacauan Yoghurt dan Jalan yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.643555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perikanan.md",
+      "title": "Misteri Yoghurt dan Ikan yang Hilang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.643555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perisa-makanan-buatan.md",
+      "title": "Akademi Ilmu Yogurt dan Perisa Buatan: Petualangan Rasa yang Sungguh Absurd",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.644811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perjalaman-antariksa.md",
+      "title": "Misi Yoghurt Galaksi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.644811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perjalanan-darat.md",
+      "title": "Teka-teki Yoghurtnomik di Jalan Raya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.644811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-perjalanan-laut.md",
+      "title": "Rahasia Yoghurt di Dek Kapal",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.645814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-perjalanan-udara.md",
+      "title": "Seminar Penerbangan dan Misteri Yoghurt dalam Kabin",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.645814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-permainan-kartu.md",
+      "title": "Konspirasi Yoghurt dan Turnamen Kartu Terselubung",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.647060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-permainan-sulap.md",
+      "title": "Yoghurt Ajaib Dan Rahasia Besar Klub Penyihir",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.647060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-permainan-ular-tangga.md",
+      "title": "Turnamen Yoghurt dan Kejayaan Ular Tangga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.647060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-permen-coklat.md",
+      "title": "Misi Rahasia Yoghurt dan Permen Coklat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.648346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-permen-rasa-baru.md",
+      "title": "Revolusi Yoghurt Permen Asam Manis dan Konferensi Rasa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.648346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-persaingan-antar-kementrian.md",
+      "title": "Kementerian Yoghurt dan Perang Tanpa Sendok",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.648346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-persilangan-hewan-antar-spesies.md",
+      "title": "Inovasi Yoghurt Bebek-Sapi dan Revolusi yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.649348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Yoghurt dan Tomat Berkaki di Desa Ciplangit",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.649348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pesawat-antik.md",
+      "title": "Pesawat Antik, Yoghurt, dan Rahasia Terbesar Klub Aeronautika",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.650556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pesta-tidak-jelas.md",
+      "title": "Sebuah Pesta dan Yoghurt yang Lebih Rumit dari Kehidupan Itu Sendiri",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.650556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-peta-dunia.md",
+      "title": "Yoghurt dan Peta Dunia yang Menyusun Ulang Perdagangan Internasional",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.651640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-petir-menyambar.md",
+      "title": "Yoghurt dan Petir di Balik Misteri Kulkas Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.651640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-piano.md",
+      "title": "Konser Piano dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.652642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-pikiran.md",
+      "title": "Revolusi Yoghurt dan Pikiran di Kantor Pusat Yoghology",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.652642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pintu-gerbang.md",
+      "title": "Yoghurt dan Pintu Gerbang Misterius di Kampung Sempit",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.652642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-piring-terbang.md",
+      "title": "Yoghurt dan Piring Terbang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.653883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pisau.md",
+      "title": "Duel Kulinari di Tengah Pasar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.653883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pistol-air.md",
+      "title": "Duel Terakhir di Festival Yoghurtopia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.653883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pizza.md",
+      "title": "Kompetisi Pizza-Yoghurt Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.655094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-plester-luka.md",
+      "title": "Konspirasi Yoghurt di Balik Plester Luka",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.655094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pohon-tertinggi.md",
+      "title": "Misteri Yoghurt dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.655094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-politik-nasional.md",
+      "title": "Revolusi Yoghurt di Meja Pemerintahan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.656096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pomade.md",
+      "title": "Perang Pomade dan Yoghurt di Desa Tepi Lembah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.656847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-poster-pengumuman.md",
+      "title": "Revolusi Yoghurt di Balik Poster Pengumuman",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.656847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-printer-makanan-3D.md",
+      "title": "Perang Dunia Yoghurt dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.656847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-procrastination.md",
+      "title": "Revolusi Yoghurt dan Seni Menunda dengan Elegan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.657886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-protein-shake.md",
+      "title": "Anekdot Yoghurt dan Protein Shake di Pusat Kebugaran Rahasia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.657886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-pupuk-kandang.md",
+      "title": "Revolusi Yogurt dan Pupuk Kandang di Tepi Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.659119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-putri-duyung.md",
+      "title": "Yoghurt dan Putri Duyung di Tengah Konspirasi Lautan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.659119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-rakit.md",
+      "title": "Persekutuan Yoghurt dan Rakit di Tengah Danau Misteri",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.659119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Yoghurtnisasi di Persimpangan Kota",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.660337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rambut-palsu.md",
+      "title": "Ketika Yoghurt dan Rambut Palsu Bertemu di Konferensi Gastronomi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.660337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-ramuan-minuman.md",
+      "title": "Misteri di Balik Yoghurt dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.660337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ransum-makanan.md",
+      "title": "Konspirasi Besar di Balik Yogurt Militer",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.661339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rasa-malas.md",
+      "title": "Revolusi Yoghurt dan Misteri Kemalasan Abadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.661339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rasa-penasaran.md",
+      "title": "Misteri Yoghurt yang Tidak Pernah Membeku",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.662566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rasi-bintang.md",
+      "title": "Rasi Yoghurt di Ladang Kosmos",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.662566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Kultus Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.662566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-rejeki-nomplok.md",
+      "title": "Teka-Teki Yoghurt dan Warisan Milyaran",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.664209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-reklamasi-pantai.md",
+      "title": "Konspirasi Yoghurt dan Pasir Pantai",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.664209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rempah-rempah.md",
+      "title": "Kompetisi Kuliner Nasional dan Konspirasi Rahasia Yoghurt Rempah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.665121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-rental-kendaraan-aneh.md",
+      "title": "Yoghurt dan Sepeda Yang Tidak Bisa Mundur",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.665701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-resep-nenek.md",
+      "title": "Ketika Yoghurt dan Resep Nenek Menjadi Sumber Kekacauan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.665701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-restoran.md",
+      "title": "Restoran Yoghurt Paling Kacau di Kota",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.666703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ribuan-akun-gmail.md",
+      "title": "Yoghurt dan Akun Gmail yang Membawa Revolusi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.666703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-robot.md",
+      "title": "Robot Yoghurt dan Revolusi Industri Susu Asam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.666703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-rumah-kosong.md",
+      "title": "Petualangan Yoghurt di Rumah Kosong",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.666703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-rusa.md",
+      "title": "Yoghurt dan Rusa di Tengah Konspirasi Festival Kuliner",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.668036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sambal-pedas.md",
+      "title": "Misteri di Balik Kompetisi Kuliner Yoghurt Pedas",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.668744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Agung antara Keseimbangan dan Kentalnya Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.668744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sarung-tangan.md",
+      "title": "Kejahatan di Balik Sarapan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.669747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-science-fiction.md",
+      "title": "Yoghurt dan Revolusi Antarplanet yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.669747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sejarah.md",
+      "title": "Perpustakaan Rahasia Yoghurt Kuno",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.670594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Yoghurt dan Rencana Jahat: Sebuah Panduan Praktis",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.670594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-selfie.md",
+      "title": "Yoghurt dan Revolusi Estetika Selfie",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.672107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-semak-belukar.md",
+      "title": "Revolusi Yogurt di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.672107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-semboyan-perusahaan.md",
+      "title": "Yoghurt dan Semboyan Perusahaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.673284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-senapan-mainan.md",
+      "title": "Duel Epik di Toko Kelontong Mewah",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.673284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-seniman-jalanan.md",
+      "title": "Festival Yoghurt dan Seni Jalanan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.674287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Yoghurt dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.674287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sepatu-roda.md",
+      "title": "Revolusi Yoghurt Beroda",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.675040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sepeda-onthel.md",
+      "title": "Misteri Lomba Sepeda Onthel dan Yoghurt Tercepat di Desa Sukamendalam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.675040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-serangan-hama.md",
+      "title": "Perang Yoghurt dan Koloni Ngengat",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.675040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-serangga.md",
+      "title": "Yoghurt dan Serangga dalam Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.676042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-siaran-radio.md",
+      "title": "Revolusi Yoghurt di Gelombang Radio",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.676042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sinar-laser.md",
+      "title": "Yoghurt dan Sinar Laser di Balik Kehidupan Sehari-hari",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.677238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-singkongubi.md",
+      "title": "Festival Kuliner Yogurt-Singkong yang Hampir Membinasakan Sebuah Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.677238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-sinyal-asap.md",
+      "title": "Konspirasi Yoghurt di Balik Sinyal Asap Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.677238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sirkus.md",
+      "title": "Sirkus Yoghurtiques: Sebuah Revolusi Laktosa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.678488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sistem-operasi-DOS.md",
+      "title": "Yoghurt dan DOS: Tragedi Teknologi di Dapur Startup",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.678488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sketsa-wajah.md",
+      "title": "Skandal Yoghurt dan Sketsa yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.678488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-skripsi-mahasiswa.md",
+      "title": "Skripsi Yoghurt yang Meledak Secara Akademik",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.679490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-soto-jenis-baru.md",
+      "title": "Revolusi Soto Yogurt di Warung Mang Darman",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.680206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sound-effects.md",
+      "title": "Revolusi Yoghurt dan Simfoni Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.680206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-spidol-warna.md",
+      "title": "Kompetisi Seni Yoghurt dan Spidol Warna",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.680206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Ke Pabrik Yoghurt dan Kekacauan yang Terjadi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.681242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-suara-atau-jejak-hewan.md",
+      "title": "Misteri Yoghurt yang Memanggil Tupai",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.681912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-suara-bising.md",
+      "title": "Misi Rahasia di Pabrik Yoghurt Paling Bising di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.681912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-suara-jangkrik.md",
+      "title": "Klub Yoghurt dan Jangkrik",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.681912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sumber-energi.md",
+      "title": "Yoghurt yang Mengubah Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.682914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sumpit.md",
+      "title": "Kompetisi Makan Yoghurt Berkelas Tinggi",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.683612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-sungai.md",
+      "title": "Sungai Yoghurt dan Misteri Di Baliknya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.683612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-sunyi-senyap.md",
+      "title": "Misteri Hening di Antara Yogurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.683612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-supermarket.md",
+      "title": "Misteri Yogurt yang Menghilang di Lorong 5",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.684614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-supernova-bintang.md",
+      "title": "Yoghurt Kosmik dan Kebetulan di Tengah Ledakan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.684614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-surat-dalam-botol.md",
+      "title": "Misteri Yoghurt Botol di Pantai Selatan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.685808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-surplus-panen.md",
+      "title": "Revolusi Yoghurt di Desa Limpahan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.685808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-suvenir-wisata.md",
+      "title": "Persekongkolan Yoghurt di Kota Suvenir",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.685808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-taman-bunga-liar.md",
+      "title": "Misteri Yoghurt di Taman Bunga Liar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.687119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tambak-ikan.md",
+      "title": "Sebuah Tambak Ikan dan Yoghurt yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.687119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-tanaman-karnivora.md",
+      "title": "Yoghurt dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.687119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tanaman-langka.md",
+      "title": "Rahasia Yoghurt dan Tanaman Langka di Desa Sulur Hijau",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.688121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Yoghurt dan Revolusi Tanaman GMO di Desa Cemplang",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.688121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Pabrik Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.689323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tanda-tangan.md",
+      "title": "Sekte Yoghurt dan Tanda Tangan Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.689323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tarian-hujan.md",
+      "title": "Yoghurt dan Konspirasi Tarian Hujan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.689323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tas-belanja.md",
+      "title": "Persekongkolan Yoghurt dan Tas Belanja di Pasar Minggu",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.690604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tata-bahasa.md",
+      "title": "Yogurt dan Tata Bahasa: Revolusi di Kelas Bahasa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.690604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-teka-teki.md",
+      "title": "Misteri Yoghurt yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.690604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-telegram.md",
+      "title": "Telegram Yoghurt dan Kekacauan di Balik Layar",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.691606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-telepati.md",
+      "title": "Rahasia Yogurt Telepatik yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.691606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-telur-mata-sapi.md",
+      "title": "Kompetisi Memasak Teraneh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.692798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tenaga-nuklir.md",
+      "title": "Revolusi Tenaga Nuklir dan Yogurt: Sebuah Proyek yang Hampir Meledak",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.692798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-teropong.md",
+      "title": "Sekolah Yoghurt dan Teropong Misterius",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.692798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tersandung.md",
+      "title": "Yoghurt Sepandai Manusia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.693800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tidur.md",
+      "title": "Kejadian Misterius di Pusat Penelitian Tidur dan Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.693800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-toko-buku-loak.md",
+      "title": "Misteri Yoghurt di Antara Buku-Buku Loak",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.695083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tokoh-figuran.md",
+      "title": "Misteri Yoghurt yang Terselip di Lantai Dansa",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.695083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Yoghurt Button dan Revolusi Digital yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.695877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-traktiran.md",
+      "title": "Konspirasi Yoghurt Gratis di Kantin Kantor",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.695877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Yoghurt-traktor.md",
+      "title": "Yoghurt Traktor dan Kompetisi Luar Biasa di Desa Salak Buntet",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.695877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-trenggiling.md",
+      "title": "Strategi Yoghurt Trenggiling",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.696878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-tulisan-sandi.md",
+      "title": "Misteri Yogurt dan Petunjuk yang Tak Terduga",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.697575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-turis-dari-planet-lain.md",
+      "title": "Yoghurt Diplomasi Antarplanet",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.697575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-udara-pegunungan.md",
+      "title": "Rahasia Lezat di Balik Udara Pegunungan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.697575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-ukiran-tangan.md",
+      "title": "Sebuah Kompetisi Ukiran Tangan Teraneh di Dunia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.698577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-vampir.md",
+      "title": "Rahasia Yoghurt Malam Hari",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.698577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-vitamin-C.md",
+      "title": "Misteri di Balik Yoghurt dan Vitamin C",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.699820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-waktu.md",
+      "title": "Misteri Yoghurt dan Waktu yang Membingungkan",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.699820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-warung-pojok.md",
+      "title": "Misteri Yoghurt dan Warung Pojok",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.699820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Ketika Yoghurt Bertemu Werewolf di Tengah Malam",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.701260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-wisata-alam.md",
+      "title": "Keajaiban Yoghurt di Taman Nasional Krim",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.701260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-wisata-kota.md",
+      "title": "Wisata Yoghurt dan Misteri Pemandu Bernama Yogie",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.702262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-zebra.md",
+      "title": "Zebra Berbintik dan Yoghurt Rahasia",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.702262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Yoghurt-zombie.md",
+      "title": "Kejadian Tak Terduga di Pabrik Yoghurt",
+      "path": "chatgpt/benda/Yoghurt/Yoghurt-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.702262+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1620,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1620,
+  "lastUpdated": "2025-05-09T03:24:40.971979+00:00"
+}

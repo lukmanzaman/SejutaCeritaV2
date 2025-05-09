@@ -1,0 +1,3512 @@
+{
+  "name": "Alun-alun",
+  "path": "chatgpt/benda/Alun-alun",
+  "files": [
+    {
+      "name": "alun-alun-Ayam.md",
+      "title": "Hari Ayam Nasional di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.339743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Balon-Udara.md",
+      "title": "Kota yang Terjebak Balon Udara",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.340326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.340824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Bantal-Guling.md",
+      "title": "Konspirasi di Balik Bantal Guling Nasional",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.340824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Batu-Bata.md",
+      "title": "Batu Bata di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.341826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Bawang-Putih.md",
+      "title": "Misteri Kompetisi Bawang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.341826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Bebek.md",
+      "title": "Bebek Bebas di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.342865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Beras.md",
+      "title": "Misteri Beras di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.343296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.343795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan yang Mengubah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.344362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Bunga-Mawar.md",
+      "title": "Misteri Kompetisi Mawar Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.344874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Cendol.md",
+      "title": "Revolusi Cendol di Alun-Alun Kotatertib",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.345352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Cermin.md",
+      "title": "Alun-Alun, Cermin, dan Teori Konspirasi Tukang Parkir",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.345352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Cokelat-Batangan.md",
+      "title": "Perburuan Cokelat Batangan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.345352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Daftar-belanja.md",
+      "title": "Alun-Alun dan Strategi Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.346354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.346354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Donat.md",
+      "title": "Donat Terbesar di Alun-Alun dan Misteri yang Mengikutinya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.347647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Drama-Radio.md",
+      "title": "Misteri Menggelegar di Balik Drama Radio Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.348475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Ember-air.md",
+      "title": "Alun-Alun Ember Air dan Kaum Penggemar Hujan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.348475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Gamelan.md",
+      "title": "Misteri Gamelan Elektrik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.349490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Gelas.md",
+      "title": "Misteri Alun-Alun dan Gelas yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.349490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Gudang.md",
+      "title": "Misteri Gudang Misterius di Tengah Alun-alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.350465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Halaman-rumah.md",
+      "title": "Misteri Alun-Alun dan Pertarungan Halaman Rumah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.350465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Ikan-tuna.md",
+      "title": "Kompetisi Tuna di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.350465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Jalan-Setapak.md",
+      "title": "Misteri Langkah-Langkah di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.351650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Jam-Dinding.md",
+      "title": "Jam Dinding yang Tidak Pernah Bisa Ditebak",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.351650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Jendela.md",
+      "title": "Misteri Jendela yang Tidak Pernah Ada di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.352977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Jeruk.md",
+      "title": "Jeruk-jeruk di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.353522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Kacang.md",
+      "title": "Misteri Kacang yang Menguasai Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.354200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kalkulator.md",
+      "title": "Ketika Kalkulator Menentukan Takdir di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.354200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Kambing.md",
+      "title": "Misteri Kambing di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.355212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Kasur.md",
+      "title": "Drama Kasur di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.355705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kebun-binatang.md",
+      "title": "Peradaban Alun-Alun dan Kebun Binatang yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.355705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Keju.md",
+      "title": "Konspirasi Keju di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.356707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Mengubah Nasib Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.356707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng yang Mengubah Nasib",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.357745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kerajinan-tangan.md",
+      "title": "Festival Alun-Alun dan Misteri Rajutan Terlarang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.357745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Keranjang.md",
+      "title": "Misteri Keranjang yang Dilarang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.358887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kereta-Api.md",
+      "title": "Konferensi Darurat di Alun-Alun Kereta Api",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.358887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Kertas.md",
+      "title": "Misteri Kertas di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.359965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Kipas-Angin.md",
+      "title": "Konspirasi Kipas Angin di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.360524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kopi-Bubuk.md",
+      "title": "Misteri Bubuk Kopi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.360524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Korek-Api.md",
+      "title": "Misteri Korek Api di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.361747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.361747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Kunci-Gembok.md",
+      "title": "Misteri Alun-Alun dan Kutukan Kunci Gembok",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.362712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Lampu-Minyak.md",
+      "title": "Kejahatan Lampu Minyak di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.362712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.363802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Lilin.md",
+      "title": "Misteri Lilin di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.364301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.364301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Madu-Murni.md",
+      "title": "Misteri Heboh di Alun-Alun Madu Murni",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.365304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Mainan-Anak-anak.md",
+      "title": "Alun-Alun dan Konspirasi Balok-Balokan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.365304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Mangga.md",
+      "title": "Mangga Untuk Perdamaian Dunia di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.366584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Meja.md",
+      "title": "Konspirasi Meja di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.366584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Menu-sarapan.md",
+      "title": "Sarapan yang Mengguncang Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.367724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Mie-Instan.md",
+      "title": "Misteri Besar di Alun-Alun Mie Instan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.368248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Nanas-Kaleng.md",
+      "title": "Pengakuan Sang Raja Nanas di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.368830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Nyamuk.md",
+      "title": "Perang Nyamuk di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.369374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Obeng.md",
+      "title": "Misteri Obeng yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.369374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Oreo.md",
+      "title": "Misteri Oreo dan Alun-Alun Tanpa Nama",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.369374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Pakan-Ternak.md",
+      "title": "Kompetisi Pakan Ternak di Alun-Alun yang Hampir Berujung Revolusi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.370588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Paku.md",
+      "title": "Misteri Paku yang Menginspirasi Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.370588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Panci.md",
+      "title": "Misteri Alun-Alun dan Panci yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.371828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Patung.md",
+      "title": "Peresmian Patung dan Alun-Alun yang Salah Sasaran",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.371828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Pelelangan.md",
+      "title": "Pelelangan Sepatu Kiri di Alun-Alun Kampung Gading",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.372830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Permen-Karet.md",
+      "title": "Misteri Permen Karet di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.372830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Piring.md",
+      "title": "Kejadian Besar di Alun-Alun: Piring, Panik, dan Filosofi Pagi Hari",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.372830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Pisang.md",
+      "title": "Misteri Pisang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.374221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Pohon-kelapa.md",
+      "title": "Pohon Kelapa di Alun-Alun dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.374891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Roti-Bakar.md",
+      "title": "Misteri Kompetisi Roti Bakar Termegah di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.374891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar di Alun-Alun Kecil",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.374891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Sabun.md",
+      "title": "Persekongkolan Sabun di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.376224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.377043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Sapi.md",
+      "title": "Parade Sapi dan Misteri Alun-Alun yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.377043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Sapu-Lidi.md",
+      "title": "Misteri Alun-Alun dan Sapu Lidi Pemecah Kesunyian",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.378007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.378007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Selang-Air.md",
+      "title": "Revolusi Besar di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.378971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Semangka.md",
+      "title": "Misteri Semangka di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.378971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.380230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sepatu.md",
+      "title": "Misteri Sepatu Tak Berpasang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.380230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Setrika.md",
+      "title": "Misteri Setrika di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.381493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sikat-Gigi.md",
+      "title": "Misteri Lomba Sikat Gigi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.382058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sisir.md",
+      "title": "Misteri Sisir Terlarang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.382719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Sofa.md",
+      "title": "Misteri Sofa yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.382719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Sosis.md",
+      "title": "Perdebatan Besar di Alun-Alun tentang Sosis Terbaik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.383720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Sprei.md",
+      "title": "Kompetisi Sprei di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.384135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Susu-Kaleng.md",
+      "title": "Misteri Kompetisi Susu Kaleng di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.384135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Tanaman-hias.md",
+      "title": "Kompetisi Tanaman Hias di Alun-Alun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.385137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Tas-Sekolah.md",
+      "title": "Alun-Alun dan Misteri Tas Sekolah yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.385137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.385137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.386480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.386974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Terompet.md",
+      "title": "Festival Terompet di Alun-Alun yang Penuh Intrik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.387476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Tidak Pernah Terbang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.388035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Uang-receh.md",
+      "title": "Misteri Uang Receh di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.388035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.388035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Wortel.md",
+      "title": "Musyawarah Wortel di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.389480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-Yoghurt.md",
+      "title": "Konspirasi Yogurt di Alun-Alun Tengah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.389480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-action-figure.md",
+      "title": "Revolusi Plastik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.390934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-akrobat.md",
+      "title": "Kejadian Tak Terduga di Festival Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.391431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-akuarium.md",
+      "title": "Misteri Akuarium di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.391951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-album-foto.md",
+      "title": "Misteri Album Foto di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.392544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-alien-miskroskopis.md",
+      "title": "Kehebohan di Alun-Alun Gara-Gara Alien Seukuran Debu",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.392544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-alternatif-dari-internet.md",
+      "title": "Alun-Alun yang Menyimpan Alternatif Internet Paling Aneh",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.393523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-alur-cerita.md",
+      "title": "Misteri Alun-Alun yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.393523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-anggota-DPR.md",
+      "title": "Revolusi Paving Block: Alun-Alun yang Ditakdirkan Mengubah Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.393523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-angin-ribut.md",
+      "title": "Angin Ribut yang Memperdebatkan Kewajiban Parkir",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.394924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-angin.md",
+      "title": "Konspirasi Angin di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.395670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-anjing-laut.md",
+      "title": "Anjing Laut di Alun-Alun dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.396170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-arsip-digital.md",
+      "title": "Mitos Alun-Alun dan Arsip Digital yang Tak Pernah Sinkron",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.396760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia di Balik Patung Merpati Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.397271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-asam-cuka.md",
+      "title": "Misteri Asam Cuka di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.397849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Kehilangan di Alun-Alun dan Misteri Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.397849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-audisi-superhero.md",
+      "title": "Alun-Alun dan Audisi Konyol Para Superhero",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.398928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-awan-mendung.md",
+      "title": "Festival Awan Mendung di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.398928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.399941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-badai-salju.md",
+      "title": "Hari Ketika Alun-Alun Kota Membekukan Logika",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.399941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Alun-Alun yang Tidak Sengaja",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.401112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-baju-baru.md",
+      "title": "Misteri Baju Baru di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.401652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-baju-bekas.md",
+      "title": "Revolusi Mode di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.401652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-baju-hazmat.md",
+      "title": "Festival Baju Hazmat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.401652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bakso.md",
+      "title": "Alun-Alun, Bakso, dan Konspirasi Kuah yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.402931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Alun-Alun yang Menyesatkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.402931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-banjir.md",
+      "title": "Hari Ketika Alun-Alun Menjadi Danau Tanpa Izin",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.404199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perburuan Senter Tenaga Angin di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.404199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-barang-retro.md",
+      "title": "Lomba Mesin Ketik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.405334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Kursi Pijat dengan Tombol Rahasia di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.405334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bayangan.md",
+      "title": "Bayangan yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.406423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.406423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bekal-makanan.md",
+      "title": "Piknik di Alun-Alun dan Misteri Bekal yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.407472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bekal-piknik.md",
+      "title": "Piknik di Alun-Alun dan Misteri Bekal yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.407472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-belalang.md",
+      "title": "Misteri Belalang dan Alun-Alun yang Terlupakan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.408476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-belanja-bulanan.md",
+      "title": "Kekacauan Belanja Bulanan di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.408476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Gravitasi di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.409600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-berenang.md",
+      "title": "Renang Gaya Bebas di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.409600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-berita-dunia.md",
+      "title": "Perburuan Berita Dunia di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.410769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-berjalan-mundur.md",
+      "title": "Hari Ketika Alun-Alun Hanya Bisa Dilalui Mundur",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.410769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-berkedip.md",
+      "title": "Misteri Besar Alun-Alun dan Kompetisi Berkedip Terlama",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.412095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-berkemah.md",
+      "title": "Berkemah di Alun-alun yang Salah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.412095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-berkeringat.md",
+      "title": "Misteri Berkeringat di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.413166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-berlari.md",
+      "title": "Misteri Pelari dan Alun-Alun yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.413166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bernyanyi.md",
+      "title": "Festival Suara Alun-Alun yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.413166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bersih-bersih-mingguan.md",
+      "title": "Alun-Alun, Sapu Besar, dan Kekacauan yang Disengaja",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.414611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bersin.md",
+      "title": "Alun-Alun Yang Terlalu Serius untuk Sebuah Bersin",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.414611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-beruang.md",
+      "title": "Beruang yang Ingin Menjadi Walikota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.415616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bicara-cepat.md",
+      "title": "Misteri Taman Alun-Alun yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.416619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bintang-jatuh.md",
+      "title": "Sore di Alun-Alun Ketika Bintang Jatuh Jadi Viral",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.416619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bintang-laut.md",
+      "title": "Misteri Kompetisi Bintang Laut di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.417703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-biografi.md",
+      "title": "Biografi Misterius di Alun-Alun Paling Sibuk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.417703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bioluminescence.md",
+      "title": "Malam Misterius di Alun-Alun Glowtopia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.417703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-biskuit.md",
+      "title": "Revolusi Biskuit di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.419173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kripto di Alun-Alun Kota yang Tak Tahu Malu",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.419173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bola-plastik.md",
+      "title": "Turnamen Bola Plastik Antar Warga yang Hampir Membuat Sejarah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.420227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Misteri di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.420227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-buah-ara.md",
+      "title": "Misteri Buah Ara di Alun-Alun yang Mengundang Tawa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.421294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-buah-labu.md",
+      "title": "Misteri Kompetisi Labu di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.421294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-buah-segar.md",
+      "title": "Misteri Alun-Alun dan Revolusi Buah Segar",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.422295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-budaya-amerika-americana.md",
+      "title": "Misteri Monumen Es Krim Raksasa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.422295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-budaya-jepang.md",
+      "title": "Misteri Tak Terpecahkan di Alun-Alun Ryokuchi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.423421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-budaya-mesir-kuno.md",
+      "title": "Misteri Obelisk dan Kios Hotdog di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.423421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kalender Babel di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.424646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-budaya-viking.md",
+      "title": "Perang Alun-Alun dan Tanduk Viking yang Hilang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.424646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Misteri Buku Manual dan Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.425865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-bulan-purnama.md",
+      "title": "Malam Purnama dan Konspirasi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.425865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-burung-bangau.md",
+      "title": "Strategi Bangau untuk Dominasi Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.426964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-burung-merak.md",
+      "title": "Konspirasi Merak di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.427483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-burung-merpati-pos.md",
+      "title": "Revolusi Pos di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.427483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-burung-pemakan-bangkai.md",
+      "title": "Parade Hari Burung yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.428413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-burung-unta.md",
+      "title": "Drama Burung Unta dan Alun-Alun yang Mencurigakan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.428413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-cabai.md",
+      "title": "Misteri Besar Alun-Alun Cabai",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.429399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-catatan-kecil.md",
+      "title": "Misteri Alun-Alun yang Terlalu Teratur",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.429952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-cegukan.md",
+      "title": "Misteri Cegukan Abadi di Alun-alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.429952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kompetisi Gondor di Alun-Alun Desa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.431109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-cerita-pendek.md",
+      "title": "Alun-Alun yang Terlalu Sibuk untuk Sebuah Cerita Pendek",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.431109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-cerobong-asap.md",
+      "title": "Kompetisi Pengepulan Asap di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.432111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-daging-sapi-wagyu-termahal.md",
+      "title": "Perang Daging di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.432111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-danau.md",
+      "title": "Misteri Danau yang Menuntut Haknya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.432111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-daur-ulang.md",
+      "title": "Alun-Alun Dan Tempat Sampah Yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.433946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-desain-font.md",
+      "title": "Revolusi Desain Font di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.433946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-desain-logo.md",
+      "title": "Alun-Alun dengan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.434948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-dinding-tembok.md",
+      "title": "Alun-Alun yang Menolak Tembok",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.434948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-donasisumbangan.md",
+      "title": "Festival Amal dan Misteri Kursi Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.434948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-dosen-filsafat.md",
+      "title": "Alun-Alun dan Misteri Pidato Dosen Filsafat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.436305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-drama-berseri.md",
+      "title": "Misteri Alun-Alun yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.436305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-drama-sekolah.md",
+      "title": "Alun-Alun Rahasia dan Audisi Drama yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.437553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-drum-alat-musik.md",
+      "title": "Festival Drum yang Membuat Alun-Alun Jadi Pusat Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.438149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ekonomi-global.md",
+      "title": "Ekonomi Global dan Misteri Alun-Alun yang Tidak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.438648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-ensiklopedia.md",
+      "title": "Misteri Hilangnya Alun-Alun Bergambar Dalam Ensiklopedia Nasional",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.438648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-es-krim.md",
+      "title": "Misteri Es Krim Polkadot di Alun-alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.439652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-es-teh.md",
+      "title": "Alun-Alun Es Teh dan Misteri Terbesar di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.439652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-etalase-toko.md",
+      "title": "Kompetisi Parade Manekin di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.440657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-fairytaledongeng.md",
+      "title": "Alun-Alun dan Pangeran dengan Sepatu yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.441211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-fans-club.md",
+      "title": "Revolusi Fans Club di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.441768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Misterius di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.442343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-film-berbiaya-murah.md",
+      "title": "Kamera, Sutradara, dan Alun-Alun yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.442343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-film-kartun.md",
+      "title": "Hari di Mana Alun-Alun Menjadi Bioskop Terbesar di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.443346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-firaun-mesir.md",
+      "title": "Misteri Firaun di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.443346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-fosil.md",
+      "title": "Fosil di Tengah Alun-Alun: Sebuah Misteri yang Mengocok Logika",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.443346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.444799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-galaksi-bintang.md",
+      "title": "Kompetisi Astronomi di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.445372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-game-komputer.md",
+      "title": "Turnamen Game Komputer di Alun-Alun dengan Kekacauan yang Sangat Tertib",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.445935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gang-kecil.md",
+      "title": "Misteri Sepeda Hilang dan Klub Konspirasi Gang Kecil",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.445935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-garam-himalaya.md",
+      "title": "Misteri Alun-Alun dan Garam Himalaya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.446908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-gas-mulia.md",
+      "title": "Festival Gas Mulia di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.447460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-gaun-malam.md",
+      "title": "Malam Gala di Alun-Alun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.447460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gaya-hidup-alternatif.md",
+      "title": "Alun-Alun dan Revolusi Sandal Kulit",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.447460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-gaya-potongan-rambut.md",
+      "title": "Misteri Gaya Rambut dan Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.449004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-gedung-bertingkat.md",
+      "title": "Konspirasi Lantai Sebelas",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.449509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gelembung-sabun.md",
+      "title": "Kompetisi Gelembung Sabun Terbesar di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.449509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-geografi.md",
+      "title": "Komite Misterius Alun-Alun dan Kasus Garis Lintang yang Hilang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.450494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gerakan-lambat.md",
+      "title": "Petualangan Gerakan Lambat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.450494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-gerhana-bulan.md",
+      "title": "Malam yang Tak Pernah Diagendakan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.451497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gerimis.md",
+      "title": "Rahasia Gerimis di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.451497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gitar.md",
+      "title": "Pasar Malam, Gitar, dan Misteri Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.451497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Misterius di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.452858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gosip-selebriti.md",
+      "title": "Konspirasi Panggung Miring di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.454070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-gunung-berapi.md",
+      "title": "Alun-Alun dan Misteri Gunung Berapi yang Tiba-Tiba",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.454070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-halilintar.md",
+      "title": "Fenomena Halilintar di Alun-Alun dan Misteri Celana Tahan Listrik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.455033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-halte-bus.md",
+      "title": "Konspirasi Alun-Alun dan Halte Bus yang Tidak Pernah Nyata",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.455033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-hantu.md",
+      "title": "Misteri Alun-Alun dan Hantu dengan Sepatu Lari",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.455033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-harapan.md",
+      "title": "Hari Ketika Alun-Alun Kota Menyimpan Harapan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.456471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-harmonika.md",
+      "title": "Konser Harmonika yang Membingungkan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.456471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-harta-karun.md",
+      "title": "Misteri Harta Karun di Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.456471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-helm.md",
+      "title": "Helm Helm di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.458069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-hewan-purba.md",
+      "title": "Rahasia Fosil yang Mengubah Alun-Alun Jadi Pusat Kehebohan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.458604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-hujan-es.md",
+      "title": "Misteri Alun-Alun yang Selalu Mendapat Hujan Es",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.459160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-hukum-fisika.md",
+      "title": "Misteri Alun-Alun dan Kekuatan Gravitasi yang Tersinggung",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.459726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.460295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-hutan-lebat.md",
+      "title": "Misteri Asal Usul Pohon di Tengah Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.460864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-hutan-yang-lebat.md",
+      "title": "Alun-Alun yang Terlalu Luas untuk Tidak Memiliki Jalan Keluar",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.460864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ikan-asin.md",
+      "title": "Kompetisi Paling Konyol di Alun-Alun dengan Hadiah Ikan Asin",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.461967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ikan-hias.md",
+      "title": "Misteri Ikan Hias dan Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.462423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ikan-hiu.md",
+      "title": "Misteri Hiu di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.462940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ikan-mas.md",
+      "title": "Alun-Alun dan Misteri Ikan Mas yang Tidak Begitu Biasa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.462940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-isi-dompet.md",
+      "title": "Persekongkolan Dompet di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.463939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-isi-kulkas.md",
+      "title": "Persekongkolan Besar di Alun-Alun dan Misteri Isi Kulkas",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.463939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-isyarat-tangan.md",
+      "title": "Misteri Alun-Alun dan Mafia Isyarat Tangan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.464910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-iuran-warga.md",
+      "title": "Misteri Iuran Warga dan Alun-Alun Tak Berujung",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.464910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-jalan-buntu.md",
+      "title": "Misteri Alun-Alun Tanpa Jalan Keluar",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.465986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-jasa-pencucian.md",
+      "title": "Misteri Alun-Alun dan Jasa Pencucian Paling Ajaib di Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.465986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Alun-Alun yang Tidak Membuat Anda Lebih Pintar",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.466987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-joged-dangdut.md",
+      "title": "Joget Dangdut dan Misteri Alun-Alun yang Menggetarkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.466987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-junk-food.md",
+      "title": "Revolusi Junk Food di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.466987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kabut-tebal.md",
+      "title": "Misteri Kabut dan Kursi yang Tak Pernah Dijamah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.468313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.469383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kacamata.md",
+      "title": "Misteri Kacamata Pengatur Lalu Lintas di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.469383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kaligrafi.md",
+      "title": "Kaligrafi Terlarang dan Misteri Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.470388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kamus.md",
+      "title": "Kamus yang Menyelamatkan Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.470388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kantin-sekolah.md",
+      "title": "Kompetisi Makan Tercepat di Alun-Alun Sekolah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.471556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Alun-Alun yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.471556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kapal-karam.md",
+      "title": "Misteri Kapal Karam di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.472558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kapal-pesiar.md",
+      "title": "Kapal Pesiar di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.472558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kapal-selam.md",
+      "title": "Kapal Selam di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.472558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-karakter-NPC.md",
+      "title": "Misteri Alun-Alun dan NPC yang Tidak Pernah Istirahat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.473763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kaset-pita.md",
+      "title": "Alun-Alun dan Suara Misterius dari Masa Lalu",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.473763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-keadaan-distopia.md",
+      "title": "Alun-Alun Kesabaran dan Anarki Bermartabat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.474768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-keadaan-utopia.md",
+      "title": "Festival Kejujuran yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.474768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kebahagiaan.md",
+      "title": "Alun-Alun Bahagia yang Sempurna (Kecuali untuk Satu Hal Kecil)",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.475773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kebijakan-pajak-baru.md",
+      "title": "Pesta Pajak di Alun-Alun: Ketika Kebijakan Baru Mengguncang Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.476311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kebingungan.md",
+      "title": "Misteri Tertunda di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.476843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kebosanan.md",
+      "title": "Kebosanan yang Mengguncang Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.477357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kebun-sayur.md",
+      "title": "Revolusi Lobak di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.477852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kecambah.md",
+      "title": "Misteri Besar Alun-Alun dan Kecambah yang Memicu Revolusi Salad",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.477852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kedinginan.md",
+      "title": "Misteri Angin Dingin di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.478854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kegalauan.md",
+      "title": "Misteri Kegalauan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.478854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pemandu Wisata dan Pasir yang Licik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.478854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kehabisan-persediaan.md",
+      "title": "Krisis Keju di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.480341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kehausan.md",
+      "title": "Alun-Alun yang Haus Akan Kejelasan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.480341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kehidupan-santai.md",
+      "title": "Misteri Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.481344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kekenyangan.md",
+      "title": "Festival Kekenyangan di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.481740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kelaparan.md",
+      "title": "Revolusi Nasi Goreng di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.482286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kelelawar.md",
+      "title": "Misteri Jam Malam di Alun-Alun Kelelawar",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.482286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.482286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kendang-alat-musik.md",
+      "title": "Misteri Kompetisi Kendang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.483744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kepanasan.md",
+      "title": "Sebuah Alun-Alun yang Panas dan Gerakan Payung Nasional",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.483744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kepiting.md",
+      "title": "Parade Kepiting di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.483744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Kerang Misterius di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.485224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-keripik.md",
+      "title": "Keripik Takdir di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.485795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kerupuk.md",
+      "title": "Kerupuk dan Konspirasi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.485795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kesepian.md",
+      "title": "Alun-Alun Kesepian dan Strategi Papan Catur Raksasa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.486797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kisah-petualangan.md",
+      "title": "Petualangan Besar di Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.487133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kliping-berita.md",
+      "title": "Kehebohan Alun-Alun dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.487688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-koboi.md",
+      "title": "Duel Koboi di Alun-Alun yang Salah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.488158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-koleksi-perangko.md",
+      "title": "Kontes Perangko Internasional dan Misteri Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.488158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kombinasi-warna.md",
+      "title": "Fenomena Alun-Alun Berwarna-Warni dan Misteri Kelompok Pencinta Gradasi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.489160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-komputer-kuantum.md",
+      "title": "Misteri Kuantum di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.489160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kopi-instan.md",
+      "title": "Revolusi Kopi Instan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.490429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kosmetik.md",
+      "title": "Rapat Kosmetik di Alun-Alun yang Ajaib",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.490429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kota-bawah-tanah.md",
+      "title": "Misteri Pintu Rahasia di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.491396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kriteria-barang-mewah.md",
+      "title": "Kejadian Absurd di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.491396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kuda-terbang.md",
+      "title": "Kekacauan di Alun-Alun Berkuda",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.492326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kuliner-ekstrim.md",
+      "title": "Festival Kuliner Ekstrem di Alun-Alun Kota: Sebuah Kekacauan yang Elegan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.492326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-kunang-kunang.md",
+      "title": "Malam di Alun-Alun dan Konspirasi Kunang-Kunang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.493261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kura-kura.md",
+      "title": "Misteri Kura-kura di Alun-alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.493261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-kursi-yg-nyaman.md",
+      "title": "Misteri Alun-Alun dan Kursi Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.494431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lagu-pengantar-tidur.md",
+      "title": "Konser Lagu Pengantar Tidur Terbesar di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.494431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.495253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Alun-Alun yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.495751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lauk-pauk.md",
+      "title": "Makan Siang Kolosal di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.496261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-laut-dalam.md",
+      "title": "Misteri Laut Dalam di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.496261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lelucon.md",
+      "title": "Strategi Rahasia Tukang Parkir dan Misteri Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.497234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-lemari-besi.md",
+      "title": "Misteri Lemari Besi di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.497234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-libur-panjang.md",
+      "title": "Alun-alun yang Kehilangan Libur Panjang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.497234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-lorong-bawah-tanah.md",
+      "title": "Misteri Klub Pemburu Keju di Balik Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.498435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lukisan-abstrak.md",
+      "title": "Pemilihan Lukisan Abstrak untuk Menyelamatkan Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.498435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.499741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.500456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-lupa.md",
+      "title": "Misteri Lupa di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.500456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-makan.md",
+      "title": "Festival Kuliner Misterius di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.501494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-makanan-fermentasi.md",
+      "title": "Kompetisi Kuliner Fermentasi di Alun-Alun Desa Karedok",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.501494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mandi.md",
+      "title": "Festival Sabun di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.502496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-manusia-masa-depan.md",
+      "title": "Alun-Alun dan Misteri Mesin Waktu yang Bukan Mesin Waktu",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.502496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-manusia-purba.md",
+      "title": "Misteri Fosil Roti Lapis di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.502496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-marketing.md",
+      "title": "Strategi Marketing Revolusioner di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.504072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-martabak.md",
+      "title": "Kompetisi Martabak Alun-Alun yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.504072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno dan Alun-Alun yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.505033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-matahari-terbenam.md",
+      "title": "Strategi Alun-Alun untuk Matahari Terbenam",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.505542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-matahari-terbit.md",
+      "title": "Matahari Terbit yang Salah Tempat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.506109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-matematika.md",
+      "title": "Misteri Matematis di Alun-Alun Paling Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.506109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-memasak.md",
+      "title": "Pesta Memasak di Alun-Alun yang Berujung pada Penemuan Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.507051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-membaca-terbalik.md",
+      "title": "Misteri Alun-Alun dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.507051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-membaca.md",
+      "title": "Misteri Buku yang Mengatur Lalu Lintas di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.508110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mengantuk.md",
+      "title": "Misteri Mengantuk di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.508110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mengetik.md",
+      "title": "Revolusi Alun-Alun dan Mesin Ketik yang Terlalu Serius",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.509112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-menguap-ngantuk.md",
+      "title": "Misteri di Alun-Alun yang Membuat Menguap",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.509607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mental-baja.md",
+      "title": "Alun-Alun, Mental Baja, dan Misteri Koper yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.509607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-mikroskop.md",
+      "title": "Misteri Mikroskop di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.510538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mimpi-buruk.md",
+      "title": "Alun-Alun yang Menuntut Pendaftaran Mimpi Buruk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.510538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-mimpi.md",
+      "title": "Misteri Alun-Alun yang Mengantuk",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.510538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-miniatur-hewan-plastik.md",
+      "title": "Parade Aneh di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.511946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-minuman-non-alkohol.md",
+      "title": "Parade Minuman Non-Alkohol dan Misteri di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.511946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-minuman-soda.md",
+      "title": "Revolusi Soda di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.513016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-minyak-angin.md",
+      "title": "Hari Ketika Alun-Alun Bau Mint",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.513529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Layar Hitam Putih di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.514084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-msg-monosodium-glutamat.md",
+      "title": "Misteri MSG di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.514084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-mumi-mesir.md",
+      "title": "Misteri Mumi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.515382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-musik-instrumental.md",
+      "title": "Konser Paling Membingungkan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.515382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-musim-gugur.md",
+      "title": "Misteri Daun yang Tidak Mau Gugur",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.516419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-nada-musik.md",
+      "title": "Simfoni Misterius di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.516419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-nafsu-makan.md",
+      "title": "Misteri Alun-Alun dan Piknik Terbesar Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.517450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-nasi.md",
+      "title": "Misteri Nasi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.517887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Alun-Alun yang Tak Pernah Hening",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.518385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-nelayan.md",
+      "title": "Nelayan dan Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.518928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-nostalgia.md",
+      "title": "Alun-Alun Nostalgia dan Misteri Prasasti Kentang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.519499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-novel-klasik.md",
+      "title": "Misteri Alun-Alun dan Novel Tersesat",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.519499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-obat-batuk-sirup.md",
+      "title": "Konspirasi Batuk di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.520456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-obat-nyamuk.md",
+      "title": "Misteri Alun-Alun yang Selalu Wangi Lavender",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.520456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-olahraga-tinju.md",
+      "title": "Tinju di Tengah Alun-Alun: Sebuah Revolusi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.520456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-otak-yang-cerdas.md",
+      "title": "Mysteri Otak Cerdas dan Alun-Alun yang Terlalu Ramai",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.521890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Siput di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.522563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-papan-reklame.md",
+      "title": "Perang Dingin Antar Papan Reklame di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.523160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-paracetamol.md",
+      "title": "Drama Kolosal di Alun-Alun Paracetamol",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.523160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Misteri Kentang yang Tidak Pernah Dimasak",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.524081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pedang-plastik.md",
+      "title": "Duel Terbesar di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.524637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pejalan-kaki.md",
+      "title": "Keajaiban Sepatu Tersesat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.524637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pelangi-sore.md",
+      "title": "Misteri di Balik Pelangi yang Tak Pernah Lengkap",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.524637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pembaca-berita.md",
+      "title": "Pembaca Berita yang Terjebak di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.526294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-penemuan-bersejarah.md",
+      "title": "Misteri Tertawa di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.526294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pengetahuan-trivia.md",
+      "title": "Misteri Trivia di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.527269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-penggemukan-ternak.md",
+      "title": "Perusahaan Inovasi Penggemukan Sapi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.527761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-penghuni-apartemen.md",
+      "title": "Misteri Piring Terbang di Atas Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.527761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-penghuni-gua.md",
+      "title": "Misteri Alun-Alun dan Penghuni Gua yang Ramah Tapi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.528702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-penjual-kaki-lima.md",
+      "title": "Revolusi Singkong di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.528702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-penyakit-karangan.md",
+      "title": "Misteri Penyakit Karangan di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.529897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-penyu.md",
+      "title": "Penyu yang Tak Pernah Meninggalkan Alun-alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.529897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-perang-makanan.md",
+      "title": "Festival Roti Basah yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.531030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-perayaan-tahun-baru.md",
+      "title": "Perayaan Tahun Baru yang Hampir Membawa Revolusi Kalender",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.532099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perbaikan-jalan.md",
+      "title": "Revolusi Paving di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.532705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perbaikan-rumah.md",
+      "title": "Renovasi Besar di Alun-Alun Keliru",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.532705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Alun-Alun yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.533646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-perikanan.md",
+      "title": "Misteri Ikan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.533646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perisa-makanan-buatan.md",
+      "title": "Revolusi Perisa di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.533646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perjalaman-antariksa.md",
+      "title": "Taman Kota dan Peluncuran Roket Paling Absurd Sepanjang Sejarah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.535140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-perjalanan-darat.md",
+      "title": "Petualangan Berliku Dua Penggemar Es Krim dan Misteri Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.535680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perjalanan-laut.md",
+      "title": "Misteri Perahu dan Alun-Alun yang Menghilang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.536195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-perjalanan-udara.md",
+      "title": "Hidangan Misterius di Alun-Alun dan Maskapai Paling Mengganggu",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.536195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-permainan-kartu.md",
+      "title": "Turnamen Kartu Terbesar yang Pernah Terjadi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.537129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-permainan-sulap.md",
+      "title": "Pertunjukan Sulap dan Misteri Alun-Alun yang Menyebalkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.537674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-permainan-ular-tangga.md",
+      "title": "Strategi Terselubung di Alun-Alun Ular Tangga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.537674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-permen-coklat.md",
+      "title": "Misteri Alun-Alun dan Permen Coklat yang Terlalu Serius",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.537674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-permen-rasa-baru.md",
+      "title": "Revolusi Permen di Alun-Alun Tengah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.539202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-persaingan-antar-kementrian.md",
+      "title": "Alun-Alun Paling Strategis di Dunia",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.539706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-persilangan-hewan-antar-spesies.md",
+      "title": "Alun-Alun dan Misteri Kuda-Ayam",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.540255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.540814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pesawat-antik.md",
+      "title": "Alun-Alun Penuh Intrik dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.541328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Misterius di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.541328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-peta-dunia.md",
+      "title": "Misteri Peta Dunia di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.542330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-petir-menyambar.md",
+      "title": "Alun-Alun yang Mengundang Petir",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.542330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-piano.md",
+      "title": "Simfoni di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.542330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pikiran.md",
+      "title": "Pikiran yang Tersesat di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.543948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pintu-gerbang.md",
+      "title": "Petaka di Balik Pintu Gerbang Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.543948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-piring-terbang.md",
+      "title": "Hari Dimana Alun-alun Menjadi Landasan Udara",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.543948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pisau.md",
+      "title": "Kompetisi Pisau Terbang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.544950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pistol-air.md",
+      "title": "Alun-Alun dan Duel Pistol Air yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.544950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pizza.md",
+      "title": "Misteri Pizza di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.545950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-plester-luka.md",
+      "title": "Misteri di Alun-Alun dan Fenomena Plester Luka yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.545950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pohon-tertinggi.md",
+      "title": "Konspirasi Pohon Tertinggi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.547155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-politik-nasional.md",
+      "title": "Strategi Politik dan Alun-Alun dengan Tiga Jam Pasir",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.548245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-pomade.md",
+      "title": "Misteri Pomade di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.549245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Misteri Alun-Alun yang Luar Biasa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.549999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner di Alun-Alun Sentosa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.550542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-procrastination.md",
+      "title": "Alun-Alun dan Seni Menunda-Nunda yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.551037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-protein-shake.md",
+      "title": "Protein Shake dan Konspirasi Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.551037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.552038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-putri-duyung.md",
+      "title": "Ketika Putri Duyung Membuka Lapak di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.552038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rakit.md",
+      "title": "Alun-Alun yang Mengajarkan Rakit",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.553039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rambu-lalu-lintas-baru.md",
+      "title": "Alun-Alun dan Rambu Lalu Lintas yang Menguji Logika Warga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.553417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rambut-palsu.md",
+      "title": "Revolusi Rambut di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.553921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ramuan-minuman.md",
+      "title": "Ramuan Terselubung di Taman Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.554507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-ransum-makanan.md",
+      "title": "Revolusi Ransum di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.555018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-rasa-malas.md",
+      "title": "Kompetisi Duduk Paling Malas di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.555568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rasa-penasaran.md",
+      "title": "Misteri Berputarnya Patung Tiga Penjaga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.555568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-rasi-bintang.md",
+      "title": "Kesalahan Astronomi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.555568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rawa-yang-seram.md",
+      "title": "Misteri Alun-Alun Menuju Rawa Mengerikan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.557101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rejeki-nomplok.md",
+      "title": "Lelang Paling Tidak Masuk Akal di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.557659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-reklamasi-pantai.md",
+      "title": "Alun-Alun dan Reklamasi Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.557659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-rempah-rempah.md",
+      "title": "Misteri Alun-Alun dan Rahasia Jinten Hilang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.558587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rental-kendaraan-aneh.md",
+      "title": "Misteri Kendaraan Unik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.558587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-resep-nenek.md",
+      "title": "Revolusi Kuliner di Alun-Alun yang Tertunda",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.559561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-restoran.md",
+      "title": "Revolusi Gastronomi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.560112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-ribuan-akun-gmail.md",
+      "title": "Konspirasi Akun Gmail di Alun-Alun Kampung Sembarang",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.560112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-robot.md",
+      "title": "Parade Robot di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.561116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-rumah-kosong.md",
+      "title": "Misteri Alun-Alun dan Rumah yang Hanya Kosong di Hari Selasa",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.561684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-rusa.md",
+      "title": "Rencana Rusa dan Alun-Alun yang Hampir Sempurna",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.561684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Alun-Alun yang Terlupakan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.562730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Pencabut Rumput di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.562730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sarung-tangan.md",
+      "title": "Alun-Alun yang Tiba-Tiba Penuh Sarung Tangan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.563832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-science-fiction.md",
+      "title": "Misteri Mesin Waktu Taman Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.563832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-sejarah.md",
+      "title": "Misteri Alun-Alun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.565143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Alun-Alun yang Terlalu Multifungsi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.565143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-selfie.md",
+      "title": "Misteri Selfie Peradaban di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.566179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-semak-belukar.md",
+      "title": "Konspirasi Semak Belukar dan Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.567314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-semboyan-perusahaan.md",
+      "title": "Revolusi Alun-Alun dan Semboyan yang Mempesona",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.567314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-senapan-mainan.md",
+      "title": "Duel Terakhir di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.568318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-seniman-jalanan.md",
+      "title": "Festival Lukisan Wajah yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.569590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Alun-Alun Penuh Misteri",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.569590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sepatu-roda.md",
+      "title": "Sepatu Roda, Alun-Alun, dan Kompetisi Paling Tidak Masuk Akal di Kota Ini",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.570594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel di Alun-Alun Wonosari",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.570594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-serangan-hama.md",
+      "title": "Strategi Nyamuk dan Misteri Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.571762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-serangga.md",
+      "title": "Di Alun-Alun Kota Para Penghuni Kecil",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.571762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-siaran-radio.md",
+      "title": "Gelombang Misterius di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.573097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-sinar-laser.md",
+      "title": "Laser dan Alun-Alun yang Lupa Tujuan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.573097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-singkongubi.md",
+      "title": "Misteri Singkong di Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.573097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sinyal-asap.md",
+      "title": "Hari Ketika Sinyal Asap Mengalahkan Internet",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.574097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sirkus.md",
+      "title": "Sirkus di Tengah Alun-Alun yang Lupa Tujuan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.574097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sistem-operasi-DOS.md",
+      "title": "Revolusi Teknologi di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.575387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-sketsa-wajah.md",
+      "title": "Misteri Alun-Alun dan Sketsa Wajah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.575914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-skripsi-mahasiswa.md",
+      "title": "Skripsi Sang Mahasiswa dan Misteri Alun-Alun yang Tak Kunjung Berubah",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.576393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-soto-jenis-baru.md",
+      "title": "Revolusi Soto di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.576393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sound-effects.md",
+      "title": "Alun-Alun dan Orkestra Suara Misterius",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.577395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-spidol-warna.md",
+      "title": "Kejadian Absurd di Alun-Alun dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.577395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Patung yang Tak Pernah Ada di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.577395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing di Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.578870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-suara-bising.md",
+      "title": "Misteri Akbar Kompetisi Paduan Suara Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.578870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-suara-jangkrik.md",
+      "title": "Misteri Kompetisi Jangkrik di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.578870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sumber-energi.md",
+      "title": "Alun-Alun Misterius dan Energi Terpendam",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.580354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-sumpit.md",
+      "title": "Misteri Sumpit di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.580354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-sungai.md",
+      "title": "Kisah Sungai Misterius di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.581514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-sunyi-senyap.md",
+      "title": "Misteri Sunyi di Alun-Alun yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.581514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-supermarket.md",
+      "title": "Operasi Rahasia di Antara Rak dan Bangku Taman",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.582514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-supernova-bintang.md",
+      "title": "Konspirasi Supernova di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.583106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-surat-dalam-botol.md",
+      "title": "Misteri Botol di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.583106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-surplus-panen.md",
+      "title": "Panen Melimpah dan Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.584358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-suvenir-wisata.md",
+      "title": "Misteri Akik Raksasa di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.584358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-taman-bunga-liar.md",
+      "title": "Kompetisi Taman Bunga Liar dan Bencana Kecil di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.584358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.585916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tanaman-karnivora.md",
+      "title": "Revolusi Botani di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.585916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tanaman-langka.md",
+      "title": "Misteri Alun-Alun dan Tanaman yang Terlalu Langka",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.586917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Alun-Alun yang Menjadi Laboratorium",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.587511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.587511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.588514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tarian-hujan.md",
+      "title": "Misteri Tarian Hujan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.588514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tas-belanja.md",
+      "title": "Misteri Tas Belanja di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.588514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tata-bahasa.md",
+      "title": "Insiden Tata Bahasa di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.589796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-teka-teki.md",
+      "title": "Misteri Alun-Alun dan Jam Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.589796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-telegram.md",
+      "title": "Konspirasi Telegram di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.590848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-telepati.md",
+      "title": "Pengakuan Telepati di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.590848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.591848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tenaga-nuklir.md",
+      "title": "Alun-Alun Nuklir dan Misteri Kandang Ayam",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.591848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-teropong.md",
+      "title": "Misteri Teropong di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.591848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-tersandung.md",
+      "title": "Misteri Sandungan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.593133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tidur.md",
+      "title": "Misteri Tidur Massal di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.594136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.594136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tokoh-figuran.md",
+      "title": "Kehebohan di Alun-Alun yang Tak Terduga",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.594136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Alun-Alun yang Menolak Persetujuan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.595556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-traktiran.md",
+      "title": "Konspirasi Makaroni di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.595556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-traktor.md",
+      "title": "Traktor Yang Menolak Diparkir di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.596590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-trenggiling.md",
+      "title": "Misteri Trenggiling di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.597154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-tulisan-sandi.md",
+      "title": "Misteri Surat Rahasia di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.597154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-turis-dari-planet-lain.md",
+      "title": "Alun-Alun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.598156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-udara-pegunungan.md",
+      "title": "Kejadian Aneh dalam Alun-Alun Pegunungan",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.598567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.598567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-vampir.md",
+      "title": "Vampir di Alun-Alun yang Salah Pilih Lokasi",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.599559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-vitamin-C.md",
+      "title": "Persekongkolan Jeruk di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.600226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-waktu.md",
+      "title": "Keajaiban Waktu di Alun-Alun Kota",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.600776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-warung-pojok.md",
+      "title": "Misteri Kursi Plastik yang Hilang di Alun-Alun",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.601343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alun-alun-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Pertemuan Rahasia di Alun-Alun Purnama",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.601902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-wisata-alam.md",
+      "title": "Misteri Pemandu Wisata yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.602504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-wisata-kota.md",
+      "title": "Misteri Panduan Wisata yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.602504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-zebra.md",
+      "title": "Zebra yang Menunggu Tiket Parkir",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.603563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun-zombie.md",
+      "title": "Zombifikasi Akut di Alun-Alun Kota Waringin",
+      "path": "chatgpt/benda/Alun-alun/alun-alun-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.603563+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1781,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1781,
+  "lastUpdated": "2025-05-09T03:20:24.495007+00:00"
+}

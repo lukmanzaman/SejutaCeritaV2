@@ -1,0 +1,3512 @@
+{
+  "name": "Drum (Alat Musik)",
+  "path": "chatgpt/benda/Drum (Alat Musik)",
+  "files": [
+    {
+      "name": "drum-alat-musik-Ayam.md",
+      "title": "Festival Drum dan Ayam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.906424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Balon-Udara.md",
+      "title": "Kompetisi Balon Udara Dan Orkestra Drum Terbang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.907910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Ban-Bekas.md",
+      "title": "Keberisikan Simfoni Drum dan Ban Bekas",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.908564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Bantal-Guling.md",
+      "title": "Ketukan Ritmis dan Perang Bantal yang Tidak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.908564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Batu-Bata.md",
+      "title": "Batu Bata dan Simfoni Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.909730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Bawang-Putih.md",
+      "title": "Festival Drum dan Bawang Putih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.909730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Bebek.md",
+      "title": "Konser Bebek dan Keanehan di Balik Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.910864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Beras.md",
+      "title": "Konser Drum dan Beras: Sebuah Karya Seni yang Meledak di Tengah Sawah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.910864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Botol-Kaca.md",
+      "title": "Kehidupan Rahasia Klub Perkusi Tertutup",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.911866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Buku-Catatan.md",
+      "title": "Petualangan Drum dan Buku Catatan di Tengah Kompetisi Memasak",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.911866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Bunga-Mawar.md",
+      "title": "Misteri Sabuk Drum dan Mawar Perjalanan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.911866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Cendol.md",
+      "title": "Kompetisi Drum dan Cendol Terbesar di Asia Tenggara",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.913350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Cermin.md",
+      "title": "Klub Drum dan Cermin yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.913350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Cokelat-Batangan.md",
+      "title": "Kompetisi Drum dan Dapur Rahasia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.914371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Daftar-belanja.md",
+      "title": "Ketika Drum dan Daftar Belanja Menjadi Biang Masalah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.915038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Dasi-Kupu-kupu.md",
+      "title": "Misteri Kompetisi Drum dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.915534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Donat.md",
+      "title": "Kompetisi Drum dan Donat: Siapa yang Lebih Mengenyangkan?",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.916325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Drama-Radio.md",
+      "title": "Konspirasi di Balik Ketukan Drum Radio",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.916325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Ember-air.md",
+      "title": "Festival Ritme Ember dan Drum yang Tak Terlupakan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.917354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Gamelan.md",
+      "title": "Kompetisi Musik Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.917354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Gelas.md",
+      "title": "Kompetisi Musik Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.918392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Gudang.md",
+      "title": "Konspirasi Gudang Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.918392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Halaman-rumah.md",
+      "title": "Simfoni Aneh di Halaman Depan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.919401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Ikan-tuna.md",
+      "title": "Kompetisi Memasak Tuna dengan Iringan Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.919955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Jalan-Setapak.md",
+      "title": "Kompetisi Drum di Jalan Setapak yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.920494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Jam-Dinding.md",
+      "title": "Konser Jam Dinding dan Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.920987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Jendela.md",
+      "title": "Simfoni Kekacauan di Balik Jendela",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.920987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Jeruk.md",
+      "title": "Ketika Festival Jeruk Bertemu Kompetisi Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.921988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kacang.md",
+      "title": "Kompetisi Drum dan Kacang Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.921988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Kalkulator.md",
+      "title": "Kompetisi Drum dan Kalkulator di Balik Toko Fotokopi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.921988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kambing.md",
+      "title": "Festival Drum dan Kambing di Lembah Bulu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.923381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Kasur.md",
+      "title": "Kasur yang Memukul Ritme Kehidupan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.923381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kebun-binatang.md",
+      "title": "Konser Drum Spesial di Sangkar Burung Flamingo",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.924479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Keju.md",
+      "title": "Kompetisi Keju Berdentum: Antara Ritme dan Rennet",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.924479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kendi-Tanah-Liat.md",
+      "title": "Festival Kendi dan Drum: Sebuah Kekacauan Tradisional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.925925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kentang-Goreng.md",
+      "title": "Konser Terbesar yang Pernah Gagal Karena Kentang Goreng",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.925925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kerajinan-tangan.md",
+      "title": "Festival Kreasi Drum dan Seni Tangan Paling Aneh Sejagat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.926927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Keranjang.md",
+      "title": "Kompetisi Drum dan Keranjang Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.926927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kereta-Api.md",
+      "title": "Ketika Drummer dan Kereta Api Bertemu di Persimpangan Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.927980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kertas.md",
+      "title": "Simfoni Kertas dan Detak Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.928742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kipas-Angin.md",
+      "title": "Konser Musik yang Menantang Aerodinamika",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.929234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Kopi-Bubuk.md",
+      "title": "Festival Serius untuk Hal-hal yang Tidak Serius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.929234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Korek-Api.md",
+      "title": "Kompetisi Drum Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.930311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Kue-lebaran.md",
+      "title": "Misteri Serangan Drum dan Kue Lebaran",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.930853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Kunci-Gembok.md",
+      "title": "Festival Musik dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.930853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Lampu-Minyak.md",
+      "title": "Kompetisi Drum dan Lampu Minyak: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.931984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Lem-Uhu.md",
+      "title": "Kompetisi Drum dan Lem Uhu yang Mengubah Sejarah Musik Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.931984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Lilin.md",
+      "title": "Kompetisi Drum dan Lilin yang Melelahkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.931984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Lonceng.md",
+      "title": "Konser Kolosal di Desa Kecil",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.933407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Madu-Murni.md",
+      "title": "Festival Drum dan Madu: Sebuah Kekacauan Manis",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.933943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Mainan-Anak-anak.md",
+      "title": "Pertunjukan Drum Mainan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.933943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Mangga.md",
+      "title": "Kompetisi Drum dan Mangga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.934879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Meja.md",
+      "title": "Kompetisi Drum dan Meja: Sebuah Kisah Absurditas Modern",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.934879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Menu-sarapan.md",
+      "title": "Simfoni Omelet dan Konser Drum yang Tertunda",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.935789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Mie-Instan.md",
+      "title": "Festival Mie Instan dan Simfoni Perkusi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.936328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Nanas-Kaleng.md",
+      "title": "Detektif Drum dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.936328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Nyamuk.md",
+      "title": "Konser Paling Menggigit di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.936328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Obeng.md",
+      "title": "Festival Drum dan Obeng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.937411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Oreo.md",
+      "title": "Kompetisi Drum dan Oreo yang Tak Disangka-Sangka",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.937411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Pakan-Ternak.md",
+      "title": "Perjuangan Kompetisi Drum dan Pakan Ternak di Desa Sapi Berbunyi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.938641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Paku.md",
+      "title": "Kompetisi Drum dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.939694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Panci.md",
+      "title": "Kompetisi Drum dan Panci Paling Gila di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.940697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Patung.md",
+      "title": "Kompetisi Drum dan Patung di Balai Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.941318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Pelelangan.md",
+      "title": "Pelelangan Drum Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.941318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Permen-Karet.md",
+      "title": "Pertunjukan Drum Permen Karet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.941318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Piring.md",
+      "title": "Kompetisi Seni Drum dan Piring di Desa Piringan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.942644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Pisang.md",
+      "title": "Festival Pisang dan Drum Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.942644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Pohon-kelapa.md",
+      "title": "Festival Kelapa dan Simfoni yang Tak Dipahami",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.944037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Roti-Bakar.md",
+      "title": "Kompetisi Drum dan Roti Bakar yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.944037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Roti-Tawar.md",
+      "title": "Kompetisi Musik dan Sarapan: Sebuah Kegilaan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.945040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sabun.md",
+      "title": "Festival Sabun dan Drum yang Nyaris Masuk Buku Rekor",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.945573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sandal-Jepit.md",
+      "title": "Kompetisi Drum dan Sandal Jepit Nasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.945573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sapi.md",
+      "title": "Perkumpulan Drum dan Sapi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.946673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Sapu-Lidi.md",
+      "title": "Rahasia Konser Drum dan Sapu Lidi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.946673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Selai-Kacang.md",
+      "title": "Konser Drum dan Misteri Selai Kacang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.947890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Selang-Air.md",
+      "title": "Kompetisi Drum dan Selang Air yang Hampir Masuk Berita Utama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.948266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Semangka.md",
+      "title": "Kompetisi Drum dan Semangka: Sebuah Tragedi yang Lucu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.948849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sendok-garpu.md",
+      "title": "Kompetisi Musik Piring dan Perunggu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.949340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sepatu.md",
+      "title": "Kompetisi Irama Sepatu dan Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.949906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Setrika.md",
+      "title": "Festival Setrika dan Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.950460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sikat-Gigi.md",
+      "title": "Konspirasi Drum dan Sikat Gigi: Sebuah Misteri Kebersihan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.950460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Sisir.md",
+      "title": "Konser Aneh di Ruang Tamu Pak Kasan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.950460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Sofa.md",
+      "title": "Sofa yang Memimpin Parade Drum Terbesar di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.952063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Sosis.md",
+      "title": "Parade Drum dan Sosis yang Konyol",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.952063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Sprei.md",
+      "title": "Kompetisi Drum Sprei Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.953066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Susu-Kaleng.md",
+      "title": "Kompetisi Drum dan Susu Kaleng Internasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.953066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Tanaman-hias.md",
+      "title": "Kompetisi Drum dan Tanaman Hias Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.953066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Tas-Sekolah.md",
+      "title": "Konser Drum dan Tas Sekolah yang Mengubah Dunia Pendidikan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.954683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Teh-Hijau.md",
+      "title": "Kompetisi Drum dan Teh Hijau Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.955238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Telur-Asin.md",
+      "title": "Kompetisi Drum dan Telur Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.955725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Tempe-Bacem.md",
+      "title": "Orkestra Tempe Bacem dan Drum yang Terlalu Serius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.956193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Terompet.md",
+      "title": "Kompetisi Musik Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.956193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Topi-Jerami.md",
+      "title": "Kompetisi Musik Drum dan Topi Jerami yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.957604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Uang-receh.md",
+      "title": "Kompetisi Drum dan Uang Receh Terbesar di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.958347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Udang-Goreng.md",
+      "title": "Konser Udang Goreng dan Simfoni Satu Wajan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.958347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-Wortel.md",
+      "title": "Kompetisi Drum dan Wortel yang Mengguncang Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.959364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-Yoghurt.md",
+      "title": "Kompetisi Drum dan Yoghurt Antar Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.959921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-action-figure.md",
+      "title": "Kompetisi Drum dan Aksi Paling Kocak yang Pernah Ada",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.960455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-akrobat.md",
+      "title": "Sirkus Drum dan Akrobatik Terbesar yang Tidak Pernah Dimaksudkan untuk Terjadi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.960455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-akuarium.md",
+      "title": "Konser Akuarium dan Misteri Ritme Laut Dalam",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.961607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-album-foto.md",
+      "title": "Kompetisi Album Foto dan Drum Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.961607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-alien-miskroskopis.md",
+      "title": "Konser Tak Terlihat dan Alien yang Terlalu Kecil untuk Bertepuk Tangan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.962605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-alternatif-dari-internet.md",
+      "title": "Tarian Drum dan Mesin Pencari Alternatif",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.962605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-alun-alun.md",
+      "title": "Kompetisi Drum dan Misteri Alun-Alun yang Bergaung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.962605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-alur-cerita.md",
+      "title": "Kompetisi Drum dalam Kehidupan Sehari-Hari",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.963972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-anggota-DPR.md",
+      "title": "Rapat Paripurna dan Irama Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.964522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-angin-ribut.md",
+      "title": "Kompetisi Drum Paling Kacau di Bumi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.964522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-angin.md",
+      "title": "Kompetisi Drum Melawan Angin di Bukit Senandung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.965627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-anjing-laut.md",
+      "title": "Konser Eksperimental di Pesisir Selatan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.965627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-arsip-digital.md",
+      "title": "Misteri Drum Berkode Rahasia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.966629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-arsip-rahasia.md",
+      "title": "Keributan Drum dan Arsip Rahasia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.967240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-asam-cuka.md",
+      "title": "Kompetisi Drum dan Asam Cuka",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.967240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Drum dan Masalah yang Terbentur Ritme",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.968148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-audisi-superhero.md",
+      "title": "Kompetisi Pukulan Terakhir: Audisi Superhero dan Drum yang Memusingkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.968730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-awan-mendung.md",
+      "title": "Festival Hujan dan Drum yang Menolak Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.968730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ayam-goreng.md",
+      "title": "Kompetisi Drum Ayam Goreng Internasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.968730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-badai-salju.md",
+      "title": "Musim Dingin dan Ketukan Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.970152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bajak-laut.md",
+      "title": "Drum Kapten dan Bajak Laut dengan Ritme yang Tersesat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.971285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-baju-baru.md",
+      "title": "Kompetisi Drum dan Baju Baru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.971692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-baju-bekas.md",
+      "title": "Rahasia Baju Bekas dan Drum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.971692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-baju-hazmat.md",
+      "title": "Pertunjukan Drum Terakhir di Zona Karantina",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.972621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bakso.md",
+      "title": "Kompetisi Drum Bakso yang Mengubah Sejarah Kuliner Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.973125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-balsem-gosok.md",
+      "title": "Konspirasi Drum dan Balsem Gosok di Balik Kompetisi Musik Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.973758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-banjir.md",
+      "title": "Peristiwa Drum dan Banjir yang Tak Terelakkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.974321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kejadian Drum Elektrik dan Saringan Pasta Berlampu LED",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.974321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-barang-retro.md",
+      "title": "Klub Drum dan Dosa Retro",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.974321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Drum dan Bebek Karet Beraroma Bawang Jadi Solusi Bisnis",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.976197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-bayangan.md",
+      "title": "Konser Bayangan yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.976197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bedak-talkum.md",
+      "title": "Kompetisi Drum dan Bedak Talkum yang Mengubah Hidup",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.977126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-bekal-makanan.md",
+      "title": "Konser Bekal dan Irama Drum Tak Tertandingi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.977613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bekal-piknik.md",
+      "title": "Simfoni Piknik dan Kentang Goreng yang Terlupakan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.978142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-belalang.md",
+      "title": "Kompetisi Drum dan Belalang Terheboh di Kampung Serangga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.978659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-belanja-bulanan.md",
+      "title": "Konser Drum di Tengah Supermarket",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.978659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-benda-luar-angkasa-supermassive.md",
+      "title": "Orkestra Kosmis dan Misteri Drum Supermassive",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.979807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-berenang.md",
+      "title": "Kompetisi Drum Bawah Air yang Penuh Keajaiban",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.980332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-berita-dunia.md",
+      "title": "Dunia Dalam Irama Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.980846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-berjalan-mundur.md",
+      "title": "Kompetisi Jalan Mundur dan Drum Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.981418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-berkedip.md",
+      "title": "Kompetisi Berkedip dan Drum Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.982039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-berkemah.md",
+      "title": "Perkemahan Simfoni dan Misteri Drum yang Hilang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.982691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-berkeringat.md",
+      "title": "Festival Drum dan Misteri Basah yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.982691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-berlari.md",
+      "title": "Kompetisi Lari Sambil Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.982691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bernyanyi.md",
+      "title": "Orkestra Lantai Dua dan Konspirasi Drum Aneh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.984433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bersih-bersih-mingguan.md",
+      "title": "Klub Drum dan Perang Debu Mingguan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.984433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bersin.md",
+      "title": "Konser Drum dan Misteri Bersin yang Mengagumkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.985763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-beruang.md",
+      "title": "Konser Drum dan Beruang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.986387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bicara-cepat.md",
+      "title": "Kompetisi Drum Tercepat Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.986937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bintang-jatuh.md",
+      "title": "Drum Kosmik dan Rahasia Bintang Jatuh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.986937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bintang-laut.md",
+      "title": "Simfoni Misteri di Pantai Pasir Bintang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.988125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-biografi.md",
+      "title": "Biografi Seorang Drummer yang Tak Pernah Memukul Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.988642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bioluminescence.md",
+      "title": "Konser Cahaya yang Tidak Sengaja Terjadi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.989147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-biskuit.md",
+      "title": "Kompetisi Drum dan Biskuit Misterius di Desa Sajian",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.989677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-bisnis-kripto-abal-abal.md",
+      "title": "Skema Tabuhan Koin Digital",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.990277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-bola-plastik.md",
+      "title": "Kompetisi Drum-Bola Plastik Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.990827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-bonus-pembelian.md",
+      "title": "Drum dan Promo Ajaib yang Mengubah Nasib",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.990827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-buah-ara.md",
+      "title": "Festival Drum Buah Ara Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.992128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-buah-labu.md",
+      "title": "Kompetisi Drum Labu yang Menyulut Revolusi Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.993400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-buah-segar.md",
+      "title": "Kompetisi Drum Buah Segar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.994069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-budaya-amerika-americana.md",
+      "title": "Kompetisi Drum Terbesar di Kota Kecil",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.994673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-budaya-jepang.md",
+      "title": "Festival Taiko dan Misteri Ketukan yang Tak Berujung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.995275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-budaya-mesir-kuno.md",
+      "title": "Misteri Drum Dewa Perkusi di Lembah Nil",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.995826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-budaya-mesopotamia-kuno.md",
+      "title": "Suara Gendang dan Konspirasi Mesopotamia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.995826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-budaya-viking.md",
+      "title": "Ketukan Saga: Viking dan Drum yang Mengubah Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.995826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Drum untuk Kehidupan yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.997165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-bulan-purnama.md",
+      "title": "Konser Drum di Bawah Terang Bulan Purnama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.997165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-burung-bangau.md",
+      "title": "Kompetisi Drum dan Burung Bangau yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.998386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-burung-merak.md",
+      "title": "Konser Drum yang Hampir Menghancurkan Kebun Binatang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.999103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-burung-merpati-pos.md",
+      "title": "Konser Merpati dan Irama Perkotaan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.999602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-burung-pemakan-bangkai.md",
+      "title": "Kompetisi Drum dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:27.999602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-burung-unta.md",
+      "title": "Kompetisi Drummer Burung Unta dan Misteri Debu Perkusi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.000604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-cabai.md",
+      "title": "Festival Drum Cabai yang Menghanguskan Reputasi Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.001286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-catatan-kecil.md",
+      "title": "Persekongkolan Drum dan Catatan Kecil di Balik Layar Pertemuan Rahasia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.001286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-cegukan.md",
+      "title": "Konser Cegukan Kolosal",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.002390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konser Dramatik di Lembah Lothlórien",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.002390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-cerita-pendek.md",
+      "title": "Rahasia Dibalik Kompetisi Drum Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.003579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-cerobong-asap.md",
+      "title": "Rahasia Kompetisi Drum Cerobong Asap Tahunan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.003579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-daging-sapi-wagyu-termahal.md",
+      "title": "Kompetisi Drum Steak Wagyu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.004592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-danau.md",
+      "title": "Konferensi Drum Tepi Danau dan Rahasia Suara Misterius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.005153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-daur-ulang.md",
+      "title": "Klub Drum dan Misteri Sampah Logam",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.005680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-desain-font.md",
+      "title": "Kompetisi Drum dan Font Paling Gila di Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.006245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-desain-logo.md",
+      "title": "Kompetisi Desain Logo dan Drum yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.006245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-dinding-tembok.md",
+      "title": "Misi Rahasia di Balik Dinding Studio Musik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.006245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-donasisumbangan.md",
+      "title": "Konser Amal Bunyi Drum yang Mengguncang Dompet",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.007582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-dosen-filsafat.md",
+      "title": "Simfoni Logika dan Kekacauan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.007582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-drama-berseri.md",
+      "title": "Misteri Tabuhan Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.008972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-drama-sekolah.md",
+      "title": "Drama Sekolah dan Drum Pengubah Nasib",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.009483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ekonomi-global.md",
+      "title": "Simfoni Ekonomi Dunia yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.010041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ensiklopedia.md",
+      "title": "Ensiklopedia Drum dan Misteri Ketukan Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.010543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-es-krim.md",
+      "title": "Konser Drum dan Revolusi Es Krim",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.011106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-es-teh.md",
+      "title": "Kompetisi Drum dan Es Teh Terbesar di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.011597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-etalase-toko.md",
+      "title": "Konspirasi Drum dan Toko Sepatu yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.011597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-fairytaledongeng.md",
+      "title": "Sang Putri Drum dan Kerajaan Ketukan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.012599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-fans-club.md",
+      "title": "Fenomena Klub Penggemar Drum Terkecil di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.012599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-fenomena-pasang-surut.md",
+      "title": "Konser Pasang Surut Sang Penabuh Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.012599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-film-berbiaya-murah.md",
+      "title": "Drum, Film Murahan, dan Konspirasi Panci Bekas",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.013968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-film-kartun.md",
+      "title": "Konser Drum yang Diilhami oleh Film Kartun",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.013968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-firaun-mesir.md",
+      "title": "Konferensi Perkusi di Piramida Agung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.014969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-fosil.md",
+      "title": "Festival Fosil dan Drum: Sebuah Konser yang Mengguncangkan Zaman",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.014969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-funitur-jenis-baru.md",
+      "title": "Revolusi Meja Drum yang Mengubah Hidup",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.016263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-galaksi-bintang.md",
+      "title": "Konser Luar Angkasa dan Dilema Si Drummer",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.017281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-game-komputer.md",
+      "title": "Kompetisi Drum Digital dan Misteri Level Tersembunyi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.017281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-gang-kecil.md",
+      "title": "Lomba Drummer di Gang Sempit yang Tidak Sempit",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.018306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-garam-himalaya.md",
+      "title": "Kompetisi Garam Himalaya dan Drum Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.018306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gas-mulia.md",
+      "title": "Konser Gas Mulia dan Gangguan Irama di Aula Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.018306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gaun-malam.md",
+      "title": "Kompetisi Drum Gaun Malam Paling Bergengsi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.019734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-gaya-hidup-alternatif.md",
+      "title": "Ketika Drum Menjadi Filosofi Hidup",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.019734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gaya-potongan-rambut.md",
+      "title": "Ketukan Rambut dan Perangkap Salon",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.020702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gedung-bertingkat.md",
+      "title": "Persekongkolan Drum dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.021261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-gelembung-sabun.md",
+      "title": "Festival Gelembung Sabun yang Menggelegar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.021261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-geografi.md",
+      "title": "Persekongkolan Drum dan Peta Palsu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.022310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gerakan-lambat.md",
+      "title": "Kompetisi Drum Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.022882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gerhana-bulan.md",
+      "title": "Orkestra Bulan Purnama dan Misteri Ketukan Kosmik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.023442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-gerimis.md",
+      "title": "Konser Drum di Tengah Hujan Tipis yang Mengubah Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.023945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gitar.md",
+      "title": "Kompetisi Musik Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.023945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Drum dalam Kompetisi Terabsurd Tahun Ini",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.024943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-gosip-selebriti.md",
+      "title": "Drummer Misterius dan Skandal Selebriti yang Menggetarkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.024943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-gunung-berapi.md",
+      "title": "Festival Ritme Vulkanik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.024943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-halilintar.md",
+      "title": "Kompetisi Drum Halilintar di Lereng Gunung Kliwir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.026314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-halte-bus.md",
+      "title": "Drama di Halte Bus dan Misteri Drum Aneh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.026314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-hantu.md",
+      "title": "Drum Hantu di Studio Rekaman Tua",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.027565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-harapan.md",
+      "title": "Harapan dalam Ritme Drum yang Terlalu Serius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.027565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-harmonika.md",
+      "title": "Festival Musik dan Misteri Kafe Harmoni",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.028584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-harta-karun.md",
+      "title": "Misteri Perburuan Harta Karun dan Drum yang Berisik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.028584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-helm.md",
+      "title": "Kompetisi Helm Perkusif Tingkat Nasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.029668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-hewan-purba.md",
+      "title": "Festival Perkusi Trilobita",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.030221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-hujan-es.md",
+      "title": "Konser Hujan Es dan Masalah Ritme di Desa Paling Suram",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.030221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-hukum-fisika.md",
+      "title": "Konser Drum dan Hukum Gravitasi yang Tersinggung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.031568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-huruf-huruf-baru-di-alfabet.md",
+      "title": "Instrumen Rahasia dan Revolusi Alfabetik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.032396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-hutan-lebat.md",
+      "title": "Perburuan Drum Misterius di Hutan Ketapang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.032396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-hutan-yang-lebat.md",
+      "title": "Hutan yang Berdetak Irama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.033336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ikan-asin.md",
+      "title": "Kompetisi Drum dan Ikan Asin: Sebuah Festival yang Menyesakkan Hidung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.033336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ikan-hias.md",
+      "title": "Kompetisi Drum dan Ikan Hias Pertama di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.034302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-ikan-hiu.md",
+      "title": "Pertunjukan Drum Paling Mematikan di Laut Selatan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.034302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-ikan-mas.md",
+      "title": "Kompetisi Drum dan Ikan Mas yang Hampir Membuat Desa Ambruk",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.034302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-isi-dompet.md",
+      "title": "Koperasi Drum dan Dompet yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.035902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-isi-kulkas.md",
+      "title": "Konser Drum di Tengah Kulkas",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.035902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-isyarat-tangan.md",
+      "title": "Drum dan Isyarat Tangan dalam Kompetisi Rahasia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.036904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-iuran-warga.md",
+      "title": "Konser Drum untuk Dana Pembuatan Pagar Miring",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.036904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-jalan-buntu.md",
+      "title": "Drum dan Jalan Buntu yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.036904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-jasa-pencucian.md",
+      "title": "Drum dan Deterjen Sang Maestro",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.037905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Sang Pemukul Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.037905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-joged-dangdut.md",
+      "title": "Kompetisi Dangdut dan Konspirasi Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.038904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-junk-food.md",
+      "title": "Konser Drum dan Burger Tanpa Sengaja",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.038904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kabut-tebal.md",
+      "title": "Konser Kabut dan Rahasia Drum yang Hilang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.039997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kacamata-baca.md",
+      "title": "Konser Kacamata dan Ketukan Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.040573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kacamata.md",
+      "title": "Misteri Drum dan Kacamata Pembawa Malapetaka",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.040573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kaligrafi.md",
+      "title": "Kompetisi Drum Kaligrafi Nasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.041600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kamus.md",
+      "title": "Kompetisi Drum dan Kamus Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.042168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kantin-sekolah.md",
+      "title": "Kantin, Drum, dan Konspirasi Ayam Kari",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.042742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kantong-baju.md",
+      "title": "Kompetisi Drum dan Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.042742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kapal-karam.md",
+      "title": "Kapal Karam dan Kompetisi Drum di Tengah Laut",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.042742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kapal-pesiar.md",
+      "title": "Konser Drum Terhebat di Atas Laut",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.044000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kapal-selam.md",
+      "title": "Kapal Selam dan Drum yang Mengubah Sejarah Musik Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.044000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-karakter-NPC.md",
+      "title": "Peristiwa Tak Terduga di Kompetisi Drum Virtual",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.045266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kaset-pita.md",
+      "title": "Revolusi Drum dan Kaset Pita pada Kompetisi Musik Paling Ajaib di Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.045266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-keadaan-distopia.md",
+      "title": "Revolusi Drum di Negeri Tanpa Irama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.046325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-keadaan-utopia.md",
+      "title": "Simfoni Perkusi di Negeri Tanpa Ketukan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.046325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kebahagiaan.md",
+      "title": "Dilema Bahagia Seorang Penabuh Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.047530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kebijakan-pajak-baru.md",
+      "title": "Konser Drum dan Pajak yang Mengguncang Bangsa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.047530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kebingungan.md",
+      "title": "Kompetisi Drum Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.048549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kebosanan.md",
+      "title": "Konser Drum yang Membosankan di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.048549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kebun-sayur.md",
+      "title": "Ritme Kubis dan Ketukan Wortel",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.049574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kecambah.md",
+      "title": "Festival Ketukan Kecambah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.049574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kedinginan.md",
+      "title": "Kompetisi Drum Terdingin Sedunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.050880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kegalauan.md",
+      "title": "Rahasia Di Balik Ketukan Galau Sang Drummer",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.051414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kegiatan-merambah-pantai.md",
+      "title": "Perjalanan Epik Drum dan Pasir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.051986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kehabisan-persediaan.md",
+      "title": "Simfoni Kekacauan di Toko Alat Musik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.052545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kehausan.md",
+      "title": "Kompetisi Drum dan Kehausan di Desa Tak Bernama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.052545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kehidupan-santai.md",
+      "title": "Perkumpulan Minum Teh dan Drum Akustik Sabtu Pagi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.053577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kekenyangan.md",
+      "title": "Drummer yang Pensiun Karena Kebanyakan Makan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.054084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kelaparan.md",
+      "title": "Konser Tunggal untuk Perut Kosong",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.054649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kelelawar.md",
+      "title": "Konser Perkusi Malam di Gua Kelelawar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.055209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kelomanghermit-crab.md",
+      "title": "Kelas Drum Kelomang yang Revolusioner",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.055209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kendang-alat-musik.md",
+      "title": "Festival Musik dan Misteri Kendang Tak Berujung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.056182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kepanasan.md",
+      "title": "Kompetisi Drum dalam Sauna Terpanas di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.056182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kepiting.md",
+      "title": "Festival Kepiting Berirama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.056182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang-Kerang yang Menguasai Ritme",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.057916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-keripik.md",
+      "title": "Orkestra Keripik dan Drum yang Menggegerkan Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.057916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kerupuk.md",
+      "title": "Kompetisi Drum dan Kerupuk yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.058891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kesepian.md",
+      "title": "Keheningan Seorang Drummer",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.058891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kisah-petualangan.md",
+      "title": "Perburuan Drum Legendaris di Tengah Kota yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.059873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kliping-berita.md",
+      "title": "Konspirasi Drum dan Kliping Berita Misterius di Balik Turnamen Musik Antarkecamatan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.060484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-koboi.md",
+      "title": "Koboi Drum yang Kehilangan Ritme",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.060484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-koleksi-perangko.md",
+      "title": "Perangko yang Mengalahkan Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.061584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kombinasi-warna.md",
+      "title": "Festival Drum dan Warna yang Berakhir dengan Kejutan Cat Tumpah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.061584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-komputer-kuantum.md",
+      "title": "Drum dan Komputer Kuantum di Balik Kehidupan Rahasia Band Lokal",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.061584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kopi-instan.md",
+      "title": "Guru Musik, Drum, dan Kopi Instan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.063162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kosmetik.md",
+      "title": "Konferensi Heboh di Antara Drum dan Lipstik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.063162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kota-bawah-tanah.md",
+      "title": "Konser Bawah Tanah yang Menggetarkan Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.064163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kriteria-barang-mewah.md",
+      "title": "Konser Drum dengan Sentuhan Berlian",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.064163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kuda-terbang.md",
+      "title": "Festival Kuda Terbang dan Kompetisi Drum Terheboh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.065216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Drummer dan Ayam Lada Vulkanik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.065216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-kunang-kunang.md",
+      "title": "Perkumpulan Rahasia Pemukul Drum dan Penjaga Kunang-Kunang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.066251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kura-kura.md",
+      "title": "Festival Drum dan Kura-Kura",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.066251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-kursi-yg-nyaman.md",
+      "title": "Pertemuan Rahasia Perhimpunan Drum dan Kursi Nyaman",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.067338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-lagu-pengantar-tidur.md",
+      "title": "Konser Ritme Malam: Drum dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.067338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lampu-hemat-energi.md",
+      "title": "Kompetisi Drum Hemat Energi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.068367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-lapangan-kosong.md",
+      "title": "Kompetisi Drum di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.068367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-lauk-pauk.md",
+      "title": "Kompetisi Drum dan Sambal Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.068367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-laut-dalam.md",
+      "title": "Simfoni Laut Dalam yang Terlarang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.069805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lelucon.md",
+      "title": "Rahasia di Balik Konser Drum Teraneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.069805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-lemari-besi.md",
+      "title": "Konser Rahasia di Dalam Lemari Besi Bank",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.069805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-libur-panjang.md",
+      "title": "Libur Panjang dan Irama Kehidupan Seorang Drummer",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.071223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-lorong-bawah-tanah.md",
+      "title": "Persekutuan Komplotan Drumer Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.071223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lukisan-abstrak.md",
+      "title": "Kompetisi Drum dan Kanvas yang Mengubah Dunia Seni",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.072322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lukisan-gua.md",
+      "title": "Misteri Arkeolog dan Drum yang Tersesat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.072322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lumba-lumba.md",
+      "title": "Konser Lumba-Lumba dan Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.072322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-lupa.md",
+      "title": "Kompetisi Drum Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.073752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-makan.md",
+      "title": "Festival Sup dan Simbal yang Misterius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.073752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-makanan-fermentasi.md",
+      "title": "Festival Drum dan Fermentasi: Ketika Bunyi dan Aroma Beradu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.074823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-mandi.md",
+      "title": "Konduktor Orkestra Sabun dan Drama Drum di Kamar Mandi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.074823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-manusia-masa-depan.md",
+      "title": "Mengapa Manusia Masa Depan Memiliki Fobia terhadap Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.075874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-manusia-purba.md",
+      "title": "Ketukan Masa Lalu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.075874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-marketing.md",
+      "title": "Revolusi Pemasaran Drum dan Kejadian Tak Terduga di Kota Palu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.075874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-martabak.md",
+      "title": "Festival Martabak dan Kompetisi Drum Terselubung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.076876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-mata-uang-kuno.md",
+      "title": "Konspirasi Drum dan Dinar Byzantium",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.076876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-matahari-terbenam.md",
+      "title": "Orkestra Matahari Terbenam",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.078178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-matahari-terbit.md",
+      "title": "Konser Matahari Terbit dan Pria dengan Drum yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.078178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-matematika.md",
+      "title": "Simfoni Logaritma yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.079311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-memasak.md",
+      "title": "Ketika Drum Menjadi Alat Masak",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.079311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-membaca-terbalik.md",
+      "title": "Misteri Toko Drum dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.080426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-membaca.md",
+      "title": "Perpustakaan dan Konser Drum yang Nyaris Membakar Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.080426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-mengantuk.md",
+      "title": "Konser Drum Kiamat yang Mengantuk",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.080426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-mengetik.md",
+      "title": "Festival Ketikan dan Konser Drum Satu Jari",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.081850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-menguap-ngantuk.md",
+      "title": "Suara Drum yang Menyebabkan Kantuk Massal",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.081850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-mental-baja.md",
+      "title": "Lomba Drum Paling Keras Sedunia dan Rahasia Mental Baja",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.082905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-mikroskop.md",
+      "title": "Konser Mikroskopik: Sebuah Petualangan Seni dan Sains yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.082905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-mimpi-buruk.md",
+      "title": "Drama Drum dan Mimpi Buruk Kompetisi Musik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.083966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-mimpi.md",
+      "title": "Maestro Drum dan Pabrik Mimpi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.084683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-miniatur-hewan-plastik.md",
+      "title": "Parade Miniatur Plastik dan Simfoni Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.085344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-minuman-non-alkohol.md",
+      "title": "Orkestra Soda Jeruk dan Konspirasi Ketukan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.085912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-minuman-soda.md",
+      "title": "Kompetisi Soda dan Simfoni Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.085912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-minyak-angin.md",
+      "title": "Konser Drum dan Aroma yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.086920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Teknologi Drummer yang Tidak Diminta",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.086920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Tabuhan dan Penyedap Rasa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.087861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-mumi-mesir.md",
+      "title": "Tabuhan Misteri di Museum Terdalam",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.087861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-musik-instrumental.md",
+      "title": "Festival Drum yang Mengubah Dunia Musik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.088928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-musim-gugur.md",
+      "title": "Kompetisi Drum Musim Gugur yang Penuh Kejanggalan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.089435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-nada-musik.md",
+      "title": "Kompetisi Nada Paling Tidak Masuk Akal Sejagat Raya",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.089435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-nafsu-makan.md",
+      "title": "Kompetisi Drum dan Makan Secepat Kilat di Balai Desa Sukamaju",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.089435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-nasi.md",
+      "title": "Kompetisi Drum dan Nasi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.090923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-naskah-kuno.md",
+      "title": "Konspirasi Naskah Kuno dan Ritual Drum di Balik Ruang Pustaka",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.090923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-nelayan.md",
+      "title": "Konser Nelayan dan Simfoni Gelombang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.092064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-nostalgia.md",
+      "title": "Konduktor Kenangan dan Simfoni Drum yang Hilang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.092064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-novel-klasik.md",
+      "title": "Klub Novel dan Drum Rhapsodi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.093065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-obat-batuk-sirup.md",
+      "title": "Konser Drum dan Kode Rahasia Sirup Batuk",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.093065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-obat-nyamuk.md",
+      "title": "Festival Drum dan Nyamuk di Balik Bukit",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.094078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-olahraga-tinju.md",
+      "title": "Pertarungan Tinju Simfoni di Balik Tenda Sirkus",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.094612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-otak-yang-cerdas.md",
+      "title": "Konferensi Drum dan Otak Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.094612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Drum dan Kelinci Air Balap",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.095944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-papan-reklame.md",
+      "title": "Ketukan Drum dan Papan Reklame yang Salah Sasaran",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.095944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-paracetamol.md",
+      "title": "Ketukan Paracetamol dan Konser Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.096906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pasar-tradisional.md",
+      "title": "Konser Tak Terduga di Tengah Pasar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.096906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pedang-plastik.md",
+      "title": "Duel Epik di Balik Layar Festival Musik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.097898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pejalan-kaki.md",
+      "title": "Konspirasi Pejalan Kaki dan Drum di Perempatan Senyap",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.097898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pelangi-sore.md",
+      "title": "Kompetisi Drum di Bawah Pelangi Sore",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.098901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pembaca-berita.md",
+      "title": "Reporter dan Drum yang Mengancam Kesunyian Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.098901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-penemuan-bersejarah.md",
+      "title": "Skandal Drum Antik Napoleon dan Misteri Ketukan Hilang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.098901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pengetahuan-trivia.md",
+      "title": "Konser Drum Penuh Trivia di Balik Ketukan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.100477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-penggemukan-ternak.md",
+      "title": "Akademi Spesialis Drum untuk Sapi Super Gemuk",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.100477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-penghuni-apartemen.md",
+      "title": "Konser Drum Jam Tujuh Pagi di Apartemen Bertingkat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.101397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-penghuni-gua.md",
+      "title": "Ketika Drum Mengubah Sejarah Penghuni Gua",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.101920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-penjual-kaki-lima.md",
+      "title": "Konspirasi Drum dan Bakso di Tengah Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.101920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-penyakit-karangan.md",
+      "title": "Klinik Drum dan Sindrom Ketukan Tak Terkendali",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.102914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-penyu.md",
+      "title": "Sekolah Drum Bawah Laut dan Penyu yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.103487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perang-makanan.md",
+      "title": "Konser Piringan Saus: Revolusi Ritim dan Spaghetti",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.103487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perayaan-tahun-baru.md",
+      "title": "Konspirasi Drum Malam Tahun Baru",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.104491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Sang Drummer Ajaib",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.104491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-perbaikan-rumah.md",
+      "title": "Renovasi Ritmis di Rumah Pak Godot",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.105737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Percabangan dan Drum Tanpa Henti",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.106362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perikanan.md",
+      "title": "Kompetisi Drum dan Ikan Tercepat di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.106984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perisa-makanan-buatan.md",
+      "title": "Festival Drum dan Perisa Makanan Buatan: Sebuah Kegagalan yang Menggelegar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.107502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-perjalaman-antariksa.md",
+      "title": "Perjalanan Luar Angkasa Bersama Drummer Paling Sial Sedunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.107502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-perjalanan-darat.md",
+      "title": "Perjalanan Mencari Bunyi Drum yang Tepat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.107502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-perjalanan-laut.md",
+      "title": "Ketukan Ombak dan Drama Drum yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.108940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-perjalanan-udara.md",
+      "title": "Ketukan Takdir di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.108940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-permainan-kartu.md",
+      "title": "Kompetisi Drum-Kartu di Balai Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.110024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-permainan-sulap.md",
+      "title": "Pertunjukan Sulap Terburuk yang Pernah Ada",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.110024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-permainan-ular-tangga.md",
+      "title": "Kompetisi Drum-Ular Tangga di Balai Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.111361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-permen-coklat.md",
+      "title": "Konser Drum dan Insiden Permen Coklat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.111876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-permen-rasa-baru.md",
+      "title": "Festival Permen dan Drum: Tabuhan Rasa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.112409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-persaingan-antar-kementrian.md",
+      "title": "Perang Drum di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.112926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-persilangan-hewan-antar-spesies.md",
+      "title": "Konser Drum Terheboh di Ladang Alpukat",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.112926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kompetisi Drum dan Lab Rahasia di Balik Kebun",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.114051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pesawat-antik.md",
+      "title": "Rahasia Drum Tua dan Pesawat Antik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.114051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pesta-tidak-jelas.md",
+      "title": "Konspirasi Drum dan Pesta Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.115052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-peta-dunia.md",
+      "title": "Kompetisi Drum Global dan Misteri Peta Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.115052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-petir-menyambar.md",
+      "title": "Sebuah Kompetisi Drum yang Menggelegar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.116025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-piano.md",
+      "title": "Kompetisi Musik Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.116541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pikiran.md",
+      "title": "Konser Drum Terakhir di Kepala Pak Joni",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.117060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pintu-gerbang.md",
+      "title": "Kompetisi Drum dan Pintu Gerbang Termegah di Dusun Bungah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.117060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-piring-terbang.md",
+      "title": "Festival Drum dan Piring Terbang yang Gagal Total",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.117060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pisau.md",
+      "title": "Konser Drum yang Berakhir di Dapur",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.118558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pistol-air.md",
+      "title": "Kompetisi Musik dan Kejahatan Pistol Air",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.118558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-pizza.md",
+      "title": "Festival Drum dan Pizza: Sebuah Petualangan Rasa dan Ritme",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.119584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-plester-luka.md",
+      "title": "Misteri Drum dan Plester Luka yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.120133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pohon-tertinggi.md",
+      "title": "Konser Tak Terduga di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.120647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-politik-nasional.md",
+      "title": "Konser Politik dan Simfoni Perdebatan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.120647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pomade.md",
+      "title": "Kompetisi Drum dan Pomade: Kisah Tentang Bunyi dan Kilau",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.121755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-poster-pengumuman.md",
+      "title": "Kompetisi Drum dan Poster Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.122272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-printer-makanan-3D.md",
+      "title": "Kompetisi Kuliner dan Kegilaan Irama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.122272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-procrastination.md",
+      "title": "Konser Drum yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.122272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-protein-shake.md",
+      "title": "Kompetisi Drum dan Protein Shake Terunik di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.123740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang dan Drum di Desa Kalapetok",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.123740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-putri-duyung.md",
+      "title": "Festival Laut dan Rahasia Irama Drummer Putri Duyung",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.124741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rakit.md",
+      "title": "Klub Drum Rakit dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.124741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rambu-lalu-lintas-baru.md",
+      "title": "Konser Drum dan Rambu Lalu Lintas Revolusioner",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.125811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rambut-palsu.md",
+      "title": "Persekongkolan Rambut Palsu dan Drum yang Mengejutkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.126399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ramuan-minuman.md",
+      "title": "Konser Drum dan Ramuan Rahasia yang Membingungkan Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.126399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-ransum-makanan.md",
+      "title": "Orkestra Ransum dan Sekte Drum Keabadian",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.126399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rasa-malas.md",
+      "title": "Konser Drum Terbengkalai dan Paradoks Kemalasan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.127743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rasa-penasaran.md",
+      "title": "Kekuatan Misterius Drum yang Tak Boleh Dipukul",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.127743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rasi-bintang.md",
+      "title": "Konser Kosmik di Bawah Langit Bintang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.129080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rawa-yang-seram.md",
+      "title": "Festival Rawa Berdentum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.129643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rejeki-nomplok.md",
+      "title": "Drummer yang Tidak Sengaja Jadi Miliarder",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.130140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-reklamasi-pantai.md",
+      "title": "Festival Drum dan Pasir Ajaib yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.130651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rempah-rempah.md",
+      "title": "Simfoni Drum dan Rahasia Dapur Berbumbu",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.131161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rental-kendaraan-aneh.md",
+      "title": "Klub Drum dan Mobil Sewa Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.131735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-resep-nenek.md",
+      "title": "Rahasia Resep Rahasia dan Ketukan Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.131735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-restoran.md",
+      "title": "Restoran Tertunda Irama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.131735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-ribuan-akun-gmail.md",
+      "title": "Kekacauan Ritmis di Balik Bisnis Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.133359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-robot.md",
+      "title": "Konser Drum yang Menghancurkan Logika",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.133359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-rumah-kosong.md",
+      "title": "Misteri Drum di Rumah Kosong",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.134361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-rusa.md",
+      "title": "Konser Rusa dan Misteri Ketukan Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.134724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sambal-pedas.md",
+      "title": "Sambal Pedas yang Mengalahkan Ritme",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.135335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Festival Drum dan Ninja Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.135335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Drum yang Mengguncang Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.136341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-science-fiction.md",
+      "title": "Misteri Ketukan Drum di Stasiun Luar Angkasa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.136341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sejarah.md",
+      "title": "Kasus Misterius Sejarah Drum Tua",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.137364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Drum untuk Penjahat Super yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.137906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-selfie.md",
+      "title": "Sehari yang Aneh di Kompetisi Drum dan Selfie Nasional",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.138503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-semak-belukar.md",
+      "title": "Konser Drum yang Mengubah Ekosistem",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.138503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-semboyan-perusahaan.md",
+      "title": "Revolusi Ritme di Balik Slogan Perusahaan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.139427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-senapan-mainan.md",
+      "title": "Kompetisi Drum dan Duel Mainan: Sebuah Kegilaan yang Tertata",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.139951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-seniman-jalanan.md",
+      "title": "Gendang Misteri di Sudut Jalan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.139951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Drum Fashionista yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.141368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sepatu-roda.md",
+      "title": "Festival Sepatu Roda dan Revolusi Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.141368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sepeda-onthel.md",
+      "title": "Persekutuan Rahasia Pemain Drum dan Onthel",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.141368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-serangan-hama.md",
+      "title": "Drum Perang Melawan Invasi Kecoak",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.142967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-serangga.md",
+      "title": "Festival Drum dan Serangga yang Mengejutkan Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.142967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-siaran-radio.md",
+      "title": "Drummer Misterius dan Frekuensi 101.7 FM",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.143969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sinar-laser.md",
+      "title": "Konser Tunggal Sinar Laser dan Drum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.144366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-singkongubi.md",
+      "title": "Kompetisi Drum dan Singkong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.144919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sinyal-asap.md",
+      "title": "Kompetisi Drum dan Sinyal Asap Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.144919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sirkus.md",
+      "title": "Sirkus Drum yang Mengguncang Kota",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.145847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sistem-operasi-DOS.md",
+      "title": "Simfoni DOS di Balik Drum yang Misterius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.145847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-sketsa-wajah.md",
+      "title": "Konser Kriminal Sang Drummer Misterius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.147165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-skripsi-mahasiswa.md",
+      "title": "Drummer Skripsi dan Simfoni Keterlambatan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.147531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-soto-jenis-baru.md",
+      "title": "Rahasia Soto Drum Festival yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.148117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sound-effects.md",
+      "title": "Orkestra Suara yang Menolak Diatur",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.148629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-spidol-warna.md",
+      "title": "Seni Menghancurkan Keheningan di Kompetisi Drum dan Spidol Warna",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.149130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Pabrik Drum dan Misteri Bunyi Aneh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.149671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing dan Drum yang Berbunyi Sendiri",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.149671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-suara-bising.md",
+      "title": "Orkestra Bising di Balik Gedung Tua",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.149671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-suara-jangkrik.md",
+      "title": "Konser Sunyi yang Menggemparkan Desa",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.151250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sumber-energi.md",
+      "title": "Ketukan Drum yang Menggetarkan Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.151250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sumpit.md",
+      "title": "Kompetisi Drum dan Sumpit yang Menggelikan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.152251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sungai.md",
+      "title": "Kompetisi Tabuh Drum Di Tengah Sungai",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.152777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-sunyi-senyap.md",
+      "title": "Kompetisi Drum Tersunyi di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.153355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-supermarket.md",
+      "title": "Konser Drum Impulsif di Lorong Supermarket",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.153355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-supernova-bintang.md",
+      "title": "Drum Kosmik dan Ledakan Besar yang Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.154322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-surat-dalam-botol.md",
+      "title": "Misteri Drum dan Surat Botol di Desa Pantai Karang Kocak",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.154322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-surplus-panen.md",
+      "title": "Konser Kolosal Drum dan Kentang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.155254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-suvenir-wisata.md",
+      "title": "Misteri Pendekar Drum dan Suvenir Kunci Gajah",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.155254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-taman-bunga-liar.md",
+      "title": "Rahasia Drum di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.155254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tambak-ikan.md",
+      "title": "Festival Drum dan Ikan: Keajaiban di Desa Tambak",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.156751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tanaman-karnivora.md",
+      "title": "Persekutuan Drum dan Tanaman Karnivora",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.157899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tanaman-langka.md",
+      "title": "Festival Tanaman dan Ketukan Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.159374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Drum dan Revolusi Tanaman Genetik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.160385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tanda-baca-tambahan.md",
+      "title": "Simfoni yang Terganggu oleh Tanda Titik Koma",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.161408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tanda-tangan.md",
+      "title": "Konspirasi Drummer dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.161913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tarian-hujan.md",
+      "title": "Orkestra Hujan di Tengah Pasar",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.162492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tas-belanja.md",
+      "title": "Konser Drum dan Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.163001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tata-bahasa.md",
+      "title": "Konser Drum dan Seminar Tata Bahasa di Aula Kacau",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.163761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-teka-teki.md",
+      "title": "Kompetisi Drum Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.163761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-telegram.md",
+      "title": "Konspirasi Drum dan Telegram yang Menggelikan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.163761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-telepati.md",
+      "title": "Kebisingan Pikiran dan Suara Drum yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.165179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-telur-mata-sapi.md",
+      "title": "Konser Kuliner yang Mengubah Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.165179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tenaga-nuklir.md",
+      "title": "Perdebatan Hangat Antara Drum dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.166244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-teropong.md",
+      "title": "Kompetisi Drum dan Teropong Paling Absurd di Desa Simpang",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.166907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tersandung.md",
+      "title": "Kompetisi Drum dan Tersandung Paling Absurd",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.167495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-tidur.md",
+      "title": "Ritme Tidur dan Misteri Drum Malam Hari",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.168007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-toko-buku-loak.md",
+      "title": "Simfoni Buku Bekas dan Ketukan Takdir",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.168007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tokoh-figuran.md",
+      "title": "Konser Drum yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.169009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Startup Drum-Digital yang Membawa Kekacauan Klik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.169009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-traktiran.md",
+      "title": "Konser Amal Penuh Kekacauan dan Traktiran Tak Terduga",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.169009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-traktor.md",
+      "title": "Kompetisi Drum dan Traktor Paling Absurd di Desa Pucuk Raya",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.170570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-trenggiling.md",
+      "title": "Trenggiling yang Terjebak dalam Kompetisi Drum",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.170570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-tulisan-sandi.md",
+      "title": "Misteri Pukul Dua Belas Ketukan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.170570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-turis-dari-planet-lain.md",
+      "title": "Turis Alien dan Kompetisi Drum yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.171766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-udara-pegunungan.md",
+      "title": "Festival Drum dan Udara Pegunungan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.171766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Drum Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.172891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-vampir.md",
+      "title": "Konser Tengah Malam dan Dentuman Klenik",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.172891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-vitamin-C.md",
+      "title": "Festival Jeruk dan Ketukan Aneh",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.173908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-waktu.md",
+      "title": "Ketukan Waktu yang Membingungkan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.174929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-warung-pojok.md",
+      "title": "Konser Drum Paling Ajaib di Warung Pojok",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.174929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Dunia Perkusi dan Rahasia Bulan Purnama",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.174929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-wisata-alam.md",
+      "title": "Drummer di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.176361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-wisata-kota.md",
+      "title": "Tur Kota yang Berakhir dengan Kompetisi Drum Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.176980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drum-alat-musik-zebra.md",
+      "title": "Festival Zebra dan Rahasia Drum yang Terlupakan",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.177556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "drum-alat-musik-zombie.md",
+      "title": "Irama Mayat Hidup di Tengah Kehidupan Modern",
+      "path": "chatgpt/benda/Drum (Alat Musik)/drum-alat-musik-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:28.177556+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1709,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1709,
+  "lastUpdated": "2025-05-09T03:21:15.340545+00:00"
+}

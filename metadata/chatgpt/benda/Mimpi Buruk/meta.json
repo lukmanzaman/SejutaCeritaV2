@@ -1,0 +1,3512 @@
+{
+  "name": "Mimpi Buruk",
+  "path": "chatgpt/benda/Mimpi Buruk",
+  "files": [
+    {
+      "name": "mimpi-buruk-Ayam.md",
+      "title": "Ayam yang Selalu Berlari dalam Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.754627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Balon-Udara.md",
+      "title": "Balon Udara dan Masalah Pikiran yang Mengembang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.755628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Ban-Bekas.md",
+      "title": "Ban Bekas dan Mimpi Buruk di Jalanan Hujan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.755628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Bantal-Guling.md",
+      "title": "Misteri Insomnia dan Bantal Guling Kecewa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.756839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Batu-Bata.md",
+      "title": "Batu Bata dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.756839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Bawang-Putih.md",
+      "title": "Klub Antimimpi dan Revolusi Bawang Putih",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.757843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Bebek.md",
+      "title": "Bebek Bebek di Tengah Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.757843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Beras.md",
+      "title": "Rahasia di Balik Mimpi Buruk dan Beras yang Melelahkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.757843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Botol-Kaca.md",
+      "title": "Botol Kaca dan Mimpi Buruk Terbesar Dalam Hidup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.759225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Buku-Catatan.md",
+      "title": "Mimpi Buruk yang Tertulis dengan Sangat Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.759225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Bunga-Mawar.md",
+      "title": "Mawar-Mawar di Tanah Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.759225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Cendol.md",
+      "title": "Hari di Mana Cendol Menjadi Penyebab Mimpi Buruk Terbesar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.760654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Cermin.md",
+      "title": "Refleksi Terakhir di Kamar 203",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.760654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Cokelat-Batangan.md",
+      "title": "Cokelat Batangan dan Teror Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.760654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Daftar-belanja.md",
+      "title": "Ketika Mimpi Buruk Bertemu Daftar Belanja",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.761657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Dasi-Kupu-kupu.md",
+      "title": "Malam di Balik Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.761657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Donat.md",
+      "title": "Klub Donat dan Misteri Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.762995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Drama-Radio.md",
+      "title": "Malam Pengakuan di Studio Radio",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.762995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Ember-air.md",
+      "title": "Ember Air dan Mimpi Buruk Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.764120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Gamelan.md",
+      "title": "Kompetisi Gamelan di Dalam Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.764120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Gelas.md",
+      "title": "Malam Gelas yang Membingungkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.765371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Gudang.md",
+      "title": "Gudang Penyimpan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.765371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Halaman-rumah.md",
+      "title": "Halaman yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.765371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Ikan-tuna.md",
+      "title": "Mimpi Tuna di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.766830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Kegelisahan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.766830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Jam-Dinding.md",
+      "title": "Jam Dinding dan Mimpi Buruk di Toko Reparasi Waktu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.767837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Jendela.md",
+      "title": "Mimpi Buruk di Balik Jendela",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.767837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Jeruk.md",
+      "title": "Jeruk Terakhir di Dunia dan Mimpi Buruk yang Tak Bisa Dikupas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.768862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kacang.md",
+      "title": "Kacang Kacau di Balik Tidur yang Tak Nyenyak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.768862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kalkulator.md",
+      "title": "Kalkulator Mimpi Buruk dan Rahasia di Balik Angka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.769869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kambing.md",
+      "title": "Sekolah Pengendali Mimpi Buruk dan Kambing Misterius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.769869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kasur.md",
+      "title": "Kasur Yang Memutuskan Takdir Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.771219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kebun-binatang.md",
+      "title": "Mimpi Buruk di Kebun Binatang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.772249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Keju.md",
+      "title": "Keju Biru dan Malam Tanpa Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.773371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Klub Pengamat Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.774373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng dan Malam Tanpa Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.774373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kerajinan-tangan.md",
+      "title": "Kursus Merajut dari Neraka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.776517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Keranjang.md",
+      "title": "Keranjang Mimpi Buruk dan Seminar Produktivitas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.776517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kereta-Api.md",
+      "title": "Kereta Malam dan Kursi yang Selalu Hangat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.777673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kertas.md",
+      "title": "Malam Malapetaka di Kantor Fotokopi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.778903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Kipas-Angin.md",
+      "title": "Mimpi Buruk dan Kipas Angin di Balik Kompetisi Tidur Nasional",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.778903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Mimpi Buruk yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.780137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Korek-Api.md",
+      "title": "Korek Api dan Mimpi Buruk di Balik Kamar Terkunci",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.780137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Kue-lebaran.md",
+      "title": "Mimpi Buruk di Balik Kue Nastar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.781177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Kunci-Gembok.md",
+      "title": "Mimpi Buruk di Balik Kunci Gembok",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.781177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Mimpi Buruk yang Tak Terkendali",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.781177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Lem-Uhu.md",
+      "title": "Mimpi Buruk Lem Uhu dan Lomba Rekor Dunia Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.782193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Lilin.md",
+      "title": "Lilin Misterius dan Klub Tidur yang Tidak Biasa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.782193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Lonceng.md",
+      "title": "Lonceng Yang Tidak Pernah Berhenti Berdentang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.783219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Madu-Murni.md",
+      "title": "Madu Murni dan Mimpi Buruk yang Terlalu Serius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.783219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Mainan-Anak-anak.md",
+      "title": "Mainan yang Mengerti Ketakutan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.784243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Mangga.md",
+      "title": "Mangga Terakhir di Bumi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.784243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Meja.md",
+      "title": "Meja Amnesia di Tengah Susah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.785259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Menu-sarapan.md",
+      "title": "Sarapan Pagi yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.785259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Mie-Instan.md",
+      "title": "Sekolah Tinggi Mimpi Buruk dan Mie Instan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.785259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Nanas-Kaleng.md",
+      "title": "Mimpi Buruk Penggemar Nanas dan Misteri Kaleng yang Tertinggal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.786272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Nyamuk.md",
+      "title": "Petualangan Filosofis di Tengah Malam Bersama Nyamuk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.786272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Obeng.md",
+      "title": "Obeng Yang Mimpi Buruk Itu Nyata",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.787266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Oreo.md",
+      "title": "Kue Hitam di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.787885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Misteri Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.787885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Paku.md",
+      "title": "Pertemuan Misterius di Toko Paku 24 Jam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.788887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Panci.md",
+      "title": "Panci, Mimpi Buruk, dan Inspektur Paling Tidak Kompeten di Kota",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.788887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Patung.md",
+      "title": "Patung di Taman yang Menginspirasi Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.788887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Pelelangan.md",
+      "title": "Lelang Mimpi Buruk: Sebuah Komedi yang Tak Disangka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.790249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Permen-Karet.md",
+      "title": "Bencana Permen Karet dan Drama Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.790249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Piring.md",
+      "title": "Mimpi Buruk Sang Ahli Piring",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.791351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Pisang.md",
+      "title": "Pisang dalam Mimpi yang Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.791820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Rahasia Klub Tidur Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.792287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Roti-Bakar.md",
+      "title": "Roti Bakar dan Mimpi Buruk di Dapur Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.792287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Roti-Tawar.md",
+      "title": "Ketika Dunia Dihantui oleh Roti Tawar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.792287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sabun.md",
+      "title": "Sabun, Mimpi Buruk, dan Konspirasi Keharuman",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.793289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Sandal-Jepit.md",
+      "title": "Mimpi Buruk di Balik Sandal Jepit",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.794004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Sapi.md",
+      "title": "Peternakan Mimpi Buruk dan Sapi-Sapi yang Melek Hukum",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.794004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Klub Pecinta Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.794004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Selai-Kacang.md",
+      "title": "Selai Kacang dan Teror Jam 3 Pagi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.795354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Selang-Air.md",
+      "title": "Malam yang Buruk untuk Selang Air",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.795354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Semangka.md",
+      "title": "Malam di Balik Semangka dan Impian yang Salah Alamat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.795354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sendok-garpu.md",
+      "title": "Seminar Sendok Garpu dan Mimpi Buruk Terburuk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.796744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sepatu.md",
+      "title": "Malam Ketika Sepatu Itu Menghilang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.797188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Setrika.md",
+      "title": "Setrika dan Teori Konspirasi Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.797188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Sikat-Gigi.md",
+      "title": "Mimpi Buruk dan Keajaiban Pasta Gigi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.798091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sisir.md",
+      "title": "Misteri Sisir yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.798091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Sofa.md",
+      "title": "Sofa dan Mimpi Buruk yang Berujung di Klinik Psikologi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.798091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Sosis.md",
+      "title": "Sosis Misterius dan Mimpi Buruk Terselubung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.799093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Sprei.md",
+      "title": "Mimpi Buruk dan Sprei yang Bersekongkol",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.799821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Susu-Kaleng.md",
+      "title": "Ketika Tidur Menjadi Sebuah Kompetisi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.799821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Tanaman-hias.md",
+      "title": "Mimpi Buruk di Tengah Kebun Kaktus",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.799821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Tas-Sekolah.md",
+      "title": "Mimpi Buruk Tas Sekolah dan Rahasia Pelajaran Tambahan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.801329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Teh-Hijau.md",
+      "title": "Teh Hijau, Mimpi Buruk, dan Seekor Ayam yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.801329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Telur-Asin.md",
+      "title": "Klub Pecinta Telur Asin dan Mimpi Buruk Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.801329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Teror Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.802611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Terompet.md",
+      "title": "Harmoni Kekacauan di Balik Festival Terompet",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.802611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Topi-Jerami.md",
+      "title": "Mimpi Buruk Topi Jerami dan Klub Pemimpi Malam Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.803613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-Uang-receh.md",
+      "title": "Koin Misterius dan Mimpi Buruk yang Tak Berujung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.803941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Udang-Goreng.md",
+      "title": "Malam di Restoran Udang Goreng Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.803941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Wortel.md",
+      "title": "Misteri Wortel di Balik Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.805034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-Yoghurt.md",
+      "title": "Yoghurt dan Mimpi Buruk: Sebuah Dedikasi untuk Logika Absurd",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.805034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-action-figure.md",
+      "title": "Mimpi Buruk Kolektor Plastik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.806044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-akrobat.md",
+      "title": "Sirkus Insomnia dan Lompatan Fatal yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.806044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-akuarium.md",
+      "title": "Mimpi Buruk Akuarium",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.807045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-album-foto.md",
+      "title": "Mimpi Buruk di Balik Album Foto",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.807045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-alien-miskroskopis.md",
+      "title": "Ketika Alien Mikroskopis Menjadi Ahli Terapi Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.808139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-alternatif-dari-internet.md",
+      "title": "Klub Mimpi Buruk dan Algoritma Kuno",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.808139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-alun-alun.md",
+      "title": "Alun-Alun yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.809139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-alur-cerita.md",
+      "title": "Klub Insomnia dan Misteri Gigi yang Hilang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.809139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-anggota-DPR.md",
+      "title": "Mimpi Buruk di Ruang Sidang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.809139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-angin-ribut.md",
+      "title": "Angin Ribut, Mimpi Buruk, dan Kucing Bernama Karisma",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.810491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-angin.md",
+      "title": "Klub Angin dan Bencana Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.810869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-anjing-laut.md",
+      "title": "Klub Insomnia dan Konspirasi Anjing Laut",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.810869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-arsip-digital.md",
+      "title": "Arsip Digital dan Mimpi Buruk Karyawan Shift Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.811872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.812279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-asam-cuka.md",
+      "title": "Mimpi Buruk di Pabrik Asam Cuka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.812916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi dan Mimpi Buruk yang Tidak Berkesudahan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.813402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-audisi-superhero.md",
+      "title": "Audisi Superhero dan Trauma Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.813402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-awan-mendung.md",
+      "title": "Klub Diskusi Awan Mendung dan Mimpi Buruk yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.814404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ayam-goreng.md",
+      "title": "Ayam Goreng dan Kengerian Dini Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.814404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-badai-salju.md",
+      "title": "Ketika Badai Salju Mengklaim Kursi Direktur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.815551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bajak-laut.md",
+      "title": "Kapten Kacau dalam Mimpi Buruk Terburuk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.816013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-baju-baru.md",
+      "title": "Baju Baru Sang Raja Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.816013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-baju-bekas.md",
+      "title": "Mimpi Buruk di Bazaar Amal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.816963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-baju-hazmat.md",
+      "title": "Mimpi Buruk di Tengah Proyek Sanitasi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.816963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bakso.md",
+      "title": "Bakso dan Mimpi Buruk Terbesar dalam Sejarah Kuliner",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.816963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-balsem-gosok.md",
+      "title": "Mimpi Buruk di Balik Aroma Mentol",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.818255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-banjir.md",
+      "title": "Banjir Perpustakaan dan Mimpi Buruk tentang Buku-Buku yang Basah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.818255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mimpi Buruk dan Kursi Pijat Refleksi Jempol Elektrik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.819257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-barang-retro.md",
+      "title": "Koleksi Retro yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.819257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-barang-teraneh-yang-dijual-online.md",
+      "title": "Mimpi Buruk Pengiriman Paket Misterius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.819257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bayangan.md",
+      "title": "Bayangan yang Selalu Lebih Cepat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.820667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bedak-talkum.md",
+      "title": "Mimpi Buruk Bedak Talkum dan Pakar Analisis Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.820667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bekal-makanan.md",
+      "title": "Piknik di Tengah Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.820667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bekal-piknik.md",
+      "title": "Piknik Paling Menyedihkan yang Pernah Terjadi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.821971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-belalang.md",
+      "title": "Klub Insomnia dan Misteri Belalang Hijau",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.822550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-belanja-bulanan.md",
+      "title": "Sebuah Keranjang Belanja dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.822550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Kosmik dan Mimpi Buruk Supermassive",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.823460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-berenang.md",
+      "title": "Klub Berenang dan Teror Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.823460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-berita-dunia.md",
+      "title": "Mimpi Buruk Nasional dan Pesta Korupsi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.824671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-berjalan-mundur.md",
+      "title": "Mimpi Buruk di Jalanan Mundur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.824671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-berkedip.md",
+      "title": "Klub Kedip: Rahasia di Balik Mimpi Buruk yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.824671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-berkemah.md",
+      "title": "Tenda di Tengah Ketakutan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.825940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-berkeringat.md",
+      "title": "Saat Teriakan Mimpi Buruk Memecahkan Konferensi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.826637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-berlari.md",
+      "title": "Lari Pagi Menuju Kebangkitan Panik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.826637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bernyanyi.md",
+      "title": "Paduan Suara Insomnia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.827639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bersih-bersih-mingguan.md",
+      "title": "Sebuah Kebetulan yang Mencurigakan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.828051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bersin.md",
+      "title": "Malam Tanpa Henti di Klinik Alergi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.828051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-beruang.md",
+      "title": "Beruang yang Salah Alamat di Dunia Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.829053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bicara-cepat.md",
+      "title": "Pelajaran Memasak dan Mimpi Buruk di Dapur Kecil Nan Penuh Rahasia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.829053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bintang-jatuh.md",
+      "title": "Sebuah Bintang Jatuh yang Terjebak di Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.829053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bintang-laut.md",
+      "title": "Misi Tidak Mungkin: Bintang Laut dan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.830406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-biografi.md",
+      "title": "Biografi yang Mimpi Buruknya Lebih Populer dari Orangnya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.830406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bioluminescence.md",
+      "title": "Cahaya Nyala dan Mimpi Buruk di Balik Pintu Lemari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.831405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-biskuit.md",
+      "title": "Biskuit di Tengah Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.831405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-bisnis-kripto-abal-abal.md",
+      "title": "Bisnis Kripto dan Teror Tidur yang Membingungkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.832150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bola-plastik.md",
+      "title": "Bola Plastik dan Mimpi Buruk di Malam yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.832802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.833289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-buah-ara.md",
+      "title": "Klub Pecinta Buah Ara",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.833289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-buah-labu.md",
+      "title": "Labu-Labu Penuh Rahasia dan Mimpi Buruk yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.834291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-buah-segar.md",
+      "title": "Pasar Buah dan Mimpi Buruk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.834291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-budaya-amerika-americana.md",
+      "title": "Mimpi Buruk di Tengah Festival Pancake Nasional",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.835503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-budaya-jepang.md",
+      "title": "Kafe Mimpi Buruk Edisi Terbatas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.836074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-budaya-mesir-kuno.md",
+      "title": "Malam Horor di Simposium Firaun",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.836074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-budaya-mesopotamia-kuno.md",
+      "title": "Mimpi Buruk Seorang Ahli Arkeologi dan Festival Dewa Tertidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.836074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-budaya-viking.md",
+      "title": "Saga Mimpi Buruk dan Viking yang Terjebak di Pelajaran Memasak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.837506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Mengatasi Mimpi Buruk yang Membandel",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.838346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-bulan-purnama.md",
+      "title": "Malam Purnama dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.838346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-burung-bangau.md",
+      "title": "Bangau di Tengah Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.839294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-burung-merak.md",
+      "title": "Parade Merak dan Insomnia yang Tidak Diundang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.839294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-burung-merpati-pos.md",
+      "title": "Merpati Pos Dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.840631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-burung-pemakan-bangkai.md",
+      "title": "Petualangan di Tengah Seminar Pengelolaan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.841089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-burung-unta.md",
+      "title": "Mimpi Burung Unta yang Tidak Pernah Terbang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.841585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-cabai.md",
+      "title": "Cabai, Mimpi Buruk, dan Rahasia di Balik Sambal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.842076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-catatan-kecil.md",
+      "title": "Mimpi Buruk di Balik Catatan Kecil",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.842622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-cegukan.md",
+      "title": "Klub Cegukan dan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.843109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kafe Lembah Mordor dan Satu Cangkir Espresso Terlarang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.843614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-cerita-pendek.md",
+      "title": "Kafe Insomnia dan Lelang Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.843614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-cerobong-asap.md",
+      "title": "Mimpi Buruk dan Cerobong Asap yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.844634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-daging-sapi-wagyu-termahal.md",
+      "title": "Malam Panik di Restoran Wagyu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.845095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-danau.md",
+      "title": "Rahasia Danau yang Membuat Orang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.845095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-daur-ulang.md",
+      "title": "Malam Saat Sampah Menuntut Balas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.846097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-desain-font.md",
+      "title": "Desainer Font yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.846097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-desain-logo.md",
+      "title": "Klub Desain Logo dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.846881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-dinding-tembok.md",
+      "title": "Tembok yang Mengintip Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.846881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-donasisumbangan.md",
+      "title": "Mimpi Buruk Sumbangan Kursi Plastik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.846881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-dosen-filsafat.md",
+      "title": "Seminar Filosofi Tengah Malam dan Mimpi Buruk Berjudul \"Ubi Ayam Goreng\"",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.847884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-drama-berseri.md",
+      "title": "Kehidupan Tiga Puluh Tujuh Jam di Kantor Pengaduan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.847884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-drama-sekolah.md",
+      "title": "Klub Mimpi Buruk dan Sandwich Keju yang Terlalu Serius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.849189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-drum-alat-musik.md",
+      "title": "Ketukan Mimpi Buruk di Balik Panggung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.849189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ekonomi-global.md",
+      "title": "Mimpi Buruk tentang Ekonomi Global dan Lelucon Kopi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.850386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ensiklopedia.md",
+      "title": "Ensiklopedia Ajaib dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.850386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-es-krim.md",
+      "title": "Malam Panas dan Teror Es Krim Tiga Rasa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.850386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-es-teh.md",
+      "title": "Es Teh dan Mimpi Buruk di Balik Warung Pak Sastro",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.851699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-etalase-toko.md",
+      "title": "Toko Mimpi Buruk dan Bapak Berkacamata Tiga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.851699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-fairytaledongeng.md",
+      "title": "Pangeran yang Lupa Cara Bangun",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.852701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-fans-club.md",
+      "title": "Klub Pengagum Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.852701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Mimpi Buruk Seorang Ahli Pasang Surut",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.853701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-film-berbiaya-murah.md",
+      "title": "Festival Film Horor Lubang di Lantai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.854262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-film-kartun.md",
+      "title": "Malam Perburuan di Dunia Penuh Animasi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.854262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-firaun-mesir.md",
+      "title": "Firaun yang Tak Bisa Tidur Nyenyak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.855264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-fosil.md",
+      "title": "Fosil dan Mimpi Buruk di Kamar 8",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.855264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-funitur-jenis-baru.md",
+      "title": "Kursi Penguasa Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.856122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-galaksi-bintang.md",
+      "title": "Malam Galaksi dan Satu Kacang Ajaib",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.856639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-game-komputer.md",
+      "title": "Ketika Mimpi Buruk Menjadi Patch Terbaru Game Favoritmu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.856639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gang-kecil.md",
+      "title": "Gang Kecil dan Mimpi Buruk Sang Tukang Reparasi Jam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.857705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-garam-himalaya.md",
+      "title": "Garam Himalaya dan Mimpi Buruk yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.857705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gas-mulia.md",
+      "title": "Kompetisi Gas Mulia dan Mimpi Buruk di Malam Jumat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.857705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gaun-malam.md",
+      "title": "Gaun Malam yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.858877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gaya-hidup-alternatif.md",
+      "title": "Klub Insomnia dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.858877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gaya-potongan-rambut.md",
+      "title": "Kisah Tukang Cukur dan Mimpi Liar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.859879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gedung-bertingkat.md",
+      "title": "Lift yang Tidak Pernah Sampai ke Lantai Tujuan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.860215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gelembung-sabun.md",
+      "title": "Mimpi Buruk di Balik Buih Sabun",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.860215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-geografi.md",
+      "title": "Peta yang Selalu Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.861217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gerakan-lambat.md",
+      "title": "Lomba Lari Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.861217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gerhana-bulan.md",
+      "title": "Malam Di Bawah Gerhana yang Gagal Total",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.861217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gerimis.md",
+      "title": "Gerimis yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.862556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gitar.md",
+      "title": "Melodi Insomnia dan Klub Gitar Bawah Tanah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.862556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Mimpi Buruk yang Berbahaya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.862556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-gosip-selebriti.md",
+      "title": "Gosip, Mimpi Buruk, dan Celana yang Hilang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.864123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-gunung-berapi.md",
+      "title": "Gunung Berapi yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.864123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-halilintar.md",
+      "title": "Petir di Tengah Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.865125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-halte-bus.md",
+      "title": "Halte Bus Paling Menyeramkan yang Pernah Ada",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.865125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-hantu.md",
+      "title": "Ketika Mimpi Buruk Menjadi Masalah Legal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.865125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-harapan.md",
+      "title": "Mimpi Buruk Tentang Memenangkan Lotre",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.866126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-harmonika.md",
+      "title": "Harmonika dan Kejadian Aneh di Malam Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.867224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-harta-karun.md",
+      "title": "Misteri Peta Harta yang Tak Sengaja Dilukis dalam Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.867224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-helm.md",
+      "title": "Helm dan Mimpi Buruk Penghancur Reputasi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.867224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-hewan-purba.md",
+      "title": "Klub Tidur dan Dinosaurus yang Salah Paham",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.868531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-hujan-es.md",
+      "title": "Malam Hujan Es dan Teror Mesin Cuci",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.868531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-hukum-fisika.md",
+      "title": "Hari Dimana Gravitasi Memilih untuk Rehat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.869534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Mimpi dan Kesedihan Linguistik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.870849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-hutan-lebat.md",
+      "title": "Hutan Labirin dan Mimpi Buruk yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.870849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Panduan Bertahan Hidup untuk Pemimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.870849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-ikan-asin.md",
+      "title": "Mimpi Buruk dan Kenyataan Ikan Asin",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.871866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-ikan-hias.md",
+      "title": "Mimpi Buruk Pemelihara Ikan Hias",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.872580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ikan-hiu.md",
+      "title": "Hiu di Kolam Renang Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.872580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-ikan-mas.md",
+      "title": "Kursus Riset Mimpi Buruk dan Ikan Mas untuk Pemula",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.873612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-isi-dompet.md",
+      "title": "Dompet Misterius dan Mimpi Buruk Semalam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.873612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-isi-kulkas.md",
+      "title": "Ketika Mimpi Buruk Menyelinap ke Kulkas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.873612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-isyarat-tangan.md",
+      "title": "Seminar Mimpi Buruk dan Koreografi Tangan Rahasia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.874635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-iuran-warga.md",
+      "title": "Rapat Warga dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.874635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-jalan-buntu.md",
+      "title": "Mimpi Buruk di Persimpangan Jalan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.875662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-jasa-pencucian.md",
+      "title": "Mimpi Buruk dan Laundry Langganan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.875662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Karpet Baru Pak Umar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.876688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-joged-dangdut.md",
+      "title": "Joged Dangdut di Tengah Ketakutan Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.876688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-junk-food.md",
+      "title": "Mimpi Buruk di Kerajaan Camilan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.877704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kabut-tebal.md",
+      "title": "Kabut Eror dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.877704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kacamata-baca.md",
+      "title": "Kacamata Baca dan Klub Insomnia Suburban",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.878770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kacamata.md",
+      "title": "Kacamata Mimpi Buruk dan Sumpah Serapah di Pagi Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.878770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kaligrafi.md",
+      "title": "Mimpi Buruk Kaligrafi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.879794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kamus.md",
+      "title": "Kamus Ketakutan Malam Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.879794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kantin-sekolah.md",
+      "title": "Kantin Misterius dan Mimpi Buruk Jam Pelajaran",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.879794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kantong-baju.md",
+      "title": "Malam Tanpa Ujung dan Kantong Baju yang Tertukar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.880822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kapal-karam.md",
+      "title": "Kapal Karam dan Dilema Sepatu Basah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.881506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Prasmanan Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.881506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kapal-selam.md",
+      "title": "Kapten, Mimpi Buruk, dan Sandwich Tuna",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.881506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-karakter-NPC.md",
+      "title": "Mimpi Buruk Sang Operator Kafe Internet",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.882931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kaset-pita.md",
+      "title": "Kaset Pita yang Selalu Kembali",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.882931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-keadaan-distopia.md",
+      "title": "Komedi Tanpa Harapan di Antara Pabrik Cokelat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.883934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-keadaan-utopia.md",
+      "title": "Mimpi Buruk di Tengah Keindahan Kesempurnaan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.883934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kebahagiaan.md",
+      "title": "Klub Mimpi Buruk dan Kebahagiaan Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.883934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kebijakan-pajak-baru.md",
+      "title": "Pajak Mimpi Buruk dan Malam Tanpa Akhir",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.885322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kebingungan.md",
+      "title": "Konspirasi Kopi Dingin dan Misteri Kantong Plastik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.885322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kebosanan.md",
+      "title": "Boredom dalam Aroma Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.886142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kebun-sayur.md",
+      "title": "Kebun Sayur dan Mimpi Buruk yang Tumbuh Subur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.886142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kecambah.md",
+      "title": "Mimpi Buruk dan Kecambah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.887144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kedinginan.md",
+      "title": "Ketika Mimpi Buruk dan Kedinginan Bertemu di Antrean Pemanas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.887144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kegalauan.md",
+      "title": "Klub Mimpi Buruk dan Kopi Dingin",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.887895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kegiatan-merambah-pantai.md",
+      "title": "Merambah Pantai dan Teror Sesosok Kepiting",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.887895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kehabisan-persediaan.md",
+      "title": "Mimpi Buruk di Tengah Antrian",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.887895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kehausan.md",
+      "title": "Ketika Mimpi Buruk dan Kehausan Bertemu di Malam yang Sama",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.889326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kehidupan-santai.md",
+      "title": "Penjual Jus dan Mimpi Buruknya yang Menghibur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.889326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kekenyangan.md",
+      "title": "Malam Panjang di Restoran Tak Berujung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.890099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kelaparan.md",
+      "title": "Restoran Mimpi Buruk yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.890099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kelelawar.md",
+      "title": "Ketika Kelelawar Menjadi Konsultan Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.891305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kelomanghermit-crab.md",
+      "title": "Kelomang dan Kode Pos Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.891305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kendang-alat-musik.md",
+      "title": "Simfoni Ketakutan dan Kendang Misterius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.892278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kepanasan.md",
+      "title": "Seminar Keringat Abadi: Petualangan di Ruang Panas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.892278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kepiting.md",
+      "title": "Kursus Manajemen Mimpi dan Kepiting-Kepiting yang Terlalu Serius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.892278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Ketika Kerang Menjadi Konsultan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.893330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-keripik.md",
+      "title": "Keripik dari Alam Bawah Sadar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.893330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kerupuk.md",
+      "title": "Kerupuk yang Mengguncang Dunia Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.894333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kesepian.md",
+      "title": "Sarapan Sepi di Kafe Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.894333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kisah-petualangan.md",
+      "title": "Perjalanan Misterius Dalam Dunia Alarm Berdering",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.895333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kliping-berita.md",
+      "title": "Kliping Berita yang Memakan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.895829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-koboi.md",
+      "title": "Koboi dan Mimpi Buruk yang Tidak Kunjung Usai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.896409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-koleksi-perangko.md",
+      "title": "Perangko yang Menghantui Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.896409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kombinasi-warna.md",
+      "title": "Parade Warna di Kota Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.897325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-komputer-kuantum.md",
+      "title": "Komputer Kuantum yang Menghitung Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.897325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kopi-instan.md",
+      "title": "Kopi Instan dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.897325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kosmetik.md",
+      "title": "Kosmetik Anti-Mimpi Buruk dan Rahasia di Balik Namanya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.898336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kota-bawah-tanah.md",
+      "title": "Festival Mimpi Buruk di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.898336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kriteria-barang-mewah.md",
+      "title": "Mimpi Buruk di Butik Kemewahan Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.899661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kuda-terbang.md",
+      "title": "Mimpi Buruk di Balik Lintasan Kuda Terbang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.899661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kuliner-ekstrim.md",
+      "title": "Malam Dimana Chef Boris Memasak Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.900915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.900915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-kura-kura.md",
+      "title": "Kura-Kura, Mimpi Buruk, dan Teori Konspirasi di Kamar 214",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.901917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.901917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lagu-pengantar-tidur.md",
+      "title": "Lullaby Insomnia dan Parade Domba yang Tersesat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.903039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lampu-hemat-energi.md",
+      "title": "Malam Panas di Apartemen Berlampu Murah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.903039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Selalu Punya Cerita",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.903039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lauk-pauk.md",
+      "title": "Mimpi Buruk di Restoran Paling Rahasia di Kota",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.904042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-laut-dalam.md",
+      "title": "Seminar Anti-Mimpi Buruk di Dasar Laut",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.904816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lelucon.md",
+      "title": "Toko Sarapan Tengah Malam yang Membingungkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.904816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-lemari-besi.md",
+      "title": "Lemari Besi yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.905843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-libur-panjang.md",
+      "title": "Libur Panjang dan Mimpi Buruk yang Mengundang Tawa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.905843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-lorong-bawah-tanah.md",
+      "title": "Lorong di Bawah Kantor Pajak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.906860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lukisan-abstrak.md",
+      "title": "Galeri Mimpi dan Kecelakaan Estetika",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.906860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.907875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Mimpi Buruk di Kolam Renang Kota",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.907875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-lupa.md",
+      "title": "Klub Penyintas Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.908902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-makan.md",
+      "title": "Restoran Satu Malam yang Menawarkan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.908902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-makanan-fermentasi.md",
+      "title": "Fermentasi dan Mimpi Buruk: Petualangan di Dunia Aroma",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.909921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-mandi.md",
+      "title": "Mimpi Buruk Dan Filosofi Sabun Cair",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.909921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-manusia-masa-depan.md",
+      "title": "Masa Depan yang Terjebak dalam Kafein",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.910937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-manusia-purba.md",
+      "title": "Peneliti Purba dan Kopi Pahit di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.911950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-marketing.md",
+      "title": "Kampanye Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.911950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-martabak.md",
+      "title": "Martabak dan Mimpi Buruk Chef Taufik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.912970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-mata-uang-kuno.md",
+      "title": "Mimpi Buruk di Balik Koin Emas Tertua",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.913360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Kopi yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.913360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-matahari-terbit.md",
+      "title": "Matahari Terbit yang Membenci Pekerjaannya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.914362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-matematika.md",
+      "title": "Bilangan Prima dan Malapetaka Malam Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.914362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-memasak.md",
+      "title": "Memasak Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.914362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-membaca-terbalik.md",
+      "title": "Klub Insomnia dan Bukunya yang Terbalik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.915627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-membaca.md",
+      "title": "Klub Membaca dan Mimpi Buruk yang Tak Sengaja",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.915627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-mengantuk.md",
+      "title": "Klub Insomnia dan Kafe Kopi Terbalik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.917042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-mengetik.md",
+      "title": "Ketikan yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.917461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-menguap-ngantuk.md",
+      "title": "Klub Insomnia dan Misteri Mimpi Uap",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.917461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-mental-baja.md",
+      "title": "Klub Mimpi Buruk dan Kompetisi Mental Baja",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.917461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-mikroskop.md",
+      "title": "Mimpi Buruk Seorang Ahli Mikroskop",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.918463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-mimpi.md",
+      "title": "Malam-malam Tersesat di Negeri Bantal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.919244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-miniatur-hewan-plastik.md",
+      "title": "Malam Suram di Dunia Museum Miniatur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.919244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-minuman-non-alkohol.md",
+      "title": "Kopi Dekafein dan Klub Insomniak yang Terlalu Serius",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.920246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-minuman-soda.md",
+      "title": "Kekacauan Karbonasi dan Mimpi Buruk Penuh Buih",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.920246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-minyak-angin.md",
+      "title": "Malam di Bawah Teror Aroma Menthol",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.920246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Mimpi Buruk yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.921578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-msg-monosodium-glutamat.md",
+      "title": "Misteri Mimpi Buruk dan Konspirasi Monosodium Glutamat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.922109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-mumi-mesir.md",
+      "title": "Koper Misterius dan Kutukan Sarung Tangan Emas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.922109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-musik-instrumental.md",
+      "title": "Konser Mimpi Buruk di Aula Saraf Tepi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.922109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-musim-gugur.md",
+      "title": "Kerumitan Daun Gugur dan Misteri Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.923111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-nada-musik.md",
+      "title": "Konser Aneh di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.923917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-nafsu-makan.md",
+      "title": "Pesta Makan Malam yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.923917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-nasi.md",
+      "title": "Mimpi Buruk di Festival Nasi Nasional",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.924920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-naskah-kuno.md",
+      "title": "Rahasia Naskah Kuno dan Klub Tidur Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.924920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-nelayan.md",
+      "title": "Nelayan yang Takut dengan Ikan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.924920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-nostalgia.md",
+      "title": "Ketika Mimpi Buruk Merindukan Masa Lalu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.926196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-novel-klasik.md",
+      "title": "Klub Bacaan dan Mimpi Buruk Para Peresensi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.926196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Mimpi Buruk Sang Juara Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.926196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-obat-nyamuk.md",
+      "title": "Aroma Keajaiban di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.927490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-olahraga-tinju.md",
+      "title": "Arena Tinju dan Mimpi Buruk yang Terorganisir",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.927490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-otak-yang-cerdas.md",
+      "title": "Mimpi Buruk di Kepala yang Terlalu Pintar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.928492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Kura-Kura dan Siput dengan Taruhan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.928835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-papan-reklame.md",
+      "title": "Mimpi Buruk di Bawah Bayang-Bayang Papan Reklame",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.928835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-paracetamol.md",
+      "title": "Mimpi Buruk dan Paracetamol: Sebuah Hari yang Tak Pernah Diinginkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.929837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Mimpi Buruk yang Salah Alamat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.929837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pedang-plastik.md",
+      "title": "Pahlawan Plastik dan Mimpi Buruk Terbesar",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.930837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pejalan-kaki.md",
+      "title": "Jalan Setapak yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.931341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pelangi-sore.md",
+      "title": "Mimpi Buruk tentang Pelangi Sore",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.931341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pembaca-berita.md",
+      "title": "Berita Mimpi Buruk di Jam Tayang Perdana",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.932343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-penemuan-bersejarah.md",
+      "title": "Mimpi Buruk di Balik Penemuan Sandwich Abadi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.932343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pengetahuan-trivia.md",
+      "title": "Klub Mimpi Buruk dan Fakta Trivia yang Fatal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.933234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-penggemukan-ternak.md",
+      "title": "Program Diet Sapi dan Mimpi Buruk di Desa Glundung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.933234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-penghuni-apartemen.md",
+      "title": "Kosakata Baru di Apartemen 45B",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.933234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-penghuni-gua.md",
+      "title": "Klub Mimpi Buruk dan Dilema Penghuni Gua",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.934237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-penjual-kaki-lima.md",
+      "title": "Penjual Martabak dan Mimpi Buruk yang Menjadi Kenyataan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.934237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-penyakit-karangan.md",
+      "title": "Klinik Mimpi Buruk dan Diagnosa yang Membingungkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.934237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-penyu.md",
+      "title": "Penyu Insomnia dan Mimpi Buruk Kolosal",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.935547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perang-makanan.md",
+      "title": "Kekacauan di Kompetisi Kuliner Antar Desa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.936354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Komite Penyelesaian Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.936354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Mimpi Buruk Seorang Insinyur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.937356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perbaikan-rumah.md",
+      "title": "Renovasi Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.937356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petualangan Labirin Tanpa Akhir dan Tukang Pos yang Selalu Tersesat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.938164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perikanan.md",
+      "title": "Dunia Mimpi Buruk Nelayan dan Kompetisi Ikan Tercepat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.938164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-perisa-makanan-buatan.md",
+      "title": "Mimpi Buruk dan Rasa Stroberi yang Nyaris Tapi Tidak Sepenuhnya Stroberi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.938164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-perjalaman-antariksa.md",
+      "title": "Kapten Stres dan Mimpi Buruk Kapal Luar Angkasa",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.939551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perjalanan-darat.md",
+      "title": "Roadtrip Malam dengan Kelelawar Imajinasi yang Kelewat Ramai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.939551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perjalanan-laut.md",
+      "title": "Kapal Nelayan dan Mimpi Buruk Berantai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.939551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-perjalanan-udara.md",
+      "title": "Kabin Panik dan Masalah Kursi 32B",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.940895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-permainan-kartu.md",
+      "title": "Pertemuan Kartu Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.941606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-permainan-sulap.md",
+      "title": "Prestidigitas di Tengah Insomnia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.941606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-permainan-ular-tangga.md",
+      "title": "Tangga ke Atas Ular ke Bawah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.942609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-permen-coklat.md",
+      "title": "Permen Coklat dan Mimpi Buruk Terburuk Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.943054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-permen-rasa-baru.md",
+      "title": "Permen Ajaib dan Kosmos Rasa yang Mengganggu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.943054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Mengelola Mimpi Buruk Nasional",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.944056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-persilangan-hewan-antar-spesies.md",
+      "title": "Kompetisi Ternak Terhebat di Dunia Bawah Tanah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.944056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Gila dan Kebun dalam Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.944056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pesawat-antik.md",
+      "title": "Pesawat Antik dan Mimpi Buruk Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.945396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pesta-tidak-jelas.md",
+      "title": "Mimpi Buruk di Pesta Tanpa Nama",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.945396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-peta-dunia.md",
+      "title": "Peta Dunia dan Mimpi Buruk Seorang Kartografer",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.945396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-petir-menyambar.md",
+      "title": "Malam di Mana Petir Menyambar Logika",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.946787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-piano.md",
+      "title": "Konser Tengah Malam yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.947790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pikiran.md",
+      "title": "Seminar Mimpi Buruk dan Pikiran Terkurung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.950239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pintu-gerbang.md",
+      "title": "Pintu Gerbang Malam dan Misteri Supervisor yang Lupa Nama",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.950239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-piring-terbang.md",
+      "title": "Seminar Mimpi Buruk dan Piring Terbang: Sebuah Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.951253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pisau.md",
+      "title": "Pisau yang Selalu Muncul di Waktu yang Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.952333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pistol-air.md",
+      "title": "Pertarungan Epik Melawan Mimpi Buruk Berpistol Air",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.952333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pizza.md",
+      "title": "Lomba Pizza Terburuk di Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.953336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-plester-luka.md",
+      "title": "Mimpi Buruk di Balik Plester Luka",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.953336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-pohon-tertinggi.md",
+      "title": "Ketika Mimpi Buruk dan Pohon Tertinggi Bertemu di Hutan yang Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.954435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-politik-nasional.md",
+      "title": "Kabinet Bayangan di Balik Tirai Ketakutan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.954435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pomade.md",
+      "title": "Klub Pomade dan Insomnia yang Mencurigakan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.955462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-poster-pengumuman.md",
+      "title": "Pengumuman Mimpi Buruk di Papan Warna Neon",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.956161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-printer-makanan-3D.md",
+      "title": "Mimpi Buruk di Antara Lasagna Virtual",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.956967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-procrastination.md",
+      "title": "Hari Dimana Seluruh Dunia Tidak Melakukan Apapun",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.956967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-protein-shake.md",
+      "title": "Klub Protein Shake dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.956967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-pupuk-kandang.md",
+      "title": "Kandang, Mimpi Buruk, dan Tugas Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.959105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-putri-duyung.md",
+      "title": "Hari yang Sangat Tidak Produktif di Kolam Renang Kota",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.959605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rakit.md",
+      "title": "Rakit Rahasia dan Insomnia Paling Aneh di Tengah Danau",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.960098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rambu-lalu-lintas-baru.md",
+      "title": "Mimpi Buruk di Persimpangan Baru",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.960599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rambut-palsu.md",
+      "title": "Mimpi Buruk di Toko Rambut Palsu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.960599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-ramuan-minuman.md",
+      "title": "Ramuan Anti-Mimpi Buruk Dan Efek Sampingnya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.961607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ransum-makanan.md",
+      "title": "Ransum Mimpi Buruk dan Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.961607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-rasa-malas.md",
+      "title": "Klub Pemimpi Malas dan Misteri Kangen Minggu",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.962892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rasa-penasaran.md",
+      "title": "Mimpi Buruk di Balik Pintu Kamar 13",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.963410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rasi-bintang.md",
+      "title": "Klub Astronomi dan Kesialan Langit Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.963961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rawa-yang-seram.md",
+      "title": "Petualangan Tragis di Rawa yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.964530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rejeki-nomplok.md",
+      "title": "Kekayaan yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.964530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Mimpi Buruk Pak Quilan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.965441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rempah-rempah.md",
+      "title": "Hati-Hati dengan Bubuk Jintan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.965441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rental-kendaraan-aneh.md",
+      "title": "Petualangan di Balik Kantor Rental Mobil yang Terlalu Murah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.966655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-resep-nenek.md",
+      "title": "Malam Saat Nenek Menyusup ke Mimpi Burukku",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.966655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-restoran.md",
+      "title": "Restoran yang Hanya Membuka Saat Kau Tertidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.967556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-ribuan-akun-gmail.md",
+      "title": "Klub Insomnia dan Rahasia Ribuan Gmail",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.967556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-robot.md",
+      "title": "Robot Sempurna yang Tak Bisa Tidur Nyenyak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.968559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rumah-kosong.md",
+      "title": "Rumah Kosong dan Mimpi Buruk yang Salah Alamat",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.968559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-rusa.md",
+      "title": "Rusa di Taman Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.969415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sambal-pedas.md",
+      "title": "Sambal Pedas dan Mimpi yang Tak Terlupakan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.969415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Takut pada Bayangannya Sendiri",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.969415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sarung-tangan.md",
+      "title": "Sarung Tangan Misterius dan Mimpi Buruk Tak Berujung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.970964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-science-fiction.md",
+      "title": "Malam Panjang di Pabrik Keju Kosmik",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.970964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sejarah.md",
+      "title": "Perayaan yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.972226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Mimpi Buruk: Pelatihan Menjadi Supervillain yang Tertunda",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.972737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-selfie.md",
+      "title": "Mimpi Buruk Itu Ternyata Filter Selfie",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.973258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-semak-belukar.md",
+      "title": "Semak Belukar yang Membenci Tukang Kebun",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.973802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-semboyan-perusahaan.md",
+      "title": "Karyawan yang Tertidur di Kantor dan Makna Semboyan Perusahaan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.973802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-senapan-mainan.md",
+      "title": "Korban Mimpi Buruk dan Senapan Mainan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.974967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-seniman-jalanan.md",
+      "title": "Karya Seni yang Memburu Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.974967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sepatu-berhak-tinggi.md",
+      "title": "Mimpi Buruk Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.974967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sepatu-roda.md",
+      "title": "Sepatu Roda di Jalan Gelap yang Licin",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.975970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Mimpi Buruk Koperatif",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.975970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-serangan-hama.md",
+      "title": "Mimpi Buruk dan Perang Tikus yang Tidak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.977338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-serangga.md",
+      "title": "Pelajaran Hidup dari Ruang Entomologi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.977338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-siaran-radio.md",
+      "title": "Frekuensi Tertidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.977338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sinar-laser.md",
+      "title": "Mimpi Buruk di Klinik Terapi Cahaya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.978728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-singkongubi.md",
+      "title": "Mimpi Buruk dan Misteri Singkong yang Menghantui",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.978728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sinyal-asap.md",
+      "title": "Sinyal Asap dan Mimpi Buruk di Balik Bukit",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.979731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sirkus.md",
+      "title": "Sirkus yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.979731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sistem-operasi-DOS.md",
+      "title": "Sistem Operasi dan Hantu Layar Hitam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.979731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sketsa-wajah.md",
+      "title": "Mimpi Buruk Seorang Seniman Wajah yang Berlebihan Perfeksionis",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.981127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-skripsi-mahasiswa.md",
+      "title": "Skripsi dalam Labirin Tanpa Ujung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.981591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-soto-jenis-baru.md",
+      "title": "Mimpi Buruk di Warung Soto Tepi Jalan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.982124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sound-effects.md",
+      "title": "Konduktor Mimpi Buruk dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.982697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-spidol-warna.md",
+      "title": "Mimpi Buruk, Spidol Warna, dan Seminar Motivasi yang Salah Kaprah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.982697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Museum Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.982697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tengah Insomnia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.983734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-suara-bising.md",
+      "title": "Klub Insomnia dan Misteri Jam Dinding yang Tak Berdetak",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.984458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-suara-jangkrik.md",
+      "title": "Malam yang Terlalu Sunyi untuk Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.984963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sumber-energi.md",
+      "title": "Masalah Mimpi Buruk yang Berenergi Tinggi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.984963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-sumpit.md",
+      "title": "Mimpi Buruk di Restoran Mewah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.985965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sungai.md",
+      "title": "Hari Dimana Sungai Menuntut Haknya",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.986482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-sunyi-senyap.md",
+      "title": "Kucing Hitam, Kue Keju, dan Keheningan yang Membingungkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.986482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-supermarket.md",
+      "title": "Mimpi Buruk di Lorong Supermarket",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.986482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-supernova-bintang.md",
+      "title": "Klub Rahasia Para Pengidap Insomnia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.987738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-surat-dalam-botol.md",
+      "title": "Rahasia Pantai dan Mimpi yang Selalu Sama",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.987738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-surplus-panen.md",
+      "title": "Panen Terlalu Banyak dan Mimpi Buruk Pak Jono",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.988790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-suvenir-wisata.md",
+      "title": "Suvenir yang Menghancurkan Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.988790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-taman-bunga-liar.md",
+      "title": "Sebuah Taman yang Berbisik di Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.989736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tambak-ikan.md",
+      "title": "Kehidupan Rahasia di Balik Tambak Ikan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.989736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tanaman-karnivora.md",
+      "title": "Kebun Impian Malam: Antara Hortikultura dan Horor Tidur",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.990738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tanaman-langka.md",
+      "title": "Misteri Komunitas Botani dan Mimpi Buruk Cabai Paling Pedas",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.990738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Mimpi Buruk Manajer Kebun dan Tomat Berukuran Bola Bowling",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.990738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tanda-baca-tambahan.md",
+      "title": "Tanda Baca yang Menghantui Mimpi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.992059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tanda-tangan.md",
+      "title": "Malam Ketika Tanda Tangan Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.992059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tarian-hujan.md",
+      "title": "Ketika Mimpi Buruk Menjadi Koreografer",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.992059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tas-belanja.md",
+      "title": "Tas Belanja dan Mimpi Buruk yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.993536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tata-bahasa.md",
+      "title": "Seminar Tata Bahasa dan Mimpi Buruk yang Tak Pasti",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.993536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-teka-teki.md",
+      "title": "Labirin Teka-Teki dan Jam Alarm yang Menyeramkan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.994539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-telegram.md",
+      "title": "Telegram Paling Mengerikan di Abad Ini",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.994539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-telepati.md",
+      "title": "Klub Mimpi Buruk dan Sandwich Telepati",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.994539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-telur-mata-sapi.md",
+      "title": "Malam Panjang di Hotel Sarapan Pagi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.995831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tenaga-nuklir.md",
+      "title": "Proyek Nuklir dan Mimpi Buruk yang Salah Paham",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.995831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-teropong.md",
+      "title": "Teropong yang Membuat Orang Lari Pagi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.996897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tersandung.md",
+      "title": "Rasa Sakit Misterius dan Kejadian Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.997422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-tidur.md",
+      "title": "Klub Tidur dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.998299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Mimpi Buruk tentang Pustaka Rahasia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.998299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tokoh-figuran.md",
+      "title": "Mimpi Buruk di Balik Panggung",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.999368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Mimpi dan Tombol Setuju yang Nyaris Membinasakan Dunia",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.999368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-traktiran.md",
+      "title": "Mimpi Buruk Traktiran dan Rahasia di Balik Nasi Goreng Level 15",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.000370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-traktor.md",
+      "title": "Traktor di Tengah Kekacauan Pikiran",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.000370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-trenggiling.md",
+      "title": "Trenggiling di Tengah Lorong Suram",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.000370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-tulisan-sandi.md",
+      "title": "Catatan Cakar Ayam di Tengah Malam",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.001625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Mimpi Buruk di Kota Tenang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.001625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-udara-pegunungan.md",
+      "title": "Liburan ke Gunung dengan Bonus Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.001625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-ukiran-tangan.md",
+      "title": "Tangan yang Menorehkan Mimpi Buruk",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.002924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-vampir.md",
+      "title": "Klub Insomnia dan Vampir yang Terlalu Sopan",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.002924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-vitamin-C.md",
+      "title": "Mimpi Buruk dan Vitamin C dalam Kehidupan Sehari-Hari",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.003926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-waktu.md",
+      "title": "Waktu yang Selalu Salah",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.003926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-warung-pojok.md",
+      "title": "Malam di Warung Pojok dan Mimpi Buruk yang Berulang",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.003926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Pemimpi Buruk dan Seekor Werewolf yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.005240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-wisata-alam.md",
+      "title": "Liburan ke Gunung yang Berakhir di Pikiran",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.005240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-wisata-kota.md",
+      "title": "Tur Kota yang Hampir Membunuhmu (Secara Harfiah)",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.005240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mimpi-buruk-zebra.md",
+      "title": "Mimpi Buruk Zebra di Tengah Konspirasi Gelap",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.006599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mimpi-buruk-zombie.md",
+      "title": "Zombi, Mimpi Buruk, dan Parade Konyol di Balai Kota",
+      "path": "chatgpt/benda/Mimpi Buruk/mimpi-buruk-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:16.006599+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1785,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1785,
+  "lastUpdated": "2025-05-09T03:22:48.403399+00:00"
+}

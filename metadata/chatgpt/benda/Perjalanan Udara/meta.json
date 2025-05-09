@@ -1,0 +1,3512 @@
+{
+  "name": "Perjalanan Udara",
+  "path": "chatgpt/benda/Perjalanan Udara",
+  "files": [
+    {
+      "name": "perjalanan-udara-Ayam.md",
+      "title": "Ayam-Ayam Kelas Ekonomi: Sebuah Drama Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.291353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Balon-Udara.md",
+      "title": "Perjalanan Udara Paling Tidak Efisien dalam Sejarah Balon Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.291353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Ban-Bekas.md",
+      "title": "Maskapai Ban Bekas dan Misteri Kursi Penumpang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.292355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Bantal-Guling.md",
+      "title": "Maskapai dengan Kebijakan Bantal Guling",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.293677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Batu-Bata.md",
+      "title": "Saat Batu Bata Membuat Maskapai Penerbangan Panik",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.293677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Bawang-Putih.md",
+      "title": "Pesawat, Bawang Putih, dan Konspirasi Aroma",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.294705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Bebek.md",
+      "title": "Bebek, Pesawat, dan Misteri Koper yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.294705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Beras.md",
+      "title": "Maskapai Beras Terbang dan Masalah Kursi Kelas Premium",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.295660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Botol-Kaca.md",
+      "title": "Botol Kaca dan Teori Penerbangan Super Ekonomis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.296145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Buku-Catatan.md",
+      "title": "Perjalanan Udara dan Misteri Buku Catatan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.296670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Bunga-Mawar.md",
+      "title": "Mawar yang Terbang di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.296670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Cendol.md",
+      "title": "Cendol di Udara dan Masalah Gravitasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.296670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Cermin.md",
+      "title": "Penerbangan 402 dan Misteri Cermin Ajaib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.297944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Cokelat-Batangan.md",
+      "title": "Keanehan di Kabin Ekonomi dengan Cokelat Batangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.298500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menjadi Panduan Keselamatan Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.298989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Kebijakan Keamanan Bandara yang Terlalu Serius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.298989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Donat.md",
+      "title": "Donat yang Terbang Lebih Cepat dari Pesawat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.300001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Drama-Radio.md",
+      "title": "Drama Radio di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.300001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Ember-air.md",
+      "title": "Penerbangan Paling Basah dalam Sejarah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.300969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Gamelan.md",
+      "title": "Simfoni Maskapai Penerbangan Nusantara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.300969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Gelas.md",
+      "title": "Pilot yang Terobsesi Gelas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.300969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Gudang.md",
+      "title": "Kekacauan di Langit dan Gudang yang Tak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.302438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Halaman-rumah.md",
+      "title": "Kisah Perjalanan Udara dan Halaman Rumah yang Ajaib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.302438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Ikan-tuna.md",
+      "title": "Maskapai Tuna Terbang dan Misteri Bagasi Aroma Laut",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.303478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Jalan-Setapak.md",
+      "title": "Misteri Jejak Kaki di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.303478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Jam-Dinding.md",
+      "title": "Maskapai Terbang Tepat Waktu: Janji yang Terlalu Harfiah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.304551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Jendela.md",
+      "title": "Jendela Kelas Ekonomi yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.304551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Jeruk.md",
+      "title": "Jeruk yang Mendarat di Terminal C",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.305552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kacang.md",
+      "title": "Ketika Maskapai dan Kacang Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.305552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Kalkulator.md",
+      "title": "Perjalanan Udara dan Sebuah Kalkulator yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.305552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kambing.md",
+      "title": "Penerbangan 42 dan Kambing yang Menolak Mendarat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.306979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kasur.md",
+      "title": "Kasur Terbang dengan Harga Promo",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.307467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kebun-binatang.md",
+      "title": "Safari Terbang dan Misteri Tarsius yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.308012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Keju.md",
+      "title": "Maskapai Penerbangan dan Keju yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.308012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat yang Mengubah Peta Penerbangan Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.308921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kentang-Goreng.md",
+      "title": "Penerbangan Menuju Renyahnya Takdir",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.309551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kerajinan-tangan.md",
+      "title": "Pengrajin dan Pesawat yang Hampir Tidak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.309551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Keranjang.md",
+      "title": "Keranjang Misterius di Kabin Pesawat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.309551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Kereta-Api.md",
+      "title": "Petualangan Tiket Multi-Transportasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.310982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kertas.md",
+      "title": "Laksamana Udara dan Perang Kertas yang Terselip di Penerbangan Malam",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.310982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kipas-Angin.md",
+      "title": "Perjalanan Udara dan Kipas Angin sebagai Simfoni Kacau",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.310982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Kopi-Bubuk.md",
+      "title": "Penerbangan dan Misteri Aroma Kopi Bubuk",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.312274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Korek-Api.md",
+      "title": "Korek Api dan Konspirasi di Kursi 14B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.312274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Kue-lebaran.md",
+      "title": "Rahasia Kue Lebaran di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.313277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Kunci-Gembok.md",
+      "title": "Petualangan di Udara dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.313659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Lampu-Minyak.md",
+      "title": "Lampu Minyak di Kabin Penumpang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.314192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Lem-Uhu.md",
+      "title": "Penerbangan Terakhir dan Lem Uhu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.314192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Lilin.md",
+      "title": "Lilin dan Penerbangan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.314192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Lonceng.md",
+      "title": "Maskapai Lonceng dan Keanehan di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.315567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Madu-Murni.md",
+      "title": "Petualangan Madu di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.315567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Mainan-Anak-anak.md",
+      "title": "Misteri Pesawat dan Koper Berisik",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.315567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Mangga.md",
+      "title": "Maskapai Tangan Mangga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.316922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Meja.md",
+      "title": "Meja yang Selalu Tersesat di Bandara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.316922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Menu-sarapan.md",
+      "title": "Sarapan Misterius di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.316922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Mie-Instan.md",
+      "title": "Keajaiban Mie Instan di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.318236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Nanas-Kaleng.md",
+      "title": "Maskapai Penerbangan dan Nanas Kaleng",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.318236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Nyamuk.md",
+      "title": "Maskapai Nyamuk Terbang Tinggi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.318236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Obeng.md",
+      "title": "Obeng di Udara: Petualangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.319567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Oreo.md",
+      "title": "Sebuah Teori Revolusioner tentang Oreo dan Turbulensi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.319567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Pakan-Ternak.md",
+      "title": "Maskapai Ternak Terbang: Ketika Gandum Naik Kelas Bisnis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.320568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Paku.md",
+      "title": "Paku dan Keajaiban Penerbangan yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.320568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Panci.md",
+      "title": "Panci yang Terbang di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.321611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Patung.md",
+      "title": "Perjalanan Udara dan Patung yang Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.322345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Pelelangan.md",
+      "title": "Lelang Terbang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.322345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Permen-Karet.md",
+      "title": "Tabrakan Filosofis di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.323348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Piring.md",
+      "title": "Maskapai Piring Cepat: Menerbangkan Mimpi dan Makan Malam",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.323752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Pisang.md",
+      "title": "Pesawat Pisang dan Misteri Maskapai Tropikal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.324268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Pohon-kelapa.md",
+      "title": "Misteri Kelapa yang Terbang di Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.324268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Roti-Bakar.md",
+      "title": "Maskapai Roti Bakar dan Rahasianya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.324268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Roti-Tawar.md",
+      "title": "Roti Tawar dan Perjalanan Udara: Sebuah Petualangan Tepung dan Turbulensi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.325614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sabun.md",
+      "title": "Sabun Penerbangan dan Konspirasi di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.326122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sandal-Jepit.md",
+      "title": "Perjalanan Udara dan Sandal Jepit: Sebuah Kisah Penuh Ketidakmasukakalan yang Masuk Akal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.326627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sapi.md",
+      "title": "Sapi di Kabin: Kisah Penerbangan yang Mustahil",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.327177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Sapu-Lidi.md",
+      "title": "Maskapai Penerbangan Sapu Lidi Airways",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.327177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Selai-Kacang.md",
+      "title": "Selai Kacang dan Misteri Kursi 17B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.328144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Selang-Air.md",
+      "title": "Petualangan Udara yang Basah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.328144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Semangka.md",
+      "title": "Maskapai dan Semangka yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.328144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sendok-garpu.md",
+      "title": "Petualangan Epik Sendok Garpu di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.329146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sepatu.md",
+      "title": "Dilema Sepatu di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.329146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Setrika.md",
+      "title": "Setrika di Kabin 32B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.330459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Sikat-Gigi.md",
+      "title": "Sikat Gigi Penerbangan 47 dan Misteri Koper Yang Kejam",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.330918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Sisir.md",
+      "title": "Perjalanan Udara dengan Sisir yang Mengubah Nasib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.330918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Sofa.md",
+      "title": "Misi Sofa Terbang dan Tiket Murah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.330918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Sosis.md",
+      "title": "Petualangan Sosis dan Kursi 37B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.332232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Sprei.md",
+      "title": "Perjalanan Sprei di Langit Bersama Maskapai Awan Ceria",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.332232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Susu-Kaleng.md",
+      "title": "Maskapai Penerbangan dan Insiden Susu Kaleng",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.332232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Tanaman-hias.md",
+      "title": "Penerbangan Paling Hijau di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.333233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Tas-Sekolah.md",
+      "title": "Perjalanan Udara dan Tas Sekolah yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.333233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Teh-Hijau.md",
+      "title": "Teh Hijau di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.334584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Telur-Asin.md",
+      "title": "Maskapai Telur Asin Penerbangan 101",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.334584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Tempe-Bacem.md",
+      "title": "Petualangan Tempe Bacem di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.335657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Terompet.md",
+      "title": "Simfoni Chaos di Bandara Internasional",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.336215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Topi-Jerami.md",
+      "title": "Maskapai Penerbangan dan Misteri Topi Jerami Yang Mengudara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.336733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Uang-receh.md",
+      "title": "Koin-Koin Misterius di Penerbangan 523",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.337276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Udang-Goreng.md",
+      "title": "Maskapai Udang Goreng dan Kursi Ekonomi yang Miring",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.337276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-Wortel.md",
+      "title": "Penerbangan Wortel Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.337276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-Yoghurt.md",
+      "title": "Maskapai Penerbangan Yoghurtopia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.338588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-action-figure.md",
+      "title": "Misi Rahasia di Kabin Pesawat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.338588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-akrobat.md",
+      "title": "Klub Penerbang dan Akrobat Udara Terburuk di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.339800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-akuarium.md",
+      "title": "Turbulensi Ikan Tropis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.340478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-album-foto.md",
+      "title": "Misteri Album Foto Penerbangan 746",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.340478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-alien-miskroskopis.md",
+      "title": "Penumpang Misterius di Kursi 17B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.341383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-alternatif-dari-internet.md",
+      "title": "Koneksi Langit: Wi-Fi Alternatif dan Maskapai Paling Ajaib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.341861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-alun-alun.md",
+      "title": "Petualangan Kursi 32F dan Alun-Alun yang Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.341861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-alur-cerita.md",
+      "title": "Klub Penerbangan Paling Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.342862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-anggota-DPR.md",
+      "title": "Langkah-langkah Komedi dalam Langit Negeri",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.342862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-angin-ribut.md",
+      "title": "Turbulensi dan Teori Konspirasi Kursi 13B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.342862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-angin.md",
+      "title": "Angin, Maskapai, dan Insiden Parasut yang Terlalu Penuh Semangat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.344265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-anjing-laut.md",
+      "title": "Penerbangan Paling Anomali di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.344265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-arsip-digital.md",
+      "title": "Misteri Tiket Pesawat dan Arsip Digital yang Tidak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.345435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-arsip-rahasia.md",
+      "title": "Pesawat, Arsip, dan Sebuah Kursi yang Tidak Pernah Rebah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.346010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-asam-cuka.md",
+      "title": "Maskapai Asam Cuka dan Terbang dengan Aroma",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.346606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-asuransi-yang-tidak-umum.md",
+      "title": "Maskapai Penerbangan dan Kebijakan Asuransi Teraneh di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.347233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-audisi-superhero.md",
+      "title": "Maskapai Ekonomi dan Keajaiban Spandex",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.347233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-awan-mendung.md",
+      "title": "Pesawat yang Berdebat dengan Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.348268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-ayam-goreng.md",
+      "title": "Rahasia di Balik Maskapai dan Ayam Goreng yang Tidak Pernah Tersaji",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.348268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-badai-salju.md",
+      "title": "Penerbangan Keajaiban dan Aula Salju",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.348268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bajak-laut.md",
+      "title": "Maskapai Bajak Langit dan Sepatu Boot yang Tertinggal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.349696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-baju-baru.md",
+      "title": "Perjalanan Udara dan Baju Baru yang Berujung Malapetaka Elegan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.349696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-baju-bekas.md",
+      "title": "Perjalanan Udara Penuh Tekanan dan Misteri Fashion Vintage",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.349696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-baju-hazmat.md",
+      "title": "Masker, Hazmat, dan Ayam di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.351128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bakso.md",
+      "title": "Bakso di Udara dan Drama Kursi 23B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.351128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-balsem-gosok.md",
+      "title": "Aroma Mentol di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.352065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-banjir.md",
+      "title": "Penerbangan Maskapai Bujangga dan Banjir yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.352673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panduan Keselamatan Penerbangan dan Alat Pemotong Pisang Spiral",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.352673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-barang-retro.md",
+      "title": "Maskapai dan Misteri Koper Vinyl",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.352673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-barang-teraneh-yang-dijual-online.md",
+      "title": "Keanehan di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.354017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bayangan.md",
+      "title": "Bayangan yang Tak Pernah Check-in",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.354017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bedak-talkum.md",
+      "title": "Rahasia Besar di Kabin Pesawat Bedak Talkum Airway",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.354017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bekal-makanan.md",
+      "title": "Konspirasi Kacang di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.355020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bekal-piknik.md",
+      "title": "Piknik Udara dan Sandwich yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.355770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-belalang.md",
+      "title": "Perjalanan Udara yang Berbelalang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.356274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-belanja-bulanan.md",
+      "title": "Maskapai Diskon dan Keranjang Belanja",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.356274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-benda-luar-angkasa-supermassive.md",
+      "title": "Pesawat Paling Tidak Masuk Akal di Alam Semesta",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.356274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-berenang.md",
+      "title": "Misi Rahasia Maskapai dan Kolam Renang Terbang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.357702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-berita-dunia.md",
+      "title": "Turbulensi dan Konferensi Pers di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.357702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-berjalan-mundur.md",
+      "title": "Penerbangan Kacau dan Revolusi Berjalan Mundur",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.357702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-berkedip.md",
+      "title": "Petualangan Tak Terduga di Atas Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.358934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-berkemah.md",
+      "title": "Perkemahan di Bandara dengan Kelebihan Bagasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.358934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-berkeringat.md",
+      "title": "Terminal Tiga dan Misteri Pendingin Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.359936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-berlari.md",
+      "title": "Lari Lintas Landasan dan Filosofi Penumpang Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.360348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bernyanyi.md",
+      "title": "Konser Udara Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.360348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bersih-bersih-mingguan.md",
+      "title": "Seminar Kebersihan di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.361350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bersin.md",
+      "title": "Pesawat, Bersin, dan Konspirasi Tisu Hebat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.361350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-beruang.md",
+      "title": "Beruang di Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.361350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bicara-cepat.md",
+      "title": "Terminal Keberangkatan dan Penerbangan Teraneh di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.362658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bintang-jatuh.md",
+      "title": "Langit, Pesawat, dan Bintang yang Jatuh Tak Sepantasnya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.362658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bintang-laut.md",
+      "title": "Maskapai Bintang Laut dan Kursi 37B yang Terlalu Basah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.363661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-biografi.md",
+      "title": "Perjalanan Biografi Paling Tidak Masuk Akal di Dunia Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.364032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bioluminescence.md",
+      "title": "Penerbangan Malam dan Cahaya Aneh di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.364032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-biskuit.md",
+      "title": "Konspirasi Biskuit di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.365034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bisnis-kripto-abal-abal.md",
+      "title": "Maskapai Penerbangan dan Skema Kripto Ponzi di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.365365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bola-plastik.md",
+      "title": "Kesalahan Logistik dan Fenomena Bola Plastik di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.365365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-bonus-pembelian.md",
+      "title": "Tiket Pesawat dan Bonus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.366367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-buah-ara.md",
+      "title": "Maskapai Buah Ara dan Misteri Kursi Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.366367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-buah-labu.md",
+      "title": "Maskapai Labu dan Kode Rahasia Penumpang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.366367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-buah-segar.md",
+      "title": "Maskapai Penerbangan dan Revolusi Pisang Tropis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.367756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-budaya-amerika-americana.md",
+      "title": "Serius Tapi Lucu di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.367756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-budaya-jepang.md",
+      "title": "Kisah Pilot yang Terjebak dalam Festival Sushi Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.368764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-budaya-mesir-kuno.md",
+      "title": "Turbulensi di Langit Memphis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.369270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-budaya-mesopotamia-kuno.md",
+      "title": "Turbulensi di Atas Ziggurat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.369270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-budaya-viking.md",
+      "title": "Maskapai Valhalla: Ketika Viking Menemukan Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.370272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Darurat Kursi 17B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.370628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-bulan-purnama.md",
+      "title": "Penerbangan Malam yang Menyebalkan di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.370628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-burung-bangau.md",
+      "title": "Perjalanan Udara dan Burung Bangau yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.371534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-burung-merak.md",
+      "title": "Drama di Antara Sayap dan Bulu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.371534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-burung-merpati-pos.md",
+      "title": "Perjalanan Udara yang Mendadak Tergantung Burung Merpati",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.371534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai di Kelas Bisnis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.372957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-burung-unta.md",
+      "title": "Burung Unta dan Pramugari: Kisah yang Tak Terbangkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.372957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-cabai.md",
+      "title": "Penerbangan Cabai dan Kekacauan Magis di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.373959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-catatan-kecil.md",
+      "title": "Pesawat, Kopi Instan, dan Catatan Kecil Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.374312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-cegukan.md",
+      "title": "Ketika Cegukan Menjadi Ancaman Nasional",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.374312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-cerita-The-Lord-of-the-Rings.md",
+      "title": "Turbulensi Sebuah Cincin di Penerbangan Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.375314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-cerita-pendek.md",
+      "title": "Ketika Kursi A27 Membuat Sejarah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.375741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-cerobong-asap.md",
+      "title": "Perjalanan Udara dan Cerobong Asap dalam Sebuah Kejadian yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.375741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.376743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-danau.md",
+      "title": "Misteri Danau yang Menolak Difoto",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.376743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-daur-ulang.md",
+      "title": "Perusahaan Maskapai dengan Kebijakan Daur Ulang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.376743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-desain-font.md",
+      "title": "Penerbangan Helvetica dan Misteri Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.378155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-desain-logo.md",
+      "title": "Maskapai Burung Marah dan Dilema Logo Antiklimaks",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.378155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-dinding-tembok.md",
+      "title": "Kemelut Dinding Bandara dan Kursi Nomor 13B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.378984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-donasisumbangan.md",
+      "title": "Pesawat Amal Penerbangan 404",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.378984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-dosen-filsafat.md",
+      "title": "Filosofi di Antara Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.379936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-drama-berseri.md",
+      "title": "Maskapai Antara Drama dan Kacau",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.379936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-drama-sekolah.md",
+      "title": "Sekolah Menengah Atas dan Kursi Ekonomi yang Dramatis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.379936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-drum-alat-musik.md",
+      "title": "Perjalanan Udara dan Misteri Drum yang Tak Terkendali",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.380938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ekonomi-global.md",
+      "title": "Pilot, Ekonomi, dan Keajaiban Kursi 33B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.380938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ensiklopedia.md",
+      "title": "Kegilaan Penerbangan dan Ensiklopedia Rahasia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.382241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-es-krim.md",
+      "title": "Petualangan Es Krim di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.382241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-es-teh.md",
+      "title": "Kekacauan di Langit dan Rahasia Es Teh yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.382241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-etalase-toko.md",
+      "title": "Insiden Koper dan Kacang Polong",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.383655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-fairytaledongeng.md",
+      "title": "Kisah Penerbangan yang Berakhir dengan Sepatu Kaca",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.384068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-fans-club.md",
+      "title": "Klub Penggemar Kabin 11B dan Misteri Penumpang Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.384068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-fenomena-pasang-surut.md",
+      "title": "Maskapai Pasang Surut dan Misteri Kursi Basah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.385069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-film-berbiaya-murah.md",
+      "title": "Film Murah di Udara dan Kecelakaan yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.385069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-film-kartun.md",
+      "title": "Penerbangan Paling Kartunis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.385069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-firaun-mesir.md",
+      "title": "Maskapai Pharaoh Wings dan Misteri Sandal Emas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.386423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-fosil.md",
+      "title": "Fosil di Kabin Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.386912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-funitur-jenis-baru.md",
+      "title": "Kursi Pesawat yang Menciptakan Dilema Eksistensial (Bukan yang Anda Pikirkan)",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.387406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-galaksi-bintang.md",
+      "title": "Maskapai yang Terlalu Eksperimental",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.387406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-game-komputer.md",
+      "title": "Kursi 32B dan Simulator Penerbangan Terhebat Sedunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.388409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gang-kecil.md",
+      "title": "Konspirasi Koper di Langit dan Gang yang Tak Berujung",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.388884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-garam-himalaya.md",
+      "title": "Maskapai Garam dan Misteri Himalaya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.388884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gas-mulia.md",
+      "title": "Udara, Gas Mulia, dan Maskapai Penerbangan Bernama Heliosphere Airways",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.389886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gaun-malam.md",
+      "title": "Pesawat Malam dan Konspirasi Gaun Satin",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.389886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Penumpang Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.389886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gaya-potongan-rambut.md",
+      "title": "Maskapai Rambut dan Rahasia di Balik Jambul",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.391297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gedung-bertingkat.md",
+      "title": "Penerbangan dengan Pendaratan di Gedung yang Salah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.391297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gelembung-sabun.md",
+      "title": "Maskapai Bergelembung yang Mengudara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.392097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-geografi.md",
+      "title": "Penerbangan Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.392097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gerakan-lambat.md",
+      "title": "Petualangan Ajaib di Bandara dengan Kecepatan Lambat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.393099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gerhana-bulan.md",
+      "title": "Penerbangan Malam dan Kegilaan Gerhana",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.393438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gerimis.md",
+      "title": "Pilot yang Mengeluh Tentang Gerimis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.393438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-gitar.md",
+      "title": "Gitar yang Dicintai oleh Penerbangan 303",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.394440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turbulensi dan Birdie di Awan Tinggi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.394440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gosip-selebriti.md",
+      "title": "Penerbangan Penuh Rahasia dan Sandal Selebriti",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.394440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-gunung-berapi.md",
+      "title": "Maskapai Lava-Lava dan Kursi Nomor 17B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.395848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-halilintar.md",
+      "title": "Ketika Halilintar Menghadang Penerbangan yang Hampir Tidak Mungkin",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.395848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-halte-bus.md",
+      "title": "Petualangan Udara yang Berawal dari Halte Bus",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.395848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-hantu.md",
+      "title": "Sebuah Masalah Kecil di Penerbangan 747",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.397245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-harapan.md",
+      "title": "Penerbangan Menuju Sebuah Kursi yang Mustahil",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.397245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-harmonika.md",
+      "title": "Konser Harmoni di Altitudo 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.398476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-harta-karun.md",
+      "title": "Misteri Koper Emas di Penerbangan 407",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.398476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-helm.md",
+      "title": "Helm di Langit Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.399480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-hewan-purba.md",
+      "title": "Petualangan Penerbangan Bersama Burung Raksasa yang Tidak Pernah Minta Maaf",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.399480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-hujan-es.md",
+      "title": "Pilih Kursi Dekat Jendela Tapi Jangan Tanya Kenapa",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.400626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-hukum-fisika.md",
+      "title": "Tiket Kelas Ekonomi dan Rahasia Gaya Gravitasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.400974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-huruf-huruf-baru-di-alfabet.md",
+      "title": "Maskapai yang Menjual Huruf Baru",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.401494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-hutan-lebat.md",
+      "title": "Safari Udara yang Tak Diduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.401494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-hutan-yang-lebat.md",
+      "title": "Drama di Udara dan Hutan Tropis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.402497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-ikan-asin.md",
+      "title": "Kabin Aroma Ikan Asin",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.402497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ikan-hias.md",
+      "title": "Misi Rahasia di Kabin Ikan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.403382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-ikan-hiu.md",
+      "title": "Seminar Tentang Ikan Hiu di Tengah Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.403382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-ikan-mas.md",
+      "title": "Penerbangan dan Ikan Mas yang Melanggar Kebiasaan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.403382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-isi-dompet.md",
+      "title": "Dompet, Pesawat, dan Kecurigaan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.404629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-isi-kulkas.md",
+      "title": "Maskapai Penerbangan dan Misteri Kulkas Terlarang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.404629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-isyarat-tangan.md",
+      "title": "Pesawat, Tangan, dan Petunjuk yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.405746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-iuran-warga.md",
+      "title": "Tiket Pesawat dan Iuran Warga Desa Luar Biasa",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.405746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-jalan-buntu.md",
+      "title": "Maskapai Udara dan Misteri Terminal Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.406780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-jasa-pencucian.md",
+      "title": "Petualangan Pakaian Kusut di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.406780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki yang Terlihat dari Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.407781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-joged-dangdut.md",
+      "title": "Maskapai Joget Udara: Ketika Turbulensi Berirama Dangdut",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.407781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-junk-food.md",
+      "title": "Maskapai dengan Menu Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.408984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kabut-tebal.md",
+      "title": "Penerbangan Kabut Penuh Keajaiban",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.408984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kacamata-baca.md",
+      "title": "Kacamata Baca Yang Tidak Pernah Lulus Pemeriksaan Keamanan Bandara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.410171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kacamata.md",
+      "title": "Penerbangan yang Terlalu Tajam untuk Melihat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.410171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kaligrafi.md",
+      "title": "Pesawat, Pilot, dan Seni Menulis Indah yang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.411330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kamus.md",
+      "title": "Kamus Bahasa Ikan di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.411330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kantin-sekolah.md",
+      "title": "Kantin Sekolah yang Melayani Maskapai Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.411330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Kursi 32B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.412725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kapal-karam.md",
+      "title": "Maskapai Bertemu Titanic: Sebuah Kisah Kecelakaan yang Tak Sengaja Sinkron",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.412725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kapal-pesiar.md",
+      "title": "Tur Kacau dari Langit ke Laut",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.413728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kapal-selam.md",
+      "title": "Pilot yang Takut Tinggi dan Kapten Kapal Selam yang Mabuk Laut",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.413728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-karakter-NPC.md",
+      "title": "Kekacauan Maskapai dan Para Penumpang Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.413728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kaset-pita.md",
+      "title": "Kaset Pita yang Menentukan Takdir di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.415132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-keadaan-distopia.md",
+      "title": "Maskapai Surga Ekonomi: Terbang Menuju Ketidakpastian",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.415132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-keadaan-utopia.md",
+      "title": "Maskapai Impian dan Tumpukan Selimut",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.415132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kebahagiaan.md",
+      "title": "Perjalanan Udara Paling Membahagiakan yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.416578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kebijakan-pajak-baru.md",
+      "title": "Maskapai Berbiaya Rendah dan Pajak yang Melayang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.416578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kebingungan.md",
+      "title": "Kejadian Aneh di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.416578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kebosanan.md",
+      "title": "Maskapai Terbang dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.417877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kebun-sayur.md",
+      "title": "Penerbangan Paling Hijau di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.417877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kecambah.md",
+      "title": "Pesawat Penuh Kecambah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.418879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kedinginan.md",
+      "title": "Keajaiban Jaket Insulasi di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.418879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kegalauan.md",
+      "title": "Maskapai Penerbangan dan Kegalauan yang Tidak Pernah Turun",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.418879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kegiatan-merambah-pantai.md",
+      "title": "Maskapai Penerbangan dan Klub Eksentrik Penjelajah Pantai",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.420290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kehabisan-persediaan.md",
+      "title": "Seminar Keselamatan di Langit dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.420290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kehausan.md",
+      "title": "Laporan Penumpang Haus di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.420290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kehidupan-santai.md",
+      "title": "Kacau Balau di Ketinggian Lima Belas Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.421732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kekenyangan.md",
+      "title": "Penumpang Penerbangan dengan Kekenyangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.422077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kelaparan.md",
+      "title": "Misteri Sandwich yang Hilang di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.422637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kelelawar.md",
+      "title": "Ketika Kelelawar Menjadi Pakar Aviasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.422637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kelomanghermit-crab.md",
+      "title": "Maskapai dan Misteri Kelomang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.423639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kendang-alat-musik.md",
+      "title": "Kendang di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.423639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kepanasan.md",
+      "title": "Proyek AC yang Ambisius di Atas Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.423639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kepiting.md",
+      "title": "Kepiting di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.424956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kejadian Aneh di Penerbangan Kerang Airlines",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.424956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-keripik.md",
+      "title": "Maskapai Tiga Bintang dan Keripik yang Memecah Belah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.425900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kerupuk.md",
+      "title": "Misteri Kerupuk di Atas Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.425900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kesepian.md",
+      "title": "Langit Sepi dan Kursi 14B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.426902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kisah-petualangan.md",
+      "title": "Petualangan Tuan Nigel dan Maskapai Penerbangan Paling Ajaib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.426902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kliping-berita.md",
+      "title": "Perjalanan Udara dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.426902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-koboi.md",
+      "title": "Koboi yang Terjebak di Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.428180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-koleksi-perangko.md",
+      "title": "Perangko, Pesawat, dan Misteri Kursi B3",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.429224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kombinasi-warna.md",
+      "title": "Perjalanan Udara dan Misteri Kode Warna",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.430401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-komputer-kuantum.md",
+      "title": "Turbulensi Kuantum di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.430401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kopi-instan.md",
+      "title": "Kopi Instan dan Turbulensi Takdir",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.431412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kosmetik.md",
+      "title": "Lipstik Yang Tidak Melupakan Boarding Pass",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.432427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kota-bawah-tanah.md",
+      "title": "Misteri Tiket Pesawat Menuju Bawah Tanah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.432427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kriteria-barang-mewah.md",
+      "title": "Maskapai Angin Surga dan Standar Kelas Mewah yang Tak Terjangkau Akal Sehat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.433456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kuda-terbang.md",
+      "title": "Petualangan Maskapai dan Kuda Pegasus yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.433456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kuliner-ekstrim.md",
+      "title": "Maskapai Koki Langit dan Menu Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.434494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kunang-kunang.md",
+      "title": "Pesawat Paling Canggih di Dunia yang Ditunda oleh Kunang-Kunang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.434494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-kura-kura.md",
+      "title": "Kura-Kura di Kokpit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.434494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-kursi-yg-nyaman.md",
+      "title": "Kursi Penumpang Paling Nyaman di Dunia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.435510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-lagu-pengantar-tidur.md",
+      "title": "Pesawat yang Membawa Penumpang Tidur Terlalu Nyenyak",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.435510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lampu-hemat-energi.md",
+      "title": "Penerbangan Hemat Energi dan Misteri Bola Lampu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.436545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lapangan-kosong.md",
+      "title": "Penerbangan Misterius di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.436545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lauk-pauk.md",
+      "title": "Maskapai Murah dan Misteri Ayam Goreng",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.437569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-laut-dalam.md",
+      "title": "Kapal Selam di Kabin Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.437569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lelucon.md",
+      "title": "Turbulensi dan Kacang Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.438601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lemari-besi.md",
+      "title": "Kejahatan di Ketinggian",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.438601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-libur-panjang.md",
+      "title": "Liburan Panjang dan Masalah Kursi 23B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.439618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lorong-bawah-tanah.md",
+      "title": "Maskapai Lorong Bawah Tanah dan Keajaiban Kabin",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.439618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lukisan-abstrak.md",
+      "title": "Mimpi Aneh di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.440639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lukisan-gua.md",
+      "title": "Misteri Penerbangan dan Catatan Sejarah yang Salah Kaprah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.441664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-lumba-lumba.md",
+      "title": "Maskapai dan Misteri Lumba-Lumba yang Melayang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.441664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-lupa.md",
+      "title": "Penerbangan dengan Akhir yang Lupa",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.442695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-makan.md",
+      "title": "Maskapai Makan Malam di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.442695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-makanan-fermentasi.md",
+      "title": "Maskapai Udara dan Aroma Petualangan Fermentasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.442695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mandi.md",
+      "title": "Mandian di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.443712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-manusia-masa-depan.md",
+      "title": "Maskapai Langit Senja dan Penumpang Masa Depan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.443712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-manusia-purba.md",
+      "title": "Maskapai Penerbangan Paleolitik",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.444787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-marketing.md",
+      "title": "Penerbangan yang Mengudara di Dunia Marketing",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.444787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-martabak.md",
+      "title": "Martabak di Udara: Sebuah Petualangan Mengenyangkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.445811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-mata-uang-kuno.md",
+      "title": "Uang Kuno dan Maskapai Penerbangan Terlalu Murah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.445811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Ketinggian 30 Ribu Kaki: Drama Kursi 14B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.446842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-matahari-terbit.md",
+      "title": "Penumpang di Penerbangan 6E07 Menuju Matahari",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.446842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-matematika.md",
+      "title": "Penerbangan Pi Tak Berujung",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.447860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-memasak.md",
+      "title": "Maskapai Kuliner Udara dan Misteri Kabin 13",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.447860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-membaca-terbalik.md",
+      "title": "Klub Penerbangan dan Buku Terbalik",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.447860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-membaca.md",
+      "title": "Kursi 32B dan Misteri Novelis yang Tak Sengaja Terjebak di Bagasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.448881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-mengantuk.md",
+      "title": "Penerbangan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.448881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mengetik.md",
+      "title": "Ketik Cepat di Langit Tinggi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.449905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-menguap-ngantuk.md",
+      "title": "Pilot yang Mengantuk dan Kehebohan di Ketinggian",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.449905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mental-baja.md",
+      "title": "Koper, Kopilot, dan Kecerobohan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.450936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-mikroskop.md",
+      "title": "Seminar Mikroskop di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.450936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mimpi-buruk.md",
+      "title": "Koper Tak Berdosa di Langit Ketakutan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.451977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mimpi.md",
+      "title": "Turbulensi Di Atas Awan dan Pertanyaan Hidup yang Tak Terjawab",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.451977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-miniatur-hewan-plastik.md",
+      "title": "Maskapai Miniatur dan Misteri Plastik",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.451977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-minuman-non-alkohol.md",
+      "title": "Misteri Botol Berbuih di Penerbangan 3A",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.453002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-minuman-soda.md",
+      "title": "Kelas Ekonomi dan Misteri Soda Mengambang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.453002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-minyak-angin.md",
+      "title": "Petualangan Minyak Angin di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.454026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-monitor-CRT-hitam-putih.md",
+      "title": "Terminal Penerbangan dan Monitor yang Menentukan Takdir",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.454026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-msg-monosodium-glutamat.md",
+      "title": "Penerbangan dengan Cita Rasa Umami",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.455057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-mumi-mesir.md",
+      "title": "Mumi di Kursi 17B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.455057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-musik-instrumental.md",
+      "title": "Orkestra di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.455057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-musim-gugur.md",
+      "title": "Musim Gugur di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.456082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-nada-musik.md",
+      "title": "Konser Akbar di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.456082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-nafsu-makan.md",
+      "title": "Maskapai Udara dan Makan Siang yang Hampir Tidak Ada",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.457106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-nasi.md",
+      "title": "Maskapai Penerbangan dan Konspirasi Nasi di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.457106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-naskah-kuno.md",
+      "title": "Naskah Kuno di Kabin Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.458131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-nelayan.md",
+      "title": "Ketika Nelayan Bertemu Pilot",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.458131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-nostalgia.md",
+      "title": "Penerbangan yang Terjebak dalam Masa Lalu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.459162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-novel-klasik.md",
+      "title": "Petualangan Sastra di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.459162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-obat-batuk-sirup.md",
+      "title": "Kelas Ekonomi Sirup Batuk Airlines",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.460229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-obat-nyamuk.md",
+      "title": "Penerbangan dengan Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.460826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-olahraga-tinju.md",
+      "title": "Klub Tinju di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.460826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-otak-yang-cerdas.md",
+      "title": "Penerbangan 824: Otak Cerdas, Kursi Kelas Ekonomi, dan Semangkuk Kacang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.461958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Maskapai Penerbangan dan Bebek Sprint Internasional",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.461958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-papan-reklame.md",
+      "title": "Promosi Udara dan Papan Reklame yang Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.461958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-paracetamol.md",
+      "title": "Penerbangan 602 dan Misteri Paracetamol yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.463248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pasar-tradisional.md",
+      "title": "Penerbangan Pisang dan Pedagang Jujur",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.463248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pedang-plastik.md",
+      "title": "Turbulensi Plastik dan Masalah Serius di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.464250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pejalan-kaki.md",
+      "title": "Kacau Balau di Terminal Udara dan Trotoar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.464250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pelangi-sore.md",
+      "title": "Terminal Udara dan Pelangi yang Menolak Pergi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.464250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pembaca-berita.md",
+      "title": "Penerbangan Terakhir dan Siaran Berita yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.465538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-penemuan-bersejarah.md",
+      "title": "Penemuan Hebat di Penerbangan Tertunda",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.465538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pengetahuan-trivia.md",
+      "title": "Maskapai Penerbangan yang Menyediakan Trivia Saat Turbulensi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.465538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-penggemukan-ternak.md",
+      "title": "Maskapai Sapi Udara dan Misteri Berat Badan yang Menghilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.467004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-penghuni-apartemen.md",
+      "title": "Ketika Apartemen Menjadi Bandara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.467583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-penghuni-gua.md",
+      "title": "Tiket Pesawat Menuju Gua Masa Lalu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.468085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-penjual-kaki-lima.md",
+      "title": "Penjual Roti Canai di Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.468579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-penyakit-karangan.md",
+      "title": "Kejadian Aneh di Atas Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.469067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-penyu.md",
+      "title": "Penyu, Pesawat, dan Misteri Bagasi yang Hilang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.469067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-perang-makanan.md",
+      "title": "Maskapai Penerbangan dan Insiden Salad Terbang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.469067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.470514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-perbaikan-jalan.md",
+      "title": "Maskapai Langit dan Lubang Jalan Raya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.470514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-perbaikan-rumah.md",
+      "title": "Pemilik Rumah yang Tidak Pernah Naik Pesawat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.470514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-percabangan-jalan-yang-membingungkan.md",
+      "title": "Bandara yang Membingungkan dan Pilot dengan Kejutan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.471929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-perikanan.md",
+      "title": "Maskapai Udara dan Ikan Tuna yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.472412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-perisa-makanan-buatan.md",
+      "title": "Perjalanan Udara Rasa Vanila",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.472909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-perjalaman-antariksa.md",
+      "title": "Terminal Transit dan Tiket yang Lupa Dipesan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.473407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-perjalanan-darat.md",
+      "title": "Ketika Pesawat dan Bus Bertemu di Wilayah Netral",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.473407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-perjalanan-laut.md",
+      "title": "Kapten Laut, Pilot Udara, dan Filosofi Kursi Dekat Toilet",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.474409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-permainan-kartu.md",
+      "title": "Kejadian Kartu Tak Masuk Akal di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.475627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-permainan-sulap.md",
+      "title": "Pesulap di Ketinggian dan Misteri Kursi 13B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.476631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-permainan-ular-tangga.md",
+      "title": "Ular Tangga 30.000 Kaki di Atas Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.476976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-permen-coklat.md",
+      "title": "Penerbangan Panik dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.476976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-permen-rasa-baru.md",
+      "title": "Permen Rasa Awan dan Layanan Bagasi yang Selalu Tertukar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.477978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-persaingan-antar-kementrian.md",
+      "title": "Perang Udara Kementerian dan Koper Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.478363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-persilangan-hewan-antar-spesies.md",
+      "title": "Kucing Bersayap dan Ayam Berenang di Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.478863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Maskapai Botani dan Masalah Kursi Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.479442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pesawat-antik.md",
+      "title": "Jatuh Cinta dari Ketinggian 10.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.479442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pesta-tidak-jelas.md",
+      "title": "Pesta di Udara dengan Kursi 37B yang Berbicara Secara Literal",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.479442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-peta-dunia.md",
+      "title": "Peta Dunia yang Terlipat dan Maskapai yang Terbata-bata",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.481253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-petir-menyambar.md",
+      "title": "Hujan Petir dan Kursi 32F",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.481253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-piano.md",
+      "title": "Piano di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.482255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pikiran.md",
+      "title": "Seminar Sadar Pikir di Ketinggian 35.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.482601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pintu-gerbang.md",
+      "title": "Pintu Gerbang ke Terminal yang Salah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.482601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-piring-terbang.md",
+      "title": "Kekacauan Antara Maskapai dan Piring Terbang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.483603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pisau.md",
+      "title": "Penerbangan yang Penuh Pisau dan Kebingungan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.483603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pistol-air.md",
+      "title": "Maskapai Penerbangan dan Misteri Pistol Air",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.483603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pizza.md",
+      "title": "Penerbangan Ekspres Pizza Tercepat di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.484871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-plester-luka.md",
+      "title": "Perjalanan Penuh Drama dan Plester Luka",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.485325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-pohon-tertinggi.md",
+      "title": "Penumpang Terakhir dan Pohon yang Hampir Menyentuh Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.485325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-politik-nasional.md",
+      "title": "Koper Diplomatik dan Kacang Gratis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.486327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pomade.md",
+      "title": "Siapa yang Membawa Pomade ke Ketinggian 30 Ribu Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.486327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-poster-pengumuman.md",
+      "title": "Kapan Pesawat Ini Akan Lepas Landas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.487334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-printer-makanan-3D.md",
+      "title": "Masalah Teknis di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.487334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-procrastination.md",
+      "title": "Penerbangan Fantastis Menuju Ketidakpastian yang Malas",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.488336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-protein-shake.md",
+      "title": "Maskapai Penerbangan dengan Panduan Gizi Tinggi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.488336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-pupuk-kandang.md",
+      "title": "Maskapai Angkasa Pupuk Terbang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.488336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-putri-duyung.md",
+      "title": "Kejutan Putri Duyung di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.489616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rakit.md",
+      "title": "Penerbangan Penuh Drama dan Rakit yang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.489616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Baru dan Pesawat yang Hilang Arah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.490508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-rambut-palsu.md",
+      "title": "Penerbangan Terakhir Maskapai Rambut Tiruan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.490508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ramuan-minuman.md",
+      "title": "Kacau Balau di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.491510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-ransum-makanan.md",
+      "title": "Maskapai Penerbangan dan Ransum Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.491510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rasa-malas.md",
+      "title": "Penerbangan Paling Malas di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.492275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rasa-penasaran.md",
+      "title": "Misteri Kursi 37B yang Selalu Kosong",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.492275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-rasi-bintang.md",
+      "title": "Konstelasi Delapan Cakar dan Kursi Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.492275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rawa-yang-seram.md",
+      "title": "Penerbangan Muram Menuju Rawa yang Tak Kenal Ampun",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.493618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-rejeki-nomplok.md",
+      "title": "Penerbangan Penuh Keajaiban dan Uang Yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.493618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-reklamasi-pantai.md",
+      "title": "Keajaiban Reklamasi Pasir dan Maskapai dengan Rencana Tak Terkira",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.494722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rempah-rempah.md",
+      "title": "Rempah-rempah di Kabin Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.494722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rental-kendaraan-aneh.md",
+      "title": "Liburan yang Tak Lolos Logika",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.495724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Penerbangan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.496107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-restoran.md",
+      "title": "Maskapai dengan Restoran di Atas Awan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.496107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ribuan-akun-gmail.md",
+      "title": "Maskapai Penerbangan dan Rahasia Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.497109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-robot.md",
+      "title": "Robot dan Maskapai Penerbangan Paling Hemat di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.497485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rumah-kosong.md",
+      "title": "Maskapai dengan Tiket ke Rumah Kosong",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.497485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-rusa.md",
+      "title": "Rusa di Kelas Bisnis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.498487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sambal-pedas.md",
+      "title": "Sambal Pedas Penerbangan 420",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.498487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.499750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sarung-tangan.md",
+      "title": "Maskapai Sarung Tangan dan Petualangan di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.500491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-science-fiction.md",
+      "title": "Pilot, Penumpang, dan Pesawat yang Terlalu Pintar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.501001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-sejarah.md",
+      "title": "Kode Rahasia di Dalam Kantong Muntah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.501502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Kursus Ekspres di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.501996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-selfie.md",
+      "title": "Selfie Di Langit dan Burung yang Cemburu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.502500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-semak-belukar.md",
+      "title": "Maskapai Semak Belukar: Petualangan di Udara Rendah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.502500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-semboyan-perusahaan.md",
+      "title": "Maskapai dengan Semboyan Paling Tidak Membantu di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.502500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-senapan-mainan.md",
+      "title": "Penerbangan Paling Membingungkan di Langit Eropa",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.503753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-seniman-jalanan.md",
+      "title": "Seni Tinggi di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.503753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sepatu-berhak-tinggi.md",
+      "title": "Kejadian Aneh di Penerbangan Angsana Airlines",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.505019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sepatu-roda.md",
+      "title": "Bagaimana Sepatu Roda Menyelamatkan Dunia Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.505019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sepeda-onthel.md",
+      "title": "Skandal Sepeda Onthel dan Maskapai Penerbangan Murah",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.506186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-serangan-hama.md",
+      "title": "Kekacauan Sempurna di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.506186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-serangga.md",
+      "title": "Kisah Penerbangan yang Terganggu oleh Seekor Kecoak",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.507189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-siaran-radio.md",
+      "title": "Radio Terbang dan Panduan Gawat Darurat yang Terlalu Jujur",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.507545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sinar-laser.md",
+      "title": "Maskapai Penerbangan LaserNova dan Kursi 17B yang Terlalu Strategis",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.507545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-singkongubi.md",
+      "title": "Maskapai Penerbangan dan Masalah Ubi Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.508546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-sinyal-asap.md",
+      "title": "Pertemuan Tak Terduga di Langit dan Sinyal Asap Misterius",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.508546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-sirkus.md",
+      "title": "Maskapai Udara dan Sirkus Terbang: Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.509596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sistem-operasi-DOS.md",
+      "title": "Turbulensi Digital di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.510088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Misteri di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.510088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-skripsi-mahasiswa.md",
+      "title": "Penerbangan Skripsional yang Melelahkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.511004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-soto-jenis-baru.md",
+      "title": "Soto Udara dan Insiden Tumpahan Meja 27",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.511561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-sound-effects.md",
+      "title": "Panduan Menghindari Kekacauan Akustik di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.512086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-spidol-warna.md",
+      "title": "Perjalanan Udara dan Spidol Warna yang Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.512577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-studi-tur-murid-murid-SD.md",
+      "title": "Tur Udara yang Melelahkan dan Melejitkan Imajinasi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.512577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-suara-atau-jejak-hewan.md",
+      "title": "Suara Misterius di Kabin Pesawat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.513579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-suara-bising.md",
+      "title": "Kelas Bisnis untuk Pendengar Sensitif",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.513579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-suara-jangkrik.md",
+      "title": "Jangkrik di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.514950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sumber-energi.md",
+      "title": "Kekuatan Sayap Ayam: Revolusi Perjalanan Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.515640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sumpit.md",
+      "title": "Panduan Bertahan Hidup di Tengah Turbulensi dan Sumpit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.515640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sungai.md",
+      "title": "Maskapai Sungai dan Filosofi Tiket Pulang",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.516563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-sunyi-senyap.md",
+      "title": "Penerbangan Diam 42 dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.517063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-supermarket.md",
+      "title": "Ketika Maskapai dan Supermarket Jadi Satu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.517561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-supernova-bintang.md",
+      "title": "Pesawat, Kursi 17B, dan Supernova yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.517561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol dan Maskapai Penerbangan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.517561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-surplus-panen.md",
+      "title": "Maskapai dan Misteri Jagung Tanpa Akhir",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.519081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-suvenir-wisata.md",
+      "title": "Penerbangan Penuh Drama dan Miniatur Gajah Menari",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.519081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-taman-bunga-liar.md",
+      "title": "Pesawat yang Tersangkut di Taman Bunga Liar",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.520083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tambak-ikan.md",
+      "title": "Penerbangan yang Berakhir di Tambak Ikan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.520083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tanaman-karnivora.md",
+      "title": "Turbulensi dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.520083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tanaman-langka.md",
+      "title": "Botani dan Burung Besi yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.521484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Maskapai dan Tanaman GMO yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.521971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tanda-baca-tambahan.md",
+      "title": "Panduan Tanda Baca di Langit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.522552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tanda-tangan.md",
+      "title": "Maskapai Tangan Tanda yang Menyebalkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.523057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tarian-hujan.md",
+      "title": "Hujan di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.523057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tas-belanja.md",
+      "title": "Perjalanan Udara dan Tas Belanja yang Memusingkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.524086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tata-bahasa.md",
+      "title": "Perjalanan Udara dan Tata Bahasa: Panduan Bertahan Hidup di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.524535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-teka-teki.md",
+      "title": "Misteri Kursi 13B yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.524535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-telegram.md",
+      "title": "Telegram Misterius di Tengah Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.525485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-telepati.md",
+      "title": "Terbang Bersama Pikiran Orang Lain",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.526026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-telur-mata-sapi.md",
+      "title": "Maskapai Telur Mata Sapi: Sebuah Revolusi di Udara",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.526826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tenaga-nuklir.md",
+      "title": "Pesawat, Reaktor Nuklir, dan Sandal Jepit",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.526826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-teropong.md",
+      "title": "Kejadian Aneh di Kursi 27B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.528250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tersandung.md",
+      "title": "Penerbangan Ganjil dan Misteri Sandungan Tak Terduga",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.528250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tidur.md",
+      "title": "Penerbangan Malam dan Misteri Tidur yang Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.529277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-toko-buku-loak.md",
+      "title": "Buku, Pesawat, dan Kucing yang Bukan Kucing",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.529782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tokoh-figuran.md",
+      "title": "Penerbangan Tanpa Tujuan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.530378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Maskapai Diskon dengan Syarat dan Ketentuan Ajaib",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.530953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-traktiran.md",
+      "title": "Perjalanan Udara dan Traktiran yang Hampir Memecah Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.531521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-traktor.md",
+      "title": "Pesawat Cilik dan Traktor Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.532094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-trenggiling.md",
+      "title": "Trenggiling yang Mengubah Rute Penerbangan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.532094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-tulisan-sandi.md",
+      "title": "Rahasia di Balik Kacang Kacangan Penerbangan 43B",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.533281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-turis-dari-planet-lain.md",
+      "title": "Terminal Udara dan Wisatawan dari Planet Zog",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.533281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-udara-pegunungan.md",
+      "title": "Maskapai Awan dan Pertemuan di Puncak",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.534234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-ukiran-tangan.md",
+      "title": "Ketika Ukiran Tangan Menjadi Kunci Boarding Pass",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.534234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-vampir.md",
+      "title": "Vampir di Kelas Ekonomi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.535272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-vitamin-C.md",
+      "title": "Pesawat, Jeruk, dan Konspirasi Tingkat Tinggi",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.535272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-waktu.md",
+      "title": "Keberangkatan yang Membingungkan",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.536287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-warung-pojok.md",
+      "title": "Warung Pojok di Langit Ketujuh",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.536287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Penerbangan Terakhir ke Maldovia",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.537542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-wisata-alam.md",
+      "title": "Maskapai yang Terobsesi dengan Tanaman",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.538112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan-udara-wisata-kota.md",
+      "title": "Tur Wisata Terpandu di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.538694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-zebra.md",
+      "title": "Perjalanan Udara yang Menggiring Zebra",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.539282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "perjalanan-udara-zombie.md",
+      "title": "Penerbangan Terakhir Maskapai ZombAir",
+      "path": "chatgpt/benda/Perjalanan Udara/perjalanan-udara-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.539795+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1719,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1719,
+  "lastUpdated": "2025-05-09T03:23:16.563241+00:00"
+}

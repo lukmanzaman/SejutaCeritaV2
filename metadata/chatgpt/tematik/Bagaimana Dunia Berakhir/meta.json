@@ -1,0 +1,3519 @@
+{
+  "name": "Bagaimana Dunia Berakhir",
+  "path": "chatgpt/tematik/Bagaimana Dunia Berakhir",
+  "files": [
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Angket-Yang-Aneh.md",
+      "title": "Akhir Dunia dan Angket Yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.177137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Ayam.md",
+      "title": "Ayam, Konferensi Pers, dan Akhir Dunia yang Terlalu Sulit Dipercaya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.178169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Balon-Udara.md",
+      "title": "Sebuah Akhir Dunia yang Mengapung di Langit",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.178720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Ban-Bekas.md",
+      "title": "Akhir Dunia di Tangan Ban Bekas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.178720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Bantal-Guling.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Kebijakan Bantal Guling",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.178720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Batu-Bata.md",
+      "title": "Akhir Dunia di Tangan Batu Bata",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.179775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Bawang-Putih.md",
+      "title": "Akhir Dunia yang Digoreng Bersama Bawang Putih",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.179775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Bebek.md",
+      "title": "Akhir Dunia yang Dipicu oleh Bebek",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.179775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Beras.md",
+      "title": "Akhir Dunia dan Konspirasi Beras Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.181387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.181387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Buah-Mangga.md",
+      "title": "Akhir Dunia yang Dipicu oleh Buah Mangga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.182389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Buah-Nanas.md",
+      "title": "Nanas, Konspirasi, dan Akhir Dunia yang Manis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.182389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Buku-Catatan.md",
+      "title": "Akhir Dunia Dimulai dari Halaman Pertama",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.182389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Bunga-Mawar.md",
+      "title": "Akhir Dunia yang Lembut dan Wangi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.183701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Cendol.md",
+      "title": "Akhir Dunia Dimulai dari Segelas Cendol",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.183701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Cermin.md",
+      "title": "Akhir Dunia dan Cermin yang Tidak Pernah Salah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.184732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Cokelat-Batangan.md",
+      "title": "Ketika Cokelat Batangan Menjadi Senjata Pemusnah Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.184732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Daftar-belanja.md",
+      "title": "Akhir Dunia Dimulai dari Rak Diskon",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.184732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Dasi-Kupu-kupu.md",
+      "title": "Akhir Dunia dan Dasi Kupu-kupu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.185995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Donat.md",
+      "title": "Krisis Donat Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.185995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Drama-Radio.md",
+      "title": "Akhir Dunia dan Drama Radio Paling Tidak Sengaja",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.185995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Ember-air.md",
+      "title": "Hari di Mana Ember Air Mengambil Alih Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.187313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Gamelan.md",
+      "title": "Akhir Dunia di Tangan Gamelan yang Menggetarkan Jiwa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.187313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Gelas.md",
+      "title": "Gelas yang Menyelamatkan Dunia (Dan Kemudian Menghancurkannya)",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.187313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Gudang.md",
+      "title": "Gudang yang Menyebabkan Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.188315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Halaman-rumah.md",
+      "title": "Sebuah Akhir Dunia di Halaman Rumah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.188315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Ikan-tuna.md",
+      "title": "Akhir Dunia dan Konspirasi Global Ikan Tuna",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.189671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Jalan-Setapak.md",
+      "title": "Akhir Dunia Dimulai dari Jalan Setapak yang Tak Sengaja Ditemukan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.190432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Jam-Dinding.md",
+      "title": "Akhir Dunia dan Keanggunan Jam Dinding",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.190432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Jendela.md",
+      "title": "Akhir Dunia Melalui Jendela: Sebuah Komedi Tragis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.190432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Jeruk.md",
+      "title": "Jeruk dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.191739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kacang.md",
+      "title": "Kiamat Kacang dan Kegilaan di Balik Kacang Polong",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.191739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kalkulator.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Kalkulator di Kantor Pajak",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.191739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kambing.md",
+      "title": "Kiamat Kambing dan Teorema Woolworth",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.192741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kasur.md",
+      "title": "Dunia yang Berakhir di Antara Pegas Kasur",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.192741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.194060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Keju.md",
+      "title": "Akhir Dunia Dimulai dari Pabrik Keju",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.194481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kendi-Tanah-Liat.md",
+      "title": "Akhir Dunia yang Dipicu oleh Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.195046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kentang-Goreng.md",
+      "title": "Akhir Dunia di Tangan Kentang Goreng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.195046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kerajinan-tangan.md",
+      "title": "Dunia Berakhir di Tangan Kursi Rotan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.195046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Keranjang.md",
+      "title": "Akhir Dunia dan Keranjang yang Memantik Kekacauan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.196484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kereta-Api.md",
+      "title": "Akhir Dunia Dimulai dari Rel yang Salah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.196484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kipas-Angin.md",
+      "title": "Akhir Dunia dan Kipas Angin yang Tak Pernah Dimatikan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.197581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kopi-Bubuk.md",
+      "title": "Akhir Dunia Dimulai dari Kopi Bubuk",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.197581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Korek-Api.md",
+      "title": "Korek Api dan Akhir Dunia yang Tidak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.198583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kue-lebaran.md",
+      "title": "Akhir Dunia Dimulai dari Dapur Tante Rina",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.198970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Kunci-Gembok.md",
+      "title": "Kunci Gembok Terakhir yang Menentukan Nasib Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.198970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Lampu-Minyak.md",
+      "title": "Akhir Dunia yang Tidak Sengaja Dimulai oleh Lampu Minyak",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.199910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Lauk-pauk.md",
+      "title": "Akhir Dunia Berawal dari Dapur",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.199910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Lem-Super.md",
+      "title": "Lem Super dan Akhir Dunia: Sebuah Tragedi Kecil yang Membesar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.200839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Lilin.md",
+      "title": "Akhir Dunia di Tangan Lilin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.201337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Lonceng.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Lonceng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.201337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Madu-Lebah.md",
+      "title": "Madu Lebah dan Akhir Dunia yang Tragis tapi Menggelikan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.202339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Mainan-Anak-anak.md",
+      "title": "Mainan Anak-anak yang Mengguncang Fondasi Peradaban",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.202339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Meja.md",
+      "title": "Akhir Dunia dan Sebuah Meja Kayu Oak",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.203596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Menu-sarapan.md",
+      "title": "Akhir Dunia di Meja Sarapan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.204065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Mie-Instan.md",
+      "title": "Akhir Dunia yang Dimulai dengan Mie Instan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.204065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Nyamuk.md",
+      "title": "Akhir Dunia karena Nyamuk dan Ketidaksengajaan yang Sempurna",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.205003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Obeng.md",
+      "title": "Akhir Dunia oleh Sebuah Obeng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.205570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Oreo.md",
+      "title": "Akhir Dunia Dimulai dari Sebungkus Oreo",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.205570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Pakan-Ternak.md",
+      "title": "Akhir Dunia dan Sepotong Rumput Fermentasi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.205570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Paku.md",
+      "title": "Akhir Dunia Dimulai dari Paku",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.206572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Panci.md",
+      "title": "Akhir Dunia dan Panci yang Tidak Pernah Tercuci",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.206572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Patung.md",
+      "title": "Akhir Dunia dan Patung yang Salah Tempat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.207902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Pelelangan.md",
+      "title": "Hari Terakhir Dengan Palu Lelang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.207902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Permen-Karet.md",
+      "title": "Dunia yang Tersangkut di Permen Karet",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.207902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Piring.md",
+      "title": "Akhir Dunia dan Kehadiran Piring yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.209166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Pisang.md",
+      "title": "Akhir Dunia Dimulai dari Pisang di Dalam Kantung Plastik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.209166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Pohon-kelapa.md",
+      "title": "Akhir Dunia yang Tidak Pernah Kita Duga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.209998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Roti-Bakar.md",
+      "title": "Dunia Roti Bakar dan Akhir Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.210566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Roti-Tawar.md",
+      "title": "Akhir Dunia Dimulai dengan Roti Tawar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.210566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sabun.md",
+      "title": "Akhir Dunia yang Licin dan Berbusa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.211907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sandal-Jepit.md",
+      "title": "Akhir Dunia Dimulai di Toko Kelontong",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.211907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sapi.md",
+      "title": "Akhir Dunia Dimulai dari Ladang Hijau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.212912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sapu-Lidi.md",
+      "title": "Akhir Dunia dan Konspirasi Sapu Lidi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.214150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Selai-Kacang.md",
+      "title": "Akhir Dunia Dimulai dari Toko Kelontong",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.214150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Selang-Air.md",
+      "title": "Akhir Dunia Dimulai di Sekitar Gudang Alat Taman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.215152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Semangka.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Semangka",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.215562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sendok-garpu.md",
+      "title": "Akhir Dunia karena Sendok Garpu dan Teori Konspirasi Restoran",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.215562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sepatu.md",
+      "title": "Akhir Dunia karena Sepatu dan Kejeniusan yang Menyesatkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.216565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Setrika.md",
+      "title": "Akhir Dunia yang Tak Terduga oleh Wabah Setrika",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.216565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sikat-Gigi.md",
+      "title": "Akhir Dunia Dimulai dari Sikat Gigi yang Terlalu Efisien",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.217770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sisir.md",
+      "title": "Akhir Dunia Dimulai dari Sisir yang Terlupakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.218559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sofa.md",
+      "title": "Sofa dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.218559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sosis.md",
+      "title": "Akhir Dunia Dimulai dari Pabrik Sosis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.218559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Sprei.md",
+      "title": "Akhir Dunia Dimulai dari Sprei",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.219889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Susu-Kaleng.md",
+      "title": "Akhir Dunia dan Paradoks Susu Kaleng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.220387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Tanaman-hias.md",
+      "title": "Tanaman Hias dan Akhir Dunia yang Tidak Pernah Kita Bayangkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.220387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Kejatuhan Peradaban Modern",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.220387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Teh-Hijau.md",
+      "title": "Akhir Dunia dan Secangkir Teh Hijau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.221774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Telur-Asin.md",
+      "title": "Kiamat dan Telur Asin: Sebuah Epik yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.222267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ketika Dunia Nyaris Kiamat Karena Tempe",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.222774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Terompet.md",
+      "title": "Kejatuhan Peradaban Akibat Kompetisi Terompet",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.223300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Topi.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Topi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.223300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Uang-receh.md",
+      "title": "Akhir Dunia Dimulai dari Mesin Penukar Uang Koin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.224290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Udang-Goreng.md",
+      "title": "Kisah Akhir Dunia yang Dimulai dengan Udang Goreng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.224290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Wortel.md",
+      "title": "Akhir Dunia Dimulai dari Kebun",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.224290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-Yoghurt.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Yogurt di Kulkas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.225778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-action-figure.md",
+      "title": "Akhir Dunia yang Dimulai dari Action Figure",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.225778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-akrobat.md",
+      "title": "Akhir Dunia yang Melompat dengan Elegan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.225778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-akuarium.md",
+      "title": "Akhir Dunia yang Dimulai dari Sebuah Akuarium",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.227186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-album-foto.md",
+      "title": "Akhir Dunia dan Album Foto Terlarang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.227186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-alien-miskroskopis.md",
+      "title": "Ketika Alien Mikroskopis Menjadi Masalah Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.228186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-alternatif-dari-internet.md",
+      "title": "Ketika Dunia Berakhir Karena Sistem Pengganti Internet",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.228561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-alun-alun.md",
+      "title": "Akhir Dunia Dimulai dari Alun-Alun",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.229351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-alur-cerita.md",
+      "title": "Ketika Dunia Berakhir Karena Seminar Motivasi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.229351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-anggota-DPR.md",
+      "title": "Rapat Terakhir dan Tanda-tanda Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.230354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-angin-ribut.md",
+      "title": "Angin Ribut yang Mengakhiri Dunia dan Teori Tak Terduga tentang Payung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.230354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-angin.md",
+      "title": "Akhir Dunia yang Ditiup Angin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.230354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-anjing-laut.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Pantai yang Terlalu Tenang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.231859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-arsip-digital.md",
+      "title": "Akhir Dunia Dimulai dari Arsip Dokumen PDF",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.231859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Akhir dari Segala Sesuatu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.232862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-asam-cuka.md",
+      "title": "Akhir Dunia Dimulai dari Botol Asam Cuka di Dapur",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.233224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-asuransi-yang-tidak-umum.md",
+      "title": "Akhir Dunia dan Polis Asuransi yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.233224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-audisi-superhero.md",
+      "title": "Hari Dimana Dunia Berakhir Karena Audisi Superhero",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.234226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-awan-mendung.md",
+      "title": "Awan Mendung dan Konspirasi Rahasia Celana Dalam Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.234226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ayam-goreng.md",
+      "title": "Akhir Dunia Dimulai dari Wajan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.234226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-badai-salju.md",
+      "title": "Akhir Dunia yang Membeku",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.235516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bajak-laut.md",
+      "title": "Dunia yang Berakhir karena Bajak Laut dan Teh Hijau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.235516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-baju-baru.md",
+      "title": "Akhir Dunia di Tangan Baju Baru",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.235516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-baju-bekas.md",
+      "title": "Akhir Dunia Dimulai dari Lemari Pakaian",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.236879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-baju-hazmat.md",
+      "title": "Akhir Dunia dan Kebodohan Kolektif di Balik Baju Hazmat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.237406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bakso.md",
+      "title": "Akhir Dunia yang Dimasak dengan Resep Bakso Rahasia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.237406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-balsem-gosok.md",
+      "title": "Akhir Dunia Dimulai dari Sebotol Balsem Gosok",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.238336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-banjir.md",
+      "title": "Kisah Akhir Dunia yang Tidak Semestinya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.238336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Akhir Dunia Dimulai dari Pemotong Pisang Plastik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.239276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-barang-retro.md",
+      "title": "Hari Ketika Dunia Takluk pada Mesin Tik dan Walkman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.239276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-barang-teraneh-yang-dijual-online.md",
+      "title": "Dunia Berakhir Karena Sandal Berkaki Tiga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.239276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bayangan.md",
+      "title": "Bayangan Terkutuk Dan Akhir Dunia Yang Tidak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.240523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bedak-talkum.md",
+      "title": "Akhir Dunia yang Beraroma Bedak Talkum",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.240523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bekal-makanan.md",
+      "title": "Akhir Dunia karena Sandwich Ayam",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.242017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bekal-piknik.md",
+      "title": "Piknik Terakhir di Bumi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.242017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-belalang.md",
+      "title": "Akhir Dunia Dimulai dari Pertemuan Belalang dan Teh Hijau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.242017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-belanja-bulanan.md",
+      "title": "Akhir Dunia Dimulai di Lorong Supermarket",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.243303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-benda-luar-angkasa-supermassive.md",
+      "title": "Akhir Dunia yang Dimulai dari Kursi Kafe",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.243831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berenang.md",
+      "title": "Akhir Dunia dalam Kolam Renang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.243831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berita-dunia.md",
+      "title": "Akhir Dunia dan Laporan Berita yang Melampaui Batas Logika",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.244833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berjalan-mundur.md",
+      "title": "Akhir Dunia yang Dimulai dari Belakang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.244833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berkedip.md",
+      "title": "Dunia Berakhir dalam Satu Kedipan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.245854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berkemah.md",
+      "title": "Api Unggun Terakhir di Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.245854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berkeringat.md",
+      "title": "Dunia Berakhir Karena Keringat yang Salah Sasaran",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.245854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-berlari.md",
+      "title": "Akhir Dunia dan Sepatu Lari yang Terlampau Efisien",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.247317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bernyanyi.md",
+      "title": "Ketika Lagu Menjadi Senjata Paling Mematikan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.247815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bersih-bersih-mingguan.md",
+      "title": "Akhir Dunia Dimulai dari Lap Pel dan Sikat Kamar Mandi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.247815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bersin.md",
+      "title": "Ketika Bersin Menjadi Akhir Segala Sesuatu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.248816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-beruang.md",
+      "title": "Perang Dingin Beruang: Akhir Dunia yang Tak Disangka",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.249210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bicara-cepat.md",
+      "title": "Dunia Akan Berakhir Karena Lomba Bicara Cepat Tahunan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.249210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bintang-jatuh.md",
+      "title": "Bintang Jatuh Dan Klub Penghitung Pesawat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.250212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bintang-laut.md",
+      "title": "Krisis Global Bintang Laut yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.250212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-biografi.md",
+      "title": "Biografi Dunia yang Menulis Akhirnya Sendiri",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.250212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bioluminescence.md",
+      "title": "Dunia yang Berakhir dengan Cahaya Biru Bersinar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.251591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-biskuit.md",
+      "title": "Bencana Krisis Biskuit Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.252596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bisnis-kripto-abal-abal.md",
+      "title": "Dunia Berakhir di Tangan Kripto Abal-Abal",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.252596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bola-plastik.md",
+      "title": "Akhir Dunia Bola Plastik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.253619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bonus-pembelian.md",
+      "title": "Promosi Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.253619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-buah-ara.md",
+      "title": "Akhir Dunia yang Terbungkus Buah Ara",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.254589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-buah-labu.md",
+      "title": "Hari Ketika Labu Mengalahkan Peradaban",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.254589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-buah-segar.md",
+      "title": "Akhir Dunia oleh Sekelompok Buah Segar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.255595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-budaya-amerika-americana.md",
+      "title": "Akhir Dunia dalam Gaya Americana yang Sangat Tidak Heroik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.255595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-budaya-jepang.md",
+      "title": "Dunia Berakhir Karena Sushi dan Seni Origami",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.255595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-budaya-mesir-kuno.md",
+      "title": "Nubuat Firaun dan Mesin Pembuat Sandwich",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.257021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-budaya-mesopotamia-kuno.md",
+      "title": "Saat Dunia Berakhir Karena Kalender Mesopotamia yang Salah Hitung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.257489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-budaya-viking.md",
+      "title": "Dunia Berakhir Karena Seminar Motivasi Viking",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.257489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Akhir Dunia untuk Pemula",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.258491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-bulan-purnama.md",
+      "title": "Akhir Dunia dan Masalah Kalender Bulan Purnama",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.258988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-burung-bangau.md",
+      "title": "Ketika Burung Bangau Menjadi CEO Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.258988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-burung-merak.md",
+      "title": "Burung Merak dan Akhir dari Segala Sesuatu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.259990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-burung-merpati-pos.md",
+      "title": "Akhir Dunia yang Dimulai dengan Seekor Merpati Pos",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.259990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-burung-pemakan-bangkai.md",
+      "title": "Akhir Dunia dan Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.259990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-burung-unta.md",
+      "title": "Burung Unta dan Konspirasi Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.261489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-cabai.md",
+      "title": "Akhir Dunia Dimulai dari Cabai Tersensitif di Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.261489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-catatan-kecil.md",
+      "title": "Akhir Dunia Karena Memo Kantor",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.262391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-cegukan.md",
+      "title": "Akhir Dunia Dalam Cegukan Kolektif",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.262391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Seminar di Shire",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.263339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-cerita-pendek.md",
+      "title": "Akhir Dunia Karena Manusia dan Sandwich yang Terlalu Rumit",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.263845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-cerobong-asap.md",
+      "title": "Akhir Dunia Dimulai dengan Cerobong Asap",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.263845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Termahal dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.264848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-danau.md",
+      "title": "Danau yang Tersipu Malu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.264848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-daur-ulang.md",
+      "title": "Akhir Dunia yang Didaur Ulang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.264848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-desain-font.md",
+      "title": "Akhir Dunia dalam Gaya Helvetica",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.266292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-desain-logo.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Logo",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.266292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-dinding-tembok.md",
+      "title": "Akhir Dunia oleh Dinding Tembok",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.267231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-donasisumbangan.md",
+      "title": "Dunia yang Berakhir dengan Sumbangan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.267231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-dosen-filsafat.md",
+      "title": "Akhir Dunia Dimulai dari Kantin Fakultas Filsafat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.268234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-drama-berseri.md",
+      "title": "Akhir Dunia dalam Tiga Episode Drama yang Mencengangkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.268234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-drama-sekolah.md",
+      "title": "Akhir Dunia dan Kompetisi Pemilihan Ketua OSIS",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.269045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-drum-alat-musik.md",
+      "title": "Akhir Dunia Dimulai dari Dentuman Sederhana",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.269045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ekonomi-global.md",
+      "title": "Akhir Dunia di Tengah Krisis Kopi Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.269045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ensiklopedia.md",
+      "title": "Ensiklopedia yang Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.270295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-es-krim.md",
+      "title": "Akhir Dunia dalam Wadah Es Krim",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.270295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-es-teh.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Es Teh yang Terlalu Dingin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.271475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-etalase-toko.md",
+      "title": "Akhir Dunia Dimulai dari Etalase Toko",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.271475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-fairytaledongeng.md",
+      "title": "Akhir Dunia dalam Sentuhan Dongeng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.272478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-fans-club.md",
+      "title": "Akhir Dunia yang Dimulai dari Fans Club",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.272478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-fenomena-pasang-surut.md",
+      "title": "Gelombang Terakhir yang Membungkus Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.272478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-film-berbiaya-murah.md",
+      "title": "Akhir Dunia di Tangan Film Indie Murah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.273825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-film-kartun.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Celana Bermotif Polkadot",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.273825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-firaun-mesir.md",
+      "title": "Dunia Berakhir di Tangan Firaun yang Terbangun Karena Kalender Kuno",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.274827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-fosil.md",
+      "title": "Dunia yang Tersandung Fosil",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.274827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-funitur-jenis-baru.md",
+      "title": "Akhir Dunia dan Kursi yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.275972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-galaksi-bintang.md",
+      "title": "Akhir Dunia yang Dipicu oleh Kompetisi Antar Galaksi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.275972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-game-komputer.md",
+      "title": "Kiamat yang Dipicu oleh Sebuah Turnamen E-Sport",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.277105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gang-kecil.md",
+      "title": "Akhir Dunia di Tangan Gang Kecil yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.277105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-garam-himalaya.md",
+      "title": "Akhir Dunia Dimulai dari Garam Himalaya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.278062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gas-mulia.md",
+      "title": "Akhir Dunia yang Tenang dan Mulia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.278565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gaun-malam.md",
+      "title": "Gaun Malam yang Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.278565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gaya-hidup-alternatif.md",
+      "title": "Akhir Dunia di Tangan Klub Pecinta Minimalisme Radikal",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.278565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gaya-potongan-rambut.md",
+      "title": "Akhir Dunia dan Kebangkitan Potongan Rambut yang Membinasakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.279976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gedung-bertingkat.md",
+      "title": "Ketika Gedung Bertingkat Menjadi Bencana Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.279976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gelembung-sabun.md",
+      "title": "Akhir Dunia Dimulai dari Gelembung Sabun",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.280922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-geografi.md",
+      "title": "Akhir Dunia Karena Geografi Yang Mengkhianati",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.280922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gerakan-lambat.md",
+      "title": "Akhir Dunia dalam Kecepatan Sangat Lambat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.281874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gerhana-bulan.md",
+      "title": "Akhir Dunia Dimulai dari Gerhana Bulan dan Seorang Pria Bernama Sugiarto",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.282378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gerimis.md",
+      "title": "Gerimis Yang Membingungkan dan Akhir dari Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.282378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gitar.md",
+      "title": "Simfoni Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.283381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf untuk Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.283381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gosip-selebriti.md",
+      "title": "Akhir Dunia dalam Bisikan Gosip",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.283381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-gunung-berapi.md",
+      "title": "Akhir Dunia Karena Gunung Berapi dan Salad Kentang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.284765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-halilintar.md",
+      "title": "Hari Ketika Halilintar Memutuskan Untuk Serius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.284765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-halte-bus.md",
+      "title": "Akhir Dunia Berawal dari Halte Bus yang Sempit",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.285577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hantu.md",
+      "title": "Akhir Dunia dan Hantu yang Tidak Mengerti Konsep Waktu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.285577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-harapan.md",
+      "title": "Akhir Dunia dan Sebuah Harapan yang Nyaris Lupa Dihitung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.286579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-harmonika.md",
+      "title": "Akhir Dunia dan Harmoni Harmonik yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.287028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-harta-karun.md",
+      "title": "Harta Karun yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.287694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-helm.md",
+      "title": "Akhir Dunia di Tangan Helm Pelindung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.287694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hewan-purba.md",
+      "title": "Kepunahan Modern di Tengah Kebangkitan Komodo Raksasa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.287694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hujan-es.md",
+      "title": "Akhir Dunia dalam Sepotong Es",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.288769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hukum-fisika.md",
+      "title": "Akhir Dunia yang Tidak Disangka-Sangka",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.288769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akhir Dunia dan Huruf-Huruf Baru yang Mengguncang Tata Bahasa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.290093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hutan-lebat.md",
+      "title": "Akhir Dunia yang Dihasilkan oleh Hutan Lebat dan Kesalahan Pahami Botani",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.290523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-hutan-yang-lebat.md",
+      "title": "Akhir Dunia yang Tak Terduga dan Penuh Dedaunan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.291059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ikan-asin.md",
+      "title": "Akhir Dunia Dimulai dari Pasar Ikan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.291059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ikan-hias.md",
+      "title": "Akhir Dunia Karena Ikan Hias",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.292062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ikan-hiu.md",
+      "title": "Akhir Dunia yang Diinisiasi oleh Ikan Hiu dan Pemanggang Roti",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.292488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ikan-mas.md",
+      "title": "Akhir Dunia Ikan Mas yang Mengejutkan dan Tidak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.292488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-isi-dompet.md",
+      "title": "Dompet Prasasti Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.293491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-isi-kulkas.md",
+      "title": "Akhir Dunia yang Dipicu Oleh Selembar Keju Mozzarella yang Terlupakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.293491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-isyarat-tangan.md",
+      "title": "Tarian Jemari yang Mengakhiri Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.293491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-iuran-warga.md",
+      "title": "Akhir Dunia Dimulai dari Kas RT",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.294796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-jalan-buntu.md",
+      "title": "Akhir Dunia di Tengah Macet Total",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.295245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-jasa-pencucian.md",
+      "title": "Akhir Dunia Dimulai di Mesin Cuci",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.295245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-jejak-kaki.md",
+      "title": "Akhir Dunia Karena Ukuran Sepatu yang Salah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.296184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-joged-dangdut.md",
+      "title": "Akhir Dunia Dimulai dari Panggung Dangdut Tepi Sawah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.296691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-junk-food.md",
+      "title": "Akhir Dunia di Tangan Keripik Kentang dan Burger Keju",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.296691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kabut-tebal.md",
+      "title": "Akhir Dunia di Balik Kabut yang Menyesatkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.297693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kacamata-baca.md",
+      "title": "Akhir Dunia Akibat Kacamata Baca",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.297693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kacamata.md",
+      "title": "Akhir Dunia yang Berkabut oleh Kacamata",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.297693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kaligrafi.md",
+      "title": "Akhir Dunia Dimulai dengan Huruf Melingkar yang Indah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.299046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kamus.md",
+      "title": "Kamus Akhir Segala Zaman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.299046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kantin-sekolah.md",
+      "title": "Akhir Dunia Dimulai dari Dapur Kantin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.300045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kantong-baju.md",
+      "title": "Akhir Dunia di Kantong Baju",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.300045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kapal-karam.md",
+      "title": "Akhir Dunia yang Dimulai oleh Kapal Karam",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.301047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kapal-pesiar.md",
+      "title": "Titanic Baru dan Simfoni Kejatuhan Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.301047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kapal-selam.md",
+      "title": "Akhir Dunia Dimulai dari Kapal Selam yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.302029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kapsul-obat.md",
+      "title": "Akhir Dunia dan Kapsul Obat dengan Sentuhan Absurd yang Logis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.302029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-karakter-NPC.md",
+      "title": "Akhir Dunia di Tangan NPC Penjual Roti",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.303049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kaset-pita.md",
+      "title": "Kaset Pita Dan Akhir Dunia Yang Tak Diduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.303429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-keadaan-distopia.md",
+      "title": "Akhir Dunia yang Dimulai dari Sebuah Penemuan Hebat: Sendok Lipat Otomatis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.303429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-keadaan-utopia.md",
+      "title": "Akhir Dunia yang Terlalu Sempurna",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.304430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kebahagiaan.md",
+      "title": "Saat Dunia Berakhir dengan Tawa dan Bahagia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.304430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kebijakan-pajak-baru.md",
+      "title": "Dunia Berakhir Karena Kebijakan Pajak yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.304430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kebingungan.md",
+      "title": "Akhir Dunia dan Kebingungan Kolosal di Kantor Pusat Kalender",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.305865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kebosanan.md",
+      "title": "Akhir Dunia yang Diresmikan oleh Kebosanan Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.305865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kebun-sayur.md",
+      "title": "Akhir Dunia Dimulai dengan Wortel",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.307065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kecambah.md",
+      "title": "Akhir Dunia dan Petaka Kecambah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.307065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kedinginan.md",
+      "title": "Akhir Dunia yang Dingin dan Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.308068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kegalauan.md",
+      "title": "Akhir Dunia di Tengah Kegalauan Kolektif yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.308604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kegiatan-merambah-pantai.md",
+      "title": "Akhir Dunia Dimulai dari Pantai Impian yang Berlebihan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.308604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kehabisan-persediaan.md",
+      "title": "Akhir Dunia di Tangan Kalender yang Salah Cetak",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.309606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kehausan.md",
+      "title": "Akhir Dunia yang Haus",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.310044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kehidupan-santai.md",
+      "title": "Akhir Dunia di Tepi Kolam Renang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.310044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kekenyangan.md",
+      "title": "Akhir Dunia di Meja Makan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.311046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kelaparan.md",
+      "title": "Akhir Dunia Dimulai dari Timun Suri",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.311046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kelelawar.md",
+      "title": "Kelelawar dan Konspirasi Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.311046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kelomanghermit-crab.md",
+      "title": "Akhir Dunia Dimulai dari Kelomang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.312487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kepanasan.md",
+      "title": "Dunia yang Meleleh karena Kecelakaan Statistik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.312954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kepiting.md",
+      "title": "Kepiting Penguasa di Tengah Kekacauan Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.312954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Akhir Dunia: Sebuah Kisah yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.313956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-keripik.md",
+      "title": "Keripik dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.314335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kertas-kosong.md",
+      "title": "Akhir Dunia yang Dimulai dari Kertas Kosong",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.314335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kerupuk.md",
+      "title": "Akhir Dunia dan Revolusi Kerupuk",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.315338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kesepian.md",
+      "title": "Akhir Dunia yang Sunyi di Tengah Parade Kursi Kantor",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.315338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kisah-petualangan.md",
+      "title": "Hari Ketika Dunia Berakhir Karena Sebuah Kalender Promosi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.316403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kliping-berita.md",
+      "title": "Dunia Berakhir Karena Akhirnya Semua Orang Setuju",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.316403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-koboi.md",
+      "title": "Hari Ketika Dunia Berakhir Karena Koboi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.316403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-koleksi-perangko.md",
+      "title": "Perangko dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.317858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kombinasi-warna.md",
+      "title": "Akhir Dunia di Tangan Kombinasi Warna yang Fatal",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.318336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-komputer-kuantum.md",
+      "title": "Akhir Dunia yang Dimulai dengan Catur dan Kopi Instan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.318336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kopi-instan.md",
+      "title": "Kopi Instan dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.319315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kosmetik.md",
+      "title": "Lipstik Kiamat dan Maskara Kehancuran",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.319315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kota-bawah-tanah.md",
+      "title": "Akhir Dunia Dimulai di Bawah Tanah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.320317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kriteria-barang-mewah.md",
+      "title": "Akhir Dunia di Bawah Kendali Dompet Hermes",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.320317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kuda-terbang.md",
+      "title": "Akhir Dunia Dimulai dari Stal Aktif dan Kuda yang Terbang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.320317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kuliner-ekstrim.md",
+      "title": "Akhir Dunia Dimulai di Dapur",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.321730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.321730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kura-kura.md",
+      "title": "Akhir Dunia dan Kura-Kura yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.321730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-kursi-yg-nyaman.md",
+      "title": "Akhir Dunia Dimulai dengan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.323185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lagu-pengantar-tidur.md",
+      "title": "Ketika Dunia Ditidurkan oleh Nada yang Lembut",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.323185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lampu-hemat-energi.md",
+      "title": "Akhir Dunia di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.324565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Menaklukkan Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.325163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-laut-dalam.md",
+      "title": "Akhir Dunia Dimulai dari Festival Udang Terbesar di Samudra Pasifik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.325744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lelucon.md",
+      "title": "Akhir Dunia Dimulai dari Kompetisi Stand-Up yang Salah Kaprah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.325744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lemari-besi.md",
+      "title": "Akhir Dunia Lemari Besi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.325744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-libur-panjang.md",
+      "title": "Libur Panjang dan Akhir Dunia yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.327322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lorong-bawah-tanah.md",
+      "title": "Akhir Dunia dan Lorong Bawah Tanah yang Penuh Kejutan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.327322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lukisan-abstrak.md",
+      "title": "Akhir Dunia dan Sebuah Kanvas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.328276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lukisan-gua.md",
+      "title": "Akhir Dunia dan Sebuah Karya Seni Purba",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.328870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lumba-lumba.md",
+      "title": "Akhir Dunia yang Dikomandoi oleh Lumba-Lumba",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.328870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-lupa.md",
+      "title": "Akhir Dunia Karena Lupa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.329872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-makan.md",
+      "title": "Akhir Dunia yang Sangat Mengenyangkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.329872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-makanan-fermentasi.md",
+      "title": "Akhir Dunia Dimulai dari Toko Kimchi di Sudut Jalan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.329872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mandi.md",
+      "title": "Ketika Mandi Menyelamatkan Dunia... atau Justru Mengakhirinya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.331670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-manusia-masa-depan.md",
+      "title": "Akhir Dunia dan Revolusi Utama Sendok Elektrik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.332195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-manusia-purba.md",
+      "title": "Akhir Dunia dan Rahasia Pisang Batu 200 Ribu Tahun Lalu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.332729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-marketing.md",
+      "title": "Akhir Dunia Dimulai dari Diskon 80 Persen",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.332729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-martabak.md",
+      "title": "Martabak Dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.333731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mata-uang-kuno.md",
+      "title": "Akhir Dunia Karena Perang Koin Receh Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.333731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-matahari-terbenam.md",
+      "title": "Matahari Terbenam Terakhir dan Masalah Parkir Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.333731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-matahari-terbit.md",
+      "title": "Fajar Yang Menghapus Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.335063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-matematika.md",
+      "title": "Matematika dan Akhir Dunia yang Terlalu Akurat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.335063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-memasak.md",
+      "title": "Resep Rahasia yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.336106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-membaca-terbalik.md",
+      "title": "Akhir Dunia Dimulai dari Buku Panduan Mesin Cuci",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.336106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-membaca.md",
+      "title": "Kehancuran Dunia di Perpustakaan Nasional",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.337861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mengantuk.md",
+      "title": "Akhir Dunia dalam Era Kantuk Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.337861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mengetik.md",
+      "title": "Ketika Jari-Jari Mengetikkan Takdir",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.338908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-menguap-ngantuk.md",
+      "title": "Akhir Dunia Dimulai dari Ngantuk Kolektif yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.338908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mental-baja.md",
+      "title": "Akhir Dunia dan Mental Baja di Tengah Kesalahpahaman Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.339932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mikroskop.md",
+      "title": "Akhir Dunia yang Dipicu oleh Mikroskop Super",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.339932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mimpi-buruk.md",
+      "title": "Akhir Dunia Dimulai dari Seminar Produktivitas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.340959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mimpi.md",
+      "title": "Akhir Dunia Karena Kebiasaan Tidur Siang yang Kelewat Batas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.341436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-miniatur-hewan-plastik.md",
+      "title": "Akhir Dunia Dimulai dari Rak Mainan Diskon",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.341436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-minuman-non-alkohol.md",
+      "title": "Akhir Dunia Karena Minuman Non-Alkohol",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.342438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-minuman-soda.md",
+      "title": "Dunia Soda yang Mengguncang Kehidupan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.342906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-minyak-angin.md",
+      "title": "Minyak Angin dan Akhir Dunia yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.343450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-monitor-CRT-hitam-putih.md",
+      "title": "Akhir Dunia Dimulai dari Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.343450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-msg-monosodium-glutamat.md",
+      "title": "Akhir Dunia yang Diresapi dengan MSG",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.344453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-mumi-mesir.md",
+      "title": "Mumi Mesir dan Akhir Dunia yang Terlalu Kebetulan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.344453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-musik-instrumental.md",
+      "title": "Simfoni Terakhir di Ujung Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.345746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-musim-gugur.md",
+      "title": "Ketika Daun-Daun Jatuh, Dunia Ikut Ambruk",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.345746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-nada-musik.md",
+      "title": "Akhir Dunia yang Berakhir dengan C Major",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.346790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-nafsu-makan.md",
+      "title": "Akhir Dunia Karena Kompetisi Makan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.347327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-nasi.md",
+      "title": "Nasi dan Akhir Dunia yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.347327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-naskah-kuno.md",
+      "title": "Akhir Dunia di Balik Lembar Naskah yang Terlupakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.348330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-nelayan.md",
+      "title": "Manuver Terakhir Nelayan dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.348330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-nostalgia.md",
+      "title": "Hari Terakhir di Planet Kenangan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.348330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-novel-klasik.md",
+      "title": "Akhir Dunia Dimulai dari Rak Buku yang Salah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.349785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-obat-batuk-sirup.md",
+      "title": "Hari Ketika Obat Batuk Sirup Menjadi Ancaman Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.349785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-obat-nyamuk.md",
+      "title": "Akhir Dunia Berkat Obat Nyamuk",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.350758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-olahraga-tinju.md",
+      "title": "Pukulan Terakhir dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.351282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-otak-yang-cerdas.md",
+      "title": "Hari Terakhir Dunia Berkat Otak yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.351282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Unta Laut Internasional yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.352645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-papan-reklame.md",
+      "title": "Revolusi Papan Reklame dan Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.352645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-paracetamol.md",
+      "title": "Akhir Dunia dan Tablet Paracetamol",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.353788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pasar-tradisional.md",
+      "title": "Akhir Dunia Dimulai dengan Harga Cabai",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.353788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pedang-mainan.md",
+      "title": "Akhir Dunia Dimulai dengan Pedang Mainan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.355034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pejalan-kaki.md",
+      "title": "Akhir Dunia dan Sepatu Kets yang Mengancam Peradaban",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.355034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pelangi-sore.md",
+      "title": "Akhir Dunia dan Pelangi Sore yang Berkhianat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.356036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pembaca-berita.md",
+      "title": "Dunia Berakhir di Tangan Pembaca Berita yang Terlalu Tahu Banyak Hal",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.356444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penemuan-bersejarah.md",
+      "title": "Akhir Dunia Dimulai dari Sebutir Garam",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.356444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pengetahuan-trivia.md",
+      "title": "Trivia yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.357437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penggemukan-ternak.md",
+      "title": "Akhir Dunia di Tengah Lahan Ternak",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.357437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penghuni-apartemen.md",
+      "title": "Ketika Dunia Bergantung pada Mesin Pembuat Kopi di Apartemen 17B",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.357437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penghuni-gua.md",
+      "title": "Kepanikan Global dan Sebuah Gua yang Terlalu Penting",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.358829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penjual-kaki-lima.md",
+      "title": "Akhir Dunia Dimulai Dari Gorengan Pinggir Jalan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.359642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penyakit-karangan.md",
+      "title": "Epidemi Membosankan yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.360305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-penyu.md",
+      "title": "Penyu dan Akhir Dunia yang Tidak Pernah Diantisipasi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.360305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perang-makanan.md",
+      "title": "Ketika Dunia Berakhir Karena Perang Makanan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.361302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perayaan-tahun-baru.md",
+      "title": "Akhir Dunia Dimulai dengan Trompet Tahun Baru",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.361302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perbaikan-jalan.md",
+      "title": "Akhir Dunia Dimulai dari Lubang di Jalan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.361302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Akhir Dunia yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.362792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Akhir Dunia di Simpang Jalan Tanpa Ujung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.362792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perikanan.md",
+      "title": "Perikanan yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.363923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perisa-makanan-buatan.md",
+      "title": "Akhir Dunia Dimulai dari Rasa Barbeque",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.364532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perjalaman-antariksa.md",
+      "title": "Akhir Dunia yang Disponsori Sebuah Maskapai Luar Angkasa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.365744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perjalanan-darat.md",
+      "title": "Akhir Dunia Dimulai di Rest Area Kilometer 42",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.366277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perjalanan-laut.md",
+      "title": "Akhir Dunia Dimulai dari Kapal Pesiar Diskon",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.366277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-perjalanan-udara.md",
+      "title": "Dunia yang Berakhir Karena Kursi Pesawat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.366277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-permainan-kartu.md",
+      "title": "Dunia di Ujung Kartu",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.367747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-permainan-sulap.md",
+      "title": "Akhir Dunia dan Topi Sulap yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.367747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-permainan-ular-tangga.md",
+      "title": "Dunia Berakhir di Papan Ular Tangga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.368752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-permen-coklat.md",
+      "title": "Akhir Dunia yang Dimulai dari Sebungkus Permen Coklat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.369222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-permen-rasa-baru.md",
+      "title": "Akhir Dunia dan Permen Rasa Baru yang Menghebohkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.369222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-persaingan-antar-kementrian.md",
+      "title": "Akhir Dunia dalam Perang Dingin Antar Kementerian",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.370234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-persilangan-hewan-antar-spesies.md",
+      "title": "Mengapa Dunia Berakhir Karena Seekor Ayam Setengah Ikan Paus",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.370234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Akhir Dunia di Tangan Botani Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.371257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pesawat-antik.md",
+      "title": "Ketika Pesawat Antik Mengguncang Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.371257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pesta-tidak-jelas.md",
+      "title": "Akhir Dunia yang Dimulai dengan Undangan Pesta yang Salah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.372258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-peta-dunia.md",
+      "title": "Peta Dunia yang Membawa Kehancuran",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.372258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-petir-menyambar.md",
+      "title": "Tarian Petir dan Konferensi Terakhir Umat Manusia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.373326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-piano.md",
+      "title": "Simfoni Terakhir Ala Penghancuran Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.373742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pikiran.md",
+      "title": "Akhir Dunia yang Dipersembahkan oleh Pikiran Kita Sendiri",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.373742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pintu-gerbang.md",
+      "title": "Akhir Dunia di Balik Sebuah Pintu Gerbang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.374744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-piring-terbang.md",
+      "title": "Akhir Dunia Dimulai dari Meja Makan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.375134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pisau.md",
+      "title": "Pisau dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.375134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pistol-air.md",
+      "title": "Akhir Dunia Dimulai di Taman Bermain",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.376137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pizza.md",
+      "title": "Akhir Dunia dan Sebuah Pizza",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.376137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pohon-tertinggi.md",
+      "title": "Akhir Dunia Dimulai dari Puncak Pohon",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.377136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-politik-nasional.md",
+      "title": "Akhir Dunia Dimulai dari Ketidaksepakatan tentang Warna Karpet Parlemen",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.377136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pomade.md",
+      "title": "Akhir Dunia dan Misteri Pomade yang Membinasakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.378146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-poster-pengumuman.md",
+      "title": "Akhir Dunia Dimulai dengan Poster Pengumuman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.378855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-printer-makanan-3D.md",
+      "title": "Akhir Dunia karena Printer Makanan 3D",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.379375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-procrastination.md",
+      "title": "Akhir Dunia Ditunda Sampai Hari Senin Depan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.379894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-protein-shake.md",
+      "title": "Akhir Dunia dalam Segelas Protein Shake",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.380409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-pupuk-kandang.md",
+      "title": "Akhir Dunia dan Invasi Pupuk Kandang: Sebuah Komedi Tragis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.380924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-putri-duyung.md",
+      "title": "Akhir Dunia dan Putri Duyung yang Haus Sertifikasi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.380924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rakit.md",
+      "title": "Akhir Dunia yang Tak Terduga Dimulai dari Sebuah Rakit",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.380924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Menyelamatkan Dunia (Atau Mungkin Tidak)",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.382149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rambut-palsu.md",
+      "title": "Hari Ketika Rambut Palsu Menguasai Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.382149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ramuan-minuman.md",
+      "title": "Akhir Dunia di Tangan Minuman yang Diciptakan untuk Menang Kompetisi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.383355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ransum-makanan.md",
+      "title": "Akhir Dunia dan Ransum yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.383878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rasa-malas.md",
+      "title": "Akhir Dunia dalam Kepungan Rasa Malas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.384381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rasa-penasaran.md",
+      "title": "Akhir Dunia dan Rasa Penasaran yang Mematikan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.385034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rasi-bintang.md",
+      "title": "Akhir Dunia dan Rasi Bintang yang Tersinggung",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.385034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rawa-yang-seram.md",
+      "title": "Rawa Seram dan Rahasia Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.386153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rejeki-nomplok.md",
+      "title": "Kekacauan Global Akibat Jackpot yang Terlalu Besar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.386153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-reklamasi-pantai.md",
+      "title": "Akhir Dunia Dimulai dengan Sebongkah Pasir dan Segenggam Ambisi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.386153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rempah-rempah.md",
+      "title": "Dunia Berakhir Karena Rempah-Rempah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.387533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rental-kendaraan-aneh.md",
+      "title": "Akhir Dunia di Balik Promo Rental Kendaraan yang Tidak Masuk Akal",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.388068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-resep-nenek.md",
+      "title": "Resep Rahasia dan Akhir Dunia yang Tidak Direncanakan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.388614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-restoran.md",
+      "title": "Restoran Terakhir di Bumi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.388614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ribuan-akun-gmail.md",
+      "title": "Akhir Dunia Dimulai dari Inbox",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.389646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-robot.md",
+      "title": "Akhir Dunia Sebab Kompetisi Robot Paling Konyol",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.389646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rumah-kosong.md",
+      "title": "Dunia yang Berakhir karena Rumah Kosong",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.390648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-rusa.md",
+      "title": "Akhir Dunia Dimulai dengan Kepingan Salju dan Seekor Rusa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.390648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sambal-pedas.md",
+      "title": "Akhir Dunia dalam Sebotol Sambal Pedas",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.391742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja yang Mengakhiri Dunia dengan Cara Paling Tidak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.392498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sarung-tangan.md",
+      "title": "Akhir Dunia yang Tak Terduga Berkat Sarung Tangan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.392498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-science-fiction.md",
+      "title": "Akhir Dunia Dimulai dari Kelebihan Formulir Online",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.393471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sejarah.md",
+      "title": "Akhir Dunia Berkat Sebuah Seminar Sejarah Nasional",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.393471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain yang Membawa Akhir Dunia dengan Kejutan Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.394490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-selfie.md",
+      "title": "Akhir Dunia Dimulai dari Kamera Depan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.394490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-semak-belukar.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Kebijakan Rumput Hijau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.394490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-semboyan-perusahaan.md",
+      "title": "Akhir Dunia yang Ditentukan oleh Slogan Perusahaan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.395746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-senapan-mainan.md",
+      "title": "Akhir Dunia Dimulai dengan Klik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.395746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-seniman-jalanan.md",
+      "title": "Akhir Dunia Dimulai dari Tepi Trotoar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.396991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Akhir Dunia yang Tidak Diduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.396991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sepatu-roda.md",
+      "title": "Akhir Dunia di Tangan Sepatu Roda",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.396991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sepeda-onthel.md",
+      "title": "Akhir Dunia Di Tengah Revolusi Sepeda Onthel",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.398645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-serangan-hama.md",
+      "title": "Akhir Dunia dan Tikus yang Lupa Tujuan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.398645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-serangga.md",
+      "title": "Ketika Dunia Berakhir karena Seekor Kumbang yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.399647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-siaran-radio.md",
+      "title": "Akhir Dunia dan Frekuensi FM 88,8",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.400920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sinar-laser.md",
+      "title": "Akhir Dunia Ala Komunitas Pecinta Laser Pointer",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.400920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-singkongubi.md",
+      "title": "Musibah Besar yang Datang dari Ladang",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.402255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sinyal-asap.md",
+      "title": "Akhir Dunia Dimulai dari Cerobong Paling Tua",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.402861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sirkus.md",
+      "title": "Akhir Dunia Dimulai dari Sirkus Keliling",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.403467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sistem-operasi-DOS.md",
+      "title": "Akhir Dunia dan DOS: Ketika Sistem Operasi Menjadi Pemimpin Global",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.404158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sketsa-wajah.md",
+      "title": "Akhir Dunia dan Sepucuk Sketsa Wajah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.404158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa yang Tanpa Sengaja Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.405160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-soto-jenis-baru.md",
+      "title": "Soto yang Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.405160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sound-effects.md",
+      "title": "Akhir Dunia Dimulai dari Ruang Rekaman",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.406364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-spidol-warna.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Spidol Warna",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.407394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-studi-tur-murid-murid-SD.md",
+      "title": "Akhir Dunia Dimulai dari Halaman Parkir Bus Sekolah",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.408401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-suara-atau-jejak-hewan.md",
+      "title": "Akhir Dunia Dimulai dari Seekor Ayam",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.409354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-suara-bising.md",
+      "title": "Akhir Dunia yang Dimulai dari Suara Blender",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.409354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-suara-jangkrik.md",
+      "title": "Akhir Dunia dan Jangkrik yang Menggigit Diam-diam",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.410526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sumber-energi.md",
+      "title": "Akhir Dunia Dimulai dari Charger Penuh",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.410526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sumpit.md",
+      "title": "Sumpit dan Akhir Dunia: Sebuah Kisah yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.411528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sungai.md",
+      "title": "Akhir Dunia dan Sungai yang Terlalu Ambisius",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.412026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-sunyi-senyap.md",
+      "title": "Hari Ketika Dunia Berhenti Berisik",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.412562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-supermarket.md",
+      "title": "Akhir Dunia Dimulai di Lorong Diskon",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.412562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-supernova-bintang.md",
+      "title": "Ketika Supernova Menjadi Alasan Listrik Padam Sedunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.412562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-surat-dalam-botol.md",
+      "title": "Akhir Dunia Dimulai dari Pesan di Botol",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.414031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-surplus-panen.md",
+      "title": "Dunia yang Terkubur di Bawah Gunung Wortel Raksasa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.414031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-suvenir-wisata.md",
+      "title": "Suvenir Wisata dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.415361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar Yang Menyebabkan Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.415361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tambak-ikan.md",
+      "title": "Akhir Dunia dan Tambak Ikan yang Terlalu Sukses",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.416401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tanaman-karnivora.md",
+      "title": "Akhir Dunia dan Kebangkitan Tanaman Karnivora",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.416973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tanaman-langka.md",
+      "title": "Akhir Dunia Dimulai di Rumah Kaca Pak Jono",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.416973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Akhir Dunia yang Didahului oleh Tomat Super Pintar",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.417997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tanda-baca-tambahan.md",
+      "title": "Akhir Dunia Karena Tanda Baca yang Berlebihan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.417997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tanda-tangan.md",
+      "title": "Akhir Dunia Karena Administrasi yang Kacau",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.417997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tarian-hujan.md",
+      "title": "Akhir Dunia dan Tarian Hujan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.419144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tas-belanja.md",
+      "title": "Tas Belanja dan Akhir Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.419144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tata-bahasa.md",
+      "title": "Ketika Tata Bahasa Menentukan Nasib Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.420383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-teka-teki.md",
+      "title": "Akhir Dunia di Tangan Klub Teka-Teki Pensiunan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.420878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-telegram.md",
+      "title": "Hari Ketika Telegram Menyebabkan Kiamat",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.420878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-telepati.md",
+      "title": "Akhir Dunia Dalam Gelombang Pikiran",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.421831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-telur-mata-sapi.md",
+      "title": "Akhir Dunia dan Telur Mata Sapi",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.421831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tenaga-nuklir.md",
+      "title": "Akhir Dunia yang Berakhir di Ujung Antrean Kantin",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.423150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-teropong.md",
+      "title": "Akhir Dunia Dimulai dari Sebuah Lensa",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.423150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tersandung.md",
+      "title": "Akhir Dunia yang Memalukan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.423150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tidur.md",
+      "title": "Kitab Pelajaran Tidur dan Kehancuran Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.424651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-toko-buku-loak.md",
+      "title": "Toko Buku Loak yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.425207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tokoh-figuran.md",
+      "title": "Akhir Dunia Dimulai dari Tukang Parkir",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.425790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Akhir Dunia Dimulai dengan Satu Ketukan Jari",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.425790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-traktiran.md",
+      "title": "Akhir Dunia di Restoran Gratis Selamanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.426833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-traktor.md",
+      "title": "Hari Ketika Traktor Menarik Akhir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.427419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-trenggiling.md",
+      "title": "Akhir Dunia yang Dimulai dari Seekor Trenggiling",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.427419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-tulisan-sandi.md",
+      "title": "Keajaiban Tulisan Sandi yang Mengubah Takdir Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.428654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Akhir Dunia yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.428654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-udara-pegunungan.md",
+      "title": "Akhir Dunia di Tangan Udara Pegunungan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.428654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-ukiran-tangan.md",
+      "title": "Akhir Dunia Dimulai dari Meja Dapur",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.430389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-vampir.md",
+      "title": "Vampir di Tengah Krisis Global Kentang Goreng",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.431392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-vitamin-C.md",
+      "title": "Akhir Dunia dan Jeruk yang Menangis",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.431392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-waktu.md",
+      "title": "Ketika Waktu Memutuskan Pensiun",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.432716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-warung-pojok.md",
+      "title": "Warung Pojok dan Akhir Dunia yang Tidak Disangka-Sangka",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.432716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Akhir Dunia Karena Kucing Jadi-Jadian dan Penyebabnya yang Mengejutkan",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.433747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-wisata-alam.md",
+      "title": "Akhir Dunia dan Paket Wisata Alam Terbaik Masa Kini",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.433747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-wisata-kota.md",
+      "title": "Tur Wisata Kota yang Mengakhiri Dunia",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.434773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-zebra.md",
+      "title": "Akhir Dunia Dimulai dari Zebra",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.434773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-dunia-akan-berakhir-dengan-zombie.md",
+      "title": "Akhir Dunia Bersama Zombie dan Toko Roti yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Bagaimana Dunia Berakhir/bagaimana-dunia-akan-berakhir-dengan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:15.436111+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1795,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1795,
+  "lastUpdated": "2025-05-09T03:26:10.282313+00:00"
+}

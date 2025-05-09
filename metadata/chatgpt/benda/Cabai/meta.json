@@ -1,0 +1,3512 @@
+{
+  "name": "Cabai",
+  "path": "chatgpt/benda/Cabai",
+  "files": [
+    {
+      "name": "cabai-Ayam.md",
+      "title": "Kompetisi Resmi Ayam Pedas Nasional",
+      "path": "chatgpt/benda/Cabai/cabai-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.791701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Balon-Udara.md",
+      "title": "Kompetisi Cabai Terpedas dan Balon Udara",
+      "path": "chatgpt/benda/Cabai/cabai-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.792267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Ban-Bekas.md",
+      "title": "Kompetisi Cabai Terpedas dan Ban Bekas Tercepat",
+      "path": "chatgpt/benda/Cabai/cabai-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.792788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Bantal-Guling.md",
+      "title": "Sekolah Cabai dan Drama Bantal Guling",
+      "path": "chatgpt/benda/Cabai/cabai-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.792788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Batu-Bata.md",
+      "title": "Strategi Cabai dan Batu Bata di Balik Lomba Masak Desa",
+      "path": "chatgpt/benda/Cabai/cabai-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.793833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Bawang-Putih.md",
+      "title": "Sekolah Strategi Cabai dan Bawang Putih",
+      "path": "chatgpt/benda/Cabai/cabai-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.793833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Bebek.md",
+      "title": "Misteri Cabai yang Mengancam Perdamaian Bebek",
+      "path": "chatgpt/benda/Cabai/cabai-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.795126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Beras.md",
+      "title": "Klub Cabai dan Beras yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.795657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Botol-Kaca.md",
+      "title": "Strategi Botol Kaca dan Cabai Super",
+      "path": "chatgpt/benda/Cabai/cabai-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.796265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan Pedas di Balik Layar Kantin Sekolah",
+      "path": "chatgpt/benda/Cabai/cabai-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.796265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Bunga-Mawar.md",
+      "title": "Perkara Cabai yang Iri pada Bunga Mawar",
+      "path": "chatgpt/benda/Cabai/cabai-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.797180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Cendol.md",
+      "title": "Revolusi Cabai dan Cendol di Desa Karang Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.797180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Cermin.md",
+      "title": "Misteri Cabai dan Cermin di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Cabai/cabai-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.798090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Cokelat-Batangan.md",
+      "title": "Persekutuan Cabai dan Cokelat di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.798090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Memburu Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.799129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Dasi-Kupu-kupu.md",
+      "title": "Persatuan Cabai dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Cabai/cabai-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.799129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Donat.md",
+      "title": "Donat Pedas dan Teori Konspirasi Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.799129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Drama-Radio.md",
+      "title": "Cabai Terakhir di Stasiun Radio Malam",
+      "path": "chatgpt/benda/Cabai/cabai-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.800700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Ember-air.md",
+      "title": "Percikan Cabai dan Ember yang Memecahkan Komunitas",
+      "path": "chatgpt/benda/Cabai/cabai-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.801274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Gamelan.md",
+      "title": "Kompetisi Cabai dan Gamelan Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.801744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Gelas.md",
+      "title": "Misteri Kompetisi Cabai dan Gelas",
+      "path": "chatgpt/benda/Cabai/cabai-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.802218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Gudang.md",
+      "title": "Gudang Cabai dan Konspirasi Kepedasan Global",
+      "path": "chatgpt/benda/Cabai/cabai-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.802743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Halaman-rumah.md",
+      "title": "Misteri Cabai yang Tumbuh di Halaman Rumah Tetangga",
+      "path": "chatgpt/benda/Cabai/cabai-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.802743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Ikan-tuna.md",
+      "title": "Rahasia Cabai Pedas dan Tuna yang Terlupakan",
+      "path": "chatgpt/benda/Cabai/cabai-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.802743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Jalan-Setapak.md",
+      "title": "Cabai Misterius di Jalan Setapak",
+      "path": "chatgpt/benda/Cabai/cabai-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.804111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Jam-Dinding.md",
+      "title": "Kompetisi Cabai Tercepat di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.804111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Jendela.md",
+      "title": "Hari Ketika Cabai Menyelamatkan Kota",
+      "path": "chatgpt/benda/Cabai/cabai-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.805197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Jeruk.md",
+      "title": "Konspirasi Rasa di Pasar Tumpah",
+      "path": "chatgpt/benda/Cabai/cabai-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.805197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kacang.md",
+      "title": "Komite Penentuan Tingkat Pedas Nasional",
+      "path": "chatgpt/benda/Cabai/cabai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.806707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kalkulator.md",
+      "title": "Misteri Cabai Super Pedas dan Kalkulator Penghitung Panas",
+      "path": "chatgpt/benda/Cabai/cabai-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.807201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kambing.md",
+      "title": "Kambing, Cabai, dan Ladang Janji-janji Memanas",
+      "path": "chatgpt/benda/Cabai/cabai-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.807683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kasur.md",
+      "title": "Misteri Cabai dan Kasur yang Mengubah Takdir",
+      "path": "chatgpt/benda/Cabai/cabai-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.808206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kebun-binatang.md",
+      "title": "Cabai Inferno dan Kebun Binatang yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Cabai/cabai-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.808206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Keju.md",
+      "title": "Konspirasi Rahasia Antara Cabai dan Keju di Balik Restoran Terlaris Kota",
+      "path": "chatgpt/benda/Cabai/cabai-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.809369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kendi-Tanah-Liat.md",
+      "title": "Misteri Cabai yang Menghilang dan Kendi Tanah Liat Terlarang",
+      "path": "chatgpt/benda/Cabai/cabai-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.809913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kentang-Goreng.md",
+      "title": "Perusahaan Kentang Goreng yang Dirahasiakan Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.810423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kerajinan-tangan.md",
+      "title": "Kompetisi Rajutan Cabai Terpedas dan Misteri Kacau Balau",
+      "path": "chatgpt/benda/Cabai/cabai-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.810903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Keranjang.md",
+      "title": "Misteri Keranjang Cabai di Pasar Terselubung",
+      "path": "chatgpt/benda/Cabai/cabai-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.811428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kereta-Api.md",
+      "title": "Kompetisi Cabai Ekstrem di Gerbong Kereta Super Cepat",
+      "path": "chatgpt/benda/Cabai/cabai-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.811977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kertas.md",
+      "title": "Strategi Rahasia Cabai dan Kertas",
+      "path": "chatgpt/benda/Cabai/cabai-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.811977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kipas-Angin.md",
+      "title": "Kompetisi Kuliner dan Angin Berkecepatan Tinggi",
+      "path": "chatgpt/benda/Cabai/cabai-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.811977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Kopi-Bubuk.md",
+      "title": "Cabai, Kopi, dan Kompetisi Kuliner yang Nyaris Menghancurkan Kota",
+      "path": "chatgpt/benda/Cabai/cabai-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.813373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Korek-Api.md",
+      "title": "Kompetisi Cabai Inferno dan Revolusi Korek Api",
+      "path": "chatgpt/benda/Cabai/cabai-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.814137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kue-lebaran.md",
+      "title": "Pertarungan Cabai dan Kue Lebaran di Kafe Ramai",
+      "path": "chatgpt/benda/Cabai/cabai-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.814137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Kunci-Gembok.md",
+      "title": "Misteri Cabai Terpedas dan Kunci Gembok Legendaris",
+      "path": "chatgpt/benda/Cabai/cabai-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.815022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Lampu-Minyak.md",
+      "title": "Kompetisi Cabai dan Lampu Minyak di Desa Rempah",
+      "path": "chatgpt/benda/Cabai/cabai-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.815525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Lem-Uhu.md",
+      "title": "Kompetisi Cabai Terpedas dan Penemuan Lem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.816019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Lilin.md",
+      "title": "Rahasia di Balik Kompetisi Cabai dan Lilin",
+      "path": "chatgpt/benda/Cabai/cabai-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.816019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Lonceng.md",
+      "title": "Misteri Cabai Lonceng dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.817021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Madu-Murni.md",
+      "title": "Duel Rasa di Warung Lesehan Pak Rohmat",
+      "path": "chatgpt/benda/Cabai/cabai-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.817021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Mainan-Anak-anak.md",
+      "title": "Cabai, Mainan, dan Kompetisi yang Menginvasi Logika",
+      "path": "chatgpt/benda/Cabai/cabai-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.817021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Mangga.md",
+      "title": "Kompetisi Cabai vs Mangga yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.818021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Meja.md",
+      "title": "Persekutuan Cabai dan Meja di Pertemuan Rahasia Keamanan Dapur",
+      "path": "chatgpt/benda/Cabai/cabai-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.818747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Menu-sarapan.md",
+      "title": "Cabai Sarapan dan Misteri Jam 7 Pagi",
+      "path": "chatgpt/benda/Cabai/cabai-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.819221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Mie-Instan.md",
+      "title": "Revolusi Cabai dan Mie Instan di Balik Warung Simpang Tiga",
+      "path": "chatgpt/benda/Cabai/cabai-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.819221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Nanas-Kaleng.md",
+      "title": "Kompetisi Kuliner dengan Cabai dan Nanas Kaleng",
+      "path": "chatgpt/benda/Cabai/cabai-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.820234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Nyamuk.md",
+      "title": "Strategi Cabai dan Nyamuk di Kota Bukit Gigit",
+      "path": "chatgpt/benda/Cabai/cabai-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.820234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Obeng.md",
+      "title": "Operasi Cabai dan Obeng yang Membingungkan",
+      "path": "chatgpt/benda/Cabai/cabai-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.821249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Oreo.md",
+      "title": "Strategi Rahasia \"Cabai Oreo\" yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.821249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Pakan-Ternak.md",
+      "title": "Cabai Terlarang di Ladang Peternakan",
+      "path": "chatgpt/benda/Cabai/cabai-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.821249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Paku.md",
+      "title": "Kompetisi Memasak dan Paku Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.821249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Panci.md",
+      "title": "Ketika Cabai dan Panci Berkonspirasi Melawan Masak-Memasak",
+      "path": "chatgpt/benda/Cabai/cabai-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.823059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Patung.md",
+      "title": "Misteri Cabai yang Membara di Balik Patung",
+      "path": "chatgpt/benda/Cabai/cabai-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.823059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Pelelangan.md",
+      "title": "Cabai Terpedas dan Harga yang Melelang Akal",
+      "path": "chatgpt/benda/Cabai/cabai-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.823059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Permen-Karet.md",
+      "title": "Misteri Mulut Panas dan Kunyahan Takdir",
+      "path": "chatgpt/benda/Cabai/cabai-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.824429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Piring.md",
+      "title": "Cabai Terakhir di Piring Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.824429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Pisang.md",
+      "title": "Persekongkolan Pisang dan Cabai di Pasar Mangga Dua",
+      "path": "chatgpt/benda/Cabai/cabai-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.825308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Pohon-kelapa.md",
+      "title": "Kompetisi Cabai vs Pohon Kelapa",
+      "path": "chatgpt/benda/Cabai/cabai-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.825308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Roti-Bakar.md",
+      "title": "Konspirasi Cabai dan Roti Bakar di Klub Sarapan Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.825308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Roti-Tawar.md",
+      "title": "Konspirasi di Balik Kompetisi Sandwich Nasional",
+      "path": "chatgpt/benda/Cabai/cabai-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.826722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sabun.md",
+      "title": "Persekutuan Sabun dan Cabai di Pasar Malam",
+      "path": "chatgpt/benda/Cabai/cabai-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.826722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sandal-Jepit.md",
+      "title": "Misteri Cabai Bersepatu Sandal Jepit",
+      "path": "chatgpt/benda/Cabai/cabai-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.827563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sapi.md",
+      "title": "Misteri Sapi yang Takut akan Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.828096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sapu-Lidi.md",
+      "title": "Kompetisi Kuliner Sapu Lidi dan Cabai: Sebuah Kekacauan yang Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.828607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Selai-Kacang.md",
+      "title": "Konspirasi Di Balik Cabai dan Selai Kacang",
+      "path": "chatgpt/benda/Cabai/cabai-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.828607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Selang-Air.md",
+      "title": "Strategi Cabai untuk Menjinakkan Selang Air",
+      "path": "chatgpt/benda/Cabai/cabai-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.829786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Semangka.md",
+      "title": "Misteri Cabai Api dan Semangka Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.829786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sendok-garpu.md",
+      "title": "Kompetisi Cabai Terpanas dan Sendok Garpu Terkutuk",
+      "path": "chatgpt/benda/Cabai/cabai-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.830725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Sepatu.md",
+      "title": "Misteri Sepatu dan Cabai yang Menggetarkan Lidah",
+      "path": "chatgpt/benda/Cabai/cabai-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.830725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Setrika.md",
+      "title": "Kompetisi Memasak dengan Cabai dan Setrika",
+      "path": "chatgpt/benda/Cabai/cabai-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.832015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sikat-Gigi.md",
+      "title": "Misteri Cabai dan Sikat Gigi di Tengah Malam",
+      "path": "chatgpt/benda/Cabai/cabai-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.832739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sisir.md",
+      "title": "Cabai dan Sisir di Balik Kudeta Pasar Mingguan",
+      "path": "chatgpt/benda/Cabai/cabai-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.833226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Sofa.md",
+      "title": "Kejahatan Cabai di Sofa Hijau",
+      "path": "chatgpt/benda/Cabai/cabai-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.833764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Sosis.md",
+      "title": "Misteri Kompetisi Kuliner dan Cabai Terkutuk",
+      "path": "chatgpt/benda/Cabai/cabai-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.833764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Sprei.md",
+      "title": "Cabai Merah Misterius dan Sprei yang Tak Kalah Aneh",
+      "path": "chatgpt/benda/Cabai/cabai-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.834646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Susu-Kaleng.md",
+      "title": "Kompetisi Kuliner Paling Panas Sedunia",
+      "path": "chatgpt/benda/Cabai/cabai-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.834646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Tanaman-hias.md",
+      "title": "Misteri Cabai yang Membara di Tengah Koleksi Anggrek",
+      "path": "chatgpt/benda/Cabai/cabai-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.834646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Tas-Sekolah.md",
+      "title": "Kompetisi Cabai dan Tas Sekolah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cabai/cabai-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.835853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Teh-Hijau.md",
+      "title": "Misi Rahasia Klub Pecinta Pedas dan Teh Hijau",
+      "path": "chatgpt/benda/Cabai/cabai-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.835853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Telur-Asin.md",
+      "title": "Kompetisi Kuliner Rahasia di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Cabai/cabai-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.837069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Tempe-Bacem.md",
+      "title": "Misteri di Balik Resep Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.837069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Terompet.md",
+      "title": "Konser Cabai dan Terompet yang Membara",
+      "path": "chatgpt/benda/Cabai/cabai-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.838170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Topi-Jerami.md",
+      "title": "Persekutuan Cabai dan Topi Jerami",
+      "path": "chatgpt/benda/Cabai/cabai-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.839272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Uang-receh.md",
+      "title": "Konspirasi Cabai dan Uang Receh di Balik Warung Pak Damin",
+      "path": "chatgpt/benda/Cabai/cabai-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.840369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-Udang-Goreng.md",
+      "title": "Perang Dingin di Dapur Restoran Laut",
+      "path": "chatgpt/benda/Cabai/cabai-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.840369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Wortel.md",
+      "title": "Masalah Cabai dan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.841447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-Yoghurt.md",
+      "title": "Strategi Pemasaran Cabai dan Yoghurt yang Nyaris Menghancurkan Desa",
+      "path": "chatgpt/benda/Cabai/cabai-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.841447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-action-figure.md",
+      "title": "Kompetisi Cabai dan Figur Aksi: Strategi Besar di Balik Miniatur",
+      "path": "chatgpt/benda/Cabai/cabai-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.842375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-akrobat.md",
+      "title": "Sirkus Cabai dan Ilmu Gravitasi yang Salah Hitung",
+      "path": "chatgpt/benda/Cabai/cabai-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.842857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-akuarium.md",
+      "title": "Misteri Akuarium Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.843354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-album-foto.md",
+      "title": "Album Foto Cabai yang Membakar Kenangan",
+      "path": "chatgpt/benda/Cabai/cabai-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.843838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-alien-miskroskopis.md",
+      "title": "Ketika Cabai Menjadi Masalah Diplomatik Antarplanet",
+      "path": "chatgpt/benda/Cabai/cabai-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.843838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-alternatif-dari-internet.md",
+      "title": "Revolusi Cabai dan Internet yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Cabai/cabai-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.844840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-alun-alun.md",
+      "title": "Misteri Kompetisi Cabai di Alun-Alun",
+      "path": "chatgpt/benda/Cabai/cabai-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.844840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-alur-cerita.md",
+      "title": "Misteri Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.844840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-anggota-DPR.md",
+      "title": "Rapat Panas di Gedung Parlemen",
+      "path": "chatgpt/benda/Cabai/cabai-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.846177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-angin-ribut.md",
+      "title": "Ketika Cabai Menjadi Mata Uang di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Cabai/cabai-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.846568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-angin.md",
+      "title": "Angin Cabai dan Misteri Perut Juru Masak",
+      "path": "chatgpt/benda/Cabai/cabai-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.847259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-anjing-laut.md",
+      "title": "Akademi Cabai dan Klub Renang Anjing Laut",
+      "path": "chatgpt/benda/Cabai/cabai-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.847795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Cabai Api Abadi",
+      "path": "chatgpt/benda/Cabai/cabai-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.847795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-arsip-rahasia.md",
+      "title": "Arsip Rahasia di Balik Ladang Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.847795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-asam-cuka.md",
+      "title": "Akademi Kuliner dan Konspirasi Cabai Asam Cuka",
+      "path": "chatgpt/benda/Cabai/cabai-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.849065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Cabai Terpedas Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.849065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Cabai Api Abadi",
+      "path": "chatgpt/benda/Cabai/cabai-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.849065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-awan-mendung.md",
+      "title": "Cabai, Awan Mendung, dan Resep Rahasia Festival Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.850181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ayam-goreng.md",
+      "title": "Konspirasi Cabai dan Ayam Goreng di Kota Tanjung Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.850181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-badai-salju.md",
+      "title": "Misi Cabai di Tengah Badai Salju",
+      "path": "chatgpt/benda/Cabai/cabai-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.851441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bajak-laut.md",
+      "title": "Petualangan Bajak Laut dan Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.851441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-baju-baru.md",
+      "title": "Peristiwa Besar di Balik Pameran Baju dan Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.852272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-baju-bekas.md",
+      "title": "Sekolah Kuliner Cabai dan Baju Bekas",
+      "path": "chatgpt/benda/Cabai/cabai-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.852746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-baju-hazmat.md",
+      "title": "Kompetisi Memasak Cabai Berbuntut Laboratorium",
+      "path": "chatgpt/benda/Cabai/cabai-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.852746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bakso.md",
+      "title": "Bakso Cabai dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.853748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-balsem-gosok.md",
+      "title": "Aroma Cabai dan Kesalahpahaman Balsem",
+      "path": "chatgpt/benda/Cabai/cabai-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.853748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-banjir.md",
+      "title": "Cabai, Banjir, dan Konspirasi Sopan Santun",
+      "path": "chatgpt/benda/Cabai/cabai-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.854446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Cabai Purba dan Sikat Gigi untuk Gajah",
+      "path": "chatgpt/benda/Cabai/cabai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.855525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-barang-retro.md",
+      "title": "Perlombaan Cabai Terpanas dan Radio Retro Paling Nyaring",
+      "path": "chatgpt/benda/Cabai/cabai-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.855525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-barang-teraneh-yang-dijual-online.md",
+      "title": "Cabai Asam Garam dan Rahasia Toko Online Paling Nyeleneh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.856601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bayangan.md",
+      "title": "Bayangan Cabai Termahal di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.856601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bedak-talkum.md",
+      "title": "Klub Cabai dan Bedak Talkum",
+      "path": "chatgpt/benda/Cabai/cabai-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.856601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bekal-makanan.md",
+      "title": "Bekal Makanan dan Konspirasi Dunia Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.857688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bekal-piknik.md",
+      "title": "Bekal Piknik dan Misteri Cabai Supernova",
+      "path": "chatgpt/benda/Cabai/cabai-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.857688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-belalang.md",
+      "title": "Petani, Belalang, dan Kompetisi Cabai Terpedas",
+      "path": "chatgpt/benda/Cabai/cabai-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.858850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-belanja-bulanan.md",
+      "title": "Rahasia Cabai yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cabai/cabai-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.858850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Cabai Intergalaksi dan Misteri Lubang Hitam Paling Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.860307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berenang.md",
+      "title": "Kompetisi Cabai dan Kolam Renang yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.860307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berita-dunia.md",
+      "title": "Cabai, Konferensi Pers, dan Kekacauan Global",
+      "path": "chatgpt/benda/Cabai/cabai-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.861689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berjalan-mundur.md",
+      "title": "Kompetisi Berjalan Mundur Berbumbu Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.861689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berkedip.md",
+      "title": "Misteri Di Balik Cabai dan Kedipan Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.862693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berkemah.md",
+      "title": "Cabai Inferno dan Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Cabai/cabai-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.862693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-berkeringat.md",
+      "title": "Misteri Cabai Terpedas yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.863883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-berlari.md",
+      "title": "Cabai Berlari dan Misteri Kompetisi Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.863883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bernyanyi.md",
+      "title": "Lomba Bernyanyi Cabai Terpanas",
+      "path": "chatgpt/benda/Cabai/cabai-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.864949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bersih-bersih-mingguan.md",
+      "title": "Cabai Itu Bukan untuk Kaca Jendela",
+      "path": "chatgpt/benda/Cabai/cabai-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.864949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bersin.md",
+      "title": "Keajaiban Bersin dan Cabai di Balik Kompetisi Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.866070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-beruang.md",
+      "title": "Beruang, Cabai, dan Kompetisi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.866070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bicara-cepat.md",
+      "title": "Warung Cabai Tercepat di Kota",
+      "path": "chatgpt/benda/Cabai/cabai-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.866070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bintang-jatuh.md",
+      "title": "Kejadian Luar Biasa di Festival Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.867554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bintang-laut.md",
+      "title": "Rahasia Cabai dan Bintang Laut di Balik Festival Pasar Malam",
+      "path": "chatgpt/benda/Cabai/cabai-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.867554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-biografi.md",
+      "title": "Cabai Cabai Biografi",
+      "path": "chatgpt/benda/Cabai/cabai-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.868556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bioluminescence.md",
+      "title": "Lab Cabai dan Cahaya Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.868556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-biskuit.md",
+      "title": "Kompetisi Kuliner Paling Panas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.868556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bisnis-kripto-abal-abal.md",
+      "title": "Cabai Merah dan Skema Kripto yang Membakar",
+      "path": "chatgpt/benda/Cabai/cabai-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.870071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bola-plastik.md",
+      "title": "Kompetisi Cabai dan Bola Plastik yang Terlalu Serius",
+      "path": "chatgpt/benda/Cabai/cabai-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.870071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-bonus-pembelian.md",
+      "title": "Promo Cabai dan Bonus yang Membara",
+      "path": "chatgpt/benda/Cabai/cabai-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.871073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-buah-ara.md",
+      "title": "Perang Dingin Cabai dan Buah Ara",
+      "path": "chatgpt/benda/Cabai/cabai-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.871073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-buah-labu.md",
+      "title": "Akademi Kuliner Cabai dan Labu Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.872123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-buah-segar.md",
+      "title": "Konferensi Besar Buah dan Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.872916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-budaya-amerika-americana.md",
+      "title": "Kompetisi Cabai Terpedas dan Misteri Kehilangan Topi Koboi",
+      "path": "chatgpt/benda/Cabai/cabai-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.872916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-budaya-jepang.md",
+      "title": "Kejadian Tak Terduga di Lomba Cabai Internasional Jepang",
+      "path": "chatgpt/benda/Cabai/cabai-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.872916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-budaya-mesir-kuno.md",
+      "title": "Ramuan Rahasia Cabai Firaun",
+      "path": "chatgpt/benda/Cabai/cabai-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.874396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Supremasi Cabai dalam Diplomasi Mesopotamia",
+      "path": "chatgpt/benda/Cabai/cabai-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.875107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-budaya-viking.md",
+      "title": "Ekspedisi Panas: Cabai di Tanah Viking",
+      "path": "chatgpt/benda/Cabai/cabai-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.875107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cabai Level 99 dan Misteri Buku Manual yang Tak Terbaca",
+      "path": "chatgpt/benda/Cabai/cabai-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.876067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-bulan-purnama.md",
+      "title": "Malam Purnama dan Cabai Paling Pedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.876658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-burung-bangau.md",
+      "title": "Burung Bangau yang Terobsesi dengan Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.877191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-burung-merak.md",
+      "title": "Misteri Cabai Merak dan Kompetisi Tertinggi",
+      "path": "chatgpt/benda/Cabai/cabai-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.877191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Cabai Merpati",
+      "path": "chatgpt/benda/Cabai/cabai-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.878399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-burung-pemakan-bangkai.md",
+      "title": "Festival Cabai dan Dilema Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Cabai/cabai-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.878790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-burung-unta.md",
+      "title": "Cabai Paling Pedas untuk Burung Unta yang Paling Cepat",
+      "path": "chatgpt/benda/Cabai/cabai-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.878790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-catatan-kecil.md",
+      "title": "Misteri Cabai Paling Dicari di Kampung Kacau",
+      "path": "chatgpt/benda/Cabai/cabai-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.879737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-cegukan.md",
+      "title": "Festival Cabai dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Cabai/cabai-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.880286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Cabai Merah di Lembah Shire",
+      "path": "chatgpt/benda/Cabai/cabai-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.880770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-cerita-pendek.md",
+      "title": "Cabai Kecil dan Kompetisi Besar",
+      "path": "chatgpt/benda/Cabai/cabai-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.881324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-cerobong-asap.md",
+      "title": "Cerobong Asap dan Cabai Terpanas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.881324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Cabai, dan Kompetisi Kuliner yang Meledak",
+      "path": "chatgpt/benda/Cabai/cabai-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.882403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-danau.md",
+      "title": "Misteri Pedas di Tepi Danau",
+      "path": "chatgpt/benda/Cabai/cabai-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.882403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-daur-ulang.md",
+      "title": "Revolusi Cabai di Tempat Sampah Hijau",
+      "path": "chatgpt/benda/Cabai/cabai-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.882403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-desain-font.md",
+      "title": "Misteri Tipografi Pedas di Kompetisi Desain",
+      "path": "chatgpt/benda/Cabai/cabai-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.883798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-desain-logo.md",
+      "title": "Kompetisi Cabai dan Keajaiban Desain Logo",
+      "path": "chatgpt/benda/Cabai/cabai-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.883798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-dinding-tembok.md",
+      "title": "Misteri di Balik Dinding Cabai Terlarang",
+      "path": "chatgpt/benda/Cabai/cabai-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.884834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-donasisumbangan.md",
+      "title": "Festival Cabai dan Donasi Terheboh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.884834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-dosen-filsafat.md",
+      "title": "Cabai Terakhir dan Teori Kegelisahan Rasa Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.886086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-drama-berseri.md",
+      "title": "Rahasia Cabai di Balik Drama Berseri",
+      "path": "chatgpt/benda/Cabai/cabai-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.886634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-drama-sekolah.md",
+      "title": "Kompetisi Cabai dan Konspirasi Sekolah",
+      "path": "chatgpt/benda/Cabai/cabai-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.886634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-drum-alat-musik.md",
+      "title": "Kompetisi Cabai dan Drum yang Mengubah Dunia Musik",
+      "path": "chatgpt/benda/Cabai/cabai-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.887800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ekonomi-global.md",
+      "title": "Perang Dunia Ketiga dan Cabai Jalapeño",
+      "path": "chatgpt/benda/Cabai/cabai-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.888348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-ensiklopedia.md",
+      "title": "Misteri Cabai yang Menghapus Ensiklopedia",
+      "path": "chatgpt/benda/Cabai/cabai-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.889035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-es-krim.md",
+      "title": "Kompetisi Cabai vs Es Krim di Festival Kuliner Paling Aneh Tahun Ini",
+      "path": "chatgpt/benda/Cabai/cabai-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.889525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-es-teh.md",
+      "title": "Konspirasi Cabai dan Es Teh di Desa Sunyi",
+      "path": "chatgpt/benda/Cabai/cabai-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.890037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-etalase-toko.md",
+      "title": "Cabai Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.890037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-fairytaledongeng.md",
+      "title": "Kerajaan Cabai dan Kisah Putri Rasa Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.890037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-fans-club.md",
+      "title": "Klub Cabai dengan Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.891443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Cabai Tersedih di Pantai Tanjung Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.891443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-film-berbiaya-murah.md",
+      "title": "Pertarungan Cabai dan Film Horor Terburuk Sepanjang Masa",
+      "path": "chatgpt/benda/Cabai/cabai-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.892507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-film-kartun.md",
+      "title": "Festival Kartun Cabai dan Kehebohan yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.892507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-firaun-mesir.md",
+      "title": "Misteri Cabai Emas Firaun Ramses",
+      "path": "chatgpt/benda/Cabai/cabai-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.893377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-fosil.md",
+      "title": "Misteri Fosil Cabai di Balik Lembah Api",
+      "path": "chatgpt/benda/Cabai/cabai-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.893945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-funitur-jenis-baru.md",
+      "title": "Cabai Dan Sofa yang Membingkai Revolusi",
+      "path": "chatgpt/benda/Cabai/cabai-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.894540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-galaksi-bintang.md",
+      "title": "Kompetisi Cabai Antar-Galaksi dan Kebijakan Luar Biasa",
+      "path": "chatgpt/benda/Cabai/cabai-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.895043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-game-komputer.md",
+      "title": "Cabai Level Akhir dan Kompetisi Virtual Paling Memalukan",
+      "path": "chatgpt/benda/Cabai/cabai-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.895043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-gang-kecil.md",
+      "title": "Misteri Cabai yang Membara di Gang Sempit",
+      "path": "chatgpt/benda/Cabai/cabai-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.895043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-garam-himalaya.md",
+      "title": "Rapat Rahasia Asosiasi Pecinta Kuliner Pedas dan Asin",
+      "path": "chatgpt/benda/Cabai/cabai-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.896533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-gas-mulia.md",
+      "title": "Kompetisi Cabai Ekstrem dan Gas Mulia",
+      "path": "chatgpt/benda/Cabai/cabai-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.896533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-gaun-malam.md",
+      "title": "Malam Gaun dan Cabai yang Membara",
+      "path": "chatgpt/benda/Cabai/cabai-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.897553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gaya-hidup-alternatif.md",
+      "title": "Cabai dan Cakrawala Baru dalam Kehidupan Alternatif",
+      "path": "chatgpt/benda/Cabai/cabai-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.897553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.898563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Cabai yang Meledak",
+      "path": "chatgpt/benda/Cabai/cabai-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.899107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-gelembung-sabun.md",
+      "title": "Persekongkolan Cabai dan Kafe Sabun",
+      "path": "chatgpt/benda/Cabai/cabai-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.899605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-geografi.md",
+      "title": "Peta Misterius dan Pergerakan Cabai Global",
+      "path": "chatgpt/benda/Cabai/cabai-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.899605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gerakan-lambat.md",
+      "title": "Kompetisi Cabai Terpanas di Dunia yang Berjalan Lambat",
+      "path": "chatgpt/benda/Cabai/cabai-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.900612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-gerhana-bulan.md",
+      "title": "Malam Cabai dan Gerhana Bulan",
+      "path": "chatgpt/benda/Cabai/cabai-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.900612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gerimis.md",
+      "title": "Gerimis dan Cabai di Tengah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.900612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gitar.md",
+      "title": "Kompetisi Cabai dan Gitar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.902049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-golf-atau-olahraga-mahal-lain.md",
+      "title": "Skandal Cabai di Lapangan Golf",
+      "path": "chatgpt/benda/Cabai/cabai-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.903050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gosip-selebriti.md",
+      "title": "Ketika Cabai Menjadi Selebriti",
+      "path": "chatgpt/benda/Cabai/cabai-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.903605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-gunung-berapi.md",
+      "title": "Festival Cabai Vulkanik dan Misteri Asap Merah",
+      "path": "chatgpt/benda/Cabai/cabai-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.904140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-halilintar.md",
+      "title": "Festival Cabai dan Halilintar",
+      "path": "chatgpt/benda/Cabai/cabai-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.904685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-halte-bus.md",
+      "title": "Halte Bus dan Cabai yang Tidak Pernah Peduli",
+      "path": "chatgpt/benda/Cabai/cabai-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.904685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-hantu.md",
+      "title": "Cabai Terpedas dan Misteri Hantu di Dapur Restoran",
+      "path": "chatgpt/benda/Cabai/cabai-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.904685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-harapan.md",
+      "title": "Harapan di Balik Ladang Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.906053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-harmonika.md",
+      "title": "Harmoni Cabai dan Melodi Harmonik",
+      "path": "chatgpt/benda/Cabai/cabai-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.906621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-harta-karun.md",
+      "title": "Misteri Cabai Harta Karun di Desa Sambalado",
+      "path": "chatgpt/benda/Cabai/cabai-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.907158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-helm.md",
+      "title": "Helm Cabai dan Konspirasi Rasa Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.907158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-hewan-purba.md",
+      "title": "Cabai, Dinosaurus, dan Rahasia di Balik Ladang Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.907158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-hujan-es.md",
+      "title": "Misteri Cabai Pedas dan Hujan Es di Desa Susu",
+      "path": "chatgpt/benda/Cabai/cabai-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.908637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-hukum-fisika.md",
+      "title": "Masalah Cabai dan Gravitasi Lokal",
+      "path": "chatgpt/benda/Cabai/cabai-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.908637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Cabai dan Revolusi Lidah",
+      "path": "chatgpt/benda/Cabai/cabai-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.909714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-hutan-lebat.md",
+      "title": "Rahasia Cabai Terpedas di Hutan Lebat",
+      "path": "chatgpt/benda/Cabai/cabai-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.909714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-hutan-yang-lebat.md",
+      "title": "Cabai Terpedas di Dunia dan Hutan yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Cabai/cabai-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.910800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ikan-asin.md",
+      "title": "Misteri Cabai dan Ikan Asin di Balik Perubahan Cuaca",
+      "path": "chatgpt/benda/Cabai/cabai-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.910800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ikan-hias.md",
+      "title": "Cabai, Ikan Hias, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.911733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-ikan-hiu.md",
+      "title": "Misteri Cabai Paling Pedas di Lautan",
+      "path": "chatgpt/benda/Cabai/cabai-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.912294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-ikan-mas.md",
+      "title": "Keperluan Darurat Cabai untuk Ikan Mas",
+      "path": "chatgpt/benda/Cabai/cabai-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.912859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-isi-dompet.md",
+      "title": "Dompet Misterius dan Revolusi Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.913377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-isi-kulkas.md",
+      "title": "Cabai Cuci Gudang dan Kulkas yang Selalu Lapar",
+      "path": "chatgpt/benda/Cabai/cabai-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.913377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-isyarat-tangan.md",
+      "title": "Akademi Rahasia Cabai dan Isyarat Tangan",
+      "path": "chatgpt/benda/Cabai/cabai-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.913377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-iuran-warga.md",
+      "title": "Perang Cabai dan Iuran Warga di Kampung Kweni",
+      "path": "chatgpt/benda/Cabai/cabai-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.914925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Cabai Nomor Enam",
+      "path": "chatgpt/benda/Cabai/cabai-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.914925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-jasa-pencucian.md",
+      "title": "Misteri Cabai Super Panas dan Laundry Penuh Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.915832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Kebun Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.916329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-joged-dangdut.md",
+      "title": "Cabai Dangdut Membakar Lantai Dansa",
+      "path": "chatgpt/benda/Cabai/cabai-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.916329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-junk-food.md",
+      "title": "Kompetisi Junk Food Cabai Tercerdas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.917727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kabut-tebal.md",
+      "title": "Kabut Tebal dan Dapur Rahasia Pak Gunadi",
+      "path": "chatgpt/benda/Cabai/cabai-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.917727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kacamata-baca.md",
+      "title": "Misteri Resep Cabai Rahasia dan Kacamata yang Selalu Hilang",
+      "path": "chatgpt/benda/Cabai/cabai-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.918729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kacamata.md",
+      "title": "Cabai Terpedas dan Skandal Kacamata Anti-Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.918729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kaligrafi.md",
+      "title": "Seni Menulis Pedas: Kaligrafi, Cabai, dan Kompetisi yang Meledak-ledak",
+      "path": "chatgpt/benda/Cabai/cabai-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.919736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kamus.md",
+      "title": "Kamus Cabai dan Rahasia Dunia yang Terbakar",
+      "path": "chatgpt/benda/Cabai/cabai-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.920218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kantin-sekolah.md",
+      "title": "Misteri Cabai Terpedas dan Kantin Sekolah",
+      "path": "chatgpt/benda/Cabai/cabai-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.920717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kantong-baju.md",
+      "title": "Petualangan Cabai di Kantong Baju",
+      "path": "chatgpt/benda/Cabai/cabai-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.921200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kapal-karam.md",
+      "title": "Kapal Karam dan Konspirasi Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.921697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kapal-pesiar.md",
+      "title": "Kompetisi Cabai di Atas Laut",
+      "path": "chatgpt/benda/Cabai/cabai-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.922239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kapal-selam.md",
+      "title": "Pemberontakan Cabai di Laut Dalam",
+      "path": "chatgpt/benda/Cabai/cabai-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.922774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-karakter-NPC.md",
+      "title": "Konspirasi Cabai di Pasar NPC",
+      "path": "chatgpt/benda/Cabai/cabai-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.922774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kaset-pita.md",
+      "title": "Rahasia Cabai dan Kaset Pita yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.922774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-keadaan-distopia.md",
+      "title": "Revolusi Cabai Merah di Tanah Karat",
+      "path": "chatgpt/benda/Cabai/cabai-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.924189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-keadaan-utopia.md",
+      "title": "Cabai Merah, Ketekunan, dan Kota Utopia yang Tidak Sempurna",
+      "path": "chatgpt/benda/Cabai/cabai-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.924736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kebahagiaan.md",
+      "title": "Cabai Kebahagiaan dan Rahasia di Balik Sambal Abadi",
+      "path": "chatgpt/benda/Cabai/cabai-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.924736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kebijakan-pajak-baru.md",
+      "title": "Cabai, Pajak, dan Revolusi Keringat Dingin",
+      "path": "chatgpt/benda/Cabai/cabai-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.925639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kebingungan.md",
+      "title": "Kompetisi Cabai dan Misteri Tersesatnya Kepala Juri",
+      "path": "chatgpt/benda/Cabai/cabai-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.926124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kebosanan.md",
+      "title": "Cabai Terpanas dan Konspirasi Kebosanan",
+      "path": "chatgpt/benda/Cabai/cabai-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.926672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kebun-sayur.md",
+      "title": "Misteri Cabai Hantu di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Cabai/cabai-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.927204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kecambah.md",
+      "title": "Misteri Cabai yang Menangis dan Kecambah Pemalu",
+      "path": "chatgpt/benda/Cabai/cabai-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.927204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kedinginan.md",
+      "title": "Kompetisi Cabai Terpedas di Kutub Utara",
+      "path": "chatgpt/benda/Cabai/cabai-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.927204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kegalauan.md",
+      "title": "Cabai Merah dan Drama Kegalauan di Pasar Tradisional",
+      "path": "chatgpt/benda/Cabai/cabai-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.928813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kegiatan-merambah-pantai.md",
+      "title": "Ekspedisi Cabai Merah Besar di Pantai Suram",
+      "path": "chatgpt/benda/Cabai/cabai-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.929309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kehabisan-persediaan.md",
+      "title": "Petualangan Cabai Terlarang di Tengah Krisis Persediaan",
+      "path": "chatgpt/benda/Cabai/cabai-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.930250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kehausan.md",
+      "title": "Cabai Terpedas di Dunia dan Kehausan yang Tak Berujung",
+      "path": "chatgpt/benda/Cabai/cabai-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.930798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kehidupan-santai.md",
+      "title": "Liburan Cabai di Desa Penghuni Santai",
+      "path": "chatgpt/benda/Cabai/cabai-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.931375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kekenyangan.md",
+      "title": "Misteri Cabai Kekenyangan Nasional",
+      "path": "chatgpt/benda/Cabai/cabai-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.931375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kelaparan.md",
+      "title": "Hari Ketika Cabai Menjadi Mata Uang",
+      "path": "chatgpt/benda/Cabai/cabai-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.931375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kelelawar.md",
+      "title": "Misteri Cabai Vampir dan Kelelawar yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Cabai/cabai-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.932802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kelomanghermit-crab.md",
+      "title": "Cabai yang Menggugah Ambisi Kelomang",
+      "path": "chatgpt/benda/Cabai/cabai-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.932802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kendang-alat-musik.md",
+      "title": "Cabai Kendang dan Kompetisi Kuliner Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.934086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kepanasan.md",
+      "title": "Kompetisi Cabai Terpedas yang Hampir Menghancurkan Kota",
+      "path": "chatgpt/benda/Cabai/cabai-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.934606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kepiting.md",
+      "title": "Festival Cabai dan Kepiting yang (Hampir) Berakhir Tragis",
+      "path": "chatgpt/benda/Cabai/cabai-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.935095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Lomba Masak Cabai dan Kerang Terhebat di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.935595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-keripik.md",
+      "title": "Cabai, Keripik, dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.935595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kerupuk.md",
+      "title": "Pertempuran Epik di Festival Kerupuk Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.936557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kesepian.md",
+      "title": "Pesona Kesepian dan Kompetisi Cabai Terpedas",
+      "path": "chatgpt/benda/Cabai/cabai-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.936557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kisah-petualangan.md",
+      "title": "Cabai Terakhir di Dunia dan Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.936557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kliping-berita.md",
+      "title": "Misteri Pedas di Balik Kliping Berita",
+      "path": "chatgpt/benda/Cabai/cabai-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.937979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-koboi.md",
+      "title": "Duel Cabai di Tengah Padang",
+      "path": "chatgpt/benda/Cabai/cabai-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.938465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-koleksi-perangko.md",
+      "title": "Kolektor Perangko dan Misteri Cabai Terpedas Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.939015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kombinasi-warna.md",
+      "title": "Cabai Pelangi dan Kafe Teori Warna",
+      "path": "chatgpt/benda/Cabai/cabai-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.939015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-komputer-kuantum.md",
+      "title": "Cabai Kuantum dan Teori Masakan Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.940116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kopi-instan.md",
+      "title": "Ketika Cabai Bertemu Kopi Instan di Tengah Konferensi Gawat Darurat",
+      "path": "chatgpt/benda/Cabai/cabai-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.940608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kosmetik.md",
+      "title": "Rahasia Cabai Merah di Balik Revolusi Kosmetik",
+      "path": "chatgpt/benda/Cabai/cabai-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.940608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kota-bawah-tanah.md",
+      "title": "Misteri Pedas di Bawah Tanah",
+      "path": "chatgpt/benda/Cabai/cabai-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.941616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kriteria-barang-mewah.md",
+      "title": "Cabai Berlian dan Klub Mewah Tertutup",
+      "path": "chatgpt/benda/Cabai/cabai-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.941616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kuda-terbang.md",
+      "title": "Petualangan Cabai Super dan Kuda Terbang di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.942760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kuliner-ekstrim.md",
+      "title": "Festival Cabai dan Penemuan Resep yang Menghancurkan Hubungan",
+      "path": "chatgpt/benda/Cabai/cabai-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.943337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-kunang-kunang.md",
+      "title": "Malam Cabai dan Kunang-Kunang",
+      "path": "chatgpt/benda/Cabai/cabai-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.943825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kura-kura.md",
+      "title": "Misteri Cabai yang Membuat Kura-Kura Lari Marathon",
+      "path": "chatgpt/benda/Cabai/cabai-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.944573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.945119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lagu-pengantar-tidur.md",
+      "title": "Rahasia Cabai Berbisik di Tengah Lullaby yang Hilang",
+      "path": "chatgpt/benda/Cabai/cabai-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.945615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lampu-hemat-energi.md",
+      "title": "Cabai Hijau dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Cabai/cabai-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.945615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lapangan-kosong.md",
+      "title": "Misteri Cabai yang Membara di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Cabai/cabai-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.946618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-lauk-pauk.md",
+      "title": "Misteri Pedas di Tengah Lauk Pauk",
+      "path": "chatgpt/benda/Cabai/cabai-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.946618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-laut-dalam.md",
+      "title": "Cabai dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Cabai/cabai-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.947681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lelucon.md",
+      "title": "Klub Cabai dan Kompetisi Terpedas",
+      "path": "chatgpt/benda/Cabai/cabai-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.947681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lemari-besi.md",
+      "title": "Operasi Cabai dan Lemari Besi yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.948741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Cabai yang Hilang",
+      "path": "chatgpt/benda/Cabai/cabai-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.948741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-lorong-bawah-tanah.md",
+      "title": "Misi Rahasia di Lorong Bawah Tanah: Operasi Cabai Merah Terakhir",
+      "path": "chatgpt/benda/Cabai/cabai-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.949850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-lukisan-abstrak.md",
+      "title": "Kompetisi Cabai dan Seni yang Tak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Cabai/cabai-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.949850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-lukisan-gua.md",
+      "title": "Misteri Kuno di Gua Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.950853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-lumba-lumba.md",
+      "title": "Misteri Cabai dan Lumba-Lumba yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.950853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-lupa.md",
+      "title": "Misteri Cabai Pemusnah Ingatan",
+      "path": "chatgpt/benda/Cabai/cabai-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.952042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-makan.md",
+      "title": "Revolusi Cabai Supernova",
+      "path": "chatgpt/benda/Cabai/cabai-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.952612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-makanan-fermentasi.md",
+      "title": "Strategi Rahasia Restoran Cabai Fermentasi",
+      "path": "chatgpt/benda/Cabai/cabai-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.953107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mandi.md",
+      "title": "Mandi Cabai dan Misteri yang Meledak-ledak",
+      "path": "chatgpt/benda/Cabai/cabai-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.953673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-manusia-masa-depan.md",
+      "title": "Cabai, Masa Depan, dan Bencana di Tengah Ladang",
+      "path": "chatgpt/benda/Cabai/cabai-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.954220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-manusia-purba.md",
+      "title": "Misteri Evolusi Cabai dan Manusia Purba",
+      "path": "chatgpt/benda/Cabai/cabai-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.954763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-marketing.md",
+      "title": "Rahasia Cabai Paling Pedas yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Cabai/cabai-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.954763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-martabak.md",
+      "title": "Misteri Cabai Tak Berasa di Balik Martabak Legendaris",
+      "path": "chatgpt/benda/Cabai/cabai-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.955930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mata-uang-kuno.md",
+      "title": "Cabai, Mata Uang Kuno, dan Rahasia di Balik Rasa Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.956349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-matahari-terbenam.md",
+      "title": "Kompetisi Cabai di Cakrawala Merah",
+      "path": "chatgpt/benda/Cabai/cabai-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.956848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-matahari-terbit.md",
+      "title": "Cabai di Ujung Fajar",
+      "path": "chatgpt/benda/Cabai/cabai-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.957370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-matematika.md",
+      "title": "Rumus Rahasia Cabai Level Tak Terhingga",
+      "path": "chatgpt/benda/Cabai/cabai-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.957910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-memasak.md",
+      "title": "Akademi Cabai dan Seni Memasak Tingkat Mahadewa",
+      "path": "chatgpt/benda/Cabai/cabai-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.958679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-membaca-terbalik.md",
+      "title": "Kompetisi Membaca Terbalik dan Misteri Cabai Supernova",
+      "path": "chatgpt/benda/Cabai/cabai-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.958679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-membaca.md",
+      "title": "Rahasia Perpustakaan Cabai dan Kecepatan Membaca",
+      "path": "chatgpt/benda/Cabai/cabai-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.958679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mengantuk.md",
+      "title": "Klub Cabai yang Mengantuk",
+      "path": "chatgpt/benda/Cabai/cabai-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.960135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-mengetik.md",
+      "title": "Petualangan Seorang Pengetik Profesional dan Cabai Naga",
+      "path": "chatgpt/benda/Cabai/cabai-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.960741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-menguap-ngantuk.md",
+      "title": "Kompetisi Cabai dan Misteri Kantuk",
+      "path": "chatgpt/benda/Cabai/cabai-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.961306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mental-baja.md",
+      "title": "Kompetisi Cabai Terpedas dan Fenomena Mental Baja",
+      "path": "chatgpt/benda/Cabai/cabai-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.961872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-mikroskop.md",
+      "title": "Misteri Cabai Mikro: Ketika Pedas Bertemu Sains",
+      "path": "chatgpt/benda/Cabai/cabai-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.962365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mimpi-buruk.md",
+      "title": "Cabai Terpedas dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Cabai/cabai-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.962872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mimpi.md",
+      "title": "Rahasia Cabai dan Klub Tidur Siang",
+      "path": "chatgpt/benda/Cabai/cabai-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.962872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Cabai dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Cabai/cabai-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.962872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-minuman-non-alkohol.md",
+      "title": "Kompetisi Cabai Terpanas di Kafe Mocktail Terkocak Seantero Kota",
+      "path": "chatgpt/benda/Cabai/cabai-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.964563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-minuman-soda.md",
+      "title": "Kompetisi Kuliner Paling Membakar di Desa Cempluk",
+      "path": "chatgpt/benda/Cabai/cabai-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.965139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-minyak-angin.md",
+      "title": "Kompetisi Cabai dan Minyak Angin Terheboh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.965729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Cabai di Balik Monitor CRT",
+      "path": "chatgpt/benda/Cabai/cabai-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.966269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-msg-monosodium-glutamat.md",
+      "title": "Keajaiban Cabai Supernova dan MSG di Balik Restoran Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.966824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-mumi-mesir.md",
+      "title": "Misteri Cabai Terpedas di Dunia dan Kutukan Mumi",
+      "path": "chatgpt/benda/Cabai/cabai-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.966824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-musik-instrumental.md",
+      "title": "Orkestra Cabai di Tengah Krisis Identitas",
+      "path": "chatgpt/benda/Cabai/cabai-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.966824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-musim-gugur.md",
+      "title": "Festival Cabai dan Musim Gugur Terburuk di Sejarah Desa",
+      "path": "chatgpt/benda/Cabai/cabai-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.968143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-nada-musik.md",
+      "title": "Orkestra Cabai Pedas di Tengah Kota",
+      "path": "chatgpt/benda/Cabai/cabai-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.968880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-nafsu-makan.md",
+      "title": "Misteri Cabai yang Membara di Restoran Tepi Jalan",
+      "path": "chatgpt/benda/Cabai/cabai-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.968880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-nasi.md",
+      "title": "Nasi Cabai dan Revolusi Akademi Bumbu",
+      "path": "chatgpt/benda/Cabai/cabai-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.969858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-naskah-kuno.md",
+      "title": "Cabai Rahasia dan Naskah Kuno di Balik Restoran Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.970350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-nelayan.md",
+      "title": "Misteri Cabai yang Mengubah Hidup Nelayan di Pinggir Laut",
+      "path": "chatgpt/benda/Cabai/cabai-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.970860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-nostalgia.md",
+      "title": "Warung Cabai dan Nostalgia: Kisah Sebuah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Cabai/cabai-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.970860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-novel-klasik.md",
+      "title": "Misteri Cabai dan Klub Sastra Minggu Pagi",
+      "path": "chatgpt/benda/Cabai/cabai-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.970860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-obat-batuk-sirup.md",
+      "title": "Cabai Kapsaisin dan Sirup Batuk Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.972355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-obat-nyamuk.md",
+      "title": "Kompetisi Kuliner Terpanas dan Terpengap di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.972355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-olahraga-tinju.md",
+      "title": "Kejayaan Tinju Cabai di Balik Keringat dan Kepedasan",
+      "path": "chatgpt/benda/Cabai/cabai-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.973740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-otak-yang-cerdas.md",
+      "title": "Strategi Cabai dan Otak yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Cabai/cabai-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.974274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Cabai Tercepat di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.974780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-papan-reklame.md",
+      "title": "Resep Rahasia di Balik Papan Reklame",
+      "path": "chatgpt/benda/Cabai/cabai-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.975324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-paracetamol.md",
+      "title": "Misteri Resep Rahasia Pak Gunadi: Cabai dan Paracetamol",
+      "path": "chatgpt/benda/Cabai/cabai-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.975324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pasar-tradisional.md",
+      "title": "Cabai Keramat dan Revolusi Harga di Pasar Tradisional",
+      "path": "chatgpt/benda/Cabai/cabai-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.976234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pedang-plastik.md",
+      "title": "Duel Paling Pedas di Balik Warung Mie",
+      "path": "chatgpt/benda/Cabai/cabai-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.976234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pejalan-kaki.md",
+      "title": "Pejalan Kaki dan Misteri Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.977387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pelangi-sore.md",
+      "title": "Warna Cabai di Balik Pelangi",
+      "path": "chatgpt/benda/Cabai/cabai-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.977963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pembaca-berita.md",
+      "title": "Pembaca Berita, Cabai, dan Kekacauan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Cabai/cabai-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.977963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-penemuan-bersejarah.md",
+      "title": "Misteri Cabai dan Rahasia Sejarah Nusantara",
+      "path": "chatgpt/benda/Cabai/cabai-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.977963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pengetahuan-trivia.md",
+      "title": "Kompetisi Cabai dan Fakta: Sebuah Petualangan yang Membakar",
+      "path": "chatgpt/benda/Cabai/cabai-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.979589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-penggemukan-ternak.md",
+      "title": "Cabai Super Gemuk dan Dilema Peternak Modern",
+      "path": "chatgpt/benda/Cabai/cabai-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.980593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-penghuni-apartemen.md",
+      "title": "Kegilaan Cabai di Lantai Empat",
+      "path": "chatgpt/benda/Cabai/cabai-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.980593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-penghuni-gua.md",
+      "title": "Petualangan Cabai dan Penghuni Gua yang Tidak Disangka",
+      "path": "chatgpt/benda/Cabai/cabai-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.982029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-penjual-kaki-lima.md",
+      "title": "Misteri Cabai yang Membara",
+      "path": "chatgpt/benda/Cabai/cabai-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.982526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-penyakit-karangan.md",
+      "title": "Cabai, Klinik Rahasia, dan Misteri Perut yang Tak Kunjung Sembuh",
+      "path": "chatgpt/benda/Cabai/cabai-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.983070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-penyu.md",
+      "title": "Penyu yang Terjebak dalam Kompetisi Cabai Terpedas",
+      "path": "chatgpt/benda/Cabai/cabai-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.983570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perang-makanan.md",
+      "title": "Revolusi Cabai dan Perang Makanan Terbesar di Kantin Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.984115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-perayaan-tahun-baru.md",
+      "title": "Festival Cabai dan Misteri Tahun Baru yang Menggigit",
+      "path": "chatgpt/benda/Cabai/cabai-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.984625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perbaikan-jalan.md",
+      "title": "Jalan Berlubang dan Cabai Supernova",
+      "path": "chatgpt/benda/Cabai/cabai-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.984625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Misteri Cabai Paling Pedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.985792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Festival Cabai dan Persimpangan Abadi",
+      "path": "chatgpt/benda/Cabai/cabai-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.986325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perikanan.md",
+      "title": "Misteri Cabai Paling Pedas di Tengah Laut",
+      "path": "chatgpt/benda/Cabai/cabai-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.986871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perisa-makanan-buatan.md",
+      "title": "Restoran Cabai Rasa Es Krim Vanila",
+      "path": "chatgpt/benda/Cabai/cabai-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.987581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-perjalaman-antariksa.md",
+      "title": "Ekspedisi Cabai Merah ke Planet Capsicol",
+      "path": "chatgpt/benda/Cabai/cabai-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.987581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-perjalanan-darat.md",
+      "title": "Perjalanan Pedas Menuju Puncak Gunung Sambal",
+      "path": "chatgpt/benda/Cabai/cabai-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.988549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perjalanan-laut.md",
+      "title": "Ekspedisi Cabai Api di Lautan Misterius",
+      "path": "chatgpt/benda/Cabai/cabai-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.988549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-perjalanan-udara.md",
+      "title": "Maskapai Cabai Ekspres: Ketika Rasa Pedas Bertemu Turbulensi",
+      "path": "chatgpt/benda/Cabai/cabai-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.988549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-permainan-kartu.md",
+      "title": "Duel Cabai Terpanas di Meja Hijau",
+      "path": "chatgpt/benda/Cabai/cabai-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.989997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-permainan-sulap.md",
+      "title": "Kompetisi Cabai Ajaib di Desa Puspowangi",
+      "path": "chatgpt/benda/Cabai/cabai-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.989997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.991082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-permen-coklat.md",
+      "title": "Misteri Cabai dan Permen Coklat di Desa Nyeleneh",
+      "path": "chatgpt/benda/Cabai/cabai-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.991645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-permen-rasa-baru.md",
+      "title": "Revolusi Cabai dan Permen Karya Pak Budi",
+      "path": "chatgpt/benda/Cabai/cabai-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.992196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-persaingan-antar-kementrian.md",
+      "title": "Perang Cabai dan Ketegangan Antar Kementerian",
+      "path": "chatgpt/benda/Cabai/cabai-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.992776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-persilangan-hewan-antar-spesies.md",
+      "title": "Cabai Mutan dan Kelinci Berbulu Sisik: Sebuah Kisah Penelitian yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Cabai/cabai-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.992776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Cabai Misterius dan Ambisi Botanis yang Berujung pada Kekacauan Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.992776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pesawat-antik.md",
+      "title": "Pesawat Antik, Konspirasi Cabai, dan Kompetisi Terbang Paling Absurd",
+      "path": "chatgpt/benda/Cabai/cabai-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.994000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Cabai dan Kompetisi Terselubung",
+      "path": "chatgpt/benda/Cabai/cabai-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.994000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-peta-dunia.md",
+      "title": "Misteri Cabai Tersembunyi di Peta Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.995248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-petir-menyambar.md",
+      "title": "Cabai Petir: Kisah Sebuah Kompetisi yang Meledak",
+      "path": "chatgpt/benda/Cabai/cabai-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.995248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-piano.md",
+      "title": "Konser Cabai Sonata: Sebuah Petualangan di Balik Layar Panggung",
+      "path": "chatgpt/benda/Cabai/cabai-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.996373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pikiran.md",
+      "title": "Cabai, Pikiran, dan Misteri Pedas di Balik Restoran Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.996873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pintu-gerbang.md",
+      "title": "Misteri Cabai yang Mengunci Pintu Gerbang",
+      "path": "chatgpt/benda/Cabai/cabai-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.996873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-piring-terbang.md",
+      "title": "Misteri Cabai Supernova dan Piring Terbang Desa Leles",
+      "path": "chatgpt/benda/Cabai/cabai-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.997878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pisau.md",
+      "title": "Kompetisi Memasak Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.997878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pistol-air.md",
+      "title": "Sekolah Memasak dan Duel Pistol Air",
+      "path": "chatgpt/benda/Cabai/cabai-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.999005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pizza.md",
+      "title": "Insiden Pizza Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:21.999502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-plester-luka.md",
+      "title": "Hari Ketika Cabai dan Plester Luka Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.000053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pohon-tertinggi.md",
+      "title": "Petualangan Cabai dan Pohon Raksasa yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Cabai/cabai-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.000696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-politik-nasional.md",
+      "title": "Revolusi Cabai dan Politik yang Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.001290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-pomade.md",
+      "title": "Misteri Pomade Pedas yang Membakar Ambisi",
+      "path": "chatgpt/benda/Cabai/cabai-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.001832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-poster-pengumuman.md",
+      "title": "Poster Hilang dan Misteri Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.003069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-printer-makanan-3D.md",
+      "title": "Cabai, Printer 3D, dan Konferensi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Cabai/cabai-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.003625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-procrastination.md",
+      "title": "Cabai Dan Penundaan Yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.004178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-protein-shake.md",
+      "title": "Kompetisi Cabai dan Protein Shake Terhebat di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.004675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-pupuk-kandang.md",
+      "title": "Kompetisi Cabai Pupuk Kandang Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.005177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-putri-duyung.md",
+      "title": "Cabai Merah dan Misteri Sirip: Sebuah Kisah yang Menghanguskan",
+      "path": "chatgpt/benda/Cabai/cabai-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.005744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rakit.md",
+      "title": "Konspirasi Cabai di Atas Rakit",
+      "path": "chatgpt/benda/Cabai/cabai-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.005744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-rambu-lalu-lintas-baru.md",
+      "title": "Cabai Supernova dan Rambu Lalu Lintas Pengendalian Emosi",
+      "path": "chatgpt/benda/Cabai/cabai-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.005744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rambut-palsu.md",
+      "title": "Perang Cabai dan Rambut Palsu di Toko Kelontong Pak Sarmad",
+      "path": "chatgpt/benda/Cabai/cabai-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.007430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ramuan-minuman.md",
+      "title": "Ramuan Cabai dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.007943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ransum-makanan.md",
+      "title": "Kompetisi Ransum Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.008484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-rasa-malas.md",
+      "title": "Misteri Cabai Terpedas dan Asosiasi Penggemar Malas",
+      "path": "chatgpt/benda/Cabai/cabai-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.009017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-rasa-penasaran.md",
+      "title": "Misteri Cabai Terpedas dan Kebun yang Terlarang",
+      "path": "chatgpt/benda/Cabai/cabai-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.009587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rasi-bintang.md",
+      "title": "Misteri Pedas di Langit Malam",
+      "path": "chatgpt/benda/Cabai/cabai-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.009587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rawa-yang-seram.md",
+      "title": "Misteri Cabai Rawa dan Kompetisi Memasak Paling Aneh",
+      "path": "chatgpt/benda/Cabai/cabai-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.009587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-rejeki-nomplok.md",
+      "title": "Cabai Terpedas Dunia dan Rejeki Nomplok yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cabai/cabai-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.011029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-reklamasi-pantai.md",
+      "title": "Ketika Cabai Menyelamatkan Pantai",
+      "path": "chatgpt/benda/Cabai/cabai-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.011029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rempah-rempah.md",
+      "title": "Persekutuan Rahasia Cabai dan Rempah-Rempah",
+      "path": "chatgpt/benda/Cabai/cabai-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.012380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rental-kendaraan-aneh.md",
+      "title": "Ketika Cabai Menjadi Tiket ke Perjalanan Aneh",
+      "path": "chatgpt/benda/Cabai/cabai-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.013392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-resep-nenek.md",
+      "title": "Warisan Pedas Nenek dan Misteri Cabai Hijau Nomor 47",
+      "path": "chatgpt/benda/Cabai/cabai-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.013946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-restoran.md",
+      "title": "Restoran Rahasia Cabai Level Tak Terdefinisi",
+      "path": "chatgpt/benda/Cabai/cabai-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.014564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Cabai dan Gmail",
+      "path": "chatgpt/benda/Cabai/cabai-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.014564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-robot.md",
+      "title": "Revolusi Cabai dan Robot Pecinta Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.014564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-rumah-kosong.md",
+      "title": "Misteri Cabai di Rumah yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Cabai/cabai-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.016023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-rusa.md",
+      "title": "Rusa yang Tersesat di Ladang Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.016023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sambal-pedas.md",
+      "title": "Perang Dingin di Antara Dua Kuah Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.017192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Cabai dan Kejadian Tak Terduga di Ladang Merah",
+      "path": "chatgpt/benda/Cabai/cabai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.017732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sarung-tangan.md",
+      "title": "Cabai, Sarung Tangan, dan Kompetisi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.017732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-science-fiction.md",
+      "title": "Cabai Merah dan Revolusi Antarplanet",
+      "path": "chatgpt/benda/Cabai/cabai-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.018775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sejarah.md",
+      "title": "Misteri Pedas di Balik Sejarah Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.019363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Cabai Inferno dan Seni Supervillain",
+      "path": "chatgpt/benda/Cabai/cabai-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.019363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-selfie.md",
+      "title": "Lomba Selfie Cabai Terpanas dan Penemuan yang Mengejutkan",
+      "path": "chatgpt/benda/Cabai/cabai-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.019363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-semak-belukar.md",
+      "title": "Cabai Misterius Di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Cabai/cabai-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.020742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-semboyan-perusahaan.md",
+      "title": "Cabai yang Tak Pernah Mundur",
+      "path": "chatgpt/benda/Cabai/cabai-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.020742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-senapan-mainan.md",
+      "title": "Kompetisi Cabai dan Senapan Mainan yang Tak Masuk Akal tapi Mengubah Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.022154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-seniman-jalanan.md",
+      "title": "Revolusi Cabai di Tengah Jalan",
+      "path": "chatgpt/benda/Cabai/cabai-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.022650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Berhak Tinggi dan Cabai Berlevel Pedas 9000",
+      "path": "chatgpt/benda/Cabai/cabai-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.023185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sepatu-roda.md",
+      "title": "Turnamen Cabai dan Sepatu Roda: Sebuah Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.023688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sepeda-onthel.md",
+      "title": "Petualangan Pedas Sepeda Onthel Pak Wagiman",
+      "path": "chatgpt/benda/Cabai/cabai-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.024230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-serangan-hama.md",
+      "title": "Cabai, Hama, dan Konspirasi Paling Tidak Masuk Akal di Dunia Pertanian",
+      "path": "chatgpt/benda/Cabai/cabai-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.024729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-serangga.md",
+      "title": "Kompetisi Cabai dan Serangga di Desa Tersembunyi",
+      "path": "chatgpt/benda/Cabai/cabai-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.024729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-siaran-radio.md",
+      "title": "Cabai FM dan Misteri Kepedasan yang Tak Tersentuh",
+      "path": "chatgpt/benda/Cabai/cabai-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.025730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sinar-laser.md",
+      "title": "Klub Cabai Berbahaya dan Rahasia Sinar Laser",
+      "path": "chatgpt/benda/Cabai/cabai-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.025730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-singkongubi.md",
+      "title": "Kompetisi Kuliner Antar Tetangga yang Berujung pada Kejadian Aneh",
+      "path": "chatgpt/benda/Cabai/cabai-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.025730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sinyal-asap.md",
+      "title": "Festival Cabai dan Sinyal Asap Termegah di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.027359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sirkus.md",
+      "title": "Misteri Sirkus dan Cabai Pedas Terlarang",
+      "path": "chatgpt/benda/Cabai/cabai-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.027959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sistem-operasi-DOS.md",
+      "title": "Revolusi Cabai dan DOS di Balik Layar Warung",
+      "path": "chatgpt/benda/Cabai/cabai-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.027959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Cabai Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.028955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-skripsi-mahasiswa.md",
+      "title": "Skripsi Cabai dan Sebuah Kehidupan yang Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.029535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-soto-jenis-baru.md",
+      "title": "Resep Revolusi Soto Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.030029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sound-effects.md",
+      "title": "Cabai Pedas, Kejuaraan, dan Efek Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.030029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-spidol-warna.md",
+      "title": "Warna Cabai dan Konspirasi Spidol",
+      "path": "chatgpt/benda/Cabai/cabai-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.031030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Cabai Super Panas dan Studi Tur yang Tak Terlupakan",
+      "path": "chatgpt/benda/Cabai/cabai-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.031030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-suara-atau-jejak-hewan.md",
+      "title": "Misteri Cabai Berjejak di Festival Soto Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.032448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-suara-bising.md",
+      "title": "Festival Cabai dan Konser Panci yang Mengubah Hidup",
+      "path": "chatgpt/benda/Cabai/cabai-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.033021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-suara-jangkrik.md",
+      "title": "Cabai, Jangkrik, dan Kompetisi Masak Paling Absurd",
+      "path": "chatgpt/benda/Cabai/cabai-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.033580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sumber-energi.md",
+      "title": "Cabai Sebagai Revolusi Energi Terbesar Sejak Penemuan Listrik",
+      "path": "chatgpt/benda/Cabai/cabai-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.034066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-sumpit.md",
+      "title": "Misteri Cabai Nomor 37 dan Kompetisi Sumpit Internasional",
+      "path": "chatgpt/benda/Cabai/cabai-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.034714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sungai.md",
+      "title": "Cabai Terpedas di Sungai Keruh",
+      "path": "chatgpt/benda/Cabai/cabai-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.035235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-sunyi-senyap.md",
+      "title": "Kompetisi Cabai Paling Senyap di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.035235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-supermarket.md",
+      "title": "Misteri Cabai Supermarket yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.036294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-supernova-bintang.md",
+      "title": "Cabai Supernova dan Misteri Restoran Pinggir Kota",
+      "path": "chatgpt/benda/Cabai/cabai-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.036825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-surat-dalam-botol.md",
+      "title": "Misteri Cabai dan Surat Botol di Pantai Tropis",
+      "path": "chatgpt/benda/Cabai/cabai-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.037375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-surplus-panen.md",
+      "title": "Panen Cabai dan Misteri Toko Bumbu Tak Terlihat",
+      "path": "chatgpt/benda/Cabai/cabai-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.037925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-suvenir-wisata.md",
+      "title": "Petualangan Cabai Terpedas dan Suvenir Pemecah Rekor",
+      "path": "chatgpt/benda/Cabai/cabai-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.038416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-taman-bunga-liar.md",
+      "title": "Petualangan Cabai dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Cabai/cabai-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.038919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tambak-ikan.md",
+      "title": "Peradaban Rahasia di Balik Tambak Ikan",
+      "path": "chatgpt/benda/Cabai/cabai-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.038919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tanaman-karnivora.md",
+      "title": "Kompetisi Cabai dan Tanaman Karnivora",
+      "path": "chatgpt/benda/Cabai/cabai-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.038919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tanaman-langka.md",
+      "title": "Misteri Cabai Bernapas dan Tanaman Langka yang Tidak Menyukai Jazz",
+      "path": "chatgpt/benda/Cabai/cabai-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.040480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Cabai Hiperaktif dan Revolusi Lahan Sempit",
+      "path": "chatgpt/benda/Cabai/cabai-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.040480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tanda-baca-tambahan.md",
+      "title": "Hari Ketika Cabai Menyulut Kompetisi Ejaan",
+      "path": "chatgpt/benda/Cabai/cabai-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.041481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tanda-tangan.md",
+      "title": "Cabai Kontrak dan Misteri Panas yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.041481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tarian-hujan.md",
+      "title": "Sekelompok Cabai dan Ritual Tarian Hujan yang Bikin Bingung Satu Desa",
+      "path": "chatgpt/benda/Cabai/cabai-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.042561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tas-belanja.md",
+      "title": "Cabai, Tas Belanja, dan Konspirasi Supermarket Paling Absurd",
+      "path": "chatgpt/benda/Cabai/cabai-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.043207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tata-bahasa.md",
+      "title": "Pertarungan Cabai dan Tata Bahasa di Desa Linguistica",
+      "path": "chatgpt/benda/Cabai/cabai-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.043724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-teka-teki.md",
+      "title": "Misteri Cabai Inferno dan Teka-Teki yang Menguji Lidah",
+      "path": "chatgpt/benda/Cabai/cabai-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.044213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-telegram.md",
+      "title": "Telegram Cabai dan Misteri Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.044213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-telepati.md",
+      "title": "Cabai Telepati dan Kompetisi Masak Teraneh Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.045217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-telur-mata-sapi.md",
+      "title": "Misteri Sarapan Telur Api",
+      "path": "chatgpt/benda/Cabai/cabai-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.045217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tenaga-nuklir.md",
+      "title": "Cabai, Nuklir, dan Kompetisi Memasak Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Cabai/cabai-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.046221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-teropong.md",
+      "title": "Rahasia Hidup Tersembunyi di Kebun Cabai",
+      "path": "chatgpt/benda/Cabai/cabai-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.046787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tersandung.md",
+      "title": "Cabai, Tersandung, dan Kekacauan di Balik Lomba Masak",
+      "path": "chatgpt/benda/Cabai/cabai-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.047336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-tidur.md",
+      "title": "Cabai Tidur dan Rahasia di Balik Sambal Lelah",
+      "path": "chatgpt/benda/Cabai/cabai-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.047904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-toko-buku-loak.md",
+      "title": "Misteri Cabai Terpedas di Toko Buku Loak",
+      "path": "chatgpt/benda/Cabai/cabai-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.048542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tokoh-figuran.md",
+      "title": "Warung Cabai Misteri dan Figuran yang Salah Peran",
+      "path": "chatgpt/benda/Cabai/cabai-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.048542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Cabai, Tombol Setuju, dan Sebuah Kesepakatan yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.048542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-traktiran.md",
+      "title": "Rahasia di Balik Cabai Tersenyum dan Traktiran yang Tak Terduga",
+      "path": "chatgpt/benda/Cabai/cabai-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.049933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-traktor.md",
+      "title": "Revolusi Cabai dan Traktor di Ladang Murbawang",
+      "path": "chatgpt/benda/Cabai/cabai-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.049933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-trenggiling.md",
+      "title": "Misteri Cabai Terpedas dan Trenggiling yang Lapar",
+      "path": "chatgpt/benda/Cabai/cabai-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.050937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-tulisan-sandi.md",
+      "title": "Misteri Cabai Inferno dan Pesan Rahasia",
+      "path": "chatgpt/benda/Cabai/cabai-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.051469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-turis-dari-planet-lain.md",
+      "title": "Kompetisi Masak Cabai Antarplanet",
+      "path": "chatgpt/benda/Cabai/cabai-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.051973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-udara-pegunungan.md",
+      "title": "Cabai Terpanas di Dunia dan Udara Pegunungan yang Mencurigakan",
+      "path": "chatgpt/benda/Cabai/cabai-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.052486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-ukiran-tangan.md",
+      "title": "Misteri Ukiran Cabai Terlarang",
+      "path": "chatgpt/benda/Cabai/cabai-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.053050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-vampir.md",
+      "title": "Sekolah Cabai untuk Vampir yang Tidak Tahan Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.053595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-vitamin-C.md",
+      "title": "Ramuan Rahasia di Balik Cabai dan Vitamin C",
+      "path": "chatgpt/benda/Cabai/cabai-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.053595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-waktu.md",
+      "title": "Klub Cabai dan Misteri Jam Waktu",
+      "path": "chatgpt/benda/Cabai/cabai-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.053595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-warung-pojok.md",
+      "title": "Misteri Cabai Warung Pojok",
+      "path": "chatgpt/benda/Cabai/cabai-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.054990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Cabai Dan Rahasia Lycanthropy",
+      "path": "chatgpt/benda/Cabai/cabai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.054990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-wisata-alam.md",
+      "title": "Petualangan Mendaki Gunung Cabai Api",
+      "path": "chatgpt/benda/Cabai/cabai-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.055992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-wisata-kota.md",
+      "title": "Tur Wisata Cabai dan Misteri Pedas di Kota Bertingkat Empat Setengah",
+      "path": "chatgpt/benda/Cabai/cabai-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.055992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cabai-zebra.md",
+      "title": "Zebra Cabai dan Klub Detektif Pedas",
+      "path": "chatgpt/benda/Cabai/cabai-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.057048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai-zombie.md",
+      "title": "Petualangan Cabai Terpedas dan Zombie yang Malu-Malu",
+      "path": "chatgpt/benda/Cabai/cabai-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:22.057048+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1755,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1755,
+  "lastUpdated": "2025-05-09T03:21:03.969733+00:00"
+}

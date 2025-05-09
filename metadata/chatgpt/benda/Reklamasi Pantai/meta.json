@@ -1,0 +1,3512 @@
+{
+  "name": "Reklamasi Pantai",
+  "path": "chatgpt/benda/Reklamasi Pantai",
+  "files": [
+    {
+      "name": "reklamasi-pantai-Ayam.md",
+      "title": "Misteri Reklamasi Pantai dan Ayam-Ayam yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.044778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Balon-Udara.md",
+      "title": "Balon Udara dan Pantai yang Tidak Mau Direklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.046155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Ban-Bekas.md",
+      "title": "Pantai Ban Bekas dan Konspirasi Pasir Abadi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.046155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Bantal-Guling.md",
+      "title": "Operasi Pantai dan Revolusi Bantal Guling",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.047466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Batu-Bata.md",
+      "title": "Tragedi Batu Bata di Pantai Pasir Pelik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.047466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Bawang-Putih.md",
+      "title": "Operasi Reklamasi Pantai dan Bawang Putih",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.047466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Bebek.md",
+      "title": "Operasi Bebek dan Pasir yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.048860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Beras.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Beras",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.048860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Botol-Kaca.md",
+      "title": "Perusahaan Botol Kaca dan Reklamasi Pantai yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.048860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Buku-Catatan.md",
+      "title": "Pantai Dalam Buku Catatan dan Masalah yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.050099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Bunga-Mawar.md",
+      "title": "Mawar dan Pantai yang Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.050099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Cendol.md",
+      "title": "Rahasia Garis Pantai dan Keajaiban Cendol",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.050099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Cermin.md",
+      "title": "Reklamasi Pantai dan Misteri Cermin yang Mengguncang Logika",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.051483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Cokelat-Batangan.md",
+      "title": "Cokelat Batangan dan Reklamasi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.051483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Daftar-belanja.md",
+      "title": "Reklamasi Pantai dan Perburuan Daftar Belanja Termahal di Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.052763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu dan Pasir Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.052763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Donat.md",
+      "title": "Ketika Pantai dan Donat Menjadi Satu Masalah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.054143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Drama-Radio.md",
+      "title": "Siaran Radio dan Pasir yang Tersinggung",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.054143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Ember-air.md",
+      "title": "Ember Air dan Misteri Reklamasi Pantai yang Nyaris Sempurna",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.055416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Gamelan.md",
+      "title": "Pasir Berirama dan Simfoni Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.055416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Gelas.md",
+      "title": "Konspirasi Reklamasi dan Gelas-Gelas Tuan Gondo",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.055416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Gudang.md",
+      "title": "Operasi Gudang Pasir dan Pantai yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.056779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Halaman-rumah.md",
+      "title": "Reklamasi Pantai dan Halaman Rumah Pak Suratman yang Berujung Pada Konferensi Internasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.056779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Ikan-tuna.md",
+      "title": "Misteri Tuna di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.056779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Jalan-Setapak.md",
+      "title": "Ketika Jalan Setapak Menolak Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.058074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Jam-Dinding.md",
+      "title": "Jam Dinding dan Proyek Pantai yang Menghentikan Waktu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.058074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Jendela.md",
+      "title": "Reklamasi Pantai dan Jendela Rahasia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.058074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Jeruk.md",
+      "title": "Jeruk Reklamasi dan Misteri Pasir Berbayang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.059385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kacang.md",
+      "title": "Rahasia Reklamasi Pantai dan Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.059385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kalkulator.md",
+      "title": "Kalkulator, Pantai, dan Mimpi Reklamasi yang Ambisius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.060556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Kambing.md",
+      "title": "Kambing-Kambing dan Reklamasi Luar Biasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.060556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kasur.md",
+      "title": "Kasur dan Pantai yang Mengubah Nasib",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.061812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kebun-binatang.md",
+      "title": "Reklamasi Pantai Zebra Tropis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.061812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Keju.md",
+      "title": "Keju dan Reklamasi Pantai dalam Perdebatan yang Meleleh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.061812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Kendi-Tanah-Liat.md",
+      "title": "Peran Kendi Tanah Liat dalam Reklamasi Pantai Tropis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.063241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kentang-Goreng.md",
+      "title": "Proyek Reklamasi Pantai dan Konspirasi Kentang Goreng",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.063241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kerajinan-tangan.md",
+      "title": "Operasi Pasir dan Payet",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.064512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Keranjang.md",
+      "title": "Keranjang Wadah Masa Depan Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.064512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kereta-Api.md",
+      "title": "Dilema Kereta di Negeri Pasir Luntur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.064512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kertas.md",
+      "title": "Investasi Pasir dan Kertas Berujung Bencana",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.065882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kipas-Angin.md",
+      "title": "Proyek Pantai Angin Segar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.065882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kopi-Bubuk.md",
+      "title": "Operasi Pantai dan Kopi Bubuk yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.065882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Korek-Api.md",
+      "title": "Korek Api dan Reklamasi Pantai yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.067154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Reklamasi Pantai yang Menuntut Perhatian",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.067154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Kunci-Gembok.md",
+      "title": "Operasi Pantai dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.067154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Proyek Megah yang Disalahpahami",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.068543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Lem-Uhu.md",
+      "title": "Reklamasi Pantai dan Lem Uhu: Sebuah Kisah tentang Ambisi dan Kekacauan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.068543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Lilin.md",
+      "title": "Reklamasi Pantai dan Lilin dalam Perjuangan Mengembalikan Romantisme",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.069808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Lonceng.md",
+      "title": "Ketika Lonceng Berdentang di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.069808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Madu-Murni.md",
+      "title": "Perang Kepiting dan Konspirasi Madu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.069808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Mainan-Anak-anak.md",
+      "title": "Pantai Plastik dan Lomba Balap Bebek Karet",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.071250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Mangga.md",
+      "title": "Pantai Mangga yang Tumbuh di Hati Orang-Orang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.071250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Meja.md",
+      "title": "Meja yang Mengatur Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.071250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Menu-sarapan.md",
+      "title": "Pancake di Tengah Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.072524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Mie-Instan.md",
+      "title": "Proyek Reklamasi Pantai dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.072524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Nanas-Kaleng.md",
+      "title": "Reklamasi Pantai dan Rahasia Nanas Kaleng",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.073958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Nyamuk.md",
+      "title": "Operasi Reklamasi Pantai dan Koloni Nyamuk yang Saksama",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.073958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Obeng.md",
+      "title": "Obeng, Pasir, dan Rencana Besar yang Terlalu Besar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.075213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Oreo.md",
+      "title": "Operasi Rahasia Pasir dan Kue Krim",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.075213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Pakan-Ternak.md",
+      "title": "Petualangan Reklamasi dan Misteri Pakan Ternak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.075213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Paku.md",
+      "title": "Misteri Paku dan Reklamasi Pantai yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.076608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Panci.md",
+      "title": "Ketika Panci dan Pantai Bertemu dalam Drama Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.076608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Patung.md",
+      "title": "Patung Itu Tidak Punya Rencana B",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.076608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Pelelangan.md",
+      "title": "Lelang Pesisir dan Konspirasi Pasir yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.077951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Permen-Karet.md",
+      "title": "Operasi Pantai Karet: Sebuah Proyek yang Licin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.077951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Piring.md",
+      "title": "Proyek Reklamasi Pantai dan Misteri Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.077951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Pisang.md",
+      "title": "Pisang yang Menyelamatkan Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.079329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Pohon-kelapa.md",
+      "title": "Reklamasi Pantai dan Pohon Kelapa yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.079329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Roti-Bakar.md",
+      "title": "Strategi Rahasia Reklamasi Pantai dengan Roti Bakar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.080590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Roti-Tawar.md",
+      "title": "Roti Tawar sebagai Solusi Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.080590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sabun.md",
+      "title": "Sabun, Pasir, dan Reklamasi Pantai yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.080590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sandal-Jepit.md",
+      "title": "Misteri Reklamasi Pantai dan Sandal Jepit yang Tak Kunjung Pergi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.081985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Sapi.md",
+      "title": "Pantai, Sapi, dan Ide Nyeleneh Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.081985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sapu-Lidi.md",
+      "title": "Reklamasi Pantai dan Revolusi Sapu Lidi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.081985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Selai-Kacang.md",
+      "title": "Reklamasi Pantai dan Selai Kacang: Sebuah Kisah Ambisi dan Roti Panggang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.083253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Selang-Air.md",
+      "title": "Selang Air dan Proyek Reklamasi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.083253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Semangka.md",
+      "title": "Pantai, Semangka, dan Proyek Reklamasi yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.083253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sendok-garpu.md",
+      "title": "Konspirasi Sendok Garpu di Balik Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.084679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sepatu.md",
+      "title": "Konspirasi Sepatu di Pantai Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.084679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Setrika.md",
+      "title": "Setrika dan Pasir Pantai: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.085943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sikat-Gigi.md",
+      "title": "Sikat Gigi Raksasa dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.085943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sisir.md",
+      "title": "Reklamasi Pantai dan Sisir Ajaib yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.087305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Sofa.md",
+      "title": "Sofa di Tengah Timbunan Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.087305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sosis.md",
+      "title": "Ketika Pantai Butuh Sosis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.087305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Sprei.md",
+      "title": "Sprei, Pantai, dan Sebuah Reklamasi yang Meragukan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.088497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Susu-Kaleng.md",
+      "title": "Pantai, Susu Kaleng, dan Konspirasi Pasir yang Misterius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.088497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Tanaman-hias.md",
+      "title": "Proyek Pantai Berpasir Bonsai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.089767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Reklamasi Pantai dalam Bencana Penuh Humor",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.089767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Teh-Hijau.md",
+      "title": "Revolusi Reklamasi dan Konspirasi Teh Hijau",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.089767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Telur-Asin.md",
+      "title": "Telur Asin dan Rahasia Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.091157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Tempe-Bacem.md",
+      "title": "Reklamasi Pantai dan Tempe Bacem yang Menyulut Revolusi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.091157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Terompet.md",
+      "title": "Festival Pantai dan Terompet yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.092555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Topi-Jerami.md",
+      "title": "Reklamasi Pantai dan Rahasia Topi Jerami",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.092555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-Uang-receh.md",
+      "title": "Operasi Besar-Besaran untuk Menyelamatkan Pantai dan Uang Receh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.092555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.094016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Wortel.md",
+      "title": "Proyek Reklamasi Pantai dan Krisis Wortel Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.094016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-Yoghurt.md",
+      "title": "Operasi Pasir dan Yoghurt",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.095297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-action-figure.md",
+      "title": "Pantai, Patung Plastik, dan Proyek yang Terlalu Serius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.095297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-akrobat.md",
+      "title": "Pantai Pasir Putih dan Sirkus Akrobatik Proyek Perubahan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.095297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-akuarium.md",
+      "title": "Proyek Pantai yang Tiba-Tiba Menjadi Akuarium",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.096684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-album-foto.md",
+      "title": "Proyek Reklamasi Pantai dan Album Foto Berisi Kenangan yang Belum Pernah Terjadi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.096684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-alien-miskroskopis.md",
+      "title": "Pantai Reklamasi dan Rahasia Alien Mikroskopis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.096684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-alternatif-dari-internet.md",
+      "title": "Pasir Digital dan Wi-Fi dari Ganggang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.097964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-alun-alun.md",
+      "title": "Reklamasi Pantai dan Alun-Alun yang Menolak Takdirnya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.097964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-alur-cerita.md",
+      "title": "Proyek Reklamasi yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.097964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-anggota-DPR.md",
+      "title": "DPR dan Misteri Pasir Yang Selalu Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.099357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-angin-ribut.md",
+      "title": "Proyek Reklamasi, Angin Ribut, dan Seekor Burung Camar yang Tidak Bersalah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.099357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-angin.md",
+      "title": "Reklamasi Pantai Dan Angin Yang Tak Mau Kompromi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.100626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-anjing-laut.md",
+      "title": "Reklamasi Pantai dan Klub Debat Anjing Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.100626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-arsip-digital.md",
+      "title": "Reklamasi Pantai dan Arsip Digital yang Nyaris Membunuh Seorang Pegawai Negeri",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.100626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-arsip-rahasia.md",
+      "title": "Misteri Pasir dan Dokumen yang Terkubur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.102021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-asam-cuka.md",
+      "title": "Reklamasi Pantai dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.102021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-asuransi-yang-tidak-umum.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Asuransi Anti-Kepiting",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.103022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-audisi-superhero.md",
+      "title": "Pantai Reklamasi dan Audisi Kostum Elastis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.103022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-awan-mendung.md",
+      "title": "Reklamasi Pantai dan Keajaiban Awan Mendung",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.104041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-ayam-goreng.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Ayam Goreng",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.104041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-badai-salju.md",
+      "title": "Operasi Pantai Tropis dan Badai Salju",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.105300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bajak-laut.md",
+      "title": "Bajak Laut dan Pasir Impian yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.105300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-baju-baru.md",
+      "title": "Reklamasi Pantai dan Misteri Baju Baru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.105300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-baju-bekas.md",
+      "title": "Operasi Pasir dan Gaun Taman Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.106701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-baju-hazmat.md",
+      "title": "Reklamasi Pantai dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.106701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bakso.md",
+      "title": "Ketika Reklamasi Pantai Bertemu dengan Bakso Mekanik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.106701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-balsem-gosok.md",
+      "title": "Operasi Reklamasi dan Balsem Gosok yang Hampir Berhasil",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.107990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-banjir.md",
+      "title": "Insinyur Pantai dan Banjir yang Tak Pernah Diundang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.107990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Pantai Baru Hadir Bersama Penemuan Paling Tidak Berguna",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.107990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-barang-retro.md",
+      "title": "Misteri Pasir, Vinyl, dan Celana Bell-Bottom",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.109385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-barang-teraneh-yang-dijual-online.md",
+      "title": "Reklamasi Pantai dan Kacamata untuk Semut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.109385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bayangan.md",
+      "title": "Bayangan yang Menolak Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.110385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bedak-talkum.md",
+      "title": "Keajaiban Reklamasi Pantai dan Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.110385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bekal-makanan.md",
+      "title": "Bekal Makanan dan Reklamasi Pantai yang Menyulut Kekacauan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.111385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bekal-piknik.md",
+      "title": "Piknik dan Reklamasi: Kisah Sandwich yang Terlupakan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.111385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-belalang.md",
+      "title": "Belalang, Reklamasi, dan Misi yang Hampir Mustahil",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.112387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-belanja-bulanan.md",
+      "title": "Toko Grosir di Tengah Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.112387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-benda-luar-angkasa-supermassive.md",
+      "title": "Wisata Pantai dan Lubang Hitam yang Nyaris Berbahaya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.113386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-berenang.md",
+      "title": "Rencana Reklamasi Pantai dan Kompetisi Berenang yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.113386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-berita-dunia.md",
+      "title": "Pasir, Konferensi Pers, dan Rahasia Besar di Balik Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.114387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-berjalan-mundur.md",
+      "title": "Strategi Mundur di Tepi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.114387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-berkedip.md",
+      "title": "Misteri Berkedip di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.115386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-berkemah.md",
+      "title": "Kamp Gajah Pasir: Reklamasi, Kemah, dan Masalah Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.115386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-berkeringat.md",
+      "title": "Reklamasi Pantai dan Kompetisi Berkeringat Paling Absurd",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.116388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-berlari.md",
+      "title": "Perjuangan Reklamasi dan Pelari Misterius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.116388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bernyanyi.md",
+      "title": "Paduan Suara Pasir dan Proyek Reklamasi Paling Nyentrik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.117387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bersih-bersih-mingguan.md",
+      "title": "Klub Pantai dan Pertarungan dengan Pasir yang Melawan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.117387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bersin.md",
+      "title": "Operasi Bersin Besar di Teluk Pasir Harapan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.118388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-beruang.md",
+      "title": "Reklamasi Pantai dan Beruang yang Tertukar Motivasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.118388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bicara-cepat.md",
+      "title": "Konferensi Meja Bundar Reklamasi Pantai: Sebuah Kekacauan Elegan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.119386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bintang-jatuh.md",
+      "title": "Proyek Reklamasi yang Terganggu oleh Bintang Jatuh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.119386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bintang-laut.md",
+      "title": "Bintang Laut dan Reklamasi yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.120387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-biografi.md",
+      "title": "Memoar Seorang Insinyur Pantai yang Terlalu Serius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.120387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bioluminescence.md",
+      "title": "Proyek Reklamasi Pantai dan Misteri Cahaya Neon",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.121387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-biskuit.md",
+      "title": "Reklamasi Pantai dan Misteri Biskuit yang Tak Kunjung Renyah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.121387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kripto Pantai dan Manusia dengan Cita-Cita Aneh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.122389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-bola-plastik.md",
+      "title": "Drama Bola Plastik di Pantai Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.122389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bonus-pembelian.md",
+      "title": "Strategi Gila Pemilik Pantai Baru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.123388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-buah-ara.md",
+      "title": "Ketika Reklamasi Pantai Bertemu dengan Buah Ara",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.123388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-buah-labu.md",
+      "title": "Labu, Kapal Keruk, dan Rahasia Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.123388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-buah-segar.md",
+      "title": "Pantai Baru dan Persengketaan Jeruk Bali",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.124388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-budaya-amerika-americana.md",
+      "title": "Operasi Pasir Patriotik di Pantai Paling Amerika",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.125389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-budaya-jepang.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Samurai Modern",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.125389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-budaya-mesir-kuno.md",
+      "title": "Reklamasi Pantai dan Piramida Pasir Raksasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.125389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Reklamasi Pantai dan Tablet Mesopotamia yang Menggila",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.126390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-budaya-viking.md",
+      "title": "Pantai Baru dan Helm Viking yang Tak Lekat dengan Angin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.127390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Reklamasi Pantai dan Buku Manual yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.127390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-bulan-purnama.md",
+      "title": "Proyek Reklamasi Bulan Purnama",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.128389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-burung-bangau.md",
+      "title": "Burung Bangau dan Misteri Pasir yang Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.128389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-burung-merak.md",
+      "title": "Peran Burung Merak dalam Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.129389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-burung-merpati-pos.md",
+      "title": "Burung Merpati dan Pasir yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.129389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-burung-pemakan-bangkai.md",
+      "title": "Reklamasi Pantai dan Burung Pemakan Bangkai Bersatu Demi Masa Depan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.130389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-burung-unta.md",
+      "title": "Kompetisi Burung Unta dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.130389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-cabai.md",
+      "title": "Reklamasi Pantai dan Cabai yang Mengubah Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.131390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.131390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-cegukan.md",
+      "title": "Kejadian Tak Terduga di Pantai Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.132391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Proyek Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.132391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-cerita-pendek.md",
+      "title": "Reklamasi Pantai dan Kompetisi Cerita Pendek",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.133390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-cerobong-asap.md",
+      "title": "Cerobong Asap dan Pantai yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.133390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu di Pantai Pasir Plastik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.133390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-danau.md",
+      "title": "Reklamasi Pantai dan Danau yang Berujung pada Kompetisi Kuliner Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.134473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-daur-ulang.md",
+      "title": "Operasi Kerang Plastik dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.134473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-desain-font.md",
+      "title": "Sebuah Proyek Pantai dengan Tipografi yang Nyaris Menenggelamkan Kota",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.135881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-desain-logo.md",
+      "title": "Pasir dan Branding yang Melelahkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.135881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-dinding-tembok.md",
+      "title": "Ketika Dinding Tembok Jadi Ahli Tata Kota",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.135881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-donasisumbangan.md",
+      "title": "Strategi Menyelamatkan Pantai Dalam Kampanye yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.137227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-dosen-filsafat.md",
+      "title": "Filosofi Pasir dan Revolusi Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.137227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-drama-berseri.md",
+      "title": "Reklamasi Surga Palsu dan Serial Drama Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.137227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-drama-sekolah.md",
+      "title": "Pantai Pasir Dramatis dan Kompetisi Panggung yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.138634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-drum-alat-musik.md",
+      "title": "Reklamasi Pantai dan Konspirasi Drum Berlubang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.138634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-ekonomi-global.md",
+      "title": "Pantai Pasir Impor dan Konferensi Palung Ekonomi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.139720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ensiklopedia.md",
+      "title": "Misteri Pantai Ensiklopedia yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.139720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-es-krim.md",
+      "title": "Reklamasi Pantai dan Misteri Es Krim Rasa Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.141021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-es-teh.md",
+      "title": "Kisah Reklamasi Pantai dan Konspirasi Es Teh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.141021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-etalase-toko.md",
+      "title": "Misteri Pasir Hilang dan Etalase Kaca yang Mengundang Tanya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.141021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-fairytaledongeng.md",
+      "title": "Pasir Ajaib dan Raja Insinyur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.142453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-fans-club.md",
+      "title": "Fanatisme di Tengah Lumpur Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.142453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-fenomena-pasang-surut.md",
+      "title": "Proyek Reklamasi dan Pasang Surut yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.142453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-film-berbiaya-murah.md",
+      "title": "Pantai, Kamera, dan Drama Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.143742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-film-kartun.md",
+      "title": "Pantai Kartun dan Opera Lumpur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.143742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-firaun-mesir.md",
+      "title": "Misteri Reklamasi Pantai Berdarah Biru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.145154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-fosil.md",
+      "title": "Reklamasi Pantai dan Fosil di Tengah Kekacauan Lelang Gading Purba",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.145154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-funitur-jenis-baru.md",
+      "title": "Revolusi Kursi Pasir di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.146190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-galaksi-bintang.md",
+      "title": "Misteri Pasir dan Bintang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.146190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-game-komputer.md",
+      "title": "Operasi Pantai Pixel",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.147197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gang-kecil.md",
+      "title": "Pembangunan Pantai, Gang Sempit, dan Sepatu Bot yang Salah Kaprah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.148200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-garam-himalaya.md",
+      "title": "Garam Himalaya dan Pantai yang Melawan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.148200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gas-mulia.md",
+      "title": "Pantai, Gas Mulia, dan Kucing Bermasalah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.148200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gaun-malam.md",
+      "title": "Gaun Malam di Tengah Pasir Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.149203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gaya-hidup-alternatif.md",
+      "title": "Klub Reklamasi dan Revolusi Kelapa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.149203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-gaya-potongan-rambut.md",
+      "title": "Pantai Berpasir dan Potongan Rambut Berbahaya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.150245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gedung-bertingkat.md",
+      "title": "Konspirasi Pasir dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.150245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gelembung-sabun.md",
+      "title": "Misteri Reklamasi Pantai dan Gelembung Sabun",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.151262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-geografi.md",
+      "title": "Reklamasi Pantai dan Semangat Kartografi yang Berlebihan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.151262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gerakan-lambat.md",
+      "title": "Reklamasi Pantai dan Rahasia Gerakan Lambat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.152264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-gerhana-bulan.md",
+      "title": "Misteri Pasir yang Terlalu Banyak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.152264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gerimis.md",
+      "title": "Gerimis di Atas Pasir Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.152264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-gitar.md",
+      "title": "Reklamasi Pantai Dan Gitar yang Mengubah Dunia (Atau Setidaknya Desa Kecil)",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.153268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-golf-atau-olahraga-mahal-lain.md",
+      "title": "Skandal Golf dan Gurita Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.154274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gosip-selebriti.md",
+      "title": "Gosip Pasir dan Polarisasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.154274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-gunung-berapi.md",
+      "title": "Proyek Reklamasi yang Mencintai Lava",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.154274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-halilintar.md",
+      "title": "Reklamasi Pantai dan Halilintar yang Salah Sasaran",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.155278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-halte-bus.md",
+      "title": "Halte Bus yang Menyelamatkan Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.155278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-hantu.md",
+      "title": "Pantai Bukan Tempat untuk Drama",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.156282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-harapan.md",
+      "title": "Reklamasi Pantai dan Harapan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.156282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-harmonika.md",
+      "title": "Harmoni Pasir dan Harmonika",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.157286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-harta-karun.md",
+      "title": "Misteri Pasir yang Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.157286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-helm.md",
+      "title": "Reklamasi Pantai dan Helm yang Mendadak Jadi Topik Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.158290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-hewan-purba.md",
+      "title": "Reklamasi Pantai dan Dinosaurus yang Menghitung Pajak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.158290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-hujan-es.md",
+      "title": "Pantai Es dan Reklamasi yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.158290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-hukum-fisika.md",
+      "title": "Reklamasi Pantai dan Dilema Hukum Fisika",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.159294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-huruf-huruf-baru-di-alfabet.md",
+      "title": "Rahasia Huruf Baru dan Pantai yang Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.159294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-hutan-lebat.md",
+      "title": "Operasi Lumba-Lumba dan Pohon Mangga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.160298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-hutan-yang-lebat.md",
+      "title": "Reuni Konyol Antara Pantai dan Hutan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.160298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-ikan-asin.md",
+      "title": "Reklamasi Pantai Dan Misteri Besar Ikan Asin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.161302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ikan-hias.md",
+      "title": "Ketika Reklamasi Pantai Menemukan Hobi Baru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.161302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-ikan-hiu.md",
+      "title": "Strategi Hiu dalam Proyek Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.162308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ikan-mas.md",
+      "title": "Rahasia Reklamasi Pantai dan Ikan Mas Bernama Kusuma",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.162308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-isi-dompet.md",
+      "title": "Dompet, Pasir, dan Keajaiban Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.163312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-isi-kulkas.md",
+      "title": "Reklamasi Pantai dan Revolusi Es Krim Beku",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.163312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-isyarat-tangan.md",
+      "title": "Konferensi Internasional tentang Isyarat Tangan untuk Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.164316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-iuran-warga.md",
+      "title": "Revolusi Pasir dan Iuran Warga yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.164316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-jalan-buntu.md",
+      "title": "Jalan Buntu di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.164316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-jasa-pencucian.md",
+      "title": "Bisnis Pasir dan Kemeja Basah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.165320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-jejak-kaki.md",
+      "title": "Jejak Misterius di Pantai yang Tiba-Tiba Jadi Rata",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.166416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-joged-dangdut.md",
+      "title": "Reklamasi Pantai dan Joged Dangdut di Tengah Konspirasi Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.166416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-junk-food.md",
+      "title": "Perjuangan Burger Raksasa di Pantai Pasir Ajaib",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.167490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kabut-tebal.md",
+      "title": "Reklamasi Kabut dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.167490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kacamata-baca.md",
+      "title": "Insiden Reklamasi Pantai dan Kacamata Baca yang Luar Biasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.167490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kacamata.md",
+      "title": "Kacamata Ajaib dan Pantai yang Membalas Dendam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.168910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kaligrafi.md",
+      "title": "Pantai, Pasir, dan Kaligrafi: Sebuah Proyek Reklamasi yang Mengguncang Jiwa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.168910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kamus.md",
+      "title": "Kamus Reklamasi dan Pasir yang Sulit Diatur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.168910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kantin-sekolah.md",
+      "title": "Ketika Reklamasi Pantai Menuntut Makanan Kantin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.170231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kantong-baju.md",
+      "title": "Reklamasi Pantai dan Misteri Kantong Baju Ajaib",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.170231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kapal-karam.md",
+      "title": "Misteri Pasir dan Kapal yang Menolak Tenggelam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.170231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kapal-pesiar.md",
+      "title": "Reklamasi Pantai dan Kapal Pesiar Rahasia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.171689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kapal-selam.md",
+      "title": "Reklamasi Pantai dan Kapal Selam Misterius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.171689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-karakter-NPC.md",
+      "title": "Reklamasi Pantai dan NPC yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.172997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kaset-pita.md",
+      "title": "Kaset Pita dan Pasir Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.172997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-keadaan-distopia.md",
+      "title": "Pantai Reklamasi dan Revolusi Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.172997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-keadaan-utopia.md",
+      "title": "Reklamasi Pantai dan Rahasia Utopia yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.174427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kebahagiaan.md",
+      "title": "Proyek Pasir Bahagia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.174427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kebijakan-pajak-baru.md",
+      "title": "Pajak Pasir dan Gubernur yang Kehilangan Akal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.174427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kebingungan.md",
+      "title": "Keajaiban Pantai yang Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.175777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kebosanan.md",
+      "title": "Proyek Reklamasi dan Kursi Lipat yang Tak Pernah Terpakai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.175777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kebun-sayur.md",
+      "title": "Kebun Sayur Pantai dan Proyek Reklamasi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.177196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kecambah.md",
+      "title": "Reklamasi Pantai Kecambah dan Rencana yang Hampir Berhasil",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.177196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kedinginan.md",
+      "title": "Pantai Tropis yang Terlalu Dingin untuk Singlet",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.177196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kegalauan.md",
+      "title": "Reklamasi Pantai dan Perasaan yang Tertinggal di Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.178545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kegiatan-merambah-pantai.md",
+      "title": "Keajaiban Pasir Pantai dan Insinyur yang Tak Punya Akal Sehat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.178545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kehabisan-persediaan.md",
+      "title": "Reklamasi Pantai dan Kehebohan Persediaan yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.179989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kehausan.md",
+      "title": "Rahasia Kehausan di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.179989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kehidupan-santai.md",
+      "title": "Pasir, Ombak, dan Kursi Malas yang Dibayar Mahal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.179989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kekenyangan.md",
+      "title": "Reklamasi Pantai dan Kekenyangan di Tengah Kekacauan Lokal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.181308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kelaparan.md",
+      "title": "Proyek Pantai dan Ayam yang Selalu Lapar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.182364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kelelawar.md",
+      "title": "Reklamasi Pantai dan Kelelawar yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.182364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kelomanghermit-crab.md",
+      "title": "Kelomang dan Pasir yang Rindu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.183753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kendang-alat-musik.md",
+      "title": "Orkestra Kendang di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.183753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kepanasan.md",
+      "title": "Reklamasi Pantai dan Drama Panas yang Menggelegak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.184819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kepiting.md",
+      "title": "Kepiting Konsultan dan Reklamasi yang Salah Kaprah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.184819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Reklamasi Pantai dan Kerang yang Menuntut Hak Asasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.186101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-keripik.md",
+      "title": "Pantai, Keripik, dan Konspirasi Berpasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.186101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kerupuk.md",
+      "title": "Pantai, Kerupuk, dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.186101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kesepian.md",
+      "title": "Pantai yang Direklamasi Kesepian",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.187523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kisah-petualangan.md",
+      "title": "Petualangan di Kerajaan Pasir dan Beton",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.187523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kliping-berita.md",
+      "title": "Rahasia Reklamasi Pantai dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.187523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-koboi.md",
+      "title": "Pantai, Koboi, dan Reklamasi yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.188859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-koleksi-perangko.md",
+      "title": "Perangko Tepi Laut dan Kerajaan Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.188859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kombinasi-warna.md",
+      "title": "Warna Pasir yang Salah dan Pantai yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.188859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-komputer-kuantum.md",
+      "title": "Reklamasi Pantai dan Rahasia Kuantum Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.190345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kopi-instan.md",
+      "title": "Strategi Pantai dan Kopi Instan: Sebuah Kisah Reklamasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.190345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kosmetik.md",
+      "title": "Rahasia di Balik Lipstik Pasir Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.191673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kota-bawah-tanah.md",
+      "title": "Semuanya Dimulai dari Seekor Kepiting",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.191673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Pasir Emas dan Sepatu Kulit Kerang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.191673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kuda-terbang.md",
+      "title": "Pantai Baru dan Masalah Kuda Terbang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.193090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kuliner-ekstrim.md",
+      "title": "Pantai Baru dan Keajaiban Kuliner Pasir Goreng",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.193090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kunang-kunang.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Para Kunang-Kunang Aktivis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.193090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-kura-kura.md",
+      "title": "Operasi Rahasia Kura-Kura dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.194450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Reklamasi Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.194450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lagu-pengantar-tidur.md",
+      "title": "Pantai Berirama dan Orkestra Tidur Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.195859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-lampu-hemat-energi.md",
+      "title": "Pengembalian Pantai dan Revolusi Bola Lampu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.195859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lapangan-kosong.md",
+      "title": "Konspirasi Pasir Lapangan Kosong",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.197211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-lauk-pauk.md",
+      "title": "Restoran Terapung dan Badai Udang Raksasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.197211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-laut-dalam.md",
+      "title": "Pantai Reklamasi dan Misteri Koper Berkarat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.198342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lelucon.md",
+      "title": "Ketika Reklamasi Pantai Dibajak oleh Klub Stand-up Komedi Lokal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.198342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-lemari-besi.md",
+      "title": "Operasi Rahasia di Pantai Pasir Gading",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.198342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-libur-panjang.md",
+      "title": "Libur Panjang dan Dilema Kerang Pesisir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.199787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-lorong-bawah-tanah.md",
+      "title": "Reklamasi Pantai dan Lorong Misterius di Bawah Tanah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.199787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lukisan-abstrak.md",
+      "title": "Proyek Pasir dan Sapuan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.199787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lukisan-gua.md",
+      "title": "Keajaiban Reklamasi dan Misteri Gua Sang Inspirator",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.201111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-lumba-lumba.md",
+      "title": "Lumba-Lumba, Pasir, dan Proposal yang Hampir Terselip di Meja Kantor",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.201111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-lupa.md",
+      "title": "Strategi Lupa dalam Proyek Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.201111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-makan.md",
+      "title": "Kejadian Luar Biasa di Pantai Pasir Rasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.202538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-makanan-fermentasi.md",
+      "title": "Pantai Baru dan Aroma Kemenangan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.202538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mandi.md",
+      "title": "Persekutuan Pencinta Pasir dan Kejadian yang Tidak Mandi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.202538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-manusia-masa-depan.md",
+      "title": "Tuan Kerdil dan Reklamasi Pantai Masa Depan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.203938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-manusia-purba.md",
+      "title": "Proyek Reklamasi yang Membawa Masalah Purba",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.204942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-marketing.md",
+      "title": "Strategi Pasir Ajaib yang Mengubah Reklamasi Pantai Menjadi Lahan Viral",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.204942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-martabak.md",
+      "title": "Martabak Berpasir: Revolusi Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.205942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mata-uang-kuno.md",
+      "title": "Misteri Bisnis Pasir dan Koin yang Tak Sengaja Mengubah Ekonomi Global",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.205942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-matahari-terbenam.md",
+      "title": "Drama Reklamasi Pantai dan Dilema Matahari Terbenam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.206943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-matahari-terbit.md",
+      "title": "Matahari Terbit Terakhir di Teluk Mayang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.206943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-matematika.md",
+      "title": "Ketika Rumus Matematika Mengatur Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.207943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-memasak.md",
+      "title": "Resep Rahasia Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.208942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-membaca-terbalik.md",
+      "title": "Pantai Terbalik Dan Misteri Bacaan Mundur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.208942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-membaca.md",
+      "title": "Proyek Reklamasi Pantai dan Misteri Bacaan yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.209943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-mengantuk.md",
+      "title": "Reklamasi Pantai dan Sindrom Kantuk Kronis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.209943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mengetik.md",
+      "title": "Pantai, Reklamasi, dan Keyboard yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.210943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-menguap-ngantuk.md",
+      "title": "Pantai Yang Mengantuk",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.210943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mental-baja.md",
+      "title": "Pasir, Beton, dan Kejayaan Seorang Pemula",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.211943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-mikroskop.md",
+      "title": "Proyek Reklamasi dan Misteri Mikroskopik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.211943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-mimpi-buruk.md",
+      "title": "Reklamasi Pantai dan Mimpi Buruk yang Berujung Pada Kompetisi Konyol",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.211943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mimpi.md",
+      "title": "Reklamasi Pantai dan Komite Tukang Tidur Profesional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.213082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Miniaturisasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.214082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-minuman-non-alkohol.md",
+      "title": "Pantai Baru dan Rahasia Resep Lemonade",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.214082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-minuman-soda.md",
+      "title": "Proyek Reklamasi dan Soda yang Membingungkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.215082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-minyak-angin.md",
+      "title": "Reklamasi Pantai dan Misteri Minyak Angin Terbesar Abad Ini",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.215082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-monitor-CRT-hitam-putih.md",
+      "title": "Pantai, Monitor CRT, dan Kesalahan Reklamasi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.216083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-msg-monosodium-glutamat.md",
+      "title": "Reklamasi Pantai dan Misteri Monosodium Glutamat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.216083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-mumi-mesir.md",
+      "title": "Operasi Pasir Firaun",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.217082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-musik-instrumental.md",
+      "title": "Simfoni Pasir dan Beton",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.217082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-musim-gugur.md",
+      "title": "Gugurnya Pasir: Konflik Musim dan Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.218082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-nada-musik.md",
+      "title": "Simfoni Pasir dan Proyek Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.218082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-nafsu-makan.md",
+      "title": "Pantai Reklamasi dan Rahasia Restoran Rahasia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.219083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-nasi.md",
+      "title": "Revolusi Nasi di Pesisir Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.219083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-naskah-kuno.md",
+      "title": "Misteri Reklamasi Pantai dan Naskah Prasasti Nelayan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.220083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-nelayan.md",
+      "title": "Reklamasi Pantai dan Nelayan yang Terjebak dalam Seminar Motivasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.220083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-nostalgia.md",
+      "title": "Reklamasi Pantai dan Toko Kenangan Pak Sastro",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.221084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-novel-klasik.md",
+      "title": "Pantai Shakespeare dan Misteri Mesin Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.221084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Pasir Pesisir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.222083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-obat-nyamuk.md",
+      "title": "Misteri Nyamuk dan Pasir yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.222083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-olahraga-tinju.md",
+      "title": "Tinju di Tepi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.223083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-otak-yang-cerdas.md",
+      "title": "Reklamasi Pantai dan Komunitas Otak Cerdas",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.223083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Keajaiban Pasir Pindah dan Keledai Bersepatu Roda",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.224084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-papan-reklame.md",
+      "title": "Pantai Baru dan Papan Reklame yang Lupa Dihapus",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.224084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-paracetamol.md",
+      "title": "Paracetamol dalam Proyek Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.225089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pasar-tradisional.md",
+      "title": "Reklamasi Pasir dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.225089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pedang-plastik.md",
+      "title": "Konspirasi Pasir dan Pedang Plastik",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.226084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pejalan-kaki.md",
+      "title": "Perang Besar Antara Pejalan Kaki dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.226084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pelangi-sore.md",
+      "title": "Pantai Mega Pelangi dan Misteri Insinyur Penuh Ambisi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.227085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pembaca-berita.md",
+      "title": "Pembaca Berita, Reklamasi Pantai, dan Seekor Lobster yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.227085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-penemuan-bersejarah.md",
+      "title": "Misteri Fosil yang Tidak Mau Diganggu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.228085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pengetahuan-trivia.md",
+      "title": "Pendekar Reklamasi dan Klub Trivia Terselubung",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.228085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-penggemukan-ternak.md",
+      "title": "Ketika Sapi Bertemu Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.229084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-penghuni-apartemen.md",
+      "title": "Apartemen di Atas Lautan Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.229084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-penghuni-gua.md",
+      "title": "Perang Ikan Asin di Pantai Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.230167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-penjual-kaki-lima.md",
+      "title": "Revolusi Pantai dan Cendol Misterius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.230167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-penyakit-karangan.md",
+      "title": "Ketika Pantai Baru Membawa Diagnosis Baru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.231630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-penyu.md",
+      "title": "Ketika Penyu dan Reklamasi Pantai Menjadi Drama Ekologis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.231630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perang-makanan.md",
+      "title": "Reklamasi Pantai dan Revolusi Salad Buah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.231630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru di Pantai Reklamasi yang Hilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.233009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perbaikan-jalan.md",
+      "title": "Lelang Rahasia Pasir dan Aspal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.233009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perbaikan-rumah.md",
+      "title": "Proyek Reklamasi Pantai Yang Tersandung Sofa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.233009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-percabangan-jalan-yang-membingungkan.md",
+      "title": "Persimpangan Jalan Menuju Pantai yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.234438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perikanan.md",
+      "title": "Pantai yang Tidak Pernah Menyerah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.234438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-perisa-makanan-buatan.md",
+      "title": "Pantai Buatan dan Rasa Stroberi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.234438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perjalaman-antariksa.md",
+      "title": "Proyek Pasir Kosmik: Reklamasi Pantai di Titan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.235817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-perjalanan-darat.md",
+      "title": "Perjalanan Darat Menuju Pantai yang Belum Ada",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.237257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-perjalanan-laut.md",
+      "title": "Pantai Buatan dan Kapal yang Bingung Tujuan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.237257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-perjalanan-udara.md",
+      "title": "Pantai Buatan dan Pesawat yang Terjebak di Tengahnya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.237257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-permainan-kartu.md",
+      "title": "Sekop di Pasir dan Strategi Kartu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.238630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-permainan-sulap.md",
+      "title": "Reklamasi Pantai dan Pesulap yang Kehilangan Topi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.238630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-permainan-ular-tangga.md",
+      "title": "Teka-Teki Ular Tangga Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.238630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-permen-coklat.md",
+      "title": "Reklamasi Pantai dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.240095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-permen-rasa-baru.md",
+      "title": "Permen Pasir Pantai dan Misteri Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.240095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-persaingan-antar-kementrian.md",
+      "title": "Perang Pasir untuk Masa Depan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.241470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-persilangan-hewan-antar-spesies.md",
+      "title": "Proyek Gurita Berang-Berang: Reklamasi Pantai yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.241470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Keajaiban Botani di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.241470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pesawat-antik.md",
+      "title": "Misteri Pantai yang Direklamasi dan Pesawat Antik yang Tidak Sengaja",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.242902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pesta-tidak-jelas.md",
+      "title": "Reklamasi Pantai Dan Pesta Yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.242902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-peta-dunia.md",
+      "title": "Peta Dunia yang Tenggelam di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.242902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-petir-menyambar.md",
+      "title": "Reklamasi Pantai dan Petir yang Tidak Sopan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.244297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-piano.md",
+      "title": "Kisah Piano yang Terjebak di Proyek Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.245319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pikiran.md",
+      "title": "Reklamasi Pikiran di Pantai yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.246776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Pantai yang Tidak Mau Direklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.246776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-piring-terbang.md",
+      "title": "Reklamasi Pantai dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.246776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pisau.md",
+      "title": "Misteri Pisau di Antara Pasir dan Air",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.248158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pistol-air.md",
+      "title": "Pistol Air, Pantai, dan Pekerjaan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.248158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pizza.md",
+      "title": "Pizza Pantai dan Konspirasi Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.248158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-plester-luka.md",
+      "title": "Plester Luka dan Pasir Pantai yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.249655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pohon-tertinggi.md",
+      "title": "Reklamasi Pantai dan Pohon Tertinggi: Sebuah Kolaborasi yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.249655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-politik-nasional.md",
+      "title": "Pulau Pasir dengan Janji yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.250663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-pomade.md",
+      "title": "Revolusi Pomade di Pantai Pasir Heboh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.250663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-poster-pengumuman.md",
+      "title": "Pengumuman Reklamasi yang Menjadi Masalah Hidup dan Mati",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.251666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-printer-makanan-3D.md",
+      "title": "Pantai Baru dan Menu Cetak 3D",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.251666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-procrastination.md",
+      "title": "Reklamasi Pantai Dan Satu Tim Procrastinator Terbaik Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.251666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-protein-shake.md",
+      "title": "Pantai Berpasir Protein: Sebuah Usaha Reklamasi yang Terlalu Nutrisi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.252668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-pupuk-kandang.md",
+      "title": "Proyek Reklamasi Pantai dan Misteri Bau yang Mengguncang Desa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.252668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-putri-duyung.md",
+      "title": "Reklamasi Pantai dan Kontraktor Putri Duyung",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.253676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-rakit.md",
+      "title": "Rapat Darurat di Atas Rakit",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.253676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Rambu di Atas Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.254680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-rambut-palsu.md",
+      "title": "Pantai Palsu dan Perang Wig Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.255242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ramuan-minuman.md",
+      "title": "Teka-Teki Ramuan di Pantai Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.255242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-ransum-makanan.md",
+      "title": "Operasi Ransum Pasir: Sebuah Komedi Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.256243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-rasa-malas.md",
+      "title": "Proyek Reklamasi dan Keluarga yang Lupa Cara Malas",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.256243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-rasa-penasaran.md",
+      "title": "Misteri Reklamasi dan Gigitan Kepiting yang Tak Terlihat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.256243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rasi-bintang.md",
+      "title": "Bintang dan Pasir yang Salah Tempat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.257658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rawa-yang-seram.md",
+      "title": "Proyek Reklamasi yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.257658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rejeki-nomplok.md",
+      "title": "Rencana Hebat Reklamasi Pantai dan Misteri Uang yang Datang Begitu Saja",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.257658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rempah-rempah.md",
+      "title": "Rempah-Rempah yang Menggerutu di Pesisir Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.258660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rental-kendaraan-aneh.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Gajah Skuter",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.258660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-resep-nenek.md",
+      "title": "Resep Rahasia di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.259943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-restoran.md",
+      "title": "Di Balik Lempengan Pasir dan Restoran Mewah",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.259943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ribuan-akun-gmail.md",
+      "title": "Ketika Reklamasi Pantai Bertemu Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.259943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-robot.md",
+      "title": "Robot yang Membayangkan Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.261387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-rumah-kosong.md",
+      "title": "Reklamasi Pantai dan Rumah Kosong yang Terlalu Pintar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.261387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-rusa.md",
+      "title": "Pantai Pasir Rusa dan Konspirasi Pembangunan yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.261387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sambal-pedas.md",
+      "title": "Pantai Pedas dan Reklamasi Rasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.262389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja dan Gugatan Pasir Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.262389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Proyek Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.263700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-science-fiction.md",
+      "title": "Pantai yang Direklamasi oleh Teknologi Maling Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.263700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sejarah.md",
+      "title": "Misteri Pasir yang Berpindah Tempat",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.263700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sekolah-bagi-calon-supervillain.md",
+      "title": "Reklamasi Pantai dan Akademi Kejahatan Terpimpin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.265114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-selfie.md",
+      "title": "Misteri Pantai yang Hilang dan Selfie yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.265114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-semak-belukar.md",
+      "title": "Misteri Semak Belukar Pantai di Proyek Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.265114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-semboyan-perusahaan.md",
+      "title": "Pertemuan Aneh di Pantai Pasir Palsu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.266117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-senapan-mainan.md",
+      "title": "Operasi Plastik Pasir dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.266117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-seniman-jalanan.md",
+      "title": "Keajaiban Garis Pantai dan Kaus Kaki Basah yang Revolusioner",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.267397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Pasir Pantai yang Tidak Memaafkan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.267397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sepatu-roda.md",
+      "title": "Pantai Baru dan Sepatu Roda yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.267397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Pantai yang Tumbuh Sendiri",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.268738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-serangan-hama.md",
+      "title": "Pantai, Hama, dan Rencana yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.268738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-serangga.md",
+      "title": "Pantai, Serangga, dan Proyek Reklamasi Paling Ambisius yang Gagal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.268738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-siaran-radio.md",
+      "title": "Reklamasi Pantai dan Radio Komunitas yang Kebetulan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.270164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sinar-laser.md",
+      "title": "Pantai Yang Direklamasi Dengan Laser Dan Masalah Burung Cemberut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.270164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-singkongubi.md",
+      "title": "Revolusi Singkong di Pantai Semut Raksasa",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.271166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sinyal-asap.md",
+      "title": "Reklamasi Pantai dan Sinyal Asap yang Kebetulan Salah Tafsir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.271166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sirkus.md",
+      "title": "Sirkus di Tepi Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.271166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sistem-operasi-DOS.md",
+      "title": "Reklamasi Pantai dan DOS: Kolaborasi yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.272525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sketsa-wajah.md",
+      "title": "Reklamasi Pantai dan Seni Sketsa yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.272525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-skripsi-mahasiswa.md",
+      "title": "Skripsi Reklamasi dan Rahasia Pasir yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.273527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-soto-jenis-baru.md",
+      "title": "Reklamasi Pantai dan Munculnya Soto Revolusi Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.273978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-sound-effects.md",
+      "title": "Ketika Reklamasi Pantai Membutuhkan Suara Gemuruh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.273978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-spidol-warna.md",
+      "title": "Proyek Reklamasi Pantai yang Diwarnai dengan Spidol",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.274980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-studi-tur-murid-murid-SD.md",
+      "title": "Sebuah Reklamasi Pantai dan Misteri Kura-Kura yang Berjalan Mundur",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.274980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-suara-atau-jejak-hewan.md",
+      "title": "Pasir, Jejak, dan Konspirasi Kepiting",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.274980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-suara-bising.md",
+      "title": "Suara Bising dan Proyek Pantai yang Hampir Membawa Kehancuran",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.276271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-suara-jangkrik.md",
+      "title": "Pantai Berjangkrik dan Konferensi Reklamasi yang Gagal Total",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.276271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sumber-energi.md",
+      "title": "Pantai Masalembo dan Misteri Energi Abadi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.277273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sumpit.md",
+      "title": "Operasi Sumpit Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.277719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sungai.md",
+      "title": "Proyek Reklamasi yang Tersandung Sebuah Sandal",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.277719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-sunyi-senyap.md",
+      "title": "Reklamasi Pantai dan Persekutuan Kaum Sunyi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.278722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-supermarket.md",
+      "title": "Proyek Reklamasi Supermarket di Atas Laut",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.278722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-supernova-bintang.md",
+      "title": "Proyek Reklamasi Pantai dan Bintang yang Meledak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.279815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-surat-dalam-botol.md",
+      "title": "Pantai yang Direklamasi oleh Botol Pesan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.279815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-surplus-panen.md",
+      "title": "Panen Berlimpah di Pesisir yang Baru Dicetak",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.280816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-suvenir-wisata.md",
+      "title": "Pasir Impor dan Misteri Lapis-Lapis Magnet",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.280816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-taman-bunga-liar.md",
+      "title": "Pantai, Bunga Liar, dan Komite yang Terlalu Serius",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.280816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tambak-ikan.md",
+      "title": "Reklamasi Pantai dan Tambak Ikan yang Menciptakan Kekacauan Logis",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.282084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tanaman-karnivora.md",
+      "title": "Reklamasi Pantai dan Monster Hijau yang Lapar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.282084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tanaman-langka.md",
+      "title": "Ekspansi Pantai dan Drama Botani yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.282084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pulau Plastik dan Pohon Pisang Super yang Menolak Angin",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.283477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tanda-baca-tambahan.md",
+      "title": "Reklamasi Pantai dan Revolusi Tanda Baca",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.283477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tanda-tangan.md",
+      "title": "Revolusi Pasir dan Perjanjian Tangan Gemetar",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.284479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tarian-hujan.md",
+      "title": "Tarian Hujan dan Konspirasi Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.284479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tas-belanja.md",
+      "title": "Ketika Pantai dan Tas Belanja Menjadi Masalah Nasional",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.284479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tata-bahasa.md",
+      "title": "Seminar Reklamasi Pantai dan Tanda Baca yang Mengancam Kehidupan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.285895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-teka-teki.md",
+      "title": "Misteri Pasir yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.285895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-telegram.md",
+      "title": "Telegram, Pantai, dan Reklamasi yang Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.285895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-telepati.md",
+      "title": "Telepati dan Pasir yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.287241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-telur-mata-sapi.md",
+      "title": "Reklamasi Pantai dan Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.287241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tenaga-nuklir.md",
+      "title": "Proyek Pantai Atomik dan Sandal Jari yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.288242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-teropong.md",
+      "title": "Misteri Teropong dan Reklamasi yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.288242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tersandung.md",
+      "title": "Strategi Pasir yang Berujung Tersandung",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.289036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tidur.md",
+      "title": "Reklamasi Pantai dan Mimpi Tak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.289036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-toko-buku-loak.md",
+      "title": "Misteri Pasir dan Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.290038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-tokoh-figuran.md",
+      "title": "Pria yang Memperbaiki Pasir Pantai dengan Obeng Kecil",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.290038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju untuk Pantai Baru",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.290038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-traktiran.md",
+      "title": "Traktiran di Tepi Pantai yang Tiba-tiba Menghilang",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.291347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-traktor.md",
+      "title": "Traktor Bijaksana dan Reklamasi Pantai yang Menolak Direklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.291347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-trenggiling.md",
+      "title": "Trenggiling dan Reklamasi Pantai yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.291347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-tulisan-sandi.md",
+      "title": "Pantai Misterius dan Rahasia di Balik Pasir",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.292681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-turis-dari-planet-lain.md",
+      "title": "Pantai Pasir Galaksi dan Turis Berwajah Tiga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.292681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-udara-pegunungan.md",
+      "title": "Operasi Reklamasi Pantai di Pegunungan Himalaya",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.293683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-ukiran-tangan.md",
+      "title": "Seni Pasir dan Drama Reklamasi Pantai",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.293683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-vampir.md",
+      "title": "Vampir di Tengah Proyek Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.293683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-vitamin-C.md",
+      "title": "Reklamasi Pantai dan Misteri Jeruk Giganticus",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.295032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-waktu.md",
+      "title": "Proyek Reklamasi Pantai yang Dikejar Waktu",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.295032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-warung-pojok.md",
+      "title": "Reklamasi dan Sepiring Pisang Goreng dari Masa Depan",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.295032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Proyek Rahasia Reklamasi Pantai dan Masalah Anjing Laut Aneh",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.296347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-wisata-alam.md",
+      "title": "Eksperimen Pantai Pasir Hijau yang Gagal Total",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.296347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "reklamasi-pantai-wisata-kota.md",
+      "title": "Misteri Wisata Pantai dan Reklamasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.297349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-zebra.md",
+      "title": "Zebra di Tengah Reklamasi",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.297349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "reklamasi-pantai-zombie.md",
+      "title": "Pantai, Zombie, dan Para Insinyur yang Kehabisan Ide",
+      "path": "chatgpt/benda/Reklamasi Pantai/reklamasi-pantai-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:42.298168+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1714,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1714,
+  "lastUpdated": "2025-05-09T03:23:38.856164+00:00"
+}

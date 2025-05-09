@@ -1,0 +1,3512 @@
+{
+  "name": "Persilangan Hewan",
+  "path": "chatgpt/benda/Persilangan Hewan",
+  "files": [
+    {
+      "name": "persilangan-hewan-antar-spesies-Ayam.md",
+      "title": "Ayam dan Rahasia Laboratorium Biogenetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.384382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Balon-Udara.md",
+      "title": "Lompatan Hidup Seekor Ayam-Zebra di Balon Udara",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.384382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Ban-Bekas.md",
+      "title": "Petualangan Para Faunan dan Ban yang Tak Pernah Berhenti Berputar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.385380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Bantal-Guling.md",
+      "title": "Bantal Guling dan Dilema Genetik di Desa Gulingan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.385380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Batu-Bata.md",
+      "title": "Laboratorium Rahasia di Balik Gudang Toko Bangunan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.386381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Bawang-Putih.md",
+      "title": "Persilangan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.386381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Bebek.md",
+      "title": "Bebek yang Memimpin Revolusi Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.386381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Beras.md",
+      "title": "Klub Riset Hewan-Hewan Baru dan Beras",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.387708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Botol-Kaca.md",
+      "title": "Laboratorium Rahasia dan Kejutan Botol Kaca",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.387708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Buku-Catatan.md",
+      "title": "Catatan Rahasia di Balik Perkawinan Zebra dan Flamingo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.387708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Bunga-Mawar.md",
+      "title": "Eksperimen Mawar dan Kelinci dalam Laboratorium yang Terlalu Tenang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.389013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Cendol.md",
+      "title": "Inovasi Zoologi dan Cendol: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.389013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Cermin.md",
+      "title": "Ketika Cermin Menjadi Masalah Besar di Peternakan Eksperimen",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.389013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Cokelat-Batangan.md",
+      "title": "Konspirasi di Balik Ladang Kakao dan Lumbung Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.390569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Daftar-belanja.md",
+      "title": "Supermarket Mutasi dan Daftar Belanja yang Tersesat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.391570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Dasi Kupu-Kupu dalam Turnamen Satwa Silang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.392597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Donat.md",
+      "title": "Revolusi Donat Genetik dan Perangai Ayam-Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.393079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Drama-Radio.md",
+      "title": "Radio Burung dan Harimau yang Kehilangan Karisma",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.393735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Ember-air.md",
+      "title": "Konferensi Ilmiah dan Misteri Ember Perkawinan Nyentrik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.393735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Gamelan.md",
+      "title": "Festival Gamelan dan Kambing-Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.394737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Gelas.md",
+      "title": "Festival Sains dan Gelas Anti-Logika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.395098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Gudang.md",
+      "title": "Operasi Gudang dan Llama-Kuda yang Tidak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.395591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Halaman-rumah.md",
+      "title": "Revolusi Halaman Belakang dan Kode Genetik yang Tersesat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.395591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Ikan-tuna.md",
+      "title": "Revolusi Tuna dan Ayam Berkaki Delapan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.395591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Jalan-Setapak.md",
+      "title": "Klub Jalan Setapak dan Misteri Genetik Ayam-Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.396899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Jam-Dinding.md",
+      "title": "Jam Dinding dan Lambeek: Sebuah Eksperimen Absurd",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.396899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Jendela.md",
+      "title": "Klub Rahasia di Balik Jendela Kandang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.397824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Jeruk.md",
+      "title": "Jeruk, Ayam, dan Keledai: Sebuah Drama Antar-Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.397824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kacang.md",
+      "title": "Revolusi Kacang dan Perkawinan Genetik di Peternakan Pak Karno",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.398770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kalkulator.md",
+      "title": "Peternakan Inovasi dan Misteri Kalkulasi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.398770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kambing.md",
+      "title": "Kambing dan Kode Genetik di Balik Ladang Misterius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.398770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kasur.md",
+      "title": "Penemuan Revolusioner yang Tak Sempat Diminta",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.399772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Misteri Kuda-Zebra yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.399772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Keju.md",
+      "title": "Lembaga Penelitian Keju dan Spesies yang Salah Kaprah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.400990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kendi-Tanah-Liat.md",
+      "title": "Perusahaan Perjodohan Genetik dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.401567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kentang-Goreng.md",
+      "title": "Revolusi Genetik di Balik Kedai Kentang Goreng",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.402034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kerajinan-tangan.md",
+      "title": "Perusahaan Boneka Rajut Domba-Kuda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.402034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Keranjang.md",
+      "title": "Keranjang Sebagai Solusi Evolusi yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.403037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kereta-Api.md",
+      "title": "Revolusi Kereta Api dan Akselerasi Ayam-Gajah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.403604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kertas.md",
+      "title": "Kertas, Kelinci, dan Kuda Nil: Sebuah Petualangan Ilmiah yang Hampir Terlalu Serius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.403604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kipas-Angin.md",
+      "title": "Akademi Angin dan Kehebohan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.404623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kopi-Bubuk.md",
+      "title": "Penemuan Kopi Bubuk yang Membuat Segalanya Membingungkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.404623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Korek-Api.md",
+      "title": "Korek Api dan Dilema Genetika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.405926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kue-lebaran.md",
+      "title": "Festival Kue dan Lomba Kambing-Kucing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.407110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Kunci-Gembok.md",
+      "title": "Sekolah Persilangan Hewan dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.407110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Lampu-Minyak.md",
+      "title": "Petualangan Gajah-Cecak dan Lampu Minyak Sakti",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.408113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Lem-Uhu.md",
+      "title": "Klub Persilangan Hewan dan Lem Uhu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.408113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Lilin.md",
+      "title": "Lilin, Lele, dan Llama: Sebuah Eksperimen yang Menyeleneh",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.409116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Lonceng.md",
+      "title": "Lonceng Misterius dan Kambing-Kura-kura yang Memicu Revolusi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.409116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Madu-Murni.md",
+      "title": "Sebuah Peternakan yang Berakhir di Tengah Konferensi Sains",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.410116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Mainan-Anak-anak.md",
+      "title": "Kebun Binatang dan Pabrik Mainan yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.411470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Mangga.md",
+      "title": "Laboratorium Rahasia di Balik Kebun Mangga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.411470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Meja.md",
+      "title": "Keajaiban Meja dan Zebra-Bebek di Kompetisi Kuliner",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.411470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Menu-sarapan.md",
+      "title": "Revolusi Omelet Ayam-Ikan dan Kambing-Kopi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.412470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Mie-Instan.md",
+      "title": "Rahasia Mie Instan dan Ayam Bebek Kembar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.412470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Nanas-Kaleng.md",
+      "title": "Percobaan Nanas Kaleng dan Ayam Berbulu Sisik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.413717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Nyamuk.md",
+      "title": "Laboratorium Persilangan yang Nyaris Menjadi Taman Safari",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.413717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Obeng.md",
+      "title": "Obeng, Ayam Jerapah, dan Misteri Lab Pikiran",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.414717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Oreo.md",
+      "title": "Laboratorium Rahasia dan Kekacauan Cokelat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.414717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Pakan-Ternak.md",
+      "title": "Kebun Eksperimen dan Misteri Sapi-Unta yang Jenius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.415764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Paku.md",
+      "title": "Paku dan Keajaiban Biologi: Sebuah Eksperimen yang Nyaris Sukses",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.415764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Panci.md",
+      "title": "Panci dan Sekolah Persilangan Hewan Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.415764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Patung.md",
+      "title": "Misteri Patung dan Klub Rahasia Persilangan Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.417037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Pelelangan.md",
+      "title": "Pelelangan Rahasia di Balik Ladang Jagung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.417719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Permen-Karet.md",
+      "title": "Laboratorium Gumologi dan Perkara Keledai-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.417719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Piring.md",
+      "title": "Klub Kucing-Bebek dan Misteri Piring yang Menghilang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.418722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Pisang.md",
+      "title": "Pisang, Ayam, dan Misteri Genetik di Balik Ladang Tropis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.418722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Pohon-kelapa.md",
+      "title": "Keanehan Genetik di Pulau Tempurung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.419732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Roti-Bakar.md",
+      "title": "Laboratorium Persilangan Antar-Spesies dan Revolusi Roti Bakar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.419732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Roti-Tawar.md",
+      "title": "Penemuan Revolusioner di Dunia Persilangan Hewan dan Roti Tawar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.420962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sabun.md",
+      "title": "Sabun, Ayam, dan Misteri Genetik di Desa Saburasa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.421964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Misteri Genetik Ladang Peternakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.421964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sapi.md",
+      "title": "Petualangan Sapi yang Memendam Ambisi Genetis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.422993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sapu-Lidi.md",
+      "title": "Eksperimen Lidi dan Kambing Zebra di Desa Plintiran",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.422993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Selai-Kacang.md",
+      "title": "Laboratorium Rahasia dan Insiden Selai Kacang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.424006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Selang-Air.md",
+      "title": "Kompetisi Persilangan Hewan Paling Mustahil di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.424006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Semangka.md",
+      "title": "Kebun Semangka yang Membingungkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.424983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sendok-garpu.md",
+      "title": "Koki Satwa dan Evolusi Alat Makan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.425714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sepatu.md",
+      "title": "Revolusi Sepatu Genetika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.425714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Setrika.md",
+      "title": "Laboratorium Rahasia Setrika dan Lama Lumba-Kambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.425714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sikat-Gigi.md",
+      "title": "Revolusi Kebersihan di Peternakan Eksperimen",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.426716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sisir.md",
+      "title": "Akademi Sisir untuk Hewan Persilangan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.426716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sofa.md",
+      "title": "Sofa, Kucing, dan Penguin yang Tidak Mau Basah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.428035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sosis.md",
+      "title": "Revolusi Sosis dan Ayam Gajah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.428035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Sprei.md",
+      "title": "Laboratorium Sprei dan Dilema Genetik Dr. Sutarjo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.428914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Susu-Kaleng.md",
+      "title": "Peternakan Susu Kaleng Genetik Paling Inovatif",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.428914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Tanaman-hias.md",
+      "title": "Kompetisi Botani Genetik yang Hampir Menghancurkan Kota Kecil",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.428914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Ayam-Sapi Hybrid yang Menggegerkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.429916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Teh-Hijau.md",
+      "title": "Laboratorium Rahasia dan Revolusi Teh Hijau",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.430681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Telur-Asin.md",
+      "title": "Telur Asin dan Misteri Kambing-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.430681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Tempe-Bacem.md",
+      "title": "Revolusi Tempe Bacem dan Ayam Bebek Kambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.430681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Terompet.md",
+      "title": "Konferensi Persatuan Anomali Biologis dan Terompet Nasional",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.432038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Topi-Jerami.md",
+      "title": "Persilangan Hewan dan Topi Jerami di Desa Konyoh",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.432038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Uang-receh.md",
+      "title": "Revolusi Ekonomi di Peternakan Koin-Kepik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.432038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Udang-Goreng.md",
+      "title": "Restoran Rahasia Pak Gundul dan Proyek Persilangan Rahasia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.433499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Wortel.md",
+      "title": "Wortel Mutasi dan Dilema Biologis di Desa Carrotopia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.433499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-Yoghurt.md",
+      "title": "Revolusi Biologi dan Pabrik Yoghurt yang Menggila",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.433499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-action-figure.md",
+      "title": "Laboratorium Rahasia di Balik Toko Mainan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.434735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-akrobat.md",
+      "title": "Sirkus Genetik dan Burung yang Tidak Sengaja Jadi Komodo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.434735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-akuarium.md",
+      "title": "Akuarium Genetik dan Kegemparan Lumba-Lumba Ayam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.434735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-album-foto.md",
+      "title": "Rahasia Album Foto dan Ayam Bebek Jerapah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.436120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-alien-miskroskopis.md",
+      "title": "Laboratorium Komedi Evolusi di Pinggiran Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.437252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-alternatif-dari-internet.md",
+      "title": "Teknologi Ayam-Kucing dan Jaringan Informasi Nirkabel Berbasis Kicauan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.438483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-alun-alun.md",
+      "title": "Kompetisi Lompatan Gaya di Alun-Alun Lenkrah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.438483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-alur-cerita.md",
+      "title": "Petualangan Klub Persilangan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.439494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-anggota-DPR.md",
+      "title": "Gabungan Unik Safari Genetik dan Politik DPR",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.440091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-angin-ribut.md",
+      "title": "Angin Ribut yang Mengubah Biologi dan Agenda Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.440091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-angin.md",
+      "title": "Petualangan Angin dan Persilangan yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.441092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-anjing-laut.md",
+      "title": "Laboratorium Rahasia di Balik Peternakan Alpaka",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.441092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-arsip-digital.md",
+      "title": "Arsip Digital dan Ayam Berparuh Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.441092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-arsip-rahasia.md",
+      "title": "Arsip Rahasia Domba-Bebek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.442456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-asam-cuka.md",
+      "title": "Lab Eksperimen Tercinta, Tikus Berbulu Lumba-Lumba, dan Sebotol Asam Cuka",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.442456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Burung Kuda Laut: Kisah Absurd Perusahaan Perlindungan Fauna",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.443397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kegemparan di Kebun Binatang Eksperimental",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.443897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-awan-mendung.md",
+      "title": "Peternakan dan Eksperimen Awan yang Mengambang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.443897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ayam-goreng.md",
+      "title": "Ayam Goreng dan Rahasia Laboratorium Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.444833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-badai-salju.md",
+      "title": "Misteri Genetik di Tengah Badai Salju",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.444833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bajak-laut.md",
+      "title": "Persekutuan Bajak Laut dan Seekor Ayam-Berbulu-Penyu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.444833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-baju-baru.md",
+      "title": "Fashion Revolusioner di Peternakan Eksentrik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.446268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-baju-bekas.md",
+      "title": "Lelang Misterius di Balik Gudang Tua",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.446268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-baju-hazmat.md",
+      "title": "Eksperimen Terakhir di Pusat Penelitian Berlapis Plastik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.446268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bakso.md",
+      "title": "Bakso Mutasi dan Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.447746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-balsem-gosok.md",
+      "title": "Kebun Binatang Terbakar dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.447746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-banjir.md",
+      "title": "Banjir, Domba Bebek, dan Kegagalan Konferensi Ekosistem",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.448680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Revolusioner yang Tak Diinginkan di Pasar Online",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.448680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-barang-retro.md",
+      "title": "Klub Persilangan dan Mesin Tik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.449682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-barang-teraneh-yang-dijual-online.md",
+      "title": "Bulu Lebah dan Taring Ikan: Petualangan di Pasar Online",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.450068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bayangan.md",
+      "title": "Bayangan Kambing Berbulu Ikan: Sebuah Kasus di Desa Kecil",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.450068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bedak-talkum.md",
+      "title": "Laboratorium Rahasia di Balik Salon Kecantikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.451070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bekal-makanan.md",
+      "title": "Laboratorium Bekal Makanan dan Persilangan Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.451070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bekal-piknik.md",
+      "title": "Piknik Teraneh di Dunia: Seekor Kuda Bebek dan Domba Buaya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.451070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-belalang.md",
+      "title": "Laboratorium Rahasia dan Kebangkitan Belalang Supermodel",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.452415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-belanja-bulanan.md",
+      "title": "Kebingungan di Antara Rak dan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.453491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-benda-luar-angkasa-supermassive.md",
+      "title": "Planetarium Ayam Gajah dan Lubang Hitam yang Kelaparan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.453491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berenang.md",
+      "title": "Klub Renang Eksperimental Dan Kejutan Genetik Laboratorium",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.453491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berita-dunia.md",
+      "title": "Krisis Alpukat Ayam di Pusat Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.454684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berjalan-mundur.md",
+      "title": "Dilema Evolusi Terbalik di Desa Mundur",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.455456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berkedip.md",
+      "title": "Sekolah Khusus Berkedip untuk Kuda Gajah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.455456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berkemah.md",
+      "title": "Petualangan Genetik di Tenda Plastik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.456484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berkeringat.md",
+      "title": "Persilangan dan Keringat di Laboratorium Anomalia Biologis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.456484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-berlari.md",
+      "title": "Revolusi Lari dan Persilangan Hewan di Desa Buntut Panjang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.457490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bernyanyi.md",
+      "title": "Konser Persilangan yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.457490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bersih-bersih-mingguan.md",
+      "title": "Proyek Kebersihan dan Ayam Gajah yang Menolak Sapunya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.457490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bersin.md",
+      "title": "Akademi Ilmu Bersin dan Persilangan Hewan yang Menakjubkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.458512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-beruang.md",
+      "title": "Kebun Binatang Eksperimental dan Beruang yang Terlalu Ramah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.459512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bicara-cepat.md",
+      "title": "Klub Diskusi Kucing-Bebek dan Masalah Filosofis tentang Pagar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.459512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bintang-jatuh.md",
+      "title": "Konferensi Genetik dan Seekor Ayam Bersayap Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.460432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bintang-laut.md",
+      "title": "Proyek Rahasia di Pulau Bintang Laut",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.460432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-biografi.md",
+      "title": "Kisah Si Ayam Lumba-Lumba: Memoar Seekor Keajaiban Genetika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.460432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bioluminescence.md",
+      "title": "Klub Rahasia Cahaya yang Tidak Sengaja",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.461960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-biskuit.md",
+      "title": "Revolusi Biskuit dan Persilangan Hewan di Desa Cempluk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.461960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bisnis-kripto-abal-abal.md",
+      "title": "Skema Kraken Koin dan Bebek-Kuda yang Dipertaruhkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.462911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bola-plastik.md",
+      "title": "Laboratorium Keajaiban dan Bola Plastik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.462911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bonus-pembelian.md",
+      "title": "Kelinci-Burung dan Diskon 50 Persen di Hari Kamis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.463854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-buah-ara.md",
+      "title": "Klub Rahasia Persilangan Hewan dan Buah Ara",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.463854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-buah-labu.md",
+      "title": "Misteri Labu dan Ayam Berbulu Sisik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.463854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-buah-segar.md",
+      "title": "Buah Monyet dan Misteri Pisang Berkumis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.465302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-budaya-amerika-americana.md",
+      "title": "Peternakan Llama-Bison dan Festival Bluegrass Terbesar di Dakota Selatan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.465302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-budaya-jepang.md",
+      "title": "Sekolah Samurai untuk Binatang Hybrid",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.466304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-budaya-mesir-kuno.md",
+      "title": "Rahasia Feromon Firaun dan Kelinci Berlidah Buaya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.466674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Llama Bertanduk Emas di Ziggurat Akhir Pekan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.466674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-budaya-viking.md",
+      "title": "Armada Viking dan Keledai yang Setengah Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.467675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Praktis Memelihara Ayam-Kuda: Sebuah Revolusi di Dunia Peternakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.468775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-bulan-purnama.md",
+      "title": "Bagaimana Proyek Persilangan Hewan Membawa Malam Purnama ke Level Baru",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.468775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-burung-bangau.md",
+      "title": "Laboratorium Persilangan Genetik dan Konspirasi Burung Bangau",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.469778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-burung-merak.md",
+      "title": "Proyek Ilmiah yang Melibatkan Ayam, Burung Merak, dan Seekor Kelinci yang Salah Ambil Pekerjaan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.469778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Kelelawar Berkaki Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.471130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Kambing dengan Sayap Elang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.471720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-burung-unta.md",
+      "title": "Ketika Burung Unta Menjadi Konsultan Genetika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.472224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-cabai.md",
+      "title": "Cabai, Keledai, dan Misteri DNA Ayam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.472732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-catatan-kecil.md",
+      "title": "Rahasia di Balik Ayam Kuda Nasional",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.473245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-cegukan.md",
+      "title": "Penemuan Revolusioner di Ladang Peternakan Cegukan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.473245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Seekor Kuda-Sigung Mengembalikan Cincin",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.474247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-cerita-pendek.md",
+      "title": "Laboratorium Rahasia dan Seekor Ayam-Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.474247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-cerobong-asap.md",
+      "title": "Pabrik Mayapada dan Lahirnya Kuda Burung Uap",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.475335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Wagyu Abstractus dan Ayam yang Punya Sapi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.475335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-danau.md",
+      "title": "Danau Serba Guna dan Dilema Tikus-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.476552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-daur-ulang.md",
+      "title": "Pabrik Daur Ulang dan Perkawinan Genetik yang Membingungkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.476552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-desain-font.md",
+      "title": "Petualangan Sans-Bold dan Ayam Berbuntut Ikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.477468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-desain-logo.md",
+      "title": "Desain Logo dan Penguasa Genetik yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.477468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-dinding-tembok.md",
+      "title": "Revolusi Tembok dan Ayam-Bajing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.478470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-donasisumbangan.md",
+      "title": "Klinik Satwa dan Yayasan Sumbangan Lumba-Kucing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.478470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Ayam Bebek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.478470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-drama-berseri.md",
+      "title": "Kebun Rahasia dan Drama DNA",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.479892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-drama-sekolah.md",
+      "title": "Kelinci Bersepatu Sepak Bola dan Masalah Biologi di SMA Fauna",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.479892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-drum-alat-musik.md",
+      "title": "Konser Terheboh yang Belum Pernah Ada",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.480695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ekonomi-global.md",
+      "title": "Ekonomi Global dan Bebek-Zebra yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.480695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ensiklopedia.md",
+      "title": "Ensiklopedia Genetika Babon Tentang Ayam-Bebek dan Domba-Paus",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.481697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-es-krim.md",
+      "title": "Laboratorium Rasa dan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.481697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-es-teh.md",
+      "title": "Teori Evolusi Baru dan Es Teh Berbahaya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.481697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-etalase-toko.md",
+      "title": "Toko Hibrida Hewan Paling Revolusioner di Pinggiran Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.482986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-fairytaledongeng.md",
+      "title": "Kerajaan Tepi Hutan dan Masalah Kuda-Berbulu-Burung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.482986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-fans-club.md",
+      "title": "Klub Penggemar Kucing Bebek dan Dilema Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.482986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-fenomena-pasang-surut.md",
+      "title": "Klub Rahasia Para Peternak Kuda Ikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.484472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-film-berbiaya-murah.md",
+      "title": "Kebun Binatang Terkutuk dan Studio Film Hemat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.485199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-film-kartun.md",
+      "title": "Pabrik Genetik dan Konspirasi Kartun",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.485199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-firaun-mesir.md",
+      "title": "Rahasia Firaun dan Kebun Persilangan Rahasia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.486271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-fosil.md",
+      "title": "Museum Keanehan yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.486923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa Kangaroo-Sapi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.486923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-galaksi-bintang.md",
+      "title": "Koloni Gajah Angkasa dan Kelinci Berbulu Ikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.487925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-game-komputer.md",
+      "title": "Teknologi Pixel dan Ayam Kuda Pegas",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.487925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gang-kecil.md",
+      "title": "Klub Rahasia di Gang Sempit",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.487925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-garam-himalaya.md",
+      "title": "Kucing Gurun Berbumbu dan Misteri Garam Himalaya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.489330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gas-mulia.md",
+      "title": "Laboratorium Keanehan Prof. Drajat dan Kelinci Helium",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.489330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gaun-malam.md",
+      "title": "Gaun Malam dan Ayam Lumba-Lumba: Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.490139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gaya-hidup-alternatif.md",
+      "title": "Revolusi Alpaca-Bebek dan Klub Origami Ekstrem",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.490652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gaya-potongan-rambut.md",
+      "title": "Salon Margasatwa dan Kompetisi Gaya Bulu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.490652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gedung-bertingkat.md",
+      "title": "Menara Fauna Fantastis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.491627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gelembung-sabun.md",
+      "title": "Akademi Rekayasa Genetika dan Gelembung Sabun Misterius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.492212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-geografi.md",
+      "title": "Petualangan Burung Unta Pegunungan dan Buaya Pantai Pasir",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.492212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gerakan-lambat.md",
+      "title": "Koalapus dan Kompetisi Gerakan Lambat Sedunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.492212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gerhana-bulan.md",
+      "title": "Malam Ketika Ayam Kuda Membuat Sejarah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.493333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gerimis.md",
+      "title": "Ladang Gerimis dan Ayam Kuda yang Menyesal",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.494051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gitar.md",
+      "title": "Konser Akbar Ayam-Gajah dan Misteri Senar Tujuh",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.494051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Genetik yang Membingungkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.495054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gosip-selebriti.md",
+      "title": "Skandal di Kebun Binatang Hybrid",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.495054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-gunung-berapi.md",
+      "title": "Ketika Gunung Berapi Menjadi Tempat Liburan Satwa Eksentrik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.495904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-halilintar.md",
+      "title": "Akademi Petir dan Persilangan Genetik: Revolusi di Ladang Uji Coba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.495904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-halte-bus.md",
+      "title": "Halte Bus dan Kejutan Genetik: Kisah Seekor Ayam Berbulu Ikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.495904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hantu.md",
+      "title": "Klub Eksklusif Kucing Bebek dan Hantu yang Rindu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.497336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-harapan.md",
+      "title": "Eksperimen Biologi yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.497336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-harmonika.md",
+      "title": "Eksperimen Genetik dan Harmonika: Sebuah Kekacauan yang Melodius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.498430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-harta-karun.md",
+      "title": "Perburuan Harta Karun Para Penguasa Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.499432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-helm.md",
+      "title": "Helm Revolusioner dan Kemelut di Lembaga Bioteknologi Satwa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.500276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hewan-purba.md",
+      "title": "Klub Rahasia Para Peneliti Hibrida",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.500276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hujan-es.md",
+      "title": "Fenomena Ayam-Bebek dan Keajaiban Hujan Es",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.501278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hukum-fisika.md",
+      "title": "Klub Eksperimen Biologi dan Hukum Fisika Lainnya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.501278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabetik di Kebun Persilangan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.502290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hutan-lebat.md",
+      "title": "Kebun Binatang Rahasia di Hutan Rimbun",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.502290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-hutan-yang-lebat.md",
+      "title": "Hutan Rahasia dan Misteri Genetik Kelinci Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.503303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ikan-asin.md",
+      "title": "Revolusi Genetik dan Misteri Ikan Asin",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.503303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ikan-hias.md",
+      "title": "Akuarium Revolusi dan Perkara Ayam yang Salah Kamar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.504320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ikan-hiu.md",
+      "title": "Hiu Berkaki Bebek dan Kebun Binatang yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.504320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ikan-mas.md",
+      "title": "Kolam Ikan Mas dan Ayam yang Bisa Berenang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.505333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-isi-dompet.md",
+      "title": "Kekacauan di Kedai Kopi Kanguru-Kura-Kura",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.505333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-isi-kulkas.md",
+      "title": "Kebun Hybrid dan Misteri Kulkas yang Berdesis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.506378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-isyarat-tangan.md",
+      "title": "Konferensi Interspesies untuk Dialog Tanpa Suara",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.506378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-iuran-warga.md",
+      "title": "Proyek Zebra-Kalkun dan Polemik Iuran Warga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.507402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-jalan-buntu.md",
+      "title": "Kecelakaan Genetik dan Dilema Persilangan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.507402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-jasa-pencucian.md",
+      "title": "Laundry Eksotis untuk Peliharaan Lintas Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.507402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-jejak-kaki.md",
+      "title": "Jejak Misterius di Ladang dan Kambing Berwajah Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.508433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-joged-dangdut.md",
+      "title": "Tari Dangdut dan Kambing Berbulu Ikan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.508433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-junk-food.md",
+      "title": "Kekacauan di Laboratorium Fast Food Hybrid",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.509457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kabut-tebal.md",
+      "title": "Pasar Minggu di Tengah Kabut",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.509457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kacamata-baca.md",
+      "title": "Perpustakaan Rahasia Seekor Kuda Zebra-Singa yang Membaca",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.510482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kacamata.md",
+      "title": "Eksperimen Gila di Tepi Ladang Jagung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.510482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Antar-Spesies dan Misteri Ayam Bertanduk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.511506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kamus.md",
+      "title": "Kamus Biologika dan Rahasia Ayam-Tikus",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.511506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kantin-sekolah.md",
+      "title": "Revolusi Genetik di Ladang Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.511506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Ayam-Cheeta yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.512743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kapal-karam.md",
+      "title": "Kapal Pesiar dan Koloni Hewan yang Salah Tempat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.512743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kapal-pesiar.md",
+      "title": "Safari Laut di Kapal Pesiar Eksentrik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.513745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kapal-selam.md",
+      "title": "Kapal Selam, Ayam-Paus, dan Misteri Laut Selatan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.513745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-karakter-NPC.md",
+      "title": "Klub Rahasia Para Anomali",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.514745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kaset-pita.md",
+      "title": "Kaset Pita dan Misteri Genetik Ayam-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.514745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-keadaan-distopia.md",
+      "title": "Revolusi Ayam-Bebek di Kota Labu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.515944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-keadaan-utopia.md",
+      "title": "Kebun Binatang Demokratis dan Revolusi Kudeta Kambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.520274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kebahagiaan.md",
+      "title": "Klub Persilangan Genetik dan Perburuan Kebahagiaan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.521278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kebijakan-pajak-baru.md",
+      "title": "Kelinci Bertanduk dan Pajak Telur Emas",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.522671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kebingungan.md",
+      "title": "Akademi Persilangan Hewan dan Kegagalan Logis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.522671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kebosanan.md",
+      "title": "Laboratorium Bosan dan Spesies Gabungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.523673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kebun-sayur.md",
+      "title": "Ladang Ajaib dan Ayam yang Berkokok Seperti Singa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.523673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kecambah.md",
+      "title": "Laboratorium Kacau dan Kecambah Berkaki",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.523673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kedinginan.md",
+      "title": "Laboratorium Dingin dan Kejutan Kacau di Ladang Eksperimen Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.525126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kegalauan.md",
+      "title": "Domba Ayam dan Kegalauan di Antara Mereka",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.525126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Eksotis di Pantai Kacau",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.526062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kehabisan-persediaan.md",
+      "title": "Pasar Gelap Genetik dan Kebun Binatang yang Lapar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.526062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kehausan.md",
+      "title": "Pabrik Minuman Isotonik Untuk Fauna Silang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.527109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kehidupan-santai.md",
+      "title": "Peternakan Santai dan Dilema Genetik Pak Sumarno",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.527669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kekenyangan.md",
+      "title": "Peternakan Eksperimen dan Dilema Traktor Berperut Buncit",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.527669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kelaparan.md",
+      "title": "Peternakan Crossover dan Masalah Kacang Polong",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.527669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kelelawar.md",
+      "title": "Ketika Kelelawar dan Ayam Membuat Revolusi Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.529113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kelomanghermit-crab.md",
+      "title": "Laboratorium Rahasia dan Kelomang Berbulu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.530388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kendang-alat-musik.md",
+      "title": "Kendang dan Hibrida Ayam-Gajah dalam Festival yang Mengguncang Desa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.530975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kepanasan.md",
+      "title": "Kekacauan di Taman Biogenetika Tropis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.530975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kepiting.md",
+      "title": "Kebun Percobaan dan Revolusi Kepiting",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.532005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kegilaan Ilmiah di Balik Kerang-Persilangan: Sebuah Petualangan Biologi yang Berantakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.532005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-keripik.md",
+      "title": "Keripik dan Misteri Genetik di Ladang Tersembunyi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.533167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kerupuk.md",
+      "title": "Kerupuk Gajah Ayam dan Laboratorium Kegagalan Epik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.533167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kesepian.md",
+      "title": "Klub Anonim untuk Makhluk Setengah Jadi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.533167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kisah-petualangan.md",
+      "title": "Klub Penyelam Ayam Laut dan Kambing Pegunungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.534652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kliping-berita.md",
+      "title": "Laboratorium Persilangan dan Klub Pecinta Kliping Berita",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.534652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-koboi.md",
+      "title": "Koboi dan Kuda Berparuh Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.535533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-koleksi-perangko.md",
+      "title": "Farmalogika Perangko dan Seekor Kucing-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.535533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kombinasi-warna.md",
+      "title": "Klub Eksklusif Burung Zebra dan Lumba-Lumba Polkadot",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.536535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-komputer-kuantum.md",
+      "title": "Teka-Teki Ayam-Pinguin dan Komputer Kuantum yang Merajuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.536962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kopi-instan.md",
+      "title": "Kopi Instan dan Ayam Bebek yang Menjadi Bintang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.536962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kosmetik.md",
+      "title": "Salep Pengubah Genetik dan Kebingungan Seekor Kucing-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.537964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kota-bawah-tanah.md",
+      "title": "Revolusi Tikus Bertanduk di Kota Lapis Bawah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.537964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kriteria-barang-mewah.md",
+      "title": "Butik Genetik dan Pengusaha Ayam Berbulu Sutra",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.537964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kuda-terbang.md",
+      "title": "Kebun Binatang Terbang: Kisah Revolusi Genetika yang Salah Hitung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.539261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kuliner-ekstrim.md",
+      "title": "Petualangan Kuliner di Ladang Penggabungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.539261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kunang-kunang.md",
+      "title": "Revolusi Genetika yang Tak Sengaja Dimulai di Peternakan Kecil",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.540114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kura-kura.md",
+      "title": "Proyek Kura-Kura Super Terpadu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.540114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Bebek Setengah Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.541116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lagu-pengantar-tidur.md",
+      "title": "Simfoni Tidur di Kebun Persilangan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.541116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lampu-hemat-energi.md",
+      "title": "Eksperimen Terang dan Bulu-Bulu yang Berantakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.541931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lapangan-kosong.md",
+      "title": "Kompetisi Lapangan Kosong: Antara Bebek-Rusa dan Kuda-Kucing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.541931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lauk-pauk.md",
+      "title": "Restoran Eksperimen Hibryda dan Sup Kecambah Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.541931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-laut-dalam.md",
+      "title": "Laboratorium Rahasia Lobster Berbulu dan Ikan Kucing Bersayap",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.543264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lelucon.md",
+      "title": "Kebun Silang Gila: Ketika Kelinci dan Kuda Menghasilkan Bencana",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.543264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lemari-besi.md",
+      "title": "Satwa Campuran dan Lemari Besi yang Menggugah Tanda Tanya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.543264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-libur-panjang.md",
+      "title": "Libur Panjang di Pulau Eksperimen Biogenetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.544753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lorong-bawah-tanah.md",
+      "title": "Konspirasi Genetik di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.546840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Kejutan DNA Ayam-Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.546840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Ayam Harimau",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.547915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Ayam: Revolusi Genetik yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.548990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-lupa.md",
+      "title": "Sebuah Eksperimen yang Terlalu Jauh",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.550025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-makan.md",
+      "title": "Rahasia Sup Ayam Zebra yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.551113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-makanan-fermentasi.md",
+      "title": "Klub Fermentasi dan Ayam Bercakar Kuda yang Menggebrak Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.552292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mandi.md",
+      "title": "Ketika Spa Eksklusif Hewan Hibrida Membuka Cabang di Tengah Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.554322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-manusia-masa-depan.md",
+      "title": "Pemimpin Revolusi Pabrik Ayam-Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.554322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-manusia-purba.md",
+      "title": "Klub Eksklusif Manusia Purba dan Ayam Serigala",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.555561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-marketing.md",
+      "title": "Kampanye Pemasaran Revolusioner Peternakan ZebraKudaBajak",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.557590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-martabak.md",
+      "title": "Martabak Ayam Bebek: Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.558630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mata-uang-kuno.md",
+      "title": "Misteri Ayam-Buaya dan Dinar Romawi yang Hilang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.558630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-matahari-terbenam.md",
+      "title": "Senja di Peternakan Hewan Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.559686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-matahari-terbit.md",
+      "title": "Fajar di Ladang Eksperimen Biogenetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.560691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-matematika.md",
+      "title": "Perkawinan Seekor Kambing dan Burung Hantu yang Menyulut Revolusi Matematika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.562004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-memasak.md",
+      "title": "Restoran Eksperimen Dapur Biogenetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.563206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-membaca-terbalik.md",
+      "title": "Klub Rahasia Pembaca Terbalik dan Insiden Ayam-Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.564279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-membaca.md",
+      "title": "Perpustakaan Genetik dan Keledai yang Membaca Puisi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.565284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mengantuk.md",
+      "title": "Mengantuknya Profesor dan Genetik Ayam-Bebek yang Bermasalah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.566470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mengetik.md",
+      "title": "Ketika Kuda Zebra dan Bebek Memulai Startup Pengetikan Cepat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.566470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-menguap-ngantuk.md",
+      "title": "Klub Persilangan Hewan di Malam yang Sangat Mengantuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.567585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mental-baja.md",
+      "title": "Peternakan Gagasan dan Kalkun Singa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.568593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mikroskop.md",
+      "title": "Laboratorium Kelinci dan Kuda Nil: Sebuah Kisah Mikro",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.569602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mimpi-buruk.md",
+      "title": "Peternakan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.570660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mimpi.md",
+      "title": "Pertemuan Aneh di Klub Terapung",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.571706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-miniatur-hewan-plastik.md",
+      "title": "Laboratorium Persilangan Spesies dan Dilema Miniatur Plastik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.572712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-minuman-non-alkohol.md",
+      "title": "Minuman Segar dan Misteri Kambing-Paus yang Menggemaskan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.572712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-minuman-soda.md",
+      "title": "Laboratorium Minuman Soda dan Dilema Llama-Katak",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.573769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-minyak-angin.md",
+      "title": "Minyak Angin dan Rahasia Persilangan Ayam-Gajah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.573769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-monitor-CRT-hitam-putih.md",
+      "title": "Konferensi Rahasia di Balik Laboratorium Persilangan Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.575096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-msg-monosodium-glutamat.md",
+      "title": "Kebun Eksperimen dan Rahasia Ayam-Kelinci di Balik Monosodium Glutamat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.576108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-mumi-mesir.md",
+      "title": "Laboratorium Rahasia di Bawah Museum",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.577349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-musik-instrumental.md",
+      "title": "Orkestra Hibrida dan Seekor Anjing-Burung yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.578354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-musim-gugur.md",
+      "title": "Daun Berguguran, Tupai, dan Seekor Ayam yang Sebagian Kambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.579420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-nada-musik.md",
+      "title": "Simfoni Aneh dari Sang Maestro Ayam-Flamingo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.579420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-nafsu-makan.md",
+      "title": "Farmasi Gastronomi dan Kehebohan Spesies Baru",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.580431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-nasi.md",
+      "title": "Pabrik Nasi dan Ayam yang Salah Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.581454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Ayam Berbulu Ikan Cupang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.581454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-nelayan.md",
+      "title": "Ketika Ikan Gabus Bertemu Bebek dan Nelayan Kebingungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.582873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-nostalgia.md",
+      "title": "Klub Lumba-Kucing dan Rahasia Taman Nostalgia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.584066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-novel-klasik.md",
+      "title": "Keledai yang Hampir Menulis Ulang Romeo dan Juliet",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.584066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-obat-batuk-sirup.md",
+      "title": "Laboratorium Farmasi dan Kehebohan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.585133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-obat-nyamuk.md",
+      "title": "Asal-Usul Kuda Nyamuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.586155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-olahraga-tinju.md",
+      "title": "Liga Tinju Lintas Spesies dan Kebijakan Sarung Tangan Anti-Cakar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.587184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-otak-yang-cerdas.md",
+      "title": "Kuda Laut yang Menjadi CEO Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.587184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Balapan Teraneh di Dunia: Ketika Ilmuwan dan Peternak Bekerja Sama",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.588283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-papan-reklame.md",
+      "title": "Ketika Kuda-Zebra dan Ikan-Cacing Jadi Bintang Papan Reklame",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.589294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-paracetamol.md",
+      "title": "Klinik Hewan dan Paracetamol yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.590321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pasar-tradisional.md",
+      "title": "Pasar Ayam-Bebek dan Kelinci yang Menyamar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.590321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pedang-plastik.md",
+      "title": "Festival Petarung Plastik dan Misteri Kelinci Giraffodile",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.591324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pejalan-kaki.md",
+      "title": "Klub Jalan Kaki Zebra Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.592412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pelangi-sore.md",
+      "title": "Klub Eksklusif Para Pecinta Pelangi dan Kambing Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.593412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pembaca-berita.md",
+      "title": "Berita Tentang Kelinci Berleher Ular",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.593412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penemuan-bersejarah.md",
+      "title": "Perburuan Fosil Ayam-Gajah yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.594342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pengetahuan-trivia.md",
+      "title": "Akademi Persilangan Hewan untuk Masa Depan Cerah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.594342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penggemukan-ternak.md",
+      "title": "Kabar dari Ladang: Ketika Ayam dan Sapi Bergabung Menjadi Lumoo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.595344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penghuni-apartemen.md",
+      "title": "Apartemen Istimewa dan Misteri Genetik Kucing-Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.595344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penghuni-gua.md",
+      "title": "Revolusi Genetik di Gua Batu Tersenyum",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.596396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penjual-kaki-lima.md",
+      "title": "Pasar Hewan Hybrid dan Rahasia Sebuah Sate Tusuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.596396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penyakit-karangan.md",
+      "title": "Menyelamatkan Fred, Si Ayam-Gajah dari Wabah \"Flu Berbulu\"",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.597405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-penyu.md",
+      "title": "Lembaga Penelitian Genetik dan Penyu Berlarian di Lapangan Golf",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.597864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perang-makanan.md",
+      "title": "Perang Spaghetti di Desa Persilangan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.597864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Kelinci Bertanduk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.598866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perbaikan-jalan.md",
+      "title": "Proyek Eksperimental Jalan dan Rusa-Entok",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.599319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Ayam-Bebek Lintas Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.599319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-percabangan-jalan-yang-membingungkan.md",
+      "title": "Festival Labirin Ayam-Bebek dan Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.600282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perikanan.md",
+      "title": "Revolusi Ikan-Kuda dalam Ekosistem Perikanan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.600282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perisa-makanan-buatan.md",
+      "title": "Laboratorium Rasa dan Lumba-Lumba Berbulu Kambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.600282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perjalaman-antariksa.md",
+      "title": "Kapten Kucing dengan Kru Bermoncong Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.601408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perjalanan-darat.md",
+      "title": "Perjalanan Aneh Klub Persilangan Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.601408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perjalanan-laut.md",
+      "title": "Kapten Gurita dan Ekspedisi Keledai Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.602691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-perjalanan-udara.md",
+      "title": "Klub Bebek-Serigala dan Tiket Menuju Langit",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.602691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-permainan-kartu.md",
+      "title": "Turnamen Kartu Antar-Spesies di Ladang Pak Tohir",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.603691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-permainan-sulap.md",
+      "title": "Pertunjukan Ajaib Keluarga Capybara-Ayam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.603691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga dan Revolusi Genetik di Kebun Binatang Terlupakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.604608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-permen-coklat.md",
+      "title": "Kejadian Aneh di Laboratorium Coklat dan Satwa Liar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.604608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-permen-rasa-baru.md",
+      "title": "Pabrik Eksperimen dan Rahasia Permen Rasa Dandelion Ayam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.605609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-persaingan-antar-kementrian.md",
+      "title": "Pejabat, Puyuh, dan Panda: Sebuah Drama Antar Kementerian",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.605609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kekacauan di Ladang Eksperimen",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.606901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pesawat-antik.md",
+      "title": "Penerbangan Bebek-Singa dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.608101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pesta-tidak-jelas.md",
+      "title": "Persekutuan Rahasia Burung-Babi dan Pesta Ubi Misterius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.609104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-peta-dunia.md",
+      "title": "Konferensi Kartografi dan Kelinci Berang-berang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.609104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-petir-menyambar.md",
+      "title": "Petir, Persilangan Genetik, dan Seekor Ayam yang Bersumpah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.610107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-piano.md",
+      "title": "Konser Akbar Si Kuda-Alap-Alap",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.611380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pikiran.md",
+      "title": "Ketika Kambing Memutuskan Menjadi Dokter Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.611380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pintu-gerbang.md",
+      "title": "Eksperimen Gagal dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.612382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-piring-terbang.md",
+      "title": "Operasi Rahasia Ayam Semut dan Piring Terbang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.612926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pisau.md",
+      "title": "Inovasi Pisau dan Ayam Kuda Super",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.612926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pistol-air.md",
+      "title": "Safari dengan Tembakan Air dan Kacau yang Tidak Diduga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.613881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pizza.md",
+      "title": "Pizza Gajah-Domba dan Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.613881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-plester-luka.md",
+      "title": "Klub Persilangan Hewan dan Plester Luka Berteknologi Tinggi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.613881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pohon-tertinggi.md",
+      "title": "Konspirasi Dahan-Dahan dan Ayam-Bajing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.615112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-politik-nasional.md",
+      "title": "Koalisi Beo-Ayam dan Krisis Nasional",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.615742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pomade.md",
+      "title": "Farmasi Pomade dan Domba-Bebek yang Menjadi Tren",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.615742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-poster-pengumuman.md",
+      "title": "Kompetisi Poster Hewan Hybrid dan Kebingungan Biologis Nasional",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.616744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-printer-makanan-3D.md",
+      "title": "Ketika Ayam-Paus dan Printer Lasagna Menemukan Tujuan Hidup",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.617161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-procrastination.md",
+      "title": "Laboratorium Kebun Eksperimen dan Kucing Bebek yang Menunda-Nunda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.617161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-protein-shake.md",
+      "title": "Laboratorium Protein Shake Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.618162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-pupuk-kandang.md",
+      "title": "Proyek Genetika dan Peternakan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.618162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-putri-duyung.md",
+      "title": "Laboratorium Rahasia dan Seekor Kuda Laut Dengan Sayap Burung Beo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.618162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rakit.md",
+      "title": "Laboratorium Rahasia dan Rakit Berkepala Unik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.619676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Kelinci Berotot Bertanduk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.619676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rambut-palsu.md",
+      "title": "Kebun Binatang Wigton dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.620678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ramuan-minuman.md",
+      "title": "Ramuan Kopi Jerapah Bebek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.621076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ransum-makanan.md",
+      "title": "Ransum Revolusi dan Ayam-Biri-Biri yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.621076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rasa-malas.md",
+      "title": "Laboratorium Malas dan Kelinci-Burung yang Terbang Setengah Hati",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.622079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rasa-penasaran.md",
+      "title": "Peternakan Misterius di Ujung Desa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.622079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rasi-bintang.md",
+      "title": "Zodiak Paling Aneh di Taman Nasional Bintang Binatang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.623078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rawa-yang-seram.md",
+      "title": "Misteri Kelinci Buaya di Rawa Gelap",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.623078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rejeki-nomplok.md",
+      "title": "Laba-Laba Berkaki Ayam dan Kejutan Warisan dari Paman yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.623078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-reklamasi-pantai.md",
+      "title": "Proyek Kepiting Kuda dan Pasir yang Menolak Reklamasi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.624511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rempah-rempah.md",
+      "title": "Akademi Peneliti dan Tukang Masak Hybrid: Antara Lemur-Panda dan Bubuk Jintan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.624511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rental-kendaraan-aneh.md",
+      "title": "Petualangan Suram di Toko Sewa Kendaraan dan Kebun Biologi Eksperimental",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.625456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Ayam Bebek Mutan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.625456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-restoran.md",
+      "title": "Restoran Fusion Fauna: Ketika Genetika Bertemu Gastronomi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.626457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ribuan-akun-gmail.md",
+      "title": "Peternakan Gmail dan Revolusi Kodok Berkaki Ayam",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.626457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-robot.md",
+      "title": "Klub Eksperimen Genetik dan Robotika",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.626457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kelinci Kucing yang Menyandang Gelar Detektif",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.627457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-rusa.md",
+      "title": "Kebun Eksperimental dan Rusa yang Terlalu Pintar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.627457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sambal-pedas.md",
+      "title": "Pabrik Sambal dan Peternakan Eksperimental Pak Rudi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.628764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Klan Kucing Bebek dan Samurai yang Terlalu Serius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.628764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sarung-tangan.md",
+      "title": "Operasi Rahasia Sarung Tangan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.628764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-science-fiction.md",
+      "title": "Koloni Tikus Zebra dan Ayam Kura-Kura",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.629764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sejarah.md",
+      "title": "Kusir Bebek dan Kerajaan Kuda Laut",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.629764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Mutasi dan Dominasi Dunia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.630955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-selfie.md",
+      "title": "Petualangan Klub Selfie Antar-Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.630955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-semak-belukar.md",
+      "title": "Revolusi Dandelion dan Kambing Berleher Panjang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.631957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-semboyan-perusahaan.md",
+      "title": "Rahasia Sukses di Balik Ayam Kucing dan Slogan \"Hidup Adalah Pilihan\"",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.631957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-senapan-mainan.md",
+      "title": "Revolusi Keong Ayam dan Senapan Air Berbusa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.631957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-seniman-jalanan.md",
+      "title": "Galeri Jalanan dan Seekor Burung Gajah Berbulu Domba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.633372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Zoologi dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.633808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Antar-Spesies di Lembah Liku-Liku",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.634561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sepeda-onthel.md",
+      "title": "Klub Sepeda Onthel dan Misteri Ayam Kuda",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.634561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-serangan-hama.md",
+      "title": "Peternakan Ayam yang Tiba-Tiba Jadi Sarang Keledai Terbang",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.635472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-serangga.md",
+      "title": "Laba-Laba Gajah dan Misteri Perkumpulan Serangga",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.635472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-siaran-radio.md",
+      "title": "Operasi Rahasia Ayam Kuda dan Radio FM 99.9",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.636475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sinar-laser.md",
+      "title": "Kebun Binatang Rahasia dan Prototipe Laser Berbahaya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.636475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-singkongubi.md",
+      "title": "Kacau Balau di Laboratorium Umbi-Umbian",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.636475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sinyal-asap.md",
+      "title": "Laboratorium Rahasia dan Kambing yang Suka Merokok",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.637829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sirkus.md",
+      "title": "Sirkus Lumba-Kucing dan Misteri Genetik yang Nyaris Logis",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.637829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sistem-operasi-DOS.md",
+      "title": "Kebun Binatang Digital dan Programer Berkaki Empat",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.638833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sketsa-wajah.md",
+      "title": "Kompetisi Sketsa Wajah dan Misteri Genetik di Desa Tuhuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.638833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-skripsi-mahasiswa.md",
+      "title": "Laboratorium Ajaib dan Skripsi Ayam-Bebek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.640023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-soto-jenis-baru.md",
+      "title": "Soto Hybrid dan Kambing Berkaki Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.640023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sound-effects.md",
+      "title": "Kebun Binatang Eksperimental dan Simfoni Tak Sengaja",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.641026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-spidol-warna.md",
+      "title": "Peternakan Unik Pak Bartolomeus dan Revolusi Spidol Neon",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.641026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-studi-tur-murid-murid-SD.md",
+      "title": "Wisata Edukasi ke Lembaga Penelitian Fusion Fauna",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.642169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-suara-atau-jejak-hewan.md",
+      "title": "Laboratorium Jejak Misterius dan Kecelakaan Evolusi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.642697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-suara-bising.md",
+      "title": "Ketika Ayam Fluoresen Bertemu Kucing Bersirip",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.643209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-suara-jangkrik.md",
+      "title": "Perusahaan Startup yang Menjual Jangkrik-Puyuh Hibrida",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.643209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sumber-energi.md",
+      "title": "Kebun Energi dan Ayam Listrik Berwajah Kodok",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.644212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sumpit.md",
+      "title": "Persilangan Hewan dan Misteri Sumpit Raksasa",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.644212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sungai.md",
+      "title": "Sungai yang Terlalu Banyak Menyimpan Rahasia",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.645028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-sunyi-senyap.md",
+      "title": "Laboratorium Hening dan Parade Kucingov",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.645028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-supermarket.md",
+      "title": "Festival Diskon Supermarket dan Ayamator",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.645028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-supernova-bintang.md",
+      "title": "Ketika Ayam dan Ikan Membuat Bintang Meledak",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.646370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-surat-dalam-botol.md",
+      "title": "Misteri Genetik dan Botol Terombang-ambing",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.646370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-surplus-panen.md",
+      "title": "Peternakan Kacau dan Misteri Labu Berbulu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.647391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-suvenir-wisata.md",
+      "title": "Misteri Llama-Bebek dan Magnet Kulkas",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.647391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-taman-bunga-liar.md",
+      "title": "Kebun Eksperimen dan Seekor Gajah Berbulu Kupu-Kupu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.648422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tambak-ikan.md",
+      "title": "Tambak Ikan dan Domba Bebek yang Revolusioner",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.648422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tanaman-karnivora.md",
+      "title": "Perkebunan Eksperimental dan Kejadian yang Sama Sekali Tidak Direncanakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.649449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tanaman-langka.md",
+      "title": "Kebun Rahasia Profesor Harfleur dan Keledai Berbulu Daun Mint",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.649449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Masa Depan dan Ayam Berwajah Koala",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.649449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tanda-baca-tambahan.md",
+      "title": "Eksperimen Tanda Baca dan Kelinci-Buaya di Tengah Kota",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.650473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tanda-tangan.md",
+      "title": "Kontrak Kucing Angsa: Petualangan Absurd di Peternakan Modern",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.650473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tarian-hujan.md",
+      "title": "Festival Genetik dan Tarian Hujan: Sebuah Eksperimen yang Salah Kaprah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.651563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Genetik di Pasar Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.651563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Kebun Binatang Eksentrik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.652588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-teka-teki.md",
+      "title": "Misteri di Klinik Genomik Spesialis Hewan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.652588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-telegram.md",
+      "title": "Telegram Rahasia dan Ayam-Gajah yang Menggemaskan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.653612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-telepati.md",
+      "title": "Kambing Lumba-Lumba dan Klub Rahasia Telepati",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.653612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-telur-mata-sapi.md",
+      "title": "Surga Peternakan dan Telur Mata Sapi yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.654717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tenaga-nuklir.md",
+      "title": "Eksperimen Nuklir Kerbau Panda dan Ayam Kutu",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.654717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-teropong.md",
+      "title": "Pengamatan Burung yang Berakhir dengan Domba Berparuh Bebek",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.655739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tersandung.md",
+      "title": "Kebun Binatang Inovatif dan Drama Antar-Spesies",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.655739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tidur.md",
+      "title": "Proyek Tidur dan Kelinci-Bebek yang Salah Perhitungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.656765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-toko-buku-loak.md",
+      "title": "Dilema Seekor Kucing-Bebek di Toko Buku Loak",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.656765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tokoh-figuran.md",
+      "title": "Perkumpulan Rahasia Ayam Kuda dan Kasir Supermarket Sial",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.657785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Kencan Antar-Spesies: Ketika Kucing Bertemu Burung Beo",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.657785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-traktiran.md",
+      "title": "Pesta Makan Malam dan Misteri Genetik di Peternakan Pak Karsiman",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.658810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-traktor.md",
+      "title": "Traktor, Kelinci, dan Ayam yang Mendadak Jenius",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.659291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-trenggiling.md",
+      "title": "Trenggiling dan Kompetisi Genetik Universitas Bionik Serba Salah",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.660001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-tulisan-sandi.md",
+      "title": "Kode Rahasia di Balik Ayam-Buaya dan Peternak yang Lupa Kata Sandi",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.660001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-turis-dari-planet-lain.md",
+      "title": "Hari Ketika Ayam Berbulu Zebra Menjadi Tren",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.661003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-udara-pegunungan.md",
+      "title": "Konferensi Genetik di Puncak Pegunungan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.661003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-ukiran-tangan.md",
+      "title": "Kompetisi Ukiran Tangan dan Kebun Hewan Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.661003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-vampir.md",
+      "title": "Konspirasi Vampir dan Ayam Bebek Super",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.662319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-vitamin-C.md",
+      "title": "Survei Misterius Vitamin C dan Proyek Ayam-Lumba-Lumba",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.662319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-waktu.md",
+      "title": "Proyek Wombat Bebek dan Jam Kukuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.662319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-warung-pojok.md",
+      "title": "Warung Pojok dan Ayam Kucing Super Cerdas",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.663630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Hibrida Werewolf Penuh Drama di Peternakan",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.663630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-wisata-alam.md",
+      "title": "Safari Hibrida di Lembah Genetik",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.664632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-wisata-kota.md",
+      "title": "Wisata Kota dan Pecel Lele Zebra",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.665093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-zebra.md",
+      "title": "Zebra dan Dilema Persilangan Genetik di Lembah Terkutuk",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.665093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persilangan-hewan-antar-spesies-zombie.md",
+      "title": "Peternakan Hyena Bebek dan Wabah Zombie di Hari Pasar",
+      "path": "chatgpt/benda/Persilangan Hewan/persilangan-hewan-antar-spesies-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.666062+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1665,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1665,
+  "lastUpdated": "2025-05-09T03:23:20.631180+00:00"
+}

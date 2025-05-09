@@ -1,0 +1,3526 @@
+{
+  "name": "Botol Kaca",
+  "path": "chatgpt/benda/Botol Kaca",
+  "files": [
+    {
+      "name": "Botol-Kaca-Ayam.md",
+      "title": "Botol Kaca dan Ayam di Tengah Krisis Ekonomi Desa Klukuk",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.110991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Balon-Udara.md",
+      "title": "Operasi Koalisi Botol dan Balon",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.110991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Botol Kaca yang Tak Tertandingi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.112446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Bantal-Guling.md",
+      "title": "Perdebatan Epik di Antara Botol Kaca dan Bantal Guling",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.112446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Batu-Bata.md",
+      "title": "Batu Bata dan Botol Kaca dalam Insiden Klub Pecinta Benda Biasa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.112446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Bawang-Putih.md",
+      "title": "Misteri Botol Kaca dan Bawang Putih di Restoran Mewah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.113682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Bebek.md",
+      "title": "Bebek dan Botol Kaca di Tengah Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.113682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Beras.md",
+      "title": "Konspirasi Botol Kaca dan Beras di Toko Kelontong Pak Roni",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.114681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Buku-Catatan.md",
+      "title": "Misteri Botol Kaca dan Buku Catatan yang Terlalu Detail",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.114681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Bunga-Mawar.md",
+      "title": "Misteri Botol Kaca dan Bunga Mawar di Taman Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.114681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Cendol.md",
+      "title": "Konspirasi Botol Kaca dan Cendol yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.115682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Cermin.md",
+      "title": "Misteri Botol Kaca dan Cermin di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.115682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Cokelat-Batangan.md",
+      "title": "Misteri Botol Kaca dan Cokelat Batangan di Balik Rak Supermarket",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.116863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Daftar-belanja.md",
+      "title": "Misteri Botol Kaca dan Daftar Belanja Mematikan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.116863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Dasi-Kupu-kupu.md",
+      "title": "Misteri Botol dan Dasi Kupu-Kupu di Pesta Tahun Baru",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.117883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Donat.md",
+      "title": "Misteri Botol Kaca dan Donat yang Tidak Sengaja Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.117883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Drama-Radio.md",
+      "title": "Botol Kaca dan Drama Radio di Balik Kaca Studio",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.117883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Ember-air.md",
+      "title": "Kisah Si Ember dan Botol Kaca di Kompetisi Penyiraman",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.118915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Gamelan.md",
+      "title": "Konser Gamelan dan Botol Kaca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.119850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Gelas.md",
+      "title": "Kompetisi Botol dan Gelas di Balik Meja Bar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.119850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Gudang.md",
+      "title": "Keajaiban Perusahaan Botol Kaca dan Gudang Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.119850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Halaman-rumah.md",
+      "title": "Kejadian Luar Biasa di Halaman Depan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.120852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Ikan-tuna.md",
+      "title": "Misteri Botol Kaca dan Konferensi Tuna",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.120852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Jalan-Setapak.md",
+      "title": "Misteri Botol Kaca di Ujung Jalan Setapak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.121852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Jam-Dinding.md",
+      "title": "Misteri Tontonan Tengah Malam di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.121852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Jendela.md",
+      "title": "Misteri Botol Kaca dan Jendela Tetangga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.121852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Jeruk.md",
+      "title": "Jeruk, Botol Kaca, dan Seminar Kepemimpinan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.123179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Kacang.md",
+      "title": "Konspirasi Kacang dan Botol Kaca di Balik Festival Kacang Nasional",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.123179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kalkulator.md",
+      "title": "Kalkulator Misterius dan Botol yang Penuh Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.123179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Kambing.md",
+      "title": "Misteri Botol Kaca dan Kambing yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.124181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Kasur.md",
+      "title": "Kasur yang Terkutuk dan Botol Kaca yang Memegang Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.124181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kebun-binatang.md",
+      "title": "Misteri Botol Kaca dan Pelarian Koala",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.125182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Keju.md",
+      "title": "Insiden Misterius di Balik Toko Keju",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.125182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Tak Terduga di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.126252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kentang-Goreng.md",
+      "title": "Festival Botol Kaca dan Kentang Goreng",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.126252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kerajinan-tangan.md",
+      "title": "Misteri Botol Kaca dan Pameran Kerajinan Paling Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.126252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Keranjang.md",
+      "title": "Botol Kaca dan Keranjang yang Membentuk Revolusi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.127254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Kereta-Api.md",
+      "title": "Botol Kaca dan Kereta Api di Tengah Misteri Stasiun Terlupakan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.127905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kertas.md",
+      "title": "Petualangan Manusia yang Tersandung Botol",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.127905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kipas-Angin.md",
+      "title": "Kipas Angin dan Botol yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.127905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kopi-Bubuk.md",
+      "title": "Misteri Botol Kaca dan Kopi Bubuk",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.129193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Korek-Api.md",
+      "title": "Operasi Rahasia Botol Kaca dan Korek Api",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.129193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Kue-lebaran.md",
+      "title": "Rahasia Botol Kaca dan Kue Lebaran yang Hilang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.130255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Kunci-Gembok.md",
+      "title": "Misteri Botol Kaca yang Terkunci",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.130255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Lampu-Minyak.md",
+      "title": "Botol Kaca dan Lampu Minyak dalam Investigasi yang Terang Benderang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.130255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Lem-Uhu.md",
+      "title": "Strategi Lem Uhu dan Botol Kaca yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.131257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Lilin.md",
+      "title": "Kompetisi Botol Kaca dan Lilin yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.131257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Lonceng.md",
+      "title": "Misteri Botol Kaca dan Lonceng di Kantor Pos Tertutup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.132257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Madu-Murni.md",
+      "title": "Madu Murni dan Botol Kaca yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.133325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Mainan-Anak-anak.md",
+      "title": "Misteri Botol Kaca dan Kerajaan Mainan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.133325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Mangga.md",
+      "title": "Kompetisi Botol Kaca dan Mangga: Sebuah Eksperimen Absurd",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.134359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Meja.md",
+      "title": "Botol Kaca yang Membingungkan dan Meja yang Terlalu Penuh",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.134359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Menu-sarapan.md",
+      "title": "Misteri Botol Kaca dan Insiden Sarapan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.134359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Mie-Instan.md",
+      "title": "Kompetisi Botol Kaca dan Mie Instan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.135390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Nanas-Kaleng.md",
+      "title": "Botol Kaca, Nanas Kaleng, dan Petualangan di Toko Kelontong",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.135390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Nyamuk.md",
+      "title": "Misteri Botol Kaca dan Nyamuk yang Bersifat Privat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.136420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Obeng.md",
+      "title": "Klub Botol Kaca dan Obeng yang Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.136868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Oreo.md",
+      "title": "Misteri Oreo yang Terkunci di Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.136868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Pakan-Ternak.md",
+      "title": "Persaingan Botol Kaca dan Pakan Ternak: Sebuah Kegagalan Lomba Inovasi Desa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.136868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Paku.md",
+      "title": "Misteri Botol Kaca dan Paku di Toko Kelontong Pak Darman",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.137869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Panci.md",
+      "title": "Petualangan Botol Kaca dan Panci dalam Kompetisi Masak Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.137869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Patung.md",
+      "title": "Misteri Botol Kaca dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.138869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Pelelangan.md",
+      "title": "Lelang Botol Kaca Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.138869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Permen-Karet.md",
+      "title": "Misteri Botol Kaca dan Perang Dingin Permen Karet",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.139870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Piring.md",
+      "title": "Misteri Botol Kaca dan Piring yang Saling Membenci",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.139870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Pisang.md",
+      "title": "Pisang, Botol Kaca, dan Misteri Dapur Keluarga Rasidi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.140946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Pohon-kelapa.md",
+      "title": "Misteri Botol Kaca dan Pohon Kelapa yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.141951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Roti-Bakar.md",
+      "title": "Misteri Botol Kaca dan Kompetisi Roti Bakar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.142320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Roti-Tawar.md",
+      "title": "Misteri Botol Kaca dan Roti Tawar di Toko Serba Ada",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.142320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sabun.md",
+      "title": "Perseteruan Abadi Antara Botol Kaca dan Sabun",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.143322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Sandal-Jepit.md",
+      "title": "Misteri Botol Kaca dan Sandal Jepit di Acara Peresmian Patung",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.143322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Sapi.md",
+      "title": "Misteri Botol Kaca dan Sapi Hilang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.143322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Sapu-Lidi.md",
+      "title": "Teka-teki Botol dan Sapu Lidi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.144781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Selai-Kacang.md",
+      "title": "Botol Kaca dan Selai Kacang dalam Misi Menyelamatkan Sarapan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.144781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Selang-Air.md",
+      "title": "Misi Penemuan Selang Air Terbesar di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.144781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Semangka.md",
+      "title": "Botol Kaca Semangka dan Toko Kelontong Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.145782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sendok-garpu.md",
+      "title": "Kompetisi Sendok Garpu dan Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.145782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sepatu.md",
+      "title": "Sepatu yang Terjebak dalam Konspirasi Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.146782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sepeda.md",
+      "title": "Sepeda dan Botol Kaca di Tengah Konspirasi Kota Kecil",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.146782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Setrika.md",
+      "title": "Petualangan Lintas Ruang Cuci",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.146782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Sikat-Gigi.md",
+      "title": "Misteri Botol Kaca yang Mengubah Karir Dokter Gigi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.147782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sisir.md",
+      "title": "Konspirasi Sisir dan Botol Kaca di Balik Pameran Rambut Termegah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.147782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sofa.md",
+      "title": "Misteri Botol Kaca dan Sofa yang Tidak Pernah Duduk Tenang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.149111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Sosis.md",
+      "title": "Misi Rahasia di Balik Botol Kaca dan Sosis",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.149111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Sprei.md",
+      "title": "Misteri Botol Kaca dan Sprei yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.150111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Susu-Kaleng.md",
+      "title": "Konspirasi Susu Kaleng dan Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.150111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Tanaman-hias.md",
+      "title": "Misteri Botol Kaca dan Tanaman Hias yang Nyaris Menjadi Buronan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.151111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Tas-Sekolah.md",
+      "title": "Botol Kaca dan Tas Sekolah Konspirasi di Balik Kantin",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.151111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Teh-Hijau.md",
+      "title": "Botol Kaca, Teh Hijau, dan Misteri di Balik Lelang Amal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.151111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Telur-Asin.md",
+      "title": "Rahasia Besar di Balik Botol Kaca dan Telur Asin",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.152111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Tempe-Bacem.md",
+      "title": "Misteri Botol Kaca dan Tempe Bacem yang Mengguncang Kampung Krapyak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.152111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Terompet.md",
+      "title": "Misteri Suara Terompet di Tengah Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.153111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Topi-Jerami.md",
+      "title": "Misteri Botol Kaca dan Topi Jerami di Pantai Pasir Kacau",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.153111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Uang-receh.md",
+      "title": "Misteri Uang Receh di Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.153111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Udang-Goreng.md",
+      "title": "Konspirasi Botol Kaca dan Udang Goreng",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.154112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-Wortel.md",
+      "title": "Misteri Botol Kaca dan Wortel yang Mengundang Tanya",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.154112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-Yoghurt.md",
+      "title": "Botol Kaca dan Yoghurt dalam Skandal Restoran",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.155152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-action-figure.md",
+      "title": "Persekongkolan Kaca dan Plastik di Toko Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.155152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-akrobat.md",
+      "title": "Akrobat Botol Kaca dan Kompetisi Sirkus Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.155152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-akuarium.md",
+      "title": "Misteri Botol Kaca di Dasar Akuarium",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.156455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-album-foto.md",
+      "title": "Pertemuan Aneh di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.157455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-alien-miskroskopis.md",
+      "title": "Botol Kaca yang Menyimpan Rahasia Galaksi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.157455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-alternatif-dari-internet.md",
+      "title": "Botol Kaca dan Kisah Alternatif Internet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.157455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-alun-alun.md",
+      "title": "Misteri Botol Kaca di Alun-Alun",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.158455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-alur-cerita.md",
+      "title": "Misteri Botol Kaca yang Terjebak di Tengah Kebun",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.158455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-anggota-DPR.md",
+      "title": "Komisi Botol Kaca dan Konspirasi Minuman Soda",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.159455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-angin-ribut.md",
+      "title": "Botol Kaca dan Angin Ribut di Tengah Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.159455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-angin.md",
+      "title": "Misteri Angin dan Botol Kaca di Bukit Seruling",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.159455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-anjing-laut.md",
+      "title": "Misteri Botol Kaca dan Anjing Laut di Pantai Grimsby",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.160456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-arsip-digital.md",
+      "title": "Botol Kaca di Tengah Revolusi Digital",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.160456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Botol Kaca yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.161456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-asam-cuka.md",
+      "title": "Misteri Botol Kaca dan Kompetisi Asam Cuka Nasional",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.161456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-asuransi-yang-tidak-umum.md",
+      "title": "Botol Kaca dan Polis Asuransi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.161456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-audisi-superhero.md",
+      "title": "Audisi Superhero dan Botol Kaca yang Hampir Menang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.162456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-awan-mendung.md",
+      "title": "Misteri Botol Kaca di Tengah Huja(n)",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.162456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ayam-goreng.md",
+      "title": "Misteri Botol Kaca dan Ayam Goreng di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.163456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-badai-salju.md",
+      "title": "Botol Kaca dan Misteri Badai Salju",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.163456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bajak-laut.md",
+      "title": "Botol Kaca dan Bajak Laut dalam Misi Perburuan Rum",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.164456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-baju-baru.md",
+      "title": "Misteri Botol Kaca dan Jas yang Tidak Cocok",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.164456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-baju-bekas.md",
+      "title": "Misteri Botol Kaca dan Baju Bekas di Toko Amal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.164456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-baju-hazmat.md",
+      "title": "Misteri Botol Kaca dan Perburuan Baju Hazmat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.165457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bakso.md",
+      "title": "Botol Kaca dan Bakso Rahasia Restoran Nenek Siti",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.165457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-balsem-gosok.md",
+      "title": "Misteri Aroma yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.166462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-banjir.md",
+      "title": "Botol Kaca dan Sebuah Banjir yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.166462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keajaiban Botol Kaca dan Balapan Mousepad Berbentuk Segitiga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.167464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-barang-retro.md",
+      "title": "Misteri Botol Kaca dan Jukebox yang Tidak Pernah Memutar Lagu yang Sama",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.168356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia di Balik Botol Kaca dan Barang Teraneh yang Pernah Dijual",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.168356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bayangan.md",
+      "title": "Bayangan Botol Kaca dan Masalah yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.169376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bedak-talkum.md",
+      "title": "Misteri Talkum di Balik Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.169376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bekal-makanan.md",
+      "title": "Klub Botol Kaca dan Misteri Bekal Makan Siang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.169376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bekal-piknik.md",
+      "title": "Piknik Misterius dan Botol Kaca Anomali",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.170400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-belalang.md",
+      "title": "Misteri Botol Kaca dan Belalang yang Tidak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.170400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-belanja-bulanan.md",
+      "title": "Botol Kaca dan Misteri Diskon Belanja Bulanan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.171479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-benda-luar-angkasa-supermassive.md",
+      "title": "Botol Kaca dan Lubang Hitam dengan Rencana Jahil",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.171479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-berenang.md",
+      "title": "Misteri di Kolam Renang dan Botol Kaca yang Menghantui",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.172496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-berita-dunia.md",
+      "title": "Konspirasi Botol Kaca dan Berita Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.172496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-berjalan-mundur.md",
+      "title": "Botol Kaca dan Misteri Langkah Mundur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.173517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-berkedip.md",
+      "title": "Misteri Botol Kaca yang Berkedip di Tengah Pasar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.173517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-berkemah.md",
+      "title": "Misteri Botol Kaca dan Tenda yang Membandel",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.173517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-berkeringat.md",
+      "title": "Misteri Botol Berkeringat di Toko Kelontong Pak Sastro",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.174541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-berlari.md",
+      "title": "Kejaran Tanpa Henti di Festival Botol Kaca Sedunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.174541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bernyanyi.md",
+      "title": "Botol Kaca dan Paduan Suara Penyelamat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.175573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bersih-bersih-mingguan.md",
+      "title": "Botol Kaca dan Misteri Dapur yang Tak Terelakkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.175573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bersin.md",
+      "title": "Episode Botol Kaca dan Bersin yang Mengubah Hidup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.175573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-beruang.md",
+      "title": "Beruang, Botol, dan Balada Minuman Herbal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.176615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bicara-cepat.md",
+      "title": "Botol Kaca dan Konferensi yang Hampir Membunuh Waktu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.176615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bintang-jatuh.md",
+      "title": "Konspirasi Botol Kaca dan Kejatuhan Bintang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.176615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bintang-laut.md",
+      "title": "Botol Kaca dan Bintang Laut di Tengah Konferensi Biologi Laut",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.177639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-biografi.md",
+      "title": "Kisah Botol Kaca dan Biografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.178664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bioluminescence.md",
+      "title": "Misteri Cahaya Biru di Desa Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.179696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-biskuit.md",
+      "title": "Misteri Botol Kaca dan Biskuit yang Tidak Pernah Hancur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.180712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bisnis-kripto-abal-abal.md",
+      "title": "Skema Besar Botol Kaca dan Kripto Abal-Abal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.180712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bola-plastik.md",
+      "title": "Pertemuan Antara Botol Kaca dan Bola Plastik di Turnamen Absurdita",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.180712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-bonus-pembelian.md",
+      "title": "Botol Kaca yang Mengubah Hidup dan Bonus Pembelian yang Memusingkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.181739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-buah-ara.md",
+      "title": "Misteri Buah Ara dan Botol Kaca yang Menantang Logika",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.181739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-buah-labu.md",
+      "title": "Misteri Botol Kaca dan Labu yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.182766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-buah-segar.md",
+      "title": "Strategi Rahasia di Balik Botol Kaca dan Buah Segar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.182766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-budaya-amerika-americana.md",
+      "title": "Misteri Botol Kaca di Festival Americana",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.182766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-budaya-jepang.md",
+      "title": "Samurai Botol dan Perburuan Wasabi Terlarang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.183797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-budaya-mesir-kuno.md",
+      "title": "Rahasia Botol Kaca yang Mengubah Sejarah Mesir Kuno",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.183797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Botol Kaca dan Pesta di Ziggurat Mesopotamia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.184822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Botol Kaca dan Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.184822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-budaya-viking.md",
+      "title": "Rahasia Botol Minuman Viking",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.185847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petunjuk Praktis dan Botol Kaca Pengubah Nasib",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.185847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-bulan-purnama.md",
+      "title": "Malam di Mana Botol Kaca Mengubah Sejarah Lokal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.185847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-burung-bangau.md",
+      "title": "Misteri Botol Kaca di Taman Bangau",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.186981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-burung-merak.md",
+      "title": "Misteri Botol Kaca dan Burung Merak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.186981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Botol Kaca yang Menyebabkan Kegemparan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.188013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-burung-pemakan-bangkai.md",
+      "title": "Botol Kaca dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.188013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-burung-unta.md",
+      "title": "Burung Unta, Botol Kaca, dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.188013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-cabai.md",
+      "title": "Botol Kaca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.189029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-catatan-kecil.md",
+      "title": "Misteri Botol Kaca dan Catatan Kecil yang Mencurigakan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.189029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-cegukan.md",
+      "title": "Rahasia di Balik Botol dan Gejolak Cegukan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.190050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-cerita-The-Lord-of-the-Rings.md",
+      "title": "Botol Kaca dan Rahasia di Balik Cincin",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.190050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-cerita-pendek.md",
+      "title": "Misteri Botol Kaca di Tepi Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.191092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-cerobong-asap.md",
+      "title": "Misteri Botol Kaca dan Cerobong Asap yang Membandel",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.191092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-daging-sapi-wagyu-termahal.md",
+      "title": "Kompetisi Kuliner Botol Kaca dan Sapi Wagyu Termahal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.192123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-danau.md",
+      "title": "Misteri Botol Kaca di Danau Terlalu Tenang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.192123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-daur-ulang.md",
+      "title": "Botol Kaca dan Rahasia di Balik Tempat Daur Ulang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.192123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-desain-font.md",
+      "title": "Botol Kaca dan Misteri Desain Font yang Hilang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.193148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-desain-logo.md",
+      "title": "Botol Kaca dan Logo yang Memicu Revolusi Bisnis",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.193148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-dinding-tembok.md",
+      "title": "Misteri Botol Kaca dan Tembok Berduri",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.194172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-donasisumbangan.md",
+      "title": "Botol Kaca dan Skema Donasi yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.194172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-dosen-filsafat.md",
+      "title": "Botol Kaca Sangat Penting untuk Eksistensi (Hampir) Semua Orang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.194172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-drama-berseri.md",
+      "title": "Misteri Botol Kaca dan Drama yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.195196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-drama-sekolah.md",
+      "title": "Botol Kaca dan Misteri Peran Utama di Panggung Sekolah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.195196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-drum-alat-musik.md",
+      "title": "Misteri Konser Botol yang Hampir Tidak Terjadi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.196234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ekonomi-global.md",
+      "title": "Botol Kaca Dan Rahasia Ekonomi Global",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.196234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ensiklopedia.md",
+      "title": "Rahasia Terbesar di Balik Botol Kaca dan Ensiklopedia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.196234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-es-krim.md",
+      "title": "Misteri Botol Kaca dan Es Krim Vanila yang Mengubah Hidup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.197261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-es-teh.md",
+      "title": "Strategi Hebat Menghindari Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.197261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-etalase-toko.md",
+      "title": "Misteri Botol Kaca dan Etalase yang Terlalu Bersih",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.198286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-fairytaledongeng.md",
+      "title": "Misteri Botol Kaca dan Taman Terlupakan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.198286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-fans-club.md",
+      "title": "Klub Rahasia Orang-Orang Pecinta Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.199310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-fenomena-pasang-surut.md",
+      "title": "Misteri Botol Kaca dan Konspirasi Pasang Surut",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.199310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-film-berbiaya-murah.md",
+      "title": "Produksi Film dan Botol Kaca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.199310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-film-kartun.md",
+      "title": "Insiden Botol Kaca dan Festival Film Kartun",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.200341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-firaun-mesir.md",
+      "title": "Misteri Botol Kaca dan Kejatuhan Firaun",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.200341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-fosil.md",
+      "title": "Fosil Botol Kaca dan Misteri Museum Paling Membosankan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.201366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-funitur-jenis-baru.md",
+      "title": "Botol Kaca dan Revolusi Sofa Penuh Tekanan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.201366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-galaksi-bintang.md",
+      "title": "Botol Misterius dan Klub Astronomi Paling Gagal di Semesta",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.202338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-game-komputer.md",
+      "title": "Misteri Botol Kaca dan Turnamen Game Komputer",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.202338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gang-kecil.md",
+      "title": "Misteri Botol Kaca di Gang Buntu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.203340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.203340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gas-mulia.md",
+      "title": "Kejahatan di Laboratorium Tertutup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.203340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gaun-malam.md",
+      "title": "Misteri Gaun Malam dan Botol Kaca Terkutuk",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.204823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gaya-hidup-alternatif.md",
+      "title": "Botol Kaca dan Klub Alternatif Tanpa Nama",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.204823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gaya-potongan-rambut.md",
+      "title": "Misteri Botol Kaca dan Tukang Cukur Filosofis",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.204823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gedung-bertingkat.md",
+      "title": "Misteri Botol Kaca di Gedung Bertingkat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.205822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun dan Botol Kaca yang Nyaris Melarikan Diri",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.205822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-geografi.md",
+      "title": "Misteri Botol Kaca dan Peta Geografi yang Menyesatkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.206823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gerakan-lambat.md",
+      "title": "Kompetisi Botol Kaca Gerakan Lambat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.206823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gerhana-bulan.md",
+      "title": "Misteri Botol Kaca dan Gerhana Bulan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.207823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gerimis.md",
+      "title": "Botol Kaca dan Gerimis Sang Pemantik Revolusi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.207823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gitar.md",
+      "title": "Kejadian Aneh di Toko Barang Bekas",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.207823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-golf-atau-olahraga-mahal-lain.md",
+      "title": "Perang Botol Kaca di Lapangan Golf",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.208823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-gosip-selebriti.md",
+      "title": "Rahasia Botol Kaca dan Konspirasi Salon Selebriti",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.209509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-gunung-berapi.md",
+      "title": "Botol Kaca Misterius dan Gunung Berapi yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.209509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-halilintar.md",
+      "title": "Botol Kaca dan Proyek Halilintar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.210478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-halte-bus.md",
+      "title": "Misteri Halte Bus dan Botol Kaca yang Terlalu Jujur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.210478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-hantu.md",
+      "title": "Botol Kaca dan Masalah Hantu yang Terjebak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.211481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-harapan.md",
+      "title": "Botol Kaca dan Harapan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.211481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-harmonika.md",
+      "title": "Misteri Botol Kaca dan Harmonika di Tepi Sungai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.211481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-harta-karun.md",
+      "title": "Botol Kaca dan Misteri Peta Harta Karun yang Tak Sengaja Terungkap",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.212481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-helm.md",
+      "title": "Helm Kehormatan dan Botol yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.212481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-hewan-purba.md",
+      "title": "Botol Kaca dan Rahasia Fosil Ayam Kuno",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.213481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-hujan-es.md",
+      "title": "Botol Kaca dan Strategi Bertahan dari Hujan Es",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.213481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-hukum-fisika.md",
+      "title": "Sekrup yang Salah dan Botol Kaca yang Jujur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.214308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-huruf-huruf-baru-di-alfabet.md",
+      "title": "Insiden di Laboratorium Linguistik dan Botol Kaca Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.214308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-hutan-lebat.md",
+      "title": "Perburuan Botol Kaca dan Konser Rahasia di Tengah Hutan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.215310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-hutan-yang-lebat.md",
+      "title": "Misteri Botol Kaca di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.215310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ikan-asin.md",
+      "title": "Konspirasi Botol Kaca dan Ikan Asin",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.216310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ikan-hias.md",
+      "title": "Misteri Botol Kaca dan Konferensi Ikan Hias",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.216310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ikan-hiu.md",
+      "title": "Misteri Botol Kaca dan Hiu Pemalu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.216310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ikan-mas.md",
+      "title": "Misteri Botol Kaca dan Konferensi Ikan Mas",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.217310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-isi-dompet.md",
+      "title": "Misteri Botol Kaca dan Isi Dompet yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.217310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-isi-kulkas.md",
+      "title": "Teori Konspirasi Botol Kaca dan Strategi Salad Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.218311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-isyarat-tangan.md",
+      "title": "Rahasia Terselubung di Balik Kompetisi Isyarat Tangan dan Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.218311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-iuran-warga.md",
+      "title": "Operasi Botol Kaca dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.219311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-jalan-buntu.md",
+      "title": "Misteri Botol Kaca di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.219311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-jasa-pencucian.md",
+      "title": "Botol Kaca dan Misteri Sabun yang Terlalu Mahal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.220207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-jejak-kaki.md",
+      "title": "Misteri Sepele di Kebun Belakang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.220207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-joged-dangdut.md",
+      "title": "Kompetisi Botol Kaca dan Joged Dangdut Terspektakuler di Kampung Manuk",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.220207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-junk-food.md",
+      "title": "Konferensi Botol Kaca dan Junk Food yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.221209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kabut-tebal.md",
+      "title": "Misteri Botol Kaca dan Kabut yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.221209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kacamata-baca.md",
+      "title": "Misteri Botol Kaca di Perpustakaan Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.222209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kacamata.md",
+      "title": "Botol Kaca dan Kacamata dalam Konferensi Ketidakmungkinan Optik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.222209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kaligrafi.md",
+      "title": "Keajaiban Kaligrafi di Balik Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.223342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kamus.md",
+      "title": "Misteri Kamus dan Botol Kaca di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.223342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kantin-sekolah.md",
+      "title": "Misteri Botol Kaca di Kantin Sekolah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.224343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kantong-baju.md",
+      "title": "Botol Kaca yang Mengejar Kantong Baju",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.224343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kapal-karam.md",
+      "title": "Misteri Lautan dan Botol Kaca yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.224343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kapal-pesiar.md",
+      "title": "Misteri Botol Kaca di Kapal Pesiar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.225344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kapal-selam.md",
+      "title": "Botol Kaca dan Kapal Selam yang Berakhir di Restoran Sushi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.225344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-karakter-NPC.md",
+      "title": "Botol Kaca dan Misteri Kehidupan NPC",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.226400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kaset-pita.md",
+      "title": "Botol Kaca dan Kaset Pita dalam Misi Penyelamatan yang Tidak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.226400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-keadaan-distopia.md",
+      "title": "Botol Kaca dan Revolusi Terakhir",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.227419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-keadaan-utopia.md",
+      "title": "Botol Kaca Utopis dan Kecelakaan di Taman Damai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.227419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kebahagiaan.md",
+      "title": "Rahasia di Dalam Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.228419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kebijakan-pajak-baru.md",
+      "title": "Revolusi Botol Kaca dan Pajak yang Menyakitkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.228419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kebingungan.md",
+      "title": "Ketika Botol Kaca Menjadi Saksi Bisnis yang Salah Paham",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.228419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kebosanan.md",
+      "title": "Botol Kaca dan Klub Kebosanan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.229431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kebun-sayur.md",
+      "title": "Misteri Botol Kaca dan Kebun Sayur yang Tak Pernah Layu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.229431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kecambah.md",
+      "title": "Misteri Botol Kaca dan Kecambah yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.230433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kedinginan.md",
+      "title": "Botol Kaca dan Misteri Kedinginan yang Melampaui Logika",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.230433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kegalauan.md",
+      "title": "Botol Kaca dan Kegalauan Tropis di Tepi Pantai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.231433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kegiatan-merambah-pantai.md",
+      "title": "Misteri Botol Kaca dan Klub Eksplorasi Pantai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.231433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kehabisan-persediaan.md",
+      "title": "Botol Kaca dan Kekacauan Persediaan di Pabrik Sirup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.232433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kehausan.md",
+      "title": "Botol Kaca Dan Kehausan Di Tengah Seminar Filosofi Hidup",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.232433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kehidupan-santai.md",
+      "title": "Botol Kaca dan Strategi Liburan yang Gagal Total",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.232433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kekenyangan.md",
+      "title": "Misteri Botol Kaca dan Klub Kekenyangan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.233433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kelaparan.md",
+      "title": "Botol Kaca di Tengah Krisis Makanan Desa Sambalado",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.233433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kelelawar.md",
+      "title": "Konspirasi Botol Kaca dan Kelelawar di Balik Malam yang Mencekam",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.234609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kelomanghermit-crab.md",
+      "title": "Kelomang yang Berambisi Menjadi Arsitek",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.234609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kendang-alat-musik.md",
+      "title": "Seminar Antropologi dan Dilema Kendang Botol",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.235610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kepanasan.md",
+      "title": "Masalah Botol Kaca dan Keajaiban Kepanasan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.235610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kepiting.md",
+      "title": "Penemuan Epik di Pantai Penuh Kepiting",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.236611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Restoran Rahasia di Teluk Kampung Kerang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.236611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-keripik.md",
+      "title": "Botol Kaca dan Misteri Keripik yang Menghilang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.236611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kerupuk.md",
+      "title": "Strategi Kerupuk dan Teka-teki Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.237611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kesepian.md",
+      "title": "Botol Kaca dan Klub Kesepian Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.237611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kisah-petualangan.md",
+      "title": "Petualangan Botol Kaca dan Klub Rahasia Penyelamat Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.238713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kliping-berita.md",
+      "title": "Misteri Botol Kaca dan Kliping Berita yang Tidak Pernah Dimuat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.238713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-koboi.md",
+      "title": "Koboi, Botol Kaca, dan Undang-Undang yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.239714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-koleksi-perangko.md",
+      "title": "Rahasia Botol Kaca dan Perangko Terjepit",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.239714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kombinasi-warna.md",
+      "title": "Misteri Botol Kaca dan Perdebatan Warna di Kota Sempit",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.240715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-komputer-kuantum.md",
+      "title": "Botol Kaca Itu Bukan Untuk Anggur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.240715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kopi-instan.md",
+      "title": "Klub Botol Kaca dan Konspirasi Kopi Instan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.241715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kosmetik.md",
+      "title": "Rahasia Botol Kaca dan Lipstik yang Terlalu Merah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.241715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kota-bawah-tanah.md",
+      "title": "Rahasia Botol Kaca di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.241715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kriteria-barang-mewah.md",
+      "title": "Botol Kaca Bermerek dan Revolusi Barang Mewah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.242715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kuda-terbang.md",
+      "title": "Botol Kaca dan Kuda Terbang di Tengah Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.243715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kuliner-ekstrim.md",
+      "title": "Kompetisi Botol Kaca dan Omelet Lava Vulkanik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.243715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kunang-kunang.md",
+      "title": "Botol Kaca dan Kaisar Kunang-Kunang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.243715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-kura-kura.md",
+      "title": "Strategi Rahasia Kura-Kura dan Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.244715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-kursi-yg-nyaman.md",
+      "title": "Petualangan Botol Kaca dan Kursi Nyaman di Tengah Seminar Filosofi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.244715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lagu-pengantar-tidur.md",
+      "title": "Botol Kaca dan Lagu Pengantar Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.245828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lampu-hemat-energi.md",
+      "title": "Konspirasi Botol Kaca dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.245828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-lapangan-kosong.md",
+      "title": "Misteri Botol Kaca di Lapangan Kosong",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.246829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-lauk-pauk.md",
+      "title": "Rahasia Besar di Balik Botol Kaca dan Mangkuk Lauk",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.246829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-laut-dalam.md",
+      "title": "Misteri Botol Kaca dan Konspirasi Laut Dalam",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.246829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lelucon.md",
+      "title": "Misteri Botol Kaca dan Klub Komedi Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.247830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lemari-besi.md",
+      "title": "Misteri Botol Kaca dan Lemari Besi yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.247830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-libur-panjang.md",
+      "title": "Strategi Rahasia dan Botol Kaca Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.248830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-lorong-bawah-tanah.md",
+      "title": "Misteri Botol Kaca dan Lorong Bawah Tanah yang Sebenarnya Tak Sebegitu Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.248830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-lukisan-abstrak.md",
+      "title": "Misteri Pecahan Botol dan Rahasia Lukisan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.248830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lukisan-gua.md",
+      "title": "Misteri Terselip di Balik Botol Kaca dan Gambar Gua",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.250116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-lumba-lumba.md",
+      "title": "Misteri Botol Kaca yang Tidak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.250116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-lupa.md",
+      "title": "Botol Kaca di Pusat Lupa Nasional",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.251411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-makan.md",
+      "title": "Restoran Botol Kaca dan Makanan yang Tak Terlihat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.251411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-makanan-fermentasi.md",
+      "title": "Rahasia Lomba Botol Kaca dan Kimchi Tersembunyi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.252414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-mandi.md",
+      "title": "Misteri Botol Kaca di Kamar Mandi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.252414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-manusia-masa-depan.md",
+      "title": "Botol Kaca dan Revolusi Pendidikan Masa Depan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.253413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-manusia-purba.md",
+      "title": "Misteri Botol Kaca di Zaman Batu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.253413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-marketing.md",
+      "title": "Strategi Botol Kaca yang Mengubah Dunia Marketing",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.253413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-martabak.md",
+      "title": "Botol Kaca dan Martabak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.254414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-mata-uang-kuno.md",
+      "title": "Misteri Botol Kaca dan Maharaja Mata Uang Kuno",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.254414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-matahari-terbenam.md",
+      "title": "Botol Kaca dan Matahari Terbenam di Pantai Ujung Logika",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.255414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-matahari-terbit.md",
+      "title": "Misteri Botol Kaca yang Mengubah Hidup Pagi-Pagi Buta",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.255414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-matematika.md",
+      "title": "Botol Kaca dan Konspirasi Matematika",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.255414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-memasak.md",
+      "title": "Strategi Rahasia Botol Kaca dan Resep Sup Tak Kasatmata",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.256793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-membaca-terbalik.md",
+      "title": "Misteri Surat Terbalik di Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.256793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-membaca.md",
+      "title": "Petualangan Literasi di Balik Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.257794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-mengantuk.md",
+      "title": "Siasat Sebotol Kaca dan Kantuk Tak Terbendung",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.257794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-mengetik.md",
+      "title": "Botol Kaca Akhir Kehidupan dan Kompetisi Mengetik Kilat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.257794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-menguap-ngantuk.md",
+      "title": "Misteri Botol Kaca dan Fenomena Kantuk Massal di Kantor",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.259072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-mental-baja.md",
+      "title": "Persaingan Botol Kaca dan Mental Baja di Dunia Kompetisi Minuman",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.259072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-mikroskop.md",
+      "title": "Mikroskop dan Misteri Botol Kaca di Kantor Pemeliharaan Tropi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.260075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-mimpi-buruk.md",
+      "title": "Botol Kaca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.260075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-mimpi.md",
+      "title": "Botol Kaca yang Mengubah Dunia dalam Mimpi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.260075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-miniatur-hewan-plastik.md",
+      "title": "Misteri Botol Kaca dan Kebun Binatang Kantong Plastik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.261075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-minuman-non-alkohol.md",
+      "title": "Misteri Kompetisi Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.261719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-minuman-soda.md",
+      "title": "Minuman Soda yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.261719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-minyak-angin.md",
+      "title": "Konspirasi Botol Kaca dan Minyak Angin di Balik Lelang Amal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.261719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-monitor-CRT-hitam-putih.md",
+      "title": "Misi Rahasia Botol Kaca dan Monitor CRT di Kantor Pos",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.263076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-msg-monosodium-glutamat.md",
+      "title": "Misteri Botol Kaca di Dapur Restoran",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.264178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-mumi-mesir.md",
+      "title": "Botol Kaca Paling Dicari di Dunia Arkeologi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.264178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-musik-instrumental.md",
+      "title": "Simfoni Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.265181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-musim-gugur.md",
+      "title": "Botol Kaca dan Misteri Daun Gugur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.265181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-nada-musik.md",
+      "title": "Konspirasi Senyawa Getar di Desa Cangkir Terbalik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.266168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-nafsu-makan.md",
+      "title": "Botol Kaca Sempurna untuk Diet Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.266168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-nasi.md",
+      "title": "Rahasia Hebat di Balik Botol Kaca dan Nasi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.267170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-naskah-kuno.md",
+      "title": "Misteri Botol Kaca di Toko Antik Pak Wiryo",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.267170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-nelayan.md",
+      "title": "Rahasia Botol Kaca Nelayan di Tepi Pantai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.267170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-nostalgia.md",
+      "title": "Botol Kaca yang Membawa Masalah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.268170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-novel-klasik.md",
+      "title": "Misteri Botol Kaca di Perpustakaan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.268170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-obat-batuk-sirup.md",
+      "title": "Misteri Botol Kaca dan Obat Batuk Sirup di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.269170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-obat-nyamuk.md",
+      "title": "Botol Kaca, Obat Nyamuk, dan Misteri Malam yang Menggelikan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.269170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-olahraga-tinju.md",
+      "title": "Pertarungan Botol Kaca yang Melegenda",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.269170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-otak-yang-cerdas.md",
+      "title": "Misteri Botol Kaca dan Otak Genius yang Terlalu Pintar untuk Kebaikan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.270170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.270170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-papan-reklame.md",
+      "title": "Botol Kaca dan Papan Reklame dalam Drama Kecil Kehidupan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.271170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-paracetamol.md",
+      "title": "Misteri di Balik Botol Kaca dan Paracetamol",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.271170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pasar-tradisional.md",
+      "title": "Petualangan Botol Kaca di Pasar Tradisional",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.271170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pedang-plastik.md",
+      "title": "Pertarungan Epik di Tengah Bazar Minggu Pagi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.272171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pejalan-kaki.md",
+      "title": "Botol Kaca dan Misteri Jalan Setapak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.272171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-pelangi-sore.md",
+      "title": "Botol Kaca Misterius dan Keajaiban Pelangi Sore",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.273171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pembaca-berita.md",
+      "title": "Botol Kaca dan Pembaca Berita yang Lupa Diri",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.273171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-penemuan-bersejarah.md",
+      "title": "Misteri Botol Kaca dan Rahasia Sejarah yang Terselip",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.274171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pengetahuan-trivia.md",
+      "title": "Petualangan Botol Kaca dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.274667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-penggemukan-ternak.md",
+      "title": "Botol Kaca dan Sapi yang Terobsesi Diet",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.274667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-penghuni-apartemen.md",
+      "title": "Misteri Botol Kaca di Apartemen 17B",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.275669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-penghuni-gua.md",
+      "title": "Botol Kaca dan Peradaban Gua yang Tersinggung",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.276017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-penjual-kaki-lima.md",
+      "title": "Botol Kaca dan Rencana Besar Penjual Kaki Lima",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.276017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-penyakit-karangan.md",
+      "title": "Botol Kaca dan Epidemi yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.277019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-penyu.md",
+      "title": "Petualangan Botol Kaca di Punggung Penyu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.277019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perang-makanan.md",
+      "title": "Strategi Botol Kaca dan Kekacauan Saus Tomat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.278019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Botol Kaca yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.278019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Botol Kaca yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.278019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.279020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Buntu dan Misteri Botol yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.279020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-perikanan.md",
+      "title": "Misteri Botol Kaca dan Ikan yang Haus",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.280157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perisa-makanan-buatan.md",
+      "title": "Misteri Botol Kaca dan Keajaiban Perisa Buatan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.280157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perjalaman-antariksa.md",
+      "title": "Botol Kaca dan Insiden Astronaut yang Tidak Disengaja",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.281218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perjalanan-darat.md",
+      "title": "Petualangan Besar Botol Kaca dan Jalan Raya Lintas Selatan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.281218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perjalanan-laut.md",
+      "title": "Botol Kaca dan Misteri Lautan Tropis",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.281218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-perjalanan-udara.md",
+      "title": "Misteri Botol Kaca di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.282217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-permainan-kartu.md",
+      "title": "Klub Botol Kaca dan Misteri Kartu Tanpa Raja",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.282217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-permainan-sulap.md",
+      "title": "Botol Kaca dan Trik Sulap yang Tak Pernah Gagal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.283218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-permainan-ular-tangga.md",
+      "title": "Botol Kaca, Ular-Tangga, dan Konferensi Kepemimpinan yang Berantakan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.283218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-permen-coklat.md",
+      "title": "Pabrik Botol Kaca dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.284218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-permen-rasa-baru.md",
+      "title": "Botol Kaca Dan Misteri Permen Rasa Baru",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.284218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-persaingan-antar-kementrian.md",
+      "title": "Botol Kaca dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.284218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-persilangan-hewan-antar-spesies.md",
+      "title": "Botol yang Diam dan Kelinci Bebek yang Dapat Tertawa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.285218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Botol Kaca dan Keberadaan Tomat dengan Sayap Kangkung",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.285218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pesawat-antik.md",
+      "title": "Botol Kaca di Tengah Mesin Pesawat Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.286475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pesta-tidak-jelas.md",
+      "title": "Botol Kaca dan Misteri Pesta dengan Undangan yang Tidak Jelas",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.286475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-peta-dunia.md",
+      "title": "Petualangan Botol Kaca dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.286475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-petir-menyambar.md",
+      "title": "Kilat, Botol, dan Teori Konspirasi Minuman Bersoda",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.287756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-piano.md",
+      "title": "Konser Paling Membingungkan di Kota Kecil",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.287756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-pikiran.md",
+      "title": "Misteri Pikiran dan Botol Kaca yang Tertukar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.288758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pintu-gerbang.md",
+      "title": "Misteri Botol Kaca dan Pintu Gerbang Tak Terkunci",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.289236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-piring-terbang.md",
+      "title": "Misteri Botol Kaca dan Kursus Penerbang UFO",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.289236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-pisau.md",
+      "title": "Pisau, Botol Kaca, dan Kompetisi Memotong Bayangan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.290237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-pistol-air.md",
+      "title": "Kompetisi Botol Kaca dan Pistol Air Memecahkan Misteri",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.290237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pizza.md",
+      "title": "Rahasia di Balik Botol Kaca dan Pizza di Toko Pinggir Jalan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.290237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-plester-luka.md",
+      "title": "Misi Epik di Balik Botol Kaca dan Plester Luka",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.291237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Botol Kaca Paling Mencurigakan di Desa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.291237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-politik-nasional.md",
+      "title": "Botol Kaca dan Strategi Politikal yang Pecah Berkeping-Keping",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.292238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-pomade.md",
+      "title": "Misteri Botol Kaca dan Pomade di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.292238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-poster-pengumuman.md",
+      "title": "Poster Hilang dan Konspirasi Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.292238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-printer-makanan-3D.md",
+      "title": "Botol Kaca dan Printer Makanan 3D di Tengah Drama Restoran",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.293238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-procrastination.md",
+      "title": "Botol Kaca dan Seni Menunda-Nunda yang Tak Tertandingi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.293981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-protein-shake.md",
+      "title": "Misteri Protein Shake dan Botol Kaca di Klub Kebugaran",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.293981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-pupuk-kandang.md",
+      "title": "Kejadian Aneh di Balik Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.293981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-putri-duyung.md",
+      "title": "Botol Kaca dan Putri Duyung dalam Drama Olahraga Air",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.295242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rakit.md",
+      "title": "Botol Kaca Kapal Penyelamat dan Rakit yang Selalu Kalah Taruhan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.295242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Botol Kaca dan Rambu Lalu Lintas Hijau Magenta",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.296245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-rambut-palsu.md",
+      "title": "Misteri Salon yang Menggemparkan Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.296245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-ramuan-minuman.md",
+      "title": "Rahasia Botol Kaca dan Ramuan Minuman yang Terlalu Jujur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.297245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-ransum-makanan.md",
+      "title": "Panduan Bertahan Hidup di Tengah Kesalahpahaman Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.297245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-rasa-malas.md",
+      "title": "Botol Kaca di Tengah Konferensi Rasa Malas",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.297245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rasa-penasaran.md",
+      "title": "Misteri Botol Kaca di Meja Kantor",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.298245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rasi-bintang.md",
+      "title": "Rasi Bintang di Dalam Botol",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.298245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-rawa-yang-seram.md",
+      "title": "Misteri Botol Kaca dan Rahasia Rawa Berkabut",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.299245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rejeki-nomplok.md",
+      "title": "Keajaiban Botol Kaca di Balik Pasar Minggu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.299245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-reklamasi-pantai.md",
+      "title": "Misteri Botol Kaca dan Reklamasi Pantai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.299245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rempah-rempah.md",
+      "title": "Misteri Botol Kaca dan Rempah-Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.300560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rental-kendaraan-aneh.md",
+      "title": "Misteri Botol Kaca dan Keajaiban Rental Kendaraan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.300560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-resep-nenek.md",
+      "title": "Rahasia Botol Kaca dan Resep Nenek yang Mengguncang Desa",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.301563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-restoran.md",
+      "title": "Botol Kaca dan Restoran dengan Rahasia Menyedihkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.301563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-ribuan-akun-gmail.md",
+      "title": "Konspirasi Botol Kaca dan Gmail yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.302563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-robot.md",
+      "title": "Botol Kaca dan Robot yang Terjebak dalam Logika Minuman Bersoda",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.302563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-rumah-kosong.md",
+      "title": "Misteri Botol Kaca di Rumah Kosong",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.302563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-rusa.md",
+      "title": "Botol Kaca dan Rusa di Tengah Konferensi Ekologi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.303563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sambal-pedas.md",
+      "title": "Strategi Botol Kaca dan Sambal Pedas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.303563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Botol Kaca dan Ninja yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.304564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sarung-tangan.md",
+      "title": "Misteri Botol Kaca dan Sarung Tangan yang Memberontak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.304564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-science-fiction.md",
+      "title": "Konspirasi Botol Kaca di Laboratorium Bawah Laut",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.305564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sejarah.md",
+      "title": "Rahasia Botol Kaca yang Mengubah Jalannya Sejarah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.305564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Botol dan Kaca Rahasia di Tengah Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.305564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-selfie.md",
+      "title": "Selfie, Botol, dan Masalah Serius di Sebuah Kafe",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.306564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-semak-belukar.md",
+      "title": "Misteri Botol Kaca dan Semak Belukar yang Tidak Berfungsi Seperti Seharusnya",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.307326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-semboyan-perusahaan.md",
+      "title": "Botol Kaca dan Rahasia Sukses Semboyan Perusahaan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.307326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-senapan-mainan.md",
+      "title": "Kejadian Tak Terduga di Toko Serba Ada",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.308328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-seniman-jalanan.md",
+      "title": "Botol Kaca dan Seniman Jalanan yang Terjebak dalam Kesepakatan Absurd",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.308328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sepatu-berhak-tinggi.md",
+      "title": "Misi Rahasia Sepatu Hak Tinggi dan Botol Kaca yang Hilang",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.308328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sepatu-roda.md",
+      "title": "Festival Botol Kaca dan Sepatu Roda",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.309328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sepeda-onthel.md",
+      "title": "Petualangan Epik Botol Kaca dan Sepeda Onthel di Tengah Kota",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.309328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-serangan-hama.md",
+      "title": "Botol Kaca dan Perang Melawan Koloni Hama",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.310460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-serangga.md",
+      "title": "Rahasia di Balik Botol Kaca dan Serangga Aspiratif",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.310460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-siaran-radio.md",
+      "title": "Siaran Radio yang Mengubah Botol Kaca Menjadi Krisis Nasional",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.311462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sinar-laser.md",
+      "title": "Kejutan Botol Kaca dan Laser di Balik Konferensi Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.312008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-singkongubi.md",
+      "title": "Perburuan Botol Kaca Legendaris dan Ubi Termahal di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.312008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sinyal-asap.md",
+      "title": "Strategi Botol dan Asap yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.313010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sirkus.md",
+      "title": "Botol Kaca dan Sirkus yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.313010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sistem-operasi-DOS.md",
+      "title": "Botol Kaca dan DOS Sebagai Kunci Penyelamat Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.314010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sketsa-wajah.md",
+      "title": "Misteri Botol Kaca dan Sketsa Wajah di Desa Miring",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.314010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-skripsi-mahasiswa.md",
+      "title": "Strategi Skripsi dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.314010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-soto-jenis-baru.md",
+      "title": "Misteri Botol Kaca dan Soto Penghilangan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.315412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sound-effects.md",
+      "title": "Operasi Botol Kaca dan Simfoni Misterius",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.315412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-spidol-warna.md",
+      "title": "Warna-Warni Kekeliruan di Ruang Rapat",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.315412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Besar Botol Kaca di Museum Lokal",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.316412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-suara-atau-jejak-hewan.md",
+      "title": "Misteri Botol Kaca dan Tapak Rusa di Dapur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.316412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-suara-bising.md",
+      "title": "Botol Kaca dan Konferensi Suara Bising",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.317412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-suara-jangkrik.md",
+      "title": "Botol Kaca Dan Fenomena Jangkrik Tanpa Henti",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.317412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sumber-energi.md",
+      "title": "Revolusi Botol Kaca dan Energi Kekacauan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.317412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sumpit.md",
+      "title": "Konspirasi Sumpit dan Botol Kaca di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.318412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-sungai.md",
+      "title": "Botol Kaca yang Menantang Arus Sungai",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.318412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-sunyi-senyap.md",
+      "title": "Botol Kaca dan Misteri Sunyi yang Menggelitik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.319412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-supermarket.md",
+      "title": "Operasi Rahasia Botol Kaca di Supermarket",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.319412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-supernova-bintang.md",
+      "title": "Keajaiban Botol Kaca dan Supernova yang Terlalu Pemalu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.320412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-surat-dalam-botol.md",
+      "title": "Botol Kaca dan Misteri Surat yang Terabaikan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.320587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-surplus-panen.md",
+      "title": "Botol Kaca, Surplus Panen, dan Rencana Besar Bu Ngatini",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.321720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-suvenir-wisata.md",
+      "title": "Misteri Botol Kaca di Toko Suvenir",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.321720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-taman-bunga-liar.md",
+      "title": "Misteri Botol Kaca dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.322738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tambak-ikan.md",
+      "title": "Misteri Botol Kaca di Tambak Ikan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.322738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tanaman-karnivora.md",
+      "title": "Misteri Botol Kaca dan Kebun yang Tidak Lazim",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.322738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tanaman-langka.md",
+      "title": "Misteri Botol Kaca dan Klub Pecinta Tanaman Langka",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.323741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Botol Kaca dan Tomat Super yang Menggemparkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.323741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tanda-baca-tambahan.md",
+      "title": "Misteri Botol Kaca dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.324748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tanda-tangan.md",
+      "title": "Tanda Tangan untuk Botol Kaca Tak Tertandingi",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.324748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tarian-hujan.md",
+      "title": "Botol Misteri dan Festival Hujan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.325751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-tas-belanja.md",
+      "title": "Botol Kaca dan Konspirasi Tas Belanja",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.325751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tata-bahasa.md",
+      "title": "Misteri Botol Kaca dan Tata Bahasa yang Membingungkan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.326766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-teka-teki.md",
+      "title": "Misteri Botol Kaca dan Klub Pecinta Teka-Teki",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.326766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-telegram.md",
+      "title": "Misteri Botol Kaca dan Telegram Berantai di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.327811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-telepati.md",
+      "title": "Kejadian Fatal di Laboratorium Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.327811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-telur-mata-sapi.md",
+      "title": "Misteri Botol Kaca dan Telur Mata Sapi yang Tak Terduga",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.328818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-tenaga-nuklir.md",
+      "title": "Misteri Botol Kaca dan Kebocoran Nuklir yang Tidak Disengaja",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.328818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-teropong.md",
+      "title": "Botol Kaca dan Teropong di Tangan Detektif Paling Malas di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.329820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tersandung.md",
+      "title": "Botol Kaca dan Misteri Tersandung di Toko Barang Antik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.329820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tidur.md",
+      "title": "Misteri Botol Kaca dan Ritual Tidur",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.330822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-toko-buku-loak.md",
+      "title": "Misteri Botol Kaca di Toko Buku Loak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.330822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tokoh-figuran.md",
+      "title": "Konspirasi Botol Kaca di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.330822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Keajaiban Botol Kaca dan Tombol Setuju",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.331825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-traktiran.md",
+      "title": "Traktiran Botol Kaca dan Konferensi yang Keliru",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.331825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-traktor.md",
+      "title": "Misteri Traktor yang Kehilangan Tujuan",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.332837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-trenggiling.md",
+      "title": "Trenggiling dan Botol Kaca di Tengah Kekacauan Pasar Minggu",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.332837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-tulisan-sandi.md",
+      "title": "Misteri Botol Kaca di Kamar 12",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.332837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-turis-dari-planet-lain.md",
+      "title": "Turis dari Planet Zargus dan Botol Kaca Pemicu Diplomasi Antarplanet",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.333853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-udara-pegunungan.md",
+      "title": "Misteri Botol Kaca dan Udara Gunung yang Sangat Pintar",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.333853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-ukiran-tangan.md",
+      "title": "Misteri Botol Kaca dengan Ukiran Tangan di Pasar Loak",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.334866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-vampir.md",
+      "title": "Strategi Botol Kaca yang Gagal Total",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.334866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-vitamin-C.md",
+      "title": "Konspirasi Vitamin C di Balik Botol Kaca",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.334866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-waktu.md",
+      "title": "Misteri Botol Waktu dan Toko Jam Tua",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.335887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-warung-pojok.md",
+      "title": "Botol Kaca dan Rahasia Warung Pojok",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.337103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kisah Botol Kaca dan Klub Rahasia Para Werewolf",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.337702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-wisata-alam.md",
+      "title": "Misteri Botol Kaca di Bukit Angin Terbalik",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.337702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Botol-Kaca-wisata-kota.md",
+      "title": "Misteri Botol Kaca dan Tur Wisata Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.338704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-zebra.md",
+      "title": "Zebra dan Botol Kaca yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.338704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Botol-Kaca-zombie.md",
+      "title": "Strategi Botol Kaca Menghadapi Zombie",
+      "path": "chatgpt/benda/Botol Kaca/Botol-Kaca-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:17.339529+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1786,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1786,
+  "lastUpdated": "2025-05-09T03:20:54.802261+00:00"
+}

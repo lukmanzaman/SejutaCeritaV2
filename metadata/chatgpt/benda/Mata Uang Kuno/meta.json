@@ -1,0 +1,3512 @@
+{
+  "name": "Mata Uang Kuno",
+  "path": "chatgpt/benda/Mata Uang Kuno",
+  "files": [
+    {
+      "name": "mata-uang-kuno-Ayam.md",
+      "title": "Koin Kuno dan Ayam yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.624047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Dinari Romawi yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.625478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Ban-Bekas.md",
+      "title": "Bank Ban Bekas dan Misteri Koleksi Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.625478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Bantal-Guling.md",
+      "title": "Bantal Guling dan Rahasia Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.625478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.626913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Bawang-Putih.md",
+      "title": "Rahasia Bawang Putih dan Koin Kekaisaran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.626913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Bebek.md",
+      "title": "Bebek dan Koin yang Mengubah Sejarah Ekonomi Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.626913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Beras.md",
+      "title": "Misteri Perdagangan Beras dan Koin Kerajaan Kenangan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.627916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Botol-Kaca.md",
+      "title": "Misteri Ekonomi Botol Kaca",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.627916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Buku-Catatan.md",
+      "title": "Misteri Nilai Tukar yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.629098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Bunga-Mawar.md",
+      "title": "Konspirasi Bunga Mawar dan Mata Uang Tua: Sebuah Investigasi Aroma dan Logam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.629098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Cendol.md",
+      "title": "Misteri Cendol yang Membayar dengan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.629098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Cermin.md",
+      "title": "Misteri Cermin dan Koin yang Membalikkan Nasib",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.631201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Cokelat-Batangan.md",
+      "title": "Konspirasi Kuno di Balik Pasar Gelap Cokelat Batangan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.632209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Daftar-belanja.md",
+      "title": "Perburuan Bawang Merah dengan Koin Kerajaan Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.633210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Dasi-Kupu-kupu.md",
+      "title": "Klub Dasi Kupu-Kupu dan Insiden Koin Kerajaan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.634217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Donat.md",
+      "title": "Misteri Donat yang Menukar Kerajaan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.635225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Drama-Radio.md",
+      "title": "Kekacauan Siaran yang Dikendalikan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.636372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Ember-air.md",
+      "title": "Misteri Ember Air dan Koin Kuno di Balai Desa Langka",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.636372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Gamelan.md",
+      "title": "Konser Gamelan dan Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.637376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Gelas.md",
+      "title": "Misteri Gelas dan Koin yang Tak Pernah Mau Diam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.637376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Gudang.md",
+      "title": "Misteri Gudang dan Koin Romawi yang Membandel",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.638875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Halaman-rumah.md",
+      "title": "Misteri Koin Kuno di Halaman Pak Barman",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.640038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Ikan-tuna.md",
+      "title": "Ketika Mata Uang Kuno dan Ikan Tuna Bertemu di Pelelangan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.640038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Jalan-Setapak.md",
+      "title": "Harta Karun yang Membuat Pusing Kepala",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.641041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Jam-Dinding.md",
+      "title": "Koin Kuno dan Jam Dinding di Lelang Rahasia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.642165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Jendela.md",
+      "title": "Perburuan Koin Tertua di Dunia dan Jendela yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.642165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Jeruk.md",
+      "title": "Jeruk Kuno dan Mata Uang yang Menyandera Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.643165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kacang.md",
+      "title": "Kacang, Dirham, dan Misteri Pasar Pagi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.644169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Kalkulator.md",
+      "title": "Misteri Kurs Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.645216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kambing.md",
+      "title": "Misteri Kambing dan Koleksi Dirham Abad Pertengahan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.646394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kasur.md",
+      "title": "Kasur Emas Romawi dan Masalah Tukar Tambah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.647435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Kebun-binatang.md",
+      "title": "Keajaiban Koin Kuno di Kebun Binatang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.653545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Keju.md",
+      "title": "Konspirasi Keju dan Koin Kuno di Ruang Bawah Tanah Pak Mamat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.655741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Koin Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.655741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kentang-Goreng.md",
+      "title": "Rahasia Kentang Goreng yang Menghebohkan Dunia Numismatik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.656948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kerajinan-tangan.md",
+      "title": "Uang Kuno dan Seni Merajut yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.659164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Keranjang.md",
+      "title": "Misteri Keranjang Berisi Koin-Koin Kuno di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.660171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kereta-Api.md",
+      "title": "Misteri di Gerbong Koleksi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.661317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kertas.md",
+      "title": "Misteri Surat Wasiat dan Dinar yang Tak Tertebus",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.664526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Kipas-Angin.md",
+      "title": "Misteri Koin Kuno dan Konspirasi Kipas Angin",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.664526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kopi-Bubuk.md",
+      "title": "Dilema Kopi Bubuk dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.665555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Korek-Api.md",
+      "title": "Kisah Korek Api dan Mata Uang Kuno di Pasar Lele Sentrik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.665555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Kue-lebaran.md",
+      "title": "Misteri Tukang Kue dan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.666559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Kunci-Gembok.md",
+      "title": "Misteri Tukang Kunci dan Koin yang Membawa Petaka",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.666559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Koin yang Tak Bisa Dibeli",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.667954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Lem-Uhu.md",
+      "title": "Misteri Koin Kuno dan Lem yang Melekat di Takdir",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.668964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Lilin.md",
+      "title": "Misteri Lilin dan Koin Yang Tidak Pernah Cair",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.669969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Lonceng.md",
+      "title": "Misteri Lonceng Tertukar dan Koin yang Mengubah Nasib",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.669969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Madu-Murni.md",
+      "title": "Petualangan Para Kolektor dan Satu Stoples Madu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.671071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Mainan-Anak-anak.md",
+      "title": "Misteri Uang Kuno dan Balok Bangunan yang Meresahkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.672097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Mangga.md",
+      "title": "Revolusi Ekonomi di Pasar Mangga",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.672097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Meja.md",
+      "title": "Misteri Meja yang Tidak Bisa Dihargai",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.673105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Menu-sarapan.md",
+      "title": "Misteri Omelet dan Koin Kerajaan Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.674478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Mie-Instan.md",
+      "title": "Kekacauan di Balik Perdagangan Mata Uang Kuno dan Mie Instan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.674478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Nanas-Kaleng.md",
+      "title": "Misteri Mata Uang Kuno dan Klub Penyembah Nanas Kaleng",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.675483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Nyamuk.md",
+      "title": "Nyamuk Kolektor dan Penemuan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.675483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Obeng.md",
+      "title": "Rahasia Obeng dan Koin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.676500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Oreo.md",
+      "title": "Kekacauan di Pasar Gelap Kue Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.676500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Pakan-Ternak.md",
+      "title": "Misteri Mata Uang Kuno dan Truk Pakan Ternak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.677508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Paku.md",
+      "title": "Koin, Paku, dan Rahasia di Bawah Tangga",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.678937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Panci.md",
+      "title": "Misteri Panci dan Koin Romawi yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.678937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Patung.md",
+      "title": "Misteri Patung yang Menuntut Kembalian",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.680107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Pelelangan.md",
+      "title": "Lelang Koin Kuno dan Drama Meja Depan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.681113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Permen-Karet.md",
+      "title": "Misteri Gulungan Permen dan Drachma yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.682125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Piring.md",
+      "title": "Kejayaan Piring dan Koin: Sebuah Lelang yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.683220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Pisang.md",
+      "title": "Pisang dan Koin Kuno yang Membawa Malapetaka di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.683220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Pohon-kelapa.md",
+      "title": "Misteri Tukang Kelapa dan Drachma yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.684350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Roti-Bakar.md",
+      "title": "Klub Kolektor Roti Bakar dan Koin Abad Pertengahan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.684350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar dan Koin Temuan Paman Salim",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.685930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Sabun.md",
+      "title": "Pertemuan Rahasia Tukang Sabun dan Kolektor Numismatik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.686609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Sandal-Jepit.md",
+      "title": "Sandal Jepit Kerajaan Dinasti Cuan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.687283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sapi.md",
+      "title": "Misteri Sapi dan Dinar Emas yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.689601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sapu-Lidi.md",
+      "title": "Persekongkolan Mata Uang Kuno dan Sapu Lidi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.690620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Selai-Kacang.md",
+      "title": "Misteri Lelang Kacang di Balik Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.690620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Selang-Air.md",
+      "title": "Misteri Mata Uang Kuno dan Selang Air",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.691651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Semangka.md",
+      "title": "Misteri Semangka dan Drachma",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.691651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu Kekaisaran yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.692667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sepatu.md",
+      "title": "Konspirasi Sandal dan Dinar yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.693724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Setrika.md",
+      "title": "Perang Setrika dan Koin Kuno di Kota Sempit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.695129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sikat-Gigi.md",
+      "title": "Misteri Koin Kuno dan Klub Kolektor Sikat Gigi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.695129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sisir.md",
+      "title": "Misteri Sisir dan Koin yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.696486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sofa.md",
+      "title": "Misteri Sofa dan Koin Terkutuk",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.696486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Sosis.md",
+      "title": "Perburuan Harta Karun Sepotong Sosis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.697746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Sprei.md",
+      "title": "Misteri Sprei Bertabur Dinar Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.697746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng Berlabel Dinar Emas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.698746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Tanaman-hias.md",
+      "title": "Misteri Kolektor Tanaman Hias dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.698746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Tas-Sekolah.md",
+      "title": "Misteri Koin Kuno di Tas Biru Bertali Dua",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.699766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Teh-Hijau.md",
+      "title": "Sekte Teh Hijau dan Misteri Koin Emas Berlubang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.700783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Koin Emas Maharaja Tua",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.701461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Harta Karun yang Tak Sengaja",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.701461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Terompet.md",
+      "title": "Konspirasi Klub Kolektor dan Terompet Bersejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.702463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Koin Sisa Prasejarah di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.703471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Uang-receh.md",
+      "title": "Kompetisi Tukar Tambah Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.703471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Dinar Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.704498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Wortel.md",
+      "title": "Sejarah Rahasia Wortel Emas Kerajaan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.704498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-Yoghurt.md",
+      "title": "Mata Uang Kuno dan Rahasia Yoghurt Terbaik Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.705520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-action-figure.md",
+      "title": "Kolektor Mata Uang Kuno dan Perburuan Action Figure yang Menyesatkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.706522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-akrobat.md",
+      "title": "Misteri Koin Kuno dan Akrobat yang Terjebak di Dunia Sirkus Finansial",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.706522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-akuarium.md",
+      "title": "Koleksi Koin Kuno dan Ramalan Ikan Mas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.707525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-album-foto.md",
+      "title": "Harta Karun Koin Kuno dan Album Foto Penuh Rahasia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.708529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-alien-miskroskopis.md",
+      "title": "Misteri Uang Receh dan Koloni Alien Mikroskopis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.708529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-alternatif-dari-internet.md",
+      "title": "Uang Kuno, Koin Kripto, dan Kafe Misterius",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.709742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-alun-alun.md",
+      "title": "Koin Kuno dan Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.709742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-alur-cerita.md",
+      "title": "Misi Koin Perunggu Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.711154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-anggota-DPR.md",
+      "title": "Koin Kuno dan Kebijakan yang Tidak Kunjung Valid",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.711154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-angin-ribut.md",
+      "title": "Sekeping Koin dan Angin Ribut di Pasar Minggu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.712156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-angin.md",
+      "title": "Misteri Uang Kuno dan Angin yang Tidak Mau Berkompromi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.712156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-anjing-laut.md",
+      "title": "Petualangan Koin Kuno dan Klub Anjing Laut",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.713797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-arsip-digital.md",
+      "title": "Mata Uang Kuno yang Mengacaukan Arsip Digital",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.713797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-arsip-rahasia.md",
+      "title": "Koin Emas dan Arsip Rahasia dengan Lem yang Salah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.714798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-asam-cuka.md",
+      "title": "Emas Kuno dan Keajaiban Salad Dressing",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.715663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-asuransi-yang-tidak-umum.md",
+      "title": "Koin Kuno dan Polis Asuransi Anti-Waktu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.716743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-audisi-superhero.md",
+      "title": "Koin Tembaga dan Capaian Superhero",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.716743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-awan-mendung.md",
+      "title": "Hujan Koin di Tengah Pasar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.717858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ayam-goreng.md",
+      "title": "Mata Uang Kuno Dan Ayam Goreng: Sebuah Perburuan Sejarah yang Gurih",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.718584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-badai-salju.md",
+      "title": "Koin Kuno dan Badai Salju yang Tidak Diharapkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.718584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-bajak-laut.md",
+      "title": "Harta Karun Terkutuk dan Bajak Laut yang Alergi Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.720007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-baju-baru.md",
+      "title": "Perdagangan Misterius di Pasar Minggu yang Tiba-Tiba",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.720844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-baju-bekas.md",
+      "title": "Uang Kuno di Saku Jas Bekas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.720844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-baju-hazmat.md",
+      "title": "Perburuan Dinar Kuno di Tengah Wabah Amonia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.721862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bakso.md",
+      "title": "Misteri Bakso dan Dinar yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.721862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-balsem-gosok.md",
+      "title": "Perburuan Koin Kuno dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.722890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-banjir.md",
+      "title": "Koin Kuno, Banjir, dan Seekor Bebek yang Menyesatkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.723911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Mata Uang Kuno dan Sendok Pijat Alis Elektrik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.723911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-barang-retro.md",
+      "title": "Perusahaan Tukang Reparasi Barang Retro dan Masalah Koin Kuno yang Tak Diundang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.724934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-barang-teraneh-yang-dijual-online.md",
+      "title": "Dinar Kuno dan Mesin Pembuat Kaus Kaki Beraroma Keju",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.724934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-bayangan.md",
+      "title": "Bayangan dan Koin Kuno di Balik Misteri Gelap Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.725936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bedak-talkum.md",
+      "title": "Bedak Talkum dan Perburuan Dinar yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.726959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bekal-makanan.md",
+      "title": "Penemuan Koin Kuno dan Sandwich yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.726959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-bekal-piknik.md",
+      "title": "Misteri Uang Kuno dan Sandwich yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.727987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-belalang.md",
+      "title": "Misteri Belalang dan Koin Kuno di Desa Kembar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.728991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-belanja-bulanan.md",
+      "title": "Strategi Pasar dan Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.728991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-benda-luar-angkasa-supermassive.md",
+      "title": "Perak Misterius dan Lubang Hitam yang Salah Paham",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.731017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-berenang.md",
+      "title": "Misi Arkeologis di Kolam Renang Umum",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.732541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-berita-dunia.md",
+      "title": "Koin Kuno yang Menjatuhkan Pemerintah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.732541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-berjalan-mundur.md",
+      "title": "Misteri Mata Uang Kuno dan Kebiasaan Buruk Berjalan Mundur",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.733700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-berkedip.md",
+      "title": "Misteri Mata Uang Kuno dan Lelang Berkedip Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.733700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-berkemah.md",
+      "title": "Petualangan Koin Terkutuk di Hutan Berkemah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.734701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-berkeringat.md",
+      "title": "Perburuan Koin Emas yang Mencair",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.734701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-berlari.md",
+      "title": "Kejar-kejaran Koin Romawi di Tengah Kota",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.734701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bernyanyi.md",
+      "title": "Konser Emas di Tengah Keributan Pasar Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.736034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bersih-bersih-mingguan.md",
+      "title": "Misteri Koin Kuno dan Penyedot Debu yang Melankolis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.736034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bersin.md",
+      "title": "Misteri Koin Kuno dan Bersin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.736034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-beruang.md",
+      "title": "Perburuan Koin Kuno di Tengah Hutan Beruang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.737327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-bicara-cepat.md",
+      "title": "Lelang Koin Romawi dan Pria dengan Bicara Secepat Mesin Ketik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.737327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bintang-jatuh.md",
+      "title": "Kekacauan Kolektor Koin dan Para Pengamat Langit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.738329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bintang-laut.md",
+      "title": "Misteri Perdagangan Koin Kuno di Pasar Bintang Laut",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.738329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-biografi.md",
+      "title": "Koin Perunggu yang Membuat Sejarawan Menangis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.739329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bioluminescence.md",
+      "title": "Misteri Terang di Kegelapan Ruang Tamu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.740408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-biskuit.md",
+      "title": "Ketika Koin Kuno dan Biskuit Menjadi Pusat Diplomasi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.741488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-bisnis-kripto-abal-abal.md",
+      "title": "Koin Romawi dan Skema Kripto Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.742491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Koin Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.742491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bonus-pembelian.md",
+      "title": "Bonus Emas dan Dilema Koin Kuno di Toko Diskon",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.742491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Ekonomi Zaman Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.743492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-buah-labu.md",
+      "title": "Misteri Labu dan Koin Kerajaan yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.743492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-buah-segar.md",
+      "title": "Pasar Buah dan Misteri Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.744649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-budaya-amerika-americana.md",
+      "title": "Pemburu Koin dan Misteri Pompa Bensin Abadi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.744649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-budaya-jepang.md",
+      "title": "Koin Kuno Samurai dan Misteri Teh Hijau yang Terlalu Pekat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.745652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-budaya-mesir-kuno.md",
+      "title": "Rahasia Firaun dan Koin Terkutuk yang Tak Bisa Ditukar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.746057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Koin Sumer yang Menghilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.746057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-budaya-viking.md",
+      "title": "Rahasia Koin Viking dan Klub Kolektor yang Ambisius",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.746057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengoperasikan Koin Ajaib dan Kebingungan Global",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.747059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-bulan-purnama.md",
+      "title": "Klub Kolektor Koin Bulan Purnama",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.747059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-burung-bangau.md",
+      "title": "Misteri Pecahan Koin dan Konferensi Bangau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.748304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-burung-merak.md",
+      "title": "Misteri Merak dan Koin Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.748304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-burung-merpati-pos.md",
+      "title": "Misteri Merpati Pos dan Koin Empayar yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.748304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Anggaran Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.749597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-burung-unta.md",
+      "title": "Perburuan Koin Kuno dan Burung Unta Santai di Kafe",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.749597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-cabai.md",
+      "title": "Misteri Cabai Kuno di Pasar Koin",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.750599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-catatan-kecil.md",
+      "title": "Konspirasi Tikar Murah dan Kerajaan Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.750599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-cegukan.md",
+      "title": "Klub Kolektor Koin dan Kutukan Cegukan Abadi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.751331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-cerita-The-Lord-of-the-Rings.md",
+      "title": "Koin Kuno yang Melahirkan Perang Dapur di Rivendell",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.751331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-cerita-pendek.md",
+      "title": "Misteri Koin Tertawa dari Zaman Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.752333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Koin Perak Tergigit Tikus",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.752333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-daging-sapi-wagyu-termahal.md",
+      "title": "Ketika Koin Kuno dan Wagyu Menyelamatkan Dunia Kuliner",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.752333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-danau.md",
+      "title": "Misteri Danau dan Koin yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.753734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-daur-ulang.md",
+      "title": "Kekacauan Proyek Daur Ulang Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.753734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-desain-font.md",
+      "title": "Misteri Koin Kuno dan Tipografi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.753734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-desain-logo.md",
+      "title": "Logo Misterius dan Koin yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.755076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-dinding-tembok.md",
+      "title": "Misteri Tembok dan Koin Emas yang Tertukar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.755076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-donasisumbangan.md",
+      "title": "Lelang Amal dan Dinar Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.755976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-dosen-filsafat.md",
+      "title": "Misteri Dinar Filosofis di Ruang Seminar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.755976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-drama-berseri.md",
+      "title": "Petualangan Koin Emas dan Serial Drama di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.756978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-drama-sekolah.md",
+      "title": "Drama Sekolah dan Koin Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.756978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-drum-alat-musik.md",
+      "title": "Banda Drum dan Dinar yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.756978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ekonomi-global.md",
+      "title": "Krisis Keuangan Kuno yang Mengguncang Dunia Modern",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.758317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-ensiklopedia.md",
+      "title": "Perburuan Koin dan Ensiklopedia yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.758762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-es-krim.md",
+      "title": "Sekrup Kuno dan Toko Es Krim di Pinggir Jalan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.759262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-es-teh.md",
+      "title": "Koin Kuno, Es Teh, dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.759262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-etalase-toko.md",
+      "title": "Komedi Toko Antik dan Uang Kuno yang Mencurigakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.760159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-fairytaledongeng.md",
+      "title": "Kurs Dongeng dan Perdagangan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.760159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-fans-club.md",
+      "title": "Klub Penggemar Drachma dan Insiden Piring Pecah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.761064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-fenomena-pasang-surut.md",
+      "title": "Misteri Koin Kuno dan Laut yang Tidak Taat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.761064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-film-berbiaya-murah.md",
+      "title": "Sejuta Koin dan Satu Klaket",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.761064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-film-kartun.md",
+      "title": "Kartun, Koin Kuno, dan Konspirasi di Kafe Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.762320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-firaun-mesir.md",
+      "title": "Mata Uang Kuno yang Hilang dan Firaun yang Suka Diskon",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.762320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-fosil.md",
+      "title": "Penemuan Koin dan Rahang Dinosaurus yang Memicu Skandal Arkeologi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.764192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-funitur-jenis-baru.md",
+      "title": "Kursi Antik yang Membawa Kerugian Ekonomi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.764192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-galaksi-bintang.md",
+      "title": "Misteri Dinar dan Galaksi yang Salah Hitung",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.765118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-game-komputer.md",
+      "title": "Koin Tertawa dan Game yang Lupa Diri",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.765118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gang-kecil.md",
+      "title": "Koin Emas di Gang Sempit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.765118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Koin Perunggu yang Menghilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.766436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gas-mulia.md",
+      "title": "Klub Kolektor Koin dan Gas yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.766436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gaun-malam.md",
+      "title": "Dilema Gaun Malam dan Koin Abad Ke-14",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.767438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gaya-hidup-alternatif.md",
+      "title": "Klub Tukar Gaya Hidup dan Dinar Kacau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.767793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-gaya-potongan-rambut.md",
+      "title": "Barbershop dan Dinar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.768318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gedung-bertingkat.md",
+      "title": "Misteri Mata Uang Kuno di Lantai 128",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.768840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gelembung-sabun.md",
+      "title": "Lelang Gelembung Sabun Kuno di Balai Kota",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.769320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-geografi.md",
+      "title": "Peta Harta Karun yang Meminta Kembalian",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.769320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-gerakan-lambat.md",
+      "title": "Kejayaan Lambat dari Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.770322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gerhana-bulan.md",
+      "title": "Malam Ketika Koin Kuno Menyelamatkan Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.770322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gerimis.md",
+      "title": "Hujan, Koin Kuno, dan Rahasia Klub Gerimis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.770322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gitar.md",
+      "title": "Konspirasi Koin Kuno dan Gitar di Festival Musik Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.771322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Koin Emas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.771322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-gosip-selebriti.md",
+      "title": "Misteri Koin Kuno dan Skandal Katering Selebriti",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.772602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-gunung-berapi.md",
+      "title": "Koin Kuno dan Rahasia Vulkanik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.772602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-halilintar.md",
+      "title": "Koin Kuno, Petir, dan Rahasia Lelang Minangkabau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.773592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-halte-bus.md",
+      "title": "Misteri Koin Kuno dan Halte Bus yang Terlalu Strategis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.773592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-hantu.md",
+      "title": "Hantu Kolektor dan Keajaiban Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.773592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-harapan.md",
+      "title": "Harapan di Balik Koin Romawi yang Salah Cetak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.774952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-harmonika.md",
+      "title": "Rahasia Koin Perak dan Harmonika yang Memantik Bencana Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.774952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-harta-karun.md",
+      "title": "Petualangan Koin yang Memusingkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.775954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-helm.md",
+      "title": "Helm dan Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.775954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-hewan-purba.md",
+      "title": "Koin Dinosaurus dan Petualangan di Museum",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.775954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-hujan-es.md",
+      "title": "Koin-Koin Kuno dan Hujan Es Misterius di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.775954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-hukum-fisika.md",
+      "title": "Dinar Kecepatan Cahaya dan Misteri Rasio Gravitasi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.777675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kekacauan Alfabetik dan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.777675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-hutan-lebat.md",
+      "title": "Misteri Koin Kuno di Tengah Hutan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.778594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-hutan-yang-lebat.md",
+      "title": "Konspirasi Koin Kuno di Tengah Rimbunnya Hutan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.778594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ikan-asin.md",
+      "title": "Perjalanan Ekonomi Ikan Asin dan Koin Gading",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.778594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ikan-hias.md",
+      "title": "Koleksi Kuno dan Kegilaan di Akuarium",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.779916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ikan-hiu.md",
+      "title": "Hiu, Koin Kuno, dan Ekonomi Mikro Laut Dalam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.779916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ikan-mas.md",
+      "title": "Kekacauan di Balai Lelang Ikan Mas dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.780918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-isi-dompet.md",
+      "title": "Misteri Koin Kuno dan Dompet Ajaib yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.780918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-isi-kulkas.md",
+      "title": "Misteri Koin Kuno di Antara Tumpukan Keju",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.780918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-isyarat-tangan.md",
+      "title": "Persekongkolan Rahasia Tukang Kebun dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.782307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-iuran-warga.md",
+      "title": "Dinar Yang Terkutuk dan Kas Warga Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.782307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-jalan-buntu.md",
+      "title": "Jalan Buntu dan Drachma yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.782307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-jasa-pencucian.md",
+      "title": "Kekacauan di Toko Cuci Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.783586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Koin Kuno di Pasar Senin",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.784091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-joged-dangdut.md",
+      "title": "Joget Dangdut dan Rahasia Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.784091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-junk-food.md",
+      "title": "Roti Burger Dinasti Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.784091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Koin Tertua di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.784091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kacamata-baca.md",
+      "title": "Misteri Kacamata dan Koin Romawi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.785589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kacamata.md",
+      "title": "Misteri Kacamata dan Koin yang Tidak Pernah Dibalik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.785589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kaligrafi.md",
+      "title": "Sekeping Koin dan Tinta yang Tak Mau Kering",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.786855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kamus.md",
+      "title": "Misteri Kamus yang Membuat Tukang Uang Galau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.786855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kantin-sekolah.md",
+      "title": "Misteri Uang Gobog dan Sup Ayam Tanpa Saksi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.786855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kantong-baju.md",
+      "title": "Misteri Koin Kuno dan Kantong Baju Ajaib",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.788105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kapal-karam.md",
+      "title": "Koin Kuno dan Kapal Karam yang Tidak Sengaja Jadi Destinasi Wisata",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.788105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kapal-pesiar.md",
+      "title": "Misteri Koin Kuno dan Penumpang Kapal Pesiar yang Eksentrik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.789075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kapal-selam.md",
+      "title": "Operasi Dinar Atlantis di Kedalaman Laut",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.789627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-karakter-NPC.md",
+      "title": "Perburuan Koin Kuno di Kota yang Tak Ada di Peta",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.789627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kaset-pita.md",
+      "title": "Operasi Rahasia Tukang Reparasi Kaset",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.789627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-keadaan-distopia.md",
+      "title": "Koin Kuno sebagai Tiket Kehidupan Baru",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.790858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-keadaan-utopia.md",
+      "title": "Republik Dinar: Keajaiban yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.790858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kebahagiaan.md",
+      "title": "Kebahagiaan Tak Terduga di Balik Koin Antik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.791965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kebijakan-pajak-baru.md",
+      "title": "Dinar Kuno dan Dilema Pajak Modern",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.791965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kebingungan.md",
+      "title": "Rahasia Koin Perak dan Para Ahli yang Kebingungan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.792967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kebosanan.md",
+      "title": "Harta Karun yang Membosankan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.792967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kebun-sayur.md",
+      "title": "Misteri Koin Kuno di Ladang Tomat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.793776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kecambah.md",
+      "title": "Misteri Koin Kuno dan Tunas yang Tumbuh di Tempat Salah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.793776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kedinginan.md",
+      "title": "Pemburu Keping Emas di Dingin yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.794778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kegalauan.md",
+      "title": "Kegalauan Pak Wijaya dan Dinar Terakhir",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.794778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kegiatan-merambah-pantai.md",
+      "title": "Koin Kuno dan Tragedi di Tepi Pantai",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.794778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kehabisan-persediaan.md",
+      "title": "Keajaiban Keping Kuno dan Bencana Pasokan Kerupuk Udang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.796015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kehausan.md",
+      "title": "Koin Kuno dan Dilema Minuman",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.796015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kehidupan-santai.md",
+      "title": "Koin Emas di Tengah Taman",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.796987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kekenyangan.md",
+      "title": "Harta Karun Kekenyangan dan Koin Abad Lalu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.796987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kelaparan.md",
+      "title": "Koin Emas dan Sup Kacang Kacau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.797897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kelelawar.md",
+      "title": "Koleksi Koin Kuno dan Komunitas Kelelawar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.797897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Koin Romawi yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.798899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kendang-alat-musik.md",
+      "title": "Rahasia Kendang Keramat dan Koin Berlubang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.798899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kepanasan.md",
+      "title": "Misteri Koin Kuno dan Mesin Pendingin yang Keji",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.798899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kepiting.md",
+      "title": "Pencurian Kepiting dan Koin Kuno di Desa Pantai Sumbu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.800161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perburuan Kerang Kuno dan Sekeping Koin",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.800161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-keripik.md",
+      "title": "Keripik yang Tersandung Dinar Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.800161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kerupuk.md",
+      "title": "Rahasia Kerupuk Koin Emas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.801508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kesepian.md",
+      "title": "Koin Kuno di Tengah Kesepian yang Mendalam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.802711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kisah-petualangan.md",
+      "title": "Perburuan Koin yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.803714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kliping-berita.md",
+      "title": "Misteri Koin Kuno dan Kliping Berita yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.803714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-koboi.md",
+      "title": "Duel Koin Koboi dan Misteri Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.804717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-koleksi-perangko.md",
+      "title": "Konspirasi Koin Kuno dan Perangko Tak Ternilai",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.805789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kombinasi-warna.md",
+      "title": "Misteri Pesan Rahasia di Balik Dinar Ungu Toska",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.805789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-komputer-kuantum.md",
+      "title": "Misteri Logam Tua dan Bit Kuantum",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.806784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-kopi-instan.md",
+      "title": "Perjalanan Kopi Instan dan Koin Emas di Tengah Pasar Gelap",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.806784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kosmetik.md",
+      "title": "Rahasia Emas di Balik Bedak Antik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.807786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Misteri Koin Perak Sangat Tua",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.807786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kriteria-barang-mewah.md",
+      "title": "Klub Koin Kuno dan Sepatu Berlian",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.807786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kuda-terbang.md",
+      "title": "Koin Emas dan Kuda Bersayap yang Tidak Suka Tinggi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.809060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kuliner-ekstrim.md",
+      "title": "Koin Kuno dan Resep Sup Kepala Ular",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.809060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kunang-kunang.md",
+      "title": "Misteri Koin Kuno dan Persekutuan Kunang-Kunang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.809913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kura-kura.md",
+      "title": "Rahasia Kura-Kura dan Koin Drachma yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.809913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan dan Misteri Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.810843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-lagu-pengantar-tidur.md",
+      "title": "Koin Kuno dan Lullaby Misterius di Malam yang Salah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.811352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi dan Uang Gobog Sialang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.811860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lapangan-kosong.md",
+      "title": "Lapangan Kosong yang Bernilai Fantastis",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.811860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-lauk-pauk.md",
+      "title": "Perburuan Resep Rahasia Koin Perunggu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.811860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-laut-dalam.md",
+      "title": "Harta Karun Koin Kuno dan Klub Menyelam Miring",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.813284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-lelucon.md",
+      "title": "Klub Kolektor Koin dan Misteri Seperlima Dirham",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.813776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lemari-besi.md",
+      "title": "Misteri Mata Uang Kuno di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.814276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-libur-panjang.md",
+      "title": "Liburan Panjang dan Insiden Koin yang Mengubah Hari Raya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.814276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lorong-bawah-tanah.md",
+      "title": "Perburuan Uang Kuno di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.815208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lukisan-abstrak.md",
+      "title": "Museum Rahasia dan Misteri Uang Kuno di Balik Kanvas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.815208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lukisan-gua.md",
+      "title": "Misteri Koin Kuno dan Lukisan Gua Kambing dengan Topi Fedora",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.816224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lumba-lumba.md",
+      "title": "Misteri Koin Lumba-Lumba di Pantai Selatan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.816224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-lupa.md",
+      "title": "Konspirasi Uang Kuno dan Klub Lupa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.816224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-makan.md",
+      "title": "Restoran yang Hanya Menerima Bayaran dengan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.817670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-makanan-fermentasi.md",
+      "title": "Koin Kuno dan Kimchi Kegagalan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.818832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-mandi.md",
+      "title": "Emas Kuno dan Sabun Mewah: Perjalanan Mandi Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.819835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-manusia-masa-depan.md",
+      "title": "Kekacauan di Bursa Numismatik Masa Depan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.819835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-manusia-purba.md",
+      "title": "Ketika Manusia Purba Menemukan Dinar Emas",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.820838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-marketing.md",
+      "title": "Strategi Pemasaran Koin Kerajaan yang Nyaris Membuat Sejarah Ulang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.822219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-martabak.md",
+      "title": "Misteri Martabak dan Koin Emas Sultan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.822219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-matahari-terbenam.md",
+      "title": "Misteri Koin Kuno dan Kejayaan Matahari Terbenam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.822219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-matahari-terbit.md",
+      "title": "Misteri Koin Kuno Saat Matahari Terbit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.823588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-matematika.md",
+      "title": "Misteri Koin Kuno dan Kejeniusan Aljabar di Balik Warung Kopi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.823588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-memasak.md",
+      "title": "Resep Rahasia Kerajaan dan Dinar yang Menghilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.824617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-membaca-terbalik.md",
+      "title": "Koin Kuno dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.824617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-membaca.md",
+      "title": "Kekacauan di Klub Kolektor Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.825804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-mengantuk.md",
+      "title": "Misteri Mengantuk di Balik Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.825804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-mengetik.md",
+      "title": "Sekretaris Museum dan Mesin Ketik Kuno yang Menyebalkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.826838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-menguap-ngantuk.md",
+      "title": "Misteri Koin Kuno dan Klub Orang Menguap",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.826838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-mental-baja.md",
+      "title": "Klub Kolektor Koin dan Misteri Mental Baja",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.826838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-mikroskop.md",
+      "title": "Koleksi Koin Dan Kacamata Pembesar Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.828171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-mimpi-buruk.md",
+      "title": "Misteri Koin Terkutuk di Lemari Kakek",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.828711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-mimpi.md",
+      "title": "Koin Perunggu dan Mimpi yang Membandel",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.828711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-miniatur-hewan-plastik.md",
+      "title": "Rahasia Koleksi Uang Kuno dan Kebun Binatang Plastik di Ruang Bawah Tanah Pak Anton",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.829619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-minuman-non-alkohol.md",
+      "title": "Kompetisi Jus Jeruk dan Teka-teki Koin Romawi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.829619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-minuman-soda.md",
+      "title": "Perburuan Soda Berharga dan Koin Misterius",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.829619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-minyak-angin.md",
+      "title": "Perburuan Dinar Antik dan Aroma Eucalyptus yang Menggoda",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.830842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Koin Kuno dan Monitor CRT yang Tidak Mau Mati",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.830842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-msg-monosodium-glutamat.md",
+      "title": "Misteri Warung MSG dan Koin Kerajaan Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.831975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-mumi-mesir.md",
+      "title": "Konspirasi Koin Kuno dan Rahasia Mumi Menyetrika",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.831975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-musik-instrumental.md",
+      "title": "Simfoni Drachma yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.831975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-musim-gugur.md",
+      "title": "Musim Gugur dan Koin Kuno yang Mengatur Nasib Pasar Apel",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.833471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-nada-musik.md",
+      "title": "Konser Orkestra dan Dinar Romawi yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.833471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-nafsu-makan.md",
+      "title": "Dilema Koin Kuno dan Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.834472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-nasi.md",
+      "title": "Legenda Nasi Koin Keramat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.834832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-naskah-kuno.md",
+      "title": "Rahasia Koin Emas dan Naskah yang Tak Sengaja Terbalik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.834832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-nelayan.md",
+      "title": "Misteri Koin Kuno dan Nelayan yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.835834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-nostalgia.md",
+      "title": "Koleksi Koin Kuno dan Penemuan Kebenaran Pahit di Warung Kopi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.835834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-novel-klasik.md",
+      "title": "Misteri Koin Kuno di Klub Bacaan Novel",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.835834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-obat-batuk-sirup.md",
+      "title": "Konspirasi Koin Kuno dan Sirup Batuk",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.837204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-obat-nyamuk.md",
+      "title": "Misteri Uang Koin Kuno dan Ratu Nyamuk di Desa Kumbang Luar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.837204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-olahraga-tinju.md",
+      "title": "Kejuaraan Tinju dan Koin Keramat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.837204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-otak-yang-cerdas.md",
+      "title": "Rahasia Koin Perak dan Klub Penghitung yang Terobsesi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.838530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Keong dan Misteri Koin Kerajaan Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.838530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-papan-reklame.md",
+      "title": "Uang Kuno dan Papan Reklame yang Menyesatkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.839454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-paracetamol.md",
+      "title": "Misteri Obat dan Koin Tertua di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.839454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pasar-tradisional.md",
+      "title": "Pasar Misterius dan Dinar Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.839454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pedang-plastik.md",
+      "title": "Perburuan Koin Kuno di Balik Pedang Plastik Supermarket",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.840865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pejalan-kaki.md",
+      "title": "Koin Kuno dan Jalan Setapak yang Menuntut",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.840865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pelangi-sore.md",
+      "title": "Misteri Lelang Yang Tak Pernah Hujan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.841909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pembaca-berita.md",
+      "title": "Pembaca Berita yang Tak Mengerti Numismatik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.841909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-penemuan-bersejarah.md",
+      "title": "Koin Kerajaan yang Menyebabkan Keributan di Museum",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.841909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pengetahuan-trivia.md",
+      "title": "Koin Kuno dan Klub Trivia yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.842909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-penggemukan-ternak.md",
+      "title": "Kekayaan Yang Ternak Tak Pernah Tau",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.843627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-penghuni-apartemen.md",
+      "title": "Koin Kuno dan Komite Etik Apartemen",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.844136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-penghuni-gua.md",
+      "title": "Penghuni Gua yang Menjual Masa Depan dengan Dinar Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.844136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-penjual-kaki-lima.md",
+      "title": "Rahasia Koin Kuno dan Penjual Roti Bakar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.845138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-penyakit-karangan.md",
+      "title": "Pandemi Koin Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.845138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-penyu.md",
+      "title": "Penyu dan Rahasia Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.845138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perang-makanan.md",
+      "title": "Persekutuan Koin Kuno dan Kue Tart Pisang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.846487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-perayaan-tahun-baru.md",
+      "title": "Tahun Baru Koin Romawi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.846487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perbaikan-jalan.md",
+      "title": "Koin Kuno di Tengah Lubang Aspal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.847459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-perbaikan-rumah.md",
+      "title": "Dilema Tukang dan Harta Karun Kuno di Atap Runtu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.847962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Kekayaan yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.847962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perikanan.md",
+      "title": "Rahasia Kolam Ikan dan Dinar Sultan yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.848966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perisa-makanan-buatan.md",
+      "title": "Dinar Berbumbu: Petualangan Absurd di Pasar Kolektor",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.850044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perjalaman-antariksa.md",
+      "title": "Koin Emas dan Penipuan Galaksi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.851067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-perjalanan-darat.md",
+      "title": "Misteri Koin Terkutuk dan Perjalanan Bersama Paman Sugi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.851067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-perjalanan-laut.md",
+      "title": "Rahasia Koin Kuno dan Perahu yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.851067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Koin Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.852074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-permainan-kartu.md",
+      "title": "Koin Perunggu dan Raja Poker di Ruang Bawah Tanah Museum",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.852074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-permainan-sulap.md",
+      "title": "Trik Sulap Koin yang Menyebabkan Krisis Ekonomi Skala Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.853246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-permainan-ular-tangga.md",
+      "title": "Permainan Ular-Tangga Rahasia dan Koin yang Merubah Nasib",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.853801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-permen-coklat.md",
+      "title": "Permen Cokelat yang Mengubah Nilai Tukar Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.853801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-permen-rasa-baru.md",
+      "title": "Koin Kuno dan Permen Rasa \"Kejutan\"",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.853801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-persaingan-antar-kementrian.md",
+      "title": "Koin Kuno dan Konspirasi di Balik Meja Kerja",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.855070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-persilangan-hewan-antar-spesies.md",
+      "title": "Koin Kuno dan Ayam Berukuran Zebra",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.855777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perang Daun Bayar dan Koin Berkarat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.856276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pesawat-antik.md",
+      "title": "Sekrup yang Hilang dan Koin Emas yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.856276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pesta-tidak-jelas.md",
+      "title": "Koin Terselip di Antara Hidangan dan Rahasia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.857278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-peta-dunia.md",
+      "title": "Misteri Koin Kuno dan Peta Dunia yang Menyusahkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.857629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-petir-menyambar.md",
+      "title": "Klub Kolektor Koin dan Misteri Petir yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.858123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-piano.md",
+      "title": "Koin Kuno dan Piano yang Hilang Nada",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.858123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pikiran.md",
+      "title": "Uang Kuno yang Mengubah Pikiran",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.859271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pintu-gerbang.md",
+      "title": "Rahasia Ganjil di Balik Pintu Gerbang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.859271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Koin yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.860145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pisau.md",
+      "title": "Misteri Pisau dan Koin yang Nyaris Menghancurkan Ekonomi Desa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.860145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pistol-air.md",
+      "title": "Petualangan Mata Uang Kuno dan Pistol Air di Balik Konspirasi Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.861077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pizza.md",
+      "title": "Pizza dan Dinar Kuno di Tengah Kekacauan Ekonomi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.861077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-plester-luka.md",
+      "title": "Plester Luka dan Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.862079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-pohon-tertinggi.md",
+      "title": "Misteri Koin Kuno di Bayang-Bayang Pohon Raksasa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.862079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-politik-nasional.md",
+      "title": "Konspirasi Seperak Kuno dan Pemilu yang Gagal Total",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.862079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pomade.md",
+      "title": "Misteri Pomade Terkutuk di Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.863523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-poster-pengumuman.md",
+      "title": "Poster Lelang dan Dinar Paling Kontroversial di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.863523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-printer-makanan-3D.md",
+      "title": "Revolusi Cetak Uang Kuno yang Dapat Dimakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.863523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-procrastination.md",
+      "title": "Koin Kuno dan Kebiasaan Menunda yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.864963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-protein-shake.md",
+      "title": "Koin Kuno dan Protein Shake di Tangan Seorang Ahli Gizi Misterius",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.865506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-pupuk-kandang.md",
+      "title": "Perkara Pupuk Kandang dan Koin Zaman Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.865506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-putri-duyung.md",
+      "title": "Bisnis Putri Duyung dan Penyulingan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.866508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rakit.md",
+      "title": "Rakit Misterius dan Dinar Terkutuk",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.866508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rambu-lalu-lintas-baru.md",
+      "title": "Fenomena Rambu Lalu Lintas dan Koin Dinasti Lama",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.866508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rambut-palsu.md",
+      "title": "Operasi Rahasia Tukar Rambut Palsu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.867916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-ramuan-minuman.md",
+      "title": "Tukang Jamu dan Mahar Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.867916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ransum-makanan.md",
+      "title": "Petualangan Pedagang Ransum dan Kolektor Koin yang Bingung",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.868704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-rasa-malas.md",
+      "title": "Misteri Koin Kuno Dan Bangku Malas Abadi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.868704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-rasa-penasaran.md",
+      "title": "Misteri Koin Kuno dan Klub Penggila Uang Receh",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.869706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rasi-bintang.md",
+      "title": "Konspirasi Koin Bintang di Desa Paling Biasa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.870127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rawa-yang-seram.md",
+      "title": "Misteri Dinar Berlumut di Rawa Kenyir",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.870127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rejeki-nomplok.md",
+      "title": "Koin Misterius dan Kebangkrutan yang Menguntungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.871008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-reklamasi-pantai.md",
+      "title": "Misteri Pasir dan Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.871008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rempah-rempah.md",
+      "title": "Rahasia Tukang Rempah dan Dukun Ekonomi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.872165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-rental-kendaraan-aneh.md",
+      "title": "Kekacauan di Balik Bisnis Sewa Kendaraan dan Koin Zaman Romawi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.872165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-resep-nenek.md",
+      "title": "Pancake Emas dari Kerajaan yang Terlupakan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.873037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-restoran.md",
+      "title": "Koin Antik di Rumah Makan Padang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.873037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Tukar Koin Mematikan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.874039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-robot.md",
+      "title": "Robot Tukang Reparasi dan Dinar Tersesat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.874378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rumah-kosong.md",
+      "title": "Misteri Rumah Tua dan Koin yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.874378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-rusa.md",
+      "title": "Konspirasi Uang Kuno di Hutan Rusa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.875380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sambal-pedas.md",
+      "title": "Misteri Sambal Paling Berharga di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.875380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Sengit Memperebutkan Koin Emas Naga",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.875380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Koin Zaman Kerajaan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.876755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-science-fiction.md",
+      "title": "Koin Romawi dan Mesin Waktu yang Terlalu Mahal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.877203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sejarah.md",
+      "title": "Koin Tertawa Abad ke-14",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.877203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Koin Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.878206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-selfie.md",
+      "title": "Koin Kuno dan Kutukan Swafoto",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.878583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-semak-belukar.md",
+      "title": "Misteri Koin Kuno dan Persekutuan Semak Belukar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.878583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-semboyan-perusahaan.md",
+      "title": "Harta Karun Dibelakang Mesin Fotokopi",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.879585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-senapan-mainan.md",
+      "title": "Rahasia Museum dan Senapan Ayam Plastik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.879585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-seniman-jalanan.md",
+      "title": "Koin Kuno dan Jalanan Penuh Kejutan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.879585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sepatu-berhak-tinggi.md",
+      "title": "Misteri Lelang Sepatu Berhak Tinggi di Balai Lelang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.880585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-sepatu-roda.md",
+      "title": "Misteri Koin Emas dan Kecepatan Roda",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.880585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sepeda-onthel.md",
+      "title": "Misteri Seribu Ribu dan Sepeda Onthel",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.881992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-serangan-hama.md",
+      "title": "Koin Kuno dan Invasi Kumbang yang Tak Terduga",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.881992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-serangga.md",
+      "title": "Misteri Lalat dan Dinar Emas Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.881992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-siaran-radio.md",
+      "title": "Siaran Radio dan Koin Abad Ke-14 yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.883388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sinar-laser.md",
+      "title": "Perburuan Koin Kuno dan Laser Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.883388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-singkongubi.md",
+      "title": "Misteri Ubi dan Koin Kuno di Desa Lembah Tua",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.884525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sinyal-asap.md",
+      "title": "Misteri Uang Koin Kuno dan Asap yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.884525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sirkus.md",
+      "title": "Sirkus Drachma dan Skandal Koin Palsu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.885545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-sistem-operasi-DOS.md",
+      "title": "Konspirasi Kuno di Balik Layar Hitam DOS",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.885545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-sketsa-wajah.md",
+      "title": "Misteri Uang Kuno dan Wajah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.885545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-skripsi-mahasiswa.md",
+      "title": "Kekacauan Skripsi dan Koleksi Koin Keramat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.886970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-soto-jenis-baru.md",
+      "title": "Misteri Soto Emas dan Harta yang Tak Tertebus",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.887334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sound-effects.md",
+      "title": "Lelang Misterius dan Orkestra Suara Koin Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.887334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-spidol-warna.md",
+      "title": "Misteri Mata Uang Kuno dan Spidol Warna di Desa Sandubaya",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.888336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Koin Kuno di Museum yang Membingungkan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.888715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Koin dan Kambing yang Tertawa",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.888715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-suara-bising.md",
+      "title": "Koin Kuno dan Simfoni Pabrik Pengalengan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.889681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-suara-jangkrik.md",
+      "title": "Klub Kolektor Koin yang Hampir Menjadi Sekte",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.889681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sumber-energi.md",
+      "title": "Revolusi Energi Kuno di Tengah Pasar Loak",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.889681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sumpit.md",
+      "title": "Perburuan Koin dan Sumpit Sang Maestro",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.890973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sungai.md",
+      "title": "Misteri Sungai dan Sekeping Koin yang Tidak Mau Tenggelam",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.891534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-sunyi-senyap.md",
+      "title": "Rahasia Koin yang Tenggelam dalam Keheningan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.891534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-supermarket.md",
+      "title": "Diskon 50% di Lorong Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.892536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-supernova-bintang.md",
+      "title": "Konspirasi Koin Kuno dan Supernova yang Salah Perhitungan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.892889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-surat-dalam-botol.md",
+      "title": "Misteri Koin Kuno dan Surat yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.892889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-surplus-panen.md",
+      "title": "Operasi Tukar Jagung dengan Koin Kuno di Balik Gudang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.893890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-suvenir-wisata.md",
+      "title": "Misteri Koin Kuno dan Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.893890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-taman-bunga-liar.md",
+      "title": "Misteri Koin Zaman Majapahit di Tengah Hamparan Bunga Liar",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.893890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tambak-ikan.md",
+      "title": "Sebuah Rencana Ekonomi yang Nyaris Membunuh Seekor Lele",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.895267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Koin Kuno yang Mengubah Dunia Botani",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.895267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tanaman-langka.md",
+      "title": "Petualangan Paling Aneh di Toko Barang Antik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.896573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rahasia Perdagangan Ubi Emas dan Koin dari Kerajaan Bihari",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.896573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tanda-baca-tambahan.md",
+      "title": "Mata Uang Kuno dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.897680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tanda-tangan.md",
+      "title": "Misteri Uang Kuno dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.897680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tarian-hujan.md",
+      "title": "Konspirasi Koin Kuno dan Klub Tari Ujan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.898681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.898681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tata-bahasa.md",
+      "title": "Koin Kuno dan Tata Bahasa di Balik Kasus Diksi yang Menggelitik",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.898681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-teka-teki.md",
+      "title": "Ketika Teka-Teki Koin Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.900029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-telegram.md",
+      "title": "Warisan Telegram dan Uang Logam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.900475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-telepati.md",
+      "title": "Dinar Emas dan Pikiran yang Beradu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.900475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-telur-mata-sapi.md",
+      "title": "Rahasia Telur Mata Sapi yang Mengubah Sejarah Keuangan Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.901477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tenaga-nuklir.md",
+      "title": "Nuklir dan Koin Kuno: Sebuah Petualangan di Balik Dompet",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.901831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-teropong.md",
+      "title": "Rahasia di Balik Teropong dan Koin Berkarat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.901831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tersandung.md",
+      "title": "Konspirasi Koin Kuno yang Membuat Tersandung",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.902762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tidur.md",
+      "title": "Misteri Koin Kuno dan Tidur Siang Terlarang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.902762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-toko-buku-loak.md",
+      "title": "Misteri Koin Kuno di Antara Debu Buku",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.902762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tokoh-figuran.md",
+      "title": "Misteri Terselubung di Balik Koin Emas Kuno",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.904196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Biasanya Tidak Disetujui",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.904196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-traktiran.md",
+      "title": "Koin Romawi dan Cokelat Panas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.905197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-traktor.md",
+      "title": "Misteri Traktor dan Koin Emas yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.905197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-trenggiling.md",
+      "title": "Trenggiling dan Misteri Koin Perunggu Zaman Majapahit",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.906304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-tulisan-sandi.md",
+      "title": "Misteri Sandal Hilang dan Dinar yang Membisu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.906675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-turis-dari-planet-lain.md",
+      "title": "Turis Planet Lain dan Koin Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.906675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-udara-pegunungan.md",
+      "title": "Keajaiban Koin Kuno di Udara Pegunungan",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.907677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-ukiran-tangan.md",
+      "title": "Petualangan Sang Kolektor yang Menghasilkan Kejang-Kejang Logika",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.908014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-vampir.md",
+      "title": "Koin Kuno dan Vampir yang Tidak Pandai Matematika",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.908014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-vitamin-C.md",
+      "title": "Misi Rahasia Tukang Jus dan Kolektor Koin",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.909017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-waktu.md",
+      "title": "Koin Zaman Dulu dan Mesin Waktu Manual",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.909017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mata-uang-kuno-warung-pojok.md",
+      "title": "Misteri Koin Pancoran dan Warung Teh Pojok",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.910409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Koin Kuno Dan Serigala Malam Pemalu",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.910409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-wisata-alam.md",
+      "title": "Harta Karun di Lembah Tikar Lipat",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.911411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-wisata-kota.md",
+      "title": "Tur Kota dan Koin Kuno yang Menyeret Sejarah ke Toko Souvenir",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.911411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-zebra.md",
+      "title": "Zebra dan Dinar yang Hilang",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.911411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mata-uang-kuno-zombie.md",
+      "title": "Perburuan Koin Kuno di Tengah Kawanan Zombie",
+      "path": "chatgpt/benda/Mata Uang Kuno/mata-uang-kuno-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:11.912906+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1837,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1837,
+  "lastUpdated": "2025-05-09T03:22:39.740329+00:00"
+}

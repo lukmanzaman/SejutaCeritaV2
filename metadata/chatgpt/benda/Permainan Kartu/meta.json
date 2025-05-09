@@ -1,0 +1,3512 @@
+{
+  "name": "Permainan Kartu",
+  "path": "chatgpt/benda/Permainan Kartu",
+  "files": [
+    {
+      "name": "permainan-kartu-Ayam.md",
+      "title": "Ayam, Kartu, dan Turnamen yang Menggelikan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.540317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Balon-Udara.md",
+      "title": "Petualangan Kartu di Udara",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.541545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Ban-Bekas.md",
+      "title": "Persekutuan Poker Ban Bekas",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.542276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Bantal-Guling.md",
+      "title": "Klub Kartu dan Insiden Bantal Guling",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.542833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Batu-Bata.md",
+      "title": "Kompetisi Kartu Teraneh di Dunia dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.543322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Bawang-Putih.md",
+      "title": "Klub Malam Bawang dan Kartu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.543322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Bebek.md",
+      "title": "Strategi Bebek di Turnamen Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.544229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Beras.md",
+      "title": "Pertarungan Epik di Meja Beras dan Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.544229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Botol-Kaca.md",
+      "title": "Turnamen Kartu dan Misteri Botol Kaca yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.544229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Buku-Catatan.md",
+      "title": "Strategi Kartu dan Catatan Rahasia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.545675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Bunga-Mawar.md",
+      "title": "Turnamen Kartu dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.545675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Cendol.md",
+      "title": "Turnamen Kartu Cendol Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.546694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Cermin.md",
+      "title": "Turnamen Cermin dan Kartu Teraneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.547223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Cokelat-Batangan.md",
+      "title": "Strategi Cokelat dan Kartu yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.547223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Daftar-belanja.md",
+      "title": "Strategi Kartu dan Daftar Belanja yang Tidak Dapat Dipahami",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.548223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Dasi-Kupu-kupu.md",
+      "title": "Misteri Terselubung di Balik Turnamen Kartu dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.548223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Donat.md",
+      "title": "Strategi Kartu dan Donat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.549368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Drama-Radio.md",
+      "title": "Klub Kartu dan Drama yang Tak Pernah Siaran",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.549368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Ember-air.md",
+      "title": "Klub Kartu dan Misteri Ember Basah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.550370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Gamelan.md",
+      "title": "Kompetisi Kartu Gamelan yang Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.550370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Gelas.md",
+      "title": "Ketika Permainan Kartu Mengubah Hidup Seorang Pelayan Kafe",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.550370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Gudang.md",
+      "title": "Turnamen Kartu Teraneh di Gudang Tua",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.551812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Halaman-rumah.md",
+      "title": "Turnamen Kartu Antar Taman: Strategi, Rumput, dan Keju",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.551812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Ikan-tuna.md",
+      "title": "Pertemuan Rahasia di Klub Kartu Tuna Fantastis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.552865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Permainan Kartu Paling Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.554030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Jam-Dinding.md",
+      "title": "Kartu Remi, Jam Dinding, dan Konspirasi Klub Minggu Malam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.554030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Jendela.md",
+      "title": "Duel Epik di Balik Kaca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.555042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Jeruk.md",
+      "title": "Kompetisi Kartu dan Jeruk di Desa Jeruksari",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.555042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kacang.md",
+      "title": "Turnamen Kacang Tanpa Ampun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.556513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kalkulator.md",
+      "title": "Misteri Turnamen Kartu dan Kalkulator di Kafe Tepi Kota",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.556513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kambing.md",
+      "title": "Taktik Kambing dan Kartu Rahasia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.557425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kasur.md",
+      "title": "Turnamen Poker Kasur Terhebat Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.558348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kebun-binatang.md",
+      "title": "Turnamen Kartu Paling Gila di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.558913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Keju.md",
+      "title": "Klub Keju dan Kartu: Strategi, Skandal, dan Sepotong Edam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.558913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kendi-Tanah-Liat.md",
+      "title": "Turnamen Kartu dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.558913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Turnamen Kartu Termegah di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.560504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kerajinan-tangan.md",
+      "title": "Strategi Rahasia Kertas dan Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.561058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Keranjang.md",
+      "title": "Turnamen Kartu dan Keranjang Terbesar di Desa Krikil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.561622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kereta-Api.md",
+      "title": "Kereta Api Menuju Stasiun Sebelah yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.562205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kertas.md",
+      "title": "Turnamen Kartu Kertas Paling Rumit Sejagad Raya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.562765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kipas-Angin.md",
+      "title": "Persekutuan Kartu dan Kipas Angin di Tengah Kehebohan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.563301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kopi-Bubuk.md",
+      "title": "Turnamen Kartu dan Strategi Kopi Bubuk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.563301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Korek-Api.md",
+      "title": "Klub Kartu dan Korek Api: Persekongkolan di Balik Meja Hijau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.563301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Kue-lebaran.md",
+      "title": "Strategi Kartu dan Kue Lebaran di Pusat Pertemuan RT 07",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.564507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Kunci-Gembok.md",
+      "title": "Strategi Gembok Kartu dan Misteri Kopi Dingin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.564507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Lampu-Minyak.md",
+      "title": "Klub Kartu dan Lampu Minyak yang Meledak",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.565897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Lem-Uhu.md",
+      "title": "Konspirasi Meja Bundar dan Lem yang Licik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.566576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Lilin.md",
+      "title": "Lilin, Kartu, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.566576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Lonceng.md",
+      "title": "Klub Kartu dan Lonceng yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.567577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Madu-Murni.md",
+      "title": "Misteri Kartu Remi dan Madu yang Tidak Pernah Tumpah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.567577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Mainan-Anak-anak.md",
+      "title": "Klub Kartu Rahasia dan Boneka Plastik yang Mengancam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.568872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Mangga.md",
+      "title": "Turnamen Mangga dan Misteri Kartu Asam Manis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.568872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Meja.md",
+      "title": "Turnamen Kartu Paling Membingungkan di Desa Paling Membosankan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.569904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Menu-sarapan.md",
+      "title": "Kompetisi Kartu dan Pancake yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.569904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Mie-Instan.md",
+      "title": "Liga Poker dan Mie Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.570941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Nanas-Kaleng.md",
+      "title": "Strategi Nanas dan Klub Kartu Kamis Malam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.570941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Nyamuk.md",
+      "title": "Turnamen Kartu dan Konspirasi Nyamuk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.572163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Obeng.md",
+      "title": "Turnamen Kartu di Bengkel yang Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.572697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Oreo.md",
+      "title": "Sekoci Kartu dan Kekacauan Oreo",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.572697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Pakan-Ternak.md",
+      "title": "Turnamen Kartu di Ladang Rumput Hijau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.573730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Paku.md",
+      "title": "Kejuaraan Kartu dan Paku di Balai Desa Kacau Balau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.573730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Panci.md",
+      "title": "Turnamen Kartu dan Panci di Desa Kaleng",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.574944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Patung.md",
+      "title": "Strategi Patung dalam Turnamen Kartu Rahasia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.574944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Pelelangan.md",
+      "title": "Lelang Kartu Terlarang di Balik Warung Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.574944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Permen-Karet.md",
+      "title": "Turnamen Kartu dan Misteri Permen Karet yang Tak Tertandingi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.576399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Piring.md",
+      "title": "Turnamen Kartu dan Piring Terbang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.577074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Pisang.md",
+      "title": "Turnamen Kartu Pisang Terbesar di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.577559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Pohon-kelapa.md",
+      "title": "Perjalanan Epik Turnamen Kartu di Pulau Kelapa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.578064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Roti-Bakar.md",
+      "title": "Turnamen Kartu dan Roti Bakar dengan Panggang Kesempurnaan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.578064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Roti-Tawar.md",
+      "title": "Liga Kartu dan Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.578988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sabun.md",
+      "title": "Turnamen Sabun dan Kartu Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.578988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sandal-Jepit.md",
+      "title": "Kejuaraan Kartu dan Sandal Jepit Terhebat di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.578988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sapi.md",
+      "title": "Selembar Kartu di Antara Sapi-Sapi yang Gemuk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.580473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sapu-Lidi.md",
+      "title": "Klub Kartu dan Seni Sapu Lidi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.580473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Selai-Kacang.md",
+      "title": "Turnamen Kartu Dengan Selai Kacang di Tengah Kekacauan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.581474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Selang-Air.md",
+      "title": "Kompetisi Terhebat di Dunia yang Melibatkan Selang Air dan Setumpuk Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.582053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Semangka.md",
+      "title": "Kompetisi Kartu Teraneh yang Pernah Ada",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.582730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Sendok-garpu.md",
+      "title": "Kejuaraan Poker dan Sendok Garpu di Desa Spatula",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.582730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sepatu.md",
+      "title": "Turnamen Kartu dengan Sepatu sebagai Trofi Utama",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.583731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Setrika.md",
+      "title": "Turnamen Setrika dan Permainan Kartu Terbesar Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.583731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Sikat-Gigi.md",
+      "title": "Klub Kartu dan Misteri Sikat Gigi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.583731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Sisir.md",
+      "title": "Turnamen Kartu dan Sisir Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.585205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sofa.md",
+      "title": "Sofa dan Kartu di Tengah Kekacauan Strategis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.586297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Sosis.md",
+      "title": "Sosis dan Kartu Remi di Tengah Perdebatan Filosofis Malam Hari",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.586928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Sprei.md",
+      "title": "Misteri Sprei yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.586928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Susu-Kaleng.md",
+      "title": "Ketika Susu Kaleng Mengubah Permainan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.587878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Tanaman-hias.md",
+      "title": "Turnamen Kartu Sambil Menyiram Monstera",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.588427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Tas-Sekolah.md",
+      "title": "Tas Sekolah Ajaib dan Turnamen Kartu Terselubung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.588937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Teh-Hijau.md",
+      "title": "Turnamen Kartu Teh Hijau Terhebat di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.588937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Telur-Asin.md",
+      "title": "Klub Kartu dan Misteri Telur Asin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.588937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Tempe-Bacem.md",
+      "title": "Turnamen Kartu Tempe Bacem",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.590300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Terompet.md",
+      "title": "Turnamen Kartu Paling Bising di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.591028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Topi-Jerami.md",
+      "title": "Klub Kartu dan Konspirasi Topi Jerami",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.591662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Uang-receh.md",
+      "title": "Turnamen Kartu Teraneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.591662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.592575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-Wortel.md",
+      "title": "Kompetisi Kartu Wortel Nasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.593073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-Yoghurt.md",
+      "title": "Turnamen Kartu dan Yoghurt Misterius di Desa Kecil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.593073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-action-figure.md",
+      "title": "Perang Kartu dan Figur Aksi di Kantor Lantai Tiga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.594075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-akrobat.md",
+      "title": "Kompetisi Kartu dan Akrobat di Atap Gedung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.594075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-akuarium.md",
+      "title": "Pertemuan Misterius di Klub Kartu Akuarium",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.595364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-album-foto.md",
+      "title": "Strategi Kartu dan Album Kenangan Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.595941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-alien-miskroskopis.md",
+      "title": "Skandal Kartu dan Koloni Alien Mikro",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.595941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-alternatif-dari-internet.md",
+      "title": "Turnamen Kartu dan Alternatif Internet di Warung Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.596865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-alun-alun.md",
+      "title": "Turnamen Kartu di Alun-Alun yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.597476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-alur-cerita.md",
+      "title": "Sebuah Turnamen Kartu yang Mengubah Takdir",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.598024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-anggota-DPR.md",
+      "title": "Kartu As, Lobi, dan Keajaiban Statistik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.598024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-angin-ribut.md",
+      "title": "Turnamen Kartu di Tengah Amukan Angin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.598024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-angin.md",
+      "title": "Turnamen Kartu Terbang di Tengah Badai",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.599324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-anjing-laut.md",
+      "title": "Anjing Laut dan Keajaiban Kartu di Klub Pantai",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.599324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-arsip-digital.md",
+      "title": "Perpustakaan yang Menyimpan Semua Kartu As Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.600343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-arsip-rahasia.md",
+      "title": "Turnamen Poker dan Misteri Arsip Tersembunyi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.600343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-asam-cuka.md",
+      "title": "Turnamen Kartu Asam Cuka Terbesar di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.601549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-asuransi-yang-tidak-umum.md",
+      "title": "Keajaiban Asuransi Bluffium dan Turnamen Kartu Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.601549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-audisi-superhero.md",
+      "title": "Turnamen Kartu untuk Seleksi Sang Pahlawan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.602566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-awan-mendung.md",
+      "title": "Turnamen Kartu di Bawah Langit yang Gelap",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.603579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ayam-goreng.md",
+      "title": "Turnamen Ayam Goreng dan Kartu yang Penuh Intrik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.603579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-badai-salju.md",
+      "title": "Poker di Tengah Badai Salju",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.603579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bajak-laut.md",
+      "title": "Perburuan Harta Karun dan Kartu As yang Hilang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.604634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-baju-baru.md",
+      "title": "Permainan Kartu dan Baju Baru di Hari yang Salah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.604634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-baju-bekas.md",
+      "title": "Klub Kartu dan Revolusi Lemari Pakaian",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.605658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-baju-hazmat.md",
+      "title": "Klub Kartu dan Khasmat Sejati",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.605658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bakso.md",
+      "title": "Misteri Bakso dan Kartu di Tangan Kiri Pak Darto",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.606683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-balsem-gosok.md",
+      "title": "Turnamen Kartu dan Misteri Aroma Menthol",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.606683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-banjir.md",
+      "title": "Turnamen Poker di Tengah Genangan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.607708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Kartu dan Kulkas Portabel Mini untuk Seekor Jeruk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.608800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-barang-retro.md",
+      "title": "Klub Kartu dan Mesin Tulis yang Mengubah Nasib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.608800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-barang-teraneh-yang-dijual-online.md",
+      "title": "Kejuaraan Poker dan Sepatu yang Tidak Bisa Dipakai",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.609825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bayangan.md",
+      "title": "Misteri Bayangan di Lantai Kasino",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.610226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bedak-talkum.md",
+      "title": "Kartu Bedak dan Rahasia di Balik Turnamen Amatir Terbesar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.610226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bekal-makanan.md",
+      "title": "Klub Kartu dan Sandwich Keju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.611228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bekal-piknik.md",
+      "title": "Piknik Strategis dan Kartu yang Memakan Waktu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.611228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-belalang.md",
+      "title": "Turnamen Kartu dan Belalang Terorganisir Secara Absurd",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.612734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-belanja-bulanan.md",
+      "title": "Strategi Belanja dengan Kartu Tidak Terlalu As",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.612734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-benda-luar-angkasa-supermassive.md",
+      "title": "Turnamen Kartu di Bayangan Lubang Hitam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.614031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-berenang.md",
+      "title": "Klub Kartu dan Kolam Renang Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.614031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-berita-dunia.md",
+      "title": "Strategi Poker dan Konspirasi Global",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.615033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-berjalan-mundur.md",
+      "title": "Turnamen Kartu Terbalik Klub Langkah Mundur",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.615033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-berkedip.md",
+      "title": "Klub Berkedip dan Kartu Ajaib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.616131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-berkemah.md",
+      "title": "Strategi Kartu dan Misteri Api Unggun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.616131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-berkeringat.md",
+      "title": "Keajaiban Turnamen Kartu di Sauna",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.616131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-berlari.md",
+      "title": "Kompetisi Lari Kartu Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.617632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bernyanyi.md",
+      "title": "Konser Poker di Aula Keanehan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.617632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bersih-bersih-mingguan.md",
+      "title": "Klub Kartu dan Perang Sabun Mingguan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.618680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bersin.md",
+      "title": "Kejadian Tak Terduga di Turnamen Kartu Nasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.619240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-beruang.md",
+      "title": "Keajaiban Turnamen Poker Beruang di Taman Nasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.619754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bicara-cepat.md",
+      "title": "Klub Kartu dan Perdebatan Sandwich Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.619754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bintang-jatuh.md",
+      "title": "Keberuntungan Kartu di Bawah Langit Berbintang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.620756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bintang-laut.md",
+      "title": "Kejadian Tak Terduga di Turnamen Kartu Laut Selatan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.620756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-biografi.md",
+      "title": "Biografi yang Tersusun dari Kartu Remi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.620756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bioluminescence.md",
+      "title": "Malam Penuh Cahaya di Turnamen Kartu Bawah Laut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.622139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-biskuit.md",
+      "title": "Klub Kartu dan Biskuit Rahasia di Ruang Bawah Tanah Kantor",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.622139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bisnis-kripto-abal-abal.md",
+      "title": "Klub Kartu dan Kripto Kacau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.622958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bola-plastik.md",
+      "title": "Turnamen Terbesar yang Tak Sengaja Terjadi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.622958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-bonus-pembelian.md",
+      "title": "Kejadian Tak Terduga di Kejuaraan Kartu Internasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.623973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-buah-ara.md",
+      "title": "Klub Kartu Ara dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.624633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-buah-labu.md",
+      "title": "Nasib di Tangan Kartu dan Labu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.624633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-buah-segar.md",
+      "title": "Turnamen Buah Segar di Kasino Tropis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.625635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-budaya-amerika-americana.md",
+      "title": "Pertaruhan Epik di Meja Kartu dan Misteri Cheeseburger",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.625635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-budaya-jepang.md",
+      "title": "Turnamen Kartu dan Dilema Sushi yang Menggelikan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.626761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-budaya-mesir-kuno.md",
+      "title": "Turnamen Kartu di Kuil Firaun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.626761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-budaya-mesopotamia-kuno.md",
+      "title": "Raja Sargon dan Turnamen Kartu yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.628050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-budaya-viking.md",
+      "title": "Pengkhianatan di Meja Longboat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.628607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bermain Kartu untuk Orang yang Tidak Bisa Membaca Panduan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.629106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-bulan-purnama.md",
+      "title": "Turnamen Kartu di Bawah Purnama yang Menggugah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.629678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-burung-bangau.md",
+      "title": "Strategi Kartu dan Konferensi Bangau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.629678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-burung-merak.md",
+      "title": "Strategi Burung Merak dan Permainan Kartu Paling Absurd",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.630764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-burung-merpati-pos.md",
+      "title": "Klub Kartu dan Revolusi Pos Merpati",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.630764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-burung-pemakan-bangkai.md",
+      "title": "Persekutuan Burung Pemakan Bangkai dan Permainan Kartu yang Dipertaruhkan Nyawa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.630764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-burung-unta.md",
+      "title": "Kisah Misteri di Balik Turnamen Kartu dan Klub Pemilik Burung Unta",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.632159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-cabai.md",
+      "title": "Pertarungan Kartu Terpanas di Sejarah Warung Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.632159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-catatan-kecil.md",
+      "title": "Klub Kartu dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.633288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-cegukan.md",
+      "title": "Turnamen Kartu dan Cegukan Tak Terkendali",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.633288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-cerita-The-Lord-of-the-Rings.md",
+      "title": "Turnamen Kartu di Lembah Rivendell",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.634293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-cerita-pendek.md",
+      "title": "Klub Kartu Rahasia dan Cerita Pendek Yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.634293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-cerobong-asap.md",
+      "title": "Klub Kartu dan Misteri Cerobong Asap",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.635978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-daging-sapi-wagyu-termahal.md",
+      "title": "Turnamen Kartu dan Konspirasi Daging Sapi Wagyu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.636555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-danau.md",
+      "title": "Kompetisi Kartu dan Konspirasi Ikan di Danau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.637111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-daur-ulang.md",
+      "title": "Klub Kartu dan Misteri Tempat Sampah Hijau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.637697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-desain-font.md",
+      "title": "Kasino Typografik dan Perdebatan Huruf yang Menentukan Nasib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.638215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-desain-logo.md",
+      "title": "Klub Kartu yang Memecahkan Masalah Desain Logo",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.638215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-dinding-tembok.md",
+      "title": "Turnamen Kartu dan Tembok yang Menolak Berdiri Diam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.638215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-donasisumbangan.md",
+      "title": "Turnamen Kartu Amal Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.639374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-dosen-filsafat.md",
+      "title": "Klub Kartu dan Paradoks Dosen Filsafat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.639374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-drama-berseri.md",
+      "title": "Klub Kartu dan Misteri Seri Kecil-Kecilan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.640647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-drama-sekolah.md",
+      "title": "Klub Kartu Rahasia dan Drama Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.641235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-drum-alat-musik.md",
+      "title": "Tiga Raja Drum dan Opera Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.641805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ekonomi-global.md",
+      "title": "Ketika Dunia Dipertaruhkan Dalam Permainan Poker",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.642576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ensiklopedia.md",
+      "title": "Turnamen Kartu dan Ensiklopedia Paling Tidak Masuk Akal Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.643110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-es-krim.md",
+      "title": "Turnamen Kartu Rasa Stroberi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.643110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-es-teh.md",
+      "title": "Strategi Minum Es Teh yang Mengubah Permainan Kartu Selamanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.644161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-etalase-toko.md",
+      "title": "Strategi Kartu dan Toko yang Menggoyang Akal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.644161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-fairytaledongeng.md",
+      "title": "Kartu-Kartu Nakal dan Kekacauan Negeri Dongeng",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.645213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-fans-club.md",
+      "title": "Klub Kartu dan Kultus Kegilaan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.645846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-fenomena-pasang-surut.md",
+      "title": "Kasino Pantai dan Misteri Pasang Surut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.646349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-film-berbiaya-murah.md",
+      "title": "Kasino Kardus dan Sinema Murahan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.646349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-film-kartun.md",
+      "title": "Turnamen Kartu di Studio Kartun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.647433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-firaun-mesir.md",
+      "title": "Kasino Rahasia di Piramida Firaun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.648435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-fosil.md",
+      "title": "Klub Fosil dan Kartu: Misteri di Meja Hijau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.649499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-funitur-jenis-baru.md",
+      "title": "Malam Kartu dan Kursi Berpunggung 17",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.649968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-galaksi-bintang.md",
+      "title": "Kasino Antariksa dan Misteri Kartu Kosmik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.649968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-game-komputer.md",
+      "title": "Turnamen Kartu Dan Keyboard di Balik Gudang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.650980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gang-kecil.md",
+      "title": "Kasino Pinggir Gang dan Kartu yang Tak Pernah Menang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.651993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-garam-himalaya.md",
+      "title": "Kompetisi Kartu Garam Himalaya yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.653014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gas-mulia.md",
+      "title": "Turnamen Kartu Terhebat dengan Aroma Xenon",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.653014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gaun-malam.md",
+      "title": "Malam Perjudian dan Misteri Gaun Berkancing 347",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.654039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gaya-hidup-alternatif.md",
+      "title": "Turnamen Kartu Vegan dan Filosofi Hidup di Kedai Teh",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.654039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Ratu Sekop yang Bermasalah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.655070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gedung-bertingkat.md",
+      "title": "Turnamen Kartu di Puncak Gedung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.656094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gelembung-sabun.md",
+      "title": "Turnamen Kartu Sabun di Desa Lembah Licin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.656749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-geografi.md",
+      "title": "Turnamen Kartu Nasional dan Peta Dunia yang Hilang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.657372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gerakan-lambat.md",
+      "title": "Klub Kartu dan Fenomena Gerak Lambat Mingguan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.657372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-gerhana-bulan.md",
+      "title": "Malam Kartu Terakhir di Bawah Gerhana",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.658563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gerimis.md",
+      "title": "Klub Kartu dan Gerimis yang Tak Kunjung Reda",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.659272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gitar.md",
+      "title": "Turnamen Poker Akustik dan Misteri Senar Gitar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.659800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Eksklusif dan Turnamen Kartu Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.659800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-gosip-selebriti.md",
+      "title": "Kasino Rahasia dan Kebohongan Selebriti",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.660815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-gunung-berapi.md",
+      "title": "Kompetisi Kartu Vulkanik di Puncak Gunung Merapi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.661375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-halilintar.md",
+      "title": "Petir, Poker, dan Misteri di Warung Kopi Pak Jono",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.661375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-halte-bus.md",
+      "title": "Poker di Halte Bus dan Misteri Jam Sebelas",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.662446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-hantu.md",
+      "title": "Misteri di Balik Turnamen Poker Paranormal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.662446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-harapan.md",
+      "title": "Keberuntungan Terakhir di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.663489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-harmonika.md",
+      "title": "Turnamen Kartu Teraneh di Dunia dengan Harmonika sebagai Bonusnya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.664324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-harta-karun.md",
+      "title": "Petualangan Kartu dan Komplotan Pencari Harta Karun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.664985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-helm.md",
+      "title": "Turnamen Kartu dan Helm Paling Membingungkan Dalam Sejarah Kota",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.664985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-hewan-purba.md",
+      "title": "Klub Poker dan Dinosaurus yang Tak Terlupakan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.666449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-hujan-es.md",
+      "title": "Hujan Es dan Konspirasi di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.667473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-hukum-fisika.md",
+      "title": "Persekongkolan Poker dan Kejatuhan Gravitasi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.668113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kartu-Kartu Huruf dan Pertarungan di Klub Konsulat Alfabet",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.668113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-hutan-lebat.md",
+      "title": "Taruhan Kartu di Tengah Hutan yang Sangat Lebat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.669054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-hutan-yang-lebat.md",
+      "title": "Turnamen Kartu Teraneh di Tengah Hutan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.669054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ikan-asin.md",
+      "title": "Kasino Pinggir Pantai dan Misteri Bau Menyengat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.670080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-ikan-hias.md",
+      "title": "Kehebatan Klub Koi dan Poker yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.670080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ikan-hiu.md",
+      "title": "Turnamen Kartu Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.670080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-ikan-mas.md",
+      "title": "Klub Kartu dan Ikan Mas Yang Nyaris Mengubah Segalanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.671476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-isi-dompet.md",
+      "title": "Turnamen Poker dan Misteri Dompet Kosong",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.671476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-isi-kulkas.md",
+      "title": "Turnamen Poker Teraneh di Bumi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.672872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-isyarat-tangan.md",
+      "title": "Turnamen Kartu di Balik Tirai Rahasia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.673427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-iuran-warga.md",
+      "title": "Kasino Iuran dan Raja Sekop yang Terkutuk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.674052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-jalan-buntu.md",
+      "title": "Ketika Kartu Menentukan Nasib Sebuah Desa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.674733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-jasa-pencucian.md",
+      "title": "Permainan Kartu yang Mengubah Dunia Laundry",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.675241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Ratu Sekop",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.675241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-joged-dangdut.md",
+      "title": "Malam di Turnamen Kartu dan Dangdut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.675241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-junk-food.md",
+      "title": "Klub Kartu dan Keripik Kentang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.676859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kabut-tebal.md",
+      "title": "Permainan Kartu dalam Kabut yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.677427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kacamata-baca.md",
+      "title": "Kompetisi Kartu dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.677427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kacamata.md",
+      "title": "Klub Kartu dan Kacamata: Konspirasi di Balik Lensa Silinder",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.677427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kaligrafi.md",
+      "title": "Turnamen Kartu dan Kaligrafi Terbesar di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.678862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kamus.md",
+      "title": "Klub Kamus dan Kartu Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.679430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kantin-sekolah.md",
+      "title": "Kompetisi Kartu Paling Kacau di Kantin Sekolah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.679430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kantong-baju.md",
+      "title": "Strategi Kantong Baju dan Tukang Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.680490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kapal-karam.md",
+      "title": "Petualangan Kocak di Atas Kapal Karam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.680490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kapal-pesiar.md",
+      "title": "Petualangan Kartu di Tengah Gelombang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.681502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kapal-selam.md",
+      "title": "Klub Poker Bawah Laut dan Dilema Torpedo",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.682274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-karakter-NPC.md",
+      "title": "Turnamen Kartu di Desa NPC",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.682274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kaset-pita.md",
+      "title": "Strategi dan Nostalgia dalam Kaset Pita: Turnamen Kartu Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.683250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-keadaan-distopia.md",
+      "title": "Trik Kartu Terakhir di Dunia yang Berantakan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.683250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-keadaan-utopia.md",
+      "title": "Raja Sekop dan Utopia yang Kelewat Sempurna",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.684253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kebahagiaan.md",
+      "title": "Kompetisi Kartu Paling Bahagia Sedunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.684253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kebijakan-pajak-baru.md",
+      "title": "Pajak, Poker, dan Panduan Permainan yang Sangat Aneh",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.684253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kebingungan.md",
+      "title": "Turnamen Kartu Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.686071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kebosanan.md",
+      "title": "Klub Kartu dan Kebosanan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.686071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kebun-sayur.md",
+      "title": "Strategi Kol Anda Juga Menentukan Panen",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.687056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kecambah.md",
+      "title": "Turnamen Kartu dan Kecambah Paling Menegangkan di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.687056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kedinginan.md",
+      "title": "Poker Dalam Suhu Minus Lima Puluh",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.688081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kegalauan.md",
+      "title": "Kegalauan di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.688664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kegiatan-merambah-pantai.md",
+      "title": "Sebuah Hari di Pantai dengan Kompetisi Kartu Paling Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.688664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kehabisan-persediaan.md",
+      "title": "Turnamen Kartu dan Krisis Kerupuk yang Dramatis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.689737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kehausan.md",
+      "title": "Duel Kartu di Warung Teh Tepi Gurun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.690300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kehidupan-santai.md",
+      "title": "Turnamen Kartu Paling Santai di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.690799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kekenyangan.md",
+      "title": "Malam Panjang di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.691354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kelaparan.md",
+      "title": "Strategi Kelaparan dalam Permainan Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.691354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kelelawar.md",
+      "title": "Kartu Kelelawar dan Misteri Malam di Gudang Tua",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.692339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kelomanghermit-crab.md",
+      "title": "Perang Kartu dan Keajaiban Kelomang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.692339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kendang-alat-musik.md",
+      "title": "Turnamen Kendang dan Kartu Sangat Serius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.692339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kepanasan.md",
+      "title": "Kejadian Panas di Turnamen Kartu Paling Eksentrik Sepanjang Masa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.693742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kepiting.md",
+      "title": "Kepiting, Kartu, dan Kecerdasan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.693742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Kartu Kerang dan Misteri Cangkang yang Hilang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.694790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-keripik.md",
+      "title": "Turnamen Kartu dengan Keripik Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.694790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kerupuk.md",
+      "title": "Turnamen Kartu dan Kerupuk yang Menciptakan Kekacauan Nasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.695961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kesepian.md",
+      "title": "Klub Solitaire di Jalan Buntu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.696753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kisah-petualangan.md",
+      "title": "Klub Kartu dan Misteri Warisan Penghuni Hotel",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.696753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kliping-berita.md",
+      "title": "Turnamen Kartu Misterius dan Kliping Berita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.697740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-koboi.md",
+      "title": "Koboi Kartu dan Misteri Kasino Padang Gurun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.697740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-koleksi-perangko.md",
+      "title": "Perangko dan Kartu dalam Konspirasi Turnamen Terbesar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.697740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kombinasi-warna.md",
+      "title": "Turnamen Kartu Terabsurd: Warna-Warni Strategi di Desa Blorok",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.699162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-komputer-kuantum.md",
+      "title": "Strategi Kartu Quantum yang Melejitkan Kegilaan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.699162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kopi-instan.md",
+      "title": "Klub Kartu Kopi dan Misteri Busa Ajaib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.700165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kosmetik.md",
+      "title": "Kompetisi Kartu dan Lipstik di Salon Kecantikan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.700611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kota-bawah-tanah.md",
+      "title": "Klub Kartu dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.700611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kriteria-barang-mewah.md",
+      "title": "Klub Kartu Kasta Mewah dan Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.701613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kuda-terbang.md",
+      "title": "Taruhan Terbesar di Klub Kartu Langit",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.702059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kuliner-ekstrim.md",
+      "title": "Turnamen Kartu dan Hidangan Telur Burung Unta",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.702059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kunang-kunang.md",
+      "title": "Turnamen Kartu Kunang-Kunang yang Penuh Intrik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.703063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-kura-kura.md",
+      "title": "Turnamen Kura-Kura dan Tebing Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.703063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-kursi-yg-nyaman.md",
+      "title": "Saat Kursi Nyaman Jadi Strategi Kartu yang Sempurna",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.704061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Kartu Tidur Nasional",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.704486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lampu-hemat-energi.md",
+      "title": "Strategi Lampu dan Kartu di Turnamen Paling Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.704486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lapangan-kosong.md",
+      "title": "Turnamen Besar di Lapangan Tak Ada Apa-Apa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.705475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-lauk-pauk.md",
+      "title": "Klub Kartu dan Semur Kentang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.706062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-laut-dalam.md",
+      "title": "Kasino Terapung di Laut Dalam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.706062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lelucon.md",
+      "title": "Persekongkolan Poker di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.707035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-lemari-besi.md",
+      "title": "Lemari Besi yang Salah Mengerti",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.707035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-libur-panjang.md",
+      "title": "Liburan Panjang dan Rahasia Kartu Tanpa Akhir",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.708065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-lorong-bawah-tanah.md",
+      "title": "Keputusan Terburuk Di Lorong Terburuk",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.708065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-lukisan-abstrak.md",
+      "title": "Klub Kartu Abstrak dan Misteri Warna-Warna Tak Terkalahkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.709235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lukisan-gua.md",
+      "title": "Klub Spesialis Jack dan Lukisan Gua",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.709235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-lumba-lumba.md",
+      "title": "Kasino Air dan Rahasia Lumba-Lumba",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.710249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-lupa.md",
+      "title": "Klub Kartu dan Misteri Lupa yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.710249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-makan.md",
+      "title": "Pertarungan Kartu Gourmet di Restoran Tiga Bintang Michelin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.711249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-makanan-fermentasi.md",
+      "title": "Turnamen Kartu Tempe Terbesar di Balikpapan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.712470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mandi.md",
+      "title": "Strategi Siram yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.712470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-manusia-masa-depan.md",
+      "title": "Turnamen Poker Antarwarga di Mars yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.712470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-manusia-purba.md",
+      "title": "Klub Kartu di Zaman Batu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.713869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-marketing.md",
+      "title": "Strategi Pemasaran Raja Kartu Tertutup",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.714569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-martabak.md",
+      "title": "Ketika Kartu Tarot dan Martabak Bertemu di Meja Kompetisi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.715067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mata-uang-kuno.md",
+      "title": "Duel Strategi di Meja Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.715067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-matahari-terbenam.md",
+      "title": "Strategi Kartu dan Matahari Terbenam yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.715984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-matahari-terbit.md",
+      "title": "Sunrise Poker dan Misteri Kartu yang Menghilang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.715984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-matematika.md",
+      "title": "Turnamen Kartu Terbesar yang Pernah Gagal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.715984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-memasak.md",
+      "title": "Turnamen Kartu dengan Sanksi Memasak",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.716986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-membaca-terbalik.md",
+      "title": "Turnamen Kartu dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.716986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-membaca.md",
+      "title": "Klub Membaca dan Persekongkolan Kartu Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.718324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-mengantuk.md",
+      "title": "Klub Kartu yang Terlalu Mengantuk untuk Berpikir",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.718324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-mengetik.md",
+      "title": "Ketika Permainan Kartu Menjadi Kompetisi Mengetik Tercepat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.719394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-menguap-ngantuk.md",
+      "title": "Turnamen Kartu Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.719817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mental-baja.md",
+      "title": "Kompetisi Kartu di Kafe yang Dilarang Tersenyum",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.720315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mikroskop.md",
+      "title": "Klub Kartu dan Mikroskop yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.720315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mimpi-buruk.md",
+      "title": "Turnamen Kartu yang Mengubah Mimpi Buruk Jadi Realitas",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.721317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-mimpi.md",
+      "title": "Klub Kartu dan Misteri Mimpi yang Memusingkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.721317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-miniatur-hewan-plastik.md",
+      "title": "Turnamen Kartu Terhebat di Dunia Miniatur",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.721317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-minuman-non-alkohol.md",
+      "title": "Pertemuan Strategis di Warung Soda",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.722695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-minuman-soda.md",
+      "title": "Soda dan Shuffle yang Mengubah Nasib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.722695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-minyak-angin.md",
+      "title": "Turnamen Kartu Aroma Rahasia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.723774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-monitor-CRT-hitam-putih.md",
+      "title": "Turnamen Kartu Misterius di Ruang Kendali Monitor CRT",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.723774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-msg-monosodium-glutamat.md",
+      "title": "Strategi Kartu Rahasia di Turnamen MSG",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.723774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-mumi-mesir.md",
+      "title": "Turnamen Kartu di Tengah Piramida",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.725235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-musik-instrumental.md",
+      "title": "Kompetisi Kartu dan Sonata dalam Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.725235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-musim-gugur.md",
+      "title": "Turnamen Daun Gugur di Lapangan Ajaib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.725235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-nada-musik.md",
+      "title": "Kompetisi Kartu Sonata di Gedung Konser",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.726611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-nafsu-makan.md",
+      "title": "Turnamen Kartu dan Kue Kacang Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.726611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-nasi.md",
+      "title": "Turnamen Poker dan Nasi Termahal di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.727698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-naskah-kuno.md",
+      "title": "Petualangan Aneh di Balik Kartu dan Gulungan Tua",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.727698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-nelayan.md",
+      "title": "Strategi Kartu Nelayan di Tengah Laut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.728830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-nostalgia.md",
+      "title": "Kartu As dan Rahasia Masa Lalu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.728830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-novel-klasik.md",
+      "title": "Klub Bacaan yang Bertaruh Nyawa di Atas Meja Hijau",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.729831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-obat-batuk-sirup.md",
+      "title": "Kejuaraan Kartu dan Sirup Batuk: Sebuah Malam yang Terlalu Manis",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.729831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-obat-nyamuk.md",
+      "title": "Strategi Kartu dan Aroma Nyamuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.730886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-olahraga-tinju.md",
+      "title": "Kejuaraan Kartu Tinju di Kota Sampingan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.730886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-otak-yang-cerdas.md",
+      "title": "Turnamen Kartu di Kafe Catur yang Salah Alamat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.731889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kartu-Kartu Misterius dan Lomba Siput Tercepat di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.731889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-papan-reklame.md",
+      "title": "Ketika Papan Reklame Menentukan Nasib Permainan Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.731889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-paracetamol.md",
+      "title": "Sakit Kepala, Kartu, dan Strategi yang Berantakan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.733266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Turnamen Kartu Terhebat yang Pernah Ada",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.733266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pedang-plastik.md",
+      "title": "Duel Epik di Antara Meja",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.734270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pejalan-kaki.md",
+      "title": "Kompetisi Kartu dan Pejalan Kaki yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.734270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pelangi-sore.md",
+      "title": "Klub Kartu dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.735345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pembaca-berita.md",
+      "title": "Poker Malam dan Skandal Cuaca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.736392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-penemuan-bersejarah.md",
+      "title": "Penemuan Sejarah yang Terselip di Meja Poker",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.736392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pengetahuan-trivia.md",
+      "title": "Turnamen Trivia Card Game Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.737416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-penggemukan-ternak.md",
+      "title": "Strategi Sapi dan Kartu Empat Sekop",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.737985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-penghuni-apartemen.md",
+      "title": "Turnamen Kartu dengan Aturan yang Terlalu Fleksibel",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.738498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-penghuni-gua.md",
+      "title": "Penghuni Gua yang Selalu Kalah Main Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.739048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-penjual-kaki-lima.md",
+      "title": "Kompetisi Kartu Misterius di Pinggir Jalan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.739048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-penyakit-karangan.md",
+      "title": "Klub Kartu dan Epidemi Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.739048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-penyu.md",
+      "title": "Klub Kartu Penyu di Tengah Desa Sunyi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.740801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-perang-makanan.md",
+      "title": "Turnamen Kartu dan Perang Ravioli: Sebuah Persaingan Tak Terlupakan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.741805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Kartu Tak Terbaca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.743804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-perbaikan-jalan.md",
+      "title": "Klub Harapan di Tengah Lubang Aspal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.743804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-perbaikan-rumah.md",
+      "title": "Renovasi Uang Kecil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.744804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-percabangan-jalan-yang-membingungkan.md",
+      "title": "Turnamen Kartu dan Jalan-Jalan yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.745879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-perikanan.md",
+      "title": "Turnamen Kartu Pemancing yang Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.746879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-perisa-makanan-buatan.md",
+      "title": "Turnamen Kartu Rasa dengan Taruhannya Sebuah Kue Keju Tak Kasatmata",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.746879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-perjalaman-antariksa.md",
+      "title": "Kompetisi Poker Antarplanet yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.747879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-perjalanan-darat.md",
+      "title": "Perjalanan Kartu dan Jalan Raya Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.748881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-perjalanan-laut.md",
+      "title": "Kartu Terakhir di Laut Lepas",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.748881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-perjalanan-udara.md",
+      "title": "Klub Kartu di Ketinggian 36.000 Kaki",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.749880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-permainan-sulap.md",
+      "title": "Pertemuan Aneh di Turnamen Kartu Sulap",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.750880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-permainan-ular-tangga.md",
+      "title": "Perjamuan di Balik Meja Permainan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.750880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-permen-coklat.md",
+      "title": "Liga Kartu dan Konspirasi Kakao",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.751879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-permen-rasa-baru.md",
+      "title": "Klub Kartu dan Konspirasi Permen Rasa Sarden",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.752882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-persaingan-antar-kementrian.md",
+      "title": "Poker Diplomasi dan Kebijakan Kementerian yang Licik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.752882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-persilangan-hewan-antar-spesies.md",
+      "title": "Turnamen Kartu Kelinci dengan Sayap Ayam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.753881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Botani dan Kartu yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.754883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pesawat-antik.md",
+      "title": "Klub Kartu dan Pesawat Tua yang Nyaris Jatuh ke Laut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.754883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pesta-tidak-jelas.md",
+      "title": "Malam Kartu dan Kuadrat Keanehan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.755882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-peta-dunia.md",
+      "title": "Pertemuan Kartu dan Peta yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.756882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-petir-menyambar.md",
+      "title": "Turnamen Kartu dan Petir yang Tidak Sengaja Menyambar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.756882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-piano.md",
+      "title": "Turnamen Kartu dan Piano yang Penuh Intrik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.757882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pikiran.md",
+      "title": "Klub Kartu dan Konspirasi Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.758883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pintu-gerbang.md",
+      "title": "Kartu As dan Pintu Gerbang Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.759883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-piring-terbang.md",
+      "title": "Turnamen Kartu Dan Piring Terbang Di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.760883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pisau.md",
+      "title": "Klub Kartu Paling Berbahaya di Kota Kecil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.760883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pistol-air.md",
+      "title": "Turnamen Kartu dan Insiden Pistol Air di Balai Desa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.761883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pizza.md",
+      "title": "Strategi Pizza dan Kartu: Persekutuan yang Aneh tapi Mengenyangkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.762884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-plester-luka.md",
+      "title": "Turnamen Kartu dan Misteri Plester Luka",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.763883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pohon-tertinggi.md",
+      "title": "Turnamen Kartu di Bawah Kanopi Pohon Raksasa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.763883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-politik-nasional.md",
+      "title": "Kasus Kartu yang Mengocok Negeri",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.764884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-pomade.md",
+      "title": "Turnamen Pomade dan Kartu Paling Dramatis di Kota Kecil",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.764884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-poster-pengumuman.md",
+      "title": "Turnamen Kartu yang Mengubah Hidup di Balik Warung Kopi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.765884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-printer-makanan-3D.md",
+      "title": "Turnamen Kartu dan Keju Kacau 3D",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.766884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-procrastination.md",
+      "title": "Klub Poker dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.766884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-protein-shake.md",
+      "title": "Kejuaraan Poker Protein Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.767884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-pupuk-kandang.md",
+      "title": "Klub Kartu dan Pupuk Kandang di Desa Kacau Luar Biasa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.768885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-putri-duyung.md",
+      "title": "Kejutan di Meja Poker Laut Dalam",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.768885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rakit.md",
+      "title": "Kompetisi Kartu di Atas Rakit yang Tenggelam Perlahan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.769885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-rambu-lalu-lintas-baru.md",
+      "title": "Lalu Lintas Tergantung Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.770886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-rambut-palsu.md",
+      "title": "Turnamen Kartu Wigged Out",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.771884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ramuan-minuman.md",
+      "title": "Klub Kartu dan Koktail Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.771884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-ransum-makanan.md",
+      "title": "Turnamen Kartu dan Ransum di Gudang Logistik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.772885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rasa-malas.md",
+      "title": "Klub Kartu Malas: Turnamen yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.773885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-rasa-penasaran.md",
+      "title": "Klub Kartu yang Tidak Pernah Kehilangan Anggota",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.774885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rasi-bintang.md",
+      "title": "Kartu Tarot Astrologi di Kafe Pisces",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.775884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rawa-yang-seram.md",
+      "title": "Klub Kartu di Tengah Rawa Berbisik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.776887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rejeki-nomplok.md",
+      "title": "Strategi Kartu dan Warisan yang Mengejutkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.776887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-reklamasi-pantai.md",
+      "title": "Strategi Reklamasi dan Poker di Pantai Pasir Kocak",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.777887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rempah-rempah.md",
+      "title": "Turnamen Kartu dan Misteri Rempah Maut",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.779080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-rental-kendaraan-aneh.md",
+      "title": "Klub Kartu dan Misteri Mobil Tujuh Langkah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.779080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-resep-nenek.md",
+      "title": "Strategi Kartu dan Keajaiban Resep Nenek",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.780085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-restoran.md",
+      "title": "Restoran Misterius dan Permainan Kartu Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.780085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-ribuan-akun-gmail.md",
+      "title": "Rahasia Kejuaraan Poker Digital dan Akun Gmail Tak Berujung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.781427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-robot.md",
+      "title": "Ketika Robot Bermain Kartu dan Perasaan Tersinggung",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.781427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-rumah-kosong.md",
+      "title": "Malam Poker di Rumah Kosong",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.782382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-rusa.md",
+      "title": "Klub Kartu dan Konspirasi Rusa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.782382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sambal-pedas.md",
+      "title": "Turnamen Kartu dan Keajaiban Sambal Pedas",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.782382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjanjian Kartu dan Samurai yang Salah Paham",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.783809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-sarung-tangan.md",
+      "title": "Klub Kartu dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.783809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-science-fiction.md",
+      "title": "Liga Poker Antarplanet",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.783809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sejarah.md",
+      "title": "Klub Kartu Rahasia Napoleon dan Misteri Naskah Hilang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.785209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegagalan dan Kartu Takdir",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.785209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-selfie.md",
+      "title": "Pasangan Selfie dan Kartu yang Menantang Statistik",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.786211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-semak-belukar.md",
+      "title": "Keajaiban Semak Belukar dan Turnamen Kartu Paling Absurd di Desa Orkestra",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.786211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-semboyan-perusahaan.md",
+      "title": "Kompetisi Kartu dan Filosofi Slogan yang Mengubah Dunia Korporat",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.787213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-senapan-mainan.md",
+      "title": "Duel di Meja Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.787213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-seniman-jalanan.md",
+      "title": "Kompetisi Kartu Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.787213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sepatu-berhak-tinggi.md",
+      "title": "Turnamen Sepatu Berhak dan Kartu yang Mengubah Nasib",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.788573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sepatu-roda.md",
+      "title": "Pertandingan Kartu Tercepat di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.788573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sepeda-onthel.md",
+      "title": "Klub Onthel dan Kartu yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.789802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-serangan-hama.md",
+      "title": "Strategi Menangani Kecoak di Meja Poker",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.789802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-serangga.md",
+      "title": "Klub Kartu Semut yang Terlalu Serius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.790811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-siaran-radio.md",
+      "title": "Klub Kartu dan Konspirasi Frekuensi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.790811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sinar-laser.md",
+      "title": "Duel Kartu Laser di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.792041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-singkongubi.md",
+      "title": "Kompetisi Kartu dan Misteri Singkong Misterius",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.792041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sinyal-asap.md",
+      "title": "Klub Asap dan Kartu di Atap Kantor Pos",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.793043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-sirkus.md",
+      "title": "Turnamen Hebat Raja Sirkus dan Ratu Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.793043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sistem-operasi-DOS.md",
+      "title": "Klub Kartu dan DOS yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.793043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sketsa-wajah.md",
+      "title": "Klub Poker dan Misteri Sketsa Wajah",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.794311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-skripsi-mahasiswa.md",
+      "title": "Poker Skripsi dan Kartu Sakti",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.794311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-soto-jenis-baru.md",
+      "title": "Klub Kartu dan Revolusi Soto",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.795313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sound-effects.md",
+      "title": "Turnamen Kartu Teraneh di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.795799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-spidol-warna.md",
+      "title": "Klub Kartu dan Misteri Spidol Warna-Warni",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.795799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-studi-tur-murid-murid-SD.md",
+      "title": "Kompetisi Kartu di Tengah Studi Tur yang (Tidak) Terencana",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.796801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-suara-atau-jejak-hewan.md",
+      "title": "Kompetisi Kartu dan Jejak Misterius di Ladang Kentang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.796801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-suara-bising.md",
+      "title": "Turnamen Kartu di Kafe Paling Bising di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.796801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-suara-jangkrik.md",
+      "title": "Turnamen Kartu di Desa Sunyi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.798108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-sumber-energi.md",
+      "title": "Klub Kartu dan Misteri Listrik yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.798108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sumpit.md",
+      "title": "Kejuaraan Sumpit dan Kartu Yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.799110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-sungai.md",
+      "title": "Petualangan Kartu di Sungai Arus Miring",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.799624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-sunyi-senyap.md",
+      "title": "Klub Kartu di Tengah Ketiadaan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.799624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-supermarket.md",
+      "title": "Grand Prix Belanja dan Kartu: Petualangan di Lorong 7",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.800627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-supernova-bintang.md",
+      "title": "Turnamen Poker dan Supernova yang Aneh",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.800627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-surat-dalam-botol.md",
+      "title": "Petualangan Kartu dan Botol di Pantai Kesalahan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.801460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-surplus-panen.md",
+      "title": "Kasino Jagung dan Misteri Kartu Petani",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.801460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-suvenir-wisata.md",
+      "title": "Kartu Wisata dan Rahasia Magnet Berbahaya",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.802462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-taman-bunga-liar.md",
+      "title": "Turnamen Kartu di Taman Bunga Liar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.802462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tambak-ikan.md",
+      "title": "Kompetisi Kartu dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.802462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tanaman-karnivora.md",
+      "title": "Kompetisi Kartu di Rumah Kaca Karnivora",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.803846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tanaman-langka.md",
+      "title": "Kompetisi Kartu dan Misteri Tanaman Beracun",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.803846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kompetisi Kartu dan Turnamen Tanaman Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.804846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tanda-baca-tambahan.md",
+      "title": "Kejuaraan Kartu Tanda Pengenal dan Drama Tanda Baca",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.806187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-tanda-tangan.md",
+      "title": "Klub Kartu dan Misteri Tanda Tangan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.806187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tarian-hujan.md",
+      "title": "Klub Tarian Hujan dan Permainan Kartu",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.807191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-tas-belanja.md",
+      "title": "Klub Kartu dan Konspirasi Tas Belanja",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.807191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tata-bahasa.md",
+      "title": "Klub Kartu dan Perang Tata Bahasa",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.807191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-teka-teki.md",
+      "title": "Klub Kartu dan Misteri Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.808671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-telegram.md",
+      "title": "Keajaiban Telegram dan Kartu Bermain di Malam yang Penuh Kejanggalan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.808671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-telepati.md",
+      "title": "Klub Kartu dan Telepati yang Mengancam Kewarasan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.809673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-telur-mata-sapi.md",
+      "title": "Klub Perkumpulan Telur dan Kartu: Sebuah Komedi yang Tak Terduga",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.809673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tenaga-nuklir.md",
+      "title": "Kompetisi Kartu Terakhir di Bawah Reaktor Nuklir",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.810675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-teropong.md",
+      "title": "Klub Kartu dan Teropong Misterius di Puncak Bukit",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.810675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tersandung.md",
+      "title": "Klub Kartu dan Sepatu Licin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.811575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-tidur.md",
+      "title": "Keanehan di Klub Kartu Insomnia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.811575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-toko-buku-loak.md",
+      "title": "Persekutuan Kartu As di Toko Buku Loak",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.811575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tokoh-figuran.md",
+      "title": "Turnamen Kartu Paling Absurd di Dunia Sepi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.812675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Kartu Setuju yang Membingungkan Dunia Modern",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.812675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-traktiran.md",
+      "title": "Permainan Kartu Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.813935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-traktor.md",
+      "title": "Kartu Traktor dan Misteri Ladang Kentang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.814331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-trenggiling.md",
+      "title": "Klub Kartu Rahasia dan Trenggiling yang Terlalu Pintar",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.814331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-tulisan-sandi.md",
+      "title": "Klub Kartu Rahasia dan Misteri Kopi Dingin",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.815333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-turis-dari-planet-lain.md",
+      "title": "Ketika Turis Antarplanet Bertemu Kartu Remi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.815333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-udara-pegunungan.md",
+      "title": "Di Puncak Permainan: Kartu, Pegunungan, dan Angin Kencang",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.816180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-ukiran-tangan.md",
+      "title": "Pertemuan Klub Pengukir dan Pengocok",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.816180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-vampir.md",
+      "title": "Turnamen Kartu Teraneh di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.817183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-vitamin-C.md",
+      "title": "Strategi Vitamin C dan Kartu yang Membingungkan",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.817183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-waktu.md",
+      "title": "Klub Kartu dan Jam Tangan yang Berbicara dengan Sunyi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.817183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-warung-pojok.md",
+      "title": "Poker Kopi dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.818493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permainan-kartu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Strategi Licik di Meja Poker Bulan Purnama",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.818493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-wisata-alam.md",
+      "title": "Pertemuan Aneh di Hutan Penuh Strategi",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.818493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-wisata-kota.md",
+      "title": "Pertarungan Kartu di Kota Wisata",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.819859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-zebra.md",
+      "title": "Zebra dan Turnamen Kartu Terhebat di Dunia",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.819859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan-kartu-zombie.md",
+      "title": "Klub Kartu Terakhir di Tengah Apokalips",
+      "path": "chatgpt/benda/Permainan Kartu/permainan-kartu-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:30.819859+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1802,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1802,
+  "lastUpdated": "2025-05-09T03:23:17.086471+00:00"
+}

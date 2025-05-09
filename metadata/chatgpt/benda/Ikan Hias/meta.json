@@ -1,0 +1,3512 @@
+{
+  "name": "Ikan Hias",
+  "path": "chatgpt/benda/Ikan Hias",
+  "files": [
+    {
+      "name": "ikan-hias-Ayam.md",
+      "title": "Rahasia Kandang Ayam dan Akuarium di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.571456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Balon-Udara.md",
+      "title": "Festival Udara dan Akuarium Terbang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.571456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Ban-Bekas.md",
+      "title": "Misteri Akuarium Ban Bekas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.572656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Bantal-Guling.md",
+      "title": "Misteri Kompetisi Ikan Hias dan Bantal Guling",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.572656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Batu-Bata.md",
+      "title": "Batu Bata dan Rahasia Kolam Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.573714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Bawang-Putih.md",
+      "title": "Klub Rahasia Ikan Hias dan Bawang Putih",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.574173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Bebek.md",
+      "title": "Kejayaan Bebek di Kolam Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.574173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Beras.md",
+      "title": "Rahasia Di Balik Kolam Ikan dan Karung Beras",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.575175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Ikan Hias Berwawasan Luas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.575175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Buku-Catatan.md",
+      "title": "Misteri Ikan Hias dan Buku Catatan Biru",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.575175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Bunga-Mawar.md",
+      "title": "Kolam Renungan dan Mawar Penuh Masalah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.576555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Cendol.md",
+      "title": "Misteri Ikan Hias dan Cendol Tersesat di Tengah Pasar",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.576964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Cermin.md",
+      "title": "Misteri Akuarium Dua Arah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.577434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Cokelat-Batangan.md",
+      "title": "Kios Cokelat dan Penyelamatan Ikan Hias yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.577894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Daftar-belanja.md",
+      "title": "Ketika Ikan Hias Mengatur Daftar Belanja",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.578447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Dasi-Kupu-kupu.md",
+      "title": "Misteri Kompetisi Ikan Hias Berbaju Formal",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.578930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Donat.md",
+      "title": "Misteri Kolam Koi dan Donat yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.579534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Drama-Radio.md",
+      "title": "Kehebohan di Balik Mikrofon: Misteri Ikan Hias dan Drama Radio",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.579534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Ember-air.md",
+      "title": "Perlombaan Ember dan Ikan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.580558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Gamelan.md",
+      "title": "Orkestra Rahasia di Dalam Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.580558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Gelas.md",
+      "title": "Sebuah Kompetisi yang Berakhir dengan Gelas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.580558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Gudang.md",
+      "title": "Misteri Gudang yang Membingungkan dan Ikan Hias yang Menggoda Logika",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.581955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Halaman-rumah.md",
+      "title": "Misteri Kolam Ikan yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.582397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Ikan-tuna.md",
+      "title": "Misteri Akuarium dan Sang Tuna Pelarian",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.582863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Ikan Hias Klub Senin",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.582863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Ikan Hias yang Bergaya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.583730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Jendela.md",
+      "title": "Ikan Hias dan Jendela yang Memicu Revolusi Perkotaan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.583730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Jeruk.md",
+      "title": "Misteri Besar Akuarium Citrus",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.584598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Kacang.md",
+      "title": "Kompetisi Akuarium dan Misteri Kacang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.584598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kalkulator.md",
+      "title": "Keajaiban Kalkulator dan Kompetisi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.584598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Kambing.md",
+      "title": "Festival Ikan dan Kambing: Petaka yang Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.585958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kasur.md",
+      "title": "Kompetisi Kasur dan Ikan Hias: Sebuah Drama yang Tidak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.585958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kebun-binatang.md",
+      "title": "Misteri Kebun Binatang dengan Akuarium Termahal di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.585958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Keju.md",
+      "title": "Keju, Ikan Hias, dan Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.587404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kolam Kecil dan Kendi yang (Ternyata) Sangat Penting",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.587404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Kentang-Goreng.md",
+      "title": "Misteri Kompetisi Goreng Nasional dan Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.587404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Kerajinan-tangan.md",
+      "title": "Kompetisi Ikan Hias Berbaju Rajut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.588861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Keranjang.md",
+      "title": "Misteri Keranjang dan Klub Ikan Hias Rahasia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.588861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Kereta-Api.md",
+      "title": "Kereta Api dan Kompetisi Ikan Hias Paling Absurd di Stasiun Kecil",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.589756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kertas.md",
+      "title": "Kompetisi Ikan Hias Melukis di Kertas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.590267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kipas-Angin.md",
+      "title": "Misteri Angin dan Akuarium: Sebuah Petualangan Pendinginan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.590267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Akuarium Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.590267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Korek-Api.md",
+      "title": "Kompetisi Ikan Hias Terpanas di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.591780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kue-lebaran.md",
+      "title": "Misteri Kolam Ikan dan Kue Nastar yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.592252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Kunci-Gembok.md",
+      "title": "Misteri Aquarium Berlapis Gembok",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.592252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Lampu-Minyak.md",
+      "title": "Rahasia Ikan Hias dan Lampu Minyak di Balik Kompetisi Memasak",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.593277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Lem-Uhu.md",
+      "title": "Misteri Kolam Koi dan Lem Uhu yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.593752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Lilin.md",
+      "title": "Misteri Lilin yang Membuat Ikan Hias Menjadi Selebriti",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.593752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Lonceng.md",
+      "title": "Petualangan Lonceng dan Ikan Bernama Kecil",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.593752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Madu-Murni.md",
+      "title": "Misteri Ikan Hias dan Kekuatan Madu Murni",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.595111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Mainan-Anak-anak.md",
+      "title": "Konspirasi Akuarium dan Toko Mainan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.595111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Mangga.md",
+      "title": "Persekutuan Rahasia Pedagang Mangga dan Pemimpin Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.596163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Meja.md",
+      "title": "Pertemuan Rahasia Klub Ikan Hias dan Meja",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.596547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Menu-sarapan.md",
+      "title": "Misteri Sarapan dan Ikan yang Memutuskan Diet",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.596547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Mie-Instan.md",
+      "title": "Misteri Kompetisi Aquascape dan Mie Instan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.597432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Nanas-Kaleng.md",
+      "title": "Kompetisi Ikan Hias dan Nanas Kaleng Sejagat Raya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.597932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Nyamuk.md",
+      "title": "Perjanjian Rahasia Antara Ikan Hias dan Nyamuk",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.598407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Obeng.md",
+      "title": "Ketika Ikan Hias dan Obeng Menyelamatkan Hari",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.598927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Oreo.md",
+      "title": "Ketika Akuarium Jadi Ritel Camilan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.598927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Pakan-Ternak.md",
+      "title": "Misteri Kolam Koi dan Jagung Ajaib",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.598927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Paku.md",
+      "title": "Kumpulan Kejadian Luar Biasa di Toko Ikan \"Aquarium dan Paku\"",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.600166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Panci.md",
+      "title": "Petualangan Chef dan Ikan Hias yang Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.600166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Patung.md",
+      "title": "Seni Akuarium dan Patung yang Membingungkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.601421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Pelelangan.md",
+      "title": "Lelang Rahasia untuk Ikan Hias Eksentrik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.601766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Permen-Karet.md",
+      "title": "Rahasia Kolam Ikan dan Kekaisaran Permen Karet",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.602240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Piring.md",
+      "title": "Seminar Ikan Hias dan Piring: Sebuah Konspirasi Pecinta Koi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.602240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Pisang.md",
+      "title": "Kompetisi Pisang dan Ikan Hias Paling Gila di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.602240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Pohon-kelapa.md",
+      "title": "Ketika Pohon Kelapa Membantu Pemilu Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.603661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar Tercepat di Dunia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.603661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Roti-Tawar.md",
+      "title": "Kompetisi Roti Tawar dan Kolam Renang Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.604677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Sabun.md",
+      "title": "Pertemuan Sabun dan Strategi Berenang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.604677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sandal-Jepit.md",
+      "title": "Misi Rahasia Sandal Jepit dan Klub Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.605678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Sapi.md",
+      "title": "Sebuah Konspirasi di Kolam dan Padang Rumput",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.605678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sapu-Lidi.md",
+      "title": "Kompetisi Sapu Lidi dan Ikan Hias Klub RT 17",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.606784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Selai-Kacang.md",
+      "title": "Misteri Besar di Balik Akuarium dan Roti Bakar",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.606784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Selang-Air.md",
+      "title": "Misteri Kebocoran Kolam dan Kejayaan Ikan Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.607774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Semangka.md",
+      "title": "Keajaiban Tersembunyi di Balik Akuarium dan Pasar Buah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.607774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sendok-garpu.md",
+      "title": "Kompetisi Memancing di Akuarium Restoran",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.608652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Sepatu.md",
+      "title": "Sepatu, Akuarium, dan Kompetisi Paling Absurd di Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.608652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Setrika.md",
+      "title": "Klub Setrika dan Ikan Hias yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.609682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Sikat-Gigi.md",
+      "title": "Rahasia Kolam Koi dan Klub Sikat Gigi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.609682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Sisir.md",
+      "title": "Sisir, Ikan Hias, dan Kompetisi yang Tak Disangka",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.611032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sofa.md",
+      "title": "Sofa di Tengah Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.611555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sosis.md",
+      "title": "Warisan Sosis dan Akuarium Misterius",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.611555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Sprei.md",
+      "title": "Misteri Sprei yang Menghilang di Kolam Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.612440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Susu-Kaleng.md",
+      "title": "Misteri Konyol Kompetisi Ikan Hias dan Susu Kaleng",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.613092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Tanaman-hias.md",
+      "title": "Kompetisi Botani Akuatik yang Menyulut Kekacauan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.613733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah Berbau Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.613733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Teh-Hijau.md",
+      "title": "Klub Teh Hijau dan Konspirasi Rahasia Aquarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.613733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Telur-Asin.md",
+      "title": "Sebuah Insiden di Toko Akuarium dan Restoran Telur Asin",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.615190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Tempe-Bacem.md",
+      "title": "Kompetisi Memasak Ikan Hias dan Tempe Bacem",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.615679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Terompet.md",
+      "title": "Orkestra Koi dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.615679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Topi-Jerami.md",
+      "title": "Misteri di Kolam Ikan dan Topi Jerami yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.616554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Uang-receh.md",
+      "title": "Misteri Akuarium dan Koin Misterius",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.617046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Udang-Goreng.md",
+      "title": "Restoran Eksklusif yang Mengkhianati Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.617520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-Wortel.md",
+      "title": "Misteri Kompetisi Memancing Ikan dengan Umpan Wortel",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.617520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-Yoghurt.md",
+      "title": "Ketika Yoghurt Menjadi Kunci Dunia Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.617520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-action-figure.md",
+      "title": "Kompetisi Duel Ikan Hias vs Pasukan Action Figure",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.618914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-akrobat.md",
+      "title": "Sirkus Ikan Hias dan Misteri Serbuk Mutiara",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.618914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-akuarium.md",
+      "title": "Kompetisi Akhir Pekan Akuarium Nasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.618914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-album-foto.md",
+      "title": "Album Foto dan Rahasia Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.620289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-alien-miskroskopis.md",
+      "title": "Misteri Akuarium dan Penemuan Alien Mikroskopis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.620709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-alternatif-dari-internet.md",
+      "title": "Komunitas Rahasia Ikan Hias dan Internet Alternatif",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.621202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-alun-alun.md",
+      "title": "Misteri Ikan Hias di Alun-Alun Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.621717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-alur-cerita.md",
+      "title": "Misteri Ikan Hias yang Tidak Biasa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.622186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-anggota-DPR.md",
+      "title": "Kolam Koi dan Rapat Anggaran",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.622186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-angin-ribut.md",
+      "title": "Badai, Akuarium, dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.623084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-angin.md",
+      "title": "Misteri Kompetisi Tertutup Kolam Renang dan Angin Kencang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.623084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-anjing-laut.md",
+      "title": "Konferensi Akbar Ikan Hias dan Anjing Laut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.623084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-arsip-digital.md",
+      "title": "Misteri Ikan Hias di Lantai Arsip",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.624396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Klub Penggemar Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.624396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-asam-cuka.md",
+      "title": "Misteri Akuarium Beraroma Acar",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.625398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-asuransi-yang-tidak-umum.md",
+      "title": "Polis Sirip Emas dan Misteri Akuarium Kosong",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.625822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-audisi-superhero.md",
+      "title": "Superhero yang Terjebak dalam Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.626308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-awan-mendung.md",
+      "title": "Seminar Ikan Hias di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.626783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-ayam-goreng.md",
+      "title": "Restoran Ayam Goreng dan Akuarium Keajaiban",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.627266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-badai-salju.md",
+      "title": "Badai Salju, Sepasang Gupi, dan Teori Konspirasi Akik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.627266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bajak-laut.md",
+      "title": "Petualangan Kapten Sarden dan Ikan-Ikan Berharga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.628158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-baju-baru.md",
+      "title": "Kompetisi Fashion Ikan Hias di Kolam Tetangga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.628158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-baju-bekas.md",
+      "title": "Lelang Pakaian Bekas Khusus untuk Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.628158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-baju-hazmat.md",
+      "title": "Misteri Ikan Hias dan Baju Hazmat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.629401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bakso.md",
+      "title": "Bakso dan Rahasia Kolam Renang Tropis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.629401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-balsem-gosok.md",
+      "title": "Rahasia Ikan Hias yang Terobsesi Balsem Gosok",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.630447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-banjir.md",
+      "title": "Misteri Akuarium yang Mengubah Takdir",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.630447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Revolusi Akuarium dan Sepatu Satu Bagian",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.630447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-barang-retro.md",
+      "title": "Klub Ikan Neon dan Telepon Putar: Sebuah Skema Bisnis yang Menggelikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.631742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-barang-teraneh-yang-dijual-online.md",
+      "title": "Kompetisi Akuarium dan Misteri Sendok Antik Pengusir Stres",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.632256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bayangan.md",
+      "title": "Bayangan yang Membenci Ikan Koi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.632256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bedak-talkum.md",
+      "title": "Bedak Talkum dan Ikan Hias dalam Konspirasi Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.632256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bekal-makanan.md",
+      "title": "Strategi Ikan Hias dan Bekal Makan Siang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.633405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bekal-piknik.md",
+      "title": "Piknik dengan Ikan yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.633405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-belalang.md",
+      "title": "Misteri Kolam Ikan dan Konvensi Belalang Tahunan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.634731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-belanja-bulanan.md",
+      "title": "Dilema Akuarium dan Diskon Detergen",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.634731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Akuarium dan Sekoci Gravitasi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.635756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-berenang.md",
+      "title": "Kompetisi Renang Gaya Bebas untuk Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.635756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-berita-dunia.md",
+      "title": "Pemberontakan Akuarium dan Konferensi Ikan Internasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.636923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-berjalan-mundur.md",
+      "title": "Parade Ikan Hias dan Perjalanan Mundur Menuju Kebangkrutan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.636923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-berkedip.md",
+      "title": "Kompetisi Ikan Hias Berkedip Nasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.637924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-berkemah.md",
+      "title": "Rahasia Kolam Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.637924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-berkeringat.md",
+      "title": "Keringat Ikan Hias dan Misteri Akuarium Tropis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.637924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-berlari.md",
+      "title": "Lomba Lari Ikan Hias dan Sepatu yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.639223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara Ikan Hias Nasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.639703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bersih-bersih-mingguan.md",
+      "title": "Strategi Epik Membersihkan Akuarium dan Konspirasi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.639703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bersin.md",
+      "title": "Akuarium Rahasia Klub Bersin Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.640637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-beruang.md",
+      "title": "Misteri Kolam Ikan dan Beruang yang Menyukai Sushi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.641217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bicara-cepat.md",
+      "title": "Rahasia Klub Diskusi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.641702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bintang-jatuh.md",
+      "title": "Klub Astronomi dan Akuarium yang Tak Sengaja Jadi Detektif",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.642186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bintang-laut.md",
+      "title": "Konspirasi Akuarium dan Rahasia Bintang Laut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.642186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-biografi.md",
+      "title": "Biografi Misterius Penjual Ikan Hias Dengan Ambisi Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.642186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bioluminescence.md",
+      "title": "Persekutuan Rahasia Ikan Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.643228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-biskuit.md",
+      "title": "Misteri Toko Akuarium dan Biskuit Terlarang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.643228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bisnis-kripto-abal-abal.md",
+      "title": "Skema Investasi Ikan Hias yang Mengguncang Dunia Kripto",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.644552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bola-plastik.md",
+      "title": "Perjalanan Ajaib Klub Bola Plastik dan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.645042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-bonus-pembelian.md",
+      "title": "Ketika Bonus Pembelian Menjadi Lebih Rumit dari Memelihara Ikan Itu Sendiri",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.645042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-buah-ara.md",
+      "title": "Konspirasi Akuarium dan Buah Ara yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.645969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-buah-labu.md",
+      "title": "Kisah Pemilihan Walikota di Antara Akuarium dan Ladang Labu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.645969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-buah-segar.md",
+      "title": "Kompetisi Strategi Ikan Hias dan Buah Tropis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.646971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-budaya-amerika-americana.md",
+      "title": "Kehebohan Akuarium dan Kontes Keindahan Ikan Hias Terbesar di Amerika",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.647306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-budaya-jepang.md",
+      "title": "Karpet Merah untuk Koi Samurai",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.647306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-budaya-mesir-kuno.md",
+      "title": "Misteri Gurame Emas dan Kucing Sphinx",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.648307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Ikan Hias Ziggurat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.648307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-budaya-viking.md",
+      "title": "Rahasia Akuarium Viking dan Kompetisi Ikan Emas yang Heroik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.648307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Merawat Ikan Hias yang Tidak Tertangkap Kamera",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.649764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-bulan-purnama.md",
+      "title": "Rahasia Bulan Purnama dan Pemberontakan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.649764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-burung-bangau.md",
+      "title": "Petualangan Ikan Hias dan Burung Bangau di Tengah Kompetisi Yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.650766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-burung-merak.md",
+      "title": "Kompetisi Kecantikan Florauna di Taman Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.650766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-burung-merpati-pos.md",
+      "title": "Kompetisi Surat Cinta di Antara Akuarium dan Langit",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.651766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-burung-pemakan-bangkai.md",
+      "title": "Klub Burung dan Akuarium: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.651766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-burung-unta.md",
+      "title": "Burung Unta yang Takut Ketinggian dan Ikan Hias Sebagai Konselor",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.652846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-cabai.md",
+      "title": "Kompetisi Memasak Teraneh di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.652846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-catatan-kecil.md",
+      "title": "Misteri Akuarium dan Catatan Kecil yang Membingungkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.652846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-cegukan.md",
+      "title": "Kegilaan Akuarium dan Rahasia Cegukan yang Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.652846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Akuarium dan Penyelamatan Cincin",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.654188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-cerita-pendek.md",
+      "title": "Kompetisi Ikan Hias dan Huru-Hara di Kolam Komunitas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.654912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-cerobong-asap.md",
+      "title": "Misteri Ikan Hias dan Cerobong Asap",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.654912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Ikan Hias Wagyu Eksklusif",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.654912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-danau.md",
+      "title": "Misteri Kecemburuan Ikan Hias di Danau Sunyi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.656630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-daur-ulang.md",
+      "title": "Revolusi Ekologi Aquarium Plastik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.656630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-desain-font.md",
+      "title": "Klub Tipografi dan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.657632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-desain-logo.md",
+      "title": "Klub Ikan Hias dan Dilema Desain Logo",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.657632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-dinding-tembok.md",
+      "title": "Misteri Dinding dengan Kolam Imajiner",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.658639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-donasisumbangan.md",
+      "title": "Lomba Ikan Hias Amal dan Misteri Akuarium Emas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.658639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-dosen-filsafat.md",
+      "title": "Seminar Ikan Hias dan Makna Hidup",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.658639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-drama-berseri.md",
+      "title": "Serial Telenovela yang Mengguncang Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.659936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-drama-sekolah.md",
+      "title": "Misteri Ikan Hias dan Klub Drama yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.659936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-drum-alat-musik.md",
+      "title": "Konser Akbar di Akuarium Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.660839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ekonomi-global.md",
+      "title": "Krisis Keuangan Global Akibat Seekor Cupang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.661328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia yang Berbau Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.661328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-es-krim.md",
+      "title": "Kolam Renang Es Krim dan Misteri Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.662330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-es-teh.md",
+      "title": "Kompetisi Ikan Hias dengan Juri Es Teh",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.662330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-etalase-toko.md",
+      "title": "Misteri Etalase Toko dan Ikan Hias yang Tak Pernah Dijual",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.662330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-fairytaledongeng.md",
+      "title": "Kerajaan Akuarium dan Pangeran yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.663620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-fans-club.md",
+      "title": "Klub Rahasia Penggemar Ikan Cupang Berbulu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.663620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Kudeta Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.664517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-film-berbiaya-murah.md",
+      "title": "Produksi Film Terbatas Dengan Pemeran Utama Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.664517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-film-kartun.md",
+      "title": "Pusaran Kartun di Akuarium Toko Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.665470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-firaun-mesir.md",
+      "title": "Misteri Firaun dan Kolam Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.665962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-fosil.md",
+      "title": "Misteri Fosil yang Tiba-Tiba Jadi Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.665962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-funitur-jenis-baru.md",
+      "title": "Kursi Kaca Akuarium dan Revolusi Interior",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.666965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-galaksi-bintang.md",
+      "title": "Astronom yang Tertipu oleh Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.666965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-game-komputer.md",
+      "title": "Ketika Ikan Hias Menjadi Influencer Game Komputer",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.667977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gang-kecil.md",
+      "title": "Misteri Besar Akuarium di Gang Sempit",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.668425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-garam-himalaya.md",
+      "title": "Kompetisi Ikan Hias dan Garam Himalaya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.668425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gas-mulia.md",
+      "title": "Kontes Akuarium Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.669305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gaun-malam.md",
+      "title": "Malam Gala Ikan Hias dan Misteri Gaun Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.669305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gaya-hidup-alternatif.md",
+      "title": "Klub Ikan Tropis dan Diet Minimalis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.670194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-gaya-potongan-rambut.md",
+      "title": "Salon Ikan Hias dan Krisis Identitas Rambut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.670894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gedung-bertingkat.md",
+      "title": "Manifesto Rahasia Akuarium Lantai 57",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.670894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-gelembung-sabun.md",
+      "title": "Petualangan Gelembung dan Ikan Hias di Pameran Sabun Nasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.671980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-geografi.md",
+      "title": "Peta Misterius dan Klub Pecinta Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.672516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-gerakan-lambat.md",
+      "title": "Perlombaan Ikan Hias Terlambat Sedunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.673004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gerhana-bulan.md",
+      "title": "Kompetisi Ikan Hias dan Gerhana Bulan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.673004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gerimis.md",
+      "title": "Klub Ikan Hias dan Gerimis yang Tak Pernah Salah Waktu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.674006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-gitar.md",
+      "title": "Konser Ikan Hias di Tengah Kekacauan Nada",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.674368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Paling Mahal untuk Seekor Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.674368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-gosip-selebriti.md",
+      "title": "Bisnis Gosip Selebriti yang Tersandung Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.675370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-gunung-berapi.md",
+      "title": "Kompetisi Memancing Ikan Hias di Kawah Gunung Api",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.675370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-halilintar.md",
+      "title": "Petir, Ikan Hias, dan Seminar yang Membingungkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.675370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-halte-bus.md",
+      "title": "Lomba Ikan Hias di Halte Bus",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.676834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-hantu.md",
+      "title": "Akuarium Misterius dan Klub Hantu Pemancing",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.677291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-harapan.md",
+      "title": "Akuarium Harapan dan Tuan Mambang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.677777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-harmonika.md",
+      "title": "Konser Akuarium dan Harmonika Misterius",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.677777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-harta-karun.md",
+      "title": "Misteri Kolam dan Ikan Hias Berharga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.678678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-helm.md",
+      "title": "Helm Ikan Hias dan Teori Konspirasi Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.679160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-hewan-purba.md",
+      "title": "Klub Rahasia Penggemar Ikan Hias dan Fosil Dinosaurus",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.679160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-hujan-es.md",
+      "title": "Ketika Hujan Es Mengancam Kompetisi Ikan Cupang Nasional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.680162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-hukum-fisika.md",
+      "title": "Kecepatan Cahaya dan Misteri Kolam Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.680162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akademi Ikan Hias dan Revolusi Alfabet Baru",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.680162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-hutan-lebat.md",
+      "title": "Misteri Hutan dan Klub Ikan Guppy",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.681545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-hutan-yang-lebat.md",
+      "title": "Konspirasi Kolam di Hutan Lepat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.681545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-ikan-asin.md",
+      "title": "Komunitas Akuarium dan Kudapan Rahasia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.681545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ikan-hiu.md",
+      "title": "Klub Ikan Hias dan Hiu yang Penuh Paradoks",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.682907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ikan-mas.md",
+      "title": "Ketika Ikan Mas Berpura-Pura Menjadi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.682907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-isi-dompet.md",
+      "title": "Dompet yang Terlalu Jujur dan Ikan Hias Pencinta Privasi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.682907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-isi-kulkas.md",
+      "title": "Misi Rahasia di Dalam Kulkas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.684208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-isyarat-tangan.md",
+      "title": "Kode Rahasia di Akuarium Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.684208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-iuran-warga.md",
+      "title": "Misteri Ikan Hias dan Dana Abadi Akuarium Warga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.685209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Ikan Hias yang Tidak Biasa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.685209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-jasa-pencucian.md",
+      "title": "Kisah Tragis Detergen dan Seekor Ikan Guppy",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.685209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Akuarium Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.686643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-joged-dangdut.md",
+      "title": "Festival Ikan Hias dan Kegilaan Joged Dangdut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.686643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-junk-food.md",
+      "title": "Rahasia Jalur Cepat Diet Ikan Cupang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.687466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kabut-tebal.md",
+      "title": "Misteri Akuarium Berkabut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.687961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kacamata-baca.md",
+      "title": "Misteri di Balik Akuarium dan Kacamata Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.687961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kacamata.md",
+      "title": "Bisnis Akuarium dan Kacamata: Eksperimen Optik yang Berakhir Berantakan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.687961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kaligrafi.md",
+      "title": "Sang Guru Kaligrafi dan Rahasia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.688963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kamus.md",
+      "title": "Kamus Rahasia dan Misteri Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.688963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Persekongkolan Rahasia Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.690186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kantong-baju.md",
+      "title": "Operasi Rahasia Kantong di Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.690186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kapal-karam.md",
+      "title": "Rahasia Kapal Karam dan Klub Akrobat Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.690186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kapal-pesiar.md",
+      "title": "Misteri Ikan Neon di Kapal Pesiar Mewah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.691605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Konferensi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.691605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-karakter-NPC.md",
+      "title": "Klub Rahasia Ikan Hias dan Para NPC yang Penasaran",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.691605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kaset-pita.md",
+      "title": "Aquaristik Melodi: Revolusi Kaset Pita dalam Dunia Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.693181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-keadaan-distopia.md",
+      "title": "Festival Ikan Hias dan Revolusi Zaman Kekurangan Air",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.693181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-keadaan-utopia.md",
+      "title": "Kota Kolam dan Revolusi Sisik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.694207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kebahagiaan.md",
+      "title": "Kebahagiaan Dalam Akuarium yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.694207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.695210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kebingungan.md",
+      "title": "Misteri Akuarium dan Keajaiban yang Tak Terlihat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.695210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kebosanan.md",
+      "title": "Aquarium dan Kebosanan yang Melampaui Logika",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.695210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kebun-sayur.md",
+      "title": "Kebun Sayur Terlarang dan Konspirasi Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.696536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kecambah.md",
+      "title": "Kompetisi Akuarium Terkecil Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.696876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kedinginan.md",
+      "title": "Kompetisi Jaket Hangat untuk Ikan Hias dan Manusia Beku",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.696876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kegalauan.md",
+      "title": "Akuarium Kegalauan dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.697878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kegiatan-merambah-pantai.md",
+      "title": "Strategi Rahasia untuk Menyelamatkan Pantai dari Invasi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.697878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kehabisan-persediaan.md",
+      "title": "Toko Ikan Hias dan Misteri Kehabisan Stok",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.698915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kehausan.md",
+      "title": "Ketika Akuarium Menjadi Krisis Air",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.698915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kehidupan-santai.md",
+      "title": "Konspirasi Skala Kecil di Akuarium Mini",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.698915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kekenyangan.md",
+      "title": "Dilema Konyol di Akuarium Mewah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.699918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kelaparan.md",
+      "title": "Kafe Ikan Hias dan Kompetisi Konyol",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.699918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kelelawar.md",
+      "title": "Klub Kolam Renang Tengah Malam",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.701203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kelomanghermit-crab.md",
+      "title": "Klub Rahasia Keangkeran Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.701607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Ikan Hias yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.702208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kepanasan.md",
+      "title": "Strategi Rahasia Mendinginkan Ikan Hias di Era Pemanasan Global",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.702208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kepiting.md",
+      "title": "Klub Akurium yang Hampir Memulai Perang Saudara",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.702208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Kecantikan Akuarium dan Kerang Sang Desainer Mode",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.703512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-keripik.md",
+      "title": "Konspirasi Akuarium dan Keripik Rasa Laut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.704021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kerupuk.md",
+      "title": "Misteri Kerupuk yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.704021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kesepian.md",
+      "title": "Akuarium Kesepian dan Rahasia Tersembunyi di Baliknya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.704021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kisah-petualangan.md",
+      "title": "Petualangan di Balik Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.705206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kliping-berita.md",
+      "title": "Misteri Ikan Hias dan Kliping Berita yang Menghebohkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.705206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-koboi.md",
+      "title": "Koboi Akuarium dan Misteri Ikan Berdasi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.706283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-koleksi-perangko.md",
+      "title": "Klub Ikan Hias dan Perangko Rahasia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.706283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kombinasi-warna.md",
+      "title": "Revolusi Ikan Neon di Kolam Kompetisi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.707285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-komputer-kuantum.md",
+      "title": "Misteri Akurium Kuantum dan Penyebab Kepulangan Ikan Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.707630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kopi-instan.md",
+      "title": "Kolam Renang, Rahasia Kombinasi Rahasia, dan Seekor Ikan yang Cemburu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.707630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kosmetik.md",
+      "title": "Rahasia Skandal Salon Kecantikan dan Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.707630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kota-bawah-tanah.md",
+      "title": "Rahasia Akuarium di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.708632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kriteria-barang-mewah.md",
+      "title": "Akuarium Sultan dan Drama Kaviar Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.708632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kuda-terbang.md",
+      "title": "Lelang Ikan Hias dan Kuda Terbang di Balai Desa Cemerlang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.709838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kuliner-ekstrim.md",
+      "title": "Restoran Sushi yang Mengkhianati Logika",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.709838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kunang-kunang.md",
+      "title": "Kompetisi Ikan Hias dan Kunang-Kunang Terang-Redup",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.710720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-kura-kura.md",
+      "title": "Kompetisi Renang Antar Akuarium yang Penuh Drama",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.710720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-kursi-yg-nyaman.md",
+      "title": "Kursi Sofa dan Rahasia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.711611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-lagu-pengantar-tidur.md",
+      "title": "Simfoni Ikan dan Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.711611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lampu-hemat-energi.md",
+      "title": "Keajaiban Kolam Kantor dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.712612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-lapangan-kosong.md",
+      "title": "Misteri Lomba Lari Ikan di Lapangan Kosong",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.712612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-lauk-pauk.md",
+      "title": "Restoran Akuarium dan Dilema Ikan Goreng",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.712612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-laut-dalam.md",
+      "title": "Klub Penyelam dan Rahasia Aquarium Raksasa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.713946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lelucon.md",
+      "title": "Klub Ikan Hias dan Misteri Kacamata Renang yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.714432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lemari-besi.md",
+      "title": "Konspirasi Ikan Hias dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.714432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-libur-panjang.md",
+      "title": "Libur Panjang dan Ikan Hias yang Tidak Pernah Tertidur",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.715434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-lorong-bawah-tanah.md",
+      "title": "Misteri Klub Ikan Hias Bawah Tanah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.715434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Akuarium yang Membingungkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.716232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lukisan-gua.md",
+      "title": "Rahasia Purba di Dasar Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.716232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lumba-lumba.md",
+      "title": "Lomba Renang Bawah Laut yang Membuat Semua Bingung",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.716232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-lupa.md",
+      "title": "Misteri Kolam dan Ingatan Si Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.717641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-makan.md",
+      "title": "Restoran Eksklusif Akuarium Hidup dan Kisah Sendok yang Bingung",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.717641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-makanan-fermentasi.md",
+      "title": "Klub Eksklusif Pecinta Ikan Hias dan Kimchi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.717641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-mandi.md",
+      "title": "Ketika Ikan Hias Menjadi Konsultan Kebersihan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.719051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-manusia-masa-depan.md",
+      "title": "Revolusi Ikan Hias di Masa Depan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.719051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-manusia-purba.md",
+      "title": "Evolusi Tak Sengaja di Akuarium Sempit",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.719051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-marketing.md",
+      "title": "Ketika Ikan Koi Menjadi Ahli Strategi Marketing",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.720361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-martabak.md",
+      "title": "Misteri Rahasia Martabak dan Ikan Hias Si Pak Bowo",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.720361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-mata-uang-kuno.md",
+      "title": "Rahasia Klub Hobi Ikan Hias dan Mata Uang Kuno",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.721268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-matahari-terbenam.md",
+      "title": "Operasi Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.721268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-matahari-terbit.md",
+      "title": "Ketika Matahari Terbit dan Ikan Hias Memulai Perdebatan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.722270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-matematika.md",
+      "title": "Misteri Kolam Ikan dan Teori Matematika Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.722270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-memasak.md",
+      "title": "Koki dan Akuarium yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.722270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-membaca-terbalik.md",
+      "title": "Misteri Akuarium dan Buku-Buku Terbalik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.724087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-membaca.md",
+      "title": "Klub Membaca Ikan Hias dan Misteri Buku yang Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.724087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-mengantuk.md",
+      "title": "Akuarium Tidur dan Misteri Plankton yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.725216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-mengetik.md",
+      "title": "Keyboard, Akuarium, dan Konspirasi yang Tak Sengaja",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.725719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-menguap-ngantuk.md",
+      "title": "Kafe Akuarium dan Misteri Kantuk Kolektif",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.726214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-mental-baja.md",
+      "title": "Kompetisi Ikan Hias dan Psikologi Baja",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.726214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-mikroskop.md",
+      "title": "Misteri Ilmiah di Akuarium Kecil",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.727216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-mimpi-buruk.md",
+      "title": "Akuarium Mimpi yang Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.727216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-mimpi.md",
+      "title": "Akuarium dan Rahasia di Balik Tidur Siang Pak Satriyo",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.727216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-miniatur-hewan-plastik.md",
+      "title": "Perang Dingin di Akuarium Miniatur",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.728611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Pecinta Ikan Hias dan Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.728611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-minuman-soda.md",
+      "title": "Kompetisi Ikan Hias Bersoda",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.728611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-minyak-angin.md",
+      "title": "Misteri Kompetisi Ikan Hias dan Minyak Angin yang Menghebohkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.730309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-monitor-CRT-hitam-putih.md",
+      "title": "Petualangan Ikan Hias dan Monitor CRT di Toko Elektronik Bekas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.730976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-msg-monosodium-glutamat.md",
+      "title": "Misteri Kolam Koi yang Terasa Gurih",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.731673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-mumi-mesir.md",
+      "title": "Misi Rahasia Akuarium dan Peti Firaun",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.731673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-musik-instrumental.md",
+      "title": "Orkestra Ikan Hias dan Misteri Tangki Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.731673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-musim-gugur.md",
+      "title": "Musim Gugur yang Membingungkan di Kolam Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.733161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-nada-musik.md",
+      "title": "Orkestra Akuarium dan Teori Nada Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.733161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-nafsu-makan.md",
+      "title": "Restoran Akuarium dan Rahasia Nafsu Makan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.734148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-nasi.md",
+      "title": "Rahasia di Balik Kompetisi Nasi dan Akvarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.734148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Kompetisi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.735074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-nelayan.md",
+      "title": "Nelayan yang Tak Pernah Menangkap Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.735565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-nostalgia.md",
+      "title": "Kenangan Akuarium dan Misteri Ikan Hias yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.735565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-novel-klasik.md",
+      "title": "Misteri Ikan Hias dan Kebiasaan Membaca yang Mematikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.736567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Klub Rahasia Ikan Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.736567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-obat-nyamuk.md",
+      "title": "Misteri Kolam Renang dan Asap yang Mengusik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.736567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-olahraga-tinju.md",
+      "title": "Klub Tinju dan Akuarium: Kombinasi yang Tak Pernah Diinginkan Siapapun",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.737950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-otak-yang-cerdas.md",
+      "title": "Operasi Rahasia Akuarium Terpintar di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.738367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lari Ikan Koi dan Anomali Lumba-Lumba Darat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.738854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-papan-reklame.md",
+      "title": "Misteri Ikan Hias dan Papan Reklame yang Mencengangkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.739352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-paracetamol.md",
+      "title": "Misteri Apotek Bawah Laut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.739834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pasar-tradisional.md",
+      "title": "Keajaiban Ikan Hias di Pasar Tradisional",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.739834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pedang-plastik.md",
+      "title": "Duel Epik di Kolam Koi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.740751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pejalan-kaki.md",
+      "title": "Misteri Kaki Basah dan Parade Aneh di Taman Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.740751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pelangi-sore.md",
+      "title": "Rahasia Klub Ikan Hias di Bawah Pelangi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.740751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pembaca-berita.md",
+      "title": "Kabar Tenggelamnya Sebuah Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.741954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-penemuan-bersejarah.md",
+      "title": "Misteri Akuarium yang Melibatkan Penemuan Bersejarah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.741954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pengetahuan-trivia.md",
+      "title": "Kuis Trivia di Akuarium Kota: Ketika Ikan Menjadi Juri",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.742957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-penggemukan-ternak.md",
+      "title": "Revolusi Akuaponik dan Sapi Super",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.743465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-penghuni-apartemen.md",
+      "title": "Apartemen Ikan: Misteri Kolam Kecil di Lantai Tiga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.743953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-penghuni-gua.md",
+      "title": "Misteri Lomba Kecantikan Ikan Hias di Gua Cadas Tua",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.743953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-penjual-kaki-lima.md",
+      "title": "Bisnis Sampingan dan Ikan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.744955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-penyakit-karangan.md",
+      "title": "Klinik Penyakit Eksklusif Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.744955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-penyu.md",
+      "title": "Klub Rahasia Pecinta Akuatik dan Konspirasi Cangkang Penyu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.744955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-perang-makanan.md",
+      "title": "Turnamen Ikan Hias dan Kue Lapis Beracun",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.746281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Kompetisi Ikan yang Tidak Disengaja",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.746761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perbaikan-jalan.md",
+      "title": "Jasa Perbaikan Jalan dan Fenomena Ikan Hias Bermigrasi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.747300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-perbaikan-rumah.md",
+      "title": "Renovasi Kolam dan Misteri Ikan Hias yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.747300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Ikan Neon dan Navigator Jalan Tak Tertandingi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.748206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perikanan.md",
+      "title": "Misteri Kehidupan di Kolam Ikan Pak Gunawan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.748206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-perisa-makanan-buatan.md",
+      "title": "Budi Si Ahli Rasakan, Ikan Hias, dan Perisa Makanan Buatan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.749113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perjalaman-antariksa.md",
+      "title": "Operasi Neon Tetra di Orbit",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.749113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perjalanan-darat.md",
+      "title": "Misteri Ikan Hias di Jalan Raya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.749113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-perjalanan-laut.md",
+      "title": "Misteri Konspirasi Akuarium Palsu di Tengah Samudra",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.750284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-perjalanan-udara.md",
+      "title": "Ikan Hias dan Terbangnya Ide-Ide Kacau",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.750284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-permainan-kartu.md",
+      "title": "Pertemuan Aneh di Klub Koi dan Kartu",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.751536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-permainan-sulap.md",
+      "title": "Rahasia Kolam Ajaib di Balik Tirai Sulap",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.751952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-permainan-ular-tangga.md",
+      "title": "Kompetisi Ular Tangga Ikan Hias Tahunan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.751952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-permen-coklat.md",
+      "title": "Teka-Teki Akuarium dan Permen Misterius",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.752955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-permen-rasa-baru.md",
+      "title": "Akuarium Rasa Unik di Tepi Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.753287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Nasional Ikan Hias dan Huru-Hara Antar Kementerian",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.753831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-persilangan-hewan-antar-spesies.md",
+      "title": "Akuarium Revolusi dan Keajaiban Genetik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.753831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Konspirasi Botani Akuarium dan Ilmu Persilangan yang Menyesakkan Akal",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.754833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-pesawat-antik.md",
+      "title": "Rahasia Kolam Ikan dan Hanggar Pesawat Tua",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.754833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pesta-tidak-jelas.md",
+      "title": "Pesta Sekaligus Seminar Filosofi Ikan Hias yang Membingungkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.754833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-peta-dunia.md",
+      "title": "Peta Dunia dan Persekongkolan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.756257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-petir-menyambar.md",
+      "title": "Klub Ikan Hias dan Fenomena Listrik Atmosferik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.756257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-piano.md",
+      "title": "Kompetisi Piano dengan Juri Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.757173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pikiran.md",
+      "title": "Pikiran yang Berenang di Akuarium Kehidupan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.757173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.758112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Seekor Ikan Bernama Nugget",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.758112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pisau.md",
+      "title": "Kompetisi Pisau Sushi untuk Ikan Hias yang Menolak Dimakan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.759023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pistol-air.md",
+      "title": "Kompetisi Pistol Air dan Liga Konspirasi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.759023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pizza.md",
+      "title": "Pesta Pizza dan Seminar Ikan Hias: Sebuah Kekacauan Kuliner yang Terencana",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.759023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-plester-luka.md",
+      "title": "Kecelakaan, Ikan Hias, dan Plester Luka yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.760370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pohon-tertinggi.md",
+      "title": "Kompetisi Ikan Hias Nasional dan Pohon yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.760370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-politik-nasional.md",
+      "title": "Krisis Nasional di Akuarium Istana",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.760370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pomade.md",
+      "title": "Salon Ikan dan Bisnis Pomade Terhebat di Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.761372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-poster-pengumuman.md",
+      "title": "Misteri Ikan Zebra yang Menggemparkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.761372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-printer-makanan-3D.md",
+      "title": "Restoran yang Menyajikan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.762698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-procrastination.md",
+      "title": "Akuarium yang Tak Kunjung Dirakit",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.763247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-protein-shake.md",
+      "title": "Rahasia Protein Shake dan Ikan Hias di Balik Kesuksesan Klub Kebugaran",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.763247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-pupuk-kandang.md",
+      "title": "Rahasia di Balik Kolam Ikan dan Pupuk Kandang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.763247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-putri-duyung.md",
+      "title": "Masalah Serius di Balik Akuarium Raksasa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.764701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rakit.md",
+      "title": "Petualangan Kolosal di Tengah Kolam Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.765298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Kejayaan Klub Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.765298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rambut-palsu.md",
+      "title": "Rahasia Salon Ikan dan Rambut Palsu Terlarang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.765298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-ramuan-minuman.md",
+      "title": "Resep Rahasia Sang Penjual Kopi dan Akuarium Ajaib",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.766705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-ransum-makanan.md",
+      "title": "Klub Ransum dan Kejutan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.766705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rasa-malas.md",
+      "title": "Akuarium Terbaik adalah Akuarium yang Tidak Pernah Dibersihkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.767599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-rasa-penasaran.md",
+      "title": "Misteri Akuarium yang Melibatkan Tiga Ekor Ikan dan Seorang Pria dengan Penasaran Berlebihan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.767599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-rasi-bintang.md",
+      "title": "Klub Rahasia Pisces dan Konspirasi Rasi Bintang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.768705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-rawa-yang-seram.md",
+      "title": "Misteri Perjuangan Ikan Hias di Rawa Bertopeng Kabut",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.768705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rejeki-nomplok.md",
+      "title": "Keajaiban Akuarium dan Misteri Uang Tak Bertuan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.768705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-reklamasi-pantai.md",
+      "title": "Ketika Ikan Hias Menjadi Aktivis Lingkungan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.769915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rempah-rempah.md",
+      "title": "Resep Rahasia Sup Ikan yang Mengguncang Dunia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.770406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-rental-kendaraan-aneh.md",
+      "title": "Kehidupan Rahasia di Balik Akuarium dan Kendaraan Berkelamin Ganda",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.770901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-resep-nenek.md",
+      "title": "Resep Rahasia Sup Ikan dari Akuarium Nenek",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.770901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-restoran.md",
+      "title": "Restoran dengan Menu yang Menggelembung",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.771813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ribuan-akun-gmail.md",
+      "title": "Penipuan Ikan Hias dan Gmail Tak Berujung",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.771813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-robot.md",
+      "title": "Operasi Rahasia di Akuarium Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.771813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-rumah-kosong.md",
+      "title": "Misteri Tank Kosong dan Ikan yang Hilang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.773227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-rusa.md",
+      "title": "Seminar Rusa dan Ikan Hias dalam Harmoni Ekosistem yang Tidak Mungkin",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.773227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sambal-pedas.md",
+      "title": "Kompetisi Memasak Ikan Hias dan Sambal Pedas Tingkat Desa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.773227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kolam Rahasia Klan Shinkawa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.774655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-sarung-tangan.md",
+      "title": "Sarung Tangan dan Ikan Hias: Sebuah Komedi Surreal di Dunia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.775102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-science-fiction.md",
+      "title": "Ekspedisi Kejayaan Akuarium Orbit Omega-3",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.775587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-sejarah.md",
+      "title": "Misteri Ikan Cupang Napoleon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.776095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Masalah Ikan Hias yang Menghantui",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.776095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-selfie.md",
+      "title": "AquaPose: Petualangan Selfie dengan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.777097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-semak-belukar.md",
+      "title": "Pertemuan Rahasia di Taman Semak Belukar",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.777097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-semboyan-perusahaan.md",
+      "title": "Paduan Ikan Hias dan Semboyan Perusahaan yang Menegangkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.777097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-senapan-mainan.md",
+      "title": "Kompetisi Ikan Hias dan Senapan Mainan yang Luar Biasa",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.778483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Ikan Hias yang Berkompetisi dalam Keanggunan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.778483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Fashion Paling Basah di Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.778483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Ikan Hias yang Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.779957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sepeda-onthel.md",
+      "title": "Kompetisi Ikan Hias dan Sepeda Onthel Terhebat di Desa Tegaljaya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.780375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-serangan-hama.md",
+      "title": "Kolam Kekacauan dan Strategi Melawan Invasi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.780883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-serangga.md",
+      "title": "Kompetisi Akuatik dan Darat yang Penuh Intrik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.780883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-siaran-radio.md",
+      "title": "Operasi Rahasia Neon Tetra FM",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.781796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sinar-laser.md",
+      "title": "Kompetisi Laser dan Ikan Hias di Akuarium Terkontrol Ketat",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.781796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-singkongubi.md",
+      "title": "Misi Rahasia di Balik Akuarium dan Kebun Singkong",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.782689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sinyal-asap.md",
+      "title": "Klub Ikan Hias dan Sekte Sinyal Asap",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.782689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sirkus.md",
+      "title": "Sebuah Sirkus Ikan Hias yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.782689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-sistem-operasi-DOS.md",
+      "title": "Klub Ikan Hias dan DOS di Balik Revolusi Teknologi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.784120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sketsa-wajah.md",
+      "title": "Misteri Akuarium dan Wajah Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.784653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Ikan Hias yang Nyaris Membawanya ke Penghargaan Nobel",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.785180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-soto-jenis-baru.md",
+      "title": "Rahasia Soto Akuarium dan Ikan Hias yang Penuh Ambisi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.785180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sound-effects.md",
+      "title": "Lomba Ikan Hias dengan Efek Suara",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.786182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-spidol-warna.md",
+      "title": "Di Balik Akuarium dan Keajaiban Spidol",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.786549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Studi Tur dan Dilema Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.786549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suara Tak Terlihat di Kolam Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.787550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-suara-bising.md",
+      "title": "Klub Ikan Hias dan Misteri Mesin Cuci yang Berisik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.787550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-suara-jangkrik.md",
+      "title": "Kompetisi Jangkrik Akustik dan Ikan Hias Berkepribadian",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.787550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sumber-energi.md",
+      "title": "Revolusi Energi dari Akuarium Nano",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.788951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sumpit.md",
+      "title": "Misi Rahasia Sumpit dan Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.789423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-sungai.md",
+      "title": "Kompetisi Ikan Hias Tercepat di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.789928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-sunyi-senyap.md",
+      "title": "Keheningan yang Berkilau di Kolam Lele",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.790425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-supermarket.md",
+      "title": "Rahasia Supermarket dan Kerajaan Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.790937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-supernova-bintang.md",
+      "title": "Bintang Supernova dan Ikan Hias yang Dilatih Berkebun",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.790937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-surat-dalam-botol.md",
+      "title": "Misteri Kolam Ikan dan Surat Botol Tak Terduga",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.791855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-surplus-panen.md",
+      "title": "Kompetisi Ikan Hias dan Kubis Super",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.791855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-suvenir-wisata.md",
+      "title": "Misteri Akuarium Suvenir yang Menghebohkan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.791855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-taman-bunga-liar.md",
+      "title": "Ketika Ikan Hias Menyulap Taman",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.792956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-tambak-ikan.md",
+      "title": "Rahasia di Balik Tambak Ikan yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.792956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tanaman-karnivora.md",
+      "title": "Akuarium Paling Berbahaya di Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.794263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tanaman-langka.md",
+      "title": "Strategi Rahasia untuk Mengawinkan Ikan Hias dengan Tanaman Langka",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.795360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kolam Hias Tanpa Drama dan Tomat Berwajah Ikan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.796005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tanda-baca-tambahan.md",
+      "title": "Dilema Koma Ikan Cupang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.796592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-tanda-tangan.md",
+      "title": "Klub Ikan Hias dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.796592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tarian-hujan.md",
+      "title": "Festival Hujan dan Ikan Tropis",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.797595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tas-belanja.md",
+      "title": "Misteri Ikan Hias di Dalam Tas",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.797595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tata-bahasa.md",
+      "title": "Kursus Tata Bahasa di Kolam Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.798827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-teka-teki.md",
+      "title": "Misteri Akuarium dan Rahasia Kode Sirip",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.799491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-telegram.md",
+      "title": "Telegram Misterius dan Ikan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.799990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-telepati.md",
+      "title": "Misteri Telepati di Akuarium Pak Karjo",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.799990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-telur-mata-sapi.md",
+      "title": "Misteri Sarapan dan Akuarium di Toko Lantai Dua",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.800893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tenaga-nuklir.md",
+      "title": "Misteri Energi Atom di Akuarium Kota",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.801387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-teropong.md",
+      "title": "Rahasia Mengintip Konspirasi Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.801387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-tersandung.md",
+      "title": "Sebuah Kompetisi Ikan Hias dan Lompatan Fatal Sang Pemiliknya",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.802392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tidur.md",
+      "title": "Sebuah Teori Tentang Koi yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.802392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-toko-buku-loak.md",
+      "title": "Petualangan Seekor Neon Tetra dan Buku Eksentrik",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.803456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-tokoh-figuran.md",
+      "title": "Kompetisi Ikan Hias dan Figuran Terbaik di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.804060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Ikan Hias dan Dilema Tombol Setuju",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.804060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-traktiran.md",
+      "title": "Kompetisi Traktiran Ikan Hias Terbesar di Dunia",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.804980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-traktor.md",
+      "title": "Revolusi Pertanian dengan Kolam Ikan Neon",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.804980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-trenggiling.md",
+      "title": "Kompetisi Renang Ikan Hias dan Trenggiling: Kegagalan yang Spektakuler",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.804980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-tulisan-sandi.md",
+      "title": "Misteri Koleksi Guppy dan Kode Rahasia Akuarium",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.806460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-turis-dari-planet-lain.md",
+      "title": "Ketika Ikan Hias Menyelamatkan Pariwisata Antarplanet",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.806460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-udara-pegunungan.md",
+      "title": "Misteri Kompetisi Ikan Cupang di Tengah Pegunungan",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.807581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-ukiran-tangan.md",
+      "title": "Galeri Seni Bawah Laut Nelayan Gagal",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.807581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-vampir.md",
+      "title": "Klub Ikan Hias dan Vampir dengan Masalah Mereka Sendiri",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.808764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-vitamin-C.md",
+      "title": "Vitamin C dan Revolusi Ikan Hias",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.808764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-waktu.md",
+      "title": "Waktu yang Mengambang di Akuarium Pak Darmo",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.809887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-warung-pojok.md",
+      "title": "Warung Pojok dan Kompetisi Kecantikan Ikan Cupang",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.810890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Ikan Hias dan Misteri Purnama",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.810890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-wisata-alam.md",
+      "title": "Bagaimana Ikan Kecil Memulai Revolusi Ekowisata",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.812081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan-hias-wisata-kota.md",
+      "title": "Tur Misteri Ikan Hias dan Rahasia Kota yang Nyeleneh",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.812081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-zebra.md",
+      "title": "Kebun Binatang yang Terjebak Dalam Kesalahpahaman Zoologi",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.813090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ikan-hias-zombie.md",
+      "title": "Misteri Akuarium dan Zombie yang Salah Paham",
+      "path": "chatgpt/benda/Ikan Hias/ikan-hias-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:41.813090+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1728,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1728,
+  "lastUpdated": "2025-05-09T03:21:41.982304+00:00"
+}

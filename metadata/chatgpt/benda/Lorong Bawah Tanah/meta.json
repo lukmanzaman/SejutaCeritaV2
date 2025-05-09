@@ -1,0 +1,3512 @@
+{
+  "name": "Lorong Bawah Tanah",
+  "path": "chatgpt/benda/Lorong Bawah Tanah",
+  "files": [
+    {
+      "name": "lorong-bawah-tanah-Ayam.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Ayam yang Terlupakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.522982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Balon-Udara.md",
+      "title": "Balon Udara di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.522982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Ban-Bekas.md",
+      "title": "Rahasia Gelap di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.524020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Bantal-Guling.md",
+      "title": "Lorong Rahasia dan Kejahatan Bantal Guling",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.524020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Batu-Bata.md",
+      "title": "Rahasia Batu Bata di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.525168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Bawang-Putih.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Mafia Bawang Putih",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.525168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Bebek.md",
+      "title": "Bebek dan Lorong Rahasia di Bawah Kota",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.526487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Beras.md",
+      "title": "Misteri Lorong Bawah Tanah dan Beras yang Tidak Pernah Habis",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.526487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.527631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Buku-Catatan.md",
+      "title": "Rahasia Lorong dan Buku Catatan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.527631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Bunga-Mawar.md",
+      "title": "Misteri Lorong Bawah Tanah dan Mawar Pemalu",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.528863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Cendol.md",
+      "title": "Misteri Lorong Bawah Tanah dan Sekte Cendol Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.528863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Cermin.md",
+      "title": "Lorong Bawah Tanah dan Refleksi yang Menyesatkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.530083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Cokelat-Batangan.md",
+      "title": "Misteri Tertawa Lorong Bawah Tanah dan Cokelat Batangan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.530083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Daftar-belanja.md",
+      "title": "Lorong Rahasia dan Teka-Teki Daftar Belanja",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.531237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-kupu dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.532486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Donat.md",
+      "title": "Misteri Lorong Donat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.532486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Drama-Radio.md",
+      "title": "Lorong Bawah Tanah dan Drama Radio yang Tidak Sengaja Revolusioner",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.533494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Ember-air.md",
+      "title": "Petualangan Ember Air di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.533494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Gamelan.md",
+      "title": "Konser Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.534797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Gelas.md",
+      "title": "Misteri Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.534797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Gudang.md",
+      "title": "Rahasia Besar di Lorong Gudang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.535834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Halaman-rumah.md",
+      "title": "Lorong Misterius dan Taman yang Selalu Basah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.535834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Ikan-tuna.md",
+      "title": "Operasi Rahasia Tuna dan Lorong Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.535834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Jalan-Setapak.md",
+      "title": "Misteri Lorong Bawah Tanah dan Jalan Setapak yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.537302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.537302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Jendela.md",
+      "title": "Misteri Jendela yang Tak Berguna di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.538527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Jeruk.md",
+      "title": "Jeruk di Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.538527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kacang.md",
+      "title": "Kacang dan Labirin Misterius di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.539707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kalkulator.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kalkulator yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.539707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kambing.md",
+      "title": "Kambing yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.539707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kasur.md",
+      "title": "Dilema Kasur di Lorong Bawah Tanah yang Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.541145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kebun-binatang.md",
+      "title": "Rencana Jenius yang Hampir Berhasil",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.541145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Keju.md",
+      "title": "Keju, Lorong, dan Konspirasi Besar di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.542378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kendi-Tanah-Liat.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kendi Tanah Liat yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.542378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Kentang-Goreng.md",
+      "title": "Lorong Bawah Tanah dan Misteri Kentang Goreng Abadi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.543378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Kerajinan Tangan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.543378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Keranjang.md",
+      "title": "Misteri Keranjang di Lorong Nomor 7",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.544444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kereta-Api.md",
+      "title": "Perjalanan Terlupakan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.544444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Kertas.md",
+      "title": "Misteri Lorong dan Rahasia Kertas yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.545731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kipas-Angin.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Kipas Angin yang Terkutuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.545731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kopi-Bubuk.md",
+      "title": "Lorong Bawah Tanah dan Misteri Kopi Bubuk yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.546873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Korek-Api.md",
+      "title": "Misteri Lorong Bawah Tanah dan Korek Api yang Tak Pernah Nyala",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.546873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kue-lebaran.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kue Lebaran yang Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.547989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Kunci-Gembok.md",
+      "title": "Lorong Bawah Tanah dan Kunci Gembok Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.547989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Lampu-Minyak.md",
+      "title": "Kejadian Aneh di Lorong Bawah Tanah Stasiun Tua",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.549214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Lem-Uhu.md",
+      "title": "Kejadian Aneh di Lorong Bawah Tanah dan Lem Uhu",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.549214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Lilin.md",
+      "title": "Misteri Lorong Lilin dan Klub Rahasia Tukang Paku",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.550492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Lonceng.md",
+      "title": "Suara Lonceng yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.550492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Madu-Murni.md",
+      "title": "Petualangan Madu Murni di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.551651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Mainan-Anak-anak.md",
+      "title": "Persekutuan Rahasia di Lorong Bawah Tanah Taman Bermain",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.551651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Mangga.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Penggemar Mangga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.552653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Meja.md",
+      "title": "Lorong Bawah Tanah dan Meja: Investigasi Terbesar di Dunia Perabot",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.552653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Menu-sarapan.md",
+      "title": "Lorong Sarapan Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.553652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Mie-Instan.md",
+      "title": "Operasi Rahasia di Lorong Bawah Tanah dengan Aroma Mie Instan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.553652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Nanas-Kaleng.md",
+      "title": "Strategi Melarikan Diri dengan Nanas Kaleng",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.554653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Nyamuk.md",
+      "title": "Lorong Bawah Tanah dan Nyamuk Paling Berambisi di Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.554653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Obeng.md",
+      "title": "Lorong Rahasia, Obeng Ajaib, dan Konspirasi Klub Tukang Ledeng",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.555820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Oreo.md",
+      "title": "Misi Rahasia Oreo di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.557164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Pakan-Ternak.md",
+      "title": "Misteri Lorong Bawah Tanah dan Komisi Pakan Ternak",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.557164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Paku.md",
+      "title": "Konspirasi Lorong dan Paku yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.557164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Panci.md",
+      "title": "Konspirasi Panci di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.558550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Patung.md",
+      "title": "Misteri Lorong Bawah Tanah Dan Patung yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.559743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Pelelangan.md",
+      "title": "Lorong Rahasia dan Pelelangan yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.559743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Permen-Karet.md",
+      "title": "Misi Rahasia Di Lorong Penuh Permen Karet",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.559743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Piring.md",
+      "title": "Lorong Bawah Tanah Tempat Piring Kehilangan Makna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.561123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Pisang.md",
+      "title": "Pisang, Lorong Bawah Tanah, dan Misteri yang Mengupas Diri",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.561123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Pohon-kelapa.md",
+      "title": "Misteri Lorong Kelapa dan Klub Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.562298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Roti-Bakar.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kongres Roti Bakar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.562298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Roti-Tawar.md",
+      "title": "Misteri Lorong Bawah Tanah dan Liga Roti Tawar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.563519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Sabun.md",
+      "title": "Lorong Sabun yang Tak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.563519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sandal-Jepit.md",
+      "title": "Misteri Lorong Bawah Tanah dan Sandal Jepit yang Tak Pernah Bunyi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.564634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sapi.md",
+      "title": "Misteri Sapi dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.564634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sapu-Lidi.md",
+      "title": "Misi Menyelamatkan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.565759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Selai-Kacang.md",
+      "title": "Konspirasi Selai Kacang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.565759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Selang-Air.md",
+      "title": "Lorong Bawah Tanah dan Selang Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.566843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Semangka.md",
+      "title": "Operasi Semangka dan Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.566843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sendok-garpu.md",
+      "title": "Misi Rahasia di Lorong Bawah Tanah dan Konspirasi Sendok Garpu",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.567874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Sepatu.md",
+      "title": "Sepatu di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.567874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Setrika.md",
+      "title": "Konspirasi Setrika di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.567874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sikat-Gigi.md",
+      "title": "Misteri Lorong Bawah Tanah dan Sikat Gigi Paling Dicari",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.567874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sisir.md",
+      "title": "Lorong Bawah Tanah dan Misteri Sisir Emas Berkilau",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.569249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sofa.md",
+      "title": "Sofa yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.569249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sosis.md",
+      "title": "Misteri Sosis di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.570572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Sprei.md",
+      "title": "Misteri Sprei yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.570572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Susu-Kaleng.md",
+      "title": "Misteri Lorong Bawah Tanah dan Susu Kaleng Legendaris",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.570572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Tanaman-hias.md",
+      "title": "Misteri Botani di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.571573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Tas-Sekolah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tas Sekolah yang Menggemaskan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.571573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Teh-Hijau.md",
+      "title": "Teh Hijau dan Lorong dengan Tikungan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.572765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Telur-Asin.md",
+      "title": "Telur Asin dan Lorong Bawah Tanah Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.572765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Tempe-Bacem.md",
+      "title": "Petualangan Tempe Bacem dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.572765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Terompet.md",
+      "title": "Konser Akustik Bawah Tanah yang Hampir Menggulingkan Pemerintahan Lokal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.574236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Topi-Jerami.md",
+      "title": "Misteri Lorong Bawah Tanah dan Topi Jerami yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.574236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Uang-receh.md",
+      "title": "Persekutuan Rahasia Tukang Parkir dan Kerajaan Uang Receh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.574236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-Udang-Goreng.md",
+      "title": "Sekolah Rahasia Udang Goreng di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.575708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Wortel.md",
+      "title": "Persekutuan Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.575708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-Yoghurt.md",
+      "title": "Lorong Bawah Tanah dan Misteri Yoghurt Abadi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.575708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-action-figure.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Kolektor yang Mencurigakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.577078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-akrobat.md",
+      "title": "Lorong Bawah Tanah dan Sirkus Rahasia yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.577078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-akuarium.md",
+      "title": "Lorong Bawah Tanah dan Akuarium dengan Air Mata Bahagia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.577078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-album-foto.md",
+      "title": "Petualangan Album Foto di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.578564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-alien-miskroskopis.md",
+      "title": "Lorong Bawah Tanah dan Rapat Rahasia Alien Mikroskopis",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.578564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-alternatif-dari-internet.md",
+      "title": "Koneksi Rahasia di Bawah Trotoar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.578564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-alun-alun.md",
+      "title": "Misteri Lorong Bawah Tanah dan Alun-Alun yang Terlalu Ramai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.579970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-alur-cerita.md",
+      "title": "Lorong Bawah Tanah dan Misteri Kereta Selamat Datang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.581077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-anggota-DPR.md",
+      "title": "Konferensi Rahasia di Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.581077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-angin-ribut.md",
+      "title": "Klub Para Penggali dan Kejadian Memalukan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.582082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-angin.md",
+      "title": "Lorong Angin dan Misteri Syal yang Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.582082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-anjing-laut.md",
+      "title": "Operasi Rahasia Lorong Sarden",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.583312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-arsip-digital.md",
+      "title": "Arsip Digital dan Lorong Bawah Tanah Paling Membingungkan di Kota",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.583312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-arsip-rahasia.md",
+      "title": "Lorong Bawah Tanah dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.584325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-asam-cuka.md",
+      "title": "Misteri Lorong Asam Cuka",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.584325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi dan Lorong Bawah Tanah Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.584325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-audisi-superhero.md",
+      "title": "Lorong Bawah Tanah dan Ujian Keabsurdan Superhero",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.585672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-awan-mendung.md",
+      "title": "Lorong Bawah Tanah dan Strategi Berteduh yang Tidak Efektif",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.585672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-ayam-goreng.md",
+      "title": "Misteri Lorong Bawah Tanah dan Ayam Goreng yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.586693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-badai-salju.md",
+      "title": "Lorong Bawah Tanah dan Badai Salju: Sebuah Kisah yang Tidak Masuk Akal Tapi Logis",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.586693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bajak-laut.md",
+      "title": "Harta Karun di Lorong Bawah Tanah Kantor Pos",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.586693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-baju-baru.md",
+      "title": "Misteri Lorong Bawah Tanah dan Baju Baru yang Membingungkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.588115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-baju-bekas.md",
+      "title": "Lorong Bawah Tanah dan Sekumpulan Baju Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.588115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-baju-hazmat.md",
+      "title": "Konspirasi Sanitasi dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.589256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bakso.md",
+      "title": "Misteri Bakso di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.589256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-balsem-gosok.md",
+      "title": "Lorong Bawah Tanah dan Balsem Gosok yang Merubah Hidup",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.590359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-banjir.md",
+      "title": "Lorong Tersembunyi dan Masalah Air Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.590359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Strategi Penyelamatan Sebotol Udara Segar dari Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.590359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-barang-retro.md",
+      "title": "Misteri Retro di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.591834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-barang-teraneh-yang-dijual-online.md",
+      "title": "Lorong Bawah Tanah dan Misteri Mesin Penggulung Pisang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.591834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bayangan.md",
+      "title": "Lorong Bawah Tanah yang Menyesatkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.592835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bedak-talkum.md",
+      "title": "Konspirasi Lorong Bedak Talkum",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.592835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bekal-makanan.md",
+      "title": "Rahasia Lorong dan Sandwich yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.593954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bekal-piknik.md",
+      "title": "Piknik di Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.595014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-belalang.md",
+      "title": "Lorong Bawah Tanah dan Misteri Koloni Belalang yang Terlupakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.595014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-belanja-bulanan.md",
+      "title": "Misi Belanja Bulanan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.596218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-benda-luar-angkasa-supermassive.md",
+      "title": "Lorong Bawah Tanah dan Misteri Bola Supermassive",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.597362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-berenang.md",
+      "title": "Klub Renang Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.598764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-berita-dunia.md",
+      "title": "Lorong Berita Bawah Tanah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.598764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-berjalan-mundur.md",
+      "title": "Klub Jalan Mundur dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.599710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-berkedip.md",
+      "title": "Klub Berkedip Sepanjang Jalan Menuju Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.600909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-berkemah.md",
+      "title": "Petualangan Berkemah yang Tersesat ke Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.600909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-berkeringat.md",
+      "title": "Lorong Berkeringat Klub Rahasia Detektif Amatir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.601914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-berlari.md",
+      "title": "Lari Sampai Tidak Tahu Lagi Mana Lorong Awal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.603401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bernyanyi.md",
+      "title": "Paduan Suara Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.603401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bersih-bersih-mingguan.md",
+      "title": "Lorong Misterius dan Mop yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.604427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bersin.md",
+      "title": "Misteri Bersin di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.605447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-beruang.md",
+      "title": "Konspirasi Beruang Dalam Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.606472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bicara-cepat.md",
+      "title": "Misteri Lorong Bawah Tanah dan Orang-Orang yang Bicara Seperti Mesin Tik",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.606472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bintang-jatuh.md",
+      "title": "Lorong Misteri dan Teori Gravitasi yang Salah Kaprah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.607493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bintang-laut.md",
+      "title": "Misteri Lorong Bawah Tanah dan Bintang Laut yang Menghebohkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.608526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-biografi.md",
+      "title": "Biografi yang Terselip di Antara Tangga dan Tikus",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.610384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bioluminescence.md",
+      "title": "Petualangan di Lorong Bawah Tanah Penuh Cahaya Aneh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.610384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-biskuit.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Biskuit",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.611427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bisnis-kripto-abal-abal.md",
+      "title": "Lorong Aplikasi dan Koin Kripto Kacangan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.611427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-bola-plastik.md",
+      "title": "Misteri Lorong Bawah Tanah dan Bola Plastik yang Samar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.612453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bonus-pembelian.md",
+      "title": "Diskon Misterius di Lorong Serba Guna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.613079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-buah-ara.md",
+      "title": "Misteri Lorong Bawah Tanah dan Buah Ara yang Tidak Bersalah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.613605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-buah-labu.md",
+      "title": "Lorong Labu dan Komplotan Kuliner Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.614109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-buah-segar.md",
+      "title": "Kejatuhan Pisang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.614590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-budaya-amerika-americana.md",
+      "title": "Misteri Kartu Pos dari Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.614590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-budaya-jepang.md",
+      "title": "Petualangan Tak Biasa di Lorong Bawah Tanah Tokyo",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.615592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-budaya-mesir-kuno.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tutankhamun Palsu",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.615592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tablet Mesopotamia yang Tidak Berguna Sama Sekali",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.615592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-budaya-viking.md",
+      "title": "Lorong Rahasia dan Helm Viking Terakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.616851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Navigasi Lorong Bawah Tanah dan Kecerdasan yang Salah Tempat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.616851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-bulan-purnama.md",
+      "title": "Kisah Bulan Purnama di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.617815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-burung-bangau.md",
+      "title": "Lorong Gelap dan Konspirasi Burung Bangau",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.618306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-burung-merak.md",
+      "title": "Burung Merak dan Lorong Bawah Tanah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.618814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati Pos di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.619321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-burung-pemakan-bangkai.md",
+      "title": "Lorong Rahasia Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.619321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-burung-unta.md",
+      "title": "Burung Unta dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.619321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-cabai.md",
+      "title": "Misteri Pedas di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.620595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-catatan-kecil.md",
+      "title": "Misteri Lorong Bawah Tanah dan Catatan yang Tidak Pernah Minta Ditemukan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.620595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-cegukan.md",
+      "title": "Petualangan di Lorong Bawah Tanah dan Misteri Cegukan yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.621803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konspirasi Celana di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.622286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-cerita-pendek.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kucing yang Membenci Keju",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.622286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-cerobong-asap.md",
+      "title": "Misteri Lorong Bawah Tanah dan Asap yang Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.623288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Daging Wagyu di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.623621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-danau.md",
+      "title": "Misteri Lorong Bawah Tanah dan Danau yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.623621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-daur-ulang.md",
+      "title": "Penemuan Hebat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.624623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-desain-font.md",
+      "title": "Misteri Lorong Typografika",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.625622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-desain-logo.md",
+      "title": "Revolusi Visual dalam Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.625622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-dinding-tembok.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tembok yang Terlalu Jujur",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.625622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-donasisumbangan.md",
+      "title": "Operasi Amal Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.626962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-dosen-filsafat.md",
+      "title": "Labirin Filosofis dan Dosen yang Terjebak",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.627996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-drama-berseri.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tugas Mingguan Klub Drama",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.627996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-drama-sekolah.md",
+      "title": "Dunia Bawah Tanah dan Misteri Klub Ekstrakurikuler",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.629022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-drum-alat-musik.md",
+      "title": "Konser Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.629360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ekonomi-global.md",
+      "title": "Ekonomi Global di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.629900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-ensiklopedia.md",
+      "title": "Lorong Bawah Tanah dan Persekutuan Ensiklopedia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.629900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-es-krim.md",
+      "title": "Misteri Es Krim yang Bikin Linglung di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.630965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-es-teh.md",
+      "title": "Lorong Es Teh Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.630965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-etalase-toko.md",
+      "title": "Lorong Bawah Tanah dan Misteri Sepatu Diskon",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.630965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-fairytaledongeng.md",
+      "title": "Perjamuan Rahasia di Lorong Bawah Tanah Tuan Puspasari",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.632335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-fans-club.md",
+      "title": "Klub Penggemar Misterius di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.632864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-fenomena-pasang-surut.md",
+      "title": "Misteri Lorong Bawah Tanah dan Pasang Surut yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.633356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-film-berbiaya-murah.md",
+      "title": "Produksi Film yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.633933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-film-kartun.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Film Kartun Terbesar Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.634548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-firaun-mesir.md",
+      "title": "Misteri Lorong Bawah Tanah dan Firaun yang Kehilangan Sandalnya",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.634548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-fosil.md",
+      "title": "Fossil dan Lorong Rahasia yang Tersandung Logika",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.635551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-funitur-jenis-baru.md",
+      "title": "Pameran Furnitur Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.635551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-galaksi-bintang.md",
+      "title": "Lorong Bawah Tanah Menuju Galaksi Bintang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.635551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-game-komputer.md",
+      "title": "Petualangan di Lorong Bawah Tanah yang Terlalu Realistis",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.637021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gang-kecil.md",
+      "title": "Misteri Lorong dan Gang Kecil yang Mencurigakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.637021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-garam-himalaya.md",
+      "title": "Lorong Rahasia Penghancur Mitos Garam Himalaya",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.637956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gas-mulia.md",
+      "title": "Operasi Rahasia di Lorong Krypton",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.638455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-gaun-malam.md",
+      "title": "Gaun Malam, Lorong Bawah Tanah, dan Misi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.638955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gaya-hidup-alternatif.md",
+      "title": "Klub Cangkul Malam dan Filosofi Kopi Bekas",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.638955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gaya-potongan-rambut.md",
+      "title": "Lorong Misterius dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.639957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gedung-bertingkat.md",
+      "title": "Konspirasi Lift Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.639957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gelembung-sabun.md",
+      "title": "Lorong Bawah Tanah dan Rahasia Gelembung Sabun",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.639957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-geografi.md",
+      "title": "Peta yang Salah dan Perjalanan yang Tidak Sempurna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.641273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gerakan-lambat.md",
+      "title": "Lorong Bawah Tanah Perlahan-lahan Menuju Kekacauan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.641273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gerhana-bulan.md",
+      "title": "Lorong Bawah Tanah dan Gerhana Bulan di Tengah Malam yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.641273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-gerimis.md",
+      "title": "Hujan di Lorong yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.642724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gitar.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Misteri Gitar Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.642724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.643959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-gosip-selebriti.md",
+      "title": "Skandal Lorong Bawah Tanah dan Rahasia di Balik Kacamata Hitam",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.643959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-gunung-berapi.md",
+      "title": "Misteri Lorong Lava dan Klub Rahasia Sepatu Vulkanik",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.645119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-halilintar.md",
+      "title": "Teori Konspirasi Terang Lorong Gelap",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.645119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-halte-bus.md",
+      "title": "Misteri Halte Bus yang Berujung di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.646326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-hantu.md",
+      "title": "Misteri Lorong Bawah Tanah yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.646795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-harapan.md",
+      "title": "Lorong Bawah Tanah dan Sepatu Tiga Puluh Lima",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.646795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-harmonika.md",
+      "title": "Harmoni Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.647709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-harta-karun.md",
+      "title": "Lorong Rahasia di Bawah Toko Kelontong Pak Sugeng",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.648232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-helm.md",
+      "title": "Pertemuan Tak Terduga di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.648730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-hewan-purba.md",
+      "title": "Misteri Klub Arkeologi dan Komodo Fosil yang Sangat Menuntut",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.648730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-hujan-es.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Hujan Es yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.649731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-hukum-fisika.md",
+      "title": "Lorong Bawah Tanah dan Misteri Sepatu Melayang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.649731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Lorong Bawah Tanah dan Penemuan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.650889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-hutan-lebat.md",
+      "title": "Misteri Lorong Bawah Tanah dan Hutan yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.651461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-hutan-yang-lebat.md",
+      "title": "Di Balik Lorong dan Daun",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.651461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ikan-asin.md",
+      "title": "Misteri Bau Ikan Asin di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.652404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ikan-hias.md",
+      "title": "Petualangan di Lorong Bawah Tanah dan Rahasia Ikan Hias",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.652894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ikan-hiu.md",
+      "title": "Lorong Bawah Tanah dan Klub Hiu yang Tersembunyi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.652894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-ikan-mas.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Ikan Mas yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.653804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-isi-dompet.md",
+      "title": "Dompet yang Kehilangan Pemiliknya di Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.653804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-isi-kulkas.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kulkas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.654893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-isyarat-tangan.md",
+      "title": "Klub Rahasia Penelusur Lorong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.654893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-iuran-warga.md",
+      "title": "Lorong Bawah Tanah dan Iuran Warga yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.654893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-jalan-buntu.md",
+      "title": "Labirin Tersembunyi di Bawah Terminal Bus",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.656383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-jasa-pencucian.md",
+      "title": "Kebersihan di Ujung Lorong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.656383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-jejak-kaki.md",
+      "title": "Konspirasi Sepatu Raksasa di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.657384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-joged-dangdut.md",
+      "title": "Konspirasi Dangdut di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.658468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-junk-food.md",
+      "title": "Lorong Rahasia dan Kudapan Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.659024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kabut-tebal.md",
+      "title": "Nasib Malang Si Tukang Pos Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.659024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kacamata-baca.md",
+      "title": "Misteri Kacamata di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.660088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kacamata.md",
+      "title": "Misteri Kacamata yang Menyebabkan Amnesia Dekat Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.660088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kaligrafi.md",
+      "title": "Seni Kaligrafi yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.661100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kamus.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kamus Tersesat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.661702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kantin-sekolah.md",
+      "title": "Teka-Teki Nasi Goreng Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.662218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kantong-baju.md",
+      "title": "Misteri Lorong Bawah Tanah yang Ditemukan di Kantong Baju",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.662820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kapal-karam.md",
+      "title": "Misteri Lorong dan Kapal yang Tak Mau Tenggelam",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.662820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kapal-pesiar.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kapal Pesiar yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.662820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kapal-selam.md",
+      "title": "Lorong Bawah Tanah dan Kapal Selam Milik Pak Kusno",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.664092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-karakter-NPC.md",
+      "title": "Misteri Lorong Bawah Tanah dan NPC yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.664092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kaset-pita.md",
+      "title": "Misteri Lorong Bawah Tanah dan Konsultan Kaset Pita",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.665343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-keadaan-distopia.md",
+      "title": "Revolusi Sendok di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.665935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-keadaan-utopia.md",
+      "title": "Lorong Bawah Tanah dan Rahasia Negara Utopia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.665935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kebahagiaan.md",
+      "title": "Lorong Bawah Tanah dan Misteri Festival Senyum Abadi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.667040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kebijakan-pajak-baru.md",
+      "title": "Lorong Bawah Tanah dan Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.667605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kebingungan.md",
+      "title": "Misteri Lorong Bawah Tanah yang Terlalu Banyak",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.668198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kebosanan.md",
+      "title": "Labirin Bosan dan Misteri Kartu Parkir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.668198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kebun-sayur.md",
+      "title": "Rahasia Lorong Bawah Tanah dan Kebun Sayur yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.668198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kecambah.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.669347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kedinginan.md",
+      "title": "Lorong Bawah Tanah yang Membeku dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.670358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kegalauan.md",
+      "title": "Penyelam Lorong dan Perasaan yang Tersesat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.670927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kegiatan-merambah-pantai.md",
+      "title": "Misteri Lorong Bawah Tanah dan Para Pecinta Pantai yang Tersesat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.671456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kehabisan-persediaan.md",
+      "title": "Misi Rahasia di Lorong-lorong Terkutuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.671986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kehausan.md",
+      "title": "Klub Minum Rahasia di Tengah Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.671986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kehidupan-santai.md",
+      "title": "Lorong Bawah Tanah dan Kejayaan Rutinitas",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.671986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kekenyangan.md",
+      "title": "Kekenyangan di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.673350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kelaparan.md",
+      "title": "Petualangan Konyol di Lorong Bawah Tanah yang Lapar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.673350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kelelawar.md",
+      "title": "Klub Kelelawar Misterius di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.674513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kelomanghermit-crab.md",
+      "title": "Misteri Lorong dan Kelomang yang Sangat Sibuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.674513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kendang-alat-musik.md",
+      "title": "Perkara Kendang dan Lorong Bawah Tanah yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.675510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kepanasan.md",
+      "title": "Panasnya Lorong Misteri dan Sepatu yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.676027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kepiting.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kultus Kepiting",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.676541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Lorong Bawah Tanah dan Kerang yang Dikhianati",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.676541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-keripik.md",
+      "title": "Misteri Lorong Bawah Tanah dan Keripik Rasa Kambing Panggang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.677520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kerupuk.md",
+      "title": "Misteri Lorong Kerupuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.677520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kesepian.md",
+      "title": "Lorong Bawah Tanah Yang Menyimpan Seminar Motivasi Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.678623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kisah-petualangan.md",
+      "title": "Petualangan di Lorong Bawah Tanah yang Menyebalkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.679134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kliping-berita.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kliping Berita yang Mengejutkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.679134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-koboi.md",
+      "title": "Koboi dan Lorong yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.680078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-koleksi-perangko.md",
+      "title": "Perangko, Lorong, dan Konspirasi Klub Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.680622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kombinasi-warna.md",
+      "title": "Misteri Lorong Bawah Tanah dan Palet Warna Ajaib",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.681197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-komputer-kuantum.md",
+      "title": "Lorong Bawah Tanah dan Komputer Kuantum yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.681197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kopi-instan.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kopi Instan yang Tak Pernah Seduh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.681197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kosmetik.md",
+      "title": "Lorong Bawah Tanah dan Lip Gloss yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.682868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kota-bawah-tanah.md",
+      "title": "Misteri Pipa dan Kota Terpendam",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.683414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kriteria-barang-mewah.md",
+      "title": "Lorong Bawah Tanah dan Sepatu Berlian yang Tidak Pernah Dipakai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.684211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kuda-terbang.md",
+      "title": "Kuda Terbang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.684211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kuliner-ekstrim.md",
+      "title": "Rahasia Tapas Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.685191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-kunang-kunang.md",
+      "title": "Operasi Penyelamatan Kunang-Kunang di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.685191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kura-kura.md",
+      "title": "Misteri Lorong Bawah Tanah dan Persekongkolan Kura-Kura",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.685191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Lorong yang Tak Pernah Dipikirkan Sebelumnya",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.686641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.686641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lampu-hemat-energi.md",
+      "title": "Misteri Lorong Bawah Tanah dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.687849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lapangan-kosong.md",
+      "title": "Persekutuan Rahasia Penganut Ritual Lapangan Kosong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.688369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-lauk-pauk.md",
+      "title": "Misteri Resep Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.688369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-laut-dalam.md",
+      "title": "Perjalanan Menelusuri Lorong Bawah Tanah yang Mengarah ke Laut Dalam",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.688369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lelucon.md",
+      "title": "Lorong Rahasia dan Standar Keselamatan yang Aneh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.689853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Lorong yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.689853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-libur-panjang.md",
+      "title": "Labirin Libur Panjang Yang Terlalu Panjang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.691256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lukisan-abstrak.md",
+      "title": "Galeri Seni Tersembunyi di Perut Kota",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.692500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lukisan-gua.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Penggemar Lukisan Gua",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.692500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lumba-lumba.md",
+      "title": "Konferensi Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.693502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-lupa.md",
+      "title": "Labirin Lupa dan Tukang Gali yang Bingung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.694081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-makan.md",
+      "title": "Petualangan Gourmet di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.694081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-makanan-fermentasi.md",
+      "title": "Misteri Lorong Asam dari Klub Fermentasi Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.695205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-mandi.md",
+      "title": "Petualangan Sabun di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.695205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-manusia-masa-depan.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Sandal Masa Depan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.695205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-manusia-purba.md",
+      "title": "Misteri Jejak Sendal di Lorong Purba",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.696790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-marketing.md",
+      "title": "Strategi Pasar dalam Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.697393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-martabak.md",
+      "title": "Petualangan Martabak dan Lorong Bawah Tanah yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.698211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-mata-uang-kuno.md",
+      "title": "Perjalanan Luar Biasa Mencari Koin Kuno di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.698211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-matahari-terbenam.md",
+      "title": "Matahari Terbenam di Akhir Lorong",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.699426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-matahari-terbit.md",
+      "title": "Lorong Bawah Tanah yang Terlalu Serius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.699426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-matematika.md",
+      "title": "Lorong Bawah Tanah dan Teori Matematika yang Sangat Tidak Diinginkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.700428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-memasak.md",
+      "title": "Resep Rahasia di Lorong Bawah Tanah yang Nyaris Legal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.700428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-membaca-terbalik.md",
+      "title": "Klub Buku Lorong Bawah Tanah yang Bacaannya Selalu Terbalik",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.701549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-membaca.md",
+      "title": "Misteri Lorong Bawah Tanah dan Buku yang Selalu Salah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.701549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mengantuk.md",
+      "title": "Klub Rahasia Insomnia Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.702421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mengetik.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Mesin Ketik Terakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.702921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-menguap-ngantuk.md",
+      "title": "Misteri Lorong Bawah Tanah dengan Kantuk yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.703429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mental-baja.md",
+      "title": "Kejadian Aneh di Lorong Bawah Tanah Klub Yoga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.703930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mikroskop.md",
+      "title": "Misteri Lorong Bawah Tanah dan Mikroskop Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.704429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mimpi-buruk.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Mimpi Buruk Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.704429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mimpi.md",
+      "title": "Lorong Bawah Tanah dan Teori Mimpi yang Kebetulan Salah Kaprah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.705431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Plastik Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.705431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-minuman-non-alkohol.md",
+      "title": "Rahasia Soda Jeruk di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.706620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-minuman-soda.md",
+      "title": "Misteri Menyegarkan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.707121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-minyak-angin.md",
+      "title": "Aroma Misteri di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.707657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-monitor-CRT-hitam-putih.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Resolusi Rendah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.708173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Bumbu Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.708173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-mumi-mesir.md",
+      "title": "Misteri Lorong Bawah Tanah dan Mumi yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.709123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-musik-instrumental.md",
+      "title": "Simfoni Terakhir di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.709123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-musim-gugur.md",
+      "title": "Misteri Daun Gugur di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.709123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-nada-musik.md",
+      "title": "Konser Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.710624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-nafsu-makan.md",
+      "title": "Lorong Bawah Tanah dan Misteri Kantin yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.711099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-nasi.md",
+      "title": "Misteri Nasi di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.711629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-naskah-kuno.md",
+      "title": "Teka-teki Lorong Bawah Tanah dan Naskah Kuno",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.712134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-nelayan.md",
+      "title": "Nelayan dan Lorong yang Tak Menuju Ke Mana-Mana",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.712935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-nostalgia.md",
+      "title": "Lorong Bawah Tanah dan Misteri Klub Nostalgia Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.713703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-novel-klasik.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Pecinta Novel Klasik",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.713703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-obat-batuk-sirup.md",
+      "title": "Lorong Obat Batuk Sirup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.713703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-obat-nyamuk.md",
+      "title": "Strategi Bertahan Hidup di Lorong Bawah Tanah yang Dipenuhi Nyamuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.715199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-olahraga-tinju.md",
+      "title": "Petinju Lorong Bawah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.715199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-otak-yang-cerdas.md",
+      "title": "Lorong Bawah Tanah dan Konspirasi Otak Jenius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.715199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Tikus dengan Helm Lampu di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.716510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-papan-reklame.md",
+      "title": "Lorong Bawah Tanah yang Menjual Impian",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.717151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-paracetamol.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Pil Ajaib",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.717653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pasar-tradisional.md",
+      "title": "Pasar Tradisional Bawah Tanah dan Lorong yang Sangat Membingungkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.717653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pedang-plastik.md",
+      "title": "Perjalanan Epik Mencari Kunci Toilet Umum",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.717653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pejalan-kaki.md",
+      "title": "Lorong Bawah Tanah dan Misteri Para Pejalan Kaki",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.718655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pelangi-sore.md",
+      "title": "Misteri Pelangi di Lorong 7B",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.718655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pembaca-berita.md",
+      "title": "Lorong Bawah Tanah dan Pembaca Berita yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.719983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-penemuan-bersejarah.md",
+      "title": "Misteri Kunci Emas di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.719983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pengetahuan-trivia.md",
+      "title": "Kuiz Trivia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.721262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-penggemukan-ternak.md",
+      "title": "Peternakan Bawah Tanah dan Misteri Kebahagiaan Sapi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.721832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-penghuni-apartemen.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kasus Kucing yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.721832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-penghuni-gua.md",
+      "title": "Konferensi Tahunan Penghuni Gua dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.722847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-penjual-kaki-lima.md",
+      "title": "Konspirasi Keju Goreng di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.722847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-penyakit-karangan.md",
+      "title": "Misteri Lorong Bawah Tanah dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.723988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-penyu.md",
+      "title": "Misteri Lorong Bawah Tanah dan Penyu yang Sangat Sibuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.724393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-perang-makanan.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Saus Tomat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.724884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Lorong Terlarang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.725420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-perbaikan-jalan.md",
+      "title": "Revolusi Aspal dan Klub Keju Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.725921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perbaikan-rumah.md",
+      "title": "Renovasi Lorong Misterius di Bawah Rumah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.726421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Lorong Bawah Tanah di Balik Toko Kue",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.726421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-perikanan.md",
+      "title": "Misteri Lorong Ikan Bawah Tanah dan Kepanikan Kolektif",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.727590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perisa-makanan-buatan.md",
+      "title": "Misteri Lorong dan Aroma Kebab Rasa Stroberi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.727590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perjalaman-antariksa.md",
+      "title": "Konspirasi Lorong Bawah Tanah dan Misi Luar Angkasa",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.728737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perjalanan-darat.md",
+      "title": "Lomba Karaoke Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.728737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perjalanan-laut.md",
+      "title": "Destinasi Akhir: Lorong, Laut, dan Kelelawar Penasaran",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.729997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-perjalanan-udara.md",
+      "title": "Lorong Bawah Tanah Menuju Penerbangan yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.730505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-permainan-kartu.md",
+      "title": "Klub Kartu Rahasia yang Tersesat di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.731034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-permainan-sulap.md",
+      "title": "Misteri Sulap di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.731524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-permainan-ular-tangga.md",
+      "title": "Petualangan Tangga dan Ular di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.731524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-permen-coklat.md",
+      "title": "Misteri Lorong dan Permen Coklat yang Tak Pernah Meleleh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.732525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-permen-rasa-baru.md",
+      "title": "Revolusi Rasa di Kegelapan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.732525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-persaingan-antar-kementrian.md",
+      "title": "Lorong Rahasia dan Kementerian yang Bertikai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.733693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-persilangan-hewan-antar-spesies.md",
+      "title": "Operasi Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.734254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Teka-Teki Lorong Bawah Tanah dan Tumbuhan Frankenflora",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.734810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pesawat-antik.md",
+      "title": "Misteri Lorong Bawah Tanah dan Pesawat Antik yang Tidak Sengaja",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.734810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pesta-tidak-jelas.md",
+      "title": "Pesta di Lorong Bawah Tanah yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.734810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-peta-dunia.md",
+      "title": "Peta Dunia di Ujung Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.736254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-petir-menyambar.md",
+      "title": "Lorong Bawah Tanah dan Petir yang Tidak Pernah Tepat Sasaran",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.736254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-piano.md",
+      "title": "Piano dan Lorong yang Menuntut Nyali",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.737290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pikiran.md",
+      "title": "Lorong Bawah Tanah Tempat Pikiran Berbisik",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.738750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pintu-gerbang.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kunci yang Tak Pernah Pas",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.738750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-piring-terbang.md",
+      "title": "Lorong Bawah Tanah dan Kebetulan yang Terbang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.739755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pisau.md",
+      "title": "Pisau di Lorong Bawah Tanah dan Misteri Kukuh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.739755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pistol-air.md",
+      "title": "Misi Rahasia Pistol Air di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.740767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pizza.md",
+      "title": "Misteri Lorong Bawah Tanah dan Pizza Terlarang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.741303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-plester-luka.md",
+      "title": "Misteri Lorong Bawah Tanah dan Persekutuan Orang-Orang dengan Plester Luka",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.741303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pohon-tertinggi.md",
+      "title": "Misteri Terowongan Akar dan Kafe Tertinggi Dunia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.742525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-politik-nasional.md",
+      "title": "Konspirasi di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.743294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-pomade.md",
+      "title": "Misteri Pomade di Lorong Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.743294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-poster-pengumuman.md",
+      "title": "Lorong Pengumuman dan Misteri Poster yang Terlalu Serius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.744296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-printer-makanan-3D.md",
+      "title": "Misteri Lorong Bawah Tanah dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.744681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-procrastination.md",
+      "title": "Lorong Bawah Tanah dan Teori Prokrastinasi Sempurna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.744681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-protein-shake.md",
+      "title": "Lorong Protein Shake yang Membingungkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.745683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-pupuk-kandang.md",
+      "title": "Lorong Bawah Tanah yang Mengubah Nasib Pupuk Kandang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.745683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-putri-duyung.md",
+      "title": "Lorong Bawah Tanah dan Putri Duyung yang Tersesat dalam Sistem Drainase Kota",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.746683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rakit.md",
+      "title": "Petualangan Rakit di Lorong Bawah Tanah yang Tidak Masuk Akal Namun Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.746683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengubah Hidup Tukang Cokelat Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.747471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-rambut-palsu.md",
+      "title": "Misteri Lorong Rambut Palsu",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.747471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-ramuan-minuman.md",
+      "title": "Petualangan Kekeliruan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.748435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ransum-makanan.md",
+      "title": "Lorong Bawah Tanah dan Misteri Ransum Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.748932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rasa-malas.md",
+      "title": "Misteri Lorong Bawah Tanah yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.749426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-rasa-penasaran.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Penjelajah Sandwich",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.749426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rasi-bintang.md",
+      "title": "Konspirasi Langit di Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.749426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rawa-yang-seram.md",
+      "title": "Misteri Lorong dan Rawa yang Membingungkan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.750687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rejeki-nomplok.md",
+      "title": "Kekayaan yang Tak Sengaja Terperangkap di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.750687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-reklamasi-pantai.md",
+      "title": "Rencana Besar Lorong Berpasir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.751690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-rempah-rempah.md",
+      "title": "Petualangan Bumbu dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.751690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-rental-kendaraan-aneh.md",
+      "title": "Misteri Lorong Bawah Tanah dan Bis Gajah Beroda Lima",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.752736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-resep-nenek.md",
+      "title": "Misteri Resep Sup dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.752736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-restoran.md",
+      "title": "Restoran Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.753867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ribuan-akun-gmail.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tumpukan Akun Gmail",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.754370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-robot.md",
+      "title": "Lorong Bawah Tanah dan Revolusi Robot Pembersih",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.754370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rumah-kosong.md",
+      "title": "Misteri Lorong Bawah Tanah dan Rumah Kosong yang Tanpa Sengaja",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.755692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-rusa.md",
+      "title": "Konspirasi Rusa dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.756079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sambal-pedas.md",
+      "title": "Misteri Sambal Bawah Tanah dan Lorong Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.756079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Lorong Bawah Tanah yang Terlalu Berbelit-belit",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.757026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sarung-tangan.md",
+      "title": "Lorong Sarung Tangan dan Misteri Kartu Keanggotaan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.757026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-science-fiction.md",
+      "title": "Lorong Bawah Tanah dan Misteri Mesin Pembuat Sandwich",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.757976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sejarah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Manual Panduan Zaman Kuno yang Tidak Berguna",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.757976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Lorong yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.758978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-selfie.md",
+      "title": "Rahasia Selfie di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.758978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-semak-belukar.md",
+      "title": "Misteri Lorong Bawah Tanah dan Semak Belukar yang Tidak Menyerah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.758978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-semboyan-perusahaan.md",
+      "title": "Slogan Perusahaan dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.760295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-senapan-mainan.md",
+      "title": "Misteri Lorong Bawah Tanah dan Senapan Mainan Berbahaya",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.760808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-seniman-jalanan.md",
+      "title": "Komplotan Seniman dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.760808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Lorong Bawah Tanah Misterius Klub Salsa Rahasia",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.761733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-sepatu-roda.md",
+      "title": "Klub Sepatu Roda Bawah Tanah dan Misteri Tikungan Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.761733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Lorong Rahasia yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.762667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-serangan-hama.md",
+      "title": "Invasi Tikus Penuh Perhitungan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.762667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-serangga.md",
+      "title": "Misteri Serangga dan Lorong yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.763669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-siaran-radio.md",
+      "title": "Lorong Bawah Tanah FM dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.763669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sinar-laser.md",
+      "title": "Lorong Bawah Tanah dan Debat Filosofis Sinar Laser",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.763669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-singkongubi.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kompetisi Ubi Nusantara",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.765019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sinyal-asap.md",
+      "title": "Klub Lorong Asap Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.765627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sirkus.md",
+      "title": "Lorong Bawah Tanah dan Sirkus yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.766182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sistem-operasi-DOS.md",
+      "title": "Operasi Misterius di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.766182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.767541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-skripsi-mahasiswa.md",
+      "title": "Lorong Ajaib Penentu Skripsi",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.767541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-soto-jenis-baru.md",
+      "title": "Rahasia Soto Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.767541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sound-effects.md",
+      "title": "Klub Lorong Bawah Tanah dan Orkestra Suara Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.768911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-spidol-warna.md",
+      "title": "Misi Spidol Warna di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.770329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Lorong Bawah Tanah dan Sekolah Dasar Cemerlang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.770329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-suara-atau-jejak-hewan.md",
+      "title": "Misteri Lorong Bawah Tanah dan Jejak Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.771341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-suara-bising.md",
+      "title": "Lorong Bawah Tanah dan Misteri Mesin Kopi Terlarang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.771341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-suara-jangkrik.md",
+      "title": "Misteri Lorong Bawah Tanah dan Jangkrik yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.772354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-sumber-energi.md",
+      "title": "Misteri Sumber Energi dan Lorong Bawah Tanah yang Terlalu Panjang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.772354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sumpit.md",
+      "title": "Misi Rahasia Sumpit dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.773375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-sungai.md",
+      "title": "Misi Rahasia di Sungai Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.773375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-sunyi-senyap.md",
+      "title": "Misteri Lorong Sunyi dan Perpustakaan Hilang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.774400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-supermarket.md",
+      "title": "Misteri Lorong Bawah Tanah di Balik Harga Diskon",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.774400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-supernova-bintang.md",
+      "title": "Lubang Misteri dan Bintang Meledak",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.775431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-surat-dalam-botol.md",
+      "title": "Surat dalam Botol di Lorong Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.775431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-surplus-panen.md",
+      "title": "Lorong Bawah Tanah dan Misteri Surplus Panen",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.776455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-suvenir-wisata.md",
+      "title": "Petualangan di Gudang Suvenir Wisata yang Terlalu Serius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.776455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-taman-bunga-liar.md",
+      "title": "Lorong Bawah Tanah dan Bunga yang Salah Tempat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.776455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tambak-ikan.md",
+      "title": "Ikan, Lorong, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.777480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora di Lorong Bawah Tanah yang Sangat Tidak Ramah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.777480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tanaman-langka.md",
+      "title": "Hortikultura Rahasia dan Lorong Bawah Tanah yang Salah Kaprah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.778505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri di Lorong Bawah Tanah dan Tanaman Super",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.778505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-tanda-baca-tambahan.md",
+      "title": "Tanda Tanya di Lorong Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.779535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tanda-tangan.md",
+      "title": "Kehilangan Tanda Tangan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.779535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tarian-hujan.md",
+      "title": "Konspirasi Tarian Hujan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.780559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tas-belanja.md",
+      "title": "Tas Belanja dan Lorong Bawah Tanah Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.781384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Lorong yang Tak Berujung",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.782508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-teka-teki.md",
+      "title": "Klub Lorong Bawah Tanah dan Misteri Teh Earl Grey",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.782508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-telegram.md",
+      "title": "Telegram Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.782508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-telepati.md",
+      "title": "Lorong Rahasia di Bawah Toko Roti",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.783907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-telur-mata-sapi.md",
+      "title": "Misteri Lorong Bawah Tanah dan Telur Mata Sapi Terbaik di Kota",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.783907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tenaga-nuklir.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tumpukan Uranium yang Tak Pernah Disentuh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.784907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-teropong.md",
+      "title": "Lorong Bawah Tanah dan Teropong yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.784907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tersandung.md",
+      "title": "Petualangan di Lorong yang Tidak Sesuai Harapan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.786110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tidur.md",
+      "title": "Misteri Lorong Bawah Tanah dan Klub Tidur yang Aneh",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.786626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.786626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tokoh-figuran.md",
+      "title": "Konspirasi Lorong Bawah Tanah di Balik Kehidupan Tokoh Figuran",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.786626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Lorong Bawah Tanah dan Perjalanan Tanpa Penjelasan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.788072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-traktiran.md",
+      "title": "Rahasia Lorong Bawah Tanah dan Traktiran Misterius",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.788581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-traktor.md",
+      "title": "Lorong Bawah Tanah dan Traktor yang Hilang Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.788581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-trenggiling.md",
+      "title": "Trenggiling dan Rahasia Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.789600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-tulisan-sandi.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kode Rahasia Tukang Ledeng",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.790077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-turis-dari-planet-lain.md",
+      "title": "Lorong Bawah Tanah dan Turis yang Tersesat",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.790648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-udara-pegunungan.md",
+      "title": "Lorong Rahasia dan Aroma Mistis Pegunungan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.790648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-ukiran-tangan.md",
+      "title": "Lorong Bawah Tanah dan Seni Ukiran yang Memikat Kekacauan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.790648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-vampir.md",
+      "title": "Kontraktor Lorong Bawah Tanah dan Klub Vampir yang Malang",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.792076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-vitamin-C.md",
+      "title": "Misteri Terowongan Jeruk dan Konspirasi Scurvy",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.792076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-waktu.md",
+      "title": "Lorong Waktu di Bawah Stasiun Kereta yang Terlupakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.793172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-warung-pojok.md",
+      "title": "Operasi Rahasia Warung Pojok di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.793172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Rahasia di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.794095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-wisata-alam.md",
+      "title": "Wisata Lorong Bawah Tanah dan Realitas yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.794615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-wisata-kota.md",
+      "title": "Petualangan Wisata Bawah Kota yang Tak Terlupakan",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.795294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lorong-bawah-tanah-zebra.md",
+      "title": "Zebra di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.795780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lorong-bawah-tanah-zombie.md",
+      "title": "Sisi Gelap Lorong Bawah Tanah dan Klub Yoga Zombie",
+      "path": "chatgpt/benda/Lorong Bawah Tanah/lorong-bawah-tanah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:07.795780+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1837,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1837,
+  "lastUpdated": "2025-05-09T03:22:32.140383+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Daur Ulang",
+  "path": "chatgpt/benda/Daur Ulang",
+  "files": [
+    {
+      "name": "daur-ulang-Ayam.md",
+      "title": "Revolusi Plastik dan Ayam yang Tidak Sengaja Menjadi Pahlawan Ekologi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.411155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Balon-Udara.md",
+      "title": "Kisah Balon Udara Terbesar di Dunia Yang Ternyata Komunitas Daur Ulang Rahasia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.412273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Ban-Bekas.md",
+      "title": "Klub Rahasia Pecinta Ban Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.412273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling dan Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.413544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Batu-Bata.md",
+      "title": "Batu Bata Revolusioner dan Misteri Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.413544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Bawang-Putih.md",
+      "title": "Bawang Putih, Mesin Daur Ulang dan Revolusi Restoran Kecil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.414703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Bebek.md",
+      "title": "Konspirasi Bebek dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.414703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Beras.md",
+      "title": "Revolusi Mutasi Beras di Pabrik Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.415711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Botol-Kaca.md",
+      "title": "Botol Kaca dan Konspirasi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.415711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Buku-Catatan.md",
+      "title": "Perjalanan Ajaib Buku Catatan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.416735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Bunga-Mawar.md",
+      "title": "Revolusi Bunga Mawar dan Kardus Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.416735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Cendol.md",
+      "title": "Revolusi Hijau Cendol dan Misteri Plastik yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.417799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Cermin.md",
+      "title": "Cermin yang Mengungkap Misteri Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.417799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Cokelat-Batangan.md",
+      "title": "Revolusi Cokelat dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.418802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Daftar-belanja.md",
+      "title": "Pertemuan Ajaib di Tumpukan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.418802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Elegan di Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.419927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Donat.md",
+      "title": "Misteri Daur Ulang Donat dan Sekantong Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.419927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Drama-Radio.md",
+      "title": "Drama Radio dan Kotak Kardus Misterius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.420932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Ember-air.md",
+      "title": "Revolusi Ember dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.420932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Gamelan.md",
+      "title": "Orkestra Sampah dan Misteri Nada Gamelan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.421935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Gelas.md",
+      "title": "Klub Pemisah Gelas dan Daur Ulang yang Membingungkan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.421935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Gudang.md",
+      "title": "Revolusi Gudang Plastik dan Misteri Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.422971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Halaman-rumah.md",
+      "title": "Kehidupan Rahasia Komunitas Hijau di Halaman Belakang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.423428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Ikan-tuna.md",
+      "title": "Pabrik Kaleng Tuna dan Revolusi Hijau yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.424053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Jalan-Setapak.md",
+      "title": "Misteri Besar Sepatu Bot di Jalan Setapak",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.424588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Jam-Dinding.md",
+      "title": "Jam Dinding dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.425108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Jendela.md",
+      "title": "Klub Jendela Bekas dan Misi Daur Ulang yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.425593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Jeruk.md",
+      "title": "Jeruk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.426055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kacang.md",
+      "title": "Misteri Kacang dan Revolusi Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.426055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kalkulator.md",
+      "title": "Kalkulator Misterius dan Kertas Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.427254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kambing.md",
+      "title": "Kambing-Kambing dan Revolusi Kompos",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.428426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kasur.md",
+      "title": "Pemuda yang Menanam Kasur",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.429433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.430062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Keju.md",
+      "title": "Keju dan Revolusi Daur Ulang di Balik Gudang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.430062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Perang Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.431094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kentang-Goreng.md",
+      "title": "Perjuangan Kentang Goreng dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.432112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kerajinan-tangan.md",
+      "title": "Perburuan Kolosal untuk Toples Penyaring Udara",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.432534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Keranjang.md",
+      "title": "Ketika Keranjang Daur Ulang Menjadi Ancaman Nasional",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.433138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kereta-Api.md",
+      "title": "Kereta Api Limbah dan Rahasia di Stasiun Tengah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.433625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kertas.md",
+      "title": "Tumpukan Humor di Tempat Sampah Kertas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.434160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin dan Kardus Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.434160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Daur Ulang Paling Absurd",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.435053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Korek-Api.md",
+      "title": "Petualangan Korek Api dan Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.435053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kue-lebaran.md",
+      "title": "Strategi Rahasia Daur Ulang Kue Lebaran di Desa Cendol",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.436116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.436483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.436972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Lem-Uhu.md",
+      "title": "Revolusi Kreatif di Pabrik Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.437472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Lilin.md",
+      "title": "Revolusi Lilin dan Kardus Pizza",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.437472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Lonceng.md",
+      "title": "Lonceng Daur Ulang dan Misteri Kota Kecil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.438464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Madu-Murni.md",
+      "title": "Rencana Revolusi Botol Plastik Beraroma Madu",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.438932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Mainan-Anak-anak.md",
+      "title": "Lomba Daur Ulang Paling Absurd di Taman Kanak-Kanak Pelangi Ceria",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.438932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Mangga.md",
+      "title": "Manajer Daur Ulang dan Konspirasi Mangga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.440119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Meja.md",
+      "title": "Proyek Daur Ulang Teraneh di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.440119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.440119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Mie-Instan.md",
+      "title": "Kompetisi Daur Ulang dan Mie Instan Teraneh Sedunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.441497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Nanas-Kaleng.md",
+      "title": "Kompetisi Daur Ulang Nanas Kaleng dan Misteri Mesin Pemadat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.441497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Nyamuk.md",
+      "title": "Revolusi Nyamuk dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.442623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Obeng.md",
+      "title": "Sebuah Obeng, Sebuah Wajah Gelas Plastik, dan Sebuah Kebetulan yang Membosankan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.443161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Oreo.md",
+      "title": "Revolusi Sampah dan Misteri Oreo yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.443161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Pakan-Ternak.md",
+      "title": "Penemuan Revolusioner di Ladang Penuh Kebingungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.444194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Paku.md",
+      "title": "Revolusi Paku dan Kardus di Desa Lempung Tua",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.444194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Panci.md",
+      "title": "Panci, Plastik, dan Kekacauan Lingkungan yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.444194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Patung.md",
+      "title": "Revolusi Sampah Plastik dan Patung Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.445764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Pelelangan.md",
+      "title": "Pelelangan Panci Bekas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.446327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Permen-Karet.md",
+      "title": "Revolusi Permen Karet dan Mesin Daur Ulang Terlarang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.447004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Piring.md",
+      "title": "Koperasi Piring Berdaya: Revolusi Daur Ulang yang Menggelitik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.447496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Pisang.md",
+      "title": "Revolusi Pisang di Tempat Sampah Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.447987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Pohon-kelapa.md",
+      "title": "Revolusi Hijau di Bawah Bayangan Pohon Kelapa",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.448474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Roti-Bakar.md",
+      "title": "Revolusi Roti Bakar dan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.448474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Roti-Tawar.md",
+      "title": "Program Daur Ulang Roti Tawar dan Misteri Sisa Ketebalan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.449768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Sabun.md",
+      "title": "Sabun Sebagai Mata Uang Baru",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.450148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.450693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Sapi.md",
+      "title": "Kebangkitan Revolusi Sapi dan Kertas Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.450693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dan Plastik Bekas di Desa Lembayung",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.451578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang dan Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.451578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Selang-Air.md",
+      "title": "Revolusi Daur Ulang Selang Air di Desa Trumbuk",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.452569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Semangka.md",
+      "title": "Semangka yang Tersesat di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.452569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sendok-garpu.md",
+      "title": "Revolusi Sendok-Garpu dan Daur Ulang di Kota Piring Kosong",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.453771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Sepatu.md",
+      "title": "Rahasia Sepatu dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.454207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Setrika.md",
+      "title": "Setrika yang Memulai Revolusi Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.454959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.455591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sisir.md",
+      "title": "Revolusi Sisir dan Daur Ulang di Balik Meja Kantor",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.456146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Sofa.md",
+      "title": "Revolusi Sofa di Era Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.456682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Sosis.md",
+      "title": "Revolusi Sosis dan Daur Ulang di Kantor Kecamatan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.456682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Sprei.md",
+      "title": "Revolusi Sprei dan Pertempuran Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.457773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Susu-Kaleng.md",
+      "title": "Klub Daur Ulang dan Revolusi Susu Kaleng",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.457773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Tanaman-hias.md",
+      "title": "Rahasia Besar di Balik Tanaman Hias dan Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.457773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.459219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Teh-Hijau.md",
+      "title": "Teh Hijau Paling Ramah Lingkungan di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.459711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Telur-Asin.md",
+      "title": "Telur Asin dan Revolusi Daur Ulang Kota Kecil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.460219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Tempe-Bacem.md",
+      "title": "Revolusi Botol Plastik dan Tempe Bacem",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.460725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Terompet.md",
+      "title": "Operasi Simfoni Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.461224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Tempat Pembuangan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.461720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Uang-receh.md",
+      "title": "Revolusi Uang Receh dan Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.462262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng dan Daur Ulang yang Tidak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.462262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Wortel.md",
+      "title": "Hari Ketika Wortel Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.462262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-Yoghurt.md",
+      "title": "Revolusi Yoghurt di Tempat Pengolahan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.463785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-action-figure.md",
+      "title": "Operasi Rahasia Pasukan Plastik di Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.464279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-akrobat.md",
+      "title": "Sirkus Plastik dan Misteri Sampah yang Melompat-Lompat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.464828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-akuarium.md",
+      "title": "Ekosistem yang Daur Ulang Segalanya",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.464828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-album-foto.md",
+      "title": "Misteri Album Foto dan Sampah Plastik di Balai RT 03",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.465811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-alien-miskroskopis.md",
+      "title": "Alien Mikroskopis dan Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.466321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-alternatif-dari-internet.md",
+      "title": "Revolusi Teknologi di Tangan Kardus Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.466321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-alun-alun.md",
+      "title": "Revolusi Plastik di Alun-Alun Pusat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.466321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-alur-cerita.md",
+      "title": "Petualangan Nyeleneh Klub Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.467788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-anggota-DPR.md",
+      "title": "Rapat Anggota DPR dan Misteri Sampah Plastik yang Tertukar",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.467788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-angin-ribut.md",
+      "title": "Revolusi Sampah dan Angin Ribut di Kota Kecil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.468992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-angin.md",
+      "title": "Revolusi Angin dan Botol Plastik: Sebuah Petualangan Ramah Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.469552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-anjing-laut.md",
+      "title": "Operasi Rahasia Plastik dan Anjing Laut",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.469552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-arsip-digital.md",
+      "title": "Arsip Digital dan Kasus Misterius Sampah Berulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.469552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Perburuan Tutup Botol yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.470555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-asam-cuka.md",
+      "title": "Klub Inovasi dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.470555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi dan Kardus yang Mengatur Hidup",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.471882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-audisi-superhero.md",
+      "title": "Kompetisi Superhero Ramah Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.471882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-awan-mendung.md",
+      "title": "Proyek Daur Ulang Awan Mendung",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.473039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.473719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-badai-salju.md",
+      "title": "Operasi Sampah di Tengah Hujan Salju",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.474212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Tempurung Kelapa Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.474696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-baju-baru.md",
+      "title": "Revolusi Kaos Bekas di Kerajaan Mode",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.475169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-baju-bekas.md",
+      "title": "Konspirasi Jahitan Terakhir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.475677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-baju-hazmat.md",
+      "title": "Panduan Daur Ulang untuk Pemula dengan Outfit yang Terlalu Serius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.475677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-bakso.md",
+      "title": "Kisah Bakso Daur Ulang yang Tidak Pernah Diinginkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.475677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-balsem-gosok.md",
+      "title": "Misteri Aroma Lemon dan Revolusi Truk Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.477138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-banjir.md",
+      "title": "Ekspedisi Ember dan Kecerdasan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.477637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keajaiban Kursi Lipat dari Tali Sepatu Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.478140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-barang-retro.md",
+      "title": "Klub Rahasia Para Kolektor Mesin Ketik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.478709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Gelap Daur Ulang dan Senter Berdimensi Ganda",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.479223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bayangan.md",
+      "title": "Bayangan dan Daur Ulang di Balik Konspirasi Toko Kelontong",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.479712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bedak-talkum.md",
+      "title": "Revolusi Daur Ulang Bedak Talkum",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.479712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bekal-makanan.md",
+      "title": "Bekal Makanan yang Selalu Kembali",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.480714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bekal-piknik.md",
+      "title": "Piknik Plastik dan Misteri Celengan Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.480714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-belalang.md",
+      "title": "Lembaga Daur Ulang Belalang dan Hubungan Mereka dengan Dunia Modern",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.480714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-belanja-bulanan.md",
+      "title": "Strategi Pintar untuk Membeli Kentang dan Menyelamatkan Planet",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.482908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-benda-luar-angkasa-supermassive.md",
+      "title": "Peradaban yang Hampir Hancur Karena Sampah Kosmik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.482908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-berenang.md",
+      "title": "Klub Daur Ulang dan Kejuaraan Renang Teraneh di Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.483831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-berita-dunia.md",
+      "title": "Kantong Kresek yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.483831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-berjalan-mundur.md",
+      "title": "Revolusi Sampah dan Persatuan Langkah Mundur",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.484727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-berkedip.md",
+      "title": "Misteri Keranjang Plastik Berkedip di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.484727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-berkemah.md",
+      "title": "Petualangan Sampah Plastik di Perkemahan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.484727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-berkeringat.md",
+      "title": "Keringat Kehidupan dan Revolusi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.486179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-berlari.md",
+      "title": "Lari Dari Masalah Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.486179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-bernyanyi.md",
+      "title": "Paduan Suara Sampah dan Revolusi Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.486179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bersih-bersih-mingguan.md",
+      "title": "Klub Bersih-Bersih dan Misteri Kantong Plastik Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.487594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bersin.md",
+      "title": "Kejadian Aneh di TPS 45",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.487594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-beruang.md",
+      "title": "Beruang yang Tahu Cara Melipat Kardus",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.487594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-bicara-cepat.md",
+      "title": "Rebutan Tutup Botol Suci di Dunia yang Ramai",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.488898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bintang-jatuh.md",
+      "title": "Lelang Sampah Kosmik di Malam Tanpa Awan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.488898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bintang-laut.md",
+      "title": "Bintang Laut, Plastik, dan Revolusi Ekosistem",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.489934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-biografi.md",
+      "title": "Kisah Hidup Tukang Sampah dan Perjalanan Menuju Keabadian Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.490461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bioluminescence.md",
+      "title": "Kafe Luminescent dan Limbah Plastik yang Dipimpin Larry",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.490461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-biskuit.md",
+      "title": "Biskuit yang Tak Pernah Selesai Dikunyah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.491598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bisnis-kripto-abal-abal.md",
+      "title": "Uang Virtual dan Sampah Nyata",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.491944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bola-plastik.md",
+      "title": "Persaingan Daur Ulang Paling Gila di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.491944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-bonus-pembelian.md",
+      "title": "Bonus Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.492826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-buah-ara.md",
+      "title": "Klub Daur Ulang dan Misteri Buah Ara",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.492826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-buah-labu.md",
+      "title": "Revolusi Labu dalam Dunia Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.493736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-buah-segar.md",
+      "title": "Revolusi Buah dan Sampah Plastik di Desa Mangga Tiga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.493736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-budaya-amerika-americana.md",
+      "title": "Klub Sapu Tangan Elvis dan Truk Sampah Bertenaga Tacos",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.493736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-budaya-jepang.md",
+      "title": "Samurai Plastik dan Rahasia Karung Kain",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.495133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-budaya-mesir-kuno.md",
+      "title": "Piramida Plastik dan Klub Lingkaran Firaun",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.495133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-budaya-mesopotamia-kuno.md",
+      "title": "Festival Patung Sampah Mesopotamia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.496338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-budaya-viking.md",
+      "title": "Perisai Plastik Valhalla",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.496338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Daur Ulang yang Mengubah Hidup (Dan Membingungkan Pikiran)",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.497230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-bulan-purnama.md",
+      "title": "Romansa di Balik Tumpukan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.497708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-burung-bangau.md",
+      "title": "Bangau Plastik dan Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.498204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-burung-merak.md",
+      "title": "Burung Merak dan Revolusi Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.498204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-burung-merpati-pos.md",
+      "title": "Proyek Revolusi Burung Merpati dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.499102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.499102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-burung-unta.md",
+      "title": "Revolusi Sampah dan Burung Unta yang Terlalu Jujur",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.499102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-cabai.md",
+      "title": "Revolusi Cabai di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.500341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.500341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-cegukan.md",
+      "title": "Cegukan Terakhir di Pusat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.501470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Cincin Daur Ulang di Tengah Kehebohan Desa Sentul",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.501470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-cerita-pendek.md",
+      "title": "Klub Pengumpul Plastik dan Misteri Celana Renang yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.502563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-cerobong-asap.md",
+      "title": "Pabrik Daur Ulang Asap yang Menjual Cita-Cita",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.502563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu yang Dicintai dan Daur Ulang yang Disalahpahami",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.502563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-danau.md",
+      "title": "Ketika Daur Ulang Bertemu Danau yang Terlalu Semangat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.503952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-desain-font.md",
+      "title": "Tipografi dan Sampah Plastik Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.503952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-desain-logo.md",
+      "title": "Logo Baru untuk Sampah Lama",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.503952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-dinding-tembok.md",
+      "title": "Revolusi Kreatif di Balik Tembok Bata",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.505394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-donasisumbangan.md",
+      "title": "Kampanye Kaos Bekas Menuju Keabadian",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.505394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-dosen-filsafat.md",
+      "title": "Seminar Sampah dan Filsafat Kritis",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.506611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-drama-berseri.md",
+      "title": "Revolusi Sampah dan Misteri Kardus Emas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.507157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-drama-sekolah.md",
+      "title": "Komite Daur Ulang dan Misteri Kardus Tak Bertuan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.507157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-drum-alat-musik.md",
+      "title": "Revolusi Drum Sampah di Balik Gudang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.508059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-ekonomi-global.md",
+      "title": "Persekongkolan Kertas Bekas dan Maharaja Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.508861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ensiklopedia.md",
+      "title": "Ensiklopedia Sampah dan Konspirasi Botol Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.509899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-es-krim.md",
+      "title": "Misteri Mesin Daur Ulang dan Es Krim Rasa Kacau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.509899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-es-teh.md",
+      "title": "Persekongkolan Plastik dan Es Teh yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.509899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-etalase-toko.md",
+      "title": "Misteri di Balik Etalase Toko Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.511394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-fairytaledongeng.md",
+      "title": "Pangeran Plastik dan Kerajaan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.511394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-fans-club.md",
+      "title": "Klub Penggemar Ember Plastik dan Revolusi Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.512257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Sampah dan Revolusi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.512731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-film-berbiaya-murah.md",
+      "title": "Sampah Jadi Sutradara",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.513227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-film-kartun.md",
+      "title": "Komunitas Kartun dan Masalah Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.513734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-firaun-mesir.md",
+      "title": "Firaun, Sampah Plastik, dan Revolusi Daur Ulang yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.514217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-fosil.md",
+      "title": "Fosil dan Kiamat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.514217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-funitur-jenis-baru.md",
+      "title": "Kursi dari Kardus dan Revolusi Gaya Hidup Eco-Friendly",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.515219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-galaksi-bintang.md",
+      "title": "Limbah Kosmik dan Revolusi Pengumpul Botol",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.515219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-game-komputer.md",
+      "title": "Kisah Heboh di Balik Piala Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.516236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gang-kecil.md",
+      "title": "Revolusi Konferensi Sampah di Gang Sempit",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.516753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-garam-himalaya.md",
+      "title": "Revolusi Garam Himalaya dan Daur Ulang Kardus Pizza",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.517341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gas-mulia.md",
+      "title": "Koperasi Daur Ulang dan Gas Mulia: Sebuah Kisah yang Tidak Sengaja",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.517838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gaun-malam.md",
+      "title": "Daur Ulang Gaun Malam dan Misteri Binatu Tengah Malam",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.517838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gaya-hidup-alternatif.md",
+      "title": "Revolusi Plastik Turunan Ketiga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.518820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gaya-potongan-rambut.md",
+      "title": "Revolusi Rambut Ramah Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.518820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gedung-bertingkat.md",
+      "title": "Perang Sampah di Lantai 27",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.518820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gelembung-sabun.md",
+      "title": "Revolusi Sabun dan Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.520240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-geografi.md",
+      "title": "Perburuan Peta Sampah Plastik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.520240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gerakan-lambat.md",
+      "title": "Revolusi Pelan dan Daur Ulang yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.521442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gerhana-bulan.md",
+      "title": "Klub Daur Ulang dan Konspirasi Gerhana Bulan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.522309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gerimis.md",
+      "title": "Hujan, Sampah, dan Rencana Besar Paman Joko",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.522887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gitar.md",
+      "title": "Konser Akbar Sampah Plastik dan Gitar Berkepala Tiga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.523609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Sepatu Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.524170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-gosip-selebriti.md",
+      "title": "Skandal Sampah Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.524170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-gunung-berapi.md",
+      "title": "Revolusi Gunung Berapi dan Tukang Sampah Filosofis",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.525446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-halilintar.md",
+      "title": "Petir, Plastik, dan Penemuan Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.525446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-halte-bus.md",
+      "title": "Halte Bus dan Konspirasi Daur Ulang Plastik Misterius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.526595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-hantu.md",
+      "title": "Hantu di Tempat Pembuangan Akhir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.527261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-harapan.md",
+      "title": "Klub Daur Ulang dan Harapan di Balik Pabrik Ban Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.527261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-harmonika.md",
+      "title": "Simfoni Sampah dan Harmoni Harmonik yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.528263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-harta-karun.md",
+      "title": "Harta Karun Tersembunyi di Tumpukan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.528263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-helm.md",
+      "title": "Helm Daur Ulang dan Konspirasi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.529333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-hewan-purba.md",
+      "title": "Rahasia Fosil Plastik Dinosaurus",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.529333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-hujan-es.md",
+      "title": "Hujan Es dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.530465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-hukum-fisika.md",
+      "title": "Revolusi Sampah dan Hukum Gravitasi yang Berkhianat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.530465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konferensi Huruf-Huruf Baru dan Revolusi Daur Ulang Alfabet",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.531583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-hutan-lebat.md",
+      "title": "Hutan Lebat dan Misteri Mesin Daur Ulang Terlarang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.532341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-hutan-yang-lebat.md",
+      "title": "Operasi Daur Ulang dan Misteri Hutan Lezat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.532870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-ikan-asin.md",
+      "title": "Revolusi Ikan Asin dan Kardus Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.533442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ikan-hias.md",
+      "title": "Ketika Ikan Hias dan Daur Ulang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.534127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ikan-hiu.md",
+      "title": "Revolusi Sampah Plastik dan Klub Hiu Pecinta Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.534127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-ikan-mas.md",
+      "title": "Revolusi Daur Ulang dan Ikan Mas di Kolam Komunitas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.535128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-isi-dompet.md",
+      "title": "Dompet yang Menyusut di Balik Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.535128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-isi-kulkas.md",
+      "title": "Revolusi Sampah Kulkas dan Pertempuran Logika Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.535128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-isyarat-tangan.md",
+      "title": "Klub Isyarat Tangan dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.536537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-iuran-warga.md",
+      "title": "Gempuran Sampah dan Revolusi Botol Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.536537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-jalan-buntu.md",
+      "title": "Solusi Daur Ulang yang Membingungkan di Jalan Haji Runtuh",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.537547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-jasa-pencucian.md",
+      "title": "Laundry dan Daur Ulang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.537547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-jejak-kaki.md",
+      "title": "Misteri Sepatu Kiri dan Gelas Plastik Abadi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.538788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-joged-dangdut.md",
+      "title": "Festival Sampah dan Langkah-Langkah Lincah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.538788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-junk-food.md",
+      "title": "Daur Ulang dan Junk Food di Era Revolusi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.539840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kabut-tebal.md",
+      "title": "Kabut dan Kardus Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.539840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kacamata-baca.md",
+      "title": "Kacamata Baca dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.539840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kacamata.md",
+      "title": "Misteri Kacamata Daur Ulang di Toko Optik Terkutuk",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.541303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kaligrafi.md",
+      "title": "Kelas Daur Ulang yang Mengubah Dunia (dan Tulisan Tangan)",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.541740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kamus.md",
+      "title": "Lelucon Daur Ulang dan Kamus yang Memusingkan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.542246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kantin-sekolah.md",
+      "title": "Revolusi Daur Ulang di Kantin Sekolah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.542804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kantong-baju.md",
+      "title": "Kantong Baju dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.542804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kapal-karam.md",
+      "title": "Petualangan Daur Ulang di Dasar Laut",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.543786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kapal-pesiar.md",
+      "title": "Teka-teki Sampah dan Kapal Pesiar",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.543786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kapal-selam.md",
+      "title": "Kapal Selam Plastik Bekas dan Misteri Laut Tengah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.544788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-karakter-NPC.md",
+      "title": "Revolusi Sampah Plastik Di Antara Para NPC",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.544788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kaset-pita.md",
+      "title": "Operasi Kaset Nostalgia di Tengah Krisis Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.544788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-keadaan-distopia.md",
+      "title": "Sebuah Revolusi Plastik di Masa Depan yang Suram",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.546314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-keadaan-utopia.md",
+      "title": "Surga Hijau dan Masalah Kaleng Soda",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.546314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kebahagiaan.md",
+      "title": "Kebahagiaan dari Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.547303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kebijakan-pajak-baru.md",
+      "title": "Pajak Limbah dan Revolusi Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.547816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kebingungan.md",
+      "title": "Misteri Kertas Bekas dan Klub Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.548327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kebosanan.md",
+      "title": "Rencana Daur Ulang Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.548823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kebun-sayur.md",
+      "title": "Kebun Sayur Misterius di Balik Pabrik Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.549390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kecambah.md",
+      "title": "Konspirasi Kecambah yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.549390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kedinginan.md",
+      "title": "Klub Daur Ulang dan Misteri Mesin Pendingin",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.549390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kegalauan.md",
+      "title": "Komite Daur Ulang dan Kegalauan Warga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.551160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kegiatan-merambah-pantai.md",
+      "title": "Rencana Gila yang Hampir Menyelamatkan Dunia (Dan Benar-Benar Membuat Bingung Seekor Kepiting)",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.551671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kehabisan-persediaan.md",
+      "title": "Ekonomi Sirkular dan Revolusi Kotak Sereal",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.552163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kehausan.md",
+      "title": "Kehausan Besar di Tengah Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.552163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kehidupan-santai.md",
+      "title": "Klub Daur Ulang dan Misteri Kursi Tak Terpakai",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.553708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kekenyangan.md",
+      "title": "Kebijakan Aneh dan Perut yang Berontak",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.553708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kelaparan.md",
+      "title": "Revolusi Sampah di Kota Perut Lapar",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.554840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kelelawar.md",
+      "title": "Misteri Kelelawar dan Plastik yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.554840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Daur Ulang Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.554840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Sampah Plastik: Sebuah Revolusi Musikal",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.556436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kepanasan.md",
+      "title": "Pabrik Pengolahan Limbah dengan Sistem Pendingin yang Membuat Semua Orang Panas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.556969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kepiting.md",
+      "title": "Kepiting Tempur dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.557526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Rahasia Penyelamat Kerang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.558100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-keripik.md",
+      "title": "Revolusi Keripik dan Tong Sampah Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.558662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kerupuk.md",
+      "title": "Revolusi Kerupuk Serbaguna di Pabrik Daur Ulang Sumber Harapan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.559232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kesepian.md",
+      "title": "Petualangan Kertas Bekas dan Kesepian di Sudut Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.559232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kisah-petualangan.md",
+      "title": "Petualangan Hebat Komunitas Pemulung Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.560439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kliping-berita.md",
+      "title": "Festival Kliping Berita dan Daur Ulang Serta Kekacauan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.560439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-koboi.md",
+      "title": "Koboi Plastik dan Misteri Sampah yang Menghilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.561309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Botol Plastik Tak Tertandingi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.561309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kombinasi-warna.md",
+      "title": "Festival Warna Sampah di Kota Lain Daur",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.562223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-komputer-kuantum.md",
+      "title": "Pabrik Pengolahan Sampah dan Masalah Kuantum yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.562747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kopi-instan.md",
+      "title": "Kopi Instan dan Revolusi Daur Ulang yang Tak Sengaja",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.563296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kosmetik.md",
+      "title": "Salon Daur Ulang dan Rahasia Wajah Pisang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.563296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Mesin Daur Ulang yang Terlalu Efisien",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.563296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Sampah Premium",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.564442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kuda-terbang.md",
+      "title": "Kuda Terbang dan Kotak Kardus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.564442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kuliner-ekstrim.md",
+      "title": "Festival Sup Plastik dan Revolusi Kuliner Penghujung Zaman",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.565984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kunang-kunang.md",
+      "title": "Konspirasi Daur Ulang dan Sekte Kunang-Kunang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.566532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-kura-kura.md",
+      "title": "Operasi Penyelamatan Sampah dan Kura-Kura",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.567080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan Abadi dan Misteri Limbah Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.567594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lagu-pengantar-tidur.md",
+      "title": "Operasi Daur Ulang di Tengah Lagu Nina Bobo",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.567594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-lampu-hemat-energi.md",
+      "title": "Ketika Lampu Hemat Energi Menjadi Pahlawan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.567594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lapangan-kosong.md",
+      "title": "Kompetisi Daur Ulang di Lapangan Kosong yang Nyaris Epik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.569084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lauk-pauk.md",
+      "title": "Sekolah Daur Ulang dan Lauk Pauk: Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.569084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-laut-dalam.md",
+      "title": "Misi Rahasia Mengubah Sampah Menjadi Harta Karun Laut Dalam",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.570275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-lelucon.md",
+      "title": "Klub Daur Ulang dan Misteri Topi Plastik Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.570911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lemari-besi.md",
+      "title": "Mencuri Masa Depan dari Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.571471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Mesin Penghancur Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.571961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lorong-bawah-tanah.md",
+      "title": "Klub Daur Ulang dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.572551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-lukisan-abstrak.md",
+      "title": "Misi Rahasia Palet Bekas dan Revolusi Botol Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.573061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-lukisan-gua.md",
+      "title": "Kampanye Daur Ulang Zaman Batu",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.573061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-lumba-lumba.md",
+      "title": "Konspirasi Plastik dan Lumba-Lumba yang Terlalu Pintar",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.574151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-lupa.md",
+      "title": "Mesin Daur Ulang yang Selalu Lupa",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.574550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-makan.md",
+      "title": "Restoran Kompos Kuliner",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.575111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-makanan-fermentasi.md",
+      "title": "Klub Fermentasi dan Daur Ulang Tersembunyi di Balik Minimarket",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.575626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-mandi.md",
+      "title": "Mandi Hemat dan Daur Ulang: Revolusi Kecil di Kamar Mandi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.576177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-manusia-masa-depan.md",
+      "title": "Revolusi Sampah dan Kompetisi Daur Ulang Antarwarga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.576732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-manusia-purba.md",
+      "title": "Revolusi Sampah di Zaman Batu",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.576732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-marketing.md",
+      "title": "Strategi Pemasaran dan Sepatu dari Kulit Stroberi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.576732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-martabak.md",
+      "title": "Rahasia Martabak Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.578284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-mata-uang-kuno.md",
+      "title": "Bank Sampah Abad Pertengahan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.578806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-matahari-terbenam.md",
+      "title": "Klub Pecinta Matahari Terbenam dan Keajaiban Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.579591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-matahari-terbit.md",
+      "title": "Matahari Terbit di Atas Lautan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.580186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-matematika.md",
+      "title": "Klub Matematika dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.580186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-memasak.md",
+      "title": "Restoran Daur Ulang: Ketika Sampah Menjadi Hidangan Mewah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.581158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-membaca-terbalik.md",
+      "title": "Klub Baca Terbalik dan Kardus Misterius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.581158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-membaca.md",
+      "title": "Klub Daur Ulang dan Perpustakaan Terbengkalai",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.582287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mengantuk.md",
+      "title": "Kelebihan Mengantuk di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.582287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mengetik.md",
+      "title": "Kantor Revisi dan Daur Ulang Kebenaran",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.582287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-menguap-ngantuk.md",
+      "title": "Klub Daur Ulang dan Rahasia Kantuk Kronik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.583711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mental-baja.md",
+      "title": "Petualangan Sampah dan Mental Baja di Kota Baja Ringan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.583711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mikroskop.md",
+      "title": "Pengamatan Mikroskopik dan Pesan Plastik dari Masa Depan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.584737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mimpi-buruk.md",
+      "title": "Ketika Daur Ulang Menghantui Mimpi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.585320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-mimpi.md",
+      "title": "Reuni Plastik dan Mimpi yang Melenceng",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.585890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-miniatur-hewan-plastik.md",
+      "title": "Revolusi Plastik Miniatur di Desa Sampah Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.586468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-minuman-non-alkohol.md",
+      "title": "Klub Minuman Daur Ulang yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.586468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-minuman-soda.md",
+      "title": "Kompetisi Daur Ulang Soda yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.586468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-minyak-angin.md",
+      "title": "Satu Selai Minyak Angin dan Mimpi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.587997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Hijau di Stasiun Televisi Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.587997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-msg-monosodium-glutamat.md",
+      "title": "Revolusi Daur Ulang dan Rasa Gurih di Desa Gurihlangit",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.588999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-mumi-mesir.md",
+      "title": "Mumi Mesir dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.589433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-musik-instrumental.md",
+      "title": "Orkestra Sampah dan Komposer Botol Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.589433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-musim-gugur.md",
+      "title": "Daun Gugur dan Konspirasi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.590413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-nada-musik.md",
+      "title": "Simfoni Sampah dan Konduktor Kebingungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.590413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-nafsu-makan.md",
+      "title": "Restoran Limbah Lezat dan Chef yang Selalu Lapar",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.590413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-nasi.md",
+      "title": "Revolusi Nasi Sisa dan Harapan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.591717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-naskah-kuno.md",
+      "title": "Misteri Sampah Abadi dan Rahasia Manuskrip yang Tersembunyi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.591717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-nelayan.md",
+      "title": "Perburuan Sampah Laut dan Misteri Ikan Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.592902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-nostalgia.md",
+      "title": "Klub Penyintas Kaset Kusut",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.593643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-novel-klasik.md",
+      "title": "Klub Sastra dan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.594194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.594697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-obat-nyamuk.md",
+      "title": "Kompetisi Daur Ulang Obat Nyamuk Terbesar di Desa Tanjung Nyamuk",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.595324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-olahraga-tinju.md",
+      "title": "Juara Tinju dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.595324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-otak-yang-cerdas.md",
+      "title": "Revolusi Kecerdasan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.596321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Daur Ulang dan Kecepatan Siput Liar di Desa Cangkang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.596321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-papan-reklame.md",
+      "title": "Ketika Papan Reklame Menentukan Masa Depan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.596321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-paracetamol.md",
+      "title": "Pabrik Paracetamol dan Sepatu Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.597746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pasar-tradisional.md",
+      "title": "Pasar Plastik dan Kejayaan Tukang Pungut Ide",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.598380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pedang-plastik.md",
+      "title": "Pedang Plastik yang Menyelamatkan Lingkungan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.598883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pejalan-kaki.md",
+      "title": "Proyek Daur Ulang dan Pejalan Kaki yang Hampir Menghancurkan Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.598883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pelangi-sore.md",
+      "title": "Warna-Warna Sore dan Revolusi Tong Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.599887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pembaca-berita.md",
+      "title": "Ketika Presenter Berita Menjadi Raja Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.599887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-penemuan-bersejarah.md",
+      "title": "Misteri Botol Plastik dan Pedang Legendaris",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.600890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pengetahuan-trivia.md",
+      "title": "Klub Daur Ulang dan Misteri Tutup Botol yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.600890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-penggemukan-ternak.md",
+      "title": "Proyek Revolusioner: Dari Sampah Plastik ke Sapi Berotot",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.602096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-penghuni-apartemen.md",
+      "title": "Perang Sampah di Lantai Tiga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.602608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-penghuni-gua.md",
+      "title": "Revolusi Plastik Prasejarah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.603632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-penjual-kaki-lima.md",
+      "title": "Misteri Plastik Bekas dan Penjual Gorengan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.604115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-penyakit-karangan.md",
+      "title": "Klub Daur Ulang dan Penyakit Karangan yang Revolusioner",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.604657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-penyu.md",
+      "title": "Penyu, Plastik, dan Proyek Daur Ulang yang Sedikit Terlalu Ambisius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.604657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-perang-makanan.md",
+      "title": "Revolusi Sampah Dan Perang Sup Tomat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.604657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Plastik Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.606099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-perbaikan-jalan.md",
+      "title": "Komisi Aspal dan Perkumpulan Pemulung yang Salah Paham",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.606695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-perbaikan-rumah.md",
+      "title": "Ketika Tembok Bicara dalam Bahasa Kode Morse",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.607475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Plastik dan Logika Kertas Karton",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.607475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-perikanan.md",
+      "title": "Strategi Memancing Ikan Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.608548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-perisa-makanan-buatan.md",
+      "title": "Restoran Daur Ulang Gourmet & Perisa Misterius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.609048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-perjalaman-antariksa.md",
+      "title": "Operasi Sampah di Orbit",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.609048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-perjalanan-darat.md",
+      "title": "Petualangan Besar Truk Sampah Vegan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.610050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-perjalanan-laut.md",
+      "title": "Kapal Selam Penyelamat Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.610050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-perjalanan-udara.md",
+      "title": "Maskapai Daur Ulang dan Krisis Celana Dalam",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.610050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-permainan-kartu.md",
+      "title": "Klub Kartu dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.611434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-permainan-sulap.md",
+      "title": "Tukang Sulap dan Tempat Sampah Ajaib",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.611872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-permainan-ular-tangga.md",
+      "title": "Klub Pecinta Lingkungan dan Ular-Tangga yang Licin",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.612457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-permen-coklat.md",
+      "title": "Pabrik Daur Ulang yang Berujung Manis",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.612457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-permen-rasa-baru.md",
+      "title": "Revolusi Permen Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.613387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-persaingan-antar-kementrian.md",
+      "title": "Kementerian Sampah dan Kementerian Tanaman Beserta Kekacauan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.613949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-persilangan-hewan-antar-spesies.md",
+      "title": "Peternakan Daur Ulang dan Perkawinan Lintas Genetik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.613949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Petualangan di Lembaga Rekayasa Botani dan Limbah Nasional",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.613949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pesawat-antik.md",
+      "title": "Pesawat Antik, Daur Ulang, dan Misteri Kursi Goyang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.615432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pesta-tidak-jelas.md",
+      "title": "Pesta Daur Ulang dan Misteri Tutup Botol",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.615432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-peta-dunia.md",
+      "title": "Peta Dunia yang Terselip di Tumpukan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.616509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-petir-menyambar.md",
+      "title": "Pabrik Daur Ulang yang Memburu Petir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.616509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-piano.md",
+      "title": "Sonata Sampah dan Simfoni Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.617554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pikiran.md",
+      "title": "Pikiran Daur Ulang di Komunitas Berkelanjutan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.618131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pintu-gerbang.md",
+      "title": "Gerbang Hijau dan Misteri Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.618797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-piring-terbang.md",
+      "title": "Komisi Daur Ulang Antarplanet dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.619317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pisau.md",
+      "title": "Pisau yang Sebenarnya Tidak Tajam Tapi Penuh Filosofi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.619317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pistol-air.md",
+      "title": "Pistol Air dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.620662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pizza.md",
+      "title": "Pizza Daur Ulang dan Misteri Kardus yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.621239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-plester-luka.md",
+      "title": "Plester Luka yang Mencurigakan di Tumpukan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.621803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Misteri Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.622373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-politik-nasional.md",
+      "title": "Konspirasi Tong Sampah yang Mengubah Negara",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.622868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-pomade.md",
+      "title": "Revolusi Pomade dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.623379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Daur Ulang, Sebuah Petaka Komunal",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.623379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-printer-makanan-3D.md",
+      "title": "Revolusi Cita Rasa di Balik Printer Makanan 3D dan Daur Ulang yang Berantakan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.623379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-procrastination.md",
+      "title": "Revolusi Tong Sampah dan Pahlawan yang Menunda",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.624665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-protein-shake.md",
+      "title": "Revolusi Protein Shake dan Misteri Botol Bekas",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.624665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-pupuk-kandang.md",
+      "title": "Koper Kotor dan Revolusi Hijau di Desa Kandang Jaya",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.626085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-putri-duyung.md",
+      "title": "Putri Duyung, Sampah Plastik, dan Revolusi Daur Ulang yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.626584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rakit.md",
+      "title": "Petualangan Rakit Plastik di Tengah Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.627122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Jalan Raya dan Kardus yang Tidak Disangka",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.627718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-rambut-palsu.md",
+      "title": "Revolusi Rambut Palsu di Tangan Tukang Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.627718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ramuan-minuman.md",
+      "title": "Daur Ulang dan Ramuan Minuman di Tangan Bartender Eksentrik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.628678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ransum-makanan.md",
+      "title": "Ransum Pak Daur dan Masalah Sampah Tak Pernah Usai",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.628678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-rasa-malas.md",
+      "title": "Revolusi Sampah dan Kursi Malas yang Tidak Pernah Bangun",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.629864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-rasa-penasaran.md",
+      "title": "Limbah Plastik dan Misteri Kulkas yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.629864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rasi-bintang.md",
+      "title": "Konstelasi Plastik dan Revolusi Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.629864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rawa-yang-seram.md",
+      "title": "Misteri Limbah Plastik di Rawa Beraroma Vanilla",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.631426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rejeki-nomplok.md",
+      "title": "Keajaiban Kertas Bekas dan Warisan Misterius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.632005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-reklamasi-pantai.md",
+      "title": "Operasi Rahasia: Pasir dan Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.632553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rempah-rempah.md",
+      "title": "Petualangan Tempat Sampah dan Masakan Rahasia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.632553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-rental-kendaraan-aneh.md",
+      "title": "Perusahaan Rental Kendaraan dan Revolusi Daur Ulang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.633866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Revolusi Limbah Organik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.633866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-restoran.md",
+      "title": "Restoran Seratus Persen Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.635155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-ribuan-akun-gmail.md",
+      "title": "Konspirasi Daur Ulang dan Klub Gmail Ribuan Akun",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.635941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-robot.md",
+      "title": "Revolusi Sampah dan Sang Robot Pemikir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.635941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rumah-kosong.md",
+      "title": "Pabrik Daur Ulang di Rumah Kosong yang Tidak Sepenuhnya Kosong",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.637007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-rusa.md",
+      "title": "Daur Ulang Rusa dan Kisah Sepatu yang Hilang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.637779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sambal-pedas.md",
+      "title": "Sambal Pedas dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.637779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Pengelola Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.637779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Hilang dalam Tempat Sampah Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.639159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-science-fiction.md",
+      "title": "Planet Sampah dan Persekutuan Celah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.639159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sejarah.md",
+      "title": "Klub Arkeolog Sampah dan Misteri Mesin Jahit Napoleon",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.640583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Sampah Supervillain",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.641138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-selfie.md",
+      "title": "Revolusi Foto Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.641642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-semak-belukar.md",
+      "title": "Komite Rahasia Semak Belukar dan Daur Ulang Plastik Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.642205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-semboyan-perusahaan.md",
+      "title": "Perusahaan Kertas Bekas dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.642795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-senapan-mainan.md",
+      "title": "Perang Plastik dan Kode Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.643295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-seniman-jalanan.md",
+      "title": "Karya Seni yang Mengubah Dunia (Secara Tak Sengaja)",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.643295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Keajaiban Limbah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.644297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sepatu-roda.md",
+      "title": "Keadaan Kacau di Balik Roda dan Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.644297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Revolusi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.644297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-serangan-hama.md",
+      "title": "Inovasi Daur Ulang dan Misteri Laron Super",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.645779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-serangga.md",
+      "title": "Ketika Serangga Menjadi Pahlawan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.645779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-siaran-radio.md",
+      "title": "Siaran Sampah FM dan Revolusi Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.646872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sinar-laser.md",
+      "title": "Perang Sampah dan Sinar Laser di Kota Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.647929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-singkongubi.md",
+      "title": "Revolusi Plastik dan Konspirasi Umbi-Umbian",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.648932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sinyal-asap.md",
+      "title": "Revolusi Sampah dan Asap Berasap",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.648932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sirkus.md",
+      "title": "Daur Ulang Sirkus dan Rahasia Luar Biasa di Balik Tenda Merah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.650413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sistem-operasi-DOS.md",
+      "title": "Revolusi Sampah Digital di Era DOS",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.651222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sketsa-wajah.md",
+      "title": "Jejak Wajah di Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.651802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-skripsi-mahasiswa.md",
+      "title": "Skripsi Daur Ulang dan Kertas-Kertas Penuh Keringat",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.651802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-soto-jenis-baru.md",
+      "title": "Kisah Revolusi Soto Lestari",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.652762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sound-effects.md",
+      "title": "Festival Sampah dan Simfoni Tak Sengaja",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.653259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-spidol-warna.md",
+      "title": "Revolusi Spidol Warna di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.653259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Plastik dan Misteri Mesin Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.654261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tempat Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.654261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-suara-bising.md",
+      "title": "Simfoni Daur Ulang dan Keributan Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.655307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dan Plastik Bekas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.655848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sumber-energi.md",
+      "title": "Revolusi Kertas Bekas dan Krisis Energi Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.656490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-sumpit.md",
+      "title": "Klub Daur Ulang Terakhir dan Misi Sumpit Terlarang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.657045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sungai.md",
+      "title": "Misteri di Sungai Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.657590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-sunyi-senyap.md",
+      "title": "Keheningan di Tempat Sampah Terpencil",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.658107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-supermarket.md",
+      "title": "Peristiwa Aneh di Lorong Tiga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.658107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-supernova-bintang.md",
+      "title": "Bintang, Sampah, dan Komunitas Recycle yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.658107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-surat-dalam-botol.md",
+      "title": "Botol-Botol yang Mengantar Nasib",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.659311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-surplus-panen.md",
+      "title": "Konspirasi Kolosal di Ladang Kubis",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.659311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-suvenir-wisata.md",
+      "title": "Toko Suvenir dan Misteri Topi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.660585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-taman-bunga-liar.md",
+      "title": "Kebun Bunga Liar dan Misteri Plastik Berbau Stroberi",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.660585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tambak-ikan.md",
+      "title": "Tambak Ikan yang Menyelamatkan Dunia Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.661587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tanaman-karnivora.md",
+      "title": "Kebun Kompos Karnivora dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.661587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tanaman-langka.md",
+      "title": "Tukang Daur Ulang dan Pohon yang Tidak Mau Tumbuh",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.661587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kale Hijau Ultra",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.662978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tanda-baca-tambahan.md",
+      "title": "Klub Tanda Baca dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.662978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tanda-tangan.md",
+      "title": "Konspirasi Tong Sampah yang Tertandatangani",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.664060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tarian-hujan.md",
+      "title": "Ketika Tarian Hujan Menyelamatkan Tempat Pembuangan Akhir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.664060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tas-belanja.md",
+      "title": "Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.665556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tata-bahasa.md",
+      "title": "Pengadilan Daur Ulang dan Kasus Tata Bahasa",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.666066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-teka-teki.md",
+      "title": "Misteri Besar Tempat Sampah Hijau",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.666556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-telegram.md",
+      "title": "Kantor Telegram dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.667054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-telepati.md",
+      "title": "Limbah Pikiran dan Pemberontakan Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.667862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Daur Ulang: Sebuah Skenario yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.667862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tenaga-nuklir.md",
+      "title": "Revolusi Limbah Radioaktif di Tengah Kota",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.667862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-teropong.md",
+      "title": "Operasi Rahasia Kantor Daur Ulang dan Teropong",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.669149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tersandung.md",
+      "title": "Tersandung di Tempat Sampah",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.669149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tidur.md",
+      "title": "Revolusi Tidur dan Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.670216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Mesin Daur Ulang Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.670861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tokoh-figuran.md",
+      "title": "Kampanye Daur Ulang dan Tokoh Figuran di Jalan Buntu",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.671414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Setuju Untuk Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.671931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-traktiran.md",
+      "title": "Perjanjian Sampah dan Pizza Rasa Baterai",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.672427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-traktor.md",
+      "title": "Petualangan Si Tukang Kebun yang Tersesat di Hutan Daur Ulang",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.672992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-trenggiling.md",
+      "title": "Trenggiling, Daur Ulang, dan Konspirasi Tutup Botol",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.672992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-tulisan-sandi.md",
+      "title": "Misteri Tempat Sampah Biru dan Rahasia Kode Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.674220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-turis-dari-planet-lain.md",
+      "title": "Planet Plastik dan Turis Antariksa",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.674656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-udara-pegunungan.md",
+      "title": "Udara Pegunungan, Plastik Bekas, dan Sekumpulan Insinyur yang Terlalu Pede",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.675235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-ukiran-tangan.md",
+      "title": "Revolusi Seni dari Sampah Plastik dan Sebilah Pisau Ukir",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.675755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-vampir.md",
+      "title": "Klub Daur Ulang Vampir dan Misteri Tutup Botol",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.676303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-vitamin-C.md",
+      "title": "Klinik Daur Ulang Jeruk",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.676809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-waktu.md",
+      "title": "Mesin Waktu Berbahan Dasar Botol Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.676809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-warung-pojok.md",
+      "title": "Daur Ulang di Warung Pojok yang Membingungkan",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.676809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Serigala Jadi-Jadian dan Pabrik Sampah yang Sangat Efisien",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.678224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-wisata-alam.md",
+      "title": "Ekspedisi Sampah dan Rahasia Air Terjun Biru",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.678224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-wisata-kota.md",
+      "title": "Wisata Menyusuri Kota yang Terbuat dari Sampah Plastik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.679880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "daur-ulang-zebra.md",
+      "title": "Zebra dan Revolusi Hijau yang Tak Terduga",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.680379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur-ulang-zombie.md",
+      "title": "Kampanye Hijau dan Serangan Zombie Organik",
+      "path": "chatgpt/benda/Daur Ulang/daur-ulang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:25.680934+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1770,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1770,
+  "lastUpdated": "2025-05-09T03:21:10.718281+00:00"
+}

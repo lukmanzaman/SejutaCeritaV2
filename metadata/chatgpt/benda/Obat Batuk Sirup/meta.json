@@ -1,0 +1,3512 @@
+{
+  "name": "Obat Batuk Sirup",
+  "path": "chatgpt/benda/Obat Batuk Sirup",
+  "files": [
+    {
+      "name": "obat-batuk-sirup-Ayam.md",
+      "title": "Ayam Sirup dan Resep Rahasia Desa Pulung Rahayu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.675880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Balon-Udara.md",
+      "title": "Antara Angin, Batuk, dan Balon Udara",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.677128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Sirup Obat Batuk yang Menggemparkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.677128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Bantal-Guling.md",
+      "title": "Malam di Balik Misteri Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.678472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Batu-Bata.md",
+      "title": "Batu Bata dan Sirup Obat Batuk dalam Konspirasi Renovasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.679007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Bawang-Putih.md",
+      "title": "Ramuan Ajaib Tuan Heru yang Nyaris Membunuh Semua Orang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.679007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Bebek.md",
+      "title": "Sirup Batuk dan Bebek dalam Konspirasi Terselubung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.679007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Beras.md",
+      "title": "Misteri Kegagalan Festival Nasi dan Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.680009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Botol-Kaca.md",
+      "title": "Drama di Balik Botol Kaca dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.680009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Buku-Catatan.md",
+      "title": "Sirup Batuk dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.681278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Bunga-Mawar.md",
+      "title": "Obat Batuk Sirup dan Misteri Bunga Mawar yang Terlalu Harum",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.681278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Cendol.md",
+      "title": "Misteri Besar di Balik Sirup Batuk dan Cendol",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.681278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Cermin.md",
+      "title": "Misteri Obat Batuk Sirup dan Cermin Ajaib di Apotek Pak Gino",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.682605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Cokelat-Batangan.md",
+      "title": "Strategi Memenangkan Kompetisi Cokelat dan Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.682605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Daftar-belanja.md",
+      "title": "Sirup Batuk, Daftar Belanja, dan Konspirasi di Supermarket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.683613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dengan Aroma Menthol",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.683613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Donat.md",
+      "title": "Kompetisi Donat dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.683613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Drama-Radio.md",
+      "title": "Perburuan Obat Batuk Sirup di Tengah Drama Radio",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.685049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Ember-air.md",
+      "title": "Konspirasi Ember Air dan Sirup Obat Batuk di Desa Tirtabening",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.685049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Gamelan.md",
+      "title": "Orkestra Gamelan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.686086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Gelas.md",
+      "title": "Misteri Gelas yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.686541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Gudang.md",
+      "title": "Gudang Sirup Batuk dan Misteri Malam Pekat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.686541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Halaman-rumah.md",
+      "title": "Sirup Batuk dan Taman yang Tiba-tiba Terkena Krisis Kepercayaan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.687416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Ikan-tuna.md",
+      "title": "Konspirasi Obat Batuk dan Spesies Tuna yang Terancam Punah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.687952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Jalan-Setapak.md",
+      "title": "Sirup Batuk dan Jalan Setapak yang Mengubah Hidup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.688481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Jam-Dinding.md",
+      "title": "Sirup Batuk dan Jam Dinding: Misteri Waktu yang Beraroma Cherry",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.688978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Jendela.md",
+      "title": "Sirup Batuk dan Jendela yang Tertutup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.688978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Jeruk.md",
+      "title": "Jeruk di Balik Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.689980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kacang.md",
+      "title": "Klub Sirup Batuk dan Kacang Terhebat di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.691032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kalkulator.md",
+      "title": "Perhitungan Sirup Batuk di Tengah Krisis Logistik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.691032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kambing.md",
+      "title": "Kambing Batuk dan Sirup yang Membingungkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.691886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kasur.md",
+      "title": "Sirup Batuk di Atas Kasur yang Terlalu Mahal",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.692372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kebun-binatang.md",
+      "title": "Sirup Batuk dan Rahasia Kebun Binatang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.692372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Keju.md",
+      "title": "Keju Batuk dan Sirup yang Membuat Semua Orang Berpikir",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.693279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kendi-Tanah-Liat.md",
+      "title": "Kisah Kendi Tanah Liat dan Obat Batuk Sirup yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.693279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kentang-Goreng.md",
+      "title": "Akademi Kuliner Obat Batuk dan Kentang Goreng",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.694282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kerajinan-tangan.md",
+      "title": "Kompetisi Sirup Batuk dan Kreasi Tangan Terunik di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.694282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Keranjang.md",
+      "title": "Keranjang Misterius dan Sirup Batuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.695396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kereta-Api.md",
+      "title": "Sirup Batuk dan Kereta Api yang Terlambat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.695396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kertas.md",
+      "title": "Obat Batuk Sirup dan Kertas yang Menyelamatkan Hari",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.696315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kipas-Angin.md",
+      "title": "Sirup Batuk dan Kipas Angin di Tengah Konspirasi Kesehatan Tropis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.696315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kopi-Bubuk.md",
+      "title": "Sirup Batuk dan Kopi Bubuk dalam Petualangan Kafe Menggelikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.696315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Korek-Api.md",
+      "title": "Sirup Batuk dan Korek Api dalam Konspirasi Kecil di Warung Pak Darto",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.697673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Sirup Obat Batuk: Sebuah Petualangan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.697673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Kunci-Gembok.md",
+      "title": "Misteri Sirup Batuk dan Kunci Gembok di Toko Kelontong Pak Arman",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.698848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Lampu-Minyak.md",
+      "title": "Konspirasi Lampu Minyak dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.698848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Lem-Uhu.md",
+      "title": "Eksperimen Tak Sengaja di Balik Meja Resepsionis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.699983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Lilin.md",
+      "title": "Lilin Aromaterapi dan Ramuan Penyembuh Batuk yang Membingungkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.700401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Lonceng.md",
+      "title": "Lonceng dan Sirup Batuk di Balik Konspirasi Minyak Kayu Putih",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.701003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Madu-Murni.md",
+      "title": "Konspirasi Obat Batuk dan Madu Murni",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.701600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Mainan-Anak-anak.md",
+      "title": "Sirup Batuk dan Misteri Mainan yang Menghilang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.701600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Mangga.md",
+      "title": "Mangga, Obat Batuk, dan Konvensi Penganut Diet Tropis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.702602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Meja.md",
+      "title": "Misteri Sirup Batuk di Atas Meja Konferensi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.702602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Menu-sarapan.md",
+      "title": "Sirup Batuk dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.702602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Mie-Instan.md",
+      "title": "Resep Rahasia Obat Batuk Sirup dan Mie Instan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.704400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Nanas-Kaleng.md",
+      "title": "Nanas Kaleng dan Sirup Batuk: Konspirasi di Ruang Belakang Minimarket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.705262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Nyamuk.md",
+      "title": "Sirup Batuk dan Konferensi Nyamuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.705785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Obeng.md",
+      "title": "Pertemuan Aneh di Toko Perlengkapan Rumah Tangga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.706254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Oreo.md",
+      "title": "Konspirasi Biskuit dan Sirup Batuk di Toko Kelontong Pak Joko",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.706724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Pakan-Ternak.md",
+      "title": "Ternak Batuk dan Sirup Penyembuh Ajaib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.706724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Paku.md",
+      "title": "Kompetisi Obat Batuk Sirup dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.706724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Panci.md",
+      "title": "Sirup Batuk dan Panci: Tindakan yang Mengubah Sejarah Kuliner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.708192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Patung.md",
+      "title": "Rahasia Patung Pemuda Bersin di Taman Kota",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.708192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Pelelangan.md",
+      "title": "Lelang Obat Batuk Sirup Paling Legendaris di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.709400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Permen-Karet.md",
+      "title": "Sirup Batuk dan Permen Karet di Balik Konspirasi Kesehatan Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.709949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Piring.md",
+      "title": "Rahasia di Balik Kompetisi Piring Terbang dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.710787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Pisang.md",
+      "title": "Pisang, Obat Batuk, dan Konspirasi di Balik Rak Apotek",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.710787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Pohon-kelapa.md",
+      "title": "Ramuan Ajaib di Tengah Ladang Pohon Kelapa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.710787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Roti-Bakar.md",
+      "title": "Roti Bakar dan Sirup Batuk dalam Konspirasi Kafe",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.712195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Roti-Tawar.md",
+      "title": "Resep Rahasia Roti Tawar Sirup Batuk dan Kompetisi Terselubung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.712195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Sabun.md",
+      "title": "Konspirasi Sabun dan Sirup Batuk di Klub Kebugaran Kebalikan Logika",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.712195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sandal-Jepit.md",
+      "title": "Teori Chaos Obat Batuk dan Sandal Jepit",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.713564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Sapi.md",
+      "title": "Strategi Batuk Sapi dan Sirup yang Mengubah Dunia Pertanian",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.713564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sapu-Lidi.md",
+      "title": "Obat Batuk Sirup dan Sapu Lidi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.713564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Selai-Kacang.md",
+      "title": "Kacang-Kacangan dan Sirup di Balik Konspirasi Camilan Kantor",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.715025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Selang-Air.md",
+      "title": "Kompetisi Nasional Sirup Batuk dan Selang Air",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.715025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Semangka.md",
+      "title": "Klub Penikmat Obat Batuk Sirup dan Semangka",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.715025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sendok-garpu.md",
+      "title": "Sirup Batuk dan Sendok Garpu: Kisah Sebuah Seminar Revolusioner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.716199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sepatu.md",
+      "title": "Sepatu untuk Batuk yang Sempurna",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.716199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Setrika.md",
+      "title": "Setrika yang Menghangatkan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.717554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sikat-Gigi.md",
+      "title": "Petualangan Dokter Gigi dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.718008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Sisir.md",
+      "title": "Kompetisi Sisir dan Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.718515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Sofa.md",
+      "title": "Obat Batuk Sirup dan Sofa yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.719214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Sosis.md",
+      "title": "Sirup Batuk dan Sosis yang Mengubah Hidup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.719978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Sprei.md",
+      "title": "Misteri Sprei Anti Batuk dan Sirup yang Hampir Menyelesaikan Masalah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.720461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Susu-Kaleng.md",
+      "title": "Obat Batuk Sirup dan Susu Kaleng",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.720461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Tanaman-hias.md",
+      "title": "Konspirasi Sirup Batuk dan Klub Tanaman Hias Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.721463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Tas-Sekolah.md",
+      "title": "Sekolah yang Menyembunyikan Rahasia Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.721463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Teh-Hijau.md",
+      "title": "Persekongkolan Obat Batuk dan Teh Hijau di Ruang Tunggu Klinik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.721463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Telur-Asin.md",
+      "title": "Revolusi Telur Asin dan Sirup Batuk di Balik Layar Restoran",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.722836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Tempe Bacem dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.723345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Terompet.md",
+      "title": "Konser Batuk dan Harmoni yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.723836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Topi-Jerami.md",
+      "title": "Sirup Batuk dan Misi Topi Jerami di Pasar Tradisional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.724551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Uang-receh.md",
+      "title": "Konspirasi Sirup dan Uang Receh di Apotek Kusut",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.725168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.725168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-Wortel.md",
+      "title": "Sirup Batuk dan Wortel: Persekongkolan di Balik Dapur Klinik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.725168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-Yoghurt.md",
+      "title": "Revolusi Yoghurt Dan Obat Batuk di Kantor Kecamatan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.726595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-action-figure.md",
+      "title": "Sirup Batuk, Action Figure, dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.726595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-akrobat.md",
+      "title": "Mempertaruhkan Kehidupan Demi Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.726595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-akuarium.md",
+      "title": "Sirup Batuk dan Misteri Akuarium",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.728045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-album-foto.md",
+      "title": "Misteri Album Foto dan Sirup Batuk yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.728045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-alien-miskroskopis.md",
+      "title": "Obat Batuk Sirup dan Misteri Koloni Alien Mikroskopis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.729095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-alternatif-dari-internet.md",
+      "title": "Alternatif yang Membuat Batuk Tertawa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.729095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-alun-alun.md",
+      "title": "Sirup Batuk dan Alun-Alun yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.730082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-alur-cerita.md",
+      "title": "Konspirasi Sirup Batuk dan Klub Rahasia di Balik Layar Apotek",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.730082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-anggota-DPR.md",
+      "title": "Konspirasi Sirup Batuk dan Rapat Anggota DPR",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.730991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-angin-ribut.md",
+      "title": "Sekolah Obat Batuk dan Fenomena Angin Ribut",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.730991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-angin.md",
+      "title": "Sirup Batuk dan Angin yang Membawa Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.732049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-anjing-laut.md",
+      "title": "Sekolah Kedokteran Hewan Pesisir dan Misteri Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.732049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Sirup Batuk Paling Dicari",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.733335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Obat Batuk Sirup yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.733335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-asam-cuka.md",
+      "title": "Sirup Batuk dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.733335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-asuransi-yang-tidak-umum.md",
+      "title": "Sirup Batuk dan Polis Keajaiban",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.734578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-audisi-superhero.md",
+      "title": "Sirup Batuk dan Audisi Pahlawan Super",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.735071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-awan-mendung.md",
+      "title": "Sirup Batuk dan Konspirasi Cuaca",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.735580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-ayam-goreng.md",
+      "title": "Sirup Batuk dan Ayam Goreng: Sebuah Resep Kesalahan yang Menggugah Selera",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.736163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-badai-salju.md",
+      "title": "Petualangan Sirup Batuk di Tengah Badai Salju",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.736163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bajak-laut.md",
+      "title": "Kapten Batuk dan Perdagangan Sirup Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.737339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-baju-baru.md",
+      "title": "Sirup Batuk dan Baju Baru yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.737339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-baju-bekas.md",
+      "title": "Petualangan Mengenaskan di Pasar Loak dan Sirup Batuk Ajaib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.738455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-baju-hazmat.md",
+      "title": "Operasi Sirup Batuk dan Kemanusiaan yang Terbungkus Hazmat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.739111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bakso.md",
+      "title": "Sirup Batuk dan Konspirasi Bakso",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.739631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-balsem-gosok.md",
+      "title": "Petualangan Obat Batuk Sirup dan Balsem Gosok di Tengah Kompetisi Inovasi Obat Tradisional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.740177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-banjir.md",
+      "title": "Sirup Batuk dan Bencana di Balik Hujan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.740728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Hebat yang Tidak Sengaja Terjadi di Toko Online",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.741502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-barang-retro.md",
+      "title": "Sirup Batuk dan Radio Antik Sang Detektif",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.741502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-barang-teraneh-yang-dijual-online.md",
+      "title": "Sirup Batuk dan Kasus Sandal Anti-Gravitasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.741502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bayangan.md",
+      "title": "Bayangan di Botol Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.743008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bedak-talkum.md",
+      "title": "Sirup Batuk dan Bedak Talkum: Sebuah Tragedi Kamar Mandi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.743008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bekal-makanan.md",
+      "title": "Akademi Bekal dan Sirup Batuk: Sebuah Kisah yang Penuh Ketidaksengajaan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.744012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bekal-piknik.md",
+      "title": "Piknik, Sirup Batuk, dan Insiden yang Tak Terlupakan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.744012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-belalang.md",
+      "title": "Belalang, Sirup Batuk, dan Kompetisi Masak Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.745016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-belanja-bulanan.md",
+      "title": "Sirup Obat Batuk dan Perburuan Diskon yang Menyimpang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.745939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-benda-luar-angkasa-supermassive.md",
+      "title": "Pesta Astrofarmasi dan Sirup Batuk Terkuat di Galaksi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.745939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-berenang.md",
+      "title": "Klub Sirup dan Kolam Renang: Panduan Absurd Menuju Kesehatan Paripurna",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.747013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-berita-dunia.md",
+      "title": "Konspirasi Obat Batuk Sirup dan Jurnalisme yang Menyesakkan Napas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.747013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-berjalan-mundur.md",
+      "title": "Eksperimen Sirup Batuk dan Revolusi Langkah Terbalik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.748267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-berkedip.md",
+      "title": "Sirup Batuk dan Misteri Kedipan Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.748267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-berkemah.md",
+      "title": "Sirup Batuk di Tengah Hutan: Panduan Bertahan Hidup yang Aneh",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.749323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-berkeringat.md",
+      "title": "Konspirasi Berkeringat Sirup: Sebuah Kisah Penuh Ketakutan dan Cairan Lengket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.749837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-berlari.md",
+      "title": "Pelari Sirup dan Misteri Lari Tak Berujung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.750411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Obat Batuk Sirup Nasional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.750411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bersih-bersih-mingguan.md",
+      "title": "Sirup Batuk dan Revolusi Kebersihan yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.750411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bersin.md",
+      "title": "Sirup Batuk dan Revolusi Bersin Kolektif",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.751799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-beruang.md",
+      "title": "Sirup Batuk dan Beruang yang Salah Paham",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.751799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bicara-cepat.md",
+      "title": "Seminar Obat Batuk dan Kecepatan Bicara",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.752840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bintang-jatuh.md",
+      "title": "Obat Batuk Sirup dan Bintang Jatuh yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.752840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bintang-laut.md",
+      "title": "Sirup Batuk dan Konferensi Bintang Laut",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.753846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-biografi.md",
+      "title": "Biografi Sirup Batuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.753846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bioluminescence.md",
+      "title": "Toko Obat Batuk dan Cahaya Aneh di Tengah Malam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.754848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-biskuit.md",
+      "title": "Kompetisi Sains dan Rasa: Misteri Sirup Batuk dan Biskuit",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.755368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bisnis-kripto-abal-abal.md",
+      "title": "Sirup Batuk dan Kripto: Kisah Bisnis yang Tidak Sengaja",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.755368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bola-plastik.md",
+      "title": "Sirup Hijau dan Bola Plastik Oranye",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.755368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-bonus-pembelian.md",
+      "title": "Sirup Batuk Berbonus Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.756973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-buah-ara.md",
+      "title": "Sirup Batuk Buah Ara dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.756973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-buah-labu.md",
+      "title": "Sirup Batuk dan Revolusi Dunia Labu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.756973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-buah-segar.md",
+      "title": "Keajaiban Sirup Batuk dan Jeruk Bali yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.758354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-budaya-amerika-americana.md",
+      "title": "Konspirasi Sirup Batuk di Festival Pai Amerika",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.758354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-budaya-jepang.md",
+      "title": "Petualangan Sirup Batuk di Negeri Sushi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.759356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-budaya-mesir-kuno.md",
+      "title": "Ramuan Firaun untuk Tenggorokan Berdahak",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.759356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-budaya-mesopotamia-kuno.md",
+      "title": "Penyembuh Batuk dan Tablet Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.759356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-budaya-viking.md",
+      "title": "Saga Sirup dan Viking yang Tersedak",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.760607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petunjuk Cara Pakai yang Membingungkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.760607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-bulan-purnama.md",
+      "title": "Konspirasi Sirup Batuk dan Klub Astronomi Malam Selasa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.761925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-burung-bangau.md",
+      "title": "Sirup Batuk dan Konferensi Burung Bangau",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.761925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-burung-merak.md",
+      "title": "Strategi Burung Merak dan Sirup Batuk Terbaik Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.761925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-burung-merpati-pos.md",
+      "title": "Sirup Batuk dan Pengiriman Pesan yang Menggelikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.763319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-burung-pemakan-bangkai.md",
+      "title": "Sirup Batuk dan Burung Pemakan Bangkai: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.763319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-burung-unta.md",
+      "title": "Rahasia Burung Unta dan Ramuan Merah Muda",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.764320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-cabai.md",
+      "title": "Sirup Batuk Rasa Cabai: Revolusi yang Berawal dari Kesalahan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.764732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-catatan-kecil.md",
+      "title": "Sirup Batuk yang Mengubah Nasib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.764732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-cegukan.md",
+      "title": "Sirup Batuk dan Cegukan di Tengah Rapat Darurat Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.765959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sirup Batuk dan Rahasia di Balik The Lord of the Rings",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.765959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-cerita-pendek.md",
+      "title": "Konspirasi Sirup Batuk di Toko Kelontong Pak Suwarno",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.766960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-cerobong-asap.md",
+      "title": "Cerobong Asap dan Sirup Batuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.766960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Batuk, dan Konspirasi Restoran Mewah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.768428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-danau.md",
+      "title": "Danau Obat Batuk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.768428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-daur-ulang.md",
+      "title": "Sirup Batuk dan Revolusi Daur Ulang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.769271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-desain-font.md",
+      "title": "Kompetisi Font dan Sirup Batuk Terbesar di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.769271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-desain-logo.md",
+      "title": "Sirup Obat Batuk dan Insiden Logo di Balik Meja Kantor",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.770234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-dinding-tembok.md",
+      "title": "Sirup Batuk dan Misteri Dinding Berlapis Kapur",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.770937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-donasisumbangan.md",
+      "title": "Sirup Batuk dan Donasi yang Tidak Tersengaja",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.770937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-dosen-filsafat.md",
+      "title": "Sirup Batuk, Dosen Filsafat, dan Konspirasi Kantian",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.770937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-drama-berseri.md",
+      "title": "Sirup Batuk dan Episode yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.772431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-drama-sekolah.md",
+      "title": "Drama Sirup Batuk di Sekolah Paling Kompetitif",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.772431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-drum-alat-musik.md",
+      "title": "Efek Samping Sirup Batuk dan Kompetisi Drum Terbesar di Desa Kecoh",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.773392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-ekonomi-global.md",
+      "title": "Sirup Batuk yang Mengubah Dunia Keuangan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.773932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-ensiklopedia.md",
+      "title": "Sirup Batuk dan Ensiklopedia: Sebuah Petualangan di Balik Rak Perpustakaan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.774647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-es-krim.md",
+      "title": "Revolusi Kuliner Dokter Sabaruddin",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.774647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-es-teh.md",
+      "title": "Ramuan Ajaib di Tengah Kehidupan yang Biasa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.774647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-etalase-toko.md",
+      "title": "Rahasia Dibalik Etalase Toko dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.775936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-fairytaledongeng.md",
+      "title": "Sirup Batuk dan Kebenaran di Negeri Dongeng",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.777132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-fans-club.md",
+      "title": "Klub Sirup Batuk dan Mitos Kesehatan Terpendam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.778769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-fenomena-pasang-surut.md",
+      "title": "Huru-hara Pasang Surut dan Sirup Batuk di Kota Pantai Kecil",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.779522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-film-berbiaya-murah.md",
+      "title": "Obat Batuk Sirup dan Film Berbiaya Murah yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.779522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-film-kartun.md",
+      "title": "Sirup Batuk, Kartun, dan Konspirasi Kelas Obat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.779522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-firaun-mesir.md",
+      "title": "Ramuan Batuk Firaun dan Misteri Kehidupan Kekal",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.780999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-fosil.md",
+      "title": "Sirup Batuk dan Fosil yang Mengubah Dunia Paleontologi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.780999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-funitur-jenis-baru.md",
+      "title": "Sirup Batuk dan Revolusi Sofa Serbaguna",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.782002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-galaksi-bintang.md",
+      "title": "Sirup Batuk Bima Sakti",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.782002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-game-komputer.md",
+      "title": "Sirup Batuk dan Perburuan Pixel Legendaris",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.782974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gang-kecil.md",
+      "title": "Gang Kecil dan Obat Batuk Sirup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.783478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-garam-himalaya.md",
+      "title": "Sirup Obat Batuk dan Rahasia di Balik Garam Himalaya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.783964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gas-mulia.md",
+      "title": "Laboratorium Sirup Batuk dan Gas Mulia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.784436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gaun-malam.md",
+      "title": "Gaun Malam, Obat Batuk, dan Konspirasi Lomba Karaoke",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.784436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gaya-hidup-alternatif.md",
+      "title": "Obat Batuk Sirup dan Sekte Yoga Aroma Melati",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.784436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gaya-potongan-rambut.md",
+      "title": "Salon dan Sirup Batuk di Pusat Kota",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.785836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Sirup Batuk Ajaib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.785836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gelembung-sabun.md",
+      "title": "Sirup Batuk dan Revolusi Gelembung Sabun",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.785836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-geografi.md",
+      "title": "Geografi Batuk Sirup dan Misteri Peta Basah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.787312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gerakan-lambat.md",
+      "title": "Sirup Batuk yang Mengubah Dunia (dan Kecepatan)",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.787646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gerhana-bulan.md",
+      "title": "Sirup Batuk dan Gerhana: Sebuah Konspirasi di Balik Tutup Botol",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.788136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-gerimis.md",
+      "title": "Obat Batuk Sirup dan Gerimis di Tengah Konspirasi Minimarket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.788892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gitar.md",
+      "title": "Konser Obat Batuk di Balik Layar",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.788892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-golf-atau-olahraga-mahal-lain.md",
+      "title": "Sirup Batuk dan Skandal Klub Golf",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.789840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gosip-selebriti.md",
+      "title": "Sirup Batuk dan Skandal di Balik Layar",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.789840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-gunung-berapi.md",
+      "title": "Sirup Batuk dan Gunung Berapi: Sebuah Kisah yang Mengepul",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.789840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-halilintar.md",
+      "title": "Sirup Petir dan Klub Batuk Mingguan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.791315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-halte-bus.md",
+      "title": "Ramuan Halte dan Konspirasi Pengobat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.791315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-hantu.md",
+      "title": "Hantu Batuk dan Sirup Penyembuh yang Terlalu Manjur",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.792318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-harapan.md",
+      "title": "Sirup Batuk dan Konferensi Harapan Nasional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.792318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-harmonika.md",
+      "title": "Konspirasi Obat Batuk dan Harmonika di Desa Gending Lirih",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.793098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-harta-karun.md",
+      "title": "Misi Misterius Sirup dan Harta Karun",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.793098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-helm.md",
+      "title": "Helm Anti-Batuk dan Rahasia Sirup Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.794002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-hewan-purba.md",
+      "title": "Sirup Batuk dan Skandal Dinosaurus",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.794002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-hujan-es.md",
+      "title": "Malam Hujan Es dan Sirup Penyembuh Segala",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.794985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-hukum-fisika.md",
+      "title": "Seminar Rahasia Efek Sirup Batuk pada Partikel Kuantum",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.794985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sirup Batuk, Huruf Baru, dan Konspirasi Linguistik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.796444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-hutan-lebat.md",
+      "title": "Sirup Batuk Misterius dan Hutan yang Berdeham",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.796444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-hutan-yang-lebat.md",
+      "title": "Misteri Sirup Batuk di Tengah Hutan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.797446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-ikan-asin.md",
+      "title": "Pelatihan Rahasia Penyedap Rasa dan Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.797446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ikan-hias.md",
+      "title": "Sirup Batuk dan Perburuan Ikan Hias Paling Mahal di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.798355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ikan-hiu.md",
+      "title": "Obat Batuk Sirup dan Ikan Hiu dalam Kompetisi Masak Teraneh Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.798355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ikan-mas.md",
+      "title": "Sirup Batuk Dan Konspirasi Ikan Mas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.799356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-isi-dompet.md",
+      "title": "Sirup Batuk dan Dompet yang Penuh Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.799356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-isi-kulkas.md",
+      "title": "Resep Sirup Batuk dan Rahasia Bahagia di Kulkas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.799356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-isyarat-tangan.md",
+      "title": "Strategi Sirup di Tengah Konferensi Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.800691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-iuran-warga.md",
+      "title": "Sirup Batuk dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.800691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-jalan-buntu.md",
+      "title": "Jalan Buntu dan Sirup Batuk Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.801543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-jasa-pencucian.md",
+      "title": "Sirup Batuk yang Bisa Menghilangkan Noda",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.801543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-jejak-kaki.md",
+      "title": "Sirup Batuk dan Misteri Jejak Kaki di Tengah Hujan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.802464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-joged-dangdut.md",
+      "title": "Sirup Batuk dan Joged Dangdut yang Mengubah Nasib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.802464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-junk-food.md",
+      "title": "Kompetisi Kuliner Sirup Batuk dan Junk Food Terbesar Sedunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.803374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kabut-tebal.md",
+      "title": "Kabut Teh dan Sirup Batuk Terbaik di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.803374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kacamata-baca.md",
+      "title": "Operasi Misterius di Apotek Pojok",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.803374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kacamata.md",
+      "title": "Sirup Batuk dan Kacamata di Balik Revolusi Teknologi Desa Cemplung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.804695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kaligrafi.md",
+      "title": "Sirup Obat Batuk dan Kaligrafi Fujiyama",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.804695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kamus.md",
+      "title": "Sirup Batuk dan Kamus: Petualangan di Balik Gangguan Tenggorokan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.805821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kantin-sekolah.md",
+      "title": "Konspirasi Obat Batuk dan Revolusi Kantin",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.805821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kantong-baju.md",
+      "title": "Petualangan Obat Batuk dan Kantong Baju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.805821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kapal-karam.md",
+      "title": "Konspirasi Sirup Batuk dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.807210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kapal-pesiar.md",
+      "title": "Kapal Pesiar Sirup Sehat Si Segar",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.807962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kapal-selam.md",
+      "title": "Operasi Penyelamatan Sirup Batuk di Kedalaman Laut",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.808459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-karakter-NPC.md",
+      "title": "Sirup Batuk dan Misteri Para NPC yang Aneh",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.808459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kaset-pita.md",
+      "title": "Konspirasi Batuk dan Kaset Pita Sang Detektif",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.809460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-keadaan-distopia.md",
+      "title": "Sirup Batuk dan Revolusi Distopia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.809460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-keadaan-utopia.md",
+      "title": "Sirup Batuk dan Revolusi Utopia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.809460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kebahagiaan.md",
+      "title": "Kebahagiaan di Balik Botol Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.810982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kebijakan-pajak-baru.md",
+      "title": "Sirup Batuk dan Kebijakan Pajak yang Membuat Semua Orang Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.811482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kebingungan.md",
+      "title": "Obat Batuk Sirup dan Misteri di Balik Kebingungan Kolektif",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.811482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kebosanan.md",
+      "title": "Sirup Batuk dan Revolusi Kursi Kosong",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.812440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kebun-sayur.md",
+      "title": "Sirup Batuk dan Kebun Sayur yang Salah Paham",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.812929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kecambah.md",
+      "title": "Konspirasi Sirup Batuk dan Kecambah Supermarket",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.812929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kedinginan.md",
+      "title": "Musim Dingin, Obat Batuk, dan Inovasi yang Salah Kaprah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.813839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kegalauan.md",
+      "title": "Ramuan Kegalauan dan Sirup Batuk: Sebuah Petualangan Apotek",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.813839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kegiatan-merambah-pantai.md",
+      "title": "Pantai Pasir Merah dan Misteri Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.813839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kehabisan-persediaan.md",
+      "title": "Sirup Batuk dan Konspirasi Mega-Market",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.814985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kehausan.md",
+      "title": "Sirup Batuk dan Kehausan di Tengah Konspirasi Warung Obat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.814985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kehidupan-santai.md",
+      "title": "Sirup Batuk dan Keajaiban Klub Santai",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.816134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kekenyangan.md",
+      "title": "Sirup Batuk dan Revolusi Perut Penuh",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.816134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kelaparan.md",
+      "title": "Sirup Batuk dan Insiden Kelaparan di Balik Meja Kasir Mini Market",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.817049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kelelawar.md",
+      "title": "Sirup Batuk, Kelelawar, dan Konspirasi Misterius di Kampung Sakit Tenggorokan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.817049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kelomanghermit-crab.md",
+      "title": "Misteri Sirup Batuk dan Kelomang Paling Kaya di Desa Kecil",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.817968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kendang-alat-musik.md",
+      "title": "Konferensi Kendang dan Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.817968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kepanasan.md",
+      "title": "Sirup Batuk dan Sebuah Hari yang Terlalu Panas untuk Otak Waras",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.818989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kepiting.md",
+      "title": "Sirup Batuk dan Kepiting: Revolusi Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.818989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang, Obat Batuk, dan Teori Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.819992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-keripik.md",
+      "title": "Strategi Rahasia di Balik Keripik dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.820352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kerupuk.md",
+      "title": "Konspirasi di Balik Kerupuk dan Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.820352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kesepian.md",
+      "title": "Klub Kesepian dan Legenda Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.821354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kisah-petualangan.md",
+      "title": "Sirup Batuk dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.821354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kliping-berita.md",
+      "title": "Sirup Batuk dan Skandal Kliping Berita",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.821354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-koboi.md",
+      "title": "Duel Terakhir di Kota Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.822727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-koleksi-perangko.md",
+      "title": "Rahasia Tersembunyi di Balik Obat Batuk dan Perangko",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.822727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kombinasi-warna.md",
+      "title": "Sirup Batuk dan Palet Pelangi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.823778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-komputer-kuantum.md",
+      "title": "Konspirasi Batuk Kuantum",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.823778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kopi-instan.md",
+      "title": "Misteri Kopi Instan dan Sirup Batuk di Balik Pintu Kantor",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.823778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kosmetik.md",
+      "title": "Sirup Batuk dan Lipstik Ajaib di Balik Kompetisi Kecantikan Pekan Raya Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.825135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kota-bawah-tanah.md",
+      "title": "Sirup Batuk dan Konspirasi Kota Bawah Tanah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.825550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kriteria-barang-mewah.md",
+      "title": "Sirup Batuk Mewah: Tetesan Kemewahan di Tengah Flu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.825550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kuda-terbang.md",
+      "title": "Obat Batuk Sirup dan Kuda Terbang Yang Salah Paham",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.826552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kuliner-ekstrim.md",
+      "title": "Sirup Batuk dan Ayam Goreng Lava: Sebuah Petualangan Kuliner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.826930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kunang-kunang.md",
+      "title": "Sirup Batuk dan Revolusi Cahaya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.826930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-kura-kura.md",
+      "title": "Misteri Obat Batuk dan Kura-Kura Lintas Jalan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.826930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Sirup Batuk di Konferensi Teraneh Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.827932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Obat Batuk dan Lagu Lullaby",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.827932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-lampu-hemat-energi.md",
+      "title": "Petualangan di Laboratorium Lampu dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.829243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lapangan-kosong.md",
+      "title": "Misteri Obat Batuk dan Lapangan Kosong",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.829243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-lauk-pauk.md",
+      "title": "Dilema Sirup Batuk dan Nasi Padang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.830183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-laut-dalam.md",
+      "title": "Petualangan Sirup Batuk dan Penyelam Laut Dalam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.830667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lelucon.md",
+      "title": "Sirup Batuk dan Humor di Balik Konspirasi Kesejukan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.831248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-lemari-besi.md",
+      "title": "Konspirasi Lemari Besi dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.831248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-libur-panjang.md",
+      "title": "Libur Panjang dan Konspirasi Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.832232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-lorong-bawah-tanah.md",
+      "title": "Lorong Obat Batuk dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.832232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Sirup Batuk Revolusioner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.833246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lukisan-gua.md",
+      "title": "Misteri Sirup Batuk dan Lukisan Gua",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.833246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lumba-lumba.md",
+      "title": "Sirup Batuk dan Konferensi Rahasia Lumba-Lumba",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.834429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-lupa.md",
+      "title": "Sirup Batuk dan Lupa: Sebuah Petualangan Klinik yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.834840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-makan.md",
+      "title": "Perjamuan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.834840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-makanan-fermentasi.md",
+      "title": "Kompetisi Kuliner Tingkat Dunia: Obat Batuk Sirup Bertemu Tempe Busuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.835770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mandi.md",
+      "title": "Kompetisi Mandi Obat Batuk Sirup Terspektakuler",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.836259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-manusia-masa-depan.md",
+      "title": "Sirup Batuk dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.836259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-manusia-purba.md",
+      "title": "Peradaban Sirup Batuk dan Evolusi Suara Auman",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.837261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-marketing.md",
+      "title": "Sirup Batuk yang Membuat Anda Bicara Bahasa Kuno",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.837261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-martabak.md",
+      "title": "Martabak dan Sirup Antarkrisis Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.837261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mata-uang-kuno.md",
+      "title": "Sirup Batuk dan Koin Emas Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.838987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-matahari-terbenam.md",
+      "title": "Misteri Obat Batuk Sirup di Ujung Senja",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.838987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-matahari-terbit.md",
+      "title": "Pagi yang Diperlambat Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.839949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-matematika.md",
+      "title": "Sirup Batuk dan Persamaan Tak Terkalahkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.839949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-memasak.md",
+      "title": "Resep Rahasia Ayam Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.840981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-membaca-terbalik.md",
+      "title": "Sirup Batuk dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.840981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-membaca.md",
+      "title": "Sirup Batuk dan Klub Membaca yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.842000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mengantuk.md",
+      "title": "Akademi Obat Batuk dan Seni Mengantuk Strategis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.842000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mengetik.md",
+      "title": "Sirup Batuk dan Revolusi Dunia Pengetikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.843021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-menguap-ngantuk.md",
+      "title": "Klub Penilai Obat Batuk Sirup dan Fenomena Menguap Massal",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.843021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mental-baja.md",
+      "title": "Kompetisi Minum Obat Batuk Sirup Antar Kota",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.843021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mikroskop.md",
+      "title": "Laboratorium Rahasia di Balik Laci Obat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.844054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mimpi-buruk.md",
+      "title": "Sirup Batuk dan Konspirasi Mimpi Buruk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.844054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mimpi.md",
+      "title": "Sirup Batuk dan Klub Mimpi Sampingan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.845074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-miniatur-hewan-plastik.md",
+      "title": "Klub Miniatur Sirup: Sebuah Konspirasi Plastik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.845074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-minuman-non-alkohol.md",
+      "title": "Revolusi Sirup di Kafe Non-Alkohol",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.846095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-minuman-soda.md",
+      "title": "Rahasia Besar di Balik Minuman Soda dan Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.846095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-minyak-angin.md",
+      "title": "Sekolah Tinggi Ilmu Penyembuhan Alternatif di Perbukitan Cibebek",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.847120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-monitor-CRT-hitam-putih.md",
+      "title": "Pengusaha Obat Batuk dan Monitor CRT Sang Visioner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.847120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Sirup Batuk dan MSG di Warung Tenda",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.848151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-mumi-mesir.md",
+      "title": "Sirup Batuk, Mumi, dan Konferensi Arkeolog Paling Gagal Sedunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.848151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-musik-instrumental.md",
+      "title": "Konser Sirup Obat Batuk dan Simfoni Mendadak",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.849175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-musim-gugur.md",
+      "title": "Musim Gugur yang Terjebak dalam Botol Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.849175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-nada-musik.md",
+      "title": "Sirup Batuk Sonata dalam Kunci Minor",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.849175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-nafsu-makan.md",
+      "title": "Sirup Batuk dan Konspirasi Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.850199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-nasi.md",
+      "title": "Konspirasi Nasi dan Sirup Obat Batuk yang Mengguncang Dunia Katering",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.850199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-naskah-kuno.md",
+      "title": "Rahasia Sirup Batuk di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.851242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-nelayan.md",
+      "title": "Sirup Batuk dan Teori Konspirasi Nelayan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.851242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-nostalgia.md",
+      "title": "Sirup Batuk dan Kenangan yang Tidak Pernah Batuk Lagi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.852273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-novel-klasik.md",
+      "title": "Obat Batuk Sirup dan Misteri Keramat dalam Novel Klasik",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.852273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-obat-nyamuk.md",
+      "title": "Konspirasi Aroma: Sirup Batuk dan Obat Nyamuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.853297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-olahraga-tinju.md",
+      "title": "Petinju dan Obat Batuk Sirup: Sebuah Inovasi Ajaib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.853297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-otak-yang-cerdas.md",
+      "title": "Sirup Batuk dan Klub Otak Cerdas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.854321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Sirup Batuk dan Kecepatan Siput",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.855405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-papan-reklame.md",
+      "title": "Strategi Pemasaran Sirup Batuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.855405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-paracetamol.md",
+      "title": "Konspirasi Sirup dan Tablet dalam Dunia Farmasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.856438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pasar-tradisional.md",
+      "title": "Sirup Batuk dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.856438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pedang-plastik.md",
+      "title": "Duel di Balik Apotek",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.857462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pejalan-kaki.md",
+      "title": "Kompetisi Pejalan Kaki dan Obat Batuk Sirup Terhebat Sedunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.857462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pelangi-sore.md",
+      "title": "Sirup Batuk dan Konspirasi Pelangi Sore",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.858487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pembaca-berita.md",
+      "title": "Sirup Batuk dan Konspirasi Teleprompter",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.858487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-penemuan-bersejarah.md",
+      "title": "Penemuan Sirup Batuk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.858487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pengetahuan-trivia.md",
+      "title": "Konspirasi Obat Batuk Sirup di Balik Kuis Trivia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.859511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-penggemukan-ternak.md",
+      "title": "Sirup Batuk dan Sapi-Sapi yang Mendadak Punya Six-Pack",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.859511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-penghuni-apartemen.md",
+      "title": "Sirup Batuk dan Konspirasi Lorong Tengah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.860549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-penghuni-gua.md",
+      "title": "Obat Batuk Sirup dan Misteri Pertemuan Penghuni Gua",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.860549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-penjual-kaki-lima.md",
+      "title": "Sirup Batuk dan Konspirasi di Balik Gerobak Gorengan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.861568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-penyakit-karangan.md",
+      "title": "Sirup Batuk dan Epidemik Kecerdasan Semu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.861568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-penyu.md",
+      "title": "Sirup Batuk dan Penyu yang Hampir Menjadi Legenda",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.862589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perang-makanan.md",
+      "title": "Perang Kue dan Sirup Obat Batuk di Balik Jendela Kantin",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.862589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-perayaan-tahun-baru.md",
+      "title": "Sirup Batuk dan Konspirasi Tahun Baru",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.863613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perbaikan-jalan.md",
+      "title": "Jalan Raya dan Obat Batuk yang Menentukan Nasib Kota",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.863613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Efek Samping yang Tidak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.863613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-percabangan-jalan-yang-membingungkan.md",
+      "title": "Sirup Batuk di Simpang Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.864644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perikanan.md",
+      "title": "Sirup Batuk dan Badai Ikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.864644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perisa-makanan-buatan.md",
+      "title": "Sirup Batuk dan Rahasia Rasa Stroberi Abadi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.865669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perjalaman-antariksa.md",
+      "title": "Sirup Batuk dan Konspirasi Antarplanet",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.865669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perjalanan-darat.md",
+      "title": "Sirup Batuk dan Rahasia di Kilometer 142",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.866713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-perjalanan-laut.md",
+      "title": "Kapal Pesiar Sirup Batuk dan Mimpi Bahari",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.866713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-perjalanan-udara.md",
+      "title": "Sirup Batuk dan Penerbangan Termenarik Abad Ini",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.867724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-permainan-kartu.md",
+      "title": "Sirup Batuk dan Poker Malam yang Berujung Kacau",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.867724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-permainan-sulap.md",
+      "title": "Rahasia Besar di Balik Obat Batuk Rasa Jeruk Nipis",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.868756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-permainan-ular-tangga.md",
+      "title": "Sirup Batuk dan Strategi Ular-Tangga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.868756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-permen-coklat.md",
+      "title": "Konspirasi Sirup Batuk dan Permen Coklat: Sebuah Kisah Keseimbangan Hidup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.869781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-permen-rasa-baru.md",
+      "title": "Kompetisi Rasa: Sirup Batuk vs Permen Inovasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.869781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-persaingan-antar-kementrian.md",
+      "title": "Sirup Batuk dan Diplomasi Kacau",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.870872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-persilangan-hewan-antar-spesies.md",
+      "title": "Ramuan Batuk dan Ayam Berbulu Ikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.870872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Eksperimental dan Sirup Batuk Penyelamat Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.871897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pesawat-antik.md",
+      "title": "Ketika Obat Batuk Sirup Menyelamatkan Penerbangan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.872920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pesta-tidak-jelas.md",
+      "title": "Sirup Batuk, Pesta, dan Rahasia Dunia Farmasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.872920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-peta-dunia.md",
+      "title": "Peta Dunia yang Tersedak Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.872920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-petir-menyambar.md",
+      "title": "Sirup Batuk dan Misteri Petir di Hari Cerah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.873941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-piano.md",
+      "title": "Konspirasi Konsorsium Obat Batuk dan Kompetisi Piano",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.873941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pikiran.md",
+      "title": "Rahasia Obat Batuk Sirup yang Mengubah Dunia Pikiran",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.874965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pintu-gerbang.md",
+      "title": "Rahasia di Balik Pintu Gerbang Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.874965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-piring-terbang.md",
+      "title": "Akademi Sirup Batuk dan Ilusi Piring Terbang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.875990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pisau.md",
+      "title": "Misteri Pisau Dapur dan Sirup Batuk yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.876660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pistol-air.md",
+      "title": "Operasi Rahasia Sirup dan Pistol Air",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.876660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-pizza.md",
+      "title": "Petualangan Pizza dan Sirup Batuk di Tengah Malam Kota",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.877564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-plester-luka.md",
+      "title": "Konspirasi Balsem dan Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.877564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pohon-tertinggi.md",
+      "title": "Sirup Batuk dan Pohon yang Terlalu Tinggi untuk Alasan yang Tidak Jelas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.878528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-politik-nasional.md",
+      "title": "Konspirasi Sirup Batuk dan Kekacauan Kabinet",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.878528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pomade.md",
+      "title": "Fenomena Obat Batuk Sirup dan Pomade di Balik Lomba Masak Internasional",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.878528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-poster-pengumuman.md",
+      "title": "Sirup Batuk dan Poster Pengumuman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.879992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner Beraroma Mentol",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.880466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-procrastination.md",
+      "title": "Sirup Batuk dan Manifestasi Penundaan Besar-Besaran",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.880965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-protein-shake.md",
+      "title": "Persekongkolan di Balik Meja Dapur",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.881457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-pupuk-kandang.md",
+      "title": "Sirup Batuk dan Pupuk Kandang: Sebuah Solusi Ekonomi yang Menggemparkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.881457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-putri-duyung.md",
+      "title": "Rahasia Batuk Putri Duyung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.882373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rakit.md",
+      "title": "Petualangan Sirup Batuk dan Rakit di Tengah Danau Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.882373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu dan Sirup Ajaib",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.883375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rambut-palsu.md",
+      "title": "Operasi Rahasia Sirup Batuk dan Rambut Palsu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.883375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Sirup Batuk yang Menciptakan Perang Dingin di Kafe",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.883375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-ransum-makanan.md",
+      "title": "Masalah Logistik dan Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.884747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rasa-malas.md",
+      "title": "Konspirasi Sirup Obat Batuk Terbesar di Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.885238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rasa-penasaran.md",
+      "title": "Rahasia Besar di Balik Rasa Mangga Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.885238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rasi-bintang.md",
+      "title": "Konspirasi Sirup Batuk dan Horoskop Bintang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.886240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rawa-yang-seram.md",
+      "title": "Misteri Sirup Batuk di Tengah Rawa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.886612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Tengah Revolusi Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.886612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-reklamasi-pantai.md",
+      "title": "Sirup Batuk dan Revolusi Pasir",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.887614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rempah-rempah.md",
+      "title": "Ramuan Batuk dan Teori Konspirasi Rempah-rempah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.887614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-rental-kendaraan-aneh.md",
+      "title": "Sirup Batuk dan Truk Bermesin Blender",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.887614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-resep-nenek.md",
+      "title": "Misteri Sirup Batuk dan Resep Legendaris Nenek Kinanti",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.888957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-restoran.md",
+      "title": "Restoran Sirup Batuk dan Seni Mengelak Tanggung Jawab",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.888957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ribuan-akun-gmail.md",
+      "title": "Sirup Batuk dan Misteri Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.889979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-robot.md",
+      "title": "Sirup Batuk dan Robot Pembersih yang Salah Kaprah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.889979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rumah-kosong.md",
+      "title": "Misteri Sirup Batuk dan Rumah Itu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.890928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-rusa.md",
+      "title": "Operasi Rusa yang Terbatuk-Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.890928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sambal-pedas.md",
+      "title": "Sambal Pedas Penyelamat Suara",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.891858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Ninja dan Sirup Batuk Legendaris",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.891858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sarung-tangan.md",
+      "title": "Sirup Batuk dan Sarung Tangan: Sebuah Konspirasi Flu Sejagat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.892960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-science-fiction.md",
+      "title": "Sirup Batuk dan Revolusi Antarplanet",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.892960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sejarah.md",
+      "title": "Sirup Batuk dan Rahasia Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.892960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia untuk Mastermind yang Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.894164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-selfie.md",
+      "title": "Selfie Sirup di Tengah Konferensi Kesehatan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.894164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-semak-belukar.md",
+      "title": "Sirup Batuk dan Semak Belukar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.895166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-semboyan-perusahaan.md",
+      "title": "Batuk Sirup dan Filosofi Korporat",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.895537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-senapan-mainan.md",
+      "title": "Petualangan Pak Karman dan Sirup Batuk Revolusioner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.895537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-seniman-jalanan.md",
+      "title": "Sirup Batuk dan Seniman Jalanan yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.896538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sepatu-berhak-tinggi.md",
+      "title": "Klub Sepatu Berhak Tinggi dan Sirup Batuk Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.896538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sepatu-roda.md",
+      "title": "Sirup Batuk dan Sepatu Roda: Revolusi Transportasi yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.896538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Sirup Obat Batuk, dan Skema Paling Brilian yang Pernah Gagal",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.897883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-serangan-hama.md",
+      "title": "Sebuah Perang Lendir di Desa Cimpluk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.897883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-serangga.md",
+      "title": "Ketika Obat Batuk Bertemu Koloni Serangga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.898885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-siaran-radio.md",
+      "title": "Sirup Batuk, Radio, dan Konspirasi yang Menggelikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.898885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sinar-laser.md",
+      "title": "Sirup Batuk dan Seminar Laser untuk Masa Depan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.899915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-singkongubi.md",
+      "title": "Rahasia Dapur Batuk dan Singkong",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.899915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sinyal-asap.md",
+      "title": "Obat Batuk Sirup dan Sinyal Asap di Tengah Konflik Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.900917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sirkus.md",
+      "title": "Sirup Batuk dan Sirkus: Sebuah Tontonan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.900917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sistem-operasi-DOS.md",
+      "title": "Obat Batuk Sirup dan DOS yang Mengubah Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.902052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sketsa-wajah.md",
+      "title": "Sirup Batuk dan Wajah Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.902052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-skripsi-mahasiswa.md",
+      "title": "Sirup Batuk dan Skripsi yang Mengubah Takdir",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.903617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-soto-jenis-baru.md",
+      "title": "Revolusi Kuliner dan Sirup Batuk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.903617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sound-effects.md",
+      "title": "Sirup Batuk dan Simfoni Ajaib di Balik Layar",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.904586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-spidol-warna.md",
+      "title": "Kelas Seni yang Berakhir dengan Sirup Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.905158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur dan Keajaiban Sirup Batuk yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.905158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-suara-atau-jejak-hewan.md",
+      "title": "Perburuan Misteri Obat Batuk Sirup dan Jejak Tapak Misterius",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.906123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-suara-bising.md",
+      "title": "Kompetisi Sirup Batuk dan Orkestra Kebisingan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.906123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-suara-jangkrik.md",
+      "title": "Rahasia Jangkrik dan Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.907184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sumber-energi.md",
+      "title": "Sirup Batuk dan Revolusi Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.907670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sumpit.md",
+      "title": "Teknik Mengobati Batuk yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.907670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-sungai.md",
+      "title": "Sirup Batuk dan Sungai Penawar Cinta",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.908672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-sunyi-senyap.md",
+      "title": "Penemuan Obat Batuk yang Membuat Dunia Sunyi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.909013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-supermarket.md",
+      "title": "Strategi Luar Biasa untuk Membeli Obat Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.909514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-supernova-bintang.md",
+      "title": "Sirup Batuk dan Kejadian yang Menghancurkan Alam Semesta",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.910009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-surat-dalam-botol.md",
+      "title": "Rahasia Besar di Balik Botol Sirup Batuk",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.910009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-surplus-panen.md",
+      "title": "Panen Obat Batuk dan Kekacauan di Desa Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.911011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-suvenir-wisata.md",
+      "title": "Sirup Batuk dan Krisis Suvenir di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.911011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-taman-bunga-liar.md",
+      "title": "Sirup Batuk dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.912396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tambak-ikan.md",
+      "title": "Sirup Batuk dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.912744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Sirup Batuk Peradaban",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.912744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tanaman-langka.md",
+      "title": "Rahasia Tanaman Batuk Ungu",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.913676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kompetisi Tanaman Super dan Sirup Batuk Paling Revolusioner",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.913676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tanda-baca-tambahan.md",
+      "title": "Sirup Batuk dan Tanda Baca yang Berbahaya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.914677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tanda-tangan.md",
+      "title": "Sirup Batuk Konspirasi dan Tanda Tangan Salah Kaprah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.914677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tarian-hujan.md",
+      "title": "Ramuan Sirup Batuk dan Tarian Ajaib di Lapangan Parkir",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.915932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tas-belanja.md",
+      "title": "Sirup Batuk dan Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.915932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tata-bahasa.md",
+      "title": "Konspirasi Sirup Batuk dan Seminar Tata Bahasa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.915932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-teka-teki.md",
+      "title": "Sirup Batuk Misteri dan Kompetisi Teka-Teki Teraneh",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.917608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-telegram.md",
+      "title": "Sirup Batuk Telegram dan Misteri Pengiriman Burung",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.917608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-telepati.md",
+      "title": "Sirup Batuk dan Konspirasi Telepati di Balik Apotek Samping Warung Bakso",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.918614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-telur-mata-sapi.md",
+      "title": "Pelatihan Kuliner untuk Obat Batuk dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.918614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tenaga-nuklir.md",
+      "title": "Peradaban Obat Batuk dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.919636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-teropong.md",
+      "title": "Teleskop dan Sirup Batuk: Sebuah Kesalahpahaman yang Bersejarah",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.919636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tersandung.md",
+      "title": "Sirup Batuk dan Misteri Tersandung di Apotek Kota Kecil",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.920661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-tidur.md",
+      "title": "Sirup Batuk dan Kompetisi Tidur Paling Nyenyak",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.920661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-toko-buku-loak.md",
+      "title": "Petualangan Sirup Batuk dan Buku Bekas yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.920661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tokoh-figuran.md",
+      "title": "Konspirasi Sirup Batuk di Studio Film",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.921685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Obat Batuk Sirup dan Tombol Setuju",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.921685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-traktiran.md",
+      "title": "Konspirasi di Balik Obat Batuk dan Traktiran Makan Siang",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.922776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-traktor.md",
+      "title": "Traktor dan Sirup Batuk dalam Insiden Teknologi Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.922776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-trenggiling.md",
+      "title": "Sirup Batuk dan Trenggiling di Balik Kasus Klinik Kesehatan Desa",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.923793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-tulisan-sandi.md",
+      "title": "Sirup Batuk dan Misteri Pesan Rahasia",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.923793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-turis-dari-planet-lain.md",
+      "title": "Kunjungan Luar Angkasa dan Sirup Batuk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.924814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-udara-pegunungan.md",
+      "title": "Rapat Rahasia di Balik Kabut Pegunungan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.924814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-ukiran-tangan.md",
+      "title": "Sirup Batuk dan Kesalahpahaman Seni yang Mematikan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.924814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-vampir.md",
+      "title": "Vampir yang Terjebak dalam Konferensi Farmasi",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.925839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-vitamin-C.md",
+      "title": "Operasi Rahasia Obat Batuk dan Vitamin C",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.925839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-waktu.md",
+      "title": "Sirup Batuk dan Jam Dinding yang Terobsesi dengan Produktivitas",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.926946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-warung-pojok.md",
+      "title": "Warung Pojok dan Sirup Batuk yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.926946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Sirup Batuk di Malam Purnama",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.927963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "obat-batuk-sirup-wisata-alam.md",
+      "title": "Ekspedisi Sirup Batuk di Hutan Kenangan",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.927963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-wisata-kota.md",
+      "title": "Petualangan di Balik Obat Batuk Sirup dan Tur Kota yang Tak Terduga",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.928985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-zebra.md",
+      "title": "Zebra dan Misteri Obat Batuk Sirup",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.928985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "obat-batuk-sirup-zombie.md",
+      "title": "Obat Batuk Sirup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Obat Batuk Sirup/obat-batuk-sirup-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:20.930009+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1685,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1685,
+  "lastUpdated": "2025-05-09T03:22:58.060790+00:00"
+}

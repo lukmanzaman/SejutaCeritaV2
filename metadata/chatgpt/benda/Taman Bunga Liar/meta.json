@@ -1,0 +1,3512 @@
+{
+  "name": "Taman Bunga Liar",
+  "path": "chatgpt/benda/Taman Bunga Liar",
+  "files": [
+    {
+      "name": "taman-bunga-liar-Ayam.md",
+      "title": "Misteri Hilangnya Ayam di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.569953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Balon-Udara.md",
+      "title": "Petualangan Udara dan Bunga yang Tidak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.569953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Ban-Bekas.md",
+      "title": "Taman Bunga Liar dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.571091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Bantal-Guling.md",
+      "title": "Perburuan Bantal Guling di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.571658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.571658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Bawang-Putih.md",
+      "title": "Taman Bawang Putih dan Misteri Aroma yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.571658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Bebek.md",
+      "title": "Kebijakan Bebek dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.572660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Beras.md",
+      "title": "Misteri Beras Hilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.573336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Botol-Kaca.md",
+      "title": "Taman Bunga Liar dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.573336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Buku-Catatan.md",
+      "title": "Misteri Taman Bunga dan Buku Catatan Emas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.573336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Bunga-Mawar.md",
+      "title": "Mawar, Kompetisi, dan Taman yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.574338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Cendol.md",
+      "title": "Petualangan Besar Seorang Tukang Kebun dan Penjual Cendol di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.574338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Cermin.md",
+      "title": "Kebun Bunga yang Mengandung Rahasia Reflektif",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.574338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Cokelat-Batangan.md",
+      "title": "Misteri Lomba Cokelat di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.575913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Daftar-belanja.md",
+      "title": "Taman Bunga Liar dan Dilema Daftar Belanja",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.575913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Dasi-Kupu-kupu.md",
+      "title": "Misteri Taman Bunga Liar dan Kompetisi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.575913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Donat.md",
+      "title": "Misteri Donat yang Tertanam di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.577796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Drama-Radio.md",
+      "title": "Taman Bunga Liar dan Drama Radio yang Hilang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.577796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Ember-air.md",
+      "title": "Misteri Ember Air dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.578840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Gamelan.md",
+      "title": "Orkestra Bunga Liar di Taman yang Tak Pernah Mau Tenang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.578840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Gelas.md",
+      "title": "Rahasia di Balik Koleksi Gelas dan Taman Bunga yang Aneh",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.579875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Gudang.md",
+      "title": "Misteri Gudang dan Taman Bunga Liar yang Tidak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.579875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Halaman-rumah.md",
+      "title": "Misteri di Antara Bunga Liar dan Sepatu Berkebun",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.579875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Ikan-tuna.md",
+      "title": "Tuna dalam Taman Bunga yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.580909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Berbelit-belit",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.580909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Jam-Dinding.md",
+      "title": "Jam Dinding yang Menentukan Takdir Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.581957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Jendela.md",
+      "title": "Misteri Jendela Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.582517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Jeruk.md",
+      "title": "Konspirasi Taman Bunga Liar dan Jeruk Misterius",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.582517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Kacang.md",
+      "title": "Taman Bunga Liar dan Kacang Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.582517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Kalkulator.md",
+      "title": "Misteri Kalkulator dan Taman Bunga yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.583879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kambing.md",
+      "title": "Rahasia Taman Bunga Liar dan Kambing Jenius",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.583879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kasur.md",
+      "title": "Kasur di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.583879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kebun-binatang.md",
+      "title": "Konspirasi Besar di Kebun Binatang dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.585696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Keju.md",
+      "title": "Misteri Taman Bunga Liar dan Keju yang Mengundang Tanya",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.586390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi dan Kejayaan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.586390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kentang-Goreng.md",
+      "title": "Di Balik Misteri Taman Bunga dan Kentang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.587398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Kerajinan-tangan.md",
+      "title": "Pameran Seni Paling Aneh di Sudut Kota",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.587398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Keranjang.md",
+      "title": "Misteri Taman Bunga Liar dan Keranjang yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.588401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kereta-Api.md",
+      "title": "Kereta Api yang Tak Pernah Berhenti di Stasiun",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.588401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kertas.md",
+      "title": "Misteri Manusia Berburu Tanda Tangan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.589442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Kipas-Angin.md",
+      "title": "Taman Bunga Liar dan Kipas Angin yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.589442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kopi-Bubuk.md",
+      "title": "Aroma Misteri di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.590444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Korek-Api.md",
+      "title": "Misteri Korek Api di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.590444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Kue-lebaran.md",
+      "title": "Festival Kue Lebaran di Antara Mawar Liar yang Menuntut",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.591444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.591444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Lampu-Minyak.md",
+      "title": "Konspirasi Bunga Liar dan Pertemuan Rahasia Lampu Minyak",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.592468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Lem-Uhu.md",
+      "title": "Misteri Perekat di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.592966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Lilin.md",
+      "title": "Konspirasi Lilin di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.592966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Lonceng.md",
+      "title": "Misteri Taman Lonceng dan Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.593929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Madu-Murni.md",
+      "title": "Taman Bunga Liar dan Muslihat Madu Murni",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.593929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Mainan-Anak-anak.md",
+      "title": "Misteri Kompetisi Paling Aneh di Desa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.593929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Mangga.md",
+      "title": "Misteri Kehidupan di Taman Mangga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.594931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Meja.md",
+      "title": "Taman Bunga Liar dan Misteri Meja Tak Berujung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.594931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Menu-sarapan.md",
+      "title": "Sarapan di Antara Bunga yang Tidak Berdosa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.596152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Mie-Instan.md",
+      "title": "Misi Mie Instan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.596152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Nanas-Kaleng.md",
+      "title": "Rahasia Taman Bunga Liar dan Klub Eksklusif Nanas Kaleng",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.597154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Nyamuk.md",
+      "title": "Persekutuan Rahasia Taman Bunga Liar dan Konspirasi Nyamuk",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.597154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Obeng.md",
+      "title": "Obeng, Bunga Liar, dan Misteri Taman yang Tidak Terawat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.598173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Oreo.md",
+      "title": "Misteri Taman Bunga Liar dan Sekotak Oreo",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.598173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Pakan-Ternak.md",
+      "title": "Ladang Bunga Liar dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.599673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Paku.md",
+      "title": "Misteri Paku dan Taman Bunga Liar yang Mengguncang Desa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.600674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Panci.md",
+      "title": "Misteri Taman Bunga Liar dan Panci yang Terlupakan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.600674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Patung.md",
+      "title": "Misteri Taman Bunga Liar dan Patung yang Tidak Bersalah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.601675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Pelelangan.md",
+      "title": "Rahasia Taman Bunga Liar dan Pelelangan Spesial",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.601675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Permen-Karet.md",
+      "title": "Kebun Bunga Liar dan Seni Chewing Gum",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.602740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Piring.md",
+      "title": "Misteri Besar di Taman Bunga dan Piring",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.602740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Pisang.md",
+      "title": "Misteri Pisang di Antara Kebun Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.602740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Pohon-kelapa.md",
+      "title": "Misteri di Tengah Taman Bunga dan Pohon Kelapa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.603741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Roti-Bakar.md",
+      "title": "Taman Bunga Liar dan Roti Bakar: Sebuah Petualangan Sarapan yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.603741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Roti-Tawar.md",
+      "title": "Misteri Kompetisi Taman Bunga dan Roti Tawar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.605134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Sabun.md",
+      "title": "Insiden Sabun di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.605134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Sandal-Jepit.md",
+      "title": "Keajaiban Sandal Jepit di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.606144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sapi.md",
+      "title": "Taman Bunga Liar dan Sapi yang Berfilsafat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.606144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.606969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Selai-Kacang.md",
+      "title": "Taman Bunga Liar dan Misteri Selai Kacang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.607503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Selang-Air.md",
+      "title": "Misteri Taman Bunga dan Selang Air yang Berdiri Sendiri",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.608070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Semangka.md",
+      "title": "Misteri Kecil di Balik Festival Semangka dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.608070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Kompetisi Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.608959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sepatu.md",
+      "title": "Misteri Sepatu Penjelajah dan Taman Bunga yang Tidak Pernah Tumbuh",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.608959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Setrika.md",
+      "title": "Ketika Taman Bunga Liar Membutuhkan Setrika",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.608959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sikat-Gigi.md",
+      "title": "Taman Bunga Liar dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.610566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sisir.md",
+      "title": "Misteri Sisir yang Hilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.611220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Sofa.md",
+      "title": "Sofa di Taman Bunga Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.611220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Sosis.md",
+      "title": "Misteri Aroma Sosis di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.612123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Sprei.md",
+      "title": "Misteri Sprei Hilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.612123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Susu-Kaleng.md",
+      "title": "Misteri Botani dan Susu Kaleng di Bukit Warna-Warni",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.613005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Tanaman-hias.md",
+      "title": "Kompetisi Rahasia Antara Pak Taman dan Bu Pot",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.613005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Tas-Sekolah.md",
+      "title": "Petualangan di Taman Bunga Liar dan Tas Sekolah yang Menipu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.613005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.614347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Telur-Asin.md",
+      "title": "Konspirasi Taman Bunga Liar dan Telur Asin",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.614347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Tempe-Bacem.md",
+      "title": "Rahasia Taman Bunga Liar dan Kompetisi Tempe Bacem",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.614347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Terompet.md",
+      "title": "Konser untuk Taman yang Tidak Punya Pendengar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.615717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.615717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.615717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Udang-Goreng.md",
+      "title": "Taman Bunga Liar dan Konspirasi Udang Goreng",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.617125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-Wortel.md",
+      "title": "Keberanian Wortel dan Taman Bunga yang (tidak) Tahan Banting",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.617125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-Yoghurt.md",
+      "title": "Yogurt, Taman Bunga Liar, dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.618170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-action-figure.md",
+      "title": "Operasi Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.618170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-akrobat.md",
+      "title": "Akrobatik Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.618170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-akuarium.md",
+      "title": "Skandal Tanaman Karnivora dan Ikan Dramatis di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.619572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-album-foto.md",
+      "title": "Teka-Teki Bunga Liar dan Album Foto Kakek",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.619572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-alien-miskroskopis.md",
+      "title": "Taman Bunga Liar dan Misteri Alien Mikroskopis",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.620395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-alternatif-dari-internet.md",
+      "title": "Taman Bunga Liar dan Munculnya Jaringan Alternatif Paling Absurd",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.620395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-alun-alun.md",
+      "title": "Misteri Jam Tujuh di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.621320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-alur-cerita.md",
+      "title": "Misteri Taman Bunga Liar yang Menggila",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.621825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-anggota-DPR.md",
+      "title": "Taman Bunga Liar dan Rapat DPR yang Bikin Kepala Berputar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.622300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-angin-ribut.md",
+      "title": "Konspirasi Angin Ribut dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.622300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-angin.md",
+      "title": "Petualangan Absurd di Ladang Angin dan Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.623302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-anjing-laut.md",
+      "title": "Anjing Laut dan Taman Bunga yang Salah Alamat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.623302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-arsip-digital.md",
+      "title": "Arsip Digital dan Bunga Yang Tidak Mau Diarsipkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.624556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-arsip-rahasia.md",
+      "title": "Misteri Taman Bunga dan Arsip Rahasia yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.624556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-asam-cuka.md",
+      "title": "Taman Bunga Liar dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.625755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-asuransi-yang-tidak-umum.md",
+      "title": "Polis Bunga Liar dan Keabsurdan yang Melehakan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.625755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-audisi-superhero.md",
+      "title": "Audisi Superhero dan Taman Bunga yang Terlalu Harum",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.626757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-awan-mendung.md",
+      "title": "Taman Rahasia dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.627119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.627119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-badai-salju.md",
+      "title": "Taman Bunga Liar yang Membawa Badai Salju",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.627119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.628120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-baju-baru.md",
+      "title": "Misteri Pakaian dan Aroma Mawar Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.628120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-baju-bekas.md",
+      "title": "Ketika Taman Bunga Liar dan Baju Bekas Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.629433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-baju-hazmat.md",
+      "title": "Misteri Bunga Liar dan Pria dalam Baju Hazmat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.629433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bakso.md",
+      "title": "Festival Bakso di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.630270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-balsem-gosok.md",
+      "title": "Misteri Bau Mint di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.630270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-banjir.md",
+      "title": "Bunga Banjir dan Rencana Terselubung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.631271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Taman Bunga Liar dan Cermin Pembesar Telinga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.631271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-barang-retro.md",
+      "title": "Misteri Taman dan Klub Barang Retro",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.631271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia Taman Bunga Liar dan Kursi Pemijat untuk Burung Unta",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.632556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bayangan.md",
+      "title": "Misteri Bayangan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.632556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bedak-talkum.md",
+      "title": "Taman Bunga Liar dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.633559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bekal-makanan.md",
+      "title": "Piknik di Taman Bunga yang Hampir Membunuh Anda",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.633559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bekal-piknik.md",
+      "title": "Piknik di Taman Bunga yang Terlalu Cerdas untuk Hidup",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.634710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-belalang.md",
+      "title": "Misteri Belalang dan Kebun Botani yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.634710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-belanja-bulanan.md",
+      "title": "Taman Bunga Liar dan Kupon Diskon yang Mengubah Nasib",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.635776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Luar Angkasa dan Kebun Liar yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.635776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-berenang.md",
+      "title": "Taman Bunga Liar dan Kompetisi Renang Terbesar di Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.636699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-berita-dunia.md",
+      "title": "Taman Berita Liar dan Bunga Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.636699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-berjalan-mundur.md",
+      "title": "Kejadian Aneh di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.637628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-berkedip.md",
+      "title": "Rahasia Taman Bunga yang Berkedip",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.637628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-berkemah.md",
+      "title": "Misteri Piknik Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.637628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-berkeringat.md",
+      "title": "Taman Bunga Liar dan Misteri Keringat Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.638714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-berlari.md",
+      "title": "Lomba Lari Tercepat Menuju Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.639532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-bernyanyi.md",
+      "title": "Taman Lagu-Lagu yang Salah Nada",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.639532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bersih-bersih-mingguan.md",
+      "title": "Petualangan Mingguan di Taman Bunga Tak Terkendali",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.640504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bersin.md",
+      "title": "Taman Bunga Liar dan Epidemi Bersin yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.640999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-beruang.md",
+      "title": "Strategi Beruang dalam Kompetisi Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.640999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-bicara-cepat.md",
+      "title": "Pertemuan Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.642001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-bintang-jatuh.md",
+      "title": "Misteri Bunga Liar dan Bintang Jatuh yang Luar Biasa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.642001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bintang-laut.md",
+      "title": "Misteri Kebun Bunga Liar dan Bintang Laut yang Tersesat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.642001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-biografi.md",
+      "title": "Biografi Taman Bunga Liar yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.643372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bioluminescence.md",
+      "title": "Misteri Cahaya Bunga Liar yang Tak Menyerah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.643781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-biskuit.md",
+      "title": "Misteri Biskuit yang Hilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.643781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bisnis-kripto-abal-abal.md",
+      "title": "Skema Besar Bunga dan Kripto",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.643781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Taman Bunga Liar yang Terlalu Tertata",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.644783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup Penjaga Taman",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.645493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-buah-ara.md",
+      "title": "Misteri Buah Ara dan Taman Bunga Liar yang Tidak Pernah Ditanam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.645493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-buah-labu.md",
+      "title": "Konspirasi Rahasia di Ladang Bunga dan Labu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.646500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-buah-segar.md",
+      "title": "Klub Taman Buah dan Bunga yang Terlalu Serius",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.646500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-budaya-amerika-americana.md",
+      "title": "Misteri Festival Karpet Bunga Liar di Lembah Sungai Hushabye",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.646500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-budaya-jepang.md",
+      "title": "Keberuntungan Bunga Katsuhiro yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.647982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-budaya-mesir-kuno.md",
+      "title": "Rahasia Taman Bunga Liar dan Sphinx yang Lupa Nama",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.649103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Taman Bunga Liar dan Tablet Mesopotamia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.649103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-budaya-viking.md",
+      "title": "Ladang Bunga dan Helm Viking yang Hilang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.650234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Taman Bunga Liar dan Misteri Buku Manual yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.650816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-bulan-purnama.md",
+      "title": "Kencan Buta di Taman Bunga Liar di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.650816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-burung-bangau.md",
+      "title": "Bangau Pemalu dan Misteri Bunga yang Tertawa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.650816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-burung-merak.md",
+      "title": "Misteri Bunga Liar dan Burung Merak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.651985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-burung-merpati-pos.md",
+      "title": "Klub Surat dan Burung di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.652719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-burung-pemakan-bangkai.md",
+      "title": "Taman Bunga Liar dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.652719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-burung-unta.md",
+      "title": "Burung Unta dan Masalah Manusia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.653631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-cabai.md",
+      "title": "Festival Cabai dan Taman yang Mencurigakan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.653631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-catatan-kecil.md",
+      "title": "Misteri di Taman Bunga Liar dan Catatan Kecil",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.654634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-cegukan.md",
+      "title": "Taman Bunga Liar dan Cegukan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.654971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Taman Bunga Liar dan Misteri Cincin yang Tersesat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.654971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-cerita-pendek.md",
+      "title": "Klub Cerita Pendek dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.655988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-cerobong-asap.md",
+      "title": "Cerobong Asap yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.655988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-daging-sapi-wagyu-termahal.md",
+      "title": "Taman Bunga Wagyu dan Misteri yang Menggelikan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.655988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-danau.md",
+      "title": "Misteri Taman Bunga Liar dan Danau yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.657436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-daur-ulang.md",
+      "title": "Taman Bunga Liar dan Misteri Botol Plastik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.657879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-desain-font.md",
+      "title": "Festival Bunga Liar dan Misteri Huruf Sans Serif",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.657879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-desain-logo.md",
+      "title": "Taman Bunga Liar dan Logo yang Lahir dari Kekacauan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.658805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-dinding-tembok.md",
+      "title": "Tembok yang Tidak Pernah Menyukai Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.658805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-donasisumbangan.md",
+      "title": "Taman Bunga Liar dan Misteri Sumbangan yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.659703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-dosen-filsafat.md",
+      "title": "Teori Bunga Liar dan Logika yang Tidak Dapat Dipatahkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.659703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-drama-berseri.md",
+      "title": "Drama Bunga Liar di Taman Sang Pencinta",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.659703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-drama-sekolah.md",
+      "title": "Taman Bunga Liar dan Drama Sekolah yang Mengguncang Dunia (Secara Lokal)",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.661129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-drum-alat-musik.md",
+      "title": "Kompetisi Drum dan Taman Bunga Liar yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.661129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ekonomi-global.md",
+      "title": "Bunga Liar dan Penemuan yang Mengguncang Ekonomi Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.662250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ensiklopedia.md",
+      "title": "Misteri Taman Bunga Liar dan Ensiklopedia Terkutuk",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.662250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-es-krim.md",
+      "title": "Misteri Es Krim Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.662250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-es-teh.md",
+      "title": "Misteri Pesta Teh di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.663715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-etalase-toko.md",
+      "title": "Misteri Taman Bunga Liar dan Etalase Toko",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.664267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-fairytaledongeng.md",
+      "title": "Kisah Bunga Liar di Negeri yang Tak Begitu Teratur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.664267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-fans-club.md",
+      "title": "Klub Rahasia Pecinta Rumput Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.665189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-fenomena-pasang-surut.md",
+      "title": "Taman Bunga yang Menguasai Pasang Surut",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.665189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-film-berbiaya-murah.md",
+      "title": "Kejayaan Sutradara di Tengah Aroma Tanaman Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.666254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-film-kartun.md",
+      "title": "Taman Bunga Liar dan Proyek Kartun Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.666254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-firaun-mesir.md",
+      "title": "Misteri Bunga Liar dan Firaun Terakhir",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.666254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-fosil.md",
+      "title": "Misteri Fosil dan Taman Bunga Liar yang Tumbuh di Tempat yang Salah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.667596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-funitur-jenis-baru.md",
+      "title": "Konspirasi Kursi Berlubang dan Taman yang Berbisik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.668196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-galaksi-bintang.md",
+      "title": "Taman Bunga Liar dan Konspirasi Galaksi Bintang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.668196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-game-komputer.md",
+      "title": "Ketika Taman Bunga Liar Menjadi Level Tersulit dalam Game",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.669125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gang-kecil.md",
+      "title": "Gang Kecil yang Memiliki Undang-Undang untuk Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.669609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-garam-himalaya.md",
+      "title": "Taman Bunga Liar dan Misteri Garam Himalaya",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.670097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-gas-mulia.md",
+      "title": "Misteri Taman Bunga yang Terlalu Bahagia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.670583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gaun-malam.md",
+      "title": "Malam Gaun dan Bunga Liar yang Berkonspirasi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.670583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gaya-hidup-alternatif.md",
+      "title": "Taman Bunga Liar dan Filosofi Hidup Tanpa Sepatu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.671600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-gaya-potongan-rambut.md",
+      "title": "Misteri Taman Bunga Liar dan Rambut yang Terlalu Rapi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.672038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gedung-bertingkat.md",
+      "title": "Rahasia Taman di Lantai Empat Puluh Tiga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.672038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-gelembung-sabun.md",
+      "title": "Misteri Bunga yang Tumbuh di Lubang Sepatu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.672996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-geografi.md",
+      "title": "Rencana Kartografi yang Berantakan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.672996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gerakan-lambat.md",
+      "title": "Misteri Kecepatan Lambat di Padang Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.674109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gerhana-bulan.md",
+      "title": "Taman Bunga Liar dan Gerhana Bulan yang Hampir Menggagalkan Ekspedisi Paling Tidak Penting dalam Sejarah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.674109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-gerimis.md",
+      "title": "Taman Bunga Liar dan Gerimis yang Menyusun Rencana",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.675111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gitar.md",
+      "title": "Misteri Taman Bunga dan Gitar yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.675111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Bunga Liar yang Hampir Membuat Sejarah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.675111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gosip-selebriti.md",
+      "title": "Taman Gosip dan Rahasia Kelopak",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.676469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-gunung-berapi.md",
+      "title": "Taman Bunga Liar yang Mengeluh pada Gunung Berapi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.676968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-halilintar.md",
+      "title": "Petir, Bunga, dan Teori Konspirasi Taman Tersembunyi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.676968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-halte-bus.md",
+      "title": "Misteri Lembah Halte dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.677970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-hantu.md",
+      "title": "Taman Bunga Liar yang Membuat Hantu Tertawa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.677970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-harapan.md",
+      "title": "Taman Rahasia dan Harapan yang Terjebak di Tengah Pipa Air",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.677970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-harmonika.md",
+      "title": "Kehidupan Rahasia Bunga Liar dan Harmonika yang Tertukar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.679319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-harta-karun.md",
+      "title": "Misteri Taman Bunga Liar dan Petunjuk Harta Karun yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.679319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-helm.md",
+      "title": "Misteri Helm dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.679319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-hewan-purba.md",
+      "title": "Mengapa Taman Bunga Liar Kini Dipenuhi Triceratops Vegetarian",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.680761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-hujan-es.md",
+      "title": "Hari Dimana Taman Bunga Liar Menuntut Payung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.681274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-hukum-fisika.md",
+      "title": "Kebun Bunga Liar dan Misteri Gravitasi yang Membandel",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.681274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Taman Bunga Liar dan Revolusi Alfabet Baru",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.682240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-hutan-lebat.md",
+      "title": "Misteri Botani dan Si Tukang Kebun yang Tersesat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.682823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-hutan-yang-lebat.md",
+      "title": "Taman Bunga Liar dengan Ambisi yang Terlalu Besar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.683422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-ikan-asin.md",
+      "title": "Misteri Taman Bunga Liar dan Petualangan Ikan Asin",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.683422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-ikan-hias.md",
+      "title": "Taman Bunga dan Ikan Hias dalam Konspirasi Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.683422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-ikan-hiu.md",
+      "title": "Hiu Taman dan Teka-Teki Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.684841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ikan-mas.md",
+      "title": "Festival Ikan Mas Terbang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.684841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-isi-dompet.md",
+      "title": "Misteri Dompet dan Taman Bunga yang Melawan Logika",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.685752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Kebun Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.685752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-isyarat-tangan.md",
+      "title": "Taman, Isyarat, dan Misteri Berkedip-Kedip",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.686663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-iuran-warga.md",
+      "title": "Revolusi Bunga dan Kebijakan Iuran Warga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.687221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-jalan-buntu.md",
+      "title": "Taman Yang Melawan Logika",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.687221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-jasa-pencucian.md",
+      "title": "Misteri Aroma Sabun Mawar di Taman Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.688369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.688369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-joged-dangdut.md",
+      "title": "Taman Bunga Liar dan Joged Dangdut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.688369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-junk-food.md",
+      "title": "Misteri Taman Bunga Liar dan Burger yang Terlalu Besar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.689854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kabut-tebal.md",
+      "title": "Taman Bunga Liar dan Misteri Kabut Rasa Sup Ayam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.689854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.690769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kacamata.md",
+      "title": "Taman Bunga Liar dan Kacamata yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.690769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kaligrafi.md",
+      "title": "Taman Bunga Liar dan Kontes Kaligrafi Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.691683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kamus.md",
+      "title": "Misteri Kamus Hilang dan Taman Bunga yang Tak Bisa Dilafalkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.691683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kantin-sekolah.md",
+      "title": "Rahasia Botani di Balik Kentang Goreng Kantin",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.692605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Ladang Bunga Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.692605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kapal-karam.md",
+      "title": "Taman Bunga Liar dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.692605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kapal-pesiar.md",
+      "title": "Pelarian Agung dari Kebun Setengah Liar Menuju Geladak Kapal Pesiar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.693857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kapal-selam.md",
+      "title": "Misteri Kapal Selam di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.693857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-karakter-NPC.md",
+      "title": "Taman Bunga Liar dan Konspirasi Teh Hijau NPC",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.694942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kaset-pita.md",
+      "title": "Konspirasi Bunga Liar dan Kaset Pita yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.696046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-keadaan-distopia.md",
+      "title": "Taman Bunga Liar di Tengah Kekacauan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.696738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-keadaan-utopia.md",
+      "title": "Taman Bunga yang Membuatmu Lupa Kenapa Kamu Di Sana",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.696738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kebahagiaan.md",
+      "title": "Misteri Kebahagiaan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.697769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kebijakan-pajak-baru.md",
+      "title": "Reformasi Pajak di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.697769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kebingungan.md",
+      "title": "Kebun Liar dan Misteri Kursus Botani",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.698775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kebosanan.md",
+      "title": "Taman Bunga Liar dan Kompetisi Bosan Nasional",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.698775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kebun-sayur.md",
+      "title": "Kompetisi Tersembunyi Antara Taman Bunga Liar dan Kebun Sayur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.699794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kecambah.md",
+      "title": "Misteri Kecambah yang Berkecambah Sendirinya",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.699794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kedinginan.md",
+      "title": "Misteri Kedinginan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.700830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kegalauan.md",
+      "title": "Taman Bunga Liar dan Misteri Kegalauan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.700830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Komedi di Antara Bunga Liar dan Pantai",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.701832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kehabisan-persediaan.md",
+      "title": "Rahasia Taman Bunga dan Kekacauan Persediaan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.702253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kehausan.md",
+      "title": "Misteri Botanika dan Penguasa Haus",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.702751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kehidupan-santai.md",
+      "title": "Misteri Bunga Liar yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.702751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kekenyangan.md",
+      "title": "Taman Bunga Liar yang Membuat Kenyang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.703832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kelaparan.md",
+      "title": "Taman Bunga Liar dan Revolusi Sendok yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.704334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kelelawar.md",
+      "title": "Misteri Aroma Bunga yang Membuat Kelelawar Pusing",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.704866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kelomanghermit-crab.md",
+      "title": "Misteri Keberadaan Kelomang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.705349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kendang-alat-musik.md",
+      "title": "Festival Rahasia di Tengah Taman",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.705349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kepanasan.md",
+      "title": "Kebun Bunga Liar dan Misteri Kepanasan yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.706282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kepiting.md",
+      "title": "Taman Bunga Liar dan Rahasia Kepiting Malam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.706282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Hilang di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.706282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-keripik.md",
+      "title": "Misteri Taman Bunga dan Keripik Berdaya Tarik Magnetik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.707700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kerupuk.md",
+      "title": "Strategi Kerupuk Untuk Menjinakkan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.707700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kesepian.md",
+      "title": "Taman Bunga Liar dan Misteri Kesepian yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.708862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kisah-petualangan.md",
+      "title": "Petualangan Penuh Duri dan Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.708862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kliping-berita.md",
+      "title": "Misteri Besar Bunga Liar dan Kliping Berita",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.708862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-koboi.md",
+      "title": "Koboi yang Tersesat di Lautan Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.710361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-koleksi-perangko.md",
+      "title": "Misteri Bunga Liar dan Perangko Langka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.710999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kombinasi-warna.md",
+      "title": "Taman Warna-Warni dan Misteri Kombinasi yang Mencurigakan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.711528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-komputer-kuantum.md",
+      "title": "Taman Bunga Liar dan Komputer Kuantum yang Tidak Mengerti Privasi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.711528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.711528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kosmetik.md",
+      "title": "Rahasia Taman Bunga Liar dan Lipstik Berwarna Pisang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.712865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kota-bawah-tanah.md",
+      "title": "Misteri Bunga Liar dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.712865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kriteria-barang-mewah.md",
+      "title": "Taman Bunga Liar dan Keagungan Barang Mewah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.712865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kuda-terbang.md",
+      "title": "Taman Bunga dan Kuda Terbang yang Salah Paham",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.714542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kuliner-ekstrim.md",
+      "title": "Festival Mawar dan Sandwich Beracun",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.714542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-kunang-kunang.md",
+      "title": "Taman Misterius dan Kode Rahasia Kunang-Kunang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.715473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kura-kura.md",
+      "title": "Misteri Taman Bunga Liar dan Konferensi Rahasia Kura-Kura",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.715473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-kursi-yg-nyaman.md",
+      "title": "Taman Bunga Liar dan Kursi yang Nyaman: Sebuah Misteri Rekreasi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.716475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-lagu-pengantar-tidur.md",
+      "title": "Lomba Tidur Paling Nyenyak di Taman Bunga Yang Tak Pernah Berhenti Bernyanyi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.716858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lampu-hemat-energi.md",
+      "title": "Kompetisi Taman Bunga dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.716858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-lapangan-kosong.md",
+      "title": "Taman Bunga Liar dan Lapangan Kosong yang Menyimpan Rahasia Besar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.717860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lauk-pauk.md",
+      "title": "Misteri Taman Bunga dan Lauk Pauk yang Hilang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.717860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-laut-dalam.md",
+      "title": "Misteri Taman Bunga Liar dan Kuda Laut yang Tersesat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.717860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lelucon.md",
+      "title": "Taman Bunga Liar dan Misteri Tukang Kebun yang Selalu Tertawa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.719228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lemari-besi.md",
+      "title": "Misteri Taman Bunga dan Lemari Besi yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.719826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-libur-panjang.md",
+      "title": "Libur Panjang dan Fenomena Taman Bunga yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.720456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-lorong-bawah-tanah.md",
+      "title": "Misteri Taman Bunga Liar dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.720973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lukisan-abstrak.md",
+      "title": "Misteri Taman Bunga yang Menolak Warna",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.721474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-lukisan-gua.md",
+      "title": "Misteri Taman Bunga Liar dan Gua yang Melukis Sendiri",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.722041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-lumba-lumba.md",
+      "title": "Taman Bunga Liar dan Lumba-Lumba yang Terjebak dalam Kebijakan Baru",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.722041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-lupa.md",
+      "title": "Misteri Taman Bunga yang Membuat Semua Orang Lupa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.722041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-makan.md",
+      "title": "Piknik Liar di Taman Bunga yang Tidak Tahu Malu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.723506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-makanan-fermentasi.md",
+      "title": "Aroma Misterius di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.723506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-mandi.md",
+      "title": "Misteri Sabun yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.724518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-manusia-masa-depan.md",
+      "title": "Taman Bunga Liar dan Kebodohan Teknologi Masa Depan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.724518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-manusia-purba.md",
+      "title": "Taman Bunga Liar yang Menjadi Pusat Diplomasi Purba",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.725607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-marketing.md",
+      "title": "Strategi Pemasaran Revolusioner di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.725607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-martabak.md",
+      "title": "Martabak dan Taman yang Mengatur Takdir",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.725607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-mata-uang-kuno.md",
+      "title": "Misteri Taman Bunga Liar dan Koin yang Tak Bisa Ditukar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.726653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-matahari-terbenam.md",
+      "title": "Taman Bunga di Tengah Konspirasi Matahari",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.727317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-matahari-terbit.md",
+      "title": "Rahasia Taman Bunga yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.727317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-matematika.md",
+      "title": "Matematika yang Mengatur Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.728535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-memasak.md",
+      "title": "Resep Rahasia di Taman yang Tidak Sengaja Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.728535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-membaca-terbalik.md",
+      "title": "Taman Bunga Liar dan Seni Membaca Mundur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.729356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-membaca.md",
+      "title": "Misteri Taman Bunga dan Klub Bacaan Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.729356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-mengantuk.md",
+      "title": "Misteri Mengantuk di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.730358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-mengetik.md",
+      "title": "Ketikan Paling Penting di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.730358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-menguap-ngantuk.md",
+      "title": "Taman Bunga Liar dan Misteri Kantuk yang Tak Terjelaskan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.731265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-mental-baja.md",
+      "title": "Misteri Taman Bunga Liar dan Rahasia Mental Baja",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.731265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-mikroskop.md",
+      "title": "Taman Misterius dan Mikroskop yang Terlalu Tajam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.731265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-mimpi-buruk.md",
+      "title": "Taman Bunga Liar dan Kejadian yang Tak Terduga pada Pukul 3 Pagi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.732538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-mimpi.md",
+      "title": "Keanehan Taman Bunga Liar dan Tragedi Mimpi Si Tukang Kebun",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.733026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-miniatur-hewan-plastik.md",
+      "title": "Misteri Taman dan Hewan Plastik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.733026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-minuman-non-alkohol.md",
+      "title": "Klub Rahasia di Balik Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.734028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-minuman-soda.md",
+      "title": "Komplotan Soda dan Taman Bunga yang Penuh Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.734028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-minyak-angin.md",
+      "title": "Misteri Aroma di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.734860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT di Tengah Kebun Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.734860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-msg-monosodium-glutamat.md",
+      "title": "Taman Bunga Liar dan MSG: Revolusi Kuliner di Tengah Kehijauan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.735862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-mumi-mesir.md",
+      "title": "Misteri Bunga Liar dan Mumi yang Tidak Cocok dengan Pita Pengukur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.735862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-musik-instrumental.md",
+      "title": "Simfoni Mawar dan Kaktus",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.735862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-musim-gugur.md",
+      "title": "Misteri Bunga yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.737134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-nada-musik.md",
+      "title": "Sonata di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.737134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-nafsu-makan.md",
+      "title": "Taman Bunga Liar dan Misteri Nafsu Makan Tak Terbendung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.738046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-nasi.md",
+      "title": "Misteri Nasi dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.738046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Antara Kelopak Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.738046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-nelayan.md",
+      "title": "Misteri Bunga Liar di Jaring Nelayan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.739357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-nostalgia.md",
+      "title": "Taman Bunga Liar yang Mengingatkan Masa Lalu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.739357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-novel-klasik.md",
+      "title": "Petualangan Seorang Novelis dan Mawar yang Hilang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.740358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Revolusi Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.740358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-obat-nyamuk.md",
+      "title": "Taman Misterius dan Konspirasi Obat Nyamuk",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.741366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-olahraga-tinju.md",
+      "title": "Tinju di Antara Bunga-Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.741366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-otak-yang-cerdas.md",
+      "title": "Misteri Taman Bunga dan Otak Jenius yang Tersesat di Antara Kelopak",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.742415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Unik dan Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.743114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-papan-reklame.md",
+      "title": "Ketika Taman Bunga dan Papan Reklame Bertemu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.743114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-paracetamol.md",
+      "title": "Misteri Taman Bunga Liar dan Paracetamol: Pengobatan atau Kesalahpahaman?",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.744136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pasar-tradisional.md",
+      "title": "Operasi Bunga Terlantar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.744136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pedang-plastik.md",
+      "title": "Pedang Plastik di Tengah Ladang Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.744959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pejalan-kaki.md",
+      "title": "Kehebohan Botani dan Pejalan Kaki dengan Sepatu Berbicara (Bukan, Tidak Secara Harfiah)",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.744959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-pelangi-sore.md",
+      "title": "Misteri Tukang Kebun yang Selalu Salah Menanam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.745961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pembaca-berita.md",
+      "title": "Liputan Langsung dari Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.745961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-penemuan-bersejarah.md",
+      "title": "Rahasia Taman yang Nyaris Membunuh Sejarah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.745961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pengetahuan-trivia.md",
+      "title": "Misteri Klub Trivia dan Taman Bunga Liar yang Tak Pernah Ditanam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.747269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-penggemukan-ternak.md",
+      "title": "Kontroversi Bunga Liar dan Sapi Gemuk",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.747782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-penghuni-apartemen.md",
+      "title": "Misteri Taman Liar di Tengah Komplek Apartemen",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.748332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-penghuni-gua.md",
+      "title": "Misteri Bunga yang Menari di Depan Gua",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.748332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-penjual-kaki-lima.md",
+      "title": "Misteri Aroma Sedap di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.749325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-penyakit-karangan.md",
+      "title": "Epidemi Misterius di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.749833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-penyu.md",
+      "title": "Konspirasi Penyu dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.749833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perang-makanan.md",
+      "title": "Perang Hidangan di Taman Bungahati",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.749833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-perayaan-tahun-baru.md",
+      "title": "Rahasia Tahun Baru di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.751386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-perbaikan-jalan.md",
+      "title": "Misteri Lubang Aspal dan Taman Bunga yang Tak Sengaja Tumbuh",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.751386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Kebun yang Hampir Membawa Petaka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.752532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Bunga Liar dan Panduan Yang Suka Mengarang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.753235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perikanan.md",
+      "title": "Taman Bunga dan Misteri Ikan yang Tak Pernah Ditangkap",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.753845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perisa-makanan-buatan.md",
+      "title": "Rahasia Taman Bunga Liar dan Bubuk Rasa Daur Ulang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.754413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perjalaman-antariksa.md",
+      "title": "Petualangan Antariksa di Tengah Mekarnya Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.754918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-perjalanan-darat.md",
+      "title": "Perjalanan Epik ke Taman Bunga Liar yang Tak Disangka-Sangka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.754918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-perjalanan-laut.md",
+      "title": "Misteri Bunga Liar dan Armada Ikan Pedas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.754918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-perjalanan-udara.md",
+      "title": "Petualangan Bunga Liar dan Pesawat yang Tak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.756539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-permainan-kartu.md",
+      "title": "Taman Bunga Liar dan Tragedi Kartu Remi yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.757092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-permainan-sulap.md",
+      "title": "Misteri Taman Bunga dan Topi Sulap Ajaib",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.757675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-permainan-ular-tangga.md",
+      "title": "Taman Bunga Liar dan Konspirasi Ular Tangga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.758271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-permen-coklat.md",
+      "title": "Sekali Seumur Hidup: Taman Bunga Liar dan Permen Coklat",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.758828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-permen-rasa-baru.md",
+      "title": "Misteri Taman Pengecap dan Permen Rasa Sepatu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.759339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-persaingan-antar-kementrian.md",
+      "title": "Konflik Bunga Liar dan Lobi Penuh Intrik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.759339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-persilangan-hewan-antar-spesies.md",
+      "title": "Kehebohan Taman Bunga Liar dan Persilangan Spesies Hewan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.760680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Proyek Ambisius Taman Bunga Liar dan Perkawinan Tumbuhan yang Gagal Total",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.761226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pesawat-antik.md",
+      "title": "Misteri Taman Bunga Liar dan Pesawat Antik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.761226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-pesta-tidak-jelas.md",
+      "title": "Festival Kelopak dan Orang-Orang Bingung",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.762161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-peta-dunia.md",
+      "title": "Peta Dunia yang Berkebun di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.762161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-petir-menyambar.md",
+      "title": "Rahasia Petir yang Memilih-Milih",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.763078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-piano.md",
+      "title": "Konspirasi Sonata di Taman Bunga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.763078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pikiran.md",
+      "title": "Misteri Pikiran di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.763078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pintu-gerbang.md",
+      "title": "Misteri Gerbang Taman yang Tidak Pernah Ditutup",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.764513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-piring-terbang.md",
+      "title": "Misteri Taman Bunga Liar dan Piring Terbang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.764513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pisau.md",
+      "title": "Teka-Teki Pisau di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.764513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pistol-air.md",
+      "title": "Kompetisi Taman Bunga Liar dan Kegilaan Pistol Air",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.765979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-pizza.md",
+      "title": "Taman Bunga Liar dan Pizza: Sebuah Perseteruan Rahasia di Sudut Kota",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.765979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-plester-luka.md",
+      "title": "Misteri Taman Bunga Liar dan Plester Luka",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.766869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pohon-tertinggi.md",
+      "title": "Misteri Taman Bunga yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.767463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-politik-nasional.md",
+      "title": "Taman Bunga Liar dan Intrik Politik Nasional",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.768209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pomade.md",
+      "title": "Misteri Rambut Licin di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.768784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-poster-pengumuman.md",
+      "title": "Kebingungan Besar di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.768784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-printer-makanan-3D.md",
+      "title": "Taman Bunga Liar dan Printer Makanan 3D yang Mengubah Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.768784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-procrastination.md",
+      "title": "Misteri Taman Bunga Liar di Tengah Ketidakproduktifan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.769983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-protein-shake.md",
+      "title": "Kompetisi Taman Bunga Liar dan Protein Shake Terpadu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.769983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-pupuk-kandang.md",
+      "title": "Misteri Aroma di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.771300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-putri-duyung.md",
+      "title": "Festival Kembang dan Duyung yang Terlalu Rumit",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.771300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rakit.md",
+      "title": "Rakit Dalam Ladang Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.771300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rambu-lalu-lintas-baru.md",
+      "title": "Petualangan Seorang Tukang Kebun dan Filosofi Lalu Lintas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.772731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-rambut-palsu.md",
+      "title": "Taman Bunga Liar dan Misteri Rambut Palsu",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.772731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ramuan-minuman.md",
+      "title": "Taman yang Dirawat dengan Rahasia Lemon",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.773731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ransum-makanan.md",
+      "title": "Taman Bunga Liar dan Ransum yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.774143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rasa-malas.md",
+      "title": "Taman Bunga Liar dan Kasur Lipat yang Mengubah Takdir",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.774143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rasa-penasaran.md",
+      "title": "Misteri Taman Bunga Liar yang Tidak Mau Tumbuh",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.775146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-rasi-bintang.md",
+      "title": "Taman Bunga Liar dan Misteri Rasi Bintang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.775146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rawa-yang-seram.md",
+      "title": "Konspirasi Bunga Liar di Tengah Rawa yang Menggigilkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.775146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.776542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-reklamasi-pantai.md",
+      "title": "Taman Bunga yang Menolak Reklamasi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.777053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rempah-rempah.md",
+      "title": "Misteri Taman Bunga Liar dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.777702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rental-kendaraan-aneh.md",
+      "title": "Perusahaan Rental Kendaraan dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.777702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-resep-nenek.md",
+      "title": "Rahasia Taman Bunga dan Pai Nenek yang Nyaris Meledak",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.778704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-restoran.md",
+      "title": "Rahasia Menu Tersembunyi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.779058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Bunga Liar dan Gmail",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.780644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-robot.md",
+      "title": "Robot Tukang Kebun dan Revolusi Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.780644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-rumah-kosong.md",
+      "title": "Misteri Taman Bunga Liar yang Tak Tertahankan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.780644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-rusa.md",
+      "title": "Taman Bunga Liar dan Rusa yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.782071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-sambal-pedas.md",
+      "title": "Misteri Taman Bunga Liar dan Kompetisi Sambal Pedas",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.782071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Taman Bunga yang Terlalu Indah untuk Ditebang",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.783058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Ladang Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.783058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-science-fiction.md",
+      "title": "Misteri Bunga Liar yang Mencuri Energi Listrik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.784060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sejarah.md",
+      "title": "Misteri Kebangkitan Bunga-Bunga Liar Taman Lembah Sungai",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.784060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Gigi Dandelion dan Planologi Kejahatan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.784060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-selfie.md",
+      "title": "Taman Bunga Liar dan Selfie yang Terlalu Berharap",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.785392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-semak-belukar.md",
+      "title": "Kejadian Aneh di Balik Semak Belukar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.785392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-semboyan-perusahaan.md",
+      "title": "Meeting Korporat di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.786342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-senapan-mainan.md",
+      "title": "Taman Bunga Liar dan Kompetisi Senapan Mainan Paling Absurd",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.786837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-seniman-jalanan.md",
+      "title": "Festival Seni dan Taman Bunga yang Tak Pernah Mau Diatur",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.786837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sepatu-berhak-tinggi.md",
+      "title": "Drama Sepatu Hak Tinggi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.787839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sepatu-roda.md",
+      "title": "Sepatu Roda, Bunga Liar, dan Strategi Bertahan Hidup di Tengah Kekacauan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.787839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Taman Bunga yang Tertukar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.788927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-serangan-hama.md",
+      "title": "Perang Bunga Liar dan Hama yang Salah Sasaran",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.788927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-serangga.md",
+      "title": "Persekongkolan Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.790110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-siaran-radio.md",
+      "title": "Taman Bunga Liar dan Misteri Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.790671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sinar-laser.md",
+      "title": "Taman Bunga Liar dan Kecelakaan Laser yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.791289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-singkongubi.md",
+      "title": "Misteri Kebun Singkong dan Para Pecinta Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.791289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sinyal-asap.md",
+      "title": "Kode Rahasia di Antara Kelopak",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.792209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sirkus.md",
+      "title": "Sirkus Terhebat yang Pernah Mati di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.792209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sistem-operasi-DOS.md",
+      "title": "Kebun Bunga Liar dan Komputer DOS yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.793211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-sketsa-wajah.md",
+      "title": "Misteri Ilustrasi yang Hilang di Tengah Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.793211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-skripsi-mahasiswa.md",
+      "title": "Taman Bunga Liar dan Skripsi yang Hampir Membunuh Mahasiswa",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.793211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-soto-jenis-baru.md",
+      "title": "Taman Bunga Liar dan Misteri Soto Supernova",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.794547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sound-effects.md",
+      "title": "Misteri Taman Bunga Liar dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.794972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-spidol-warna.md",
+      "title": "Petunjuk Misterius di Antara Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.794972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-studi-tur-murid-murid-SD.md",
+      "title": "Keajaiban Taman Bunga Liar yang Diam-Diam Licik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.796000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-suara-atau-jejak-hewan.md",
+      "title": "Ladang Misteri dan Jejak Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.796000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-suara-bising.md",
+      "title": "Peraturan Baru di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.796937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-suara-jangkrik.md",
+      "title": "Misteri Malam di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.796937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-sumber-energi.md",
+      "title": "Revolusi Energi di Antara Mawar Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.796937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sumpit.md",
+      "title": "Misteri Taman Bunga Liar dan Sumpit yang Menyebalkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.798435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sungai.md",
+      "title": "Persekongkolan Misterius di Tepi Sungai Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.798435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-sunyi-senyap.md",
+      "title": "Misteri di Balik Taman Liar yang Terlalu Sunyi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.798435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-supermarket.md",
+      "title": "Kebijakan Diskon untuk Lebah",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.799909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-supernova-bintang.md",
+      "title": "Taman Bunga Liar dan Supernova yang Penuh Kejutan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.800412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-surat-dalam-botol.md",
+      "title": "Misteri Taman Bunga Liar dan Surat di Botol Plastik Bekas Air Mineral",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.800412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-surplus-panen.md",
+      "title": "Musim Panen dan Misteri Bunga yang Terlalu Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.801378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-suvenir-wisata.md",
+      "title": "Misteri Suvenir dan Taman Bunga yang Membingungkan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.801378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tambak-ikan.md",
+      "title": "Misi Rahasia di Antara Bunga dan Ikan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.802487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-tanaman-karnivora.md",
+      "title": "Taman Bunga Liar dan Konferensi Tanaman Karnivora",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.802487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tanaman-langka.md",
+      "title": "Krisis Bunga Langka di Taman Blunderwood",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.803488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Rahasia di Antara Bunga-Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.803488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tanda-baca-tambahan.md",
+      "title": "Taman Bunga Liar dan Tanda Baca Tambahan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.803488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-tanda-tangan.md",
+      "title": "Surat Kecil di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.804933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tarian-hujan.md",
+      "title": "Festival Bunga Liar dan Koreografi Ajaib",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.806194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.807088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tata-bahasa.md",
+      "title": "Tata Bahasa dan Taman Bunga Liar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.807088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-teka-teki.md",
+      "title": "Misteri Taman Bunga yang Meminta Jawaban",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.808119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-telegram.md",
+      "title": "Taman Bunga yang Tidak Pernah Mengirim Balasan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.808119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-telepati.md",
+      "title": "Rahasia Bunga Liar dan Pikiran yang Menggelitik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.809142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.809142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tenaga-nuklir.md",
+      "title": "Ketika Taman Bunga Liar Menjadi Solusi Energi Dunia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.810178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-teropong.md",
+      "title": "Misteri Teropong di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.810178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tersandung.md",
+      "title": "Misteri Taman Bunga dan Sepatu yang Licik",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.811208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tidur.md",
+      "title": "Misteri Tidur Siang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.811645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-toko-buku-loak.md",
+      "title": "Misteri Buku Panduan Mengatasi Alam Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.811645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tokoh-figuran.md",
+      "title": "Misteri Keberadaan Bunglon di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.812650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Taman Bunga Liar Menjadi Syarat Kebahagiaan Digital",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.812650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-traktiran.md",
+      "title": "Traktiran Rahasia di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.812650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-traktor.md",
+      "title": "Traktor, Bunga Liar, dan Kompetisi Paling Konyol di Desa Elok",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.814300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-trenggiling.md",
+      "title": "Trenggiling dan Konspirasi Bunga Liar yang Tak Terduga",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.814809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-tulisan-sandi.md",
+      "title": "Misteri Taman Bunga dan Rahasia Tak Terbaca",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.815324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-turis-dari-planet-lain.md",
+      "title": "Turis Alien dan Taman Bunga Liar yang Penuh Kesalahpahaman",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.815324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-udara-pegunungan.md",
+      "title": "Petualangan di Taman Bunga yang Misterius",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.816324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-ukiran-tangan.md",
+      "title": "Misteri Taman dengan Ukiran Tangan Rahasia",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.816834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-vampir.md",
+      "title": "Misteri Mawar Liar dan Vampir yang Kelewat Perfeksionis",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.816834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.816834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-waktu.md",
+      "title": "Misteri Jam Tangan dan Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.818145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-warung-pojok.md",
+      "title": "Kesalahan Strategis di Tengah Bunga dan Kopi",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.818768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Pecinta Taman Bunga Liar dan Rahasia Sang Werewolf",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.818768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-wisata-alam.md",
+      "title": "Wisata Misterius Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.820149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman-bunga-liar-wisata-kota.md",
+      "title": "Liburan yang Membingungkan di Kota Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.820149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-zebra.md",
+      "title": "Misteri Zebra di Taman Bunga Liar",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.820149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "taman-bunga-liar-zombie.md",
+      "title": "Taman Bunga Liar dan Zombie yang Mencintai Kehidupan",
+      "path": "chatgpt/benda/Taman Bunga Liar/taman-bunga-liar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.821630+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1831,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1831,
+  "lastUpdated": "2025-05-09T03:24:18.261504+00:00"
+}

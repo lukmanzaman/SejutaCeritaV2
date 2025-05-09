@@ -1,0 +1,3512 @@
+{
+  "name": "Album Foto",
+  "path": "chatgpt/benda/Album Foto",
+  "files": [
+    {
+      "name": "album-foto-Ayam.md",
+      "title": "Misteri Ayam dalam Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.507361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Balon-Udara.md",
+      "title": "Misteri Album Foto Kakek dan Balon Udara yang Sangat Tidak Sinkron",
+      "path": "chatgpt/benda/Album Foto/album-foto-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.507361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Ban-Bekas.md",
+      "title": "Perburuan Ban Bekas yang Terlupakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.508912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Bantal-Guling.md",
+      "title": "Keajaiban Album Foto Keluarga dan Bantal Guling Legendaris",
+      "path": "chatgpt/benda/Album Foto/album-foto-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.508912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Album Foto yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.509913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Bawang-Putih.md",
+      "title": "Album Foto Keluarga dan Misteri Bawang Putih Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.510314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Bebek.md",
+      "title": "Misteri Album Foto dan Bebek yang Terlalu Pintar",
+      "path": "chatgpt/benda/Album Foto/album-foto-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.510314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Beras.md",
+      "title": "Album Foto yang Terselip di Antara Butiran Nasi",
+      "path": "chatgpt/benda/Album Foto/album-foto-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.511364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Botol-Kaca.md",
+      "title": "Kaca Kenangan dan Misteri Foto Tersembunyi",
+      "path": "chatgpt/benda/Album Foto/album-foto-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.511825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Buku-Catatan.md",
+      "title": "Misteri Album Foto dan Buku Catatan di Ruang Rapat",
+      "path": "chatgpt/benda/Album Foto/album-foto-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.511825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Bunga-Mawar.md",
+      "title": "Rahasia Keluarga di Balik Album Foto dan Bunga Mawar",
+      "path": "chatgpt/benda/Album Foto/album-foto-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.512734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Cendol.md",
+      "title": "Album Foto Misterius dan Kompetisi Cendol Terbesar",
+      "path": "chatgpt/benda/Album Foto/album-foto-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.513219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Cermin.md",
+      "title": "Refleksi Foto dan Kebenaran yang Terbalik",
+      "path": "chatgpt/benda/Album Foto/album-foto-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.513219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Cokelat-Batangan.md",
+      "title": "Rahasia Album Foto dan Cokelat Batangan di Balik Lomba Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.513219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Daftar-belanja.md",
+      "title": "Misteri di Antara Halaman Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.514221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Hilang di Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.514221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Donat.md",
+      "title": "Misteri Album Foto dan Donat Tersangkut di Kulkas",
+      "path": "chatgpt/benda/Album Foto/album-foto-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.515525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Drama-Radio.md",
+      "title": "Album Foto Keluarga yang Mengudara",
+      "path": "chatgpt/benda/Album Foto/album-foto-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.516170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Ember-air.md",
+      "title": "Album Foto Misterius Dan Ember Yang Tidak Sengaja Terkenal",
+      "path": "chatgpt/benda/Album Foto/album-foto-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.516738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Gamelan.md",
+      "title": "Misteri Foto Gamelan yang Tak Berbunyi",
+      "path": "chatgpt/benda/Album Foto/album-foto-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.517298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Gelas.md",
+      "title": "Petualangan Mencetak Kenangan dan Gelas yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.517783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Gudang.md",
+      "title": "Misteri Album Foto di Gudang Tua",
+      "path": "chatgpt/benda/Album Foto/album-foto-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.517783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Halaman-rumah.md",
+      "title": "Misteri Album Foto dan Halaman yang Tak Pernah Beres",
+      "path": "chatgpt/benda/Album Foto/album-foto-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.518785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Ikan-tuna.md",
+      "title": "Misteri Album Foto dan Sekelompok Tuna yang Keterlaluan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.518785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Jalan-Setapak.md",
+      "title": "Album Foto yang Menyimpan Jejak Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.519975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Jam-Dinding.md",
+      "title": "Kronologi Tak Terduga di Balik Album Foto dan Jam Dinding",
+      "path": "chatgpt/benda/Album Foto/album-foto-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.519975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Jendela.md",
+      "title": "Album Foto di Balik Jendela",
+      "path": "chatgpt/benda/Album Foto/album-foto-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.520882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Jeruk.md",
+      "title": "Jeruk yang Menghapus Kenangan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.521445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kacang.md",
+      "title": "Misteri Kacang di Album Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.522126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Kalkulator.md",
+      "title": "Album Foto Misterius dan Kalkulator Ajaib (Tapi Biasa Saja)",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.522948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Kambing.md",
+      "title": "Kambing yang Hanya Tertangkap Kamera",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.523855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Kasur.md",
+      "title": "Kasur yang Mengubah Sejarah Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.523855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kebun-binatang.md",
+      "title": "Misteri Album Foto yang Mengubah Kebun Binatang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.524894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Keju.md",
+      "title": "Keju, Album Foto, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.525480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Kendi-Tanah-Liat.md",
+      "title": "Misteri Foto Buram dan Kendi Warisan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.525967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kentang-Goreng.md",
+      "title": "Album Foto dan Misteri Kentang Goreng yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.526457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kerajinan-tangan.md",
+      "title": "Album Foto Warisan Tante Gertrude dan Seni Kolase yang Melelahkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.526457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Keranjang.md",
+      "title": "Misteri Album Foto di Balik Keranjang Piknik",
+      "path": "chatgpt/benda/Album Foto/album-foto-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.526457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kereta-Api.md",
+      "title": "Misteri Album Foto di Kereta Ekspres Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.527459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kertas.md",
+      "title": "Album Foto yang Mengubah Hidup Karena Kertas Aneh",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.527459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kipas-Angin.md",
+      "title": "Misteri Album Foto yang Membisikkan Rahasia di Balik Kipas Angin",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.528705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kopi-Bubuk.md",
+      "title": "Misteri Album Foto dan Kopi Bubuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.528705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Korek-Api.md",
+      "title": "Album Foto Sang Detektif Korek Api",
+      "path": "chatgpt/benda/Album Foto/album-foto-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.529888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kue-lebaran.md",
+      "title": "Misteri Album Foto dan Kue Lebaran yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.529888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Kunci-Gembok.md",
+      "title": "Misteri Album Foto dan Kunci Gembok di Kota Terkunci",
+      "path": "chatgpt/benda/Album Foto/album-foto-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.530846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Lampu-Minyak.md",
+      "title": "Misteri Keluarga dan Album Foto Terang Benderang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.531418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Lem-Uhu.md",
+      "title": "Misteri Lem Uhu dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.532714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Lilin.md",
+      "title": "Misteri Album Foto dan Lilin Paling Terang Sejarah Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.532714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Lonceng.md",
+      "title": "Album Foto dan Lonceng Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.532714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Madu-Murni.md",
+      "title": "Misteri Album Foto dan Madu Murni di Desa Kebetulan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.533771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Mainan-Anak-anak.md",
+      "title": "Misteri Album Foto dan Dinosaurus Plastik yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Album Foto/album-foto-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.534823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Mangga.md",
+      "title": "Mangga yang Menghapus Kenangan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.534823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Meja.md",
+      "title": "Perburuan Album Foto yang Hilang di Meja yang Salah",
+      "path": "chatgpt/benda/Album Foto/album-foto-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.534823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Menu-sarapan.md",
+      "title": "Album Foto Sarapan Terbaik",
+      "path": "chatgpt/benda/Album Foto/album-foto-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.536081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Mie-Instan.md",
+      "title": "Album Foto Rahasia dan Sepanci Mie Instan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.537243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Nanas-Kaleng.md",
+      "title": "Misteri Keluarga dan Nanas Kaleng",
+      "path": "chatgpt/benda/Album Foto/album-foto-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.537869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Nyamuk.md",
+      "title": "Album Foto Misterius dan Invasi Nyamuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.537869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Obeng.md",
+      "title": "Album Foto Rahasia dan Obeng yang Dilupakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.538841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Oreo.md",
+      "title": "Misteri Album Foto dan Oreo yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.538841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Pakan-Ternak.md",
+      "title": "Lumbung Kenangan: Album Foto dan Pakan Ternak",
+      "path": "chatgpt/benda/Album Foto/album-foto-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.539863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Paku.md",
+      "title": "Album Foto dan Proyek Paku Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.540501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Panci.md",
+      "title": "Kisah Panci Warisan dan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.540998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Patung.md",
+      "title": "Misteri Patung yang Tidak Pernah Difoto",
+      "path": "chatgpt/benda/Album Foto/album-foto-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.541487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Pelelangan.md",
+      "title": "Album Foto yang Dilelang dengan Harga Astronomis",
+      "path": "chatgpt/benda/Album Foto/album-foto-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.542017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Permen-Karet.md",
+      "title": "Album Foto Rahasia dan Permen Karet Legendaris",
+      "path": "chatgpt/benda/Album Foto/album-foto-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.542526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Piring.md",
+      "title": "Kenangan Berpiring",
+      "path": "chatgpt/benda/Album Foto/album-foto-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.542526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Pisang.md",
+      "title": "Misteri Pisang yang Tak Tertandingi",
+      "path": "chatgpt/benda/Album Foto/album-foto-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.542526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa dan Album Foto Liburan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.543866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Roti-Bakar.md",
+      "title": "Album Foto dan Misteri Roti Bakar",
+      "path": "chatgpt/benda/Album Foto/album-foto-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.543866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Roti-Tawar.md",
+      "title": "Rahasia Roti Tawar yang Tidak Pernah Difoto",
+      "path": "chatgpt/benda/Album Foto/album-foto-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.545117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sabun.md",
+      "title": "Album Foto Terkutuk dan Sabun Paling Licin di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.545676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Sandal-Jepit.md",
+      "title": "Misteri Album Foto dan Sandal Jepit Warisan",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.545676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sapi.md",
+      "title": "Misteri Album Foto dan Sapi yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.546669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sapu-Lidi.md",
+      "title": "Misteri Album Foto dan Sapu Lidi",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.546669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Selai-Kacang.md",
+      "title": "Perburuan Album Foto yang Terhenti oleh Selai Kacang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.547868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Selang-Air.md",
+      "title": "Album Foto di Tengah Perang Selang Air",
+      "path": "chatgpt/benda/Album Foto/album-foto-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.547868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Semangka.md",
+      "title": "Misteri Album Foto dan Semangka yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.547868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sendok-garpu.md",
+      "title": "Kenangan Sendok Garpu dan Album Foto Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.549207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sepatu.md",
+      "title": "Sepatu Kulit dan Album Foto yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.549952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Setrika.md",
+      "title": "Misteri Album Foto yang Terbakar Halus",
+      "path": "chatgpt/benda/Album Foto/album-foto-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.550506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Sikat-Gigi.md",
+      "title": "Misteri Album Foto dan Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.551062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sisir.md",
+      "title": "Album Foto Keluarga Besar dan Misteri Sisir Emas",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.551847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sofa.md",
+      "title": "Album Foto yang Hilang di Perut Sofa",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.551847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sosis.md",
+      "title": "Misteri Album Foto dan Sosis yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.551847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Sprei.md",
+      "title": "Misteri Sprei yang Tidak Pernah Tertangkap Kamera",
+      "path": "chatgpt/benda/Album Foto/album-foto-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.553489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Susu-Kaleng.md",
+      "title": "Misteri Album Foto dan Susu Kaleng di Desa Tanjung Serut",
+      "path": "chatgpt/benda/Album Foto/album-foto-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.553489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Tanaman-hias.md",
+      "title": "Pengakuan Tanaman dan Album Foto yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.554754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Tas-Sekolah.md",
+      "title": "Album Foto Misterius dan Tas Sekolah dengan Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.554754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Teh-Hijau.md",
+      "title": "Petualangan Teh Hijau dan Album Foto Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.555691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Telur-Asin.md",
+      "title": "Misteri Album Foto dan Telur Asin yang Memecahkan Rekor",
+      "path": "chatgpt/benda/Album Foto/album-foto-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.556190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Tempe-Bacem.md",
+      "title": "Misteri Album Foto dan Tempe Bacem yang Menggoyang Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.556773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Terompet.md",
+      "title": "Konspirasi Album Foto dan Terompet di Festival Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.557339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dalam Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.557339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Uang-receh.md",
+      "title": "Album Foto dan Misteri Uang Receh Yang Tak Berujung",
+      "path": "chatgpt/benda/Album Foto/album-foto-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.557339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Udang-Goreng.md",
+      "title": "Album Foto Misterius dan Udang Goreng yang Terlalu Serius",
+      "path": "chatgpt/benda/Album Foto/album-foto-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.558495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-Wortel.md",
+      "title": "Misteri Nostalgia dan Wortel yang Tak Terlihat",
+      "path": "chatgpt/benda/Album Foto/album-foto-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.558495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-Yoghurt.md",
+      "title": "Foto Keluarga dan Keajaiban Yoghurt",
+      "path": "chatgpt/benda/Album Foto/album-foto-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.559698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-action-figure.md",
+      "title": "Album Foto Rahasia dan Pasukan Mainan di Loteng",
+      "path": "chatgpt/benda/Album Foto/album-foto-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.559698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-akrobat.md",
+      "title": "Rahasia Akrobat Foto yang Tidak Pernah Tercetak",
+      "path": "chatgpt/benda/Album Foto/album-foto-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.560611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-akuarium.md",
+      "title": "Rahasia Akuarium Kakek dan Album yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Album Foto/album-foto-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.561123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-alien-miskroskopis.md",
+      "title": "Misteri Album Foto dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Album Foto/album-foto-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.561123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-alternatif-dari-internet.md",
+      "title": "Misteri Foto Kakek di Zaman Internet",
+      "path": "chatgpt/benda/Album Foto/album-foto-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.561123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-alun-alun.md",
+      "title": "Misteri Album Foto dan Alun-Alun yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Album Foto/album-foto-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.562499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-alur-cerita.md",
+      "title": "Rahasia Cerdas di Balik Album Foto yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Album Foto/album-foto-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.562499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-anggota-DPR.md",
+      "title": "Album Foto yang Mengungkap Rahasia Anggota DPR",
+      "path": "chatgpt/benda/Album Foto/album-foto-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.563600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-angin-ribut.md",
+      "title": "Misteri Album Foto yang Memancing Angin Ribut",
+      "path": "chatgpt/benda/Album Foto/album-foto-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.563600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-angin.md",
+      "title": "Badai Kenangan dan Foto yang Tertukar",
+      "path": "chatgpt/benda/Album Foto/album-foto-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.564653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-anjing-laut.md",
+      "title": "Misteri Album Foto dan Anjing Laut yang Terlalu Bersahabat",
+      "path": "chatgpt/benda/Album Foto/album-foto-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.565207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-arsip-digital.md",
+      "title": "Arsip Digital dan Album Foto yang Mengungkap Kebenaran Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.565207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Album Kenangan yang Terlalu Rapi",
+      "path": "chatgpt/benda/Album Foto/album-foto-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.566323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-asam-cuka.md",
+      "title": "Rahasia Besar di Balik Album Foto dan Asam Cuka",
+      "path": "chatgpt/benda/Album Foto/album-foto-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.566323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Album Foto Perjalanan Waktu Asuransi Kucing",
+      "path": "chatgpt/benda/Album Foto/album-foto-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.566323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-audisi-superhero.md",
+      "title": "Musuh Superhero Adalah Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.567604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-awan-mendung.md",
+      "title": "Album Foto yang Tertukar dengan Awan Mendung",
+      "path": "chatgpt/benda/Album Foto/album-foto-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.567604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Album Foto Kakek",
+      "path": "chatgpt/benda/Album Foto/album-foto-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.568607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-badai-salju.md",
+      "title": "Album Foto Keluarga yang Mengatur Cuaca",
+      "path": "chatgpt/benda/Album Foto/album-foto-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.568607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bajak-laut.md",
+      "title": "Misteri Album Foto Kapten Palung",
+      "path": "chatgpt/benda/Album Foto/album-foto-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.568607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-baju-baru.md",
+      "title": "Album Foto dan Rahasia Baju Baru",
+      "path": "chatgpt/benda/Album Foto/album-foto-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.569817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-baju-bekas.md",
+      "title": "Misteri Albumnya Bukan Main",
+      "path": "chatgpt/benda/Album Foto/album-foto-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.569817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-baju-hazmat.md",
+      "title": "Misteri Album Foto Penyintas yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.569817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bakso.md",
+      "title": "Keajaiban Album Foto Bakso",
+      "path": "chatgpt/benda/Album Foto/album-foto-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.570819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-balsem-gosok.md",
+      "title": "Misteri Album Foto dan Balsem Gosok yang Menggelikan",
+      "path": "chatgpt/benda/Album Foto/album-foto-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.570819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-banjir.md",
+      "title": "Petualangan Album Foto yang Melewati Banjir",
+      "path": "chatgpt/benda/Album Foto/album-foto-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.572246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Keajaiban Album Foto dan Sendok Lipat yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Album Foto/album-foto-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.572828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-barang-retro.md",
+      "title": "Misteri Album Foto dan Kulkas Retro",
+      "path": "chatgpt/benda/Album Foto/album-foto-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.573381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-barang-teraneh-yang-dijual-online.md",
+      "title": "Lelang Barang Mustahil dan Album Foto Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.573941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bayangan.md",
+      "title": "Bayangan yang Selalu Terlambat",
+      "path": "chatgpt/benda/Album Foto/album-foto-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.573941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bedak-talkum.md",
+      "title": "Album Foto Keluarga dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Album Foto/album-foto-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.575032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bekal-makanan.md",
+      "title": "Album Foto dan Bekal yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Album Foto/album-foto-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.575032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bekal-piknik.md",
+      "title": "Piknik yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Album Foto/album-foto-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.575032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-belalang.md",
+      "title": "Belalang dan Memori yang Terlewat",
+      "path": "chatgpt/benda/Album Foto/album-foto-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.576249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-belanja-bulanan.md",
+      "title": "Album Foto dan Kupon Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.576960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-benda-luar-angkasa-supermassive.md",
+      "title": "Album Foto dan Black Hole di Dekat Toko Kelontong",
+      "path": "chatgpt/benda/Album Foto/album-foto-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.577546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-berenang.md",
+      "title": "Misteri Kolam Renang dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.578307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-berita-dunia.md",
+      "title": "Album Foto yang Mengubah Berita Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.578307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-berjalan-mundur.md",
+      "title": "Album Foto dan Seni Berjalan Mundur yang Melampaui Logika",
+      "path": "chatgpt/benda/Album Foto/album-foto-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.578307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-berkedip.md",
+      "title": "Misteri Album Foto dan Kedipan yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.579728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-berkemah.md",
+      "title": "Misteri Album Foto yang Mengungkap Rahasia Tenda",
+      "path": "chatgpt/benda/Album Foto/album-foto-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.580805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-berkeringat.md",
+      "title": "Album Foto Misterius dan Peluh yang Tak Ada Habisnya",
+      "path": "chatgpt/benda/Album Foto/album-foto-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.582010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-berlari.md",
+      "title": "Album Foto dan Lari Marathon yang Tidak Sengaja",
+      "path": "chatgpt/benda/Album Foto/album-foto-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.582948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bernyanyi.md",
+      "title": "Album Foto Penyanyi Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.583960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bersih-bersih-mingguan.md",
+      "title": "Album Foto dan Debu Insiden Hari Minggu",
+      "path": "chatgpt/benda/Album Foto/album-foto-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.583960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bersin.md",
+      "title": "Album Foto Misterius dan Bersin yang Mengubah Nasib",
+      "path": "chatgpt/benda/Album Foto/album-foto-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.586247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-beruang.md",
+      "title": "Terjebak Dalam Album Kenangan Beruang",
+      "path": "chatgpt/benda/Album Foto/album-foto-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.587045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bicara-cepat.md",
+      "title": "Misteri Album Foto dan Seni Bicara Cepat",
+      "path": "chatgpt/benda/Album Foto/album-foto-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.587989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bintang-jatuh.md",
+      "title": "Album Foto dan Bintang Jatuh: Sebuah Petualangan Absurd",
+      "path": "chatgpt/benda/Album Foto/album-foto-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.588970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bintang-laut.md",
+      "title": "Misteri Album Foto Keluarga dan Bintang Laut Terbesar di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.589543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-biografi.md",
+      "title": "Misteri Album Foto yang Mengubah Biografi",
+      "path": "chatgpt/benda/Album Foto/album-foto-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.589543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bioluminescence.md",
+      "title": "Klub Foto Malam yang Menyala",
+      "path": "chatgpt/benda/Album Foto/album-foto-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.590545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-biskuit.md",
+      "title": "Album Foto Biskuit yang Menyimpan Semua Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.590545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bisnis-kripto-abal-abal.md",
+      "title": "Skema Pensiun di Balik Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.591549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bola-plastik.md",
+      "title": "Bola Plastik dan Album Foto Kenangan yang Terlalu Serius",
+      "path": "chatgpt/benda/Album Foto/album-foto-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.592582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-bonus-pembelian.md",
+      "title": "Bonus Tak Terduga di Toko Barang Antik",
+      "path": "chatgpt/benda/Album Foto/album-foto-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.592582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-buah-ara.md",
+      "title": "Rahasia Album Foto dan Buah Ara di Kantor Desa Paling Absurd",
+      "path": "chatgpt/benda/Album Foto/album-foto-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.593848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-buah-labu.md",
+      "title": "Album Misteri dan Labu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.593848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-buah-segar.md",
+      "title": "Misteri Album Foto Berisi Buah-Buahan Segar",
+      "path": "chatgpt/benda/Album Foto/album-foto-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.594852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-budaya-amerika-americana.md",
+      "title": "Misteri Album Foto Paman Clyde",
+      "path": "chatgpt/benda/Album Foto/album-foto-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.595882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-budaya-jepang.md",
+      "title": "Misteri Album Foto yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Album Foto/album-foto-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.595882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-budaya-mesir-kuno.md",
+      "title": "Misteri Album Foto dan Kertas Papirus yang Tertukar",
+      "path": "chatgpt/benda/Album Foto/album-foto-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.596920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-budaya-mesopotamia-kuno.md",
+      "title": "Album Foto Rahasia Raja Hammurabi",
+      "path": "chatgpt/benda/Album Foto/album-foto-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.598122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-budaya-viking.md",
+      "title": "Saga Album Foto Hildebrand yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.598656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Pemakaian Album Foto untuk Kehidupan yang Lebih Rumit",
+      "path": "chatgpt/benda/Album Foto/album-foto-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.599224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-bulan-purnama.md",
+      "title": "Album Foto Rahasia di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Album Foto/album-foto-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.599787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-burung-bangau.md",
+      "title": "Misteri Album Foto dan Burung Bangau yang Bermasalah",
+      "path": "chatgpt/benda/Album Foto/album-foto-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.599787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-burung-merak.md",
+      "title": "Misteri Album Foto Burung Merak yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.600744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-burung-merpati-pos.md",
+      "title": "Album Rahasia dan Konferensi Merpati Pos",
+      "path": "chatgpt/benda/Album Foto/album-foto-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.600744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-burung-pemakan-bangkai.md",
+      "title": "Komunitas Album Foto dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Album Foto/album-foto-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.601948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-burung-unta.md",
+      "title": "Rahasia Album Foto Keluarga dan Burung Unta yang Menghilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.602533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-cabai.md",
+      "title": "Misteri Pedas di Balik Album Kenangan",
+      "path": "chatgpt/benda/Album Foto/album-foto-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.602533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-catatan-kecil.md",
+      "title": "Misteri Album Foto Kakek dan Catatan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Album Foto/album-foto-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.603520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-cegukan.md",
+      "title": "Album Foto Misterius dan Cegukan yang Mengganggu",
+      "path": "chatgpt/benda/Album Foto/album-foto-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.604015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kehebohan Album Foto Penuh \"Silsilah Gandalf\"",
+      "path": "chatgpt/benda/Album Foto/album-foto-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.604609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-cerita-pendek.md",
+      "title": "Album Foto Keluarga dan Misteri Kakek Berkumis",
+      "path": "chatgpt/benda/Album Foto/album-foto-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.604609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-cerobong-asap.md",
+      "title": "Album Foto Rahasia di Puncak Cerobong Asap",
+      "path": "chatgpt/benda/Album Foto/album-foto-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.604609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kenangan yang Meleleh di Mulut",
+      "path": "chatgpt/benda/Album Foto/album-foto-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.606130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-danau.md",
+      "title": "Misteri Album Foto dan Danau dengan Bebek yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Album Foto/album-foto-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.606649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-daur-ulang.md",
+      "title": "Klub Album Foto Daur Ulang dan Misteri Kartu Nama",
+      "path": "chatgpt/benda/Album Foto/album-foto-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.607190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-desain-font.md",
+      "title": "Tipografi Nostalgia: Misteri di Balik Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.607751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-desain-logo.md",
+      "title": "Album Foto dan Logo yang Terlalu Tersinkronisasi",
+      "path": "chatgpt/benda/Album Foto/album-foto-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.607751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-dinding-tembok.md",
+      "title": "Misteri Di Balik Album Foto dan Tembok Tua",
+      "path": "chatgpt/benda/Album Foto/album-foto-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.608705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-donasisumbangan.md",
+      "title": "Donasi Amal Album Foto Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.608705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-dosen-filsafat.md",
+      "title": "Album Foto yang Mengubah Makna Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.608705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-drama-berseri.md",
+      "title": "Album Foto yang Menguak Drama Berseri",
+      "path": "chatgpt/benda/Album Foto/album-foto-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.610134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-drama-sekolah.md",
+      "title": "Misteri Album Foto dan Audisi Drama Sekolah",
+      "path": "chatgpt/benda/Album Foto/album-foto-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.610134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-drum-alat-musik.md",
+      "title": "Kompetisi Album Foto dan Drum: Sebuah Fenomena Lokal yang Menyedot Perhatian Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.611511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-ekonomi-global.md",
+      "title": "Album Foto Keluarga yang Menyelamatkan Ekonomi Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.612033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-ensiklopedia.md",
+      "title": "Misteri Album Foto yang Tidak Konsisten",
+      "path": "chatgpt/benda/Album Foto/album-foto-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.612412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-es-krim.md",
+      "title": "Proyek Foto Es Krim dan Misteri Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.613079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-es-teh.md",
+      "title": "Misteri Album Foto dan Es Teh yang Ingin Jadi Detektif",
+      "path": "chatgpt/benda/Album Foto/album-foto-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.613079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-etalase-toko.md",
+      "title": "Album Foto dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Album Foto/album-foto-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.614161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-fairytaledongeng.md",
+      "title": "Album Foto Ajaib dan Dongeng yang Menyebalkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.614161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-fans-club.md",
+      "title": "Klub Penggemar dan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.614161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-fenomena-pasang-surut.md",
+      "title": "Album Foto Misterius dan Pasang Surut Terselubung",
+      "path": "chatgpt/benda/Album Foto/album-foto-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.615587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-film-berbiaya-murah.md",
+      "title": "Album Foto Misterius Produksi Film Murahan",
+      "path": "chatgpt/benda/Album Foto/album-foto-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.615587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-film-kartun.md",
+      "title": "Misteri Album Foto Sang Animator",
+      "path": "chatgpt/benda/Album Foto/album-foto-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.616635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-firaun-mesir.md",
+      "title": "Misteri Album Foto Keluarga Ramses",
+      "path": "chatgpt/benda/Album Foto/album-foto-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.617184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-fosil.md",
+      "title": "Misteri Fosil dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.617755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-funitur-jenis-baru.md",
+      "title": "Penemuan Sofa yang Mengingat Segalanya",
+      "path": "chatgpt/benda/Album Foto/album-foto-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.617755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-galaksi-bintang.md",
+      "title": "Album Foto Kosmis yang Memusingkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.617755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-game-komputer.md",
+      "title": "Foto Keluarga dan Cheat Level 99",
+      "path": "chatgpt/benda/Album Foto/album-foto-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.619167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gang-kecil.md",
+      "title": "Misteri Album Foto di Gang Buntu",
+      "path": "chatgpt/benda/Album Foto/album-foto-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.619983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-garam-himalaya.md",
+      "title": "Misteri Album Foto dan Garam Himalaya",
+      "path": "chatgpt/benda/Album Foto/album-foto-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.620503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gas-mulia.md",
+      "title": "Kejadian Aneh di Klub Kolektor Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.621058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-gaun-malam.md",
+      "title": "Misteri Album Foto dan Gaun Malam yang Tak Pernah Dipakai",
+      "path": "chatgpt/benda/Album Foto/album-foto-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.621563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gaya-hidup-alternatif.md",
+      "title": "Album Foto Kakek dan Klub Pengolah Limbah",
+      "path": "chatgpt/benda/Album Foto/album-foto-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.622133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-gaya-potongan-rambut.md",
+      "title": "Misteri di Balik Album Foto Rambut Masa Lalu",
+      "path": "chatgpt/benda/Album Foto/album-foto-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.622133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-gedung-bertingkat.md",
+      "title": "Misteri Album Foto di Lantai Ke-37",
+      "path": "chatgpt/benda/Album Foto/album-foto-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.623171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gelembung-sabun.md",
+      "title": "Album Foto dan Misteri Gelembung Sabun",
+      "path": "chatgpt/benda/Album Foto/album-foto-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.623171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-geografi.md",
+      "title": "Misteri Album Foto Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.623171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-gerakan-lambat.md",
+      "title": "Klub Kolektor Momen Lambat",
+      "path": "chatgpt/benda/Album Foto/album-foto-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.624590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gerhana-bulan.md",
+      "title": "Misteri Gerhana dan Album Foto Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.624590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gerimis.md",
+      "title": "Album Foto Gerimis dan Misteri Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.624590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gitar.md",
+      "title": "Album Foto Rahasia dan Gitar yang Tidak Biasa",
+      "path": "chatgpt/benda/Album Foto/album-foto-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.626101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.626101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-gosip-selebriti.md",
+      "title": "Album Foto Rahasia dan Gosip yang Mengguncang",
+      "path": "chatgpt/benda/Album Foto/album-foto-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.627498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-gunung-berapi.md",
+      "title": "Album Foto Misterius dan Gunung Berapi yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Album Foto/album-foto-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.627498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-halilintar.md",
+      "title": "Album Foto Misterius dan Halilintar yang Suka Usil",
+      "path": "chatgpt/benda/Album Foto/album-foto-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.628615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-halte-bus.md",
+      "title": "Album Foto Rahasia di Halte Bus",
+      "path": "chatgpt/benda/Album Foto/album-foto-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.628615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-hantu.md",
+      "title": "Misteri Album Foto Dan Hantu Penata Gaya Rambut",
+      "path": "chatgpt/benda/Album Foto/album-foto-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.629742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-harapan.md",
+      "title": "Klub Misteri Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.629742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-harmonika.md",
+      "title": "Misteri Album Foto yang Bersiul",
+      "path": "chatgpt/benda/Album Foto/album-foto-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.630707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-harta-karun.md",
+      "title": "Album Foto dan Harta Karun Rahasia Paman Guntur",
+      "path": "chatgpt/benda/Album Foto/album-foto-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.631280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-helm.md",
+      "title": "Pertemuan Tak Terduga di Klub Koleksi Helm",
+      "path": "chatgpt/benda/Album Foto/album-foto-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.631803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-hewan-purba.md",
+      "title": "Album Foto Misterius di Fosilarium Keluarga Muntahir",
+      "path": "chatgpt/benda/Album Foto/album-foto-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.631803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-hujan-es.md",
+      "title": "Album Foto yang Hampir Merusak Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.631803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-hukum-fisika.md",
+      "title": "Album Foto dan Hukum Gravitasi yang Tidak Berkompromi",
+      "path": "chatgpt/benda/Album Foto/album-foto-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.633228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Album Foto dan Huruf-Huruf yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.633228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-hutan-lebat.md",
+      "title": "Misteri Album Foto yang Tak Pernah Lengkap",
+      "path": "chatgpt/benda/Album Foto/album-foto-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.633228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-hutan-yang-lebat.md",
+      "title": "Album Foto Misterius di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Album Foto/album-foto-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.634720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ikan-asin.md",
+      "title": "Album Foto Ikan Asin yang Mengubah Nasib",
+      "path": "chatgpt/benda/Album Foto/album-foto-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.634720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-ikan-hias.md",
+      "title": "Album Foto dan Misteri Ikan Hias yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.635572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ikan-hiu.md",
+      "title": "Misteri Album Foto Hiu yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Album Foto/album-foto-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.636193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ikan-mas.md",
+      "title": "Misteri Album Foto dan Rahasia Kolam Emas",
+      "path": "chatgpt/benda/Album Foto/album-foto-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.636761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-isi-dompet.md",
+      "title": "Misteri Album Foto dan Dompet yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.637341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-isi-kulkas.md",
+      "title": "Perburuan Foto yang Hilang di Antara Brokoli dan Mayones",
+      "path": "chatgpt/benda/Album Foto/album-foto-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.637341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-isyarat-tangan.md",
+      "title": "Album Foto Misterius dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.637341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-iuran-warga.md",
+      "title": "Misteri Album Foto Dan Sekretaris RT Berwajah Dua",
+      "path": "chatgpt/benda/Album Foto/album-foto-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.638723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-jalan-buntu.md",
+      "title": "Album Foto Penyesat dan Jalan Buntu yang Tidak Bersalah",
+      "path": "chatgpt/benda/Album Foto/album-foto-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.639500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-jasa-pencucian.md",
+      "title": "Misteri Detergen dan Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.639884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Album Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.640652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-joged-dangdut.md",
+      "title": "Album Foto dan Joged Dangdut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.641170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-junk-food.md",
+      "title": "Potret Saus Keju yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.641170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kabut-tebal.md",
+      "title": "Album Kenangan Total Asap",
+      "path": "chatgpt/benda/Album Foto/album-foto-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.641170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kacamata-baca.md",
+      "title": "Album Foto yang Tidak Ada di Tempatnya",
+      "path": "chatgpt/benda/Album Foto/album-foto-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.642656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kacamata.md",
+      "title": "Album Foto Misterius dan Kacamata Jenius",
+      "path": "chatgpt/benda/Album Foto/album-foto-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.642656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kaligrafi.md",
+      "title": "Album Foto Keluarga dan Seni Kaligrafi yang Menyesatkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.643923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kamus.md",
+      "title": "Misteri Kamus Bergambar",
+      "path": "chatgpt/benda/Album Foto/album-foto-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.644440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kantin-sekolah.md",
+      "title": "Misteri Album Foto Kantin yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Album Foto/album-foto-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.644984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kantong-baju.md",
+      "title": "Misteri Album Foto di Kantong Baju",
+      "path": "chatgpt/benda/Album Foto/album-foto-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.645595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kapal-karam.md",
+      "title": "Misteri Album Foto dan Kapal Karam",
+      "path": "chatgpt/benda/Album Foto/album-foto-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.646106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Album Foto yang Tak Sengaja Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.646674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Album Kenangan yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.646674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-karakter-NPC.md",
+      "title": "Album Foto yang Mengungkapkan Kepribadian NPC",
+      "path": "chatgpt/benda/Album Foto/album-foto-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.647886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kaset-pita.md",
+      "title": "Misi Mustahil: Menghidupkan Kenangan yang Salah",
+      "path": "chatgpt/benda/Album Foto/album-foto-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.648432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-keadaan-distopia.md",
+      "title": "Album Foto Terakhir di Dunia yang Berisi Hal-Hal Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.649012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-keadaan-utopia.md",
+      "title": "Album Foto yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Album Foto/album-foto-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.649527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kebahagiaan.md",
+      "title": "Misteri Album Foto dan Kebahagiaan yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.650091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kebijakan-pajak-baru.md",
+      "title": "Pajak Kenangan dan Album Foto Terlarang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.650607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kebingungan.md",
+      "title": "Album Foto Misterius di Meja Tamu",
+      "path": "chatgpt/benda/Album Foto/album-foto-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.650607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kebosanan.md",
+      "title": "Misteri Kebosanan dan Album Foto yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Album Foto/album-foto-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.650607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kebun-sayur.md",
+      "title": "Misteri Album Foto dan Zucchini yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.652211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kecambah.md",
+      "title": "Misteri Foto Berbunga di Desa Garnish",
+      "path": "chatgpt/benda/Album Foto/album-foto-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.652732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kedinginan.md",
+      "title": "Album Foto Beku dan Misteri Jaket Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.653235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kegalauan.md",
+      "title": "Album Foto dan Kegalauan di Tengah Parade Keluarga Absurd",
+      "path": "chatgpt/benda/Album Foto/album-foto-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.653821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kegiatan-merambah-pantai.md",
+      "title": "Misteri Foto dan Kerang yang Melampaui Logika Pantai",
+      "path": "chatgpt/benda/Album Foto/album-foto-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.654395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kehabisan-persediaan.md",
+      "title": "Klub Pecinta Album Foto yang Hampir Kehabisan Segalanya",
+      "path": "chatgpt/benda/Album Foto/album-foto-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.654884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kehausan.md",
+      "title": "Album Foto dan Kehausan yang Melampaui Nalar",
+      "path": "chatgpt/benda/Album Foto/album-foto-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.655893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kehidupan-santai.md",
+      "title": "Album Foto yang Selalu Muncul di Waktu yang Salah",
+      "path": "chatgpt/benda/Album Foto/album-foto-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.655893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kekenyangan.md",
+      "title": "Album Foto Keluarga dan Misteri Perut Tak Berujung",
+      "path": "chatgpt/benda/Album Foto/album-foto-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.655893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kelaparan.md",
+      "title": "Album Foto Keluarga dan Rahasia Kentang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.657280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kelelawar.md",
+      "title": "Album Foto Rahasia Koloni Kelelawar",
+      "path": "chatgpt/benda/Album Foto/album-foto-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.657280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kelomanghermit-crab.md",
+      "title": "Album Foto Rahasia Kelomang Fredrik",
+      "path": "chatgpt/benda/Album Foto/album-foto-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.658455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kendang-alat-musik.md",
+      "title": "Album Foto yang Menyimpan Kendang Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.659260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kepanasan.md",
+      "title": "Album Foto Panas Dingin di Tengah Kemarau",
+      "path": "chatgpt/benda/Album Foto/album-foto-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.659782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kepiting.md",
+      "title": "Album Foto Rahasia Kepiting dan Misteri Cangkang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.660334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Album Foto dan Kerang Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.660334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-keripik.md",
+      "title": "Misteri Album Foto dan Keripik Kentang yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.660334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kerupuk.md",
+      "title": "Misteri Album Foto dan Kerupuk yang Terlalu Serius",
+      "path": "chatgpt/benda/Album Foto/album-foto-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.661986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kesepian.md",
+      "title": "Album Foto dan Misteri Pria yang Selalu Sendirian",
+      "path": "chatgpt/benda/Album Foto/album-foto-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.662511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kisah-petualangan.md",
+      "title": "Rahasia Foto yang Terlalu Jujur",
+      "path": "chatgpt/benda/Album Foto/album-foto-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.662511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kliping-berita.md",
+      "title": "Album Foto yang Berujung pada Aksi Penyelamatan Dunia yang Aneh",
+      "path": "chatgpt/benda/Album Foto/album-foto-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.663440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-koboi.md",
+      "title": "Koboi yang Melawan Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.663440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-koleksi-perangko.md",
+      "title": "Misteri Album Foto dan Perangko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.664443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kombinasi-warna.md",
+      "title": "Album Foto Misterius dan Diktator Warna",
+      "path": "chatgpt/benda/Album Foto/album-foto-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.664443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-komputer-kuantum.md",
+      "title": "Misteri Album Foto yang Mengubah Hidup dengan Komputer Kuantum",
+      "path": "chatgpt/benda/Album Foto/album-foto-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.664443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kopi-instan.md",
+      "title": "Album Foto dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Album Foto/album-foto-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.665730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kosmetik.md",
+      "title": "Album Foto Misterius dan Riasan yang Mengubah Wajah",
+      "path": "chatgpt/benda/Album Foto/album-foto-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.665730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kota-bawah-tanah.md",
+      "title": "Album Foto dan Misteri Keluarga di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Album Foto/album-foto-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.666828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kriteria-barang-mewah.md",
+      "title": "Album Foto Eksekutif dan Sepatu Kulit Unicorn",
+      "path": "chatgpt/benda/Album Foto/album-foto-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.667393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kuda-terbang.md",
+      "title": "Album Foto Misterius dan Kuda Terbang yang Tidak Berbahagia",
+      "path": "chatgpt/benda/Album Foto/album-foto-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.667962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kuliner-ekstrim.md",
+      "title": "Festival Album Kuliner Ekstrim: Potret dari Piring yang Mustahil",
+      "path": "chatgpt/benda/Album Foto/album-foto-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.667962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kunang-kunang.md",
+      "title": "Album Foto Rahasia Keluarga dan Konspirasi Kunang-Kunang",
+      "path": "chatgpt/benda/Album Foto/album-foto-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.669161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-kura-kura.md",
+      "title": "Misteri Foto Hilang dan Seekor Kura-Kura",
+      "path": "chatgpt/benda/Album Foto/album-foto-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.669161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-kursi-yg-nyaman.md",
+      "title": "Kenyamanan, Album Foto, dan Misteri Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.670163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lagu-pengantar-tidur.md",
+      "title": "Album Foto Rahasia dan Lagu Pengantar Tidur yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Album Foto/album-foto-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.670163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-lampu-hemat-energi.md",
+      "title": "Misteri Album Foto dan Lampu Super Hemat",
+      "path": "chatgpt/benda/Album Foto/album-foto-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.670163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lapangan-kosong.md",
+      "title": "Perburuan Foto yang Hilang di Lapangan Kosong",
+      "path": "chatgpt/benda/Album Foto/album-foto-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.671605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lauk-pauk.md",
+      "title": "Album Foto Rahasia dan Dilema Lauk Pauk",
+      "path": "chatgpt/benda/Album Foto/album-foto-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.672353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-laut-dalam.md",
+      "title": "Misteri Album Foto yang Tercebur ke Laut Dalam",
+      "path": "chatgpt/benda/Album Foto/album-foto-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.672353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lelucon.md",
+      "title": "Album Foto yang Menertawakan Semua Orang",
+      "path": "chatgpt/benda/Album Foto/album-foto-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.672353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lemari-besi.md",
+      "title": "Misteri Album Foto yang Dilindungi Lemari Besi",
+      "path": "chatgpt/benda/Album Foto/album-foto-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.673609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-libur-panjang.md",
+      "title": "Libur Panjang yang Diabadikan dengan Kesalahan",
+      "path": "chatgpt/benda/Album Foto/album-foto-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.673609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lorong-bawah-tanah.md",
+      "title": "Misteri Album Foto yang Mengubah Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Album Foto/album-foto-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.674612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lukisan-abstrak.md",
+      "title": "Misteri di Balik Pigmen yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.674612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lukisan-gua.md",
+      "title": "Album Foto Kakek dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Album Foto/album-foto-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.675934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Album Foto Kakek yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.676453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-lupa.md",
+      "title": "Album Foto dan Misteri Lupa yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.677039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-makan.md",
+      "title": "Rahasia Album Foto Restoran Tertutup",
+      "path": "chatgpt/benda/Album Foto/album-foto-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.677641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-makanan-fermentasi.md",
+      "title": "Album Foto Rahasia dan Misteri Fermentasi",
+      "path": "chatgpt/benda/Album Foto/album-foto-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.678155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-mandi.md",
+      "title": "Kebingungan di Antara Album Foto dan Sabun",
+      "path": "chatgpt/benda/Album Foto/album-foto-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.678781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-manusia-masa-depan.md",
+      "title": "Album Foto Masa Depan yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.678781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-manusia-purba.md",
+      "title": "Album Foto yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Album Foto/album-foto-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.678781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-marketing.md",
+      "title": "Strategi Marketing Album Foto yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Album Foto/album-foto-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.680283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-martabak.md",
+      "title": "Misteri Album Foto di Balik Penjual Martabak",
+      "path": "chatgpt/benda/Album Foto/album-foto-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.680820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mata-uang-kuno.md",
+      "title": "Misteri Foto Keluarga yang Mengandung Kode Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.681381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-matahari-terbenam.md",
+      "title": "Ketika Album Foto Membuat Matahari Terbenam Berpikir Dua Kali",
+      "path": "chatgpt/benda/Album Foto/album-foto-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.681903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-matahari-terbit.md",
+      "title": "Misteri Album Foto Saat Matahari Terbit",
+      "path": "chatgpt/benda/Album Foto/album-foto-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.682411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-matematika.md",
+      "title": "Misteri Album Foto Matematika dan Kejadian Tak Terduga di Festival Catur",
+      "path": "chatgpt/benda/Album Foto/album-foto-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.682780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-memasak.md",
+      "title": "Resep Rahasia dari Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.682780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-membaca-terbalik.md",
+      "title": "Misteri Album Foto yang Membaca Terbalik",
+      "path": "chatgpt/benda/Album Foto/album-foto-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.683782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-membaca.md",
+      "title": "Misteri Album Foto dan Klub Membaca Paling Gagal di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.683782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mengantuk.md",
+      "title": "Misteri Foto-Foto yang Terlalu Biasa",
+      "path": "chatgpt/benda/Album Foto/album-foto-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.684894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mengetik.md",
+      "title": "Album Foto dan Misteri Tulisan yang Menghilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.685427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-menguap-ngantuk.md",
+      "title": "Album Foto dan Fenomena Menguap Berantai",
+      "path": "chatgpt/benda/Album Foto/album-foto-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.685951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mental-baja.md",
+      "title": "Kenangan Besi: Album Foto yang Membentuk Jiwa Baja",
+      "path": "chatgpt/benda/Album Foto/album-foto-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.686492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-mikroskop.md",
+      "title": "Misteri Album Foto dan Mikroskop di Balai Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.687062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mimpi-buruk.md",
+      "title": "Misteri Album Foto yang Mengguncang Tidur Nyenyak",
+      "path": "chatgpt/benda/Album Foto/album-foto-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.687634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mimpi.md",
+      "title": "Album Foto yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Album Foto/album-foto-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.687634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-miniatur-hewan-plastik.md",
+      "title": "Misteri di Balik Album Foto dan Hewan Plastik",
+      "path": "chatgpt/benda/Album Foto/album-foto-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.688649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-minuman-non-alkohol.md",
+      "title": "Pesta Kenangan dan Teh Hijau Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.688649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-minuman-soda.md",
+      "title": "Album Foto dan Minuman Soda yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.689697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-minyak-angin.md",
+      "title": "Misteri Foto Minyak Angin",
+      "path": "chatgpt/benda/Album Foto/album-foto-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.690704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Album Foto dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Album Foto/album-foto-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.690704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-msg-monosodium-glutamat.md",
+      "title": "Misteri Album Foto dan Rahasia Rasa Sedap",
+      "path": "chatgpt/benda/Album Foto/album-foto-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.691911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-mumi-mesir.md",
+      "title": "Mumi Mesir di Antara Lembar Kenangan",
+      "path": "chatgpt/benda/Album Foto/album-foto-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.691911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-musik-instrumental.md",
+      "title": "Harmoni Nostalgia yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.693019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-musim-gugur.md",
+      "title": "Album Foto dan Misteri Musim Gugur",
+      "path": "chatgpt/benda/Album Foto/album-foto-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.693019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-nada-musik.md",
+      "title": "Konser Album Foto dan Penemuan Nada yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.694023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-nafsu-makan.md",
+      "title": "Rahasia Album Foto dan Restoran dengan Porsi Tak Terlihat",
+      "path": "chatgpt/benda/Album Foto/album-foto-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.694023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-nasi.md",
+      "title": "Nasi dan Album Foto Kenangan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Album Foto/album-foto-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.695087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-naskah-kuno.md",
+      "title": "Misteri Foto Liburan dan Naskah Kuno dari Laci Kakek",
+      "path": "chatgpt/benda/Album Foto/album-foto-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.695087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-nelayan.md",
+      "title": "Album Foto Rahasia dan Nelayan yang Lupa Pulang",
+      "path": "chatgpt/benda/Album Foto/album-foto-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.696125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-nostalgia.md",
+      "title": "Kenangan yang Tertukar",
+      "path": "chatgpt/benda/Album Foto/album-foto-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.696125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-novel-klasik.md",
+      "title": "Misteri Album Foto yang Mengubah Jalur Literasi",
+      "path": "chatgpt/benda/Album Foto/album-foto-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.696125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-obat-batuk-sirup.md",
+      "title": "Album Foto Sirup dan Misteri Obat Batuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.697485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-obat-nyamuk.md",
+      "title": "Album Foto yang Mengandung Aroma Obat Nyamuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.697485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-olahraga-tinju.md",
+      "title": "Juara Tinju dan Album Keluarga Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.698803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-otak-yang-cerdas.md",
+      "title": "Petualangan Foto dan Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Album Foto/album-foto-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.698803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Album Foto Misterius dan Kejuaraan Pacuan Kura-Kura",
+      "path": "chatgpt/benda/Album Foto/album-foto-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.699837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-papan-reklame.md",
+      "title": "Misteri Album Foto yang Beriklan",
+      "path": "chatgpt/benda/Album Foto/album-foto-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.699837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-paracetamol.md",
+      "title": "Misteri Album Foto dan Paracetamol yang Hilang di Kantor Kelurahan",
+      "path": "chatgpt/benda/Album Foto/album-foto-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.701046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pasar-tradisional.md",
+      "title": "Misteri Album Foto Pasar Tradisional",
+      "path": "chatgpt/benda/Album Foto/album-foto-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.701571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pedang-plastik.md",
+      "title": "Album Legenda dan Duel yang Terlupakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.701571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pejalan-kaki.md",
+      "title": "Misteri Album Foto dan Pejalan Kaki yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Album Foto/album-foto-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.702806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pelangi-sore.md",
+      "title": "Album Foto Misterius dan Klub Pengamat Pelangi",
+      "path": "chatgpt/benda/Album Foto/album-foto-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.702806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pembaca-berita.md",
+      "title": "Album Foto Misterius dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Album Foto/album-foto-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.702806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-penemuan-bersejarah.md",
+      "title": "Album Foto Kakek dan Misteri Potongan Batu Rosetta",
+      "path": "chatgpt/benda/Album Foto/album-foto-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.704215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pengetahuan-trivia.md",
+      "title": "Misteri Album Foto dan Klub Trivia Minggu Ketiga",
+      "path": "chatgpt/benda/Album Foto/album-foto-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.705566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-penggemukan-ternak.md",
+      "title": "Album Foto dan Misteri Sapi Gemuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.705566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-penghuni-apartemen.md",
+      "title": "Misteri Album Foto Hilang dan Penghuni Apartemen Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.706567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-penghuni-gua.md",
+      "title": "Misteri Album Foto dan Klub Rekonstruksi Gua",
+      "path": "chatgpt/benda/Album Foto/album-foto-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.707589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-penjual-kaki-lima.md",
+      "title": "Album Foto Penjual Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.707589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-penyakit-karangan.md",
+      "title": "Misteri Album Foto dan Sindrom Lensa Terbalik",
+      "path": "chatgpt/benda/Album Foto/album-foto-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.708873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-penyu.md",
+      "title": "Misteri Penyu Dalam Album Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.709505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-perang-makanan.md",
+      "title": "Album Foto Rahasia dan Pertempuran Spaghetti yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.710071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-perayaan-tahun-baru.md",
+      "title": "Album Foto yang Mengubah Malam Tahun Baru",
+      "path": "chatgpt/benda/Album Foto/album-foto-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.710071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-perbaikan-jalan.md",
+      "title": "Album Foto dan Proyek Perbaikan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.711073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-perbaikan-rumah.md",
+      "title": "Renovasi dan Misteri Album Foto yang Mengubah Takdir",
+      "path": "chatgpt/benda/Album Foto/album-foto-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.711073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-percabangan-jalan-yang-membingungkan.md",
+      "title": "Album Foto Kakek dan Perjalanan Pulang yang Mustahil",
+      "path": "chatgpt/benda/Album Foto/album-foto-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.711073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-perikanan.md",
+      "title": "Kenangan Ikan dan Rahasia Laut",
+      "path": "chatgpt/benda/Album Foto/album-foto-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.712379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-perisa-makanan-buatan.md",
+      "title": "Album Foto dan Perisa Rasa: Petualangan Rasa yang Terlupakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.712379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-perjalaman-antariksa.md",
+      "title": "Petualangan Foto Kosmik Paman Ganda",
+      "path": "chatgpt/benda/Album Foto/album-foto-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.713748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-perjalanan-darat.md",
+      "title": "Album Foto dan Misteri Keluarga di Tengah Perjalanan Darat",
+      "path": "chatgpt/benda/Album Foto/album-foto-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.714338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-perjalanan-laut.md",
+      "title": "Misteri Album Foto dan Kapal Pesiar yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.714338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-perjalanan-udara.md",
+      "title": "Koper Foto dan Pramugari Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.715354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-permainan-kartu.md",
+      "title": "Kartu-Kartu Kenangan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Album Foto/album-foto-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.715354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-permainan-sulap.md",
+      "title": "Album Foto Ajaib dan Trik Sulap yang Menipu Ingatan",
+      "path": "chatgpt/benda/Album Foto/album-foto-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.716612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-permainan-ular-tangga.md",
+      "title": "Album Foto dan Tangga Ular: Sebuah Konspirasi Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.717775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-permen-coklat.md",
+      "title": "Misteri Album Foto yang Memakan Permen Coklat",
+      "path": "chatgpt/benda/Album Foto/album-foto-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.718231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-permen-rasa-baru.md",
+      "title": "Misteri Album Foto dan Permen Rasa Spaghetti",
+      "path": "chatgpt/benda/Album Foto/album-foto-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.718231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-persaingan-antar-kementrian.md",
+      "title": "Album Foto Rahasia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Album Foto/album-foto-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.719233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-persilangan-hewan-antar-spesies.md",
+      "title": "Album Foto Misterius dan Bulu-Bulu Ilmiah",
+      "path": "chatgpt/benda/Album Foto/album-foto-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.719233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Album Foto Rahasia dan Proyek Botani yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.720437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pesawat-antik.md",
+      "title": "Klub Kolektor Pesawat Antik dan Album Foto yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.720437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pesta-tidak-jelas.md",
+      "title": "Misteri Album Foto dan Pesta yang Tidak Pernah Jelas",
+      "path": "chatgpt/benda/Album Foto/album-foto-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.720437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-peta-dunia.md",
+      "title": "Misteri Peta Dunia dan Album Foto yang Melawan Logika",
+      "path": "chatgpt/benda/Album Foto/album-foto-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.721779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-petir-menyambar.md",
+      "title": "Album Nostalgia dan Hujan Petir",
+      "path": "chatgpt/benda/Album Foto/album-foto-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.721779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-piano.md",
+      "title": "Misteri Album Foto dan Piano yang Tidak Sinkron",
+      "path": "chatgpt/benda/Album Foto/album-foto-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.722911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pikiran.md",
+      "title": "Album Foto Pikiran dan Misteri Ingatan yang Terlupakan",
+      "path": "chatgpt/benda/Album Foto/album-foto-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.722911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pintu-gerbang.md",
+      "title": "Misteri Album Foto di Kandang Ayam",
+      "path": "chatgpt/benda/Album Foto/album-foto-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.723930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-piring-terbang.md",
+      "title": "Album Foto Terlupakan dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Album Foto/album-foto-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.724547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pisau.md",
+      "title": "Pisau Warisan yang Menyayangi Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.725070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pistol-air.md",
+      "title": "Misi Rahasia di Balik Album Foto dan Pistol Air",
+      "path": "chatgpt/benda/Album Foto/album-foto-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.725647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pizza.md",
+      "title": "Misteri Album Foto yang Mengandung Rahasia Pizza",
+      "path": "chatgpt/benda/Album Foto/album-foto-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.725647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-plester-luka.md",
+      "title": "Misteri Album Foto dan Klub Plester Luka",
+      "path": "chatgpt/benda/Album Foto/album-foto-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.725647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-pohon-tertinggi.md",
+      "title": "Foto Ajaib Dan Pohon Terbesar di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.727327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-politik-nasional.md",
+      "title": "Skandal Album Foto Perdana Menteri",
+      "path": "chatgpt/benda/Album Foto/album-foto-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.728069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pomade.md",
+      "title": "Album Foto Misterius dan Pomade Legendaris",
+      "path": "chatgpt/benda/Album Foto/album-foto-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.728069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-poster-pengumuman.md",
+      "title": "Album Foto Hilang dan Poster Pengumuman yang Terlalu Jujur",
+      "path": "chatgpt/benda/Album Foto/album-foto-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.729126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-printer-makanan-3D.md",
+      "title": "Misi Rahasia Album Foto dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Album Foto/album-foto-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.729126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-procrastination.md",
+      "title": "Album Foto yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Album Foto/album-foto-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.729126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-protein-shake.md",
+      "title": "Misteri Album Foto dan Protein Shake yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.730536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-pupuk-kandang.md",
+      "title": "Album Foto Yang Berbau Pupuk Kandang",
+      "path": "chatgpt/benda/Album Foto/album-foto-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.730536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-putri-duyung.md",
+      "title": "Album Foto Rahasia dan Putri Duyung yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Album Foto/album-foto-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.731738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rakit.md",
+      "title": "Misteri Album Foto dan Rakit yang Tak Sengaja Menjadi Pahlawan Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.732320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rambu-lalu-lintas-baru.md",
+      "title": "Album Foto Misterius dan Rambu Lalu Lintas Revolusioner",
+      "path": "chatgpt/benda/Album Foto/album-foto-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.732845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rambut-palsu.md",
+      "title": "Album Foto Peristiwa yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Album Foto/album-foto-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.733363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Album Foto yang Terlalu Jujur",
+      "path": "chatgpt/benda/Album Foto/album-foto-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.733921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ransum-makanan.md",
+      "title": "Perjalanan Epik Album Foto dan Ransum yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.733921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rasa-malas.md",
+      "title": "Album Foto yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Album Foto/album-foto-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.733921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-rasa-penasaran.md",
+      "title": "Misteri Absurditas Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.735334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rasi-bintang.md",
+      "title": "Album Foto Astrologi dan Skandal Bintang",
+      "path": "chatgpt/benda/Album Foto/album-foto-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.735334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rawa-yang-seram.md",
+      "title": "Album Foto Rahasia di Tengah Rawa",
+      "path": "chatgpt/benda/Album Foto/album-foto-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.736337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rejeki-nomplok.md",
+      "title": "Album Foto dan Rahasia Rejeki Nomplok",
+      "path": "chatgpt/benda/Album Foto/album-foto-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.736337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-reklamasi-pantai.md",
+      "title": "Misteri Album Foto dan Pasir yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.736337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-rempah-rempah.md",
+      "title": "Klub Album Foto dan Rempah-Rempah Rahasia",
+      "path": "chatgpt/benda/Album Foto/album-foto-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.737738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-rental-kendaraan-aneh.md",
+      "title": "Misteri Album Foto dan Rental Kendaraan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.738454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-resep-nenek.md",
+      "title": "Resep Rahasia dalam Album Foto Nenek",
+      "path": "chatgpt/benda/Album Foto/album-foto-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.739057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-restoran.md",
+      "title": "Restoran Kenangan yang Tak Terlihat",
+      "path": "chatgpt/benda/Album Foto/album-foto-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.739057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-ribuan-akun-gmail.md",
+      "title": "Misteri Album Foto yang Mengguncang Gmail",
+      "path": "chatgpt/benda/Album Foto/album-foto-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.740340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-robot.md",
+      "title": "Rahasia Album Foto yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Album Foto/album-foto-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.740825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-rumah-kosong.md",
+      "title": "Misteri Album Foto yang Menolak Dikenang",
+      "path": "chatgpt/benda/Album Foto/album-foto-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.740825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-rusa.md",
+      "title": "Album Foto dan Seekor Rusa yang Memiliki Masalah Identitas",
+      "path": "chatgpt/benda/Album Foto/album-foto-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.741912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sambal-pedas.md",
+      "title": "Sambal Pedas dan Warisan Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.741912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Album Foto Samurai yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.742954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sarung-tangan.md",
+      "title": "Kehidupan Rahasia Sarung Tangan di Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.742954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-science-fiction.md",
+      "title": "Album Foto Yang Menghancurkan Masa Depan",
+      "path": "chatgpt/benda/Album Foto/album-foto-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.742954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sejarah.md",
+      "title": "Jejak Misterius Di Balik Lensa",
+      "path": "chatgpt/benda/Album Foto/album-foto-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.744343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Album Kegagalan",
+      "path": "chatgpt/benda/Album Foto/album-foto-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.744343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-selfie.md",
+      "title": "Album Foto Misterius dan Selfie yang Mengguncang Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.745618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-semak-belukar.md",
+      "title": "Album Foto yang Hilang di Semak Belukar",
+      "path": "chatgpt/benda/Album Foto/album-foto-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.746184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-semboyan-perusahaan.md",
+      "title": "Album Foto dan Semboyan Perusahaan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.746762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-senapan-mainan.md",
+      "title": "Rahasia Terlarang di Balik Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.747277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-seniman-jalanan.md",
+      "title": "Album Foto Misterius di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Album Foto/album-foto-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.747277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sepatu-berhak-tinggi.md",
+      "title": "Rahasia Sepatu Berhak Tinggi dan Album Foto Terselubung",
+      "path": "chatgpt/benda/Album Foto/album-foto-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.748279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sepatu-roda.md",
+      "title": "Misteri Album Foto dan Sepatu Roda yang Menggelinding",
+      "path": "chatgpt/benda/Album Foto/album-foto-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.748279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sepeda-onthel.md",
+      "title": "Album Foto yang Mengungkap Misteri Sepeda Onthel",
+      "path": "chatgpt/benda/Album Foto/album-foto-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.748279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-serangan-hama.md",
+      "title": "Album Foto dan Invasi Koloni Semut",
+      "path": "chatgpt/benda/Album Foto/album-foto-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.749559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-serangga.md",
+      "title": "Misteri Album Foto yang Mengundang Kecoa",
+      "path": "chatgpt/benda/Album Foto/album-foto-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.749559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-siaran-radio.md",
+      "title": "Siaran Radio dan Album Foto yang Menyimpan Rahasia Tidak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.750574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sinar-laser.md",
+      "title": "Album Foto dan Sinar Laser dalam Kompetisi Warisan Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.750574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-singkongubi.md",
+      "title": "Ubi dan Rahasia Album Foto Keluarga",
+      "path": "chatgpt/benda/Album Foto/album-foto-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.752014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sinyal-asap.md",
+      "title": "Album Foto Dalam Asap Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.752586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sirkus.md",
+      "title": "Album Foto yang Mengungkap Misteri Sirkus Terbesar",
+      "path": "chatgpt/benda/Album Foto/album-foto-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.753161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sistem-operasi-DOS.md",
+      "title": "Misi Rahasia Album Foto di Era DOS",
+      "path": "chatgpt/benda/Album Foto/album-foto-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.753161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sketsa-wajah.md",
+      "title": "Misteri Album Foto yang Mengguncang Desa",
+      "path": "chatgpt/benda/Album Foto/album-foto-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.753161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-skripsi-mahasiswa.md",
+      "title": "Album Kenangan Skripsi dan Tragedi Printer",
+      "path": "chatgpt/benda/Album Foto/album-foto-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.754577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-soto-jenis-baru.md",
+      "title": "Rahasia Soto yang Hilang di Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.754577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sound-effects.md",
+      "title": "Album Foto yang Berbicara Tanpa Kata",
+      "path": "chatgpt/benda/Album Foto/album-foto-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.754577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-spidol-warna.md",
+      "title": "Album Keluarga Misterius dan Spidol Warna-Warni",
+      "path": "chatgpt/benda/Album Foto/album-foto-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.756480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-studi-tur-murid-murid-SD.md",
+      "title": "Album Misterius dan Studi Tur yang Nyaris Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.757063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-suara-atau-jejak-hewan.md",
+      "title": "Album Foto Misterius dan Jejak Suara Hewan yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.757063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-suara-bising.md",
+      "title": "Album Foto dan Bunyi Misterius di Rapat Warga",
+      "path": "chatgpt/benda/Album Foto/album-foto-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.758056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-suara-jangkrik.md",
+      "title": "Album Foto Misterius di Tengah Festival Jangkrik Nasional",
+      "path": "chatgpt/benda/Album Foto/album-foto-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.758581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sumber-energi.md",
+      "title": "Album Foto yang Membuat Listrik Padam",
+      "path": "chatgpt/benda/Album Foto/album-foto-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.758581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-sumpit.md",
+      "title": "Misteri Album Foto dan Sumpit Keberuntungan",
+      "path": "chatgpt/benda/Album Foto/album-foto-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.758581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sungai.md",
+      "title": "Misteri Album Foto Terapung",
+      "path": "chatgpt/benda/Album Foto/album-foto-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.760106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-sunyi-senyap.md",
+      "title": "Album Foto dan Persekongkolan Sunyi di Desa Lalang",
+      "path": "chatgpt/benda/Album Foto/album-foto-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.760618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-supermarket.md",
+      "title": "Album Foto yang Hilang di Lorong Saus Tomat",
+      "path": "chatgpt/benda/Album Foto/album-foto-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.761181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-supernova-bintang.md",
+      "title": "Album Foto Paling Berpengaruh di Alam Semesta",
+      "path": "chatgpt/benda/Album Foto/album-foto-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.761718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-surat-dalam-botol.md",
+      "title": "Misteri Foto dan Surat Botol",
+      "path": "chatgpt/benda/Album Foto/album-foto-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.761718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-surplus-panen.md",
+      "title": "Album Foto Panen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.762712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-suvenir-wisata.md",
+      "title": "Misteri Album Foto dan Suvenir yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Album Foto/album-foto-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.762712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar dan Album Misterius Keluarga Garnish",
+      "path": "chatgpt/benda/Album Foto/album-foto-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.762712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-tambak-ikan.md",
+      "title": "Misteri Album Foto dan Tambak Ikan yang Memusingkan Kepala",
+      "path": "chatgpt/benda/Album Foto/album-foto-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.764110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-tanaman-karnivora.md",
+      "title": "Rahasia Tersembunyi di Album Foto Pemilik Tanaman Karnivora",
+      "path": "chatgpt/benda/Album Foto/album-foto-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.764110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tanaman-langka.md",
+      "title": "Kompetisi Album Foto Botani Terbesar di Desa Paling Kecil",
+      "path": "chatgpt/benda/Album Foto/album-foto-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.765299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Warisan Foto dan Tomat Raksasa",
+      "path": "chatgpt/benda/Album Foto/album-foto-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.765938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tanda-baca-tambahan.md",
+      "title": "Album Foto yang Mengubah Sejarah Grammar Dunia",
+      "path": "chatgpt/benda/Album Foto/album-foto-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.765938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tanda-tangan.md",
+      "title": "Klub Foto yang Menghilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.765938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tarian-hujan.md",
+      "title": "Album Foto yang Menyebabkan Hujan",
+      "path": "chatgpt/benda/Album Foto/album-foto-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.767506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-tas-belanja.md",
+      "title": "Misteri Album Foto dan Tas Belanja Yang Terlalu Penuh",
+      "path": "chatgpt/benda/Album Foto/album-foto-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.768176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-tata-bahasa.md",
+      "title": "Kursus Tata Bahasa di Klub Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.768176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-teka-teki.md",
+      "title": "Misteri Album Foto Keluarga Siang Bolong",
+      "path": "chatgpt/benda/Album Foto/album-foto-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.769302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-telegram.md",
+      "title": "Keluarga dan Telegram yang Membingungkan",
+      "path": "chatgpt/benda/Album Foto/album-foto-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.769760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-telepati.md",
+      "title": "Album Kenangan dan Pikiran yang Tidak Sengaja Terhubung",
+      "path": "chatgpt/benda/Album Foto/album-foto-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.770416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-telur-mata-sapi.md",
+      "title": "Rahasia Warisan Album Foto dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Album Foto/album-foto-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.771031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tenaga-nuklir.md",
+      "title": "Album Foto Rahasia Dan Reaktor Nuklir Kecil di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Album Foto/album-foto-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.771773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-teropong.md",
+      "title": "Rahasia Album Foto dan Teropong Warisan Kakek",
+      "path": "chatgpt/benda/Album Foto/album-foto-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.772346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tersandung.md",
+      "title": "Album Foto dan Misteri Tersandung di Tengah Jalan",
+      "path": "chatgpt/benda/Album Foto/album-foto-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.772346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-tidur.md",
+      "title": "Malam di Antara Album Foto dan Insomnia",
+      "path": "chatgpt/benda/Album Foto/album-foto-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.772346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-toko-buku-loak.md",
+      "title": "Petualangan Album Foto Misterius dan Toko Buku Loak",
+      "path": "chatgpt/benda/Album Foto/album-foto-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.773944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tokoh-figuran.md",
+      "title": "Rahasia Album Foto dan Figuran Misterius",
+      "path": "chatgpt/benda/Album Foto/album-foto-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.773944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Album Foto dan Tombol Setuju: Sebuah Kisah Penggunaannya yang Absurd",
+      "path": "chatgpt/benda/Album Foto/album-foto-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.774945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-traktiran.md",
+      "title": "Album Foto dan Traktiran yang Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.774945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-traktor.md",
+      "title": "Album Foto Rahasia dan Traktor yang Tak Pernah Istirahat",
+      "path": "chatgpt/benda/Album Foto/album-foto-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.774945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-trenggiling.md",
+      "title": "Trenggiling dan Album Foto yang Mengubah Takdir",
+      "path": "chatgpt/benda/Album Foto/album-foto-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.776237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-tulisan-sandi.md",
+      "title": "Misteri Album Foto dan Sandal yang Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.776805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-turis-dari-planet-lain.md",
+      "title": "Wisata Antarplanet dan Album Foto Terlarang",
+      "path": "chatgpt/benda/Album Foto/album-foto-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.776805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-udara-pegunungan.md",
+      "title": "Misteri Foto Kabur di Udara Pegunungan",
+      "path": "chatgpt/benda/Album Foto/album-foto-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.776805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-ukiran-tangan.md",
+      "title": "Album Foto Misterius di Bengkel Ukiran Tangan",
+      "path": "chatgpt/benda/Album Foto/album-foto-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.777947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-vampir.md",
+      "title": "Album Foto Misterius dan Vampir Vegetarian",
+      "path": "chatgpt/benda/Album Foto/album-foto-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.777947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-vitamin-C.md",
+      "title": "Misteri Album Foto dan Vitamin C yang Mengubah Hidup",
+      "path": "chatgpt/benda/Album Foto/album-foto-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.779213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-waktu.md",
+      "title": "Misteri Waktu dan Album Foto di Lemari Tua",
+      "path": "chatgpt/benda/Album Foto/album-foto-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.779736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-warung-pojok.md",
+      "title": "Album Foto Rahasia di Warung Pojok",
+      "path": "chatgpt/benda/Album Foto/album-foto-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.780296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Album Foto dan Seekor Werewolf yang Sedikit Pemalu",
+      "path": "chatgpt/benda/Album Foto/album-foto-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.780842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-wisata-alam.md",
+      "title": "Safari Foto dan Misteri Album Hilang",
+      "path": "chatgpt/benda/Album Foto/album-foto-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.780842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "album-foto-wisata-kota.md",
+      "title": "Album Foto yang Memiliki Kepribadian (Metaforis)",
+      "path": "chatgpt/benda/Album Foto/album-foto-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.781950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-zebra.md",
+      "title": "Misteri Zebra dalam Album Foto",
+      "path": "chatgpt/benda/Album Foto/album-foto-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.781950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "album-foto-zombie.md",
+      "title": "Album Foto dan Zombie: Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Album Foto/album-foto-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.782965+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1831,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1831,
+  "lastUpdated": "2025-05-09T03:20:22.928813+00:00"
+}

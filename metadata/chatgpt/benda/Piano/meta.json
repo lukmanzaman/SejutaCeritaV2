@@ -1,0 +1,3512 @@
+{
+  "name": "Piano",
+  "path": "chatgpt/benda/Piano",
+  "files": [
+    {
+      "name": "piano-Ayam.md",
+      "title": "Orkestra Ayam dan Piano Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.002920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Balon-Udara.md",
+      "title": "Konser Udara dan Kompetisi Piano Terbang",
+      "path": "chatgpt/benda/Piano/piano-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.002920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Ban-Bekas.md",
+      "title": "Piano dan Ban Bekas dalam Kompetisi Musik Tersesat",
+      "path": "chatgpt/benda/Piano/piano-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.004023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Bantal-Guling.md",
+      "title": "Konser Piano yang Hampir Gagal Total Karena Bantal Guling",
+      "path": "chatgpt/benda/Piano/piano-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.004023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Batu-Bata.md",
+      "title": "Batu Bata yang Bermusik",
+      "path": "chatgpt/benda/Piano/piano-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.004023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Bawang-Putih.md",
+      "title": "Sonata Bawang Putih di Balik Panggung Kompetisi",
+      "path": "chatgpt/benda/Piano/piano-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.005438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Bebek.md",
+      "title": "Konser Piano Terbengkalai dan Bebek Misterius",
+      "path": "chatgpt/benda/Piano/piano-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.005438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Beras.md",
+      "title": "Konser Piano dan Revolusi Beras yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.005438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Botol-Kaca.md",
+      "title": "Konser Jazz dan Insiden Botol Kaca",
+      "path": "chatgpt/benda/Piano/piano-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.006686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Buku-Catatan.md",
+      "title": "Konser Piano dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Piano/piano-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.006686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Bunga-Mawar.md",
+      "title": "Konser Piano untuk Mawar yang Tidak Tepat Waktu",
+      "path": "chatgpt/benda/Piano/piano-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.006686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Cendol.md",
+      "title": "Kompetisi Cendol Sonata di Balik Bukit Harapan",
+      "path": "chatgpt/benda/Piano/piano-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.007688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Cermin.md",
+      "title": "Konser Piano yang Terhalang Refleksi",
+      "path": "chatgpt/benda/Piano/piano-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.007688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Cokelat-Batangan.md",
+      "title": "Konser Piano dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Piano/piano-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.008822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Daftar-belanja.md",
+      "title": "Daftar Belanja Sonata dalam Nada Minor",
+      "path": "chatgpt/benda/Piano/piano-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.008822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Dasi-Kupu-kupu.md",
+      "title": "Konser Rahasia di Balik Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Piano/piano-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.008822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Donat.md",
+      "title": "Kompetisi Piano dan Donat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.013295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Drama-Radio.md",
+      "title": "Konser Piano di Tengah Drama Radio",
+      "path": "chatgpt/benda/Piano/piano-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.015104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Ember-air.md",
+      "title": "Konser Piano dan Misteri Ember Air",
+      "path": "chatgpt/benda/Piano/piano-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.016087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Gamelan.md",
+      "title": "Konser yang Hampir Menghapus Akal Sehat",
+      "path": "chatgpt/benda/Piano/piano-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.016087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Gelas.md",
+      "title": "Konser Piano di Kafe yang Menolak Gelas",
+      "path": "chatgpt/benda/Piano/piano-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.017093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Gudang.md",
+      "title": "Piano Gudang dan Misteri Konser Terlarang",
+      "path": "chatgpt/benda/Piano/piano-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.017093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Halaman-rumah.md",
+      "title": "Konser Piano di Halaman dan Misteri Kursi Taman",
+      "path": "chatgpt/benda/Piano/piano-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.018831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Ikan-tuna.md",
+      "title": "Orkestra Tuna dan Piano di Bawah Laut",
+      "path": "chatgpt/benda/Piano/piano-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.018831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Jalan-Setapak.md",
+      "title": "Konser Piano di Jalan Setapak yang Tidak Pernah Berujung",
+      "path": "chatgpt/benda/Piano/piano-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.019834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Jam-Dinding.md",
+      "title": "Konser Piano untuk Jam Dinding",
+      "path": "chatgpt/benda/Piano/piano-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.019834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Jendela.md",
+      "title": "Konser Piano di Balik Jendela Kotor",
+      "path": "chatgpt/benda/Piano/piano-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.021403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Jeruk.md",
+      "title": "Konser Piano yang Terjebak oleh Jeruk",
+      "path": "chatgpt/benda/Piano/piano-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.021403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kacang.md",
+      "title": "Konser Piano Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.023256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kalkulator.md",
+      "title": "Konser Matematika di Tengah Malam",
+      "path": "chatgpt/benda/Piano/piano-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.024259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kambing.md",
+      "title": "Konser Kambing dan Piano di Lembah Sunyi",
+      "path": "chatgpt/benda/Piano/piano-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.030026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kasur.md",
+      "title": "Konser Tidur di Ruang Tamu",
+      "path": "chatgpt/benda/Piano/piano-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.031406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kebun-binatang.md",
+      "title": "Simfoni Monyet dan Pianis yang Lelah",
+      "path": "chatgpt/benda/Piano/piano-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.032541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Keju.md",
+      "title": "Sonata Keju di Aula Rahasia",
+      "path": "chatgpt/benda/Piano/piano-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.032541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kendi-Tanah-Liat.md",
+      "title": "Simfoni Kendi dan Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.033695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kentang-Goreng.md",
+      "title": "Kompetisi Piano dan Kentang Goreng di Desa Sopiraja",
+      "path": "chatgpt/benda/Piano/piano-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.034699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kerajinan-tangan.md",
+      "title": "Orkestra Macrame di Balik Tangga",
+      "path": "chatgpt/benda/Piano/piano-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.035974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Keranjang.md",
+      "title": "Kompetisi Piano dan Keranjang yang Membingungkan",
+      "path": "chatgpt/benda/Piano/piano-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.037024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kereta-Api.md",
+      "title": "Kompetisi Piano di Atas Kereta Ekspres",
+      "path": "chatgpt/benda/Piano/piano-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.037024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kertas.md",
+      "title": "Konser Piano dan Kertas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piano/piano-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.038028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Kipas-Angin.md",
+      "title": "Sonata Kipas Angin dan Piano",
+      "path": "chatgpt/benda/Piano/piano-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.038965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kopi-Bubuk.md",
+      "title": "Kompetisi Piano dan Aroma Kopi Bubuk Rahasia",
+      "path": "chatgpt/benda/Piano/piano-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.038965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Korek-Api.md",
+      "title": "Simfoni Korek Api dan Sebuah Piano",
+      "path": "chatgpt/benda/Piano/piano-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.039967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kue-lebaran.md",
+      "title": "Kompetisi Piano dan Kue Lebaran yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Piano/piano-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.040971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Kunci-Gembok.md",
+      "title": "Misteri Piano yang Digembok dengan Elegan",
+      "path": "chatgpt/benda/Piano/piano-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.041792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Lampu-Minyak.md",
+      "title": "Simfoni Minyak di Tengah Malam",
+      "path": "chatgpt/benda/Piano/piano-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.041792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Lem-Uhu.md",
+      "title": "Konser Piano Paling Lengket di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.042794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Lilin.md",
+      "title": "Konspirasi Lilin dan Piano di Balik Kompetisi Musik",
+      "path": "chatgpt/benda/Piano/piano-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.043848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Lonceng.md",
+      "title": "Konser Piano yang Mengubah Acara Pemakaman Menjadi Kompetisi Lonceng",
+      "path": "chatgpt/benda/Piano/piano-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.043848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Madu-Murni.md",
+      "title": "Konser Madu Murni dan Piano yang Tak Disangka",
+      "path": "chatgpt/benda/Piano/piano-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.044851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Mainan-Anak-anak.md",
+      "title": "Kompetisi Piano dan Mainan Misterius",
+      "path": "chatgpt/benda/Piano/piano-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.044851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Mangga.md",
+      "title": "Konser Mangga dan Misteri Nada F Minor yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.046144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Meja.md",
+      "title": "Kompetisi Piano dan Meja yang Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.046144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Menu-sarapan.md",
+      "title": "Orkestra Omelet dan Sonata Sereal",
+      "path": "chatgpt/benda/Piano/piano-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.047147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Mie-Instan.md",
+      "title": "Kompetisi Piano dan Mie Instan Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.047800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Nanas-Kaleng.md",
+      "title": "Piano dan Nanas Kaleng Menuju Kompetisi Musik Paling Aneh",
+      "path": "chatgpt/benda/Piano/piano-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.048832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Nyamuk.md",
+      "title": "Piano di Tengah Koloni Nyamuk",
+      "path": "chatgpt/benda/Piano/piano-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.048832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Obeng.md",
+      "title": "Persekutuan Piano dan Obeng dalam Misi yang Mustahil",
+      "path": "chatgpt/benda/Piano/piano-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.049880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Oreo.md",
+      "title": "Piano dan Oreo dalam Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Piano/piano-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.050914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Pakan-Ternak.md",
+      "title": "Sonata untuk Jerami dan Kotoran Sapi",
+      "path": "chatgpt/benda/Piano/piano-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.050914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Paku.md",
+      "title": "Konser Akustik yang Berakhir dengan Tukang Bangunan",
+      "path": "chatgpt/benda/Piano/piano-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.051937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Panci.md",
+      "title": "Kompetisi Piano Panci Paling Bergengsi",
+      "path": "chatgpt/benda/Piano/piano-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.051937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Patung.md",
+      "title": "Piano dan Patung yang Terjebak dalam Kompetisi Seni",
+      "path": "chatgpt/benda/Piano/piano-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.052922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Pelelangan.md",
+      "title": "Lelang Piano Terlangka di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.052922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Permen-Karet.md",
+      "title": "Konser Piano dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Piano/piano-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.053910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Piring.md",
+      "title": "Konser Piano dan Piring yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Piano/piano-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.053910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Pisang.md",
+      "title": "Konser Pisang dan Misteri Pedal Piano",
+      "path": "chatgpt/benda/Piano/piano-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.054914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Pohon-kelapa.md",
+      "title": "Konser Sonata Kelapa di Tengah Ladang",
+      "path": "chatgpt/benda/Piano/piano-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.054914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Roti-Bakar.md",
+      "title": "Konser Sarapan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piano/piano-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.055917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Roti-Tawar.md",
+      "title": "Konser Roti Tawar: Sebuah Simfoni yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.055917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Sabun.md",
+      "title": "Konser Sabun dan Piano di Tengah Lapangan",
+      "path": "chatgpt/benda/Piano/piano-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.057112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Sandal-Jepit.md",
+      "title": "Konser Sonata Jepit di Tengah Kota",
+      "path": "chatgpt/benda/Piano/piano-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.057112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Sapi.md",
+      "title": "Konser Piano untuk Sapi yang Berjiwa Seni",
+      "path": "chatgpt/benda/Piano/piano-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.058114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Sapu-Lidi.md",
+      "title": "Rahasia Piano dan Sapu Lidi di Balik Kompetisi Menyapu Tercepat",
+      "path": "chatgpt/benda/Piano/piano-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.058773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Selai-Kacang.md",
+      "title": "Konspirasi Piano dan Selai Kacang di Balik Kompetisi Musik",
+      "path": "chatgpt/benda/Piano/piano-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.058773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Selang-Air.md",
+      "title": "Konser Piano dan Sistem Irigasi Terbaik di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.059774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Semangka.md",
+      "title": "Kompetisi Piano dan Semangka yang Terlalu Serius",
+      "path": "chatgpt/benda/Piano/piano-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.059774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sendok-garpu.md",
+      "title": "Kompetisi Piano dan Sendok Garpu Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Piano/piano-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.059774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sepatu.md",
+      "title": "Konser Piano dan Sepatu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piano/piano-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.061520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Setrika.md",
+      "title": "Konser dan Setrika yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Piano/piano-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.061520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sikat-Gigi.md",
+      "title": "Sonata untuk Gigi dan Tuts",
+      "path": "chatgpt/benda/Piano/piano-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.062517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sisir.md",
+      "title": "Kompetisi Piano dan Sisir yang Mengubah Dunia Musik",
+      "path": "chatgpt/benda/Piano/piano-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.062517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sofa.md",
+      "title": "Piano, Sofa, dan Misteri Konser yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Piano/piano-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.063988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Sosis.md",
+      "title": "Konser Piano yang Hampir Menghancurkan Dunia Kuliner",
+      "path": "chatgpt/benda/Piano/piano-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.063988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Sprei.md",
+      "title": "Konser Piano di Tengah Perburuan Sprei yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.064991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Susu-Kaleng.md",
+      "title": "Sonata Susu dan Konspirasi Kaleng",
+      "path": "chatgpt/benda/Piano/piano-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.064991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Tanaman-hias.md",
+      "title": "Konduktor Tumbuhan dan Sonata yang Tertunda",
+      "path": "chatgpt/benda/Piano/piano-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.066062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Tas-Sekolah.md",
+      "title": "Konser Rahasia di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Piano/piano-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.066062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Teh-Hijau.md",
+      "title": "Kompetisi Piano dan Teh Hijau yang Luar Biasa",
+      "path": "chatgpt/benda/Piano/piano-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.067084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Telur-Asin.md",
+      "title": "Piano Telur Asin dan Konser yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.067927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Tempe-Bacem.md",
+      "title": "Konser Tempe Bacem Sang Pianis",
+      "path": "chatgpt/benda/Piano/piano-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.067927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Terompet.md",
+      "title": "Simfoni Kehidupan di Kafe Pojok Jalan",
+      "path": "chatgpt/benda/Piano/piano-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.068930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Topi-Jerami.md",
+      "title": "Simfoni Topi Jerami di Tengah Perkotaan",
+      "path": "chatgpt/benda/Piano/piano-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.068930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Uang-receh.md",
+      "title": "Kompetisi Piano dan Uang Receh yang Membuat Dunia Terhenti",
+      "path": "chatgpt/benda/Piano/piano-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.069969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-Udang-Goreng.md",
+      "title": "Konser Piano dan Kompetisi Udang Goreng Nasional",
+      "path": "chatgpt/benda/Piano/piano-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.069969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Wortel.md",
+      "title": "Simfoni Wortel dan Piano",
+      "path": "chatgpt/benda/Piano/piano-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.070973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-Yoghurt.md",
+      "title": "Konser Piano dan Konspirasi Yoghurt",
+      "path": "chatgpt/benda/Piano/piano-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.070973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-action-figure.md",
+      "title": "Kompetisi Piano dan Misi Rahasia Action Figure",
+      "path": "chatgpt/benda/Piano/piano-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.071980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-akrobat.md",
+      "title": "Konser Piano dan Akrobatik yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Piano/piano-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.071980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-akuarium.md",
+      "title": "Konser Terbesar di Dasar Akuarium",
+      "path": "chatgpt/benda/Piano/piano-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.073060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-album-foto.md",
+      "title": "Piano dan Album Foto di Tengah Konspirasi Keluarga",
+      "path": "chatgpt/benda/Piano/piano-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.073792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-alien-miskroskopis.md",
+      "title": "Konser Miniatur di Tengah Laboratorium",
+      "path": "chatgpt/benda/Piano/piano-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.073792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-alternatif-dari-internet.md",
+      "title": "Sonata untuk Kabel Lepas",
+      "path": "chatgpt/benda/Piano/piano-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.074975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-alun-alun.md",
+      "title": "Sebuah Konser Piano yang Membingungkan di Alun-Alun Sepi",
+      "path": "chatgpt/benda/Piano/piano-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.075580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-alur-cerita.md",
+      "title": "Sonata untuk Tukang Kunci dan Kucing Tersesat",
+      "path": "chatgpt/benda/Piano/piano-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.075580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-anggota-DPR.md",
+      "title": "Konser Hukum dan Nada Minor",
+      "path": "chatgpt/benda/Piano/piano-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.076583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-angin-ribut.md",
+      "title": "Konser Piano dan Angin Ribut yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/benda/Piano/piano-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.076583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-angin.md",
+      "title": "Konser Piano yang Hampir Membunuh Angin",
+      "path": "chatgpt/benda/Piano/piano-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.077745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-anjing-laut.md",
+      "title": "Konservatori Piano dan Klub Anjing Laut",
+      "path": "chatgpt/benda/Piano/piano-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.077745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-arsip-digital.md",
+      "title": "Konser Piano dan Arsip Digital yang Terlupakan",
+      "path": "chatgpt/benda/Piano/piano-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.078980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-arsip-rahasia.md",
+      "title": "Konspirasi Piano dan Arsip Rahasia",
+      "path": "chatgpt/benda/Piano/piano-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.078980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-asam-cuka.md",
+      "title": "Konser Vinegar Sonata di Ruang Makan Keluarga",
+      "path": "chatgpt/benda/Piano/piano-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.080073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-asuransi-yang-tidak-umum.md",
+      "title": "Sonata Asuransi dan Keajaiban Premis",
+      "path": "chatgpt/benda/Piano/piano-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.080073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.081397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-awan-mendung.md",
+      "title": "Konser Piano di Bawah Langit Muram",
+      "path": "chatgpt/benda/Piano/piano-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.081397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ayam-goreng.md",
+      "title": "Kompetisi Piano dan Ayam Goreng Terhebat di Dunia",
+      "path": "chatgpt/benda/Piano/piano-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.082399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-badai-salju.md",
+      "title": "Konser Piano Tersesat di Tengah Salju",
+      "path": "chatgpt/benda/Piano/piano-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.083040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bajak-laut.md",
+      "title": "Sonata Pesisir dan Kapten Bajak Laut yang Tidak Bisa Bermain Piano",
+      "path": "chatgpt/benda/Piano/piano-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.083040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-baju-baru.md",
+      "title": "Konser Piano dan Baju Baru yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Piano/piano-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.084079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-baju-bekas.md",
+      "title": "Kompetisi Piano dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Piano/piano-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.084079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-baju-hazmat.md",
+      "title": "Simfoni Hazmat di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piano/piano-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.085289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bakso.md",
+      "title": "Kompetisi Piano dan Bakso Terbesar di Sejarah Kota",
+      "path": "chatgpt/benda/Piano/piano-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.086132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-balsem-gosok.md",
+      "title": "Konspirasi Balsem dan Sonata Piano yang Nyeleneh",
+      "path": "chatgpt/benda/Piano/piano-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.086132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-banjir.md",
+      "title": "Simfoni Saat Banjir Melanda",
+      "path": "chatgpt/benda/Piano/piano-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.086132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Piano dan Rahasia Celengan Berbentuk Kucing",
+      "path": "chatgpt/benda/Piano/piano-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.087141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-barang-retro.md",
+      "title": "Piano dan Misteri Kursi Berlapis Vinyl",
+      "path": "chatgpt/benda/Piano/piano-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.088179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-barang-teraneh-yang-dijual-online.md",
+      "title": "Piano dan Perburuan Kursi Lipat dengan Rak Sepatu Bawaan",
+      "path": "chatgpt/benda/Piano/piano-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.088179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bayangan.md",
+      "title": "Konser Bayangan di Balik Piano Tua",
+      "path": "chatgpt/benda/Piano/piano-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.089186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bedak-talkum.md",
+      "title": "Konser Piano di Tengah Kabut Bedak Talkum",
+      "path": "chatgpt/benda/Piano/piano-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.090237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bekal-makanan.md",
+      "title": "Kompetisi Piano dan Bekal Makanan yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.090237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bekal-piknik.md",
+      "title": "Konspirasi Piano di Taman Kota",
+      "path": "chatgpt/benda/Piano/piano-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.091240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-belalang.md",
+      "title": "Kompetisi Piano Belalang Terbesar di Dunia",
+      "path": "chatgpt/benda/Piano/piano-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.091240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-belanja-bulanan.md",
+      "title": "Simfoni Belanja di Supermarket Sonata",
+      "path": "chatgpt/benda/Piano/piano-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.092243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-benda-luar-angkasa-supermassive.md",
+      "title": "Sonata untuk Lubang Hitam",
+      "path": "chatgpt/benda/Piano/piano-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.093246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-berenang.md",
+      "title": "Kompetisi Kolam Piano",
+      "path": "chatgpt/benda/Piano/piano-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.093246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-berita-dunia.md",
+      "title": "Konferensi Pers Global di Atas Piano Raksasa",
+      "path": "chatgpt/benda/Piano/piano-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.094393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-berjalan-mundur.md",
+      "title": "Simfoni Langkah Mundur",
+      "path": "chatgpt/benda/Piano/piano-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.095482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-berkedip.md",
+      "title": "Misteri Piano dan Perjanjian Kedipan",
+      "path": "chatgpt/benda/Piano/piano-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.095482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-berkemah.md",
+      "title": "Perkemahan Musik dan Misteri Simfoni Pagi",
+      "path": "chatgpt/benda/Piano/piano-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.096485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-berkeringat.md",
+      "title": "Konser Piano Paling Menegangkan di Dunia",
+      "path": "chatgpt/benda/Piano/piano-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.097510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-berlari.md",
+      "title": "Lari Piano Marathon: Sebuah Kegagalan yang Penuh Kejayaan",
+      "path": "chatgpt/benda/Piano/piano-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.097510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bernyanyi.md",
+      "title": "Kompetisi Piano dan Bernyanyi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piano/piano-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.098518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bersih-bersih-mingguan.md",
+      "title": "Konser Agung di Tengah Kekacauan Debu",
+      "path": "chatgpt/benda/Piano/piano-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.099145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bersin.md",
+      "title": "Konser yang Hampir Berakhir dengan Bersin",
+      "path": "chatgpt/benda/Piano/piano-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.099145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-beruang.md",
+      "title": "Konser Tak Terduga di Tengah Hutan",
+      "path": "chatgpt/benda/Piano/piano-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.100186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bicara-cepat.md",
+      "title": "Konser Piano yang Berakhir dengan Negosiasi Cepat",
+      "path": "chatgpt/benda/Piano/piano-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.100186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bintang-jatuh.md",
+      "title": "Konser Piano di Bawah Langit yang Jatuh",
+      "path": "chatgpt/benda/Piano/piano-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.101228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bintang-laut.md",
+      "title": "Konser Piano di Dasar Laut",
+      "path": "chatgpt/benda/Piano/piano-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.101228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-biografi.md",
+      "title": "Pianis yang Tak Pernah Belajar",
+      "path": "chatgpt/benda/Piano/piano-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.102232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bioluminescence.md",
+      "title": "Konser Cahaya di Tengah Rimba",
+      "path": "chatgpt/benda/Piano/piano-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.102232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-biskuit.md",
+      "title": "Kompetisi Piano dan Biskuit Terhebat Sejagat",
+      "path": "chatgpt/benda/Piano/piano-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.103246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bisnis-kripto-abal-abal.md",
+      "title": "Piano, Kripto, dan Sebuah Tangga Nada Penipuan",
+      "path": "chatgpt/benda/Piano/piano-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.103246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bola-plastik.md",
+      "title": "Piano dan Bola Plastik di Tengah Kekacauan Kompetisi Seni",
+      "path": "chatgpt/benda/Piano/piano-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.104452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-bonus-pembelian.md",
+      "title": "Piano Bonus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piano/piano-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.105130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-buah-ara.md",
+      "title": "Sonata Buah Ara yang Terlarang",
+      "path": "chatgpt/benda/Piano/piano-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.105130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-buah-labu.md",
+      "title": "Konser Piano dan Misteri Labu Raksasa",
+      "path": "chatgpt/benda/Piano/piano-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.106132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-buah-segar.md",
+      "title": "Festival Sonata Buah Tropis",
+      "path": "chatgpt/benda/Piano/piano-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.106132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-budaya-amerika-americana.md",
+      "title": "Konser Piano yang Mengubah Sejarah Sepeda",
+      "path": "chatgpt/benda/Piano/piano-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.107271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-budaya-jepang.md",
+      "title": "Simfoni Sushi di Kyoto",
+      "path": "chatgpt/benda/Piano/piano-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.107271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-budaya-mesir-kuno.md",
+      "title": "Piano Firaun dan Konser di Piramida Ketiga",
+      "path": "chatgpt/benda/Piano/piano-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.108285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Sonata Sumeria",
+      "path": "chatgpt/benda/Piano/piano-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.108285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-budaya-viking.md",
+      "title": "Sonata Viking yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.109490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bermain Piano untuk yang Tidak Pernah Bermain Piano",
+      "path": "chatgpt/benda/Piano/piano-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.109490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-bulan-purnama.md",
+      "title": "Sonata di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Piano/piano-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.110493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-burung-bangau.md",
+      "title": "Konser Piano yang Ditonton Burung Bangau",
+      "path": "chatgpt/benda/Piano/piano-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.110493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-burung-merak.md",
+      "title": "Konser Piano Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Piano/piano-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.111605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-burung-merpati-pos.md",
+      "title": "Konser Piano untuk Merpati dengan Surat Cinta",
+      "path": "chatgpt/benda/Piano/piano-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.111605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-burung-pemakan-bangkai.md",
+      "title": "Konser Untuk Burung-Burung Yang Tidak Pernah Bernyanyi",
+      "path": "chatgpt/benda/Piano/piano-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.112606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-burung-unta.md",
+      "title": "Duet Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.112606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-cabai.md",
+      "title": "Konser Kabut Cabai dan Sonata Api",
+      "path": "chatgpt/benda/Piano/piano-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.113807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-catatan-kecil.md",
+      "title": "Konspirasi Nada yang Tertunda",
+      "path": "chatgpt/benda/Piano/piano-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.113807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-cegukan.md",
+      "title": "Konser Piano Paling Menggelikan di Balai Kota",
+      "path": "chatgpt/benda/Piano/piano-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.114810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-cerita-The-Lord-of-the-Rings.md",
+      "title": "Konser Piano Paling Berbahaya di Dunia Tengah",
+      "path": "chatgpt/benda/Piano/piano-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.114810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-cerita-pendek.md",
+      "title": "Sonata untuk Kucing yang Salah Nada",
+      "path": "chatgpt/benda/Piano/piano-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.116229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-cerobong-asap.md",
+      "title": "Simfoni Asap di Desa Kalengkopi",
+      "path": "chatgpt/benda/Piano/piano-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.116229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Sonata di Restoran Bintang Lima",
+      "path": "chatgpt/benda/Piano/piano-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.117230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-danau.md",
+      "title": "Konser Piano di Tengah Danau",
+      "path": "chatgpt/benda/Piano/piano-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.117230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-daur-ulang.md",
+      "title": "Simfoni Sampah di Balik Layar Piano",
+      "path": "chatgpt/benda/Piano/piano-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.118247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-desain-font.md",
+      "title": "Simfoni Huruf dan Perang Font",
+      "path": "chatgpt/benda/Piano/piano-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.118247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-desain-logo.md",
+      "title": "Piano yang Melodi Logonya Menggema",
+      "path": "chatgpt/benda/Piano/piano-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.120366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-dinding-tembok.md",
+      "title": "Piano di Balik Tembok",
+      "path": "chatgpt/benda/Piano/piano-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.120366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-donasisumbangan.md",
+      "title": "Piano Amal dan Misteri Sepatu Tak Berpasangan",
+      "path": "chatgpt/benda/Piano/piano-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.121407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-dosen-filsafat.md",
+      "title": "Konser Piano dan Paradoks Kacang Polong",
+      "path": "chatgpt/benda/Piano/piano-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.121407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-drama-berseri.md",
+      "title": "Konser Piano di Tengah Perburuan Misteri Telenovela",
+      "path": "chatgpt/benda/Piano/piano-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.122559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-drama-sekolah.md",
+      "title": "Sonata di Tengah Drama",
+      "path": "chatgpt/benda/Piano/piano-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.122559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-drum-alat-musik.md",
+      "title": "Konser Penuh Kekacauan di Balik Layar Kompetisi Musik",
+      "path": "chatgpt/benda/Piano/piano-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.123579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ekonomi-global.md",
+      "title": "Sonata Ekonomi Dunia",
+      "path": "chatgpt/benda/Piano/piano-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.124623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-ensiklopedia.md",
+      "title": "Piano dan Ensiklopedia dalam Kompetisi Konyol",
+      "path": "chatgpt/benda/Piano/piano-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.124623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-es-krim.md",
+      "title": "Konser Piano untuk Es Krim yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.125685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-es-teh.md",
+      "title": "Konser Imajiner dan Teka-Teki Es Teh",
+      "path": "chatgpt/benda/Piano/piano-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.126689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-etalase-toko.md",
+      "title": "Misteri Toko Piano dan Etalase yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Piano/piano-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.126689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-fairytaledongeng.md",
+      "title": "Konser Piano Sang Putri yang Menolak Bahagia",
+      "path": "chatgpt/benda/Piano/piano-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.127691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-fans-club.md",
+      "title": "Klub Piano dan Misteri Nada yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.127691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-fenomena-pasang-surut.md",
+      "title": "Simfoni Gelombang Pasang",
+      "path": "chatgpt/benda/Piano/piano-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.128968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-film-berbiaya-murah.md",
+      "title": "Kompetisi Piano dan Film Horor Termurah Sepanjang Masa",
+      "path": "chatgpt/benda/Piano/piano-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.128968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-film-kartun.md",
+      "title": "Sonata Kartun di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piano/piano-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.129970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-firaun-mesir.md",
+      "title": "Pianis Firaun dan Kompetisi Paling Absurd di Alexandria",
+      "path": "chatgpt/benda/Piano/piano-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.129970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-fosil.md",
+      "title": "Simfoni Fosil yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.131414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-funitur-jenis-baru.md",
+      "title": "Piano Konspirasi dan Kursi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Piano/piano-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.131414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-galaksi-bintang.md",
+      "title": "Konser Kosmik dan Pelatih Piano yang Terlalu Serius",
+      "path": "chatgpt/benda/Piano/piano-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.132417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-game-komputer.md",
+      "title": "Kompetisi Piano dan Game yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piano/piano-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.132417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-gang-kecil.md",
+      "title": "Piano di Gang Kecil dan Misteri Tidak Terduga",
+      "path": "chatgpt/benda/Piano/piano-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.134203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-garam-himalaya.md",
+      "title": "Kompetisi Piano dan Garam Himalaya: Sebuah Kisah Absurd di Balik Tuts dan Kristal",
+      "path": "chatgpt/benda/Piano/piano-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.134203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gas-mulia.md",
+      "title": "Konser Gas Mulia dan Piano dalam Dunia yang Sangat Serius",
+      "path": "chatgpt/benda/Piano/piano-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.135207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gaun-malam.md",
+      "title": "Konser Gaun Malam yang Hampir Membunuh Pianisnya",
+      "path": "chatgpt/benda/Piano/piano-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.135207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gaya-hidup-alternatif.md",
+      "title": "Sonata Kekacauan di Ruang Tamu Komunitas Organik",
+      "path": "chatgpt/benda/Piano/piano-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.139634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gaya-potongan-rambut.md",
+      "title": "Kompetisi Potongan Rambut Simfoni",
+      "path": "chatgpt/benda/Piano/piano-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.141681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-gedung-bertingkat.md",
+      "title": "Simfoni di Lantai Tiga Puluh Lima",
+      "path": "chatgpt/benda/Piano/piano-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.141681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gelembung-sabun.md",
+      "title": "Orkestra Sabun di Aula Kota",
+      "path": "chatgpt/benda/Piano/piano-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.142709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-geografi.md",
+      "title": "Kursus Piano yang Mengubah Peta Dunia",
+      "path": "chatgpt/benda/Piano/piano-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.143404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gerakan-lambat.md",
+      "title": "Kompetisi Piano dan Keajaiban Gerakan Lambat",
+      "path": "chatgpt/benda/Piano/piano-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.143404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-gerhana-bulan.md",
+      "title": "Sonata di Bawah Gerhana",
+      "path": "chatgpt/benda/Piano/piano-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.144405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-gerimis.md",
+      "title": "Misteri Piano Basah dan Gerimis Tak Biasa",
+      "path": "chatgpt/benda/Piano/piano-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.145470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gitar.md",
+      "title": "Kompetisi Musik dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Piano/piano-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.145470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-golf-atau-olahraga-mahal-lain.md",
+      "title": "Konferensi Golf dan Piano yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.146471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-gosip-selebriti.md",
+      "title": "Konser Piano dan Rahasia di Balik Tirai Hollywood",
+      "path": "chatgpt/benda/Piano/piano-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.146471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-gunung-berapi.md",
+      "title": "Sonata di Kaki Gunung Berapi",
+      "path": "chatgpt/benda/Piano/piano-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.147502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-halilintar.md",
+      "title": "Konser Halilintar dengan Piano dalam Pertempuran Terbesar Abad Ini",
+      "path": "chatgpt/benda/Piano/piano-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.148542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-halte-bus.md",
+      "title": "Sonata Halte Bus",
+      "path": "chatgpt/benda/Piano/piano-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.148542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-hantu.md",
+      "title": "Konser Terakhir Tuan Mulberry",
+      "path": "chatgpt/benda/Piano/piano-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.149545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-harapan.md",
+      "title": "Piano yang Membuka Pusat Layanan Harapan",
+      "path": "chatgpt/benda/Piano/piano-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.149545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-harmonika.md",
+      "title": "Orkestra Rahasia di Balik Layar",
+      "path": "chatgpt/benda/Piano/piano-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.150655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-harta-karun.md",
+      "title": "Misteri Sonata Kejar-Kejaran",
+      "path": "chatgpt/benda/Piano/piano-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.151665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-helm.md",
+      "title": "Helm Berlapis Piano dan Kompetisi Hari Minggu",
+      "path": "chatgpt/benda/Piano/piano-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.151665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-hewan-purba.md",
+      "title": "Simfoni Fosil di Kota Kecil",
+      "path": "chatgpt/benda/Piano/piano-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.152703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-hujan-es.md",
+      "title": "Simfoni Es di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piano/piano-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.153200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-hukum-fisika.md",
+      "title": "Konser Piano dan Dilema Gravitasi",
+      "path": "chatgpt/benda/Piano/piano-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.153200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konser Piano dan Huruf-Huruf Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.154202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-hutan-lebat.md",
+      "title": "Konser Ganjil di Hutan Lebat",
+      "path": "chatgpt/benda/Piano/piano-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.154202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-hutan-yang-lebat.md",
+      "title": "Konser Tak Terduga di Tengah Hutan",
+      "path": "chatgpt/benda/Piano/piano-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.155214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-ikan-asin.md",
+      "title": "Konser Piano dan Revolusi Ikan Asin",
+      "path": "chatgpt/benda/Piano/piano-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.156260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ikan-hias.md",
+      "title": "Konser Piano di Akuarium Kecil",
+      "path": "chatgpt/benda/Piano/piano-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.156260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ikan-hiu.md",
+      "title": "Konser Piano dalam Gigitannya",
+      "path": "chatgpt/benda/Piano/piano-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.157283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-ikan-mas.md",
+      "title": "Kompetisi Piano dan Ikan Mas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piano/piano-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.158008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-isi-dompet.md",
+      "title": "Konser Piano dan Dompet Misterius",
+      "path": "chatgpt/benda/Piano/piano-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.158008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-isi-kulkas.md",
+      "title": "Konser Sonata Kulkas di Tengah Malam",
+      "path": "chatgpt/benda/Piano/piano-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.159010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-isyarat-tangan.md",
+      "title": "Kompetisi Piano Tanda-Tangan Tangan",
+      "path": "chatgpt/benda/Piano/piano-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.159010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-iuran-warga.md",
+      "title": "Konser Amal dan Tragedi Iuran Warga",
+      "path": "chatgpt/benda/Piano/piano-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.160013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-jalan-buntu.md",
+      "title": "Sonata untuk Jalan Buntu",
+      "path": "chatgpt/benda/Piano/piano-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.161015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-jasa-pencucian.md",
+      "title": "Simfoni Deterjen di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piano/piano-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.161015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Konservatorium Malam Hari",
+      "path": "chatgpt/benda/Piano/piano-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.162226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-joged-dangdut.md",
+      "title": "Kompetisi Piano Dangdut di Tepi Danau Tiga Warna",
+      "path": "chatgpt/benda/Piano/piano-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.162805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-junk-food.md",
+      "title": "Sonata Gorengan di Tengah Kompetisi",
+      "path": "chatgpt/benda/Piano/piano-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.162805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kabut-tebal.md",
+      "title": "Konser Tengah Kabut yang Membingungkan",
+      "path": "chatgpt/benda/Piano/piano-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.163819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kacamata-baca.md",
+      "title": "Konser Piano yang Terkendala Kacamata Baca",
+      "path": "chatgpt/benda/Piano/piano-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.163819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kacamata.md",
+      "title": "Konser Piano yang Membingungkan Penonton Berkacamata",
+      "path": "chatgpt/benda/Piano/piano-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.164824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kaligrafi.md",
+      "title": "Kompetisi Piano Paling Kaligrafis di Dunia",
+      "path": "chatgpt/benda/Piano/piano-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.165848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kamus.md",
+      "title": "Konser Bahasa dan Sebuah Kamus",
+      "path": "chatgpt/benda/Piano/piano-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.165848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kantin-sekolah.md",
+      "title": "Simfoni Nasi Goreng di Tengah Jam Istirahat",
+      "path": "chatgpt/benda/Piano/piano-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.166882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kantong-baju.md",
+      "title": "Simfoni Kantong Baju",
+      "path": "chatgpt/benda/Piano/piano-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.167457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kapal-karam.md",
+      "title": "Sonata di Dasar Laut",
+      "path": "chatgpt/benda/Piano/piano-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.167457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kapal-pesiar.md",
+      "title": "Konser Piano di Tengah Laut yang Berakhir dengan Kegilaan Logistik",
+      "path": "chatgpt/benda/Piano/piano-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.168458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kapal-selam.md",
+      "title": "Piano di Dasar Laut",
+      "path": "chatgpt/benda/Piano/piano-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.168458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-karakter-NPC.md",
+      "title": "Konser Aneh di Kafe NPC",
+      "path": "chatgpt/benda/Piano/piano-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.169476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kaset-pita.md",
+      "title": "Konser Piano dan Kaset Pita yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Piano/piano-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.169476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-keadaan-distopia.md",
+      "title": "Piano dan Keberlangsungan Hidup di Kota Tunda",
+      "path": "chatgpt/benda/Piano/piano-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.170494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-keadaan-utopia.md",
+      "title": "Konser Piano yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Piano/piano-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.171530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kebahagiaan.md",
+      "title": "Kursi Piano yang Membawa Kebahagiaan",
+      "path": "chatgpt/benda/Piano/piano-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.172143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kebijakan-pajak-baru.md",
+      "title": "Piano dan Pajak",
+      "path": "chatgpt/benda/Piano/piano-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.172143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kebingungan.md",
+      "title": "Kursi Piano yang Menentukan Hidup",
+      "path": "chatgpt/benda/Piano/piano-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.173187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kebosanan.md",
+      "title": "Sonata untuk Kebosanan di D Mayor",
+      "path": "chatgpt/benda/Piano/piano-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.173187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kebun-sayur.md",
+      "title": "Melodi Kacau di Kebun Hijau",
+      "path": "chatgpt/benda/Piano/piano-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.174199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kecambah.md",
+      "title": "Kompetisi Piano dan Kecambah Teraneh di Dunia",
+      "path": "chatgpt/benda/Piano/piano-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.174199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kedinginan.md",
+      "title": "Konser Piano di Kutub Beku",
+      "path": "chatgpt/benda/Piano/piano-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.175251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kegalauan.md",
+      "title": "Konser Piano yang Hampir Membunuh",
+      "path": "chatgpt/benda/Piano/piano-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.176063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kegiatan-merambah-pantai.md",
+      "title": "Konser Piano di Tengah Kegilaan Merambah Pantai",
+      "path": "chatgpt/benda/Piano/piano-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.176908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kehabisan-persediaan.md",
+      "title": "Konser Piano dan Kekacauan Logistik",
+      "path": "chatgpt/benda/Piano/piano-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.176908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kehausan.md",
+      "title": "Kompetisi Piano dan Misteri Kehausan yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.177910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kehidupan-santai.md",
+      "title": "Ketukan Piano di Tengah Kehidupan yang Terlalu Santai",
+      "path": "chatgpt/benda/Piano/piano-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.177910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kekenyangan.md",
+      "title": "Konser Piano dan Perut yang Terlalu Jujur",
+      "path": "chatgpt/benda/Piano/piano-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.178931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kelaparan.md",
+      "title": "Simfoni Kelaparan di Ruang Tunggu",
+      "path": "chatgpt/benda/Piano/piano-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.179936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kelelawar.md",
+      "title": "Konser Tengah Malam di Gua Kelelawar",
+      "path": "chatgpt/benda/Piano/piano-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.179936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kelomanghermit-crab.md",
+      "title": "Konser Akbar untuk Kelomang Juara",
+      "path": "chatgpt/benda/Piano/piano-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.180945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Piano yang Nyaris Membuat Revolusi Fisik Dunia",
+      "path": "chatgpt/benda/Piano/piano-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.181596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kepanasan.md",
+      "title": "Kompetisi Piano Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Piano/piano-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.181596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kepiting.md",
+      "title": "Sonata Kepiting di Kafe Pantai",
+      "path": "chatgpt/benda/Piano/piano-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.182598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Piano dan Kerang di Tengah Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Piano/piano-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.182598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-keripik.md",
+      "title": "Sonata Keripik di Tengah Malam",
+      "path": "chatgpt/benda/Piano/piano-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.183878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kerupuk.md",
+      "title": "Simfoni Piano dan Kerupuk di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Piano/piano-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.183878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kesepian.md",
+      "title": "Sonata Kesunyian di Balik Pintu Terkunci",
+      "path": "chatgpt/benda/Piano/piano-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.184912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kisah-petualangan.md",
+      "title": "Simfoni Pelarian dan Catatan yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.185921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kliping-berita.md",
+      "title": "Simfoni Kacau di Ruang Berita Kota Kecil",
+      "path": "chatgpt/benda/Piano/piano-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.186540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-koboi.md",
+      "title": "Duel Piano di Tengah Padang Prairi",
+      "path": "chatgpt/benda/Piano/piano-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.186540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-koleksi-perangko.md",
+      "title": "Konspirasi Sonata dan Perangko Langka",
+      "path": "chatgpt/benda/Piano/piano-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.187542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kombinasi-warna.md",
+      "title": "Kompetisi Piano Teraneh di Kota Cahaya",
+      "path": "chatgpt/benda/Piano/piano-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.187542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-komputer-kuantum.md",
+      "title": "Simfoni Mekanika Kuantum",
+      "path": "chatgpt/benda/Piano/piano-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.188545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kopi-instan.md",
+      "title": "Sonata Kopi: Kisah Seorang Pianis dan Rasa Kafein yang Menggelitik",
+      "path": "chatgpt/benda/Piano/piano-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.189563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kosmetik.md",
+      "title": "Kompetisi Piano dengan Lipstik Ajaib",
+      "path": "chatgpt/benda/Piano/piano-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.189563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kota-bawah-tanah.md",
+      "title": "Sonata Misterius di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Piano/piano-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.190602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kriteria-barang-mewah.md",
+      "title": "Lelang Piano Paling Mahal dan Masalah Bulu Rubah di Kursi Penonton",
+      "path": "chatgpt/benda/Piano/piano-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.191124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kuda-terbang.md",
+      "title": "Konser Akbar Sang Kuda Terbang",
+      "path": "chatgpt/benda/Piano/piano-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.191766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kuliner-ekstrim.md",
+      "title": "Konser Piano dan Sup Vulkanik: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.191766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kunang-kunang.md",
+      "title": "Kompetisi Piano di Tengah Ladang Kunang-Kunang",
+      "path": "chatgpt/benda/Piano/piano-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.192768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-kura-kura.md",
+      "title": "Simfoni Kura-Kura dan Piano",
+      "path": "chatgpt/benda/Piano/piano-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.193803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-kursi-yg-nyaman.md",
+      "title": "Piano di Kafe Kursi Empuk",
+      "path": "chatgpt/benda/Piano/piano-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.193803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-lagu-pengantar-tidur.md",
+      "title": "Konser Tengah Malam di Kota yang Tak Pernah Tidur Siang",
+      "path": "chatgpt/benda/Piano/piano-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.194913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lampu-hemat-energi.md",
+      "title": "Simfoni Takdir di Lampu Hemat Energi",
+      "path": "chatgpt/benda/Piano/piano-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.194913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lapangan-kosong.md",
+      "title": "Konser Keheningan di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Piano/piano-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.195954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-lauk-pauk.md",
+      "title": "Konser Piano dan Misteri Lontong Kari",
+      "path": "chatgpt/benda/Piano/piano-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.195954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-laut-dalam.md",
+      "title": "Konser Piano di Kedalaman Laut yang Nyaris Logis",
+      "path": "chatgpt/benda/Piano/piano-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.197002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lelucon.md",
+      "title": "Kompetisi Piano Paling Absurd di Kota Kecil",
+      "path": "chatgpt/benda/Piano/piano-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.197002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lemari-besi.md",
+      "title": "Piano dan Lemari Besi di Tengah Konspirasi Kunci yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.198200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-libur-panjang.md",
+      "title": "Sonata untuk Libur Panjang",
+      "path": "chatgpt/benda/Piano/piano-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.198200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-lorong-bawah-tanah.md",
+      "title": "Konser Lorong Bawah Tanah dan Misteri Piano yang Tak Pernah Dimainkan",
+      "path": "chatgpt/benda/Piano/piano-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.199223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lukisan-abstrak.md",
+      "title": "Simfoni Chaos di Galeri Seni",
+      "path": "chatgpt/benda/Piano/piano-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.200176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lukisan-gua.md",
+      "title": "Konser Piano di Gua Zaman Batu",
+      "path": "chatgpt/benda/Piano/piano-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.200176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-lumba-lumba.md",
+      "title": "Konser Lumba-Lumba dan Misteri Nada dalam Laut",
+      "path": "chatgpt/benda/Piano/piano-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.201179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-lupa.md",
+      "title": "Konspirasi Piano yang Menghilangkan Ingatan",
+      "path": "chatgpt/benda/Piano/piano-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.201179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-makan.md",
+      "title": "Orkestra Makan Siang yang Menyesatkan",
+      "path": "chatgpt/benda/Piano/piano-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.202522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-makanan-fermentasi.md",
+      "title": "Simfoni Kefir di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Piano/piano-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.202522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mandi.md",
+      "title": "Konser Sabun di Ruang Mandi",
+      "path": "chatgpt/benda/Piano/piano-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.203532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-manusia-masa-depan.md",
+      "title": "Konser Piano yang Mengubah Sejarah Peradaban",
+      "path": "chatgpt/benda/Piano/piano-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.203532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-manusia-purba.md",
+      "title": "Simfoni Gua dan Keajaiban Tuts",
+      "path": "chatgpt/benda/Piano/piano-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.205124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-marketing.md",
+      "title": "Strategi Marketing Piano Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Piano/piano-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.205124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-martabak.md",
+      "title": "Kompetisi Piano dan Martabak Terpanas di Dunia",
+      "path": "chatgpt/benda/Piano/piano-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.205124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mata-uang-kuno.md",
+      "title": "Konser Piano dan Misteri Koin Tertua yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.206525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-matahari-terbenam.md",
+      "title": "Konser Piano di Tepi Matahari",
+      "path": "chatgpt/benda/Piano/piano-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.207636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-matahari-terbit.md",
+      "title": "Konser Subuh Paling Aneh di Seluruh Semesta",
+      "path": "chatgpt/benda/Piano/piano-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.207636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-matematika.md",
+      "title": "Sonata Ajaib di Ruang Matematika",
+      "path": "chatgpt/benda/Piano/piano-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.208637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-memasak.md",
+      "title": "Simfoni Sup Brokoli di Dapur Konservatori",
+      "path": "chatgpt/benda/Piano/piano-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.208637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-membaca-terbalik.md",
+      "title": "Sang Pianis yang Membaca Terbalik",
+      "path": "chatgpt/benda/Piano/piano-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.209846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-membaca.md",
+      "title": "Piano Misterius di Perpustakaan Sepi",
+      "path": "chatgpt/benda/Piano/piano-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.209846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mengantuk.md",
+      "title": "Konser Piano yang Membuat Semua Orang Menguap",
+      "path": "chatgpt/benda/Piano/piano-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.210847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mengetik.md",
+      "title": "Konser Pengetikan Sonata Dataran Tinggi",
+      "path": "chatgpt/benda/Piano/piano-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.210847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-menguap-ngantuk.md",
+      "title": "Konser Piano yang Membawa Ngantuk ke Tingkat Kompetisi Dunia",
+      "path": "chatgpt/benda/Piano/piano-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.212159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-mental-baja.md",
+      "title": "Kompetisi Piano Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Piano/piano-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.212159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mikroskop.md",
+      "title": "Simfoni Kecil di Antar Ruang Laboratorium",
+      "path": "chatgpt/benda/Piano/piano-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.213160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-mimpi-buruk.md",
+      "title": "Sonata Insomnia: Sebuah Konser Malam yang Tersesat",
+      "path": "chatgpt/benda/Piano/piano-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.213160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mimpi.md",
+      "title": "Sonata yang Tertunda",
+      "path": "chatgpt/benda/Piano/piano-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.214460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-miniatur-hewan-plastik.md",
+      "title": "Konser Piano dan Misteri Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Piano/piano-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.214460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-minuman-non-alkohol.md",
+      "title": "Piano dan Jus Jeruk yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Piano/piano-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.215463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-minuman-soda.md",
+      "title": "Kompetisi Piano Berkarbonasi",
+      "path": "chatgpt/benda/Piano/piano-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.215463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-minyak-angin.md",
+      "title": "Konser Piano dan Misteri Minyak Angin",
+      "path": "chatgpt/benda/Piano/piano-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.216682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-monitor-CRT-hitam-putih.md",
+      "title": "Monolog Piano dan Glitch Monitor CRT",
+      "path": "chatgpt/benda/Piano/piano-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.216682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-msg-monosodium-glutamat.md",
+      "title": "Sonata MSG dalam Minor yang Rasanya Umami",
+      "path": "chatgpt/benda/Piano/piano-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.217684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-mumi-mesir.md",
+      "title": "Konser Tengah Malam di Museum Kebetulan",
+      "path": "chatgpt/benda/Piano/piano-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.217684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-musik-instrumental.md",
+      "title": "Konser Piano yang Hampir Membuat Dunia Meledak",
+      "path": "chatgpt/benda/Piano/piano-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.219075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-musim-gugur.md",
+      "title": "Konser Daun Gugur yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Piano/piano-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.219075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-nada-musik.md",
+      "title": "Konser Piano Misterius di Ruang Tunggu",
+      "path": "chatgpt/benda/Piano/piano-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.220077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-nafsu-makan.md",
+      "title": "Konser Pianis Terlapar di Dunia",
+      "path": "chatgpt/benda/Piano/piano-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.220077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-nasi.md",
+      "title": "Simfoni Nasi dan Piano yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.221502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-naskah-kuno.md",
+      "title": "Piano dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Piano/piano-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.221502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-nelayan.md",
+      "title": "Konser di Tengah Laut dengan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Piano/piano-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.222589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-nostalgia.md",
+      "title": "Piano di Toko Antik dan Nostalgia yang Menggelikan",
+      "path": "chatgpt/benda/Piano/piano-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.222589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-novel-klasik.md",
+      "title": "Sonata untuk Sebuah Novel yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.223978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-obat-batuk-sirup.md",
+      "title": "Konser Piano dan Sirup Batuk yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piano/piano-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.223978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-obat-nyamuk.md",
+      "title": "Konser Piano dan Obat Nyamuk yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Piano/piano-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.224980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-olahraga-tinju.md",
+      "title": "Sonata di Ring Tinju",
+      "path": "chatgpt/benda/Piano/piano-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.224980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-otak-yang-cerdas.md",
+      "title": "Konser Piano Paling Berbahaya di Kota",
+      "path": "chatgpt/benda/Piano/piano-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.225985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Piano dan Pacuan Keong Super Cepat",
+      "path": "chatgpt/benda/Piano/piano-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.226995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-papan-reklame.md",
+      "title": "Konser Piano di Tengah Kampanye Iklan Ban Bekas",
+      "path": "chatgpt/benda/Piano/piano-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.226995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-paracetamol.md",
+      "title": "Sebuah Piano, Paracetamol, dan Turnamen yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piano/piano-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.228030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pasar-tradisional.md",
+      "title": "Konser Piano di Tengah Kekacauan Pasar Tradisional",
+      "path": "chatgpt/benda/Piano/piano-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.228752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pedang-plastik.md",
+      "title": "Duel Akustik di Aula Komunitas",
+      "path": "chatgpt/benda/Piano/piano-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.228752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pejalan-kaki.md",
+      "title": "Piano Pejalan Kaki dan Ketidakmungkinan yang Logis",
+      "path": "chatgpt/benda/Piano/piano-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.228752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pelangi-sore.md",
+      "title": "Konser Piano Paling Sunyi di Bawah Pelangi",
+      "path": "chatgpt/benda/Piano/piano-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.229989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pembaca-berita.md",
+      "title": "Kajian Jurnalistik dan Piano yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.230892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-penemuan-bersejarah.md",
+      "title": "Penemuan Piano Terlarang dan Misteri Kunci Nada F#",
+      "path": "chatgpt/benda/Piano/piano-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.230892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pengetahuan-trivia.md",
+      "title": "Konser Piano yang Menguji Pengetahuan Trivia",
+      "path": "chatgpt/benda/Piano/piano-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.231893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-penggemukan-ternak.md",
+      "title": "Konser Sonata untuk Sapi Gemuk",
+      "path": "chatgpt/benda/Piano/piano-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.231893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-penghuni-apartemen.md",
+      "title": "Simfoni Kekacauan di Apartemen No. 7",
+      "path": "chatgpt/benda/Piano/piano-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.232919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-penghuni-gua.md",
+      "title": "Simfoni Batu dan Lilin",
+      "path": "chatgpt/benda/Piano/piano-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.233922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-penjual-kaki-lima.md",
+      "title": "Piano di Tepi Jalan dan Penjual yang Tak Pernah Menjual",
+      "path": "chatgpt/benda/Piano/piano-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.233922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-penyakit-karangan.md",
+      "title": "Piano dan Misteri yang Menggelegar di Klinik",
+      "path": "chatgpt/benda/Piano/piano-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.234977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-penyu.md",
+      "title": "Konser Penyu di Aula Kabupaten",
+      "path": "chatgpt/benda/Piano/piano-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.234977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perang-makanan.md",
+      "title": "Sonata untuk Saus Tomat",
+      "path": "chatgpt/benda/Piano/piano-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.236277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Piano yang Tersinggung oleh Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Piano/piano-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.236277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perbaikan-jalan.md",
+      "title": "Konser Piano di Tengah Lubang Jalan",
+      "path": "chatgpt/benda/Piano/piano-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.237279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-perbaikan-rumah.md",
+      "title": "Renovasi dengan Nada yang Salah",
+      "path": "chatgpt/benda/Piano/piano-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.237959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-percabangan-jalan-yang-membingungkan.md",
+      "title": "Simfoni Tersesat di Jalanan Berliku",
+      "path": "chatgpt/benda/Piano/piano-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.238981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perikanan.md",
+      "title": "Konser Piano di Tengah Pasar Ikan",
+      "path": "chatgpt/benda/Piano/piano-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.238981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perisa-makanan-buatan.md",
+      "title": "Konser Rasa Sonata Bumbu",
+      "path": "chatgpt/benda/Piano/piano-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.239990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perjalaman-antariksa.md",
+      "title": "Sonata di Antariksa",
+      "path": "chatgpt/benda/Piano/piano-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.240896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perjalanan-darat.md",
+      "title": "Sonata di Jalan Tol yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Piano/piano-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.240896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-perjalanan-laut.md",
+      "title": "Sonata di Tengah Gelombang",
+      "path": "chatgpt/benda/Piano/piano-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.241898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-perjalanan-udara.md",
+      "title": "Konser Piano di Udara",
+      "path": "chatgpt/benda/Piano/piano-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.241898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-permainan-kartu.md",
+      "title": "Kompetisi Piano Tingkat Dunia dan Turnamen Kartu Misterius",
+      "path": "chatgpt/benda/Piano/piano-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.242930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-permainan-sulap.md",
+      "title": "Konser Piano dan Sulap Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Piano/piano-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.242930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-permainan-ular-tangga.md",
+      "title": "Kompetisi Piano dan Ular Tangga Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Piano/piano-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.281036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-permen-coklat.md",
+      "title": "Konser Piano yang Memperjuangkan Sebuah Permen Coklat",
+      "path": "chatgpt/benda/Piano/piano-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.281036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-permen-rasa-baru.md",
+      "title": "Piano Rasa Stroberi dan Misteri Manis",
+      "path": "chatgpt/benda/Piano/piano-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.282038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-persaingan-antar-kementrian.md",
+      "title": "Sonata Kementerian: Adu Nada di Ruang Sidang",
+      "path": "chatgpt/benda/Piano/piano-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.282038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-persilangan-hewan-antar-spesies.md",
+      "title": "Konservatori Piano dan Kelinci Kuda yang Bermasalah",
+      "path": "chatgpt/benda/Piano/piano-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.283215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kompetisi Piano dan Fenomena Kaktus-Mangga",
+      "path": "chatgpt/benda/Piano/piano-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.283215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pesawat-antik.md",
+      "title": "Konser Udara di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Piano/piano-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.284187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pesta-tidak-jelas.md",
+      "title": "Konser Tiga Jari dan Pesta Berjudul \"Mungkin\"",
+      "path": "chatgpt/benda/Piano/piano-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.284187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-peta-dunia.md",
+      "title": "Konser Geografis yang Tersesat",
+      "path": "chatgpt/benda/Piano/piano-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.284187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-petir-menyambar.md",
+      "title": "Konser Kilat di Tengah Hujan",
+      "path": "chatgpt/benda/Piano/piano-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.285551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pikiran.md",
+      "title": "Konser Pikiran yang Mengundang Tawa",
+      "path": "chatgpt/benda/Piano/piano-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.285551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pintu-gerbang.md",
+      "title": "Simfoni Misterius di Pintu Gerbang",
+      "path": "chatgpt/benda/Piano/piano-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.286366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-piring-terbang.md",
+      "title": "Simfoni Langit dan Kecelakaan yang Nyaris Teramat Elegan",
+      "path": "chatgpt/benda/Piano/piano-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.286366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pisau.md",
+      "title": "Konduktor Pisau di Simfoni Lain Dunia",
+      "path": "chatgpt/benda/Piano/piano-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.286366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pistol-air.md",
+      "title": "Konser Piano dan Duel Pistol Air yang Berujung pada Revolusi Dapur",
+      "path": "chatgpt/benda/Piano/piano-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.287369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pizza.md",
+      "title": "Simfoni Pizza di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piano/piano-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.288483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-plester-luka.md",
+      "title": "Konser Piano dan Misteri Plester Luka",
+      "path": "chatgpt/benda/Piano/piano-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.289504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pohon-tertinggi.md",
+      "title": "Piano dan Pohon yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Piano/piano-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.289504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-politik-nasional.md",
+      "title": "Sonata untuk Kekuasaan",
+      "path": "chatgpt/benda/Piano/piano-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.290507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-pomade.md",
+      "title": "Simfoni Rambut dan Kekacauan di Kelas Musik",
+      "path": "chatgpt/benda/Piano/piano-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.290507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-poster-pengumuman.md",
+      "title": "Konspirasi Poster Pengumuman dan Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.291546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-printer-makanan-3D.md",
+      "title": "Piano dan Printer Makanan 3D di Balik Revolusi Kuliner",
+      "path": "chatgpt/benda/Piano/piano-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.291546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-procrastination.md",
+      "title": "Pianis Terlambat yang Terlalu Sibuk Tidak Sibuk",
+      "path": "chatgpt/benda/Piano/piano-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.291546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-protein-shake.md",
+      "title": "Piano dan Protein Shake di Tengah Kompetisi yang Absurd",
+      "path": "chatgpt/benda/Piano/piano-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.292548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-pupuk-kandang.md",
+      "title": "Sonata di Ladang Pupuk",
+      "path": "chatgpt/benda/Piano/piano-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.292548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-putri-duyung.md",
+      "title": "Konser Akbar Di Dasar Laut",
+      "path": "chatgpt/benda/Piano/piano-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.292548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rakit.md",
+      "title": "Simfoni di Tengah Sungai yang Tidak Bersalah",
+      "path": "chatgpt/benda/Piano/piano-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.293804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rambu-lalu-lintas-baru.md",
+      "title": "Konser Tunggal di Persimpangan Sibuk",
+      "path": "chatgpt/benda/Piano/piano-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.293804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rambut-palsu.md",
+      "title": "Kompetisi Piano dan Rahasia Rambut Palsu",
+      "path": "chatgpt/benda/Piano/piano-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.295017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Piano Sebagai Alat Detektor Kebohongan",
+      "path": "chatgpt/benda/Piano/piano-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.295017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ransum-makanan.md",
+      "title": "Konser Musik dan Ransum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piano/piano-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.296019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rasa-malas.md",
+      "title": "Konser Piano yang Berakhir di Sofa",
+      "path": "chatgpt/benda/Piano/piano-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.296019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rasa-penasaran.md",
+      "title": "Konser Piano yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piano/piano-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.296019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rasi-bintang.md",
+      "title": "Konser Piano di Bawah Langit Rasi Bintang",
+      "path": "chatgpt/benda/Piano/piano-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.297350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rawa-yang-seram.md",
+      "title": "Sonata di Tengah Rawa",
+      "path": "chatgpt/benda/Piano/piano-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.297350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rejeki-nomplok.md",
+      "title": "Konser Maut dan Rahasia Loto",
+      "path": "chatgpt/benda/Piano/piano-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.297350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-reklamasi-pantai.md",
+      "title": "Operet Reklamasi dan Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.298616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rempah-rempah.md",
+      "title": "Kompetisi Piano dengan Aroma Rempah",
+      "path": "chatgpt/benda/Piano/piano-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.298616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rental-kendaraan-aneh.md",
+      "title": "Sonata Kacau di Balik Kemudi Tuk Tuk",
+      "path": "chatgpt/benda/Piano/piano-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.298616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-resep-nenek.md",
+      "title": "Konser Piano dan Rahasia Resep Nenek",
+      "path": "chatgpt/benda/Piano/piano-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.299618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-restoran.md",
+      "title": "Restoran Sonata dan Kompetisi Chef Berpiano",
+      "path": "chatgpt/benda/Piano/piano-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.299618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-ribuan-akun-gmail.md",
+      "title": "Konser Piano dan Konspirasi Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Piano/piano-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.299618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-robot.md",
+      "title": "Malfungsi di Resital Piano Robotika",
+      "path": "chatgpt/benda/Piano/piano-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.300924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-rumah-kosong.md",
+      "title": "Sonata di Tengah Kekosongan",
+      "path": "chatgpt/benda/Piano/piano-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.300924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-rusa.md",
+      "title": "Konser Dadakan di Tengah Hutan",
+      "path": "chatgpt/benda/Piano/piano-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.302152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sambal-pedas.md",
+      "title": "Konser Tunggal dan Sambal Rahasia",
+      "path": "chatgpt/benda/Piano/piano-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.302152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pendekar Piano dan Samurai Terakhir di Konservatori Musik",
+      "path": "chatgpt/benda/Piano/piano-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.302152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sarung-tangan.md",
+      "title": "Sarung Tangan yang Membenci Jazz",
+      "path": "chatgpt/benda/Piano/piano-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.303155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-science-fiction.md",
+      "title": "Konser Terbaik di Orbit Jupiter",
+      "path": "chatgpt/benda/Piano/piano-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.303155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sejarah.md",
+      "title": "Sonata Napoleon yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.304401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Musik untuk Penjahat Super Masa Depan",
+      "path": "chatgpt/benda/Piano/piano-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.304401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-selfie.md",
+      "title": "Konser Piano dan Selfie Terlarang",
+      "path": "chatgpt/benda/Piano/piano-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.305402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-semak-belukar.md",
+      "title": "Kompetisi Piano di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Piano/piano-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.306765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-semboyan-perusahaan.md",
+      "title": "Kompetisi Piano dan Filosofi Perusahaan: Sebuah Kekacauan Harmonika",
+      "path": "chatgpt/benda/Piano/piano-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.306765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-senapan-mainan.md",
+      "title": "Konser Akhir Pekan yang Hampir Mematikan",
+      "path": "chatgpt/benda/Piano/piano-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.307780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-seniman-jalanan.md",
+      "title": "Kompetisi Piano Paling Absurd di Tengah Jalan",
+      "path": "chatgpt/benda/Piano/piano-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.307780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sepatu-berhak-tinggi.md",
+      "title": "Konser Sepatu Hak Tinggi yang Terlalu Berkelas",
+      "path": "chatgpt/benda/Piano/piano-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.308784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sepatu-roda.md",
+      "title": "Konser Piano Bersepatu Roda yang Hampir Membawa Bencana",
+      "path": "chatgpt/benda/Piano/piano-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.308784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sepeda-onthel.md",
+      "title": "Orkestra Sepeda dan Piano yang Tak Sengaja",
+      "path": "chatgpt/benda/Piano/piano-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.309786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-serangan-hama.md",
+      "title": "Sonata Tikus dan Kekacauan di Ruang Piano",
+      "path": "chatgpt/benda/Piano/piano-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.310629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-serangga.md",
+      "title": "Sonata untuk Kumbang yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Piano/piano-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.310629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-siaran-radio.md",
+      "title": "Sonata Tengah Malam di Frekuensi 96.7 FM",
+      "path": "chatgpt/benda/Piano/piano-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.311630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sinar-laser.md",
+      "title": "Kompetisi Piano Laser yang Mempertaruhkan Harga Diri Semesta",
+      "path": "chatgpt/benda/Piano/piano-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.311630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-singkongubi.md",
+      "title": "Konser Piano dan Misteri Ubi yang Membingungkan",
+      "path": "chatgpt/benda/Piano/piano-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.311630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sinyal-asap.md",
+      "title": "Orkestra Asap di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Piano/piano-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.312949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sirkus.md",
+      "title": "Piano Sirkus dan Tukang Angkat Barang yang Lupa Sarapan",
+      "path": "chatgpt/benda/Piano/piano-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.312949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sistem-operasi-DOS.md",
+      "title": "Sonata untuk DOS dan Tuts Piano",
+      "path": "chatgpt/benda/Piano/piano-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.313952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sketsa-wajah.md",
+      "title": "Konser Piano dan Sketsa Wajah yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.314620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-skripsi-mahasiswa.md",
+      "title": "Sonata Skripsi Dalam Nada Minor",
+      "path": "chatgpt/benda/Piano/piano-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.314620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-soto-jenis-baru.md",
+      "title": "Kompetisi Piano dan Soto Luar Biasa",
+      "path": "chatgpt/benda/Piano/piano-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.315622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sound-effects.md",
+      "title": "Konser Piano yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Piano/piano-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.315622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-spidol-warna.md",
+      "title": "Konser Akhir Pekan dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Piano/piano-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.315622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-studi-tur-murid-murid-SD.md",
+      "title": "Piano Yang Selalu Salah Nada di Museum Bunyi Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.316927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-suara-atau-jejak-hewan.md",
+      "title": "Misteri Sonata Pawprint",
+      "path": "chatgpt/benda/Piano/piano-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.316927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-suara-bising.md",
+      "title": "Konser Piano dan Simfoni Tukang Tambal Ban",
+      "path": "chatgpt/benda/Piano/piano-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.316927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-suara-jangkrik.md",
+      "title": "Konser Akustik untuk Jangkrik yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Piano/piano-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.318246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sumber-energi.md",
+      "title": "Piano dan Revolusi Energi: Sebuah Simfoni Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.318246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sumpit.md",
+      "title": "Kompetisi Piano dan Sumpit Terhebat di Dunia",
+      "path": "chatgpt/benda/Piano/piano-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.319248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-sungai.md",
+      "title": "Simfoni di Tengah Derasnya Arus",
+      "path": "chatgpt/benda/Piano/piano-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.319248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-sunyi-senyap.md",
+      "title": "Melodi Sunyi",
+      "path": "chatgpt/benda/Piano/piano-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.319248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-supermarket.md",
+      "title": "Festival Piano di Lorong Dingin Supermarket",
+      "path": "chatgpt/benda/Piano/piano-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.320592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-supernova-bintang.md",
+      "title": "Piano Kosmik dan Mimpi Supernova",
+      "path": "chatgpt/benda/Piano/piano-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.320592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-surat-dalam-botol.md",
+      "title": "Konser Piano di Tengah Lautan Pertanyaan",
+      "path": "chatgpt/benda/Piano/piano-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.321596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-surplus-panen.md",
+      "title": "Festival Piano dan Surplus Jagung yang Hampir Mengakhiri Dunia",
+      "path": "chatgpt/benda/Piano/piano-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.321596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-suvenir-wisata.md",
+      "title": "Konspirasi Piano dan Magnet Kulkas",
+      "path": "chatgpt/benda/Piano/piano-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.321596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-taman-bunga-liar.md",
+      "title": "Pianis yang Tersesat di Semesta Bunga Liar",
+      "path": "chatgpt/benda/Piano/piano-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.323293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tambak-ikan.md",
+      "title": "Konser di Tengah Tambak",
+      "path": "chatgpt/benda/Piano/piano-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.323293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tanaman-karnivora.md",
+      "title": "Konser Tanaman dan Konspirasi Kunci G Mayor",
+      "path": "chatgpt/benda/Piano/piano-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.324296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-tanaman-langka.md",
+      "title": "Sonata di Tengah Kebun Eksentrik",
+      "path": "chatgpt/benda/Piano/piano-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.324296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Konser Kacang-Kacangan di Tengah Ladang",
+      "path": "chatgpt/benda/Piano/piano-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.325116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tanda-baca-tambahan.md",
+      "title": "Sonata Tanda Baca dan Misteri Piano Kelabu",
+      "path": "chatgpt/benda/Piano/piano-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.325116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tanda-tangan.md",
+      "title": "Konser Piano dan Perjanjian Tanda Tangan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Piano/piano-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.326120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tarian-hujan.md",
+      "title": "Konser Hujan dan Simfoni yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Piano/piano-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.326120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Sonata yang Hilang",
+      "path": "chatgpt/benda/Piano/piano-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.326120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-tata-bahasa.md",
+      "title": "Kompetisi Piano dan Tata Bahasa yang Tak Terduga",
+      "path": "chatgpt/benda/Piano/piano-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.327604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-teka-teki.md",
+      "title": "Konser Piano yang Membingungkan",
+      "path": "chatgpt/benda/Piano/piano-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.327604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-telegram.md",
+      "title": "Konser Telegram dan Petualangan Piano",
+      "path": "chatgpt/benda/Piano/piano-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.328607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-telepati.md",
+      "title": "Sonata Telepati di Balik Layar",
+      "path": "chatgpt/benda/Piano/piano-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.329019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-telur-mata-sapi.md",
+      "title": "Kompetisi Piano dan Telur Mata Sapi Terbesar di Dunia",
+      "path": "chatgpt/benda/Piano/piano-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.329019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tenaga-nuklir.md",
+      "title": "Sonata Energi: Bagaimana Piano Mengubah Dunia Nuklir",
+      "path": "chatgpt/benda/Piano/piano-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.329019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-teropong.md",
+      "title": "Konser Piano dan Kasus Teropong yang Salah Tempat",
+      "path": "chatgpt/benda/Piano/piano-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.330021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tersandung.md",
+      "title": "Konser Piano yang Gagal Total",
+      "path": "chatgpt/benda/Piano/piano-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.330021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tidur.md",
+      "title": "Ketika Piano Menjadi Solusi Tidur yang Mustahil",
+      "path": "chatgpt/benda/Piano/piano-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.331237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-toko-buku-loak.md",
+      "title": "Sonata Rahasia di Toko Buku Loak",
+      "path": "chatgpt/benda/Piano/piano-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.331237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tokoh-figuran.md",
+      "title": "Konser Piano dan Misteri Sepatu Lari",
+      "path": "chatgpt/benda/Piano/piano-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.331237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengubah Dunia Piano",
+      "path": "chatgpt/benda/Piano/piano-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.332627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-traktiran.md",
+      "title": "Piano Rahasia dan Traktiran yang Tidak Sengaja",
+      "path": "chatgpt/benda/Piano/piano-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.332627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-traktor.md",
+      "title": "Kompetisi Piano di Ladang Jagung",
+      "path": "chatgpt/benda/Piano/piano-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.333395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-trenggiling.md",
+      "title": "Konser Pertama Trenggiling yang Terlalu Berbakat",
+      "path": "chatgpt/benda/Piano/piano-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.333395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-tulisan-sandi.md",
+      "title": "Konspirasi Piano Tangga Nada Ganda",
+      "path": "chatgpt/benda/Piano/piano-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.334346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-turis-dari-planet-lain.md",
+      "title": "Piano, Planet, dan Parodi Wisata",
+      "path": "chatgpt/benda/Piano/piano-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.334346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-udara-pegunungan.md",
+      "title": "Simfoni Pegunungan dan Misteri Nafas Aneh",
+      "path": "chatgpt/benda/Piano/piano-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.334346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-ukiran-tangan.md",
+      "title": "Konser Piano dan Ukiran Tangan di Tengah Kompetisi Absurd",
+      "path": "chatgpt/benda/Piano/piano-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.335348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-vampir.md",
+      "title": "Sonata untuk Vampir yang Tak Tahu Nada",
+      "path": "chatgpt/benda/Piano/piano-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.335348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-vitamin-C.md",
+      "title": "Konspirasi Vitamin C dan Piano Malapetaka",
+      "path": "chatgpt/benda/Piano/piano-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.336658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-waktu.md",
+      "title": "Sonata yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Piano/piano-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.336658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-warung-pojok.md",
+      "title": "Sonata untuk Sate Ayam dan Kopi Hitam",
+      "path": "chatgpt/benda/Piano/piano-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.337662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Sonata Tengah Malam di Kota Serigala",
+      "path": "chatgpt/benda/Piano/piano-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.337662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-wisata-alam.md",
+      "title": "Konser Piano di Tengah Hutan dengan Panduan yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Piano/piano-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.339045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-wisata-kota.md",
+      "title": "Tur Piano di Tengah Kota yang Katanya Bersejarah",
+      "path": "chatgpt/benda/Piano/piano-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.339045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piano-zebra.md",
+      "title": "Konser Zebra dan Konspirasi Nada Hitam Putih",
+      "path": "chatgpt/benda/Piano/piano-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.340051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "piano-zombie.md",
+      "title": "Konser Piano Terakhir di Tengah Kekacauan Zombie",
+      "path": "chatgpt/benda/Piano/piano-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.340674+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1730,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1730,
+  "lastUpdated": "2025-05-09T03:23:23.656728+00:00"
+}

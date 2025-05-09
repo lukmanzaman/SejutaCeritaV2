@@ -1,0 +1,3512 @@
+{
+  "name": "Nelayan",
+  "path": "chatgpt/benda/Nelayan",
+  "files": [
+    {
+      "name": "nelayan-Ayam.md",
+      "title": "Misteri Umpan Ayam di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.601132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Balon-Udara.md",
+      "title": "Nelayan yang Menangkap Angin",
+      "path": "chatgpt/benda/Nelayan/nelayan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.601132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Ban-Bekas.md",
+      "title": "Nelayan dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Nelayan/nelayan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.602158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Bantal-Guling.md",
+      "title": "Nelayan dan Misteri Bantal Guling yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.602158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Batu-Bata.md",
+      "title": "Batu Bata dan Nelayan yang Kecewa",
+      "path": "chatgpt/benda/Nelayan/nelayan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.603185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih dan Nelayan yang Lapar",
+      "path": "chatgpt/benda/Nelayan/nelayan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.603185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Bebek.md",
+      "title": "Bebek dan Nelayan yang Bersumpah Takkan Bekerja Sama Lagi",
+      "path": "chatgpt/benda/Nelayan/nelayan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.604218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Beras.md",
+      "title": "Nelayan Beras dan Kompetisi Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Nelayan/nelayan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.604572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Botol-Kaca.md",
+      "title": "Nelayan, Botol Kaca, dan Petualangan yang Salah Kaprah",
+      "path": "chatgpt/benda/Nelayan/nelayan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.604572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Buku-Catatan.md",
+      "title": "Buku Catatan dan Misteri Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.605575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Bunga-Mawar.md",
+      "title": "Mawar, Nelayan, dan Teori Konspirasi Laut Merah Jambu",
+      "path": "chatgpt/benda/Nelayan/nelayan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.606112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Cendol.md",
+      "title": "Misteri Nelayan Cendol di Tepi Pantai Cikalang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.606112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Cermin.md",
+      "title": "Nelayan dan Cermin yang Sama-Sama Tidak Berfungsi",
+      "path": "chatgpt/benda/Nelayan/nelayan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.606112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Cokelat-Batangan.md",
+      "title": "Rahasia Terbesar dari Nelayan dan Cokelat Batangan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.607516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Daftar-belanja.md",
+      "title": "Nelayan dan Seni Mengelola Daftar Belanja",
+      "path": "chatgpt/benda/Nelayan/nelayan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.608045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Dasi-Kupu-kupu.md",
+      "title": "Nelayan dan Dasi Kupu-Kupu yang Menyelamatkan Reputasi",
+      "path": "chatgpt/benda/Nelayan/nelayan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.608541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Donat.md",
+      "title": "Nelayan Donat dan Misteri Lubang yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.609022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Drama-Radio.md",
+      "title": "Nelayan dan Drama Radio: Kisah Siaran yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.609022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Ember-air.md",
+      "title": "Nelayan yang Memancing Kesempurnaan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.609022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Gamelan.md",
+      "title": "Nelayan yang Memainkan Nada Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.610481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Gelas.md",
+      "title": "Nelayan dan Gelas Ajaib yang Mengecewakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.610481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Gudang.md",
+      "title": "Nelayan yang Terjebak dalam Gudang Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.611543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Halaman-rumah.md",
+      "title": "Misteri Jaring Nelayan di Halaman Rumah",
+      "path": "chatgpt/benda/Nelayan/nelayan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.611543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Ikan-tuna.md",
+      "title": "Nelayan, Ikan Tuna, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.612655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Jalan-Setapak.md",
+      "title": "Nelayan yang Terlalu Memikirkan Jalan Setapak",
+      "path": "chatgpt/benda/Nelayan/nelayan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.613152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Jam-Dinding.md",
+      "title": "Rahasia Nelayan dan Jam Dinding yang Tidak Pernah Berdetik",
+      "path": "chatgpt/benda/Nelayan/nelayan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.613152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Jendela.md",
+      "title": "Nelayan dan Jendela",
+      "path": "chatgpt/benda/Nelayan/nelayan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.613152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Jeruk.md",
+      "title": "Jeruk di Tengah Laut dan Nelayan yang Penuh Tekad",
+      "path": "chatgpt/benda/Nelayan/nelayan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.614154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kacang.md",
+      "title": "Nelayan Kacang dan Teori Keberuntungan yang Renyah",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.614154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kalkulator.md",
+      "title": "Kalkulator, Nelayan, dan Rahasia Hitungan Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.615296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kambing.md",
+      "title": "Nelayan yang Kehilangan Arah dan Kambing yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.615296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kasur.md",
+      "title": "Nelayan yang Mencari Kasur Sempurna",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.615296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kebun-binatang.md",
+      "title": "Nelayan dan Kebun Binatang yang Terlalu Serius",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.616589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Keju.md",
+      "title": "Misteri Keju di Laut Lepas",
+      "path": "chatgpt/benda/Nelayan/nelayan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.617058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kendi-Tanah-Liat.md",
+      "title": "Nelayan dan Kendi Tanah Liat yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.617851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kentang-Goreng.md",
+      "title": "Misteri Kecil di Dermaga dan Kentang yang Tak Pernah Renyah",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.617851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kerajinan-tangan.md",
+      "title": "Nelayan dan Seni Merajut Benang Takdir",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.618752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Keranjang.md",
+      "title": "Nelayan dan Keranjang yang Terlalu Canggih",
+      "path": "chatgpt/benda/Nelayan/nelayan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.619222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kereta-Api.md",
+      "title": "Perjalanan Kereta Api Terpendek di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.619222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kertas.md",
+      "title": "Nelayan Dan Kertas Rahasia Yang Menyebalkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.620224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kipas-Angin.md",
+      "title": "Nelayan dan Kipas Angin yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.620224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.620224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Korek-Api.md",
+      "title": "Nelayan dan Korek Api Perak Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.621594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Kue-lebaran.md",
+      "title": "Nelayan, Kue Lebaran, dan Rahasia Resep yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.621594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Desa Pelabuhan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.621594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Lampu-Minyak.md",
+      "title": "Nelayan dan Misteri Lampu Minyak di Teluk Cangkir",
+      "path": "chatgpt/benda/Nelayan/nelayan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.621594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Lem-Uhu.md",
+      "title": "Nelayan yang Menyatukan Dunia dengan Lem",
+      "path": "chatgpt/benda/Nelayan/nelayan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.623210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Lilin.md",
+      "title": "Nelayan, Lilin, dan Kompetisi Internasional yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.623675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Lonceng.md",
+      "title": "Nelayan dan Rahasia Lonceng Berbunyi di Dasar Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.623675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Madu-Murni.md",
+      "title": "Nelayan Dengan Ambisi Tergila dan Madu Murni",
+      "path": "chatgpt/benda/Nelayan/nelayan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.624544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Mainan-Anak-anak.md",
+      "title": "Nelayan dan Rahasia Industri Mainan Anak-anak",
+      "path": "chatgpt/benda/Nelayan/nelayan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.624544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Mangga.md",
+      "title": "Nelayan yang Terjebak dalam Diplomasi Mangga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.625597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Meja.md",
+      "title": "Meja Nelayan dan Kontrak Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.625597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Menu-sarapan.md",
+      "title": "Pelatihan Sarapan untuk Nelayan Pemula",
+      "path": "chatgpt/benda/Nelayan/nelayan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.625597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Mie-Instan.md",
+      "title": "Nelayan yang Terjebak dalam Diplomasi Mie Instan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.625597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Nanas-Kaleng.md",
+      "title": "Nelayan dan Strategi Nanas Kaleng",
+      "path": "chatgpt/benda/Nelayan/nelayan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.626983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Nyamuk.md",
+      "title": "Mancing Nyamuk di Tengah Danau",
+      "path": "chatgpt/benda/Nelayan/nelayan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.627802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Obeng.md",
+      "title": "Nelayan yang Kehilangan Sekrup",
+      "path": "chatgpt/benda/Nelayan/nelayan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.627802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Oreo.md",
+      "title": "Nelayan yang Menyelamatkan Dunia dengan Sebungkus Oreo",
+      "path": "chatgpt/benda/Nelayan/nelayan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.627802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Pakan-Ternak.md",
+      "title": "Nelayan dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.628804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Paku.md",
+      "title": "Paku yang Mengubah Dunia Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.628804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Panci.md",
+      "title": "Panci yang Membawa Kehidupan ke Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.629983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Patung.md",
+      "title": "Nelayan Patung dan Misteri Ikan yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.630436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Pelelangan.md",
+      "title": "Pelelangan Ikan dan Rahasia Terbesar di Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.631048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Permen-Karet.md",
+      "title": "Nelayan yang Terjebak dalam Perang Permen Karet",
+      "path": "chatgpt/benda/Nelayan/nelayan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.631048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Piring.md",
+      "title": "Misteri Piring yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Nelayan/nelayan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.631048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Pisang.md",
+      "title": "Nelayan Pisang dan Teori Konspirasi Laut Kuning",
+      "path": "chatgpt/benda/Nelayan/nelayan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.632440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Pohon-kelapa.md",
+      "title": "Nelayan yang Tersesat dalam Logika Pohon Kelapa",
+      "path": "chatgpt/benda/Nelayan/nelayan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.632967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Roti-Bakar.md",
+      "title": "Nelayan dan Roti Bakar yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Nelayan/nelayan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.632967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Roti-Tawar.md",
+      "title": "Roti Tawar yang Nyaris Mengubah Dunia Perikanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.633987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Sabun.md",
+      "title": "Sabun Ajaib dan Misteri Ikan yang Licin",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.633987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Sandal-Jepit.md",
+      "title": "Sandal Jepit yang Mengubah Sejarah Perikanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.633987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Sapi.md",
+      "title": "Ketika Nelayan Bertemu Sapi di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.633987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sapu-Lidi.md",
+      "title": "Nelayan yang Terjebak dalam Kompetisi Sapu Lidi",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.635751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Selai-Kacang.md",
+      "title": "Nelayan dan Selai Kacang yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.635751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Selang-Air.md",
+      "title": "Misteri Selang Air di Dermaga Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.635751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Semangka.md",
+      "title": "Nelayan, Semangka, dan Misteri di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.637013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Mitos Ikan Legendaris",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.637013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sepatu.md",
+      "title": "Nelayan dan Sepatu yang Tak Kunjung Usai",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.637013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Setrika.md",
+      "title": "Nelayan dan Setrika di Tengah Teka-Teki Ikan Licin",
+      "path": "chatgpt/benda/Nelayan/nelayan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.638015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi yang Mengubah Hidup Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.638015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sisir.md",
+      "title": "Nelayan dan Sisir yang Menemukan Rahasia Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.639191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sofa.md",
+      "title": "Nelayan dan Sofa yang Selalu Basah",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.639191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Sosis.md",
+      "title": "Sosis yang Mengubah Hidup Seorang Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.639191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Sprei.md",
+      "title": "Sprei Nelayan dan Misteri Laut yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.640500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Susu-Kaleng.md",
+      "title": "Petualangan Nelayan dan Susu Kaleng Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.640500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Tanaman-hias.md",
+      "title": "Petualangan Nelayan dan Tanaman Hias Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.640500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Mengubah Dunia Perikanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.641502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau yang Mencurigakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.641502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Telur-Asin.md",
+      "title": "Misteri Nelayan dan Telur Asin yang Terlalu Asin untuk Jadi Kebetulan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.642824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem Yang Hilang di Laut Utara",
+      "path": "chatgpt/benda/Nelayan/nelayan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.642824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Terompet.md",
+      "title": "Nelayan dan Teori Konspirasi Terompet",
+      "path": "chatgpt/benda/Nelayan/nelayan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.643826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Topi-Jerami.md",
+      "title": "Nelayan dan Topi Jerami Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Nelayan/nelayan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.645161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Nelayan Paling Sial di Pantai Timur",
+      "path": "chatgpt/benda/Nelayan/nelayan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.645161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Udang-Goreng.md",
+      "title": "Rahasia Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.645161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-Wortel.md",
+      "title": "Panduan Menyelamatkan Dunia dengan Wortel dan Jaring Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.646326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-Yoghurt.md",
+      "title": "Yogurt dan Nelayan yang Tersesat di Laut Kebingungan",
+      "path": "chatgpt/benda/Nelayan/nelayan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.646326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-action-figure.md",
+      "title": "Nelayan dan Rahasia di Dasar Laut Toko Mainan",
+      "path": "chatgpt/benda/Nelayan/nelayan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.647340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-akrobat.md",
+      "title": "Nelayan dan Akrobat di Tengah Kompetisi Ikan Terbang",
+      "path": "chatgpt/benda/Nelayan/nelayan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.647340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-akuarium.md",
+      "title": "Nelayan dan Konspirasi Aquarium Kota",
+      "path": "chatgpt/benda/Nelayan/nelayan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.647340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-album-foto.md",
+      "title": "Nelayan dan Album Foto Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.648363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-alien-miskroskopis.md",
+      "title": "Agenda Rahasia Nelayan dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Nelayan/nelayan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.648363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-alternatif-dari-internet.md",
+      "title": "Jaring-Jaring Digital: Ketika Nelayan Menjadi Penyedia Internet Alternatif",
+      "path": "chatgpt/benda/Nelayan/nelayan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.649392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-alun-alun.md",
+      "title": "Nelayan di Alun-Alun dengan Kacang Tanah",
+      "path": "chatgpt/benda/Nelayan/nelayan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.649392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-alur-cerita.md",
+      "title": "Kebodohan Nelayan dan Sebuah Jaring yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Nelayan/nelayan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.650427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-anggota-DPR.md",
+      "title": "Perseteruan Epik di Tengah Dermaga",
+      "path": "chatgpt/benda/Nelayan/nelayan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.650427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-angin-ribut.md",
+      "title": "Nelayan, Angin Ribut, dan Seminar Motivasi yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.650427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-angin.md",
+      "title": "Ketika Nelayan dan Angin Bersepakat",
+      "path": "chatgpt/benda/Nelayan/nelayan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.651474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-anjing-laut.md",
+      "title": "Ketika Nelayan Menemukan Sekolah Anjing Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.651474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-arsip-digital.md",
+      "title": "Nelayan Arsip Digital dan Misteri Ikan yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.652501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Nelayan yang Terlalu Penuh Percaya Diri",
+      "path": "chatgpt/benda/Nelayan/nelayan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.652501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-asam-cuka.md",
+      "title": "Nelayan dan Asam Cuka dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Nelayan/nelayan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.653528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Khusus untuk Nelayan yang Khawatir dengan Ikan Balas Dendam",
+      "path": "chatgpt/benda/Nelayan/nelayan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.653528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-audisi-superhero.md",
+      "title": "Kompetisi Superhero di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.653528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-awan-mendung.md",
+      "title": "Nelayan yang Terjebak dalam Perundingan dengan Awan Mendung",
+      "path": "chatgpt/benda/Nelayan/nelayan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.654562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ayam-goreng.md",
+      "title": "Nelayan Ayam Goreng dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Nelayan/nelayan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.654562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-badai-salju.md",
+      "title": "Nelayan yang Salah Menafsirkan Cuaca",
+      "path": "chatgpt/benda/Nelayan/nelayan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.655890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bajak-laut.md",
+      "title": "Strategi Heboh di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.656524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-baju-baru.md",
+      "title": "Nelayan dan Baju Baru yang Mengubah Hidupnya",
+      "path": "chatgpt/benda/Nelayan/nelayan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.656524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-baju-bekas.md",
+      "title": "Nelayan dengan Ambisi Mode Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.656524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-baju-hazmat.md",
+      "title": "Nelayan Hazmat dan Misteri Tumpahan Sup Hijau",
+      "path": "chatgpt/benda/Nelayan/nelayan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.657531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bakso.md",
+      "title": "Bakso di Lautan Segar",
+      "path": "chatgpt/benda/Nelayan/nelayan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.657531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-balsem-gosok.md",
+      "title": "Nelayan dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Nelayan/nelayan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.658714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-banjir.md",
+      "title": "Nelayan yang Tergoda Oleh Banjirnya Sendiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.659801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Jaring Menemukan Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Nelayan/nelayan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.659801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-barang-retro.md",
+      "title": "Nelayan, Radio Kuno, dan Misteri Siaran Tengah Malam",
+      "path": "chatgpt/benda/Nelayan/nelayan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.660808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-barang-teraneh-yang-dijual-online.md",
+      "title": "Nelayan, Kaus Kaki Raksasa, dan Drama Ekonomi Online",
+      "path": "chatgpt/benda/Nelayan/nelayan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.660808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bayangan.md",
+      "title": "Nelayan dan Bayangan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nelayan/nelayan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.661630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bedak-talkum.md",
+      "title": "Nelayan yang Menantang Aroma",
+      "path": "chatgpt/benda/Nelayan/nelayan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.661630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bekal-makanan.md",
+      "title": "Petualangan Bekal Misterius Si Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.661630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bekal-piknik.md",
+      "title": "Piknik Nelayan dan Sandal Jangkar yang Terlupakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.662718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-belalang.md",
+      "title": "Nelayan, Belalang, dan Mesin Penghitung Ikan yang Menghancurkan Harapan",
+      "path": "chatgpt/benda/Nelayan/nelayan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.663307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-belanja-bulanan.md",
+      "title": "Strategi Belanja dan Jaring Ikan yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.663307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-benda-luar-angkasa-supermassive.md",
+      "title": "Kapal Nelayan dan Lubang Hitam yang Salah Tempat",
+      "path": "chatgpt/benda/Nelayan/nelayan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.663307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-berenang.md",
+      "title": "Misteri Ikan yang Selalu Kembali",
+      "path": "chatgpt/benda/Nelayan/nelayan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.664631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-berita-dunia.md",
+      "title": "Nelayan yang Menyelamatkan Dunia dengan Umpan Cacing",
+      "path": "chatgpt/benda/Nelayan/nelayan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.664631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-berjalan-mundur.md",
+      "title": "Teknik Rahasia Nelayan Mundur",
+      "path": "chatgpt/benda/Nelayan/nelayan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.665633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-berkedip.md",
+      "title": "Misteri Kedipan di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.665633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-berkemah.md",
+      "title": "Perkemahan Nelayan dan Misteri Umpan Terakhir",
+      "path": "chatgpt/benda/Nelayan/nelayan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.665633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-berkeringat.md",
+      "title": "Nelayan yang Berkeringat Karena Persoalan Kompas",
+      "path": "chatgpt/benda/Nelayan/nelayan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.666919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-berlari.md",
+      "title": "Nelayan Lari Marathon untuk Menyusul Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.666919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bernyanyi.md",
+      "title": "Lagu yang Terdengar di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.667737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bersih-bersih-mingguan.md",
+      "title": "Hari Minggu dan Misteri Noda Ikan di Ruang Tamu",
+      "path": "chatgpt/benda/Nelayan/nelayan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.667737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bersin.md",
+      "title": "Misteri Bersin di Laut Tengah",
+      "path": "chatgpt/benda/Nelayan/nelayan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.668843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-beruang.md",
+      "title": "Nelayan dan Beruang dalam Kompetisi Memancing Paling Aneh",
+      "path": "chatgpt/benda/Nelayan/nelayan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.668843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bicara-cepat.md",
+      "title": "Kompetisi Cepat Bicara di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.669823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bintang-jatuh.md",
+      "title": "Nelayan yang Menyandera Langit Malam",
+      "path": "chatgpt/benda/Nelayan/nelayan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.669823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bintang-laut.md",
+      "title": "Nelayan yang Terobsesi dengan Bintang Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.669823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-biografi.md",
+      "title": "Biografi Nelayan dan Rahasia Besar di Balik Ikan Tenggiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.670923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bioluminescence.md",
+      "title": "Cahaya Misterius di Laut Timur",
+      "path": "chatgpt/benda/Nelayan/nelayan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.670923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-biskuit.md",
+      "title": "Strategi Nelayan dan Revolusi Biskuit",
+      "path": "chatgpt/benda/Nelayan/nelayan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.672112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bisnis-kripto-abal-abal.md",
+      "title": "Nelayan yang Nyangkut di Jaring Kripto",
+      "path": "chatgpt/benda/Nelayan/nelayan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.672515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bola-plastik.md",
+      "title": "Nelayan, Bola Plastik, dan Konspirasi Ikan Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.672515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-bonus-pembelian.md",
+      "title": "Nelayan, Bonus, dan Sebuah Ikan yang Sangat Pintar",
+      "path": "chatgpt/benda/Nelayan/nelayan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.672515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-buah-ara.md",
+      "title": "Ara dan Laut: Sebuah Kisah Nelayan yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.673517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-buah-labu.md",
+      "title": "Misteri Labu dan Nelayan Terakhir di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.673517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-buah-segar.md",
+      "title": "Nelayan Buah dan Paradoks Jeruk Tropis",
+      "path": "chatgpt/benda/Nelayan/nelayan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.674745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-budaya-amerika-americana.md",
+      "title": "Nelayan yang Kehilangan Danau",
+      "path": "chatgpt/benda/Nelayan/nelayan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.674745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-budaya-jepang.md",
+      "title": "Nelayan yang Terjebak dalam Kompetisi Sushi Paling Absurd di Jepang",
+      "path": "chatgpt/benda/Nelayan/nelayan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.674745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-budaya-mesir-kuno.md",
+      "title": "Nelayan yang Memancing Firaun",
+      "path": "chatgpt/benda/Nelayan/nelayan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.676102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-budaya-mesopotamia-kuno.md",
+      "title": "Nelayan yang Tersesat di Sungai Eufrat",
+      "path": "chatgpt/benda/Nelayan/nelayan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.676102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-budaya-viking.md",
+      "title": "Perahu Viking, Pedang, dan Kompetisi Memancing yang Salah Kaprah",
+      "path": "chatgpt/benda/Nelayan/nelayan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.676102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rahasia Menangkap Ikan Yang Sebenarnya Tidak Mau Ditangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.677549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-bulan-purnama.md",
+      "title": "Rahasia Bulan Purnama dan Rahang Nelayan yang Dipertanyakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.677549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-burung-bangau.md",
+      "title": "Nelayan yang Patah Hati dan Bangau yang Tersinggung",
+      "path": "chatgpt/benda/Nelayan/nelayan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.678551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-burung-merak.md",
+      "title": "Misteri Burung Merak di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.678981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Nelayan/nelayan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.678981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-burung-pemakan-bangkai.md",
+      "title": "Nelayan, Burung Pemakan Bangkai, dan Konspirasi Bau Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.679862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-burung-unta.md",
+      "title": "Burung Unta dan Nelayan yang Menolak Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.679862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-cabai.md",
+      "title": "Nelayan Cabai dan Konspirasi Pedas",
+      "path": "chatgpt/benda/Nelayan/nelayan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.681121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-catatan-kecil.md",
+      "title": "Nelayan dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Nelayan/nelayan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.681121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-cegukan.md",
+      "title": "Nelayan yang Menyalahkan Cegukan untuk Hilangnya Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.681121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Nelayan dan Cincin Ikan Sarden yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.682505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-cerita-pendek.md",
+      "title": "Nelayan dan Rahasia Ikan yang Tidak Pernah Ditangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.682505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-cerobong-asap.md",
+      "title": "Cerobong Asap Terakhir di Teluk Tenggara",
+      "path": "chatgpt/benda/Nelayan/nelayan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.682505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-daging-sapi-wagyu-termahal.md",
+      "title": "Nelayan Wagyu dan Misteri Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.683814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-danau.md",
+      "title": "Nelayan yang Menghitung Gelombang Air",
+      "path": "chatgpt/benda/Nelayan/nelayan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.683814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-daur-ulang.md",
+      "title": "Nelayan Plastik dan Misteri Gulungan Tali",
+      "path": "chatgpt/benda/Nelayan/nelayan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.683814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-desain-font.md",
+      "title": "Kebingungan Nelayan dan Keajaiban Tipografi",
+      "path": "chatgpt/benda/Nelayan/nelayan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.685115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-desain-logo.md",
+      "title": "Nelayan yang Memancing Logo",
+      "path": "chatgpt/benda/Nelayan/nelayan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.685115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-dinding-tembok.md",
+      "title": "Nelayan yang Memburu Dinding Tembok",
+      "path": "chatgpt/benda/Nelayan/nelayan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.685115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-donasisumbangan.md",
+      "title": "Nelayan dan Lelang Tuna Ajaib untuk Amal",
+      "path": "chatgpt/benda/Nelayan/nelayan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.686117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-dosen-filsafat.md",
+      "title": "Teka-Teki Jaring Kebenaran",
+      "path": "chatgpt/benda/Nelayan/nelayan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.686117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-drama-berseri.md",
+      "title": "Nelayan yang Terjebak dalam Sinetron Hidupnya Sendiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.687297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-drama-sekolah.md",
+      "title": "Nelayan dan Drama Sekolah yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.687297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-drum-alat-musik.md",
+      "title": "Nelayan yang Mengira Drum Adalah Ikan Langka",
+      "path": "chatgpt/benda/Nelayan/nelayan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.687297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ekonomi-global.md",
+      "title": "Ketika Harga Ikan Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.688506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-ensiklopedia.md",
+      "title": "Ketika Ensiklopedia Menyelamatkan Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.688506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-es-krim.md",
+      "title": "Misteri Es Krim dan Nelayan yang Terjebak",
+      "path": "chatgpt/benda/Nelayan/nelayan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.688506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-es-teh.md",
+      "title": "Nelayan Dan Rahasia Es Teh yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Nelayan/nelayan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.689508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-etalase-toko.md",
+      "title": "Nelayan yang Menjual Lautan dalam Etalase",
+      "path": "chatgpt/benda/Nelayan/nelayan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.689508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-fairytaledongeng.md",
+      "title": "Nelayan dan Konspirasi Kerajaan Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.689508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-fans-club.md",
+      "title": "Klub Penggemar Ikan Tercebur",
+      "path": "chatgpt/benda/Nelayan/nelayan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.690788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-fenomena-pasang-surut.md",
+      "title": "Ketika Pasang Surut Memutuskan untuk Tidak Surut Lagi",
+      "path": "chatgpt/benda/Nelayan/nelayan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.690788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-film-berbiaya-murah.md",
+      "title": "Nelayan Film dan Rahasia Anggaran Super Hemat",
+      "path": "chatgpt/benda/Nelayan/nelayan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.692101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-film-kartun.md",
+      "title": "Nelayan di Tengah Drama Kartun yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.692472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-firaun-mesir.md",
+      "title": "Nelayan dengan Ikan dan Firaun dengan Masalah",
+      "path": "chatgpt/benda/Nelayan/nelayan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.692998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-fosil.md",
+      "title": "Misteri Fosil dan Nelayan dengan Ambisi yang Salah Kaprah",
+      "path": "chatgpt/benda/Nelayan/nelayan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.693643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-funitur-jenis-baru.md",
+      "title": "Nelayan yang Terjebak dalam Revolusi Sofa Amfibi",
+      "path": "chatgpt/benda/Nelayan/nelayan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.693643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-galaksi-bintang.md",
+      "title": "Nelayan yang Menangkap Cahaya Bintang",
+      "path": "chatgpt/benda/Nelayan/nelayan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.694645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-game-komputer.md",
+      "title": "Nelayan yang Menangkap Piksel",
+      "path": "chatgpt/benda/Nelayan/nelayan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.694980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gang-kecil.md",
+      "title": "Nelayan dan Misteri Gang Paling Sempit",
+      "path": "chatgpt/benda/Nelayan/nelayan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.694980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-garam-himalaya.md",
+      "title": "Konspirasi Garam Himalaya Sang Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.694980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-gas-mulia.md",
+      "title": "Nelayan, Gas Mulia, dan Masalah yang Mengapung",
+      "path": "chatgpt/benda/Nelayan/nelayan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.696104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gaun-malam.md",
+      "title": "Nelayan Gaun Malam dan Kompetisi Memancing yang Tidak Biasa",
+      "path": "chatgpt/benda/Nelayan/nelayan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.696104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-gaya-hidup-alternatif.md",
+      "title": "Rahasia Nelayan Vegan dan Jaring Kosongnya",
+      "path": "chatgpt/benda/Nelayan/nelayan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.697324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gaya-potongan-rambut.md",
+      "title": "Salon Terapung: Di Mana Gaya Rambut Menemukan Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.697680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gedung-bertingkat.md",
+      "title": "Nelayan di Tengah Kota dan Misteri Gedung Bertingkat",
+      "path": "chatgpt/benda/Nelayan/nelayan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.697680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gelembung-sabun.md",
+      "title": "Nelayan Gelembung dan Konspirasi Sabun Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.698608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-geografi.md",
+      "title": "Peta, Ikan, dan Misteri Sungai yang Berjalan Mundur",
+      "path": "chatgpt/benda/Nelayan/nelayan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.698608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gerakan-lambat.md",
+      "title": "Nelayan dan Rahasia Pergerakan Lambat",
+      "path": "chatgpt/benda/Nelayan/nelayan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.698608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gerhana-bulan.md",
+      "title": "Nelayan yang Menyalahkan Gerhana Bulan",
+      "path": "chatgpt/benda/Nelayan/nelayan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.699917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-gerimis.md",
+      "title": "Nelayan yang Dikejar Gerimis",
+      "path": "chatgpt/benda/Nelayan/nelayan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.699917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-gitar.md",
+      "title": "Konser Laut di Tengah Badai",
+      "path": "chatgpt/benda/Nelayan/nelayan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.699917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Nelayan dan Kutukan Tali Pancing",
+      "path": "chatgpt/benda/Nelayan/nelayan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.700919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-gosip-selebriti.md",
+      "title": "Rahasia Laut dan Skandal Selebriti",
+      "path": "chatgpt/benda/Nelayan/nelayan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.700919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-gunung-berapi.md",
+      "title": "Nelayan Gunung Berapi dan Teori Ikan Panggang Alami",
+      "path": "chatgpt/benda/Nelayan/nelayan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.700919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-halilintar.md",
+      "title": "Nelayan dan Halilintar yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Nelayan/nelayan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.702514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-halte-bus.md",
+      "title": "Nelayan di Tengah Kota dengan Sepatu Bot Basah",
+      "path": "chatgpt/benda/Nelayan/nelayan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.702514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-hantu.md",
+      "title": "Nelayan Dan Hantu Dengan Agenda Tak Biasa",
+      "path": "chatgpt/benda/Nelayan/nelayan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.702514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-harapan.md",
+      "title": "Nelayan yang Menangkap Angan",
+      "path": "chatgpt/benda/Nelayan/nelayan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.703516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-harmonika.md",
+      "title": "Nelayan yang Kehilangan Nada",
+      "path": "chatgpt/benda/Nelayan/nelayan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.704208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-harta-karun.md",
+      "title": "Nelayan yang Menemukan Harta Tapi Kehilangan Akal",
+      "path": "chatgpt/benda/Nelayan/nelayan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.704715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-helm.md",
+      "title": "Helm Ajaib dan Nelayan Terjebak Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.704715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-hewan-purba.md",
+      "title": "Ketika Nelayan Bertemu dengan Megalodon",
+      "path": "chatgpt/benda/Nelayan/nelayan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.704715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-hujan-es.md",
+      "title": "Nelayan dan Konspirasi Hujan Es",
+      "path": "chatgpt/benda/Nelayan/nelayan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.706208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-hukum-fisika.md",
+      "title": "Nelayan, Gravitasi, dan Misteri Umpan yang Melawan Hukum Alam",
+      "path": "chatgpt/benda/Nelayan/nelayan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.706208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Nelayan dan Alfabet Baru yang Membingungkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.707211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-hutan-lebat.md",
+      "title": "Nelayan dan Hutan yang Penuh Kejutan",
+      "path": "chatgpt/benda/Nelayan/nelayan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.707211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-hutan-yang-lebat.md",
+      "title": "Nelayan yang Kehilangan Kompas dan Mendapatkan Filosofi",
+      "path": "chatgpt/benda/Nelayan/nelayan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.708157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ikan-asin.md",
+      "title": "Misteri Hilangnya Ikan Asin di Kampung Sungsang",
+      "path": "chatgpt/benda/Nelayan/nelayan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.708157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ikan-hias.md",
+      "title": "Nelayan, Ikan Hias, dan Kebijakan Perkotaan yang Tidak Relevan",
+      "path": "chatgpt/benda/Nelayan/nelayan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.709159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-ikan-hiu.md",
+      "title": "Nelayan dan Hiu yang Kesal dengan Statistik",
+      "path": "chatgpt/benda/Nelayan/nelayan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.709574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ikan-mas.md",
+      "title": "Nelayan, Ikan Mas, dan Rahasia di Bawah Jaring",
+      "path": "chatgpt/benda/Nelayan/nelayan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.709574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-isi-dompet.md",
+      "title": "Petualangan Nelayan dan Dompet yang Tak Berujung",
+      "path": "chatgpt/benda/Nelayan/nelayan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.709574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-isi-kulkas.md",
+      "title": "Misteri Kulkas Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.710576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-isyarat-tangan.md",
+      "title": "Nelayan Isyarat Tangan dan Rahasia Ikan Legendaris",
+      "path": "chatgpt/benda/Nelayan/nelayan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.710576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-iuran-warga.md",
+      "title": "Nelayan dan Iuran Warga yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Nelayan/nelayan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.711907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-jalan-buntu.md",
+      "title": "Nelayan yang Terjebak di Jalan Buntu Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.711907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-jasa-pencucian.md",
+      "title": "Pelanggan, Nelayan, dan Mesin Cuci yang Takdirnya Saling Bertautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.712729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pasir",
+      "path": "chatgpt/benda/Nelayan/nelayan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.712729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-joged-dangdut.md",
+      "title": "Tarian Misterius di Tengah Ombak",
+      "path": "chatgpt/benda/Nelayan/nelayan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.713604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-junk-food.md",
+      "title": "Nelayan Nugget dan Misteri Laut Gorengan",
+      "path": "chatgpt/benda/Nelayan/nelayan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.714080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kabut-tebal.md",
+      "title": "Nelayan, Kabut, dan Konspirasi Menuju Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.714080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kacamata-baca.md",
+      "title": "Misteri Kacamata yang Hilang di Laut Pagi",
+      "path": "chatgpt/benda/Nelayan/nelayan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.714080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kacamata.md",
+      "title": "Nelayan, Kacamata, dan Misteri Lautan Dangkal",
+      "path": "chatgpt/benda/Nelayan/nelayan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.715082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kaligrafi.md",
+      "title": "Umpan dan Tinta: Sebuah Kolaborasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.715082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kamus.md",
+      "title": "Kamus di Jaring Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.716340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kantin-sekolah.md",
+      "title": "Nelayan dan Sup Misterius di Kantin Sekolah",
+      "path": "chatgpt/benda/Nelayan/nelayan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.716340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kantong-baju.md",
+      "title": "Nelayan Kantong Baju dan Misi Ikan yang Mustahil",
+      "path": "chatgpt/benda/Nelayan/nelayan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.717182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kapal-karam.md",
+      "title": "Kapal Karam Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.717811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kapal-pesiar.md",
+      "title": "Nelayan yang Mengatur Jalur Kapal Pesiar",
+      "path": "chatgpt/benda/Nelayan/nelayan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.717811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kapal-selam.md",
+      "title": "Nelayan yang Terjebak di Dunia Kapal Selam",
+      "path": "chatgpt/benda/Nelayan/nelayan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.717811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-karakter-NPC.md",
+      "title": "Nelayan dan NPC yang Kebetulan Terlalu Pintar",
+      "path": "chatgpt/benda/Nelayan/nelayan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.718813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kaset-pita.md",
+      "title": "Nelayan dan Simfoni yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.718813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-keadaan-distopia.md",
+      "title": "Nelayan yang Terjebak di Antara Jala dan Peradaban yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.720041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-keadaan-utopia.md",
+      "title": "Negeri Tanpa Ikan Namun Nelayan Berlimpah",
+      "path": "chatgpt/benda/Nelayan/nelayan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.720041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kebahagiaan.md",
+      "title": "Nelayan yang Menemukan Rahasia Kebahagiaan di Balik Ikan Tenggiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.721044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kebijakan-pajak-baru.md",
+      "title": "Nelayan dan Pajak Ikan yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.721044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kebingungan.md",
+      "title": "Nelayan dan Misteri Umpan Palsu",
+      "path": "chatgpt/benda/Nelayan/nelayan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.721044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kebosanan.md",
+      "title": "Nelayan yang Menghitung Ombak",
+      "path": "chatgpt/benda/Nelayan/nelayan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.721044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kebun-sayur.md",
+      "title": "Nelayan dan Kebun Sayur Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.722381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kecambah.md",
+      "title": "Misteri Kecambah yang Terjebak di Jaring Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.723135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kedinginan.md",
+      "title": "Nelayan dan Teka-Teki Kedinginan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Nelayan/nelayan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.723135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kegalauan.md",
+      "title": "Nelayan dan Kegalauan di Selat Tak Berujung",
+      "path": "chatgpt/benda/Nelayan/nelayan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.724138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kegiatan-merambah-pantai.md",
+      "title": "Pantai yang Membingungkan dan Nelayan dengan Logika Terbalik",
+      "path": "chatgpt/benda/Nelayan/nelayan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.724138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kehabisan-persediaan.md",
+      "title": "Nelayan dan Dilema Sarden yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.724138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kehausan.md",
+      "title": "Kisah Nelayan dengan Dehidrasi yang Memalukan",
+      "path": "chatgpt/benda/Nelayan/nelayan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.725386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kehidupan-santai.md",
+      "title": "Misteri di Antara Jaring dan Waktu Luang",
+      "path": "chatgpt/benda/Nelayan/nelayan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.725386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kekenyangan.md",
+      "title": "Nelayan yang Tidak Sengaja Menjadi Raja Ikan Goreng",
+      "path": "chatgpt/benda/Nelayan/nelayan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.725386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kelaparan.md",
+      "title": "Nelayan, Sup Ikan, dan Teori Konspirasi Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.726649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kelelawar.md",
+      "title": "Misteri Malam di Dermaga",
+      "path": "chatgpt/benda/Nelayan/nelayan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.726649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kelomanghermit-crab.md",
+      "title": "Misteri Koloni Kelomang dan Nelayan yang Kehilangan Tali Pancingnya",
+      "path": "chatgpt/benda/Nelayan/nelayan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.727582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kendang-alat-musik.md",
+      "title": "Nelayan dan Kendang di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.728132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kepanasan.md",
+      "title": "Panasnya Hari Dan Rahasia Nelayan Bertopi Jerami",
+      "path": "chatgpt/benda/Nelayan/nelayan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.728132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kepiting.md",
+      "title": "Nelayan dan Kepiting dengan Ambisi Tersembunyi",
+      "path": "chatgpt/benda/Nelayan/nelayan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.729389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Nelayan yang Terjebak Konferensi Kerang Internasional",
+      "path": "chatgpt/benda/Nelayan/nelayan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.729389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-keripik.md",
+      "title": "Strategi Rahasia Nelayan dan Misteri Keripik",
+      "path": "chatgpt/benda/Nelayan/nelayan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.729389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kerupuk.md",
+      "title": "Nelayan Kerupuk dan Rahasia di Balik Keheningan Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.730728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kesepian.md",
+      "title": "Nelayan dan Teori Kesepian Air Tawar",
+      "path": "chatgpt/benda/Nelayan/nelayan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.730728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kisah-petualangan.md",
+      "title": "Kapal Nelayan dan Misteri Ikan yang Selalu Tertawa",
+      "path": "chatgpt/benda/Nelayan/nelayan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.731729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kliping-berita.md",
+      "title": "Nelayan Klipingan dan Rahasia Heboh di Laut Utara",
+      "path": "chatgpt/benda/Nelayan/nelayan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.732302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-koboi.md",
+      "title": "Duel di Tengah Danau: Nelayan Versus Koboi",
+      "path": "chatgpt/benda/Nelayan/nelayan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.732302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-koleksi-perangko.md",
+      "title": "Nelayan yang Mengoleksi Perangko dan Misteri Perjalanan Luar Biasa",
+      "path": "chatgpt/benda/Nelayan/nelayan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.733187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kombinasi-warna.md",
+      "title": "Pertarungan Nelayan dan Teori Warna",
+      "path": "chatgpt/benda/Nelayan/nelayan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.733658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-komputer-kuantum.md",
+      "title": "Nelayan, Komputer Kuantum, dan Sebuah Teori Tentang Ikan yang Tak Pernah Ditangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.733658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kopi-instan.md",
+      "title": "Nelayan dan Kopi Instan dalam Konspirasi Aroma Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.734660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kosmetik.md",
+      "title": "Rahasia Wajah Glowing di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.734660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kota-bawah-tanah.md",
+      "title": "Nelayan yang Selalu Kehujanan di Kota Tanpa Langit",
+      "path": "chatgpt/benda/Nelayan/nelayan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.734660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kriteria-barang-mewah.md",
+      "title": "Nelayan yang Memburu Barang Mewah",
+      "path": "chatgpt/benda/Nelayan/nelayan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.734660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kuda-terbang.md",
+      "title": "Nelayan, Kuda Terbang, dan Konferensi Keju Terkutuk",
+      "path": "chatgpt/benda/Nelayan/nelayan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.736365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kuliner-ekstrim.md",
+      "title": "Pergulatan Nelayan dengan Ikan Paling Pedas di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.736365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-kunang-kunang.md",
+      "title": "Nelayan yang Cemburu pada Kunang-Kunang",
+      "path": "chatgpt/benda/Nelayan/nelayan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.737367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kura-kura.md",
+      "title": "Nelayan di Tengah Konferensi Kura-Kura",
+      "path": "chatgpt/benda/Nelayan/nelayan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.737367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-kursi-yg-nyaman.md",
+      "title": "Nelayan dan Kursi yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Nelayan/nelayan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.737367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lagu-pengantar-tidur.md",
+      "title": "Nelayan yang Menyanyikan Gelombang",
+      "path": "chatgpt/benda/Nelayan/nelayan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.738725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-lampu-hemat-energi.md",
+      "title": "Nelayan yang Dikejar Audit Energi",
+      "path": "chatgpt/benda/Nelayan/nelayan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.738725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lapangan-kosong.md",
+      "title": "Misteri Ikan di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Nelayan/nelayan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.738725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lauk-pauk.md",
+      "title": "Petualangan Nelayan dan Rahasia Saus Rahasia",
+      "path": "chatgpt/benda/Nelayan/nelayan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.739728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-laut-dalam.md",
+      "title": "Nelayan yang Mengaku Selalu Salah Tangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.739728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-lelucon.md",
+      "title": "Misteri Jaring Ikan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.739728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lemari-besi.md",
+      "title": "Misteri Nelayan dan Lemari Besi yang Tak Pernah Dibuka",
+      "path": "chatgpt/benda/Nelayan/nelayan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.740991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-libur-panjang.md",
+      "title": "Liburan Panjang dan Kecelakaan Nelayan yang Tidak Sengaja Jadi Guru Yoga",
+      "path": "chatgpt/benda/Nelayan/nelayan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.741790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-lorong-bawah-tanah.md",
+      "title": "Petualangan Nelayan dan Lorong yang Tidak Berujung",
+      "path": "chatgpt/benda/Nelayan/nelayan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.742493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-lukisan-abstrak.md",
+      "title": "Misteri Nelayan dan Lukisan yang Tidak Bisa Dimengerti",
+      "path": "chatgpt/benda/Nelayan/nelayan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.742493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lukisan-gua.md",
+      "title": "Nelayan, Lukisan Gua, dan Sepiring Ikan yang Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.743413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-lumba-lumba.md",
+      "title": "Nelayan Yang Terjebak Dalam Kode Etik Lumba-Lumba",
+      "path": "chatgpt/benda/Nelayan/nelayan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.743413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-lupa.md",
+      "title": "Ketika Nelayan Lupa di Mana Dia Meletakkan Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.744415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-makan.md",
+      "title": "Rahasia Sup Ikan Terbaik di Pantai Klotok",
+      "path": "chatgpt/benda/Nelayan/nelayan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.744415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-makanan-fermentasi.md",
+      "title": "Nelayan Beraroma Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.744415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-mandi.md",
+      "title": "Rahasia Sabun Laut dan Nelayan Beraroma Aneh",
+      "path": "chatgpt/benda/Nelayan/nelayan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.745782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-manusia-masa-depan.md",
+      "title": "Kapal Nelayan, Mesin Waktu, dan Sepatu Bot yang Licin",
+      "path": "chatgpt/benda/Nelayan/nelayan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.746176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-manusia-purba.md",
+      "title": "Nelayan, Manusia Purba, dan Teori Ikan Besar yang Mustahil",
+      "path": "chatgpt/benda/Nelayan/nelayan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.746658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-marketing.md",
+      "title": "Strategi Lautan Pasar",
+      "path": "chatgpt/benda/Nelayan/nelayan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.747147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-martabak.md",
+      "title": "Martabak Rahasia Nelayan Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.747147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-mata-uang-kuno.md",
+      "title": "Nelayan, Mata Uang Kuno, dan Konspirasi yang Tak Sengaja",
+      "path": "chatgpt/benda/Nelayan/nelayan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.748149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-matahari-terbenam.md",
+      "title": "Nelayan yang Menunggu Senja Lebih Lama dari Seharusnya",
+      "path": "chatgpt/benda/Nelayan/nelayan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.748149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-matahari-terbit.md",
+      "title": "Nelayan dan Matahari yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Nelayan/nelayan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.748149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-matematika.md",
+      "title": "Nelayan yang Menghitung Gelombang",
+      "path": "chatgpt/benda/Nelayan/nelayan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.749369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-memasak.md",
+      "title": "Rahasia Sup Nelayan yang Terungkap di Balik Panci",
+      "path": "chatgpt/benda/Nelayan/nelayan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.749369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-membaca-terbalik.md",
+      "title": "Misteri Terbalik di Pantai Karang Guling",
+      "path": "chatgpt/benda/Nelayan/nelayan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.749369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-membaca.md",
+      "title": "Perpustakaan Terapung dan Misteri Buku Hilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.750781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mengantuk.md",
+      "title": "Malam Panjang di Dermaga Tenang",
+      "path": "chatgpt/benda/Nelayan/nelayan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.751406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mengetik.md",
+      "title": "Nelayan yang Menjadi Ahli Ketik Tanpa Sengaja",
+      "path": "chatgpt/benda/Nelayan/nelayan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.751959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-menguap-ngantuk.md",
+      "title": "Nelayan dan Kompetisi Menguap Paling Elegan",
+      "path": "chatgpt/benda/Nelayan/nelayan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.752517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mental-baja.md",
+      "title": "Ketika Nelayan Menemukan Mental Baja di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.752517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mikroskop.md",
+      "title": "Nelayan yang Menangkap Masalah Mikroskopis",
+      "path": "chatgpt/benda/Nelayan/nelayan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.752517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mimpi-buruk.md",
+      "title": "Mimpi Buruk Nelayan dan Persahabatan dengan Seekor Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.753962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mimpi.md",
+      "title": "Nelayan dan Misteri Mimpi yang Menjungkirbalikkan Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.753962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-miniatur-hewan-plastik.md",
+      "title": "Koleksi Rahasia di Perahu Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.755402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-minuman-non-alkohol.md",
+      "title": "Nelayan Soda Anggur dan Kompetisi Minuman Tercepat",
+      "path": "chatgpt/benda/Nelayan/nelayan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.756261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-minuman-soda.md",
+      "title": "Nelayan dan Masalah Gasifikasi yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.756261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-minyak-angin.md",
+      "title": "Minyak Angin dan Misteri Laut Tengah",
+      "path": "chatgpt/benda/Nelayan/nelayan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.757244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-monitor-CRT-hitam-putih.md",
+      "title": "CRT dan Ikan yang Sangat Merasa Anonim",
+      "path": "chatgpt/benda/Nelayan/nelayan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.757244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-msg-monosodium-glutamat.md",
+      "title": "Nelayan Dan Teori Konspirasi MSG",
+      "path": "chatgpt/benda/Nelayan/nelayan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.757244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-mumi-mesir.md",
+      "title": "Nelayan yang Mengejar Rahasia Kuno",
+      "path": "chatgpt/benda/Nelayan/nelayan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.758247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-musik-instrumental.md",
+      "title": "Orkestra Laut Tengah yang Salah Tangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.758247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-musim-gugur.md",
+      "title": "Musim Gugur dan Perburuan Cumi-Cumi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.759535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-nada-musik.md",
+      "title": "Orkestra Laut dan Nelayan yang Tersesat",
+      "path": "chatgpt/benda/Nelayan/nelayan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.759535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-nafsu-makan.md",
+      "title": "Strategi Memancing Sup dan Tragedi Perut Kosong",
+      "path": "chatgpt/benda/Nelayan/nelayan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.760447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-nasi.md",
+      "title": "Revolusi Nasi di Desa Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.760991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-naskah-kuno.md",
+      "title": "Rahasia Rahang Ikan dan Misteri Gulungan Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.760991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-nostalgia.md",
+      "title": "Rahasia Jaring yang Tak Pernah Robek",
+      "path": "chatgpt/benda/Nelayan/nelayan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.761975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-novel-klasik.md",
+      "title": "Kapal Nelayan dan Misteri Sastra yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Nelayan/nelayan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.761975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-obat-batuk-sirup.md",
+      "title": "Nelayan Obat Batuk dan Misteri di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.761975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-obat-nyamuk.md",
+      "title": "Nelayan, Obat Nyamuk, dan Dilema yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.763423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-olahraga-tinju.md",
+      "title": "Nelayan Juara Tinju dan Misteri Ikan yang Tersinggung",
+      "path": "chatgpt/benda/Nelayan/nelayan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.763423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-otak-yang-cerdas.md",
+      "title": "Otak Cerdas di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.763423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ketika Nelayan Bertaruh pada Pacuan Siput",
+      "path": "chatgpt/benda/Nelayan/nelayan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.764904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-papan-reklame.md",
+      "title": "Nelayan yang Menyelamatkan Dunia dengan Papan Reklame",
+      "path": "chatgpt/benda/Nelayan/nelayan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.764904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-paracetamol.md",
+      "title": "Nelayan Paracetamol dan Misteri Kepala Pusing Kolektif",
+      "path": "chatgpt/benda/Nelayan/nelayan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.764904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pasar-tradisional.md",
+      "title": "Nelayan yang Jualan Angin Laut di Pasar Tradisional",
+      "path": "chatgpt/benda/Nelayan/nelayan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.766219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pedang-plastik.md",
+      "title": "Nelayan Pedang Plastik dan Misteri Keberuntungan",
+      "path": "chatgpt/benda/Nelayan/nelayan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.766219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pejalan-kaki.md",
+      "title": "Kaki yang Berjalan dan Ikan yang Menghilang",
+      "path": "chatgpt/benda/Nelayan/nelayan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.767221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pelangi-sore.md",
+      "title": "Nelayan dan Formula Rahasia Pelangi Sore",
+      "path": "chatgpt/benda/Nelayan/nelayan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.767673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pembaca-berita.md",
+      "title": "Nelayan yang Berita Palsu",
+      "path": "chatgpt/benda/Nelayan/nelayan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.767673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-penemuan-bersejarah.md",
+      "title": "Ikan Mas dan Rahasia Tersembunyi di Dasar Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.768677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pengetahuan-trivia.md",
+      "title": "Kapten Pancing dan Fakta yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.768677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-penggemukan-ternak.md",
+      "title": "Rahasia Nelayan dan Sapi yang Tidak Mau Gemuk",
+      "path": "chatgpt/benda/Nelayan/nelayan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.769682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-penghuni-apartemen.md",
+      "title": "Nelayan di Apartemen dan Misteri Bunga Mawar Plastik",
+      "path": "chatgpt/benda/Nelayan/nelayan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.769682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-penghuni-gua.md",
+      "title": "Rahasia Ikan yang Tidak Pernah Ditangkap",
+      "path": "chatgpt/benda/Nelayan/nelayan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.770997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-penjual-kaki-lima.md",
+      "title": "Transaksi Misterius dan Aroma Ikan di Pasar Pinggir Jalan",
+      "path": "chatgpt/benda/Nelayan/nelayan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.771540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-penyakit-karangan.md",
+      "title": "Penyakit Misterius dan Nelayan dengan Kecerdasan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Nelayan/nelayan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.772096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-penyu.md",
+      "title": "Nelayan yang Nyaris Paham Bahasa Penyu",
+      "path": "chatgpt/benda/Nelayan/nelayan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.772096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-perang-makanan.md",
+      "title": "Nelayan, Sup Ikan, dan Perang Makanan yang Tercatat dalam Sejarah",
+      "path": "chatgpt/benda/Nelayan/nelayan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.772096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perayaan-tahun-baru.md",
+      "title": "Nelayan yang Menangkap Tahun Baru",
+      "path": "chatgpt/benda/Nelayan/nelayan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.773506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-perbaikan-jalan.md",
+      "title": "Nelayan dan Lubang Jalan yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Nelayan/nelayan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.773506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Halaman Belakang yang Membingungkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.773506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Nelayan dan Persimpangan Jalan yang Menguji Akal Sehat",
+      "path": "chatgpt/benda/Nelayan/nelayan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.774808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perikanan.md",
+      "title": "Kompetisi Memancing dan Rahasia Sarden Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.774808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perisa-makanan-buatan.md",
+      "title": "Nelayan, Perisa Buatan, dan Konferensi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.775810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perjalaman-antariksa.md",
+      "title": "Perahu Nelayan dan Pesanan Ikan di Orbit Mars",
+      "path": "chatgpt/benda/Nelayan/nelayan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.776152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perjalanan-darat.md",
+      "title": "Petualangan Nelayan dan Truk Es yang Melaju ke Selatan",
+      "path": "chatgpt/benda/Nelayan/nelayan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.776152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-perjalanan-laut.md",
+      "title": "Nelayan dan Dilema Ikan Berbulu",
+      "path": "chatgpt/benda/Nelayan/nelayan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.777089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-perjalanan-udara.md",
+      "title": "Nelayan yang Memancing di Langit",
+      "path": "chatgpt/benda/Nelayan/nelayan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.777089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-permainan-kartu.md",
+      "title": "Permainan Kartu yang Membuat Nelayan Pensiun",
+      "path": "chatgpt/benda/Nelayan/nelayan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.777089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-permainan-sulap.md",
+      "title": "Trik Memancing yang Tak Pernah Gagal",
+      "path": "chatgpt/benda/Nelayan/nelayan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.778588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Nelayan di Hari yang Aneh",
+      "path": "chatgpt/benda/Nelayan/nelayan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.778588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-permen-coklat.md",
+      "title": "Nelayan, Permen Coklat, dan Rahasia di Balik Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.779590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-permen-rasa-baru.md",
+      "title": "Nelayan, Permen, dan Rahasia di Balik Rasa Asin",
+      "path": "chatgpt/benda/Nelayan/nelayan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.780174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-persaingan-antar-kementrian.md",
+      "title": "Nelayan, Menteri, dan Kompetisi untuk Ikan Terakhir",
+      "path": "chatgpt/benda/Nelayan/nelayan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.780174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-persilangan-hewan-antar-spesies.md",
+      "title": "Legenda Nelayan dan Laboratorium Tersembunyi",
+      "path": "chatgpt/benda/Nelayan/nelayan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.781109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Nelayan dan Misteri Persilangan Tumbuhan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Nelayan/nelayan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.781881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pesawat-antik.md",
+      "title": "Nelayan yang Terpaut dengan Pesawat Antik",
+      "path": "chatgpt/benda/Nelayan/nelayan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.782395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pesta-tidak-jelas.md",
+      "title": "Nelayan yang Kehilangan Arah di Pesta Tanpa Alamat",
+      "path": "chatgpt/benda/Nelayan/nelayan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.782395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-peta-dunia.md",
+      "title": "Peta Dunia yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Nelayan/nelayan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.782395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-petir-menyambar.md",
+      "title": "Petir, Nelayan, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Nelayan/nelayan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.783715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-piano.md",
+      "title": "Petualangan Nelayan yang Mencari Piano di Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.783715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pikiran.md",
+      "title": "Nelayan yang Menangkap Pikiran",
+      "path": "chatgpt/benda/Nelayan/nelayan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.784716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pintu-gerbang.md",
+      "title": "Nelayan Pintu Gerbang dan Lobster yang Menunggu",
+      "path": "chatgpt/benda/Nelayan/nelayan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.784716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-piring-terbang.md",
+      "title": "Nelayan yang Memancing Piring Terbang",
+      "path": "chatgpt/benda/Nelayan/nelayan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.785717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-pisau.md",
+      "title": "Pisau yang Selalu Salah Sasaran",
+      "path": "chatgpt/benda/Nelayan/nelayan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.785717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pistol-air.md",
+      "title": "Nelayan dan Senjata Terhebat di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.786798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pizza.md",
+      "title": "Nelayan dan Pizza: Sebuah Ode pada Lautan Keju",
+      "path": "chatgpt/benda/Nelayan/nelayan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.786798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-plester-luka.md",
+      "title": "Plester Luka dan Rahasia Perikanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.787935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pohon-tertinggi.md",
+      "title": "Nelayan yang Memanjat Pohon Demi Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.787935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-politik-nasional.md",
+      "title": "Ketika Nelayan Mengubah Peta Politik",
+      "path": "chatgpt/benda/Nelayan/nelayan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.787935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pomade.md",
+      "title": "Nelayan dengan Gaya Rambut Termewah di Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.789428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-poster-pengumuman.md",
+      "title": "Kehidupan Nelayan dan Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Nelayan/nelayan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.789428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-printer-makanan-3D.md",
+      "title": "Nelayan dan Printer Makanan 3D yang Terlampau Canggih",
+      "path": "chatgpt/benda/Nelayan/nelayan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.790429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-procrastination.md",
+      "title": "Ketika Nelayan dan Penundaan Bertabrakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.790429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-protein-shake.md",
+      "title": "Nelayan Protein: Revolusi di Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.791540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-pupuk-kandang.md",
+      "title": "Strategi Pupuk Kandang di Lautan Pasifik",
+      "path": "chatgpt/benda/Nelayan/nelayan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.791540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-putri-duyung.md",
+      "title": "Nelayan yang Merasa Ditipu oleh Ikan Tangkapan",
+      "path": "chatgpt/benda/Nelayan/nelayan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.792651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-rakit.md",
+      "title": "Ketika Nelayan Itu Terjebak di Antara Logika dan Tali Rakit",
+      "path": "chatgpt/benda/Nelayan/nelayan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.792651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas yang Mengatur Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.793656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Jaring Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.793656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-ramuan-minuman.md",
+      "title": "Rahasia Sopir Perahu dan Ramuan Bikin Bingung",
+      "path": "chatgpt/benda/Nelayan/nelayan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.794817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ransum-makanan.md",
+      "title": "Dilema Nelayan dan Ransum Legendaris di Laut Tengah",
+      "path": "chatgpt/benda/Nelayan/nelayan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.794817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rasa-malas.md",
+      "title": "Ketika Nelayan Malas Bertemu dengan Ikan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Nelayan/nelayan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.795935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-rasa-penasaran.md",
+      "title": "Misteri Umpan Terkutuk di Desa Pantai",
+      "path": "chatgpt/benda/Nelayan/nelayan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.796941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rasi-bintang.md",
+      "title": "Misteri Nelayan dan Kompetisi Rasi Bintang Terbesar di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.796941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-rawa-yang-seram.md",
+      "title": "Rawa Misterius dan Nelayan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Nelayan/nelayan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.797949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rejeki-nomplok.md",
+      "title": "Keajaiban Ikan yang Tak Mau Ditimbang",
+      "path": "chatgpt/benda/Nelayan/nelayan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.797949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-reklamasi-pantai.md",
+      "title": "Perang Pasir dan Ikan yang Bingung",
+      "path": "chatgpt/benda/Nelayan/nelayan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.799148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rempah-rempah.md",
+      "title": "Aroma Jeruk Nipis dan Misteri di Laut Utara",
+      "path": "chatgpt/benda/Nelayan/nelayan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.799148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-rental-kendaraan-aneh.md",
+      "title": "Nelayan dan Truk Es Krim Amfibi",
+      "path": "chatgpt/benda/Nelayan/nelayan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.800182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-resep-nenek.md",
+      "title": "Rahasia Sup Ikan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.800182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-restoran.md",
+      "title": "Restoran Baru yang Membingungkan Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.801182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-ribuan-akun-gmail.md",
+      "title": "Nelayan dan Ribuan Gmail yang Mengubah Hidupnya",
+      "path": "chatgpt/benda/Nelayan/nelayan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.801182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-robot.md",
+      "title": "Nelayan dan Robot yang Menangkap Ikan dengan Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.802183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rumah-kosong.md",
+      "title": "Nelayan dan Rumah Kosong yang Selalu Menyeduh Teh",
+      "path": "chatgpt/benda/Nelayan/nelayan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.802183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-rusa.md",
+      "title": "Nelayan dan Rusa yang Terjebak Dalam Kompetisi Memancing",
+      "path": "chatgpt/benda/Nelayan/nelayan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.803310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-sambal-pedas.md",
+      "title": "Kisah Nelayan dan Sambal Pedas yang Menyulut Revolusi Perikanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.803310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kuda-Kuda Samurai dan Jaring Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.803310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-sarung-tangan.md",
+      "title": "Kejadian Luar Biasa di Tepi Dermaga",
+      "path": "chatgpt/benda/Nelayan/nelayan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.804738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-science-fiction.md",
+      "title": "Kapal Nelayan dengan Antena Satelit yang Terlalu Besar",
+      "path": "chatgpt/benda/Nelayan/nelayan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.804738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sejarah.md",
+      "title": "Misteri Ikan Kodeks yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Nelayan/nelayan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.805820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sekolah-bagi-calon-supervillain.md",
+      "title": "Nelayan yang Tak Sengaja Mengajar Tiran Masa Depan",
+      "path": "chatgpt/benda/Nelayan/nelayan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.805820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-selfie.md",
+      "title": "Nelayan Selfie dan Ikan yang Selalu Menguap",
+      "path": "chatgpt/benda/Nelayan/nelayan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.806819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-semak-belukar.md",
+      "title": "Semak Belukar yang Terlalu Berprinsip",
+      "path": "chatgpt/benda/Nelayan/nelayan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.806819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-semboyan-perusahaan.md",
+      "title": "Semboyan Perusahaan dan Nelayan yang Tersesat dalam Logika",
+      "path": "chatgpt/benda/Nelayan/nelayan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.808027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-senapan-mainan.md",
+      "title": "Nelayan yang Menembak Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.808027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-seniman-jalanan.md",
+      "title": "Keajaiban Jaring Ikan dan Seni Jalanan",
+      "path": "chatgpt/benda/Nelayan/nelayan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.809038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sepatu-berhak-tinggi.md",
+      "title": "Hari Nelayan dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Nelayan/nelayan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.809038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-sepatu-roda.md",
+      "title": "Nelayan Sepatu Roda dan Keajaiban Eskalator Pantai",
+      "path": "chatgpt/benda/Nelayan/nelayan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.810154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-sepeda-onthel.md",
+      "title": "Nelayan Sepeda dan Misteri Ikan yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Nelayan/nelayan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.810154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-serangan-hama.md",
+      "title": "Nelayan Dan Masalah Tikus Berlayar",
+      "path": "chatgpt/benda/Nelayan/nelayan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.811527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-serangga.md",
+      "title": "Serangga dan Nelayan yang Berseteru di Musim Panas",
+      "path": "chatgpt/benda/Nelayan/nelayan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.811527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-siaran-radio.md",
+      "title": "Nelayan dan Konspirasi Gelombang Radio",
+      "path": "chatgpt/benda/Nelayan/nelayan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.812989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sinar-laser.md",
+      "title": "Nelayan dan Kecelakaan Laser yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Nelayan/nelayan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.812989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-singkongubi.md",
+      "title": "Nelayan yang Memancing Ubi",
+      "path": "chatgpt/benda/Nelayan/nelayan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.812989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sinyal-asap.md",
+      "title": "Strategi Asap dan Nelayan yang Bingung",
+      "path": "chatgpt/benda/Nelayan/nelayan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.814398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-sirkus.md",
+      "title": "Nelayan yang Menangkap Sirkus",
+      "path": "chatgpt/benda/Nelayan/nelayan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.814398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sistem-operasi-DOS.md",
+      "title": "Nelayan dan Keajaiban Sistem Operasi DOS",
+      "path": "chatgpt/benda/Nelayan/nelayan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.815594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sketsa-wajah.md",
+      "title": "Nelayan dan Sketsa Wajah yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Nelayan/nelayan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.815594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-skripsi-mahasiswa.md",
+      "title": "Nelayan dan Mahasiswa Skripsi yang Terjebak di Antara Jala dan Data",
+      "path": "chatgpt/benda/Nelayan/nelayan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.816768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-soto-jenis-baru.md",
+      "title": "Nelayan yang Menemukan Soto Abadi",
+      "path": "chatgpt/benda/Nelayan/nelayan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.816768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sound-effects.md",
+      "title": "Simfoni Laut dan Nelayan yang Bingung",
+      "path": "chatgpt/benda/Nelayan/nelayan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.818011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-spidol-warna.md",
+      "title": "Nelayan dengan Spidol Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.818011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Kejutan ke Teluk Misterius",
+      "path": "chatgpt/benda/Nelayan/nelayan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.819015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-suara-atau-jejak-hewan.md",
+      "title": "Nelayan, Jejak Misterius, dan Ayam yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Nelayan/nelayan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.819015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-suara-bising.md",
+      "title": "Misteri Mesin Kopi di Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.820032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-suara-jangkrik.md",
+      "title": "Nelayan yang Mendengar Jangkrik di Tengah Laut",
+      "path": "chatgpt/benda/Nelayan/nelayan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.820032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sumber-energi.md",
+      "title": "Misteri Energi Tersembunyi di Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.821036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sumpit.md",
+      "title": "Nelayan Sumpit dan Misteri Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.821036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sungai.md",
+      "title": "Nelayan yang Menunggu Ikan Melakukan Pemberontakan",
+      "path": "chatgpt/benda/Nelayan/nelayan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.821036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-sunyi-senyap.md",
+      "title": "Nelayan dan Konspirasi Sunyi Senyap",
+      "path": "chatgpt/benda/Nelayan/nelayan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.822543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-supermarket.md",
+      "title": "Nelayan dan Misteri Rak Diskon Supermarket",
+      "path": "chatgpt/benda/Nelayan/nelayan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.822543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-supernova-bintang.md",
+      "title": "Nelayan yang Menghitung Cahaya Bintang",
+      "path": "chatgpt/benda/Nelayan/nelayan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.822543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-surat-dalam-botol.md",
+      "title": "Nelayan yang Mencari Botol yang Ternyata Mencari Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.824019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-surplus-panen.md",
+      "title": "Nelayan yang Terjebak dalam Surplus Panen dan Seekor Udang yang Tidak Sengaja Terlalu Sehat",
+      "path": "chatgpt/benda/Nelayan/nelayan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.824019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-suvenir-wisata.md",
+      "title": "Perburuan Suvenir yang Berujung di Jaring",
+      "path": "chatgpt/benda/Nelayan/nelayan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.825115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-taman-bunga-liar.md",
+      "title": "Nelayan Yang Menangkap Angin di Taman Bunga",
+      "path": "chatgpt/benda/Nelayan/nelayan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.826121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tambak-ikan.md",
+      "title": "Nelayan yang Tersesat di Tambaknya Sendiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.826121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tanaman-karnivora.md",
+      "title": "Nelayan dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Nelayan/nelayan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.827154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tanaman-langka.md",
+      "title": "Nelayan dan Misteri Tanaman yang Tak Pernah Tumbang",
+      "path": "chatgpt/benda/Nelayan/nelayan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.827154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Pancing dan Kentang Super",
+      "path": "chatgpt/benda/Nelayan/nelayan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.828246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tanda-baca-tambahan.md",
+      "title": "Nelayan dan Tanda Baca Tambahan: Sebuah Kisah Absurd yang Tak Terduga",
+      "path": "chatgpt/benda/Nelayan/nelayan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.828246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Nasib di Desa Nelayan",
+      "path": "chatgpt/benda/Nelayan/nelayan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.829406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tarian-hujan.md",
+      "title": "Nelayan yang Menari untuk Hujan",
+      "path": "chatgpt/benda/Nelayan/nelayan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.829406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tas-belanja.md",
+      "title": "Nelayan dan Tas Belanja yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.830406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tata-bahasa.md",
+      "title": "Nelayan dan Krisis Tata Bahasa di Teluk Sintaksis",
+      "path": "chatgpt/benda/Nelayan/nelayan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.830406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-teka-teki.md",
+      "title": "Misteri Ikan dengan Teka-Teki yang Mengguncang Desa",
+      "path": "chatgpt/benda/Nelayan/nelayan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.831406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-telegram.md",
+      "title": "Nelayan dan Telegram yang Membingungkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.831406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-telepati.md",
+      "title": "Nelayan Telepati dan Ikan yang Tidak Mau Menangkap Diri Sendiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.832585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi yang Tidak Pernah Gagal Menangkap Ikan",
+      "path": "chatgpt/benda/Nelayan/nelayan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.832585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tenaga-nuklir.md",
+      "title": "Nelayan, Reaktor, dan Seekor Ikan dengan Tiga Mata",
+      "path": "chatgpt/benda/Nelayan/nelayan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.833630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-teropong.md",
+      "title": "Dunia Nelayan dan Teropong yang Membingungkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.833630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-tersandung.md",
+      "title": "Misteri Jaring Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.834729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tidur.md",
+      "title": "Nelayan yang Menangkap Tidur Paling Nyenyak di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.834729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-toko-buku-loak.md",
+      "title": "Nelayan yang Mencari Buku Tentang Ikan Tapi Malah Menemukan Diri Sendiri",
+      "path": "chatgpt/benda/Nelayan/nelayan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.835845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tokoh-figuran.md",
+      "title": "Nelayan di Tengah Misteri Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Nelayan/nelayan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.835845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Nelayan Tombol dan Krisis Persetujuan Digital",
+      "path": "chatgpt/benda/Nelayan/nelayan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.836934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-traktiran.md",
+      "title": "Traktir Ikan yang Tak Pernah Dibayar",
+      "path": "chatgpt/benda/Nelayan/nelayan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.836934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-traktor.md",
+      "title": "Nelayan Dan Traktor Dalam Sebuah Operasi Rahasia",
+      "path": "chatgpt/benda/Nelayan/nelayan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.837934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-trenggiling.md",
+      "title": "Nelayan yang Gagal Menangkap Ikan tapi Mendapatkan Trenggiling",
+      "path": "chatgpt/benda/Nelayan/nelayan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.837934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-tulisan-sandi.md",
+      "title": "Petualangan Nelayan dan Tulisan Sandi yang Menyesatkan",
+      "path": "chatgpt/benda/Nelayan/nelayan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.838934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-turis-dari-planet-lain.md",
+      "title": "Petualangan Nelayan dan Turis Galaxy Edisi Laut Tropis",
+      "path": "chatgpt/benda/Nelayan/nelayan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.838934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-udara-pegunungan.md",
+      "title": "Nelayan, Udara Pegunungan, dan Kompetisi Memancing Teraneh di Dunia",
+      "path": "chatgpt/benda/Nelayan/nelayan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.840323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-ukiran-tangan.md",
+      "title": "Perburuan Ikan Legendaris dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Nelayan/nelayan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.840323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-vampir.md",
+      "title": "Nelayan yang Memburu Vampir dengan Umpan Cacing",
+      "path": "chatgpt/benda/Nelayan/nelayan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.841380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-vitamin-C.md",
+      "title": "Nelayan, Jeruk, dan Rahasia di Lautan",
+      "path": "chatgpt/benda/Nelayan/nelayan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.841380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-waktu.md",
+      "title": "Nelayan Yang Memancing Waktu",
+      "path": "chatgpt/benda/Nelayan/nelayan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.842539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-warung-pojok.md",
+      "title": "Warung Pojok dan Si Nelayan dengan Rahasia Besar",
+      "path": "chatgpt/benda/Nelayan/nelayan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.842539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Nelayan dan Misteri Mahkluk Bulan Purnama",
+      "path": "chatgpt/benda/Nelayan/nelayan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.843577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "nelayan-wisata-alam.md",
+      "title": "Misteri Senyuman Ikan di Danau Sanguin",
+      "path": "chatgpt/benda/Nelayan/nelayan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.843577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-wisata-kota.md",
+      "title": "Nelayan yang Tersesat di Wisata Kota",
+      "path": "chatgpt/benda/Nelayan/nelayan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.843577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-zebra.md",
+      "title": "Zebra yang Tersesat di Dermaga",
+      "path": "chatgpt/benda/Nelayan/nelayan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.845083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nelayan-zombie.md",
+      "title": "Nelayan dan Zombie dalam Hari yang Penuh Kejanggalan",
+      "path": "chatgpt/benda/Nelayan/nelayan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.845083+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1748,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1748,
+  "lastUpdated": "2025-05-09T03:22:56.018276+00:00"
+}

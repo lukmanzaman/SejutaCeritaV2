@@ -1,0 +1,3526 @@
+{
+  "name": "Batu Bata",
+  "path": "chatgpt/benda/Batu Bata",
+  "files": [
+    {
+      "name": "Batu-Bata-Ayam.md",
+      "title": "Batu Bata Ayam dan Dilema Arsitektur Desa Klempok",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.763770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Balon-Udara.md",
+      "title": "Lomba Batu Bata Terbang dengan Balon Udara",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.764285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Ban-Bekas.md",
+      "title": "Batu Bata dan Ban Bekas: Kisah Absurditas Sebuah Kompetisi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.764773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Bantal-Guling.md",
+      "title": "Renovasi Rahasia dan Bantal Guling yang Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.764773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Bawang-Putih.md",
+      "title": "Batu Bata dan Sekte Bawang Putih",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.765775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Bebek.md",
+      "title": "Bebek Di Atas Batu Bata: Misteri di Desa Plok",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.765775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Beras.md",
+      "title": "Persekutuan Batu Bata dan Beras",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.765775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Botol-Kaca.md",
+      "title": "Persekutuan Rahasia Batu Bata dan Botol Kaca",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.766776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Buku-Catatan.md",
+      "title": "Persekongkolan Batu Bata dan Buku Catatan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.766776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Bunga-Mawar.md",
+      "title": "Batu Bata Mawar dan Misi Rahasia yang Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.768025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Cendol.md",
+      "title": "Batu Bata dan Cendol: Sebuah Konspirasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.768025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Cermin.md",
+      "title": "Batu Bata dan Cermin di Balik Misteri Toko Kue",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.768025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Cokelat-Batangan.md",
+      "title": "Kompetisi Batu Bata Versus Cokelat Batangan: Lomba Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.769271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Daftar-belanja.md",
+      "title": "Konspirasi Batu Bata di Toko Kelontong",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.770621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Dasi-Kupu-kupu.md",
+      "title": "Misteri di Balik Klub Batu Bata dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.770621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Donat.md",
+      "title": "Revolusi Arsitektur Donat dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.771664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Drama-Radio.md",
+      "title": "Radio Batu Bata: Sebuah Drama yang Memecahkan Rekor Ketidakmasukakalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.773018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Ember-air.md",
+      "title": "Batu Bata dan Ember Air yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.774038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Gamelan.md",
+      "title": "Misteri Batu Bata dan Konser Gamelan yang Tidak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.774038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Gelas.md",
+      "title": "Batu Bata yang Merindu Gelas",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.776143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Gudang.md",
+      "title": "Misteri Gudang Batu Bata Eksentrik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.776143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Halaman-rumah.md",
+      "title": "Batu Bata Yang Mengubah Sejarah Halaman Rumah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.777246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Ikan-tuna.md",
+      "title": "Batu Bata dan Ikan Tuna di Balik Misteri Restoran Tepi Sungai",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.778250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Jalan-Setapak.md",
+      "title": "Batu Bata yang Menentukan Nasib",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.779440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Jam-Dinding.md",
+      "title": "Waktu dan Tembok yang Berseteru",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.779440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Jendela.md",
+      "title": "Masalah Batu Bata dan Jendela yang Luar Biasa Rumit",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.780462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Jeruk.md",
+      "title": "Batu Bata dan Jeruk dalam Sebuah Kompetisi Memasak yang Menghebohkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.781491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Kacang.md",
+      "title": "Batu Bata dan Kacang dalam Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.781491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kalkulator.md",
+      "title": "Batu Bata dan Kalkulator dalam Hitungan Masalah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.782692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Kambing.md",
+      "title": "Batu Bata dan Kambing yang Bersekutu dengan Logika",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.783897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kasur.md",
+      "title": "Strategi Tidur dan Konstruksi yang Memusingkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.783897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kebun-binatang.md",
+      "title": "Batu Bata yang Mengubah Sejarah Kebun Binatang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.784981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Keju.md",
+      "title": "Perang Saudara di Antara Pecinta Keju dan Tukang Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.786045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kendi-Tanah-Liat.md",
+      "title": "Batu Bata dan Kendi Tanah Liat dalam Pesta Penggalangan Dana yang Kacau",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.786045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kentang-Goreng.md",
+      "title": "Batu Bata dan Kentang Goreng di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.786045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kerajinan-tangan.md",
+      "title": "Sang Ahli Batu Bata dan Misteri Kerajinan Tangan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.787662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Keranjang.md",
+      "title": "Batu Bata dan Keranjang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.787662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kereta-Api.md",
+      "title": "Konspirasi Batu Bata di Jalur Kereta Api",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.788663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kertas.md",
+      "title": "Pertemuan Aneh di Toko Material",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.788663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Kipas-Angin.md",
+      "title": "Batu Bata dan Kipas Angin Sebagai Kunci Revolusi Peradaban",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.788663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kopi-Bubuk.md",
+      "title": "Konspirasi Kopi Bubuk dan Batu Bata: Sebuah Misteri Memikat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.790049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Korek-Api.md",
+      "title": "Kompetisi Kerajinan Batu Bata dan Korek Api",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.790477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Kue-lebaran.md",
+      "title": "Batu Bata dan Kue Lebaran: Operasi Renovasi yang Nyaris Epik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.790477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Kunci-Gembok.md",
+      "title": "Konspirasi Batu Bata dan Kunci Gembok",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.791378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Lampu-Minyak.md",
+      "title": "Batu Bata dan Lampu Minyak sebagai Solusi Insinyur yang Nyaris Jenius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.791378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Lem-Uhu.md",
+      "title": "Lem Uhu dan Batu Bata dalam Konspirasi Keamanan Nasional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.792382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Lilin.md",
+      "title": "Konspirasi Batu Bata dan Lilin di Balik Rapat Desa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.792903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Lonceng.md",
+      "title": "Batu Bata yang Lolos Audisi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.792903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Madu-Murni.md",
+      "title": "Batu Bata dan Madu di Balik Misteri Lelang Rahasia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.794053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Mainan-Anak-anak.md",
+      "title": "Seminar Batu Bata dan Mainan Anak-anak: Sebuah Revolusi Arsitektur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.794053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Mangga.md",
+      "title": "Batu Bata dan Mangga di Tengah Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.795197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Meja.md",
+      "title": "Persekutuan Rahasia Batu Bata dan Meja",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.795197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Menu-sarapan.md",
+      "title": "Apa Rahasia Batu Bata di Balik Menu Sarapan Paling Populer di Dunia?",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.796153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Mie-Instan.md",
+      "title": "Batu Bata dan Mie Instan dalam Konspirasi Besar",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.796676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Nanas-Kaleng.md",
+      "title": "Batu Bata dan Nanas Kaleng Merangkai Misteri",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.796676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Nyamuk.md",
+      "title": "Batu Bata dan Nyamuk dalam Konspirasi Malam Hari",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.796676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Obeng.md",
+      "title": "Misteri Bata-Bata yang Hilang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.797961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Oreo.md",
+      "title": "Proyek Batu Bata Oreo dan Keajaiban Arsitektur Lapar",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.797961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Pakan-Ternak.md",
+      "title": "Batu Bata dan Rencana Pakan Revolusioner",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.797961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Paku.md",
+      "title": "Persekutuan Batu Bata dan Paku yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.798963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Panci.md",
+      "title": "Batu Bata dan Panci dalam Komedi Surreal",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.798963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Patung.md",
+      "title": "Batu Bata dan Patung di Balik Konspirasi Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.800237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Pelelangan.md",
+      "title": "Lelang yang Mengubah Konstruksi Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.800237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Permen-Karet.md",
+      "title": "Konspirasi Batu Bata dan Permen Karet",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.801413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Piring.md",
+      "title": "Batu Bata yang Berseteru dengan Piring",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.801977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Pisang.md",
+      "title": "Batu Bata Pisang dan Konspirasi Misterius Klub Sarapan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.802864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Pohon-kelapa.md",
+      "title": "Batu Bata dan Pohon Kelapa dalam Persekongkolan Tropis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.803866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Roti-Bakar.md",
+      "title": "Persekongkolan Batu Bata dan Roti Bakar dalam Misteri Sarapan Pagi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.803866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Roti-Tawar.md",
+      "title": "Paradoks Pembangunan dan Sarapan Epik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.804870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Sabun.md",
+      "title": "Klub Batu Bata dan Sabun: Ketika Hidup Memerlukan Sedikit Gesekan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.805362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sandal-Jepit.md",
+      "title": "Persekutuan Rahasia Batu Bata dan Sandal Jepit",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.805852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sapi.md",
+      "title": "Sapi yang Menjadi Insinyur di Desa Penuh Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.806317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sapu-Lidi.md",
+      "title": "Kompetisi Batu Bata dan Sapu Lidi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.806851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Selai-Kacang.md",
+      "title": "Rahasia Batu Bata dan Selai Kacang di Balik Kekacauan Konstruksi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.807340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Selang-Air.md",
+      "title": "Kompetisi Batu Bata Tercepat di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.807810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Semangka.md",
+      "title": "Kompetisi Batu Bata dan Semangka yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.807810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sendok-garpu.md",
+      "title": "Dilema Kuliner Kontraktor",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.807810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Sepatu.md",
+      "title": "Batu Bata dan Sepatu dalam Misi Konstruksi yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.808873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Sepeda.md",
+      "title": "Batu Bata dan Sepeda dalam Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.809659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Setrika.md",
+      "title": "Konspirasi Batu Bata dan Setrika di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.809659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sikat-Gigi.md",
+      "title": "Batu Bata dan Sikat Gigi di Tengah Drama Kota Kecil",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.810539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sisir.md",
+      "title": "Batu Bata dan Sisir: Investigasi Paling Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.811035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Sofa.md",
+      "title": "Batu Bata Dan Sofa Sebagai Pusat Konspirasi Renovasi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.811532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Sosis.md",
+      "title": "Sosis Batu Bata: Sebuah Inovasi yang Mengguncang Dunia Kuliner dan Konstruksi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.811532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Sprei.md",
+      "title": "Keajaiban Batu Bata dan Sprei di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.811532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Susu-Kaleng.md",
+      "title": "Konspirasi Batu Bata dan Susu Kaleng",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.812876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Tanaman-hias.md",
+      "title": "Konspirasi Batu Bata dan Tanaman Hias di Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.812876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Tas-Sekolah.md",
+      "title": "Sekolah, Batu Bata, dan Rahasia Konstruksi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.813935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Teh-Hijau.md",
+      "title": "Batu Bata dan Teh Hijau di Balik Misteri Konstruksi Zen",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.813935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Balik Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.813935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Tempe-Bacem.md",
+      "title": "Konspirasi Batu Bata dan Tempe Bacem di Balik Lomba Memasak Desa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.815246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Terompet.md",
+      "title": "Konspirasi Batu Bata dan Terompet yang Menghebohkan Desa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.815246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Topi-Jerami.md",
+      "title": "Batu Bata dan Topi Jerami: Perkara yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.815246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Uang-receh.md",
+      "title": "Keajaiban Batu Bata dan Uang Receh di Tepi Jalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.816620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Udang-Goreng.md",
+      "title": "Kompetisi Batu Bata dan Udang Goreng",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.816620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-Wortel.md",
+      "title": "Kompetisi Batu Bata dan Wortel yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.817657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-Yoghurt.md",
+      "title": "Pertempuran Hidup dan Mati di Antara Batu Bata dan Yoghurt",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.817657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-action-figure.md",
+      "title": "Misi Rahasia di Balik Tumpukan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.817657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-akrobat.md",
+      "title": "Kompetisi Akrobatik Batu Bata Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.819125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-akuarium.md",
+      "title": "Batu Bata dan Akuarium Sebagai Awal Revolusi Perkotaan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.819125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-album-foto.md",
+      "title": "Koleksi Foto yang Terselip di Tumpukan Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.820090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-alien-miskroskopis.md",
+      "title": "Batu Bata dan Alien Mikroskopis dalam Konstruksi yang Tidak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.820579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-alternatif-dari-internet.md",
+      "title": "Batu Bata dan Keajaiban Internet Alternatif",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.820579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-alun-alun.md",
+      "title": "Misteri Batu Bata yang Terparkir di Alun-Alun",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.821581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-alur-cerita.md",
+      "title": "Batu Bata dan Misteri Gudang Hijau",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.821967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-anggota-DPR.md",
+      "title": "Batu Bata dan Anggota DPR: Sebuah Lobi yang Menghantam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.821967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-angin-ribut.md",
+      "title": "Batu Bata yang Membentuk Hujan Angin",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.821967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-angin.md",
+      "title": "Batu Bata yang Terbang Bukan Karena Angin",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.822968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-anjing-laut.md",
+      "title": "Masalah Konstruksi dan Klub Renang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.822968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-arsip-digital.md",
+      "title": "Batu Bata yang Menghapus Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.824258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-arsip-rahasia.md",
+      "title": "Batu Bata dan Arsip Rahasia: Intrik di Balik Tembok",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.824671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-asam-cuka.md",
+      "title": "Batu Bata dan Revolusi Asam Cuka",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.825202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-asuransi-yang-tidak-umum.md",
+      "title": "Batu Bata dan Polis Asuransi yang Luar Biasa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.825202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-audisi-superhero.md",
+      "title": "Perebutan Gelar Superhero dan Batu Bata yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.826204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-awan-mendung.md",
+      "title": "Batu Bata dan Strategi Cuaca",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.826553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ayam-goreng.md",
+      "title": "Batu Bata dan Ayam Goreng di Balik Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.827073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-badai-salju.md",
+      "title": "Klub Batu Bata dan Badai Salju",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.827073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bajak-laut.md",
+      "title": "Petualangan Bajak Laut dan Misteri Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.827073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-baju-baru.md",
+      "title": "Batu Bata dan Baju Baru yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.828262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-baju-bekas.md",
+      "title": "Batu Bata dan Baju Bekas di Tengah Kekacauan Ekonomi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.828262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-baju-hazmat.md",
+      "title": "Operasi Batu Bata Insiden Hazmat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.828262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bakso.md",
+      "title": "Bakso Bata dan Misteri Resep Legendaris",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.829570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-balsem-gosok.md",
+      "title": "Batu Bata dalam Tas dan Misteri Bau Menthol",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.830357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-banjir.md",
+      "title": "Strategi Batu Bata dalam Menghadapi Banjir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.830842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Batu Bata dan Permadani Tak Berguna",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.830842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-barang-retro.md",
+      "title": "Batu Bata dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.831843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-barang-teraneh-yang-dijual-online.md",
+      "title": "Batu Bata, Jamur Bersinar, dan Rahasia Penjual Online",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.831843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bayangan.md",
+      "title": "Misteri Batu Bata yang Selalu Ada di Tempat Bayangan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.833205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bedak-talkum.md",
+      "title": "Konspirasi Batu Bata dan Bedak Talkum di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.833205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bekal-makanan.md",
+      "title": "Mitos Batu Bata dan Bekal Makanan di Lorong Kantor",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.834087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bekal-piknik.md",
+      "title": "Piknik di Taman Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.834570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-belalang.md",
+      "title": "Konspirasi Semen dan Serangga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.835057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-belanja-bulanan.md",
+      "title": "Batu Bata dan Belanja Bulanan: Sebuah Kisah yang Tak Pernah Anda Duga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.835057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-benda-luar-angkasa-supermassive.md",
+      "title": "Batu Bata Kosmik dan Lubang Hitam yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.835057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-berenang.md",
+      "title": "Klub Batu Bata dan Kejadian di Kolam Renang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.836265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-berita-dunia.md",
+      "title": "Konferensi Pers Batu Bata dan Krisis Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.836265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-berjalan-mundur.md",
+      "title": "Batu Bata dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.837475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-berkedip.md",
+      "title": "Satu Hari di Kompetisi Batu Bata Berkedip",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.837956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-berkemah.md",
+      "title": "Rahasia Tenda dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.838455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-berkeringat.md",
+      "title": "Strategi Bata Dalam Pengecoran Keringat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.838937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-berlari.md",
+      "title": "Rahasia Batu Bata Tercepat di Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.839425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bernyanyi.md",
+      "title": "Kompetisi Lagu dan Batu Bata Terbang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.839930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bersih-bersih-mingguan.md",
+      "title": "Klub Batu Bata dan Kejadian Minggu Pagi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.839930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bersin.md",
+      "title": "Batu Bata Bersin di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.841009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-beruang.md",
+      "title": "Batu Bata, Beruang, dan Misteri di Balik Pembangunan Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.841009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bicara-cepat.md",
+      "title": "Strategi Batu Bata dan Teori Bicara Cepat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.841009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bintang-jatuh.md",
+      "title": "Batu Bata yang Mengubah Nasib",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.842482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bintang-laut.md",
+      "title": "Batu Bata dan Bintang Laut di Balik Misteri Pantai Utara",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.842884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-biografi.md",
+      "title": "Batu Bata yang Mengubah Hidup",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.843386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bioluminescence.md",
+      "title": "Batu Bata Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.843386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-biskuit.md",
+      "title": "Kompetisi Batu Bata dan Biskuit",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.843386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bisnis-kripto-abal-abal.md",
+      "title": "Batu Bata dan Koin Kripto: Kisah Bisnis yang Hampir Terlalu Nyata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.844388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bola-plastik.md",
+      "title": "Klub Batu Bata dan Bola Plastik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.845076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-bonus-pembelian.md",
+      "title": "Batu Bata dan Bonus yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.845076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-buah-ara.md",
+      "title": "Klub Batu Bata dan Buah Ara",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.845076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-buah-labu.md",
+      "title": "Misteri Pembangunan Tembok Labu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.846485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-buah-segar.md",
+      "title": "Kompetisi Batu Bata dan Buah Segar",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.846485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-budaya-amerika-americana.md",
+      "title": "Batu Bata dan Mimpi Amerika yang Tertunda",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.846485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-budaya-jepang.md",
+      "title": "Batu Bata Zen dan Seni Bertahan Hidup di Jepang Modern",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.847487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-budaya-mesir-kuno.md",
+      "title": "Misteri Hebat Batu Bata Firaun",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.847487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-budaya-mesopotamia-kuno.md",
+      "title": "Batu Bata dan Misteri Tablet Sumeria",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.848831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Batu Bata Agung dan Peradaban Mesopotamia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.848831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-budaya-viking.md",
+      "title": "Batu Bata dan Rahasia Peradaban Viking",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.849611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Batu Bata dan Manual yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.849611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-bulan-purnama.md",
+      "title": "Malam Batu Bata di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.849611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-burung-bangau.md",
+      "title": "Bangau yang Menyimpan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.850613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-burung-merak.md",
+      "title": "Persekutuan Batu Bata dan Burung Merak di Pusat Pelatihan Kepribadian",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.850613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos, Batu Bata, dan Konspirasi Kopi Gratis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.852000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-burung-pemakan-bangkai.md",
+      "title": "Insiden Batu Bata yang Menyulut Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.852000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-burung-unta.md",
+      "title": "Batu Bata Terakhir di Kota dan Burung Unta yang Kabur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.852835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-cabai.md",
+      "title": "Kompetisi Kuliner dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.852835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-catatan-kecil.md",
+      "title": "Kasus Batu Bata Misterius yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.853796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-cegukan.md",
+      "title": "Batu Bata dan Cegukan dalam Drama Kehidupan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.853796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misi Batu Bata Terakhir di Lembah Mordor",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.854719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-cerita-pendek.md",
+      "title": "Klub Batu Bata Terakhir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.854719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-cerobong-asap.md",
+      "title": "Misteri Kerajaan Batu Bata dan Cerobong Asap",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.854719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-daging-sapi-wagyu-termahal.md",
+      "title": "Seminar Batu Bata dan Wagyu: Revolusi di Dunia Kuliner",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.856086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-danau.md",
+      "title": "Misteri Konstruksi di Tengah Danau",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.856086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-daur-ulang.md",
+      "title": "Batu Bata yang Berulang Kali Menyusun Hidup",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.857088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-desain-font.md",
+      "title": "Misteri Batu Bata Helvetica",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.857088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-desain-logo.md",
+      "title": "Logo Batu Bata dan Revolusi Desain yang Absurd",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.857894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-dinding-tembok.md",
+      "title": "Proyek Tembok yang Hampir Memecahkan Peradaban",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.857894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-donasisumbangan.md",
+      "title": "Donasi Batu Bata dan Kultus Paruh Waktu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.859102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-dosen-filsafat.md",
+      "title": "Batu Bata dan Seminar Kehidupan yang Tidak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.859102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-drama-berseri.md",
+      "title": "Batu Bata dan Rahasia di Balik Drama Berseri",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.860105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-drama-sekolah.md",
+      "title": "Misteri Batu Bata dan Klub Teater Terlarang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.860105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-drum-alat-musik.md",
+      "title": "Kompetisi Batu Bata Melawan Drum",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.861104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ekonomi-global.md",
+      "title": "Batu Bata dan Ekonomi Global yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.861104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-ensiklopedia.md",
+      "title": "Misteri di Balik Bata Ensiklopedia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.861104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-es-krim.md",
+      "title": "Operasi Batu Bata Vanila",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.862104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-es-teh.md",
+      "title": "Kompetisi Batu Bata dan Es Teh di Desa Sempurna",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.862104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-etalase-toko.md",
+      "title": "Batu Bata yang Terlalu Berkomitmen",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.863324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-fairytaledongeng.md",
+      "title": "Batu Bata dan Dongeng yang Terlalu Serius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.863324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-fans-club.md",
+      "title": "Klub Batu Bata dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.864326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-fenomena-pasang-surut.md",
+      "title": "Batu Bata yang Menunggu Pasang Surut",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.864326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-film-berbiaya-murah.md",
+      "title": "Kisah Sinematik Batu Bata dan Para Penggemar Film Hemat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.865405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-film-kartun.md",
+      "title": "Bata Bata dan Ambisi Animasi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.865405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-firaun-mesir.md",
+      "title": "Firaun dan Batu Bata yang Tidak Bisa Diresmikan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.865405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-fosil.md",
+      "title": "Misteri Fosil di Konstruksi Bata Tertunda",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.866784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-funitur-jenis-baru.md",
+      "title": "Revolusi Batu Bata dan Sofa Tiga Belas Dimensi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.866784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-galaksi-bintang.md",
+      "title": "Batu Bata yang Memahami Langit",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.866784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-game-komputer.md",
+      "title": "Kejadian di Balik Batu Bata Level 99",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.868159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-gang-kecil.md",
+      "title": "Batu Bata dan Misteri Gang Kecil",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.868159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-garam-himalaya.md",
+      "title": "Rahasia Batu Bata dan Garam Himalaya dalam Bisnis Konstruksi Modern",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.869160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-gas-mulia.md",
+      "title": "Batu Bata dan Gas Mulia Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.869160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gaun-malam.md",
+      "title": "Konspirasi Batu Bata dan Gaun Malam: Sebuah Kebingungan Konstruksi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.869160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gaya-hidup-alternatif.md",
+      "title": "Batu Bata dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.870160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gaya-potongan-rambut.md",
+      "title": "Kompetisi Batu Bata Bergaya dan Potongan Rambut Revolusioner",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.870160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gedung-bertingkat.md",
+      "title": "Konspirasi di Balik Batu Bata Gedung Bertingkat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.871161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gelembung-sabun.md",
+      "title": "Sekolah Arsitektur dan Sabun: Revolusi Bangunan Berbusa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.871161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-geografi.md",
+      "title": "Petualangan Peta Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.871161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gerakan-lambat.md",
+      "title": "Batu Bata, Gerakan Lambat, dan Misteri di Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.872161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gerhana-bulan.md",
+      "title": "Batu Bata Misterius dan Gerhana Bulan yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.872161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-gerimis.md",
+      "title": "Batu Bata di Tengah Gerimis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.873286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gitar.md",
+      "title": "Kompetisi Gitar dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.873286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.874288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-gosip-selebriti.md",
+      "title": "Batu Bata dan Skandal Selebriti",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.874288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-gunung-berapi.md",
+      "title": "Batu Bata dan Gunung Berapi: Sebuah Kisah yang Tidak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.874288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-halilintar.md",
+      "title": "Batu Bata Halilintar dan Klub Komunitas Paling Aneh di Kelurahan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.875676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-halte-bus.md",
+      "title": "Batu Bata yang Tak Terduga di Halte Bus",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.876008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hantu.md",
+      "title": "Klub Batu Bata dan Hantu yang Tersesat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.876008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-harapan.md",
+      "title": "Batu Bata dan Rahasia Harapan yang Tidak Sengaja Terungkap",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.876937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-harmonika.md",
+      "title": "Batu Bata, Harmonika, dan Konspirasi di Pasar Minggu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.876937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-harta-karun.md",
+      "title": "Batu Bata dan Peta Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.876937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-helm.md",
+      "title": "Helm dan Batu Bata dalam Perburuan Rahasia Keamanan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.877939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hewan-purba.md",
+      "title": "Batu Bata dan Dinosaurus di Kota Kecil",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.877939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hujan-es.md",
+      "title": "Hujan Es, Batu Bata, dan Strategi Masyarakat yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.879245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hukum-fisika.md",
+      "title": "Batu Bata dan Misteri Gravitasi yang Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.879245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-huruf-huruf-baru-di-alfabet.md",
+      "title": "Batu Bata Kosmik dan Revolusi Alfabet",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.879245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hutan-lebat.md",
+      "title": "Misteri Batu Bata Abadi di Hutan Lebat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.880609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-hutan-yang-lebat.md",
+      "title": "Misteri Batu Bata di Tengah Hutan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.880609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ikan-asin.md",
+      "title": "Batu Bata dan Ikan Asin: Sebuah Kisah Kontraktor yang Salah Tafsir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.881551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ikan-hias.md",
+      "title": "Batu Bata dan Ikan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.881551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ikan-hiu.md",
+      "title": "Keanehan di Balik Proyek Kolam Renang Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.882553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-ikan-mas.md",
+      "title": "Misteri Batu Bata dan Ikan Mas di Kolam Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.882984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-isi-dompet.md",
+      "title": "Misteri Batu Bata di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.882984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-isi-kulkas.md",
+      "title": "Batu Bata yang Membeku di Tengah Misteri Kulkas",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.883986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-isyarat-tangan.md",
+      "title": "Kompetisi Batu Bata dan Isyarat Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.883986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-iuran-warga.md",
+      "title": "Konspirasi Batu Bata dan Iuran Warga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.883986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-jalan-buntu.md",
+      "title": "Jalan Buntu dan Batu Bata yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.884986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-jasa-pencucian.md",
+      "title": "Misteri Batu Bata Kotor dan Jasa Cuci Paling Dibutuhkan di Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.884986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-jejak-kaki.md",
+      "title": "Misteri Batu Bata dan Jejak Kaki yang Tidak Membawa Sepatu",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.885986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-joged-dangdut.md",
+      "title": "Batu Bata dan Dangdut: Sebuah Kesalahan yang Menggetarkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.885986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-junk-food.md",
+      "title": "Festival Batu Bata dan Jalur Junk Food: Sebuah Fenomena Kulinari",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.886987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kabut-tebal.md",
+      "title": "Batu Bata dan Kabut yang Memesona",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.886987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kacamata-baca.md",
+      "title": "Konspirasi Batu Bata dan Klub Kacamata Baca",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.886987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kacamata.md",
+      "title": "Seminar Rahasia Kacamata dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.887987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kaligrafi.md",
+      "title": "Batu Bata Kaligrafi dan Misteri Konferensi Arsitektur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.887987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kamus.md",
+      "title": "Batu Bata, Kamus, dan Misteri di Balik Tembok Tua",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.889201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kantin-sekolah.md",
+      "title": "Batu Bata dan Rahasia Kantin Sekolah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.889800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kantong-baju.md",
+      "title": "Batu Bata di Kantong Baju: Kisah yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.889800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kapal-karam.md",
+      "title": "Misteri Batu Bata dan Kapal Karam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.890803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kapal-pesiar.md",
+      "title": "Kapal Pesiar Batu Bata dan Misteri Tersembunyi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.891263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kapal-selam.md",
+      "title": "Operasi Rahasia Batu Bata dan Kapal Selam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.891748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-karakter-NPC.md",
+      "title": "Misteri Batu Bata dan NPC Bertopi Hijau",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.891748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kaset-pita.md",
+      "title": "Batu Bata dan Kaset Pita dalam Misi Rahasia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.891748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-keadaan-distopia.md",
+      "title": "Revolusi Batu Bata di Kota Kuningkusam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.893250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-keadaan-utopia.md",
+      "title": "Kota Bata dan Paradoks Utopia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.893250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kebahagiaan.md",
+      "title": "Batu Bata Kebahagiaan di Tangan Tukang Bangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.893250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kebijakan-pajak-baru.md",
+      "title": "Batu Bata dan Kebijakan Pajak Baru: Sebuah Kisah Penuh Absurd",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.894251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kebingungan.md",
+      "title": "Misteri Batu Bata dan Kebingungan yang Menular",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.894251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kebosanan.md",
+      "title": "Batu Bata dan Seni Mengatasi Kebosanan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.895975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kebun-sayur.md",
+      "title": "Revolusi Batu Bata dan Kebun Sayur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.896995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kecambah.md",
+      "title": "Revolusi Batu Bata dan Kecambah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.896995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kedinginan.md",
+      "title": "Batu Bata dan Dingin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.898011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kegalauan.md",
+      "title": "Klub Batu Bata dan Pengakuan Dosa yang Galau",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.898011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kegiatan-merambah-pantai.md",
+      "title": "Batu Bata di Pantai dan Misteri Perburuan Kerang yang Terlalu Serius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.899038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kehabisan-persediaan.md",
+      "title": "Batu Bata yang Terlalu Berharga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.899038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kehausan.md",
+      "title": "Batu Bata dan Kehausan di Tengah Kekacauan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.900075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kehidupan-santai.md",
+      "title": "Rahasia Kehidupan Santai di Balik Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.900075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kekenyangan.md",
+      "title": "Batu Bata dan Perut yang Penuh: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.901099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kelaparan.md",
+      "title": "Strategi Batu Bata untuk Mengatasi Kelaparan yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.901506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kelelawar.md",
+      "title": "Klub Rahasia Pelestari Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.902070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kelomanghermit-crab.md",
+      "title": "Misteri Batu Bata di Koloni Kelomang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.902070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kendang-alat-musik.md",
+      "title": "Batu Bata dan Kendang dalam Konspirasi Festival Tradisional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.903072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kepanasan.md",
+      "title": "Misteri Batu Bata dan Kepanasan yang Menghangatkan Warga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.903072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kepiting.md",
+      "title": "Kepiting, Batu Bata, dan Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.903072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang dan Konspirasi Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.904267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-keripik.md",
+      "title": "Batu Bata dan Keripik: Misteri di Balik Jalan Setapak yang Hilang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.904267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kerupuk.md",
+      "title": "Kerupuk, Batu Bata, dan Rahasia Konstruksi Tak Tertandingi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.905269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kesepian.md",
+      "title": "Batu Bata Kesepian di Kota yang Sibuk",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.905269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kisah-petualangan.md",
+      "title": "Batu Bata dan Rahasia Klub 7:45",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.905269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kliping-berita.md",
+      "title": "Misteri Batu Bata yang Menyukai Kliping Berita",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.906269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-koboi.md",
+      "title": "Petualangan Batu Bata dan Koboi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.906269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-koleksi-perangko.md",
+      "title": "Misteri Batu Bata Kolektor Perangko",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.907269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kombinasi-warna.md",
+      "title": "Rahasia di Balik Tumpukan Bata Pelangi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.907269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-komputer-kuantum.md",
+      "title": "Batu Bata dan Komputer Kuantum: Petualangan Teknologi dan Tukang Bangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.908269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kopi-instan.md",
+      "title": "Kopi Instan dan Batu Bata: Sebuah Tragedi yang Nyaris Menjadi Revolusi Arsitektur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.908269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kosmetik.md",
+      "title": "Sekolah Make-Up dan Batu Bata Clara",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.908269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kota-bawah-tanah.md",
+      "title": "Misteri Batu Bata dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.909270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kriteria-barang-mewah.md",
+      "title": "Batu Bata Edisi Terbatas dan Standar Kemewahan Abad Ini",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.909270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kuda-terbang.md",
+      "title": "Balapan Kuda Terbang dan Dilema Batu Bata Berwarna Fuchsia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.910270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Batu Bata Ala Chef Gundul",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.910270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kunang-kunang.md",
+      "title": "Misi Rahasia Batu Bata dan Kunang-Kunang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.911271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kura-kura.md",
+      "title": "Kompetisi Batu Bata Terbang dan Liga Kura-Kura",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.911271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Batu Bata di Balik Misteri Toko Furnitur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.912271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lagu-pengantar-tidur.md",
+      "title": "Komplotan Batu Bata dan Kegaduhan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.912888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lampu-hemat-energi.md",
+      "title": "Konspirasi Batu Bata dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.912888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lapangan-kosong.md",
+      "title": "Misteri Batu Bata di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.913890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lauk-pauk.md",
+      "title": "Batu Bata di Meja Makan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.913890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-laut-dalam.md",
+      "title": "Misteri Bata Merah di Dasar Laut",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.914709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-lelucon.md",
+      "title": "Konferensi Batu Bata dan Lelucon Nasional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.914709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-lemari-besi.md",
+      "title": "Konspirasi Batu Bata dan Lemari Besi: Sebuah Misteri Renovasi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.914709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-libur-panjang.md",
+      "title": "Liburan Panjang dan Batu Bata yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.915711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lorong-bawah-tanah.md",
+      "title": "Misteri Batu Bata dan Lorong yang Tak Berujung",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.915711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-lukisan-abstrak.md",
+      "title": "Perang Batu Bata dan Galeri Seni",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.916711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-lukisan-gua.md",
+      "title": "Misteri Batu Bata dan Lukisan Gua",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.916711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Menyukai Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.917711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-lupa.md",
+      "title": "Misteri Batu Bata yang Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.918152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-makan.md",
+      "title": "Batu Bata Gourmet: Revolusi Kuliner yang Berat di Lambung",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.918152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-makanan-fermentasi.md",
+      "title": "Rahasia Batu Bata Pengasaman",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.919155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-mandi.md",
+      "title": "Klub Batu Bata dan Ritual Mandi Pagi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.919155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-manusia-masa-depan.md",
+      "title": "Batu Bata dan Revolusi Masa Depan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.920262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-manusia-purba.md",
+      "title": "Batu Bata dan Rahasia Revolusi Manusia Purba",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.920262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-marketing.md",
+      "title": "Strategi Brilian Batu Bata di Dunia Marketing",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.921378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-martabak.md",
+      "title": "Batu Bata dan Martabak: Konspirasi di Malam Pesta",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.921378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-mata-uang-kuno.md",
+      "title": "Misteri Batu Bata dan Pecahan Koin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.922150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-matahari-terbenam.md",
+      "title": "Batu Bata yang Melihat Matahari Terbenam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.922150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-matahari-terbit.md",
+      "title": "Batu Bata dan Matahari di Balik Kesalahpahaman Kosmik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.923124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-matematika.md",
+      "title": "Misteri Batu Bata yang Hilang di Tangan Matematika",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.923124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-memasak.md",
+      "title": "Restoran Batu Bata yang Melejitkan Karir Chef",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.924127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-membaca-terbalik.md",
+      "title": "Misteri Batu Bata yang Membaca Terbalik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.924127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-membaca.md",
+      "title": "Klub Pembaca Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.925228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-mengantuk.md",
+      "title": "Klub Rahasia Batu Bata Mengantuk",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.925228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-mengetik.md",
+      "title": "Misteri Lomba Mengetik Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.925228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-menguap-ngantuk.md",
+      "title": "Perang Ngantuk di Proyek Pembangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.926681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-mental-baja.md",
+      "title": "Strategi Bertahan Hidup di Dunia Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.926681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-mikroskop.md",
+      "title": "Batu Bata dan Mikroskop dalam Kasus Misterius Klub Tinjauan Arkeologi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.927684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-mimpi-buruk.md",
+      "title": "Batu Bata dan Misteri Hilangnya Tidur Nyenyak",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.928159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-mimpi.md",
+      "title": "Batu Bata dan Misteri Tidur Berlubang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.928667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Bata-Bata dan Hewan Miniatur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.928667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Batu Bata dan Minuman Bebas Alkohol",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.929669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-minuman-soda.md",
+      "title": "Kompetisi Batu Bata dan Soda Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.929669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-minyak-angin.md",
+      "title": "Batu Bata Minyak Angin dan Misteri Keseimbangan Hidup di Kampung Sambal Goreng",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.929669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-monitor-CRT-hitam-putih.md",
+      "title": "Batu Bata dan Monitor CRT yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.931035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-msg-monosodium-glutamat.md",
+      "title": "Batu Bata dan Rahasia Keajaiban MSG",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.931035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-mumi-mesir.md",
+      "title": "Batu Bata, Mumi, dan Kompetisi Renovasi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.931035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-musik-instrumental.md",
+      "title": "Konser Di Tengah Konstruksi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.932306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-musim-gugur.md",
+      "title": "Kejadian Batu Bata di Musim Gugur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.932306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-nada-musik.md",
+      "title": "Simfoni Batu Bata dan Nada yang Menggelitik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.933306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-nafsu-makan.md",
+      "title": "Batu Bata dan Restoran yang Tidak Pernah Kenyang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.933306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-nasi.md",
+      "title": "Batu Bata dan Nasi dalam Konspirasi Dapur Rahasia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.934308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-naskah-kuno.md",
+      "title": "Misteri Batu Bata di Bawah Perpustakaan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.934308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-nelayan.md",
+      "title": "Batu Bata dan Nelayan yang Membentuk Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.934308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-nostalgia.md",
+      "title": "Kenangan Manis di Balik Bata Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.935680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-novel-klasik.md",
+      "title": "Sebuah Batu Bata dan Misteri Sastra yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.935680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-obat-batuk-sirup.md",
+      "title": "Batu Bata, Obat Batuk Sirup, dan Misteri di Sudut Jalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.936749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-obat-nyamuk.md",
+      "title": "Ujian Masuk Teknik Sipil dan Entomologi di Hari yang Sama",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.936749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-olahraga-tinju.md",
+      "title": "Klub Tinju Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.937749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-otak-yang-cerdas.md",
+      "title": "Seminar Batu Bata dan Kecerdasan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.938681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Batu Bata dan Pacuan Siput Super Kilat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.938681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-papan-reklame.md",
+      "title": "Misteri Batu Bata dan Papan Reklame yang Mengundang Tanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.939801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-paracetamol.md",
+      "title": "Batu Bata dan Paracetamol: Panduan Surreal untuk Renovasi dan Kesehatan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.939801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pasar-tradisional.md",
+      "title": "Batu Bata dan Pasar Tradisional: Drama Absurd di Balik Dagangan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.940803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pedang-plastik.md",
+      "title": "Duel Terbesar di Tempat Parkir Supermarket",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.940803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pejalan-kaki.md",
+      "title": "Batu Bata Untuk Sebuah Revolusi Jalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.941803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pelangi-sore.md",
+      "title": "Batu Bata dan Pelangi Sore: Sebuah Persahabatan yang Tidak Disengaja",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.941803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pembaca-berita.md",
+      "title": "Ketika Batu Bata Menjadi Berita Utama",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.941803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-penemuan-bersejarah.md",
+      "title": "Misteri Batu Bata dan Museum Rahasia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.942804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pengetahuan-trivia.md",
+      "title": "Misteri Batu Bata dan Keajaiban Pengetahuan Trivia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.943959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-penggemukan-ternak.md",
+      "title": "Batu Bata dan Keajaiban Pertanian Modern",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.943959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-penghuni-apartemen.md",
+      "title": "Misteri Batu Bata yang Terlalu Pintar",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.944866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-penghuni-gua.md",
+      "title": "Batu Bata Penyelamat Peradaban Gua",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.945374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.945941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-penyakit-karangan.md",
+      "title": "Batu Bata dan Epidemi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.945941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-penyu.md",
+      "title": "Batu Bata dan Penyu yang Memimpin Revolusi Pembangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.945941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-perang-makanan.md",
+      "title": "Sekolah Batu Bata dan Perang Makanan Terbesar di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.946944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Konspirasi Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.946944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perbaikan-jalan.md",
+      "title": "Batu Bata dan Perbaikan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.947944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-perbaikan-rumah.md",
+      "title": "Misteri Batu Bata dan Kebocoran Abadi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.947944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Batu Bata di Persimpangan Jalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.948944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perikanan.md",
+      "title": "Ketika Batu Bata Bertemu Perikanan: Sebuah Komedi Logis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.948944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perisa-makanan-buatan.md",
+      "title": "Seminar Rasa dan Batu Bata: Revolusi Gastronomi yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.949944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-perjalaman-antariksa.md",
+      "title": "Misi Batu Bata ke Planet Sirtukus",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.950293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perjalanan-darat.md",
+      "title": "Batu Bata yang (Tak) Berguna untuk Perjalanan Besar",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.951108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perjalanan-laut.md",
+      "title": "Misteri Batu Bata dan Kapal Pesiar yang Tenggelam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.951108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-perjalanan-udara.md",
+      "title": "Batu Bata Terbang ke Langit Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.952110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-permainan-kartu.md",
+      "title": "Kompetisi Batu Bata dan Kartu: Kisah Lomba Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.952110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-permainan-sulap.md",
+      "title": "Misteri Batu Bata Ajaib dan Pesulap yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.953110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-permainan-ular-tangga.md",
+      "title": "Konspirasi Batu Bata dan Ular Tangga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.953110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-permen-coklat.md",
+      "title": "Batu Bata dan Permen Coklat: Misteri Di Balik Toko Bangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.953110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-permen-rasa-baru.md",
+      "title": "Strategi Batu Bata dan Permen di Tengah Revolusi Pembangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.954110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-persaingan-antar-kementrian.md",
+      "title": "Perang Batu Bata dan Persaingan Kementerian",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.954110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-persilangan-hewan-antar-spesies.md",
+      "title": "Proyek Inovasi yang Menghancurkan: Batu Bata dan Ayah Ikan-Kucing",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.955111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Batu Bata dan Tumbuhan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.955111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pesawat-antik.md",
+      "title": "Batu Bata, Pesawat Antik, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.956172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pesta-tidak-jelas.md",
+      "title": "Batu Bata dan Pesta yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.956172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-peta-dunia.md",
+      "title": "Batu Bata dan Peta Dunia: Sebuah Kekacauan Internasional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.957358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-petir-menyambar.md",
+      "title": "Batu Bata dan Petir yang Menyambar: Sebuah Cerita Logis yang Tidak Logis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.957358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-piano.md",
+      "title": "Kompetisi Renovasi dan Konser: Batu Bata vs Piano",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.957358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pikiran.md",
+      "title": "Konspirasi Batu Bata dan Pikiran yang Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.958812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pintu-gerbang.md",
+      "title": "Batu Bata yang Sangat Berprinsip",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.958812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-piring-terbang.md",
+      "title": "Batu Bata yang Jatuh dan Piring Terbang yang Tersesat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.959812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pisau.md",
+      "title": "Misteri Pisau di Balik Tembok Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.959812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pistol-air.md",
+      "title": "Pertarungan Epik di Festival Air",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.959812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pizza.md",
+      "title": "Rahasia Batu Bata Pizza yang Tak Disangka",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.960812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-plester-luka.md",
+      "title": "Konspirasi Batu Bata dan Plester Luka",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.961440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-pohon-tertinggi.md",
+      "title": "Batu Bata dan Pohon yang Menangis",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.961440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-politik-nasional.md",
+      "title": "Batu Bata dan Konspirasi Nasional",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.961440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pomade.md",
+      "title": "Toko Baru dan Masalah Bau Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.962816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-poster-pengumuman.md",
+      "title": "Batu Bata yang Dicuri dan Poster Pengumuman Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.962816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner Bata-Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.962816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-procrastination.md",
+      "title": "Filosofi Batu Bata dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.963819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-protein-shake.md",
+      "title": "Seminar Revolusi Batu Bata dan Protein Shake",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.963819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-pupuk-kandang.md",
+      "title": "Batu Bata dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.964916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-putri-duyung.md",
+      "title": "Rahasia Batu Bata yang Dimaklumi Putri Duyung",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.964916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rakit.md",
+      "title": "Pertemuan Tak Terduga di Tengah Sungai",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.965918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Batu Bata dan Rambu Lalu Lintas Jadi Pusat Konflik Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.965918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rambut-palsu.md",
+      "title": "Konspirasi Palsu di Toko Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.966924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-ramuan-minuman.md",
+      "title": "Resep Rahasia Batu Bata Berbusa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.966924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ransum-makanan.md",
+      "title": "Seminar Survival dan Batu Bata Multifungsi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.967926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rasa-malas.md",
+      "title": "Batu Bata yang Malas",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.967926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rasa-penasaran.md",
+      "title": "Rahasia Tersembunyi di Tumpukan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.967926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rasi-bintang.md",
+      "title": "Konspirasi Kosmik dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.969155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-rawa-yang-seram.md",
+      "title": "Petualangan Batu Bata yang Tak Terduga di Rawa Seram",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.969155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-rejeki-nomplok.md",
+      "title": "Batu Bata Ajaib di Tengah Rejeki Nomplok yang Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.970157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-reklamasi-pantai.md",
+      "title": "Konspirasi Batu Bata di Pantai Serba Salah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.970157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-rempah-rempah.md",
+      "title": "Resep Rahasia Konstruksi Kuliner",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.971157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rental-kendaraan-aneh.md",
+      "title": "Batu Bata dan Rental Kendaraan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.971157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.971157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-restoran.md",
+      "title": "Restoran dengan Menu Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.972157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Batu Bata dan Email yang Terlalu Banyak",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.972157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-robot.md",
+      "title": "Robot dan Misteri Batu Bata Tak Pernah Padam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.973157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-rumah-kosong.md",
+      "title": "Misteri Batu Bata yang Tidak Sengaja Jatuh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.973157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-rusa.md",
+      "title": "Misteri Batu Bata dan Rusa yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.974158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sambal-pedas.md",
+      "title": "Perburuan Batu Bata Pedas yang Tak Terduga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.974158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Kehilangan Jalan di Tengah Ladang Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.975158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sarung-tangan.md",
+      "title": "Konspirasi Batu Bata dan Sarung Tangan di Toko Bangunan Pak Harun",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.975158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-science-fiction.md",
+      "title": "Batu Bata Quantum dan Misi Terakhir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.976158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sejarah.md",
+      "title": "Misteri Batu Bata yang Tersesat di Tengah Sejarah",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.976158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kesalahan Strategis dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.976158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-selfie.md",
+      "title": "Selfie di Tengah Tumpukan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.977158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-semak-belukar.md",
+      "title": "Batu Bata dan Semak Belukar di Tengah Kompetisi Absurditas",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.977158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-semboyan-perusahaan.md",
+      "title": "Batu Bata dan Rahasia Slogan yang Mengguncang",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.978158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-senapan-mainan.md",
+      "title": "Strategi Batu Bata dan Senapan Mainan di Tengah Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.978158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-seniman-jalanan.md",
+      "title": "Batu Bata yang Menyimpan Rahasia Seni Jalanan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.979159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Bata Merah dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.979159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sepatu-roda.md",
+      "title": "Konspirasi Batu Bata dan Sepatu Roda",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.979159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sepeda-onthel.md",
+      "title": "Batu Bata Pengangguran dan Sepeda Onthel yang Tertukar Tujuan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.980159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-serangan-hama.md",
+      "title": "Batu Bata dan Serangan Hama: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.980159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-serangga.md",
+      "title": "Batu Bata dan Serangga dalam Konspirasi Pembangunan Rumah Sempurna",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.981462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-siaran-radio.md",
+      "title": "Misteri Batu Bata dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.981462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sinar-laser.md",
+      "title": "Batu Bata dan Laser di Tengah Konflik Proyek",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.982461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-singkongubi.md",
+      "title": "Rahasia Batu Bata Ubi yang Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.982461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sinyal-asap.md",
+      "title": "Rahasia Batu Bata dan Sinyal Asap di Desa Tempat Waktu Lupa Berjalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.982461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sirkus.md",
+      "title": "Batu Bata dan Sirkus Besar Bernard",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.983462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sistem-operasi-DOS.md",
+      "title": "Batu Bata dan DOS dalam Misi Rahasia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.983462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sketsa-wajah.md",
+      "title": "Misteri Batu Bata Yang Bersketsa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.984617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Batu Bata yang Tak Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.984617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.985620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sound-effects.md",
+      "title": "Musibah Batu Bata yang Bersuara",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.985998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-spidol-warna.md",
+      "title": "Perang Warna di Taman Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.985998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-studi-tur-murid-murid-SD.md",
+      "title": "Keajaiban Batu Bata dan Studi Tur Terlupakan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.987000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-suara-atau-jejak-hewan.md",
+      "title": "Misteri Batu Bata yang Berdecit",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.987000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-suara-bising.md",
+      "title": "Batu Bata dan Simfoni Bising di Balik Renovasi Konyol",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.987000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-suara-jangkrik.md",
+      "title": "Misteri Batu Bata yang Memanggil Jangkrik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.988308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sumber-energi.md",
+      "title": "Eksperimen Batu Bata Terbarukan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.988308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-sumpit.md",
+      "title": "Kompetisi Sumpit dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.988308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sungai.md",
+      "title": "Sungai yang Dirindukan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.989724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-sunyi-senyap.md",
+      "title": "Kesunyian Batu Bata yang Terlalu Berisik",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.989724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-supermarket.md",
+      "title": "Batu Bata yang Mengubah Pola Belanja",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.990727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-supernova-bintang.md",
+      "title": "Batu Bata Terakhir dan Misteri Supernova",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.991162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-surat-dalam-botol.md",
+      "title": "Batu Bata dan Botol Misterius di Tepi Sungai",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.991162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-surplus-panen.md",
+      "title": "Batu Bata dan Kale yang Berlebihan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.992164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-suvenir-wisata.md",
+      "title": "Batu Bata Bermerek dan Revolusi Souvenir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.992164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-taman-bunga-liar.md",
+      "title": "Batu Bata, Taman Bunga, dan Seminar Tentang Kegagalan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.992164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tambak-ikan.md",
+      "title": "Batu Bata dan Tambak Ikan: Kisah Sang Arsitek yang Terjebak",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.993439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tanaman-karnivora.md",
+      "title": "Perjalanan Tak Terduga Menuju Kompetisi Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.993439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tanaman-langka.md",
+      "title": "Kompetisi Tanaman Langka dan Batu Bata yang Mengubah Hidup",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.994441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Batu Bata dalam Ladang Tomat Raksasa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.995243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tanda-baca-tambahan.md",
+      "title": "Klub Batu Bata dan Tanda Baca Tambahan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.995243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tanda-tangan.md",
+      "title": "Konspirasi Batu Bata dan Tanda Tangan yang Menggelikan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.996245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tarian-hujan.md",
+      "title": "Batu Bata dalam Tarian Hujan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.996245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tas-belanja.md",
+      "title": "Batu Bata dan Tas Belanja di Tengah Kehebohan Supermarket",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.997026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Batu Bata",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.997026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-teka-teki.md",
+      "title": "Misteri Bata Bata Klub Selasa",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.997026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-telegram.md",
+      "title": "Batu Bata dan Telegram yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.998444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-telepati.md",
+      "title": "Klub Telepati dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.998788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-telur-mata-sapi.md",
+      "title": "Batu Bata dan Telur Mata Sapi: Sebuah Petualangan Sarapan yang Aneh",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.998788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tenaga-nuklir.md",
+      "title": "Proyek Ambisius untuk Membuat Batu Bata Bertenaga Nuklir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.999790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-teropong.md",
+      "title": "Petualangan Batu Bata dan Teropong yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:08.999790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tersandung.md",
+      "title": "Batu Bata yang Mengatur Lalu Lintas Kehidupan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.000697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tidur.md",
+      "title": "Dilema Tidur dan Batu Bata Sang Guru Yoga",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.000697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-toko-buku-loak.md",
+      "title": "Batu Bata dan Misteri Toko Buku Loak",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.001699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tokoh-figuran.md",
+      "title": "Kisah Batu Bata Misterius dan Konspirasi Tukang Parkir",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.001699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Batu Bata Persetujuan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.001699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-traktiran.md",
+      "title": "Batu Bata dan Traktiran yang Berujung pada Teori Konspirasi Parkiran",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.003005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-traktor.md",
+      "title": "Batu Bata dan Traktor dalam Konspirasi Pembangunan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.003005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-trenggiling.md",
+      "title": "Batu Bata dan Trenggiling di Tengah Dilema Arsitektur",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.004007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-tulisan-sandi.md",
+      "title": "Rahasia Batu Bata dan Jatuhnya Kode Sandi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.004007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-turis-dari-planet-lain.md",
+      "title": "Turis Alien dan Bisnis Batu Bata yang Membingungkan",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.005273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-udara-pegunungan.md",
+      "title": "Batu Bata yang Menantang Ketinggian",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.005273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-ukiran-tangan.md",
+      "title": "Misteri Batu Bata dan Ukiran Tangan di Lelang Amal Desa Karamangin",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.006280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-vampir.md",
+      "title": "Batu Bata dan Pengisap Darah di Senja Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.006280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-vitamin-C.md",
+      "title": "Konspirasi Batu Bata dan Vitamin C di Toko Bangunan Pak Tarmidi",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.007283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-waktu.md",
+      "title": "Waktu dan Batu Bata yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.007283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-warung-pojok.md",
+      "title": "Misteri di Balik Batu Bata Biru dan Warung Pojok",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.008283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Lupus Bata dan Keanehan di Tepi Kota",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.008946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Batu-Bata-wisata-alam.md",
+      "title": "Peradaban Batu Bata di Tengah Wisata Alam",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.008946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-wisata-kota.md",
+      "title": "Misteri Batu Bata dan Tur Kota yang Melenceng",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.008946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-zebra.md",
+      "title": "Zebra dan Batu Bata: Sebuah Petualangan Logis yang Absurd",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.009948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Batu-Bata-zombie.md",
+      "title": "Kekacauan Batu Bata dan Zombie di Kompleks Perumahan Ceria",
+      "path": "chatgpt/benda/Batu Bata/Batu-Bata-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:09.009948+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1774,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1774,
+  "lastUpdated": "2025-05-09T03:20:39.006471+00:00"
+}

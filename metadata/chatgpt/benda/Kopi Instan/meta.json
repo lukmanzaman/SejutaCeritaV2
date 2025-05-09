@@ -1,0 +1,3512 @@
+{
+  "name": "Kopi Instan",
+  "path": "chatgpt/benda/Kopi Instan",
+  "files": [
+    {
+      "name": "kopi-instan-Ayam.md",
+      "title": "Konspirasi Kopi Instan dan Ayam yang Tak Mau Tidur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.494671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Balon-Udara.md",
+      "title": "Balon Udara dan Kopi Instan yang Mengubah Dunia Penerbangan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.494671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Ban-Bekas.md",
+      "title": "Kopi Instan Dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.495777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Bantal-Guling.md",
+      "title": "Konspirasi Kopi Instan dan Rahasia di Balik Bantal Guling",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.495777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Batu-Bata.md",
+      "title": "Kopi Instan dan Batu Bata Pendosa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.497055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Bawang-Putih.md",
+      "title": "Kopi Instan dan Ritual Rahasia Bawang Putih",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.497055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Bebek.md",
+      "title": "Misteri Kopi Instan dan Bebek yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.497787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Beras.md",
+      "title": "Kopi Instan dan Revolusi Beras yang Aneh",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.497787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Botol-Kaca.md",
+      "title": "Misteri Kopi Instan dan Botol Kaca dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.498682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Buku-Catatan.md",
+      "title": "Kopi Instan dan Misteri Buku Catatan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.498682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Bunga-Mawar.md",
+      "title": "Aroma Kopi dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.498682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Cendol.md",
+      "title": "Kopi Instan dan Cendol di Balik Konspirasi Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.499780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Cermin.md",
+      "title": "Kopi Instan dan Cermin di Balik Misteri Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.499780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan dan Kopi Instan yang Tak Pernah Diminum",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.500899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Daftar-belanja.md",
+      "title": "Kopi Instan dan Daftar Belanja yang Menyulut Kekacauan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.500899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Kopi Instan dan Dasi Kupu-Kupu yang Penuh Drama",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.500899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Donat.md",
+      "title": "Konspirasi Kopi Instan dan Donat Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.502562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Drama-Radio.md",
+      "title": "Kopi Instan dan Drama Radio: Operasi Rasa Tertunda",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.503178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Ember-air.md",
+      "title": "Ember Air dan Kopi Instan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.504063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Gamelan.md",
+      "title": "Simfoni Kopi di Tengah Denting Gamelan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.504063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Gelas.md",
+      "title": "Konspirasi Kopi Instan dan Gelas Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.504063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Gudang.md",
+      "title": "Misteri Kopi Instan di Gudang Serbaguna",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.505531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Halaman-rumah.md",
+      "title": "Misteri Kopi Instan di Halaman Rumah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.505531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Ikan-tuna.md",
+      "title": "Petualangan Kafe dan Tuna dalam Kontestasi Sarapan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.506298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Jalan-Setapak.md",
+      "title": "Misteri di Jalan Setapak Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.506810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Jam-Dinding.md",
+      "title": "Kopi Instan dan Jam Dinding di Sebuah Kompetisi Konyol",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.506810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Jendela.md",
+      "title": "Kopi Instan dan Jendela yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.507689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Jeruk.md",
+      "title": "Kopi Instan dan Jeruk di Tangan Sang Visioner",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.508486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kacang.md",
+      "title": "Strategi Kopi dan Kacang yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.508486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kalkulator.md",
+      "title": "Kopi Instan dan Kalkulator dalam Drama Kantor yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.508486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kambing.md",
+      "title": "Panik di Kafe Kopi dan Peternakan Kambing",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.509534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kasur.md",
+      "title": "Sekantong Kopi dan Konspirasi Kasur Empuk",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.509534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kebun-binatang.md",
+      "title": "Kebun Binatang Kopi Instan dan Misteri Monyet Insomnia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.510834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Keju.md",
+      "title": "Sekte Rahasia Kopi Instan dan Keju",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.511575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Kendi-Tanah-Liat.md",
+      "title": "Perburuan Rahasia Rasa: Kopi Instan dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.511575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kentang-Goreng.md",
+      "title": "Strategi Rahasia Kopi Instan dan Kentang Goreng",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.512462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kerajinan-tangan.md",
+      "title": "Kopi Instan dan Daur Ulang Kertas yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.512462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Keranjang.md",
+      "title": "Kopi Instan dan Keranjang: Sebuah Ode pada Kebetulan yang Memusingkan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.513537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kereta-Api.md",
+      "title": "Kopi Instan dan Kereta Terakhir ke Stasiun Janji-janji",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.513537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Kertas.md",
+      "title": "Kopi Instan dan Revolusi Kertas yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.513537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Kipas-Angin.md",
+      "title": "Kopi Instan dan Teori Aerodinamika Kipas Angin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.514989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Kopi-Bubuk.md",
+      "title": "Perang Kopi di Kantor Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.515784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Korek-Api.md",
+      "title": "Misteri Kopi Instan dan Korek Api yang Mencurigakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.516263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Kue-lebaran.md",
+      "title": "Kopi Instan dan Kue Lebaran dalam Drama Logistik",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.516263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Kopi Instan Terakhir",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.517165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Lampu-Minyak.md",
+      "title": "Misteri Kopi yang Membara di Tengah Malam",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.517165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Lem-Uhu.md",
+      "title": "Kopi Instan dan Lem Uhu: Sebuah Petualangan di Balik Meja Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.518167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Lilin.md",
+      "title": "Rapat Darurat di Kantin Kantor Lilin & Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.518167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Lonceng.md",
+      "title": "Misteri Kopi Instan dan Lonceng yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.519650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Madu-Murni.md",
+      "title": "Kopi Instan dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.520324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Mainan-Anak-anak.md",
+      "title": "Kompetisi Kopi Instan dan Balapan Mainan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.520324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Mangga.md",
+      "title": "Kompetisi Kopi dan Mangga di Desa Cempluk",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.520324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Meja.md",
+      "title": "Meja Kopi dan Kebingungan yang Sangat Manusiawi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.521326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Menu-sarapan.md",
+      "title": "Revolusi Sarapan yang Dikacaukan oleh Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.521326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Mie-Instan.md",
+      "title": "Dilema Kopi Instan dan Mie Instan di Tengah Konspirasi Kantin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.522380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Nanas-Kaleng.md",
+      "title": "Rahasia Besar di Balik Klub Kopi Instan dan Nanas Kaleng",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.522380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Nyamuk.md",
+      "title": "Kopi Instan dan Nyamuk dalam Drama Pagi Hari",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.523654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Obeng.md",
+      "title": "Kopi Instan dan Obeng: Sebuah Manual Perbaikan Kehidupan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.524046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Oreo.md",
+      "title": "Konspirasi Kopi Oreo di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.524525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Pakan-Ternak.md",
+      "title": "Kopi Instan dan Revolusi Pakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.524999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Paku.md",
+      "title": "Kopi Instan dan Paku di Balik Misteri Renovasi Kafe",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.524999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Panci.md",
+      "title": "Rahasia Kopi Instan Terbaik Dunia dalam Sebuah Panci",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.526000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Patung.md",
+      "title": "Patung dan Kopi Instan dalam Drama yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.526504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Pelelangan.md",
+      "title": "Kopi Instan yang Mengubah Segalanya di Ruang Lelang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.526504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Permen-Karet.md",
+      "title": "Kopi Instan, Permen Karet, dan Revolusi Kecil di Kantin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.527657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Piring.md",
+      "title": "Konspirasi Kopi Instan dan Perburuan Piring yang Hilang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.527657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Pisang.md",
+      "title": "Kopi Instan Pisang dan Dilema Sarapan Nasional",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.527657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Pohon-kelapa.md",
+      "title": "Kopi Instan, Pohon Kelapa, dan Konspirasi Pantai Selatan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.529067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Roti-Bakar.md",
+      "title": "Sarapan dan Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.529531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Roti-Tawar.md",
+      "title": "Konspirasi Besar di Balik Roti Tawar dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.529997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Sabun.md",
+      "title": "Ketika Kopi Instan Mengubah Dunia Sabun",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.530476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.530958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Sapi.md",
+      "title": "Kopi Instan Dan Sapi Yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.530958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sapu-Lidi.md",
+      "title": "Konspirasi Kopi Instan dan Sapu Lidi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.531860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Selai-Kacang.md",
+      "title": "Selai Kacang dan Kopi Instan Menciptakan Kekacauan di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.531860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Selang-Air.md",
+      "title": "Festival Kopi dan Pipa Taman",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.531860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Semangka.md",
+      "title": "Persekutuan Kopi Instan dan Semangka di Hari Yang Salah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.533071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.533071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sepatu.md",
+      "title": "Sepatu Kopi dan Teori Konspirasi Kafein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.534285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Setrika.md",
+      "title": "Konspirasi Kafein dan Setrika di Balik Layar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.534285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sikat-Gigi.md",
+      "title": "Revolusi Kopi dan Sikat Gigi di Toko Serba Ada",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.535177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sisir.md",
+      "title": "Kopi Instan dan Sisir dalam Misi Rahasia Gagap",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.535177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sofa.md",
+      "title": "Kursi Panjang dan Kopi Instan di Tengah Krisis Kepribadian",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.536036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sosis.md",
+      "title": "Persekutuan Tak Terduga Antara Kopi Instan dan Sosis",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.536663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Sprei.md",
+      "title": "Lomba Sprei Tercepat dan Kopi Instan Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.536663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Susu-Kaleng.md",
+      "title": "Misteri di Balik Kompetisi Kopi Instan dan Susu Kaleng",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.536663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Tanaman-hias.md",
+      "title": "Persekongkolan Kopi Instan dan Tanaman Hias di Ruang Kerja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.538077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Tas-Sekolah.md",
+      "title": "Rahasia Kopi Instan di Dalam Tas Sekolah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.538552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Teh-Hijau.md",
+      "title": "Duel Kopi Instan dan Teh Hijau di Kantor Konsultan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.539037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Telur-Asin.md",
+      "title": "Keajaiban Kopi Instan dan Telur Asin di Kantor Pusat Perusahaan Logistik",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.539506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Tempe-Bacem.md",
+      "title": "Konspirasi Tempe Bacem dan Kopi Instan di Warung Pak Karto",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.539977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Terompet.md",
+      "title": "Kompetisi Terompet dan Kopi Instan di Balik Bukit",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.540453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Topi-Jerami.md",
+      "title": "Kopi Instan dan Topi Jerami dalam Kompetisi Bertema Tropis",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.540453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-Uang-receh.md",
+      "title": "Kopi Instan dan Keajaiban Koin Receh di Cafe Pinggir Kota",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.541455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Kopi Instan di Kantin Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.541455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Wortel.md",
+      "title": "Kopi Instan dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.541455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-Yoghurt.md",
+      "title": "Kompetisi MasterChef Instan yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.542770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-action-figure.md",
+      "title": "Kopi Instan dan Misi Rahasia Boneka Plastik",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.543287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-akrobat.md",
+      "title": "Sirkus Kopi Instan: Sebuah Kisah Antara Gravitasi dan Kafein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.543287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-akuarium.md",
+      "title": "Keajaiban Kopi Instan dan Akuarium di Kantor Pusat Penelitian",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.544212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-album-foto.md",
+      "title": "Misteri Kopi Instan di Balik Album Foto",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.544732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-alien-miskroskopis.md",
+      "title": "Kopi Instan dan Krisis Antar-Mikroskop",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.544732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-alternatif-dari-internet.md",
+      "title": "Kopi Instan dan Kompetisi Alternatif Paling Konyol",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.544732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-alun-alun.md",
+      "title": "Kopi Instan dan Revolusi di Alun-Alun",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.546119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-alur-cerita.md",
+      "title": "Rahasia di Balik Bubuk Ajaib Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.546119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-anggota-DPR.md",
+      "title": "Kopi Instan dan Rapat Terpenting dalam Sejarah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.546119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-angin-ribut.md",
+      "title": "Strategi Penyeduhan Kopi di Tengah Amukan Angin Ribut",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.547549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-angin.md",
+      "title": "Ketika Kopi Instan Menantang Angin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.547549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-anjing-laut.md",
+      "title": "Kopi Instan dan Anjing Laut: Revolusi Kafein di Pinggir Pantai",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.548449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-arsip-digital.md",
+      "title": "Kopi Instan dan Arsip Digital yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.549087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-arsip-rahasia.md",
+      "title": "Kopi Instan dan Arsip Rahasia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.549618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-asam-cuka.md",
+      "title": "Kopi Instan dan Misteri Asam Cuka di Kantor Keuangan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.550102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-asuransi-yang-tidak-umum.md",
+      "title": "Kopi Instan dan Polis Ajaib",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.550102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.551104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-awan-mendung.md",
+      "title": "Kopi Instan dan Awan yang Tak Pernah Hujan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.551104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-ayam-goreng.md",
+      "title": "Kopi Instan dan Ayam Goreng dalam Drama Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.551104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-badai-salju.md",
+      "title": "Kopi Instan dan Konspirasi Badai Salju",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.552517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bajak-laut.md",
+      "title": "Kapal Bajak Laut dan Rahasia Kopi Instan Terbaik Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.552914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-baju-baru.md",
+      "title": "Kopi Instan dan Revolusi Mode yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.552914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-baju-bekas.md",
+      "title": "Kopi Instan dan Rahasia Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.553795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-baju-hazmat.md",
+      "title": "Konspirasi Kopi Instan dan Baju Hazmat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.554304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bakso.md",
+      "title": "Kopi Instan dan Bakso: Sebuah Petualangan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.554304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-balsem-gosok.md",
+      "title": "Kopi Instan dan Rahasia Balap Sepeda Tercepat Desa Krukutan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.554304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-banjir.md",
+      "title": "Kopi Instan dan Bencana yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.555306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kopi Instan dan Misteri Teko Pemanas Smartphone",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.555306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-barang-retro.md",
+      "title": "Kopi Instan dan Mesin Tik Elektrik yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.556506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-barang-teraneh-yang-dijual-online.md",
+      "title": "Kopi Instan dan Kursi Lipat Anti-Gravitasi yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.556506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bayangan.md",
+      "title": "Kopi Instan dan Konspirasi Bayangan di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.556506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.557931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bekal-makanan.md",
+      "title": "Tragedi Kopi Instan di Kantin Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.557931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bekal-piknik.md",
+      "title": "Piknik Kopi Instan dan Misteri Celana Basah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.559049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-belalang.md",
+      "title": "Konspirasi Belalang di Balik Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.560056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-belanja-bulanan.md",
+      "title": "Kopi Instan dan Perburuan Diskon Abadi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.560056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-benda-luar-angkasa-supermassive.md",
+      "title": "Kopi Instan dan Keajaiban Supermassive",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.561482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berenang.md",
+      "title": "Konspirasi Kopi Instan di Kolam Renang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.561482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-berita-dunia.md",
+      "title": "Kopi Instan dan Konferensi Pers Teraneh Sedunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.562485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-berjalan-mundur.md",
+      "title": "Kopi Instan dan Klub Jalan Mundur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.562485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berkedip.md",
+      "title": "Kopi Instan dan Kompetisi Berkedip Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.563538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berkemah.md",
+      "title": "Kopi Instan Dan Kebijaksanaan Tenda Yang Terlupakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.563538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berkeringat.md",
+      "title": "Kopi Instan dan Misteri Keringat yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.564814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-berlari.md",
+      "title": "Revolusi Lari dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.564814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bernyanyi.md",
+      "title": "Kompetisi Kopi Instan dan Lagu-Lagu Sumbang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.564814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bersih-bersih-mingguan.md",
+      "title": "Strategi Kopi Instan dan Kejadian Epik di Hari Jumat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.566162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bersin.md",
+      "title": "Operasi Rahasia Bubuk Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.566162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-beruang.md",
+      "title": "Beruang yang Hanya Minum Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.566162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bicara-cepat.md",
+      "title": "Seminar Sains dan Kopi Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.567506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bintang-jatuh.md",
+      "title": "Kopi Instan dan Rahasia Jatuhnya Bintang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.567506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bintang-laut.md",
+      "title": "Kopi Instan dan Bintang Laut di Tengah Kekacauan Kompetisi Kuliner",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.567506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-biografi.md",
+      "title": "Kehidupan Misterius di Balik Bubuk Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.568906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bioluminescence.md",
+      "title": "Kopi Instan dan Kafe Bioluminesensi Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.568906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-biskuit.md",
+      "title": "Konspirasi Kopi Instan dan Klub Biskuit Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.569929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bisnis-kripto-abal-abal.md",
+      "title": "Kopi Instan dan Kripto Abal-Abal Membaurkan Hari",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.569929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Kopi Instan di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.569929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-bonus-pembelian.md",
+      "title": "Bonus Misterius Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.570930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-buah-ara.md",
+      "title": "Kejayaan Kopi Instan dan Buah Ara di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.570930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-buah-labu.md",
+      "title": "Kompetisi Kopi Labu Teraneh di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.572247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-buah-segar.md",
+      "title": "Konspirasi Buah dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.572247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-budaya-amerika-americana.md",
+      "title": "Klub Kopi Instan dan Revolusi Americana",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.572247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-budaya-jepang.md",
+      "title": "Aroma Kopi dan Seni Jepang yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.573248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-budaya-mesir-kuno.md",
+      "title": "Kopi Instan dan Misteri Piramida yang Terlupakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.573248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Kopi Instan Raja Mesopotamia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.574575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-budaya-viking.md",
+      "title": "Ketika Viking Menemukan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.574575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Kopi Instan dan Kecerdasan yang Terlalu Serius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.575806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-bulan-purnama.md",
+      "title": "Misteri Kopi Instan di Malam Purnama",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.575806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-burung-bangau.md",
+      "title": "Bangau Kopi dan Dilema Kegelisahan Pagi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.576888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-burung-merak.md",
+      "title": "Kopi Instan dan Burung Merak di Festival Filosofi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.576888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-burung-merpati-pos.md",
+      "title": "Kopi Instan dan Konferensi Burung Merpati Pos",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.577940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-burung-pemakan-bangkai.md",
+      "title": "Kopi Instan dan Burung Pemakan Bangkai dalam Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.577940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-burung-unta.md",
+      "title": "Burung Unta dan Kopi Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.578987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-cabai.md",
+      "title": "Kopi Instan Cabai dan Kompetisi Terbesar yang Tak Disangka",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.578987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-catatan-kecil.md",
+      "title": "Catatan Kecil di Balik Revolusi Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.578987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-cegukan.md",
+      "title": "Kopi Instan dan Cegukan di Balik Konspirasi Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.580429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kopi Instan di Negeri Para Hobbit",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.580429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-cerita-pendek.md",
+      "title": "Aroma Misteri di Toko Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.580429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-cerobong-asap.md",
+      "title": "Pertemuan Rahasia di Kafe Cerobong Asap",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.581775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-daging-sapi-wagyu-termahal.md",
+      "title": "Kopi Instan dan Wagyu: Sebuah Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.581775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-danau.md",
+      "title": "Kopi Instan dan Misteri Danau Tersembunyi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.581775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-daur-ulang.md",
+      "title": "Revolusi Kopi Instan dan Kardus Bekas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.583126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-desain-font.md",
+      "title": "Ketika Kopi Instan Bertemu Helvetica",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.583126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-desain-logo.md",
+      "title": "Logo Kopi dan Revolusi Desain Tak Sengaja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.583126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-dinding-tembok.md",
+      "title": "Kopi Instan dan Misteri Dinding Tembok",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.584546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-donasisumbangan.md",
+      "title": "Donasi Besar untuk Kopi Instan Terburuk di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.584546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-dosen-filsafat.md",
+      "title": "Kopi Instan dan Seminar Filsafat Terpanjang Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.584546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-drama-berseri.md",
+      "title": "Drama Kopi Instan dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.585546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-drama-sekolah.md",
+      "title": "Konspirasi Kopi Instan di Sekolah Terpencil",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.585546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-drum-alat-musik.md",
+      "title": "Kopi Instan dan Dilema Drum Malam Hari",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.585546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-ekonomi-global.md",
+      "title": "Kopi Instan dan Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.586801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ensiklopedia.md",
+      "title": "Kopi Instan dan Ensiklopedia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.586801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-es-krim.md",
+      "title": "Kopi Instan Dan Es Krim Dalam Perang Dingin Kafetaria",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.588181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-es-teh.md",
+      "title": "Konspirasi Dapur: Kopi Instan dan Es Teh",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.588181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-etalase-toko.md",
+      "title": "Kopi Instan dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.589357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-fairytaledongeng.md",
+      "title": "Kopi Instan dan Rahasia Kerajaan Kafein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.589357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-fans-club.md",
+      "title": "Klub Kopi Instan dan Misteri Aroma yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.590361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-fenomena-pasang-surut.md",
+      "title": "Teka-Teki Pasang Surut dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.591727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-film-berbiaya-murah.md",
+      "title": "Kopi Instan dan Misi Film Blockbuster Berbiaya Sangat Murah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.591727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-film-kartun.md",
+      "title": "Kopi Instan dan Konspirasi Film Kartun",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.592734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-firaun-mesir.md",
+      "title": "Kopi Instan dan Rahasia Piramida",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.592734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-fosil.md",
+      "title": "Fosil Kuno dan Rahasia Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.593854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-funitur-jenis-baru.md",
+      "title": "Meja yang Bisa Membuat Kopi Instan Sambil Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.594363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-galaksi-bintang.md",
+      "title": "Konspirasi Kopi Instan dan Klub Astronomi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.594363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-game-komputer.md",
+      "title": "Kopi Instan Mengubah Dunia Gamer",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.594363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gang-kecil.md",
+      "title": "Kopi Instan dan Gang Kecil yang Beraroma Keberuntungan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.595851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-garam-himalaya.md",
+      "title": "Kompetisi Kopi Himalaya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.595851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gas-mulia.md",
+      "title": "Kopi Instan dan Gas Mulia dalam Sebuah Konferensi yang Meledak",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.595851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gaun-malam.md",
+      "title": "Kompetisi Gaun Malam Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.596853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gaya-hidup-alternatif.md",
+      "title": "Klub Kopi Instan dan Filosofi Kaos Kaki Bolong",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.597739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gaya-potongan-rambut.md",
+      "title": "Misteri Kopi Instan dan Potongan Rambut yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.598251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gedung-bertingkat.md",
+      "title": "Revolusi Kopi Instan dan Lift yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.598251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gelembung-sabun.md",
+      "title": "Kopi Instan dan Gelembung Sabun dalam Misi Menyelamatkan Konferensi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.598251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-geografi.md",
+      "title": "Kopi Instan dan Misteri Peta Gunung Terseduh",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.599642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gerakan-lambat.md",
+      "title": "Kopi Instan dan Rahasia Gerakan Lambat di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.599642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gerhana-bulan.md",
+      "title": "Kopi Instan dan Gerhana Bulan: Sebuah Malam Penuh Kafein dan Kekacauan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.599642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gerimis.md",
+      "title": "Kopi Instan dan Gerimis yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.601123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gitar.md",
+      "title": "Kopi Instan dan Akord yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.601634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf dan Kopi Instan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.602380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-gosip-selebriti.md",
+      "title": "Kopi Instan dan Skandal Selebriti yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.602940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-gunung-berapi.md",
+      "title": "Kopi Instan dan Gunung Berapi: Sebuah Kolaborasi yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.602940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-halilintar.md",
+      "title": "Ketika Kopi Instan Menjadi Katalis Halilintar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.602940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-halte-bus.md",
+      "title": "Kopi Instan dan Halte Tempat Orang Bertemu Takdir",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.604356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-hantu.md",
+      "title": "Kopi Instan Terakhir di Dunia dan Seminar Hantu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.604356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-harapan.md",
+      "title": "Kopi Instan dan Dua Setengah Harapan yang Tertunda",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.605397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-harmonika.md",
+      "title": "Ahli Kopi Instan dan Simfoni Harmoni yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.605397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-harta-karun.md",
+      "title": "Misteri Kopi Instan dan Harta Karun yang Tersembunyi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.606514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-helm.md",
+      "title": "Kopi Instan dan Helm: Revolusi di Tengah Kekacauan Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.606514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-hewan-purba.md",
+      "title": "Misteri Kopi Instan dan Dinosaurus yang Gelisah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.607483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-hujan-es.md",
+      "title": "Kopi Instan dan Fenomena Hujan Es yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.607993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-hukum-fisika.md",
+      "title": "Kopi Instan dan Kalkulasi Tumpahan Gravitasi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.607993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kopi Instan dan Perkara Huruf Baru di Alfabet",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.607993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-hutan-lebat.md",
+      "title": "Misteri Bubuk Kopi dan Hutan yang Enggan Berbicara",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.609400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-hutan-yang-lebat.md",
+      "title": "Kopi Instan dan Misteri Hutan Terlebat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.609400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-ikan-asin.md",
+      "title": "Rahasia Dibalik Kompetisi Kopi Instan dan Ikan Asin Nasional",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.609400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ikan-hias.md",
+      "title": "Keajaiban Kopi Instan dan Ikan Hias di Balik Akuarium Kecil",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.611032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-ikan-hiu.md",
+      "title": "Petualangan Kopi Instan dan Ikan Hiu di Pulau Pecahan Realita",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.611032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ikan-mas.md",
+      "title": "Kopi Instan dan Kejadian Ikan Mas di Taman Kota",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.611960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-isi-dompet.md",
+      "title": "Kopi Instan dan Dompet yang Mengatur Hidup",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.612469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-isi-kulkas.md",
+      "title": "Kopi Instan dan Misteri di Dalam Kulkas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.612469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-isyarat-tangan.md",
+      "title": "Strategi Kopi Instan di Tengah Kompetisi Isyarat Tangan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.613403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-iuran-warga.md",
+      "title": "Kopi Instan dan Iuran Warga yang Mengguncang Dunia (Tapi Hanya Sedikit)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.613403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-jalan-buntu.md",
+      "title": "Drama Kopi Instan di Jalan Buntu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.613403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-jasa-pencucian.md",
+      "title": "Kopi Instan dan Skenario Jasa Cuci Paling Absurd",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.614873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Kopi Instan Tercanggih di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.615280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-joged-dangdut.md",
+      "title": "Kopi Instan dan Joged Dangdut di Pagi yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.615994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-junk-food.md",
+      "title": "Operasi Kopi Instan dan Junk Food",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.615994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kabut-tebal.md",
+      "title": "Misteri Kopi Instan dalam Kabut Tebal",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.616968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kacamata-baca.md",
+      "title": "Misteri Kacamata dan Kopi Instan di Balik Pintu Kopi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.616968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kacamata.md",
+      "title": "Kopi Instan di Balik Kacamata Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.617971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kaligrafi.md",
+      "title": "Kopi Instan Kaligrafi dan Kompetisi Paling Absurd di Desa Kendil",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.617971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kamus.md",
+      "title": "Kamus Kopi Misterius dan Konspirasi Kantin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.617971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kantin-sekolah.md",
+      "title": "Revolusi Kopi Instan di Kantin Sekolah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.619305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.619305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Ramuan Kopi Instan Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.619305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Tenggelam dalam Aroma Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.620545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kapal-selam.md",
+      "title": "Kapten, Kopi, dan Kapal Selam",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.620545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-karakter-NPC.md",
+      "title": "Kopi Instan dan NPC yang Tidak Pernah Rehat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.621556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kaset-pita.md",
+      "title": "Misteri Di Balik Kopi Instan dan Kaset Pita",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.621556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-keadaan-distopia.md",
+      "title": "Kopi Instan Revolusi dan Kekacauan Distopia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.622727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-keadaan-utopia.md",
+      "title": "Revolusi Kopi Instan dan Langit Utopia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.622727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kebahagiaan.md",
+      "title": "Kopi Instan dan Kebahagiaan yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.623871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kebijakan-pajak-baru.md",
+      "title": "Pajak Kopi Instan dan Revolusi Satu Sendok",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.623871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kebingungan.md",
+      "title": "Misteri Kopi Instan dan Konferensi Para Pakar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.624797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kebosanan.md",
+      "title": "Kopi Instan dan Sekte Kebosanan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.624797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kebun-sayur.md",
+      "title": "Misteri Kopi Instan dan Kebun Sayur yang Melampaui Logika",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.624797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kecambah.md",
+      "title": "Kafe Kecambah dan Misteri Rasa yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.626129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kedinginan.md",
+      "title": "Konspirasi Kopi Instan dan Kedinginan di Desa Tiba-Tiba Beku",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.626129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kegalauan.md",
+      "title": "Kopi Instan dan Seminar Filosofi Hidup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.627131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kegiatan-merambah-pantai.md",
+      "title": "Rahasia Pasir Pantai dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.627131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kehabisan-persediaan.md",
+      "title": "Kopi Instan dan Konspirasi Persediaan yang Hilang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.628586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kehausan.md",
+      "title": "Kopi Instan dan Konspirasi Besar Kehausan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.628954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kehidupan-santai.md",
+      "title": "Klub Kopi Instan dan Filosofi Kehidupan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.628954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kekenyangan.md",
+      "title": "Petualangan Kopi Instan dan Misteri Kekenyangan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.629955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kelaparan.md",
+      "title": "Hari Ketika Kopi Instan Merubah Dunia (Hampir)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.629955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kelelawar.md",
+      "title": "Kopi Instan Rasa Kelelawar dan Konferensi Rahasia di Gua",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.630786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kelomanghermit-crab.md",
+      "title": "Misteri Kopi Instan dan Kelomang yang Selalu Kabur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.630786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kendang-alat-musik.md",
+      "title": "Festival Kopi dan Kendang yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.630786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kepanasan.md",
+      "title": "Kopi Instan dan Misteri Pendingin Ruangan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.632201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kepiting.md",
+      "title": "Resep Rahasia Kepiting dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.632201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kopi Instan dan Misteri Kerang Terseduh",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.632201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-keripik.md",
+      "title": "Rahasia di Balik Kopi Instan dan Keripik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.633628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kerupuk.md",
+      "title": "Revolusi Rasa di Warung Kopi dan Kerupuk",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.634046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kesepian.md",
+      "title": "Kopi Instan dan Klub Kesepian Hari Selasa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.634046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kisah-petualangan.md",
+      "title": "Misteri Kopi Instan dan Rahasia Gunung Luwak",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.634046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kliping-berita.md",
+      "title": "Klub Kopi Instan dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.635048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-koboi.md",
+      "title": "Kopi Instan dan Koboi yang Berjuang Melawan Kantuk di Padang Gersang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.635048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-koleksi-perangko.md",
+      "title": "Misteri Besar di Balik Kopi Instan dan Perangko Langka",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.636316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kombinasi-warna.md",
+      "title": "Kopi Instan dan Misteri Palet Warna",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.636316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-komputer-kuantum.md",
+      "title": "Kopi Instan yang Mengubah Dunia Ilmiah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.637381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kosmetik.md",
+      "title": "Kopi Instan dan Lipstik Anti Luntur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.637381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kota-bawah-tanah.md",
+      "title": "Kopi Instan dan Rahasia Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.637381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-kriteria-barang-mewah.md",
+      "title": "Kopi Instan dan Paradoks Kemewahan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.638775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Kopi Instan di Balik Rahasia Cafe Tersembunyi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.639287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kuliner-ekstrim.md",
+      "title": "Kopi Instan di Tengah Petualangan Kuliner Ekstrim",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.639287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kunang-kunang.md",
+      "title": "Kopi Instan dan Revolusi Cahaya Malam",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.640290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kura-kura.md",
+      "title": "Kura-Kura Barista dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.640879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-kursi-yg-nyaman.md",
+      "title": "Ketika Kopi Instan Menjadi Mata Uang dan Kursi Nyaman Sebagai Simbol Status",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.640879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lagu-pengantar-tidur.md",
+      "title": "Kopi Instan dalam Konser Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.640879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lampu-hemat-energi.md",
+      "title": "Kopi Instan dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.642304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-lapangan-kosong.md",
+      "title": "Rahasia Kopi Instan di Lapangan Kosong",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.642304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-lauk-pauk.md",
+      "title": "Kopi Instan dan Misteri Lauk Pauk di Kantin Pak Gunadi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.642304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-laut-dalam.md",
+      "title": "Misteri Kedai Kopi Instan di Dasar Laut",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.643658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lelucon.md",
+      "title": "Misteri Kopi Instan dan Klub Pecinta Lelucon",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.644229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lemari-besi.md",
+      "title": "Kopi Instan dan Misteri Lemari Besi yang Mengunci Waktu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.644229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-libur-panjang.md",
+      "title": "Ketika Kopi Instan Menyelamatkan Libur Panjang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.645231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lorong-bawah-tanah.md",
+      "title": "Lorong Misterius dan Kopi Instan Termahal Sedunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.645231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lukisan-abstrak.md",
+      "title": "Kopi Instan dan Teori Warna yang Membingungkan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.645983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-lukisan-gua.md",
+      "title": "Misteri Kopi Instan dan Lukisan Gua",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.645983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-lumba-lumba.md",
+      "title": "Kopi Instan dan Lumba-Lumba dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.645983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-lupa.md",
+      "title": "Kopi Instan dan Lupa Luar Biasa di Kantor Kecil Pak Harjo",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.647412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-makan.md",
+      "title": "Rahasia Kopi Instan dalam Dunia Gastronomi Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.647412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-makanan-fermentasi.md",
+      "title": "Pertemuan Rahasia di Klub Fermentasi dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.647412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-mandi.md",
+      "title": "Ritual Kopi Instan di Tengah Kegaduhan Kamar Mandi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.648903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-manusia-masa-depan.md",
+      "title": "Kopi Instan dan Revolusi Kafein Masa Depan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.649357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-manusia-purba.md",
+      "title": "Penemuan Kopi Instan di Zaman Batu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.649357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-marketing.md",
+      "title": "Perang Kopi Instan di Tengah Kebun Teh",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.650313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-martabak.md",
+      "title": "Kopi Instan dan Martabak dalam Misi Menyelamatkan Dunia (Dari Promosi Diskon)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.650313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-mata-uang-kuno.md",
+      "title": "Misteri Kopi Instan dan Koin Kuno",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.650313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-matahari-terbenam.md",
+      "title": "Kopi Instan dan Sunset yang Memaksa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.651315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-matahari-terbit.md",
+      "title": "Kopi Instan dan Kompetisi Matahari Terbit",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.651315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-matematika.md",
+      "title": "Kopi Instan dan Rumus Rahasia Kebahagiaan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.652670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-memasak.md",
+      "title": "Kopi Instan dan Seni Memasak yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.652670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-membaca-terbalik.md",
+      "title": "Akademi Membaca Terbalik dan Kopi Instan yang Membingungkan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.653908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-membaca.md",
+      "title": "Kopi Instan dan Misteri Bacaan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.653908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mengantuk.md",
+      "title": "Kopi Instan dan Rahasia Mengantuk Nasional",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.653908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-mengetik.md",
+      "title": "Kopi Instan dan Misteri Papan Ketik",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.655221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-menguap-ngantuk.md",
+      "title": "Kopi Instan dan Fenomena Menguap Kolektif di Kantor Ekstremitas Pagi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.655801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mental-baja.md",
+      "title": "Kopi Instan dan Mental Baja di Kantor Terlalu Normal",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.655801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mikroskop.md",
+      "title": "Kopi Instan dan Mikroskop dalam Kompetisi Penelitian Paling Absurd",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.656793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mimpi-buruk.md",
+      "title": "Kopi Instan dan Misteri Malam yang Gelisah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.656793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mimpi.md",
+      "title": "Kopi Instan dan Mimpi yang Membingungkan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.657911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-miniatur-hewan-plastik.md",
+      "title": "Klub Kopi Instan dan Misteri Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.657911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Pecinta Kopi Instan dan Mocktail",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.657911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-minuman-soda.md",
+      "title": "Pertempuran Epik di Kedai Minuman Pinggir Jalan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.658914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-minyak-angin.md",
+      "title": "Kopi Instan dan Aroma Peradaban yang Hilang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.659541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-monitor-CRT-hitam-putih.md",
+      "title": "Klub Kopi dan Resolusi 640x480",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.660045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-msg-monosodium-glutamat.md",
+      "title": "Kopi Instan Dan MSG Rahasia Revolusi Kulinermu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.660045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-mumi-mesir.md",
+      "title": "Konferensi Kopi Instan dan Mumi yang Tidak Pernah Diundang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.661048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-musik-instrumental.md",
+      "title": "Simfoni Kopi Instan: Sebuah Eksperimen Gila di Kafe Sonata",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.661048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-musim-gugur.md",
+      "title": "Kopi Instan dan Daun Gugur yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.662386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-nada-musik.md",
+      "title": "Kafe Sonata dan Kopi Instan Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.662386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-nafsu-makan.md",
+      "title": "Kopi Instan dan Revolusi Nafsu Makan yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.663225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-nasi.md",
+      "title": "Strategi Kopi Instan dan Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.663225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-naskah-kuno.md",
+      "title": "Rahasia Kopi Instan dan Naskah Kuno di Perpustakaan Pak Yanto",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.664211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-nelayan.md",
+      "title": "Kopi Instan dan Nelayan yang Terlalu Serius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.664211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-nostalgia.md",
+      "title": "Kopi Instan dan Kenangan yang Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.664211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-novel-klasik.md",
+      "title": "Misteri Kopi dan Novel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.665213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-obat-batuk-sirup.md",
+      "title": "Konspirasi Sirup dan Kopi Instan di Warung Pojok",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.665213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-obat-nyamuk.md",
+      "title": "Kopi Instan dan Drama Obat Nyamuk di Desa Nyamuk Jaya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.666860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-olahraga-tinju.md",
+      "title": "Kopi Tinju dan Perjuangan Tanpa Kafein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.666860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-otak-yang-cerdas.md",
+      "title": "Kopi Instan dan Otak yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.668189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kopi Instan dan Kompetisi Lari Bekicot Super",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.668189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-papan-reklame.md",
+      "title": "Kopi Instan dan Papan Reklame Ajaib di Pinggir Jalan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.669186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-paracetamol.md",
+      "title": "Kopi Instan, Paracetamol, dan Konferensi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.669186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pasar-tradisional.md",
+      "title": "Rahasia Kopi Instan di Pasar Tradisional",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.669186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pedang-plastik.md",
+      "title": "Duel Kopi Instan di Balik Warung",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.670689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pejalan-kaki.md",
+      "title": "Kopi Instan dan Misteri Pejalan Kaki Terjebak di Zebra Cross",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.670689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pelangi-sore.md",
+      "title": "Kopi Instan yang Mengubah Warna Pelangi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.671673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pembaca-berita.md",
+      "title": "Kopi Instan dan Pembaca Berita yang Terjebak dalam Siklus Kafein Abadi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.671673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-penemuan-bersejarah.md",
+      "title": "Misteri Kopi Instan dan Penemuan Sentral Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.672629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pengetahuan-trivia.md",
+      "title": "Kopi Instan dan Klub Trivia Rasa Pahit Manis",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.672629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-penggemukan-ternak.md",
+      "title": "Kopi Instan dan Sapi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.673631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-penghuni-apartemen.md",
+      "title": "Menguak Misteri Kopi Instan di Apartemen Gading Merah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.673631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-penghuni-gua.md",
+      "title": "Revolusi Kafein Zaman Batu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.673631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-penjual-kaki-lima.md",
+      "title": "Kopi Instan dan Revolusi Penjual Kaki Lima",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.674885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-penyakit-karangan.md",
+      "title": "Epidemi Kopi Instan dan Penderitaan Imajiner",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.674885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-penyu.md",
+      "title": "Revolusi Penyu dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.675915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-perang-makanan.md",
+      "title": "Pertempuran Meja Kopi: Perang Makanan yang Berakhir dengan Sisa Bubuk",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.675915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perayaan-tahun-baru.md",
+      "title": "Kopi Instan dan Kebohongan Tahun Baru",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.676918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Kopi Instan dalam Pertempuran Takdir",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.677374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Kopi Instan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.677374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Besar Jalan Tiga Rasa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.678375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perikanan.md",
+      "title": "Kopi Instan dan Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.678375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perisa-makanan-buatan.md",
+      "title": "Kopi Instan dan Misteri Rasa Buatan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.679376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perjalaman-antariksa.md",
+      "title": "Kopi Instan dan Konspirasi Kafein Galaksi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.680087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perjalanan-darat.md",
+      "title": "Perjalanan Kopi di Tengah Kabut Misteri",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.680560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-perjalanan-laut.md",
+      "title": "Pelayaran dan Kopi Instan: Sebuah Revolusi Kafein di Laut Lepas",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.681309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-perjalanan-udara.md",
+      "title": "Kopi Instan dan Penerbangan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.681309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-permainan-kartu.md",
+      "title": "Kompetisi Kartu dan Kopi Instan di Balik Misteri Klub Malam Jumat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.682312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-permainan-sulap.md",
+      "title": "Rahasia Kopi Instan dan Pesulap yang Terjebak dalam Kesempurnaan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.682312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-permainan-ular-tangga.md",
+      "title": "Kopi Instan Strategis di Tengah Pertarungan Ular-Tangga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.682312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-permen-coklat.md",
+      "title": "Kopi Instan dan Misi Permen Coklat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.683643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-permen-rasa-baru.md",
+      "title": "Rasa Baru yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.683643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-persaingan-antar-kementrian.md",
+      "title": "Revolusi Kopi Instan dan Konspirasi Kementerian",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.684646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-persilangan-hewan-antar-spesies.md",
+      "title": "Kopi Instan dan Misteri Kambing-Kuda",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.685196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kopi Instan dan Misteri Tumbuhan Frankenstein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.685196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pesawat-antik.md",
+      "title": "Rahasia di Balik Kokpit Aroma Kopi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.686198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pesta-tidak-jelas.md",
+      "title": "Kopi Instan dan Kegilaan Pesta Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.686198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-peta-dunia.md",
+      "title": "Peta Dunia dan Kopi yang Menyelamatkan Umat Manusia dari Kejenuhan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.687142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-petir-menyambar.md",
+      "title": "Petir Kopi dan Revolusi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.687142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-piano.md",
+      "title": "Concerto Kopi Instan dan Piano Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.687142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pikiran.md",
+      "title": "Kopi Instan dan Pikiran yang Melahirkan Revolusi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.688144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pintu-gerbang.md",
+      "title": "Penemuan Revolusioner Kopi Instan di Pintu Gerbang Perumahan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.688967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-piring-terbang.md",
+      "title": "Kopi Instan dan Piring Terbang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.688967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pisau.md",
+      "title": "Petualangan Pisau dan Kopi Instan di Kantor Kecil",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.688967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pistol-air.md",
+      "title": "Kopi Instan dan Insiden Pistol Air di Toko Serba Ada",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.689970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pizza.md",
+      "title": "Petualangan Kopi Instan dan Pizza dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.690706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-plester-luka.md",
+      "title": "Kopi Instan dan Plester Luka di Tengah Konspirasi Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.690706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pohon-tertinggi.md",
+      "title": "Konspirasi Kopi Instan dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.690706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-politik-nasional.md",
+      "title": "Revolusi Kopi Instan dan Kursi Kekuasaan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.692147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-pomade.md",
+      "title": "Misteri Aroma Kopi dan Rambut Licin",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.692147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-poster-pengumuman.md",
+      "title": "Kopi Instan dan Poster Pengumuman Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.693568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-printer-makanan-3D.md",
+      "title": "Misi Besar Sang Barista dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.693568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-procrastination.md",
+      "title": "Filosofi Kopi Instan dan Seni Menunda Pekerjaan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.693568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-protein-shake.md",
+      "title": "Kafe Protein Instan: Tempat Nongkrong yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.694570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-pupuk-kandang.md",
+      "title": "Kopi Instan dan Pupuk Kandang: Revolusi di Ladang Harapan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.695275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-putri-duyung.md",
+      "title": "Kedai Kopi Instan di Dasar Laut",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.695275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rakit.md",
+      "title": "Keajaiban Kopi Instan dan Rakit dalam Misi Penyelamatan yang Tidak Perlu Terjadi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.696277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-rambu-lalu-lintas-baru.md",
+      "title": "Fenomena Kopi Instan dan Rambu Lalu Lintas Paling Membingungkan di Kota",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.696277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rambut-palsu.md",
+      "title": "Kopi Instan dan Misteri Rambut Palsu di Ruang Tunggu Kantor Pajak",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.696277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ramuan-minuman.md",
+      "title": "Kopi Instan dan Ramuan Misterius di Warung Tante Rumi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.697684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ransum-makanan.md",
+      "title": "Perang Kopi Instan dan Ransum Ayam Panggang yang Tidak Menyerah",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.697684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rasa-malas.md",
+      "title": "Kopi Instan dan Revolusi Sofa",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.697684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-rasa-penasaran.md",
+      "title": "Misteri Kopi Instan dan Rasa Penasaran",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.698684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-rasi-bintang.md",
+      "title": "Horoskop Kopi Instan dan Rahasia Takdir di Balik Cangkir",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.698684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rawa-yang-seram.md",
+      "title": "Misteri Kopi Instan di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.700001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rejeki-nomplok.md",
+      "title": "Kopi Instan dan Lelang Rahasia di Balik Kemakmuran Mendadak",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.700001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-reklamasi-pantai.md",
+      "title": "Kopi Instan dan Misteri Pasir yang Hilang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.701096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rempah-rempah.md",
+      "title": "Kompetisi Kopi dan Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.701096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-rental-kendaraan-aneh.md",
+      "title": "Kopi Instan dan Mobil yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.701096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kopi Instan Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.702580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-restoran.md",
+      "title": "Rahasia Kopi Instan Tercepat di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.702983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ribuan-akun-gmail.md",
+      "title": "Kopi Instan dan Krisis Ribuan Gmail",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.702983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-robot.md",
+      "title": "Robot Barista dan Kopi Instan Revolusioner",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.703897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-rumah-kosong.md",
+      "title": "Rahasia Kopi Instan di Rumah Kosong",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.703897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-rusa.md",
+      "title": "Kopi Instan dan Rusa yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.704899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sambal-pedas.md",
+      "title": "Petualangan Rasa yang Mengubah Warung Kopi Selamanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.704899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kopi Instan dan Samurai Penjaga Ladang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.705835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sarung-tangan.md",
+      "title": "Sarung Tangan Kopi Instan dan Misteri Jam Tujuh Pagi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.705835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-science-fiction.md",
+      "title": "Revolusi Kopi Instan di Planet Paling Bosan di Galaksi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.707063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sejarah.md",
+      "title": "Teori Kopi Instan dan Revolusi Besar-Besaran",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.707478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sekolah-bagi-calon-supervillain.md",
+      "title": "Kopi Instan dan Kurikulum Jahat yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.707478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-selfie.md",
+      "title": "Strategi Kopi Instan dan Selfie untuk Menaklukkan Dunia (atau Setidaknya Kantor)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.708480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-semak-belukar.md",
+      "title": "Konspirasi Semak dan Kopi Instan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.708997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-semboyan-perusahaan.md",
+      "title": "Semboyan Kopi Instan yang Mengubah Dunia (Atau Setidaknya Meja Kantor)",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.708997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-senapan-mainan.md",
+      "title": "Persekongkolan Kedai Kopi dan Kompetisi Senapan Mainan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.710000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-seniman-jalanan.md",
+      "title": "Kopi Instan dan Konsorsium Seni Lukis Trotoar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.710000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Tinggi, Kopi Instan, dan Konspirasi di Balik Lantai Ketiga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.710000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sepatu-roda.md",
+      "title": "Sepatu Roda, Kopi Instan, dan Revolusi Kafein",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.711409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kopi Instan: Konspirasi Sabuk Hijau",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.711409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-serangan-hama.md",
+      "title": "Serangan Semut dan Kopi Instan Sang Penyelamat",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.712411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-serangga.md",
+      "title": "Misteri Kopi Instan dan Serangga yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.712411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-siaran-radio.md",
+      "title": "Kopi Instan dan Revolusi Siaran Radio Terlalu Santai",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.713166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sinar-laser.md",
+      "title": "Kopi Instan dan Sinar Laser di Balik Penelitian Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.713166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-singkongubi.md",
+      "title": "Strategi Logistik Kopi Instan dan Revolusi Singkong",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.714168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sinyal-asap.md",
+      "title": "Rahasia Kopi Instan dan Sinyal Asap di Tengah Hutan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.714168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sirkus.md",
+      "title": "Sirkus Kopi Instan: Sebuah Revolusi di Bawah Tenda",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.714168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sistem-operasi-DOS.md",
+      "title": "Kopi Instan Dan Sekte Pengembang DOS",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.715553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-sketsa-wajah.md",
+      "title": "Detektif Kopi dan Wajah yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.716118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-skripsi-mahasiswa.md",
+      "title": "Kopi Instan dan Drama Skripsi: Sebuah Panduan Bertahan Hidup",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.716630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-soto-jenis-baru.md",
+      "title": "Kopi Instan dan Revolusi Soto yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.716630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sound-effects.md",
+      "title": "Pejabat Kopi dan Efek Suara Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.717557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-spidol-warna.md",
+      "title": "Strategi Kopi Instan dan Spidol Warna dalam Misi Rahasia Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.717557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kopi Instan dan Wisata Edukasi ke Pabrik Kacau",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.718386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-suara-atau-jejak-hewan.md",
+      "title": "Kopi Instan dan Misteri Jejak Kuda di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.718386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-suara-bising.md",
+      "title": "Rahasia Kopi Instan dan Kelas Yoga Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.719750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-suara-jangkrik.md",
+      "title": "Kopi Instan dan Simfoni Jangkrik di Malam Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.720770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sumber-energi.md",
+      "title": "Kopi Instan dan Revolusi Energi yang Tak Sengaja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.720770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sumpit.md",
+      "title": "Tragedi Kopi Instan dan Kejadian Sumpit Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.721876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sungai.md",
+      "title": "Kopi Instan dan Sungai yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.721876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-sunyi-senyap.md",
+      "title": "Kopi Instan dan Mitos Keheningan yang Terlalu Bising",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.722895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-supermarket.md",
+      "title": "Drama Kopi Instan dan Supermarket yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.722895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-supernova-bintang.md",
+      "title": "Kopi Instan dan Teori Supernova yang Mencurigakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.722895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-surat-dalam-botol.md",
+      "title": "Surat Dalam Botol dan Kopi Instan: Sebuah Kisah Tidak Sengaja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.723916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-surplus-panen.md",
+      "title": "Surplus Panen dan Revolusi Kopi Instan Desa Bodoharjo",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.723916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-suvenir-wisata.md",
+      "title": "Misteri Cangkir Kopi dan Magnet Kulkas di Tengah Pasar Wisata",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.724941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-taman-bunga-liar.md",
+      "title": "Kopi Instan dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.724941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tambak-ikan.md",
+      "title": "Petualangan Kopi Instan dan Tambak Ikan yang Tak Terduga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.726030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tanaman-karnivora.md",
+      "title": "Kopi Instan dan Rahasia Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.726030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tanaman-langka.md",
+      "title": "Kopi Instan dan Tanaman Misterius di Balik Konspirasi Kafe Tepi Hutan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.727099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kopi Instan dan Tomat Rasa Stroberi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.727099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tanda-baca-tambahan.md",
+      "title": "Kopi Instan dan Seminar Tanda Baca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.727099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tanda-tangan.md",
+      "title": "Kopi Instan dan Kontrak Terlarang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.728124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-tarian-hujan.md",
+      "title": "Hujan, Kopi Instan, dan Masalah yang Memusingkan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.728124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tas-belanja.md",
+      "title": "Kopi Instan dan Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.729149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-tata-bahasa.md",
+      "title": "Kopi Instan dan Tata Bahasa Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.729149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-teka-teki.md",
+      "title": "Kopi Instan yang Membuka Rahasia Teka-Teki Terbesar Desa Sukasendiri",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.730238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-telegram.md",
+      "title": "Kopi Instan dan Telegram Rahasia",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.730238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-telepati.md",
+      "title": "Kopi Instan dan Kebocoran Pikiran di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.730238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-telur-mata-sapi.md",
+      "title": "Misi Rahasia di Sarapan Hotel",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.731517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-tenaga-nuklir.md",
+      "title": "Kopi Instan dan Reaktor Nuklir di Kantor Pusat Energi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.731517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-teropong.md",
+      "title": "Kopi Instan dan Teropong dalam Misi Rahasia di Kebun Belakang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.732519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tersandung.md",
+      "title": "Kopi Instan dan Misteri Tersandung di Kantor",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.732519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-tidur.md",
+      "title": "Kopi Instan dan Fenomena Tidur Langsung",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.732519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-toko-buku-loak.md",
+      "title": "Misteri Aroma Kopi di Toko Buku Loak",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.733925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tokoh-figuran.md",
+      "title": "Misteri Kopi Instan dan Tokoh Figuran yang Tak Pernah Diperhatikan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.733925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Kopi Instan dan Tombol Setuju",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.733925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-traktiran.md",
+      "title": "Traktiran Kopi Instan dan Misteri Kursi yang Hilang",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.735275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-traktor.md",
+      "title": "Traktor Kopi dan Revolusi Desa yang Terlalu Serius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.735275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-trenggiling.md",
+      "title": "Petualangan Kopi Instan dan Trenggiling di Toko Serba Ada",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.736213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-tulisan-sandi.md",
+      "title": "Detektif Kopi dan Sandi Misterius",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.736763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-turis-dari-planet-lain.md",
+      "title": "Kopi Instan dan Turis Berbulu dari Galaksi Tetangga",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.736763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-udara-pegunungan.md",
+      "title": "Misteri Kopi dan Udara Pegunungan di Warung Pak Djanu",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.736763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-ukiran-tangan.md",
+      "title": "Misteri Kopi Instan dan Ukiran Tangan di Desa Sukamisteri",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.737928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-vampir.md",
+      "title": "Kopi di Balik Taring",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.738719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-vitamin-C.md",
+      "title": "Ketika Kopi Instan dan Vitamin C Menjadi Penyelamat Dunia Kerja",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.738719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-waktu.md",
+      "title": "Kopi Instan dan Sejarah Waktu yang Tidak Sengaja Terbongkar",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.738719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-warung-pojok.md",
+      "title": "Misteri Kopi Instan dan Warung Pojok yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.739721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kopi-instan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kopi Instan dan Penyembuhan Lycanthropy",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.740526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-wisata-alam.md",
+      "title": "Kopi Instan dan Misteri Wisata Alam Terungkap",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.740526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-wisata-kota.md",
+      "title": "Ketika Wisata Kota dan Kopi Instan Bertabrakan",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.740526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-zebra.md",
+      "title": "Zebra dan Kopi Instan di Tengah Kebingungan Safari",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.741932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi-instan-zombie.md",
+      "title": "Kopi Instan dan Sekolah Zombie",
+      "path": "chatgpt/benda/Kopi Instan/kopi-instan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:01.741932+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1725,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1725,
+  "lastUpdated": "2025-05-09T03:22:19.943119+00:00"
+}

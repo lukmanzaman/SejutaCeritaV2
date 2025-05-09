@@ -1,0 +1,3512 @@
+{
+  "name": "Koboi",
+  "path": "chatgpt/benda/Koboi",
+  "files": [
+    {
+      "name": "koboi-Ayam.md",
+      "title": "Duel Epik di Antara Butiran Jagung",
+      "path": "chatgpt/benda/Koboi/koboi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.195635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Balon-Udara.md",
+      "title": "Koboi dan Balon Udara yang Tak Pernah Diharapkan",
+      "path": "chatgpt/benda/Koboi/koboi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.196397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Kota Kumuh Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.196397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Bantal-Guling.md",
+      "title": "Koboi dan Bantal Guling di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.197433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Batu-Bata.md",
+      "title": "Batu Bata dan Kisah Koboi Terpecahkan",
+      "path": "chatgpt/benda/Koboi/koboi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.197983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Bawang-Putih.md",
+      "title": "Koboi dan Rahasia Bawang Putih Terlarang",
+      "path": "chatgpt/benda/Koboi/koboi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.197983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Bebek.md",
+      "title": "Koboi dan Bebek di Balik Misteri Telaga Kuning",
+      "path": "chatgpt/benda/Koboi/koboi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.197983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Beras.md",
+      "title": "Koboi dan Misteri Beras Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.198985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Botol-Kaca.md",
+      "title": "Koboi, Botol Kaca, dan Kejahatan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Koboi/koboi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.198985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Buku-Catatan.md",
+      "title": "Buku Catatan Koboi dan Rahasia di Balik Kuda Berwajah Muram",
+      "path": "chatgpt/benda/Koboi/koboi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.200134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Bunga-Mawar.md",
+      "title": "Mawar dan Koboi yang Terjebak dalam Kesalahpahaman",
+      "path": "chatgpt/benda/Koboi/koboi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.200134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Cendol.md",
+      "title": "Koboi Cendol di Padang Sabana",
+      "path": "chatgpt/benda/Koboi/koboi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.201137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Cermin.md",
+      "title": "Sang Koboi dan Misteri Cermin Terlarang",
+      "path": "chatgpt/benda/Koboi/koboi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.201537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Cokelat-Batangan.md",
+      "title": "Koboi dan Cokelat: Perang Manis di Padang Gersang",
+      "path": "chatgpt/benda/Koboi/koboi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.201537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Daftar-belanja.md",
+      "title": "Koboi dan Misteri Daftar Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.202538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Dasi-Kupu-kupu.md",
+      "title": "Koboi yang Menyimpan Rahasia Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Koboi/koboi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.202888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Donat.md",
+      "title": "Koboi Donat dan Konspirasi Lubang Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.202888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Drama-Radio.md",
+      "title": "Koboi, Drama Radio, dan Rahasia di Balik Suara Serak",
+      "path": "chatgpt/benda/Koboi/koboi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.203890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Ember-air.md",
+      "title": "Koboi Ember Air dan Misteri Cerutu Basah",
+      "path": "chatgpt/benda/Koboi/koboi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.203890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Gamelan.md",
+      "title": "Koboi Gamelan di Tengah Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.203890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Gelas.md",
+      "title": "Koboi dan Gelas Misterius di Bar Gurun Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.205338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Gudang.md",
+      "title": "Misteri Gudang Koboi dan Kacang Pinto",
+      "path": "chatgpt/benda/Koboi/koboi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.205757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Halaman-rumah.md",
+      "title": "Koboi dan Misteri Halaman yang Terlalu Hijau",
+      "path": "chatgpt/benda/Koboi/koboi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.205757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Ikan-tuna.md",
+      "title": "Koboi di Padang Tuna",
+      "path": "chatgpt/benda/Koboi/koboi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.205757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Jalan-Setapak.md",
+      "title": "Koboi yang Tersesat di Jalan Setapak Tanpa Ujung",
+      "path": "chatgpt/benda/Koboi/koboi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.206759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Jam-Dinding.md",
+      "title": "Pertarungan Epik Koboi Melawan Waktu",
+      "path": "chatgpt/benda/Koboi/koboi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.207415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Jendela.md",
+      "title": "Koboi yang Tak Pernah Melewati Jendela",
+      "path": "chatgpt/benda/Koboi/koboi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.207415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Jeruk.md",
+      "title": "Jeruk Koboi dan Misteri Perasannya",
+      "path": "chatgpt/benda/Koboi/koboi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.208300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kacang.md",
+      "title": "Koboi Kacang dan Misteri Ladang Legendaris",
+      "path": "chatgpt/benda/Koboi/koboi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.208300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kalkulator.md",
+      "title": "Duel di Lembah Logaritma",
+      "path": "chatgpt/benda/Koboi/koboi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.209342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Kambing.md",
+      "title": "Koboi dan Strategi Kambing Terbaik",
+      "path": "chatgpt/benda/Koboi/koboi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.209342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kasur.md",
+      "title": "Kasur Koboi yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.209342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Kebun-binatang.md",
+      "title": "Koboi, Kebun Binatang, dan Seekor Gajah yang Melarikan Diri",
+      "path": "chatgpt/benda/Koboi/koboi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.210694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Keju.md",
+      "title": "Duel Keju di Dataran Gading",
+      "path": "chatgpt/benda/Koboi/koboi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.210694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kendi-Tanah-Liat.md",
+      "title": "Duel Terakhir di Kota Kendi",
+      "path": "chatgpt/benda/Koboi/koboi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.211735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kentang-Goreng.md",
+      "title": "Pertarungan Besar di Restoran Cepat Saji Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.211735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kerajinan-tangan.md",
+      "title": "Koboi dan Seni Merajut Tali Lasso yang Mengubah Hidup",
+      "path": "chatgpt/benda/Koboi/koboi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.212554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Keranjang.md",
+      "title": "Koboi dan Keranjang Ajaib di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.212554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kereta-Api.md",
+      "title": "Kereta Api Tercepat di Barat yang Tidak Pernah Jalan",
+      "path": "chatgpt/benda/Koboi/koboi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.212554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kertas.md",
+      "title": "Koboi yang Terjebak dalam Perjanjian Kertas",
+      "path": "chatgpt/benda/Koboi/koboi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.213557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kipas-Angin.md",
+      "title": "Duel Angin Tengah Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.213557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Kopi-Bubuk.md",
+      "title": "Koboi Kopi dan Misteri Bubuk Ajaib",
+      "path": "chatgpt/benda/Koboi/koboi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.214819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Korek-Api.md",
+      "title": "Koboi Dengan Korek Api yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.214819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Gurun Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.214819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Kunci-Gembok.md",
+      "title": "Koboi, Kunci Gembok, dan Misteri Pintu Tak Terbuka",
+      "path": "chatgpt/benda/Koboi/koboi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.214819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Lampu-Minyak.md",
+      "title": "Koboi dan Lampu Minyak di Tengah Konspirasi Terang-Gelap",
+      "path": "chatgpt/benda/Koboi/koboi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.216289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Lem-Uhu.md",
+      "title": "Koboi Lem Uhu dan Misteri Topi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.217106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Lilin.md",
+      "title": "Koboi yang Terjebak dalam Konspirasi Lilin",
+      "path": "chatgpt/benda/Koboi/koboi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.217647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Lonceng.md",
+      "title": "Lonceng Hati Sang Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.217647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Madu-Murni.md",
+      "title": "Duel di Lembah Madu",
+      "path": "chatgpt/benda/Koboi/koboi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.217647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Mainan-Anak-anak.md",
+      "title": "Duel di Tengah Taman Bermain",
+      "path": "chatgpt/benda/Koboi/koboi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.218649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Mangga.md",
+      "title": "Koboi yang Terjebak dalam Diplomasi Mangga",
+      "path": "chatgpt/benda/Koboi/koboi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.218649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Meja.md",
+      "title": "Koboi yang Menyamar Jadi Meja",
+      "path": "chatgpt/benda/Koboi/koboi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.219885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Menu-sarapan.md",
+      "title": "Koboi dan Dilema Sarapan Paling Membingungkan di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.219885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Mie-Instan.md",
+      "title": "Duel Koboi dan Misteri Mie Instan",
+      "path": "chatgpt/benda/Koboi/koboi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.220891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Nanas-Kaleng.md",
+      "title": "Misteri Koboi dan Kompetisi Nanas Kaleng",
+      "path": "chatgpt/benda/Koboi/koboi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.220891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Nyamuk.md",
+      "title": "Misteri Nyamuk dan Koboi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Koboi/koboi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.220891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Obeng.md",
+      "title": "Duel di Depan Bengkel",
+      "path": "chatgpt/benda/Koboi/koboi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.221893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Oreo.md",
+      "title": "Duel di Padang Biskuit",
+      "path": "chatgpt/benda/Koboi/koboi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.222582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Pakan-Ternak.md",
+      "title": "Koboi, Pakan Ternak, dan Konspirasi Nasional",
+      "path": "chatgpt/benda/Koboi/koboi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.222582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Paku.md",
+      "title": "Koboi Paku dan Keajaiban yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Koboi/koboi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.223888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Panci.md",
+      "title": "Duel Koboi di Tengah Pasar Panci",
+      "path": "chatgpt/benda/Koboi/koboi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.223888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Patung.md",
+      "title": "Koboi, Patung, dan Misteri di Balik Lembah Sunyi",
+      "path": "chatgpt/benda/Koboi/koboi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.223888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Pelelangan.md",
+      "title": "Koboi yang Menjual Angin di Pelelangan",
+      "path": "chatgpt/benda/Koboi/koboi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.225264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Permen-Karet.md",
+      "title": "Koboi, Permen Karet, dan Rahasia di Balik Desa Tanduk Kacang",
+      "path": "chatgpt/benda/Koboi/koboi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.225264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Piring.md",
+      "title": "Koboi dan Misteri Piring Goyang",
+      "path": "chatgpt/benda/Koboi/koboi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.225264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Pisang.md",
+      "title": "Koboi Pisang dan Misteri Kota Sempit",
+      "path": "chatgpt/benda/Koboi/koboi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.226571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Pohon-kelapa.md",
+      "title": "Koboi, Pohon Kelapa, dan Sebuah Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Koboi/koboi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.226571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Roti-Bakar.md",
+      "title": "Koboi dan Roti Bakar di Gurun yang Salah",
+      "path": "chatgpt/benda/Koboi/koboi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.226571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Roti-Tawar.md",
+      "title": "Rodeo Roti Tawar",
+      "path": "chatgpt/benda/Koboi/koboi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.227906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sabun.md",
+      "title": "Kekacauan Sabun di Kota Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.227906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sandal-Jepit.md",
+      "title": "Koboi dan Sandal Jepit dalam Duel Abad Ini",
+      "path": "chatgpt/benda/Koboi/koboi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.228907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sapi.md",
+      "title": "Koboi yang Terjebak Konspirasi Sapi",
+      "path": "chatgpt/benda/Koboi/koboi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.228907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sapu-Lidi.md",
+      "title": "Duel Paling Aneh di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.228907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang di Padang Gurun Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.230310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Selang-Air.md",
+      "title": "Misteri Koboi dan Selang Air yang Hampir Tidak Terpecahkan",
+      "path": "chatgpt/benda/Koboi/koboi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.230735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Semangka.md",
+      "title": "Duel Koboi dan Semangka di Lembah Kering",
+      "path": "chatgpt/benda/Koboi/koboi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.230735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Sendok-garpu.md",
+      "title": "Duel Terbesar di Barat yang Melibatkan Sendok Garpu",
+      "path": "chatgpt/benda/Koboi/koboi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.231736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sepatu.md",
+      "title": "Sepatu Koboi dan Misteri Tapak Tak Berujung",
+      "path": "chatgpt/benda/Koboi/koboi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.231736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Setrika.md",
+      "title": "Koboi, Setrika, dan Rahasia di Balik Lipatan",
+      "path": "chatgpt/benda/Koboi/koboi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.231736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sikat-Gigi.md",
+      "title": "Duel Koboi di Kota Sikat Gigi",
+      "path": "chatgpt/benda/Koboi/koboi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.233046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sisir.md",
+      "title": "Koboi Sisir dan Misteri Rambut yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Koboi/koboi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.233630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Sofa.md",
+      "title": "Koboi dan Sofanya yang Penuh Intrik",
+      "path": "chatgpt/benda/Koboi/koboi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.233630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sosis.md",
+      "title": "Legenda Koboi dan Kejuaraan Sosis Tertutup",
+      "path": "chatgpt/benda/Koboi/koboi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.233630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Sprei.md",
+      "title": "Koboi Sprei dan Masalah Laundry Besar di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.235103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Susu-Kaleng.md",
+      "title": "Koboi Susu Kaleng dan Kompetisi Paling Absurd di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.235103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Tanaman-hias.md",
+      "title": "Koboi Bonsai dan Kompetisi Tanaman Hias di Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.235103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Tas-Sekolah.md",
+      "title": "Revolusi Tas dan Lasso di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.236105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Teh-Hijau.md",
+      "title": "Koboi yang Kehilangan Gairah Kopi",
+      "path": "chatgpt/benda/Koboi/koboi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.236927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Telur-Asin.md",
+      "title": "Koboi dan Konspirasi Telur Asin di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.236927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Tempe-Bacem.md",
+      "title": "Duel Tempe Bacem di Gurun Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.236927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Terompet.md",
+      "title": "Koboi yang Mencari Nada Sempurna",
+      "path": "chatgpt/benda/Koboi/koboi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.237928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Topi-Jerami.md",
+      "title": "Duel Topi Jerami di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Koboi/koboi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.237928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Uang-receh.md",
+      "title": "Duel Receh di Kota Koin",
+      "path": "chatgpt/benda/Koboi/koboi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.239105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Udang-Goreng.md",
+      "title": "Koboi Udang Goreng dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Koboi/koboi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.239105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-Wortel.md",
+      "title": "Duel Koboi di Ladang Wortel",
+      "path": "chatgpt/benda/Koboi/koboi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.239105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-Yoghurt.md",
+      "title": "Duel Agung di Lembah Lactosa",
+      "path": "chatgpt/benda/Koboi/koboi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.240442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-action-figure.md",
+      "title": "Duel di Tengah Malam Plastik",
+      "path": "chatgpt/benda/Koboi/koboi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.240442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-akrobat.md",
+      "title": "Ketika Koboi Bertemu Sirkus",
+      "path": "chatgpt/benda/Koboi/koboi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.241444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-akuarium.md",
+      "title": "Misteri Koboi di Akuarium Kota Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.241444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-album-foto.md",
+      "title": "Album Foto Misterius di Kota Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.241444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-alien-miskroskopis.md",
+      "title": "Misteri Lasso dan Mikroalien yang Ambisius",
+      "path": "chatgpt/benda/Koboi/koboi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.242712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-alternatif-dari-internet.md",
+      "title": "Koboi Digital dan Perang untuk Sinyal Wi-Fi",
+      "path": "chatgpt/benda/Koboi/koboi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.242712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-alun-alun.md",
+      "title": "Misteri Koboi dan Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Koboi/koboi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.242712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-alur-cerita.md",
+      "title": "Koboi dan Misteri Kuda yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.244147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-anggota-DPR.md",
+      "title": "Duel di Balik Sidang Paripurna",
+      "path": "chatgpt/benda/Koboi/koboi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.244147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-angin-ribut.md",
+      "title": "Koboi yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Koboi/koboi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.244147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-angin.md",
+      "title": "Angin Turbulensi dan Koboi Filosofis",
+      "path": "chatgpt/benda/Koboi/koboi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.245436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-anjing-laut.md",
+      "title": "Duel Koboi di Tengah Koloni Anjing Laut",
+      "path": "chatgpt/benda/Koboi/koboi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.245436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-arsip-digital.md",
+      "title": "Arsip Digital Koboi Berkuda di Era Modern",
+      "path": "chatgpt/benda/Koboi/koboi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.246438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Koboi yang Terlalu Metodis",
+      "path": "chatgpt/benda/Koboi/koboi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.246438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-asam-cuka.md",
+      "title": "Duel Asam Cuka di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.247438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Koboi yang Takut Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.247438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-audisi-superhero.md",
+      "title": "Audisi Heroik di Kota Berdebu",
+      "path": "chatgpt/benda/Koboi/koboi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.248481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-awan-mendung.md",
+      "title": "Koboi, Awannya, dan Keajaiban Minuman Kopi",
+      "path": "chatgpt/benda/Koboi/koboi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.248481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-ayam-goreng.md",
+      "title": "Duel Koboi di Tengah Aroma Ayam Goreng",
+      "path": "chatgpt/benda/Koboi/koboi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.249376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-badai-salju.md",
+      "title": "Koboi Kesasar dalam Kekacauan Badai Salju",
+      "path": "chatgpt/benda/Koboi/koboi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.249376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bajak-laut.md",
+      "title": "Duel di Padang Pasir dan Gelombang Laut",
+      "path": "chatgpt/benda/Koboi/koboi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.249376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-baju-baru.md",
+      "title": "Misteri Baju Baru Sheriff di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Koboi/koboi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.250378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-baju-bekas.md",
+      "title": "Petualangan Koboi dan Baju Bekas di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.251097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-baju-hazmat.md",
+      "title": "Koboi Hazmat dan Misteri Gurun Kuning",
+      "path": "chatgpt/benda/Koboi/koboi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.251097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bakso.md",
+      "title": "Duel di Barat Bakso",
+      "path": "chatgpt/benda/Koboi/koboi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.251097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-balsem-gosok.md",
+      "title": "Koboi yang Mengendus Bahaya",
+      "path": "chatgpt/benda/Koboi/koboi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.252485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-banjir.md",
+      "title": "Koboi Perahu dan Sungai yang Tiba-Tiba Ada",
+      "path": "chatgpt/benda/Koboi/koboi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.253253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Koboi Digital dan Kebangkitan Sepatu Kiri Tanpa Pasangannya",
+      "path": "chatgpt/benda/Koboi/koboi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.253253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-barang-retro.md",
+      "title": "Revolver Vinyl di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.253253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-barang-teraneh-yang-dijual-online.md",
+      "title": "Perdagangan Online Koboi dan Misteri Topi Koki Listrik",
+      "path": "chatgpt/benda/Koboi/koboi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.254255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bayangan.md",
+      "title": "Bayangan yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Koboi/koboi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.255015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bedak-talkum.md",
+      "title": "Koboi Bedak Talkum dan Konspirasi Kota Hantu",
+      "path": "chatgpt/benda/Koboi/koboi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.255015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bekal-makanan.md",
+      "title": "Bekal Misterius di Padang Prairi",
+      "path": "chatgpt/benda/Koboi/koboi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.255015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bekal-piknik.md",
+      "title": "Piknik Paling Membingungkan di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.255015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-belalang.md",
+      "title": "Duel Koboi dan Belalang Terbesar di Lembah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.256773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-belanja-bulanan.md",
+      "title": "Koboi dan Kejutan di Lorong Makanan Kaleng",
+      "path": "chatgpt/benda/Koboi/koboi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.257293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-benda-luar-angkasa-supermassive.md",
+      "title": "Koboi dan Lubang Hitam yang Nyaris Menelan Texas",
+      "path": "chatgpt/benda/Koboi/koboi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.257293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-berenang.md",
+      "title": "Renungan Koboi di Kolam Renang",
+      "path": "chatgpt/benda/Koboi/koboi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.258192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-berita-dunia.md",
+      "title": "Koboi, Kuda, dan Konferensi Pers Internasional",
+      "path": "chatgpt/benda/Koboi/koboi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.258911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-berjalan-mundur.md",
+      "title": "Koboi yang Selalu Berjalan Mundur",
+      "path": "chatgpt/benda/Koboi/koboi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.258911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-berkedip.md",
+      "title": "Duel Berkedip Tersulit di Wild West",
+      "path": "chatgpt/benda/Koboi/koboi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.258911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-berkemah.md",
+      "title": "Koboi Berkuda di Tengah Misteri Sosis yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.259913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-berkeringat.md",
+      "title": "Koboi Berkeringat dan Misteri Sapi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.259913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-berlari.md",
+      "title": "Koboi dan Kejaran Paling Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/benda/Koboi/koboi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.261091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bernyanyi.md",
+      "title": "Koboi Karaoke dan Misteri Lagu Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.261091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bersih-bersih-mingguan.md",
+      "title": "Hari Sabtu dan Koboi dengan Sapu",
+      "path": "chatgpt/benda/Koboi/koboi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.262093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bersin.md",
+      "title": "Koboi yang Menggigil di Kota Bersin",
+      "path": "chatgpt/benda/Koboi/koboi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.262093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-beruang.md",
+      "title": "Koboi, Beruang, dan Kompetisi Membuat Kopi",
+      "path": "chatgpt/benda/Koboi/koboi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.262093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bicara-cepat.md",
+      "title": "Koboi, Kambing, dan Konspirasi Topi Lebar",
+      "path": "chatgpt/benda/Koboi/koboi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.263426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bintang-jatuh.md",
+      "title": "Koboi, Bintang Jatuh, dan Kompetisi Paling Tidak Masuk Akal di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.263426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bintang-laut.md",
+      "title": "Koboi di Tengah Lautan Garam",
+      "path": "chatgpt/benda/Koboi/koboi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.264366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-biografi.md",
+      "title": "Kisah Seorang Koboi yang Tidak Pernah Menjadi Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.264366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bioluminescence.md",
+      "title": "Cahaya Koboi dan Rahasia Lembah Berpendar",
+      "path": "chatgpt/benda/Koboi/koboi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.264366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-biskuit.md",
+      "title": "Duel di Padang Biskuit",
+      "path": "chatgpt/benda/Koboi/koboi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.265430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bisnis-kripto-abal-abal.md",
+      "title": "Koboi Kripto dan Kuda-Kuda Berkode QR",
+      "path": "chatgpt/benda/Koboi/koboi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.266136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bola-plastik.md",
+      "title": "Pertarungan Besar Koboi Plastik",
+      "path": "chatgpt/benda/Koboi/koboi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.266136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-bonus-pembelian.md",
+      "title": "Revolusi Diskon di Kota Tumbleweed",
+      "path": "chatgpt/benda/Koboi/koboi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.266136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-buah-ara.md",
+      "title": "Koboi Ara di Ladang Penuh Intrik",
+      "path": "chatgpt/benda/Koboi/koboi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.267138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-buah-labu.md",
+      "title": "Duel Koboi dan Misteri Labu Emas",
+      "path": "chatgpt/benda/Koboi/koboi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.267933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-buah-segar.md",
+      "title": "Koboi Tropis dan Misteri Pisang yang Menghilang",
+      "path": "chatgpt/benda/Koboi/koboi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.267933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-budaya-amerika-americana.md",
+      "title": "Koboi yang Terjebak dalam Kompetisi Pai Apel",
+      "path": "chatgpt/benda/Koboi/koboi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.267933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-budaya-jepang.md",
+      "title": "Samurai Topi Lebar dan Duel Tempura",
+      "path": "chatgpt/benda/Koboi/koboi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.267933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-budaya-mesir-kuno.md",
+      "title": "Koboi dan Rahasia Mumi yang Disalahpahami",
+      "path": "chatgpt/benda/Koboi/koboi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.269630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-budaya-mesopotamia-kuno.md",
+      "title": "Koboi di Tengah Ladang Gandum Mesopotamia",
+      "path": "chatgpt/benda/Koboi/koboi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.270140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-budaya-viking.md",
+      "title": "Duel di Tengah Saga: Koboi dan Viking Bertemu",
+      "path": "chatgpt/benda/Koboi/koboi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.270140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup di Kota Koboi yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.271271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-bulan-purnama.md",
+      "title": "Kisah Koboi dan Malam Bulan Purnama yang Menggila",
+      "path": "chatgpt/benda/Koboi/koboi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.271804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-burung-bangau.md",
+      "title": "Koboi, Burung Bangau, dan Misteri Ladang Kering",
+      "path": "chatgpt/benda/Koboi/koboi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.271804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-burung-merak.md",
+      "title": "Burung Merak di Kota yang Tak Pernah Hujan",
+      "path": "chatgpt/benda/Koboi/koboi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.271804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-burung-merpati-pos.md",
+      "title": "Koboi Pos yang Mengejar Merpati",
+      "path": "chatgpt/benda/Koboi/koboi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.272805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-burung-pemakan-bangkai.md",
+      "title": "Koboi yang Terjebak dalam Perjanjian Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Koboi/koboi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.272805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-burung-unta.md",
+      "title": "Koboi yang Kehilangan Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.274233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-cabai.md",
+      "title": "Duel Terpedas di Kota Kering",
+      "path": "chatgpt/benda/Koboi/koboi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.274729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-catatan-kecil.md",
+      "title": "Koboi yang Disergap Catatan Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.274729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-cegukan.md",
+      "title": "Koboi Cegukan dan Duel Paling Konyol di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.274729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf Menyewa Koboi untuk Mengawal Cincin",
+      "path": "chatgpt/benda/Koboi/koboi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.276091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-cerita-pendek.md",
+      "title": "Koboi, Kerbau, dan Konspirasi Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.276672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-cerobong-asap.md",
+      "title": "Duel Koboi di Atas Cerobong Asap",
+      "path": "chatgpt/benda/Koboi/koboi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.276672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-daging-sapi-wagyu-termahal.md",
+      "title": "Koboi Wagyu dan Duel di Padang Daging",
+      "path": "chatgpt/benda/Koboi/koboi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.276672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-danau.md",
+      "title": "Petualangan Koboi Danau yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Koboi/koboi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.278103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-daur-ulang.md",
+      "title": "Kaktus Kardus dan Koboi Keranjingan",
+      "path": "chatgpt/benda/Koboi/koboi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.278103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-desain-font.md",
+      "title": "Sheriff Serif dan Perang Tipografi di Kota Cactus",
+      "path": "chatgpt/benda/Koboi/koboi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.279255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-desain-logo.md",
+      "title": "Koboi dan Logo Rodeo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.280341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-dinding-tembok.md",
+      "title": "Koboi dan Tembok yang Tidak Bisa Dilewati",
+      "path": "chatgpt/benda/Koboi/koboi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.281042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-donasisumbangan.md",
+      "title": "Koboi, Koin, dan Kecerdasan yang Tak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.281042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-dosen-filsafat.md",
+      "title": "Koboi dan Dosen di Sebuah Kafe Pinggir Kota",
+      "path": "chatgpt/benda/Koboi/koboi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.282095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-drama-berseri.md",
+      "title": "Koboi Dan Rahasia Tiga Bulu",
+      "path": "chatgpt/benda/Koboi/koboi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.282095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-drama-sekolah.md",
+      "title": "Rodeo Cinta di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Koboi/koboi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.282095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-drum-alat-musik.md",
+      "title": "Koboi, Drum, dan Kompetisi Paling Konyol di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.283525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ekonomi-global.md",
+      "title": "Koboi dan Misteri Bursa Jagung Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.284057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ensiklopedia.md",
+      "title": "Koboi, Ensiklopedia, dan Kuda yang Haus Akan Pengetahuan",
+      "path": "chatgpt/benda/Koboi/koboi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.284714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-es-krim.md",
+      "title": "Suguhan Dingin di Tengah Duel Panas",
+      "path": "chatgpt/benda/Koboi/koboi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.284714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-es-teh.md",
+      "title": "Koboi, Es Teh, dan Kompetisi Paling Absurdi di Wild West",
+      "path": "chatgpt/benda/Koboi/koboi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.285658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-etalase-toko.md",
+      "title": "Koboi dan Etalase: Sebuah Bisnis yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Koboi/koboi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.285658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-fairytaledongeng.md",
+      "title": "Kuda Koboi dan Sepatu Kaca yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.286660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-fans-club.md",
+      "title": "Klub Penggemar Koboi dan Misteri Topi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.286660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-fenomena-pasang-surut.md",
+      "title": "Koboi Pasang Surut di Lembah Halu",
+      "path": "chatgpt/benda/Koboi/koboi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.286660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-film-berbiaya-murah.md",
+      "title": "Koboi dan Rahasia Film Terkutuk yang Murah Meriah",
+      "path": "chatgpt/benda/Koboi/koboi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.287963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-film-kartun.md",
+      "title": "Petualangan Koboi yang Tidak Pernah Ditayangkan di Bioskop",
+      "path": "chatgpt/benda/Koboi/koboi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.288472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-firaun-mesir.md",
+      "title": "Misteri Topi Koboi di Lembah Para Firaun",
+      "path": "chatgpt/benda/Koboi/koboi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.288989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-fosil.md",
+      "title": "Misteri Fosil dan Koboi yang Tak Mau Pensiun",
+      "path": "chatgpt/benda/Koboi/koboi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.288989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa di Kota Tumbleweed",
+      "path": "chatgpt/benda/Koboi/koboi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.289902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-galaksi-bintang.md",
+      "title": "Duel Koboi Antar Planet",
+      "path": "chatgpt/benda/Koboi/koboi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.289902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-game-komputer.md",
+      "title": "Duel di Padang Piksel",
+      "path": "chatgpt/benda/Koboi/koboi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.289902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gang-kecil.md",
+      "title": "Koboi, Gang Kecil, dan Misteri Panci Penggorengan",
+      "path": "chatgpt/benda/Koboi/koboi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.290904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-garam-himalaya.md",
+      "title": "Koboi Garam dan Keajaiban Himalaya",
+      "path": "chatgpt/benda/Koboi/koboi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.290904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gas-mulia.md",
+      "title": "Petualangan Koboi Gas Mulia",
+      "path": "chatgpt/benda/Koboi/koboi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.292182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-gaun-malam.md",
+      "title": "Malam Gala di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.292694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gaya-hidup-alternatif.md",
+      "title": "Koboi dengan Sepatu Vans dan Gitar Ukulele",
+      "path": "chatgpt/benda/Koboi/koboi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.292694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-gaya-potongan-rambut.md",
+      "title": "Koboi Rambut Klimis dan Kompetisi Gunting Emas",
+      "path": "chatgpt/benda/Koboi/koboi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.292694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gedung-bertingkat.md",
+      "title": "Duel Koboi di Lantai Tujuh Puluh Lima",
+      "path": "chatgpt/benda/Koboi/koboi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.293696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gelembung-sabun.md",
+      "title": "Koboi Gelembung dan Duel Paling Bersih di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.293696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-geografi.md",
+      "title": "Peta yang Membingungkan Koboi Terakhir",
+      "path": "chatgpt/benda/Koboi/koboi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.294995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-gerakan-lambat.md",
+      "title": "Duel Paling Lambat di Wild West",
+      "path": "chatgpt/benda/Koboi/koboi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.295678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gerhana-bulan.md",
+      "title": "Koboi yang Melawan Gerhana Bulan dengan Teori Tidak Berguna",
+      "path": "chatgpt/benda/Koboi/koboi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.295678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gerimis.md",
+      "title": "Koboi yang Selalu Kehujanan",
+      "path": "chatgpt/benda/Koboi/koboi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.296700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gitar.md",
+      "title": "Konser Koboi yang Melampaui Akal Sehat",
+      "path": "chatgpt/benda/Koboi/koboi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.296700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Duel Termahal di Padang Rumput",
+      "path": "chatgpt/benda/Koboi/koboi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.297959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-gosip-selebriti.md",
+      "title": "Duel di Antara Desas-desus",
+      "path": "chatgpt/benda/Koboi/koboi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.298492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-gunung-berapi.md",
+      "title": "Koboi Vulkanik dan Seni Membuat Jalan Pintas",
+      "path": "chatgpt/benda/Koboi/koboi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.299043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-halilintar.md",
+      "title": "Petir di Tengah Duel Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.299043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-halte-bus.md",
+      "title": "Koboi yang Menunggu Bus yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Koboi/koboi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.299043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-hantu.md",
+      "title": "Dilema Koboi dan Hantu di Bar Tua",
+      "path": "chatgpt/benda/Koboi/koboi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.300421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-harapan.md",
+      "title": "Koboi yang Menanam Harapan di Padang Gersang",
+      "path": "chatgpt/benda/Koboi/koboi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.300974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-harmonika.md",
+      "title": "Duel Harmonika di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.300974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-harta-karun.md",
+      "title": "Koboi dan Misteri Peta Harta Karun yang Salah Potong",
+      "path": "chatgpt/benda/Koboi/koboi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.300974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-helm.md",
+      "title": "Helm Misterius di Kota Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.302458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-hewan-purba.md",
+      "title": "Koboi di Tengah Ladang Dinosaurus",
+      "path": "chatgpt/benda/Koboi/koboi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.302458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-hujan-es.md",
+      "title": "Koboi Hujan Es dan Misteri Topi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.302458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-hukum-fisika.md",
+      "title": "Koboi yang Menggugat Gravitasi",
+      "path": "chatgpt/benda/Koboi/koboi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.303455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Koboi dan Abjad yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.304204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-hutan-lebat.md",
+      "title": "Perburuan Kuda di Hutan Lebat",
+      "path": "chatgpt/benda/Koboi/koboi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.304204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-hutan-yang-lebat.md",
+      "title": "Petualangan Koboi di Tengah Hutan yang Penuh Rahasia",
+      "path": "chatgpt/benda/Koboi/koboi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.304204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-ikan-asin.md",
+      "title": "Koboi yang Mencari Ikan Asin di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.305207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ikan-hias.md",
+      "title": "Koboi dan Rahasia Kolam Ikan Hias",
+      "path": "chatgpt/benda/Koboi/koboi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.305207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ikan-hiu.md",
+      "title": "Duel di Tengah Kolam Renang Kota Kecil",
+      "path": "chatgpt/benda/Koboi/koboi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.306524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ikan-mas.md",
+      "title": "Koboi Dan Ikan Mas: Petualangan Di Kolam Pedalaman",
+      "path": "chatgpt/benda/Koboi/koboi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.306524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-isi-dompet.md",
+      "title": "Koboi dan Dompet Penuh Rahasia",
+      "path": "chatgpt/benda/Koboi/koboi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.306524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-isi-kulkas.md",
+      "title": "Misteri Kebijakan Kulkas di Kota Cactus Junction",
+      "path": "chatgpt/benda/Koboi/koboi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.307999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-isyarat-tangan.md",
+      "title": "Duel Terakhir di Kota Lima Jari",
+      "path": "chatgpt/benda/Koboi/koboi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.308393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-iuran-warga.md",
+      "title": "Koboi dan Iuran Warga yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Koboi/koboi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.308393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-jalan-buntu.md",
+      "title": "Koboi Kopi dan Jalan Buntu yang Menyesakkan",
+      "path": "chatgpt/benda/Koboi/koboi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.309395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-jasa-pencucian.md",
+      "title": "Koboi Laundry: Pertarungan di Antara Deterjen dan Debu",
+      "path": "chatgpt/benda/Koboi/koboi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.309395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius di Padang Gersang",
+      "path": "chatgpt/benda/Koboi/koboi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.309395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-joged-dangdut.md",
+      "title": "Koboi Dangdut di Lembah Kaktus Goyang",
+      "path": "chatgpt/benda/Koboi/koboi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.310691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-junk-food.md",
+      "title": "Perseteruan Koboi di Negeri Keripik Jagung",
+      "path": "chatgpt/benda/Koboi/koboi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.311691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kabut-tebal.md",
+      "title": "Kabut Tebal dan Koboi yang Salah Paham",
+      "path": "chatgpt/benda/Koboi/koboi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.311691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kacamata-baca.md",
+      "title": "Koboi yang Membaca Masa Depan Lewat Kacamata",
+      "path": "chatgpt/benda/Koboi/koboi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.311691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kacamata.md",
+      "title": "Koboi, Kacamata, dan Misteri Pos Matahari Terbenam",
+      "path": "chatgpt/benda/Koboi/koboi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.313020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kaligrafi.md",
+      "title": "Duel Kaligrafi di Lembah Tinta",
+      "path": "chatgpt/benda/Koboi/koboi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.313522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kamus.md",
+      "title": "Duel di Padang Makna",
+      "path": "chatgpt/benda/Koboi/koboi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.314024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kantin-sekolah.md",
+      "title": "Duel di Meja Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Koboi/koboi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.314522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kantong-baju.md",
+      "title": "Koboi Kantong Baju dan Misteri Celana Penuh Rahasia",
+      "path": "chatgpt/benda/Koboi/koboi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.315080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kapal-karam.md",
+      "title": "Koboi di Lautan Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.315080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kapal-pesiar.md",
+      "title": "Koboi di Tengah Laut",
+      "path": "chatgpt/benda/Koboi/koboi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.315080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kapal-selam.md",
+      "title": "Koboi dan Kapal Selam yang Tidak Semestinya",
+      "path": "chatgpt/benda/Koboi/koboi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.316083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-karakter-NPC.md",
+      "title": "Koboi Pixel dan NPC yang Terjebak",
+      "path": "chatgpt/benda/Koboi/koboi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.316083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kaset-pita.md",
+      "title": "Kaset Pita dan Koboi yang Tidak Pandai Menembak",
+      "path": "chatgpt/benda/Koboi/koboi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.317419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-keadaan-distopia.md",
+      "title": "Koboi Kopi dan Negeri Tanpa Air",
+      "path": "chatgpt/benda/Koboi/koboi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.317974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-keadaan-utopia.md",
+      "title": "Koboi yang Kehilangan Masalah",
+      "path": "chatgpt/benda/Koboi/koboi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.318543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kebahagiaan.md",
+      "title": "Koboi, Kebahagiaan, dan Misteri Topi yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Koboi/koboi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.318543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kebijakan-pajak-baru.md",
+      "title": "Koboi Pajak dan Kuda yang Tersinggung",
+      "path": "chatgpt/benda/Koboi/koboi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.318543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kebingungan.md",
+      "title": "Koboi yang Kehilangan Jalan di Kota",
+      "path": "chatgpt/benda/Koboi/koboi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.319922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kebosanan.md",
+      "title": "Koboi Pensiun dan Misteri Kehidupan Tanpa Tembak-tembakan",
+      "path": "chatgpt/benda/Koboi/koboi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.319922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kebun-sayur.md",
+      "title": "Koboi dengan Kebun Sayur Rahasia",
+      "path": "chatgpt/benda/Koboi/koboi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.320924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kecambah.md",
+      "title": "Koboi, Kecambah, dan Ladang yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Koboi/koboi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.320924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kedinginan.md",
+      "title": "Saloon Beku dan Koboi yang Kedinginan",
+      "path": "chatgpt/benda/Koboi/koboi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.320924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kegalauan.md",
+      "title": "Balada Koboi Murung yang Kehilangan Topinya",
+      "path": "chatgpt/benda/Koboi/koboi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.322413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kegiatan-merambah-pantai.md",
+      "title": "Koboi di Pasir Putih",
+      "path": "chatgpt/benda/Koboi/koboi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.322919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kehabisan-persediaan.md",
+      "title": "Koboi Dan Krisis Sereal Gandum",
+      "path": "chatgpt/benda/Koboi/koboi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.323435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kehausan.md",
+      "title": "Koboi dan Misteri Sumur Berkicau",
+      "path": "chatgpt/benda/Koboi/koboi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.324112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kehidupan-santai.md",
+      "title": "Si Koboi dan Festival Keju yang Berakhir Bencana",
+      "path": "chatgpt/benda/Koboi/koboi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.324112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kekenyangan.md",
+      "title": "Duel di Piring Makan",
+      "path": "chatgpt/benda/Koboi/koboi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.324112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kelaparan.md",
+      "title": "Koboi Lapar di Lembah Tak Berujung",
+      "path": "chatgpt/benda/Koboi/koboi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.325510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kelelawar.md",
+      "title": "Koboi yang Ketakutan di Malam Purnama",
+      "path": "chatgpt/benda/Koboi/koboi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.325510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kelomanghermit-crab.md",
+      "title": "Koboi Dengan Kebiasaan Membingungkan dan Seekor Kelomang yang Tersesat di Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.326644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kendang-alat-musik.md",
+      "title": "Koboi dan Kendang di Tengah Duel yang Aneh",
+      "path": "chatgpt/benda/Koboi/koboi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.327240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kepanasan.md",
+      "title": "Koboi Panas dan Kompetisi Topi Terpanas",
+      "path": "chatgpt/benda/Koboi/koboi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.327823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kepiting.md",
+      "title": "Duel di Pasir Pantai: Kisah Koboi Bersepatu Basah",
+      "path": "chatgpt/benda/Koboi/koboi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.328365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Petualangan Si Koboi dan Kerang Pembangkang",
+      "path": "chatgpt/benda/Koboi/koboi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.328876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-keripik.md",
+      "title": "Koboi di Ladang Keripik",
+      "path": "chatgpt/benda/Koboi/koboi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.329442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kerupuk.md",
+      "title": "Duel Kerupuk di Padang Garam",
+      "path": "chatgpt/benda/Koboi/koboi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.329442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kesepian.md",
+      "title": "Koboi yang Kesepian di Kota Penuh Orang yang Sama-Sama Kesepian",
+      "path": "chatgpt/benda/Koboi/koboi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.329442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kisah-petualangan.md",
+      "title": "Koboi dan Rahasia Kambing Bermata Satu",
+      "path": "chatgpt/benda/Koboi/koboi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.331043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kliping-berita.md",
+      "title": "Koboi Kliping dan Keanehan di Kota Kecil",
+      "path": "chatgpt/benda/Koboi/koboi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.331640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-koleksi-perangko.md",
+      "title": "Koleksi Perangko dan Duel Terakhir di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.332176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kombinasi-warna.md",
+      "title": "Koboi Pelangi di Tengah Padang Pasir Monokrom",
+      "path": "chatgpt/benda/Koboi/koboi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.332733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-komputer-kuantum.md",
+      "title": "Koboi dan Kecerdasan Kuantum di Tengah Gurun Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.333242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kopi-instan.md",
+      "title": "Koboi Kopi dan Kejahatan Bubuk Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.333796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kosmetik.md",
+      "title": "Rodeo Lipstik: Perang Marketing di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.333796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kota-bawah-tanah.md",
+      "title": "Koboi Terakhir di Kota yang Tidak Pernah Dilihat Matahari",
+      "path": "chatgpt/benda/Koboi/koboi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.333796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kriteria-barang-mewah.md",
+      "title": "Koboi, Sepatu Berlian, dan Masalah di Peternakan Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.335230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kuda-terbang.md",
+      "title": "Koboi dan Kuda Terbang Misterius di Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.335230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kuliner-ekstrim.md",
+      "title": "Duel di Dapur Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.336256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-kunang-kunang.md",
+      "title": "Persekutuan Koboi dan Kunang-Kunang",
+      "path": "chatgpt/benda/Koboi/koboi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.336256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kura-kura.md",
+      "title": "Koboi yang Terjebak di Balapan Kura-Kura Tercepat",
+      "path": "chatgpt/benda/Koboi/koboi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.337287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-kursi-yg-nyaman.md",
+      "title": "Pertemuan Koboi dengan Kursi yang Sangat Nyaman",
+      "path": "chatgpt/benda/Koboi/koboi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.337797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lagu-pengantar-tidur.md",
+      "title": "Balada Koboi Insomnia dan Misteri Lullaby",
+      "path": "chatgpt/benda/Koboi/koboi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.337797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-lampu-hemat-energi.md",
+      "title": "Koboi Hemat Energi dan Misteri Lampu Kamar",
+      "path": "chatgpt/benda/Koboi/koboi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.337797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lapangan-kosong.md",
+      "title": "Duel Tak Masuk Akal di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Koboi/koboi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.339233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-lauk-pauk.md",
+      "title": "Koboi Goreng Renyah di Tengah Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.339847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-laut-dalam.md",
+      "title": "Koboi di Samudra Pasifik",
+      "path": "chatgpt/benda/Koboi/koboi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.339847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lelucon.md",
+      "title": "Duel Terakhir di Kota Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.339847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-lemari-besi.md",
+      "title": "Duel Koboi dan Misteri Lemari Besi",
+      "path": "chatgpt/benda/Koboi/koboi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.341230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-libur-panjang.md",
+      "title": "Libur Panjang Koboi yang Tak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.341230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lorong-bawah-tanah.md",
+      "title": "Koboi, Lorong Bawah Tanah, dan Konspirasi Keju Tersembunyi",
+      "path": "chatgpt/benda/Koboi/koboi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.341230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lukisan-abstrak.md",
+      "title": "Koboi dan Misteri Lukisan Abstrak di Padang Gembala",
+      "path": "chatgpt/benda/Koboi/koboi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.342562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lukisan-gua.md",
+      "title": "Misteri Koboi dan Lukisan Gua yang Tak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.342562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-lumba-lumba.md",
+      "title": "Koboi yang Membenci Air Garam",
+      "path": "chatgpt/benda/Koboi/koboi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.343843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-lupa.md",
+      "title": "Koboi yang Lupa Jalannya Pulang",
+      "path": "chatgpt/benda/Koboi/koboi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.344404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-makan.md",
+      "title": "Steak Misterius di Lembah Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.344404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-makanan-fermentasi.md",
+      "title": "Koboi di Ladang Keju Bau",
+      "path": "chatgpt/benda/Koboi/koboi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.345318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-mandi.md",
+      "title": "Koboi Yang Mencari Mandi",
+      "path": "chatgpt/benda/Koboi/koboi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.345829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-manusia-masa-depan.md",
+      "title": "Koboi vs Teknologi Masa Depan di Kota Debu",
+      "path": "chatgpt/benda/Koboi/koboi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.346331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-manusia-purba.md",
+      "title": "Duel Kocak di Lembah Batu Raksasa",
+      "path": "chatgpt/benda/Koboi/koboi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.346331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-marketing.md",
+      "title": "Deputi Marketing dan Koboi Paling Berani",
+      "path": "chatgpt/benda/Koboi/koboi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.347623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-martabak.md",
+      "title": "Koboi, Martabak, dan Misteri di Lembah Tepung",
+      "path": "chatgpt/benda/Koboi/koboi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.348045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mata-uang-kuno.md",
+      "title": "Legenda Koboi dan Koin Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.348045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-matahari-terbenam.md",
+      "title": "Koboi yang Tidak Pernah Selesai Mengejar Matahari Terbenam",
+      "path": "chatgpt/benda/Koboi/koboi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.348968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-matahari-terbit.md",
+      "title": "Koboi yang Selalu Salah Hitung Matahari Terbit",
+      "path": "chatgpt/benda/Koboi/koboi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.348968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-matematika.md",
+      "title": "Koboi, Kalkulus, dan Kuda yang Bingung",
+      "path": "chatgpt/benda/Koboi/koboi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.349912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-memasak.md",
+      "title": "Dapur Koboi dan Misteri Resep Legendaris",
+      "path": "chatgpt/benda/Koboi/koboi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.349912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-membaca-terbalik.md",
+      "title": "Koboi Literasi Terbalik di Kota Cermin",
+      "path": "chatgpt/benda/Koboi/koboi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.351129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-membaca.md",
+      "title": "Konspirasi Buku Harapan di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.351129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-mengantuk.md",
+      "title": "Koboi di Tanah Kantuk",
+      "path": "chatgpt/benda/Koboi/koboi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.351129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mengetik.md",
+      "title": "Koboi dan Perang Besar di Balik Mesin Ketik",
+      "path": "chatgpt/benda/Koboi/koboi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.352641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-menguap-ngantuk.md",
+      "title": "Koboi Menguap di Tengah Duel",
+      "path": "chatgpt/benda/Koboi/koboi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.353148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mental-baja.md",
+      "title": "Koboi yang Melamun di Tengah Duel",
+      "path": "chatgpt/benda/Koboi/koboi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.353715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mikroskop.md",
+      "title": "Petualangan Koboi di Dunia Mikroskopik",
+      "path": "chatgpt/benda/Koboi/koboi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.354269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mimpi-buruk.md",
+      "title": "Koboi, Kopi, dan Kebingungan Tak Terduga di Kota Hantu",
+      "path": "chatgpt/benda/Koboi/koboi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.354767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mimpi.md",
+      "title": "Koboi yang Selalu Bermimpi Kalah Adu Tembak",
+      "path": "chatgpt/benda/Koboi/koboi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.355342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-miniatur-hewan-plastik.md",
+      "title": "Koboi dan Koleksi Miniatur Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.355342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-minuman-non-alkohol.md",
+      "title": "Koboi dan Keajaiban Minuman Jeruk Basi",
+      "path": "chatgpt/benda/Koboi/koboi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.355342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-minuman-soda.md",
+      "title": "Duel dengan Botol Soda",
+      "path": "chatgpt/benda/Koboi/koboi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.356644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-minyak-angin.md",
+      "title": "Koboi Bau Minyak Angin dan Misteri Aroma Tak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.356644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-monitor-CRT-hitam-putih.md",
+      "title": "Koboi dan Monitor CRT di Tengah Kekacauan Teknologi Lama",
+      "path": "chatgpt/benda/Koboi/koboi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.357876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-msg-monosodium-glutamat.md",
+      "title": "Misteri Gurun MSG dan Koboi Paling Terkenyang",
+      "path": "chatgpt/benda/Koboi/koboi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.358971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-mumi-mesir.md",
+      "title": "Koboi, Mumi, dan Misteri di Kota Pasir Merah",
+      "path": "chatgpt/benda/Koboi/koboi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.359667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-musik-instrumental.md",
+      "title": "Koboi, Biola, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Koboi/koboi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.359667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Janggut Koboi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.360751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-nada-musik.md",
+      "title": "Koboi dan Simfoni di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.361800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-nafsu-makan.md",
+      "title": "Duel di Padang Pasir dengan Sepiring Spaghetti",
+      "path": "chatgpt/benda/Koboi/koboi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.362398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-nasi.md",
+      "title": "Koboi, Nasi, dan Perburuan Besar di Lembah Padi",
+      "path": "chatgpt/benda/Koboi/koboi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.362398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Lembah Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.363304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-nelayan.md",
+      "title": "Koboi, Nelayan, dan Misteri Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Koboi/koboi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.363304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-nostalgia.md",
+      "title": "Koboi yang Tersesat di Tengah Kenangan Masa Lalu",
+      "path": "chatgpt/benda/Koboi/koboi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.363304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-novel-klasik.md",
+      "title": "Duel di Perpustakaan Tepian Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.365033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-obat-batuk-sirup.md",
+      "title": "Koboi Batuk dan Ramuan Ajaib Kota Kering",
+      "path": "chatgpt/benda/Koboi/koboi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.365033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-obat-nyamuk.md",
+      "title": "Koboi, Obat Nyamuk, dan Kompetisi Terbesar di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.366305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-olahraga-tinju.md",
+      "title": "Tinju Padang Debu",
+      "path": "chatgpt/benda/Koboi/koboi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.366869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-otak-yang-cerdas.md",
+      "title": "Koboi Dengan Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Koboi/koboi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.366869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan yang Mengubah Dunia Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.367904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-papan-reklame.md",
+      "title": "Koboi, Papan Reklame, dan Misteri Sandwich Raksasa",
+      "path": "chatgpt/benda/Koboi/koboi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.368477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-paracetamol.md",
+      "title": "Koboi Kepala Pusing dan Misteri Apotek yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.368979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pasar-tradisional.md",
+      "title": "Koboi Karet dan Pasar Tradisional",
+      "path": "chatgpt/benda/Koboi/koboi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.368979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pedang-plastik.md",
+      "title": "Duel di Kota Cendana Plastik",
+      "path": "chatgpt/benda/Koboi/koboi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.370062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pejalan-kaki.md",
+      "title": "Duel Koboi di Jalanan Kota yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.370062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pelangi-sore.md",
+      "title": "Koboi, Pelangi, dan Kompetisi Teraneh di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.370950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pembaca-berita.md",
+      "title": "Koboi di Tengah Breaking News",
+      "path": "chatgpt/benda/Koboi/koboi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.370950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-penemuan-bersejarah.md",
+      "title": "Koboi dan Rahasia Tersembunyi di Balik Peti Es Sejarah",
+      "path": "chatgpt/benda/Koboi/koboi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.370950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pengetahuan-trivia.md",
+      "title": "Kebetulan Koboi dan Fakta yang Menghancurkan Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.372356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-penggemukan-ternak.md",
+      "title": "Koboi dan Misteri Sapi yang Terlalu Cepat Gemuk",
+      "path": "chatgpt/benda/Koboi/koboi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.372356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-penghuni-apartemen.md",
+      "title": "Koboi di Apartemen dan Misteri Bau Aneh",
+      "path": "chatgpt/benda/Koboi/koboi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.372356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-penghuni-gua.md",
+      "title": "Koboi dan Misteri Sarapan di Gua Pak Urat",
+      "path": "chatgpt/benda/Koboi/koboi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.373358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-penjual-kaki-lima.md",
+      "title": "Kisah Koboi dan Misteri Penjual Pisang Goreng",
+      "path": "chatgpt/benda/Koboi/koboi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.374360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-penyakit-karangan.md",
+      "title": "Koboi Tersedak Epidemik di Kota Cactusville",
+      "path": "chatgpt/benda/Koboi/koboi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.374360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-penyu.md",
+      "title": "Koboi dan Penyu Memburu Milenium yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.375359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-perang-makanan.md",
+      "title": "Duel di Dapur Gurun Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.375359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Kota Koboi yang Penuh Intrik",
+      "path": "chatgpt/benda/Koboi/koboi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.376557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-perbaikan-jalan.md",
+      "title": "Ketika Koboi Bertemu Aspal",
+      "path": "chatgpt/benda/Koboi/koboi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.376557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-perbaikan-rumah.md",
+      "title": "Koboi, Palu, dan Seekor Tikus yang Tidak Membantu",
+      "path": "chatgpt/benda/Koboi/koboi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.377825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Koboi di Persimpangan Jalan yang Tak Pernah Menuju ke Mana-Mana",
+      "path": "chatgpt/benda/Koboi/koboi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.377825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-perikanan.md",
+      "title": "Petualangan Koboi di Negeri Perikanan",
+      "path": "chatgpt/benda/Koboi/koboi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.378936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-perisa-makanan-buatan.md",
+      "title": "Koboi, Perisa Buatan, dan Aroma yang Mengguncang Frontier",
+      "path": "chatgpt/benda/Koboi/koboi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.378936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-perjalaman-antariksa.md",
+      "title": "Koboi di Mars yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.379944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-perjalanan-darat.md",
+      "title": "Koboi yang Terjebak di Lajur Lambat",
+      "path": "chatgpt/benda/Koboi/koboi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.379944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-perjalanan-laut.md",
+      "title": "Koboi Yang Menunggangi Kuda ke Laut Lepas",
+      "path": "chatgpt/benda/Koboi/koboi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.380948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-perjalanan-udara.md",
+      "title": "Koboi di Udara dan Rahasia Maskapai Tersembunyi",
+      "path": "chatgpt/benda/Koboi/koboi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.380948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-permainan-kartu.md",
+      "title": "Duel Terakhir di Meja Hijau",
+      "path": "chatgpt/benda/Koboi/koboi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.382075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-permainan-sulap.md",
+      "title": "Koboi dan Rahasia Topi Ajaib",
+      "path": "chatgpt/benda/Koboi/koboi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.382075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-permainan-ular-tangga.md",
+      "title": "Duel di Lembah Tangga dan Ular",
+      "path": "chatgpt/benda/Koboi/koboi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.383137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-permen-coklat.md",
+      "title": "Koboi dan Misteri Permen Coklat",
+      "path": "chatgpt/benda/Koboi/koboi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.383137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-permen-rasa-baru.md",
+      "title": "Permen Kaktus dan Koboi Berhati Pilu",
+      "path": "chatgpt/benda/Koboi/koboi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.384143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-persaingan-antar-kementrian.md",
+      "title": "Koboi, Kementerian, dan Kopi: Perang Tanpa Dentuman Peluru",
+      "path": "chatgpt/benda/Koboi/koboi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.384143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-persilangan-hewan-antar-spesies.md",
+      "title": "Peternakan Ajaib Sheriff Clyde",
+      "path": "chatgpt/benda/Koboi/koboi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.384143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kisah Koboi dan Misteri Botani di Gurun Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.385533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pesawat-antik.md",
+      "title": "Balada Koboi yang Tak Mau Naik Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.385533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pesta-tidak-jelas.md",
+      "title": "Koboi, Kaktus, dan Pesta yang Tak Pernah Mulai",
+      "path": "chatgpt/benda/Koboi/koboi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.386583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-peta-dunia.md",
+      "title": "Misteri Koboi dan Peta Dunia yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.386583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-petir-menyambar.md",
+      "title": "Koboi yang Marah pada Langit",
+      "path": "chatgpt/benda/Koboi/koboi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.386583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-piano.md",
+      "title": "Koboi dan Piano dalam Duel Paling Absurd di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.388056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pikiran.md",
+      "title": "Koboi yang Punya Pikiran Lebih Banyak dari Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.388056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Masa Depan yang Tak Jelas",
+      "path": "chatgpt/benda/Koboi/koboi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.389508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-piring-terbang.md",
+      "title": "Koboi di Tengah Huru-hara Antara Lasso dan Laser",
+      "path": "chatgpt/benda/Koboi/koboi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.389508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pisau.md",
+      "title": "Duel Pisau di Tengah Gurun Tanpa Alasan yang Jelas",
+      "path": "chatgpt/benda/Koboi/koboi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.390649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pistol-air.md",
+      "title": "Duel Pistol Air Terhebat di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.390649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pizza.md",
+      "title": "Koboi yang Terjebak dalam Kompetisi Pizza Terbesar di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.391745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-plester-luka.md",
+      "title": "Duel Plester Luka di Kota Sunyi",
+      "path": "chatgpt/benda/Koboi/koboi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.391745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pohon-tertinggi.md",
+      "title": "Duel di Bawah Bayang-Bayang Pohon Tertinggi",
+      "path": "chatgpt/benda/Koboi/koboi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.391745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-politik-nasional.md",
+      "title": "Koboi Arjuna dan Sekrup Demokrasi",
+      "path": "chatgpt/benda/Koboi/koboi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.393189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-pomade.md",
+      "title": "Pomade Misterius dan Koboi yang Terlalu Peduli dengan Rambut",
+      "path": "chatgpt/benda/Koboi/koboi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.393189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-poster-pengumuman.md",
+      "title": "Koboi, Poster Hilang, dan Misteri Kambing Paling Dicari di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.394099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-printer-makanan-3D.md",
+      "title": "Koboi dan Printer Makanan 3D di Tengah Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.394768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-procrastination.md",
+      "title": "Koboi yang Menunda Duel hingga Akhir Zaman",
+      "path": "chatgpt/benda/Koboi/koboi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.394768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-protein-shake.md",
+      "title": "Koboi Protein Shake dan Misteri Kekar Luar Biasa",
+      "path": "chatgpt/benda/Koboi/koboi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.394768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-pupuk-kandang.md",
+      "title": "Koboi, Pupuk Kandang, dan Perselisihan yang Menyengat",
+      "path": "chatgpt/benda/Koboi/koboi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.396271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-putri-duyung.md",
+      "title": "Koboi Laut dan Legenda Sisik Perak",
+      "path": "chatgpt/benda/Koboi/koboi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.396271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rakit.md",
+      "title": "Koboi, Rakit, dan Sungai yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Koboi/koboi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.397579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-rambu-lalu-lintas-baru.md",
+      "title": "Koboi dan Rambu Lalu Lintas Revolusi Jalan Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.398134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rambut-palsu.md",
+      "title": "Duel Rambut Palsu di Kota Sepi",
+      "path": "chatgpt/benda/Koboi/koboi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.398134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ramuan-minuman.md",
+      "title": "Koboi dan Ramuan Rahasia di Saloon Terpencil",
+      "path": "chatgpt/benda/Koboi/koboi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.398134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-ransum-makanan.md",
+      "title": "Koboi yang Menghitung Kacang dengan Serius",
+      "path": "chatgpt/benda/Koboi/koboi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.399471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rasa-malas.md",
+      "title": "Revolusi Malas di Kota Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.400326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rasa-penasaran.md",
+      "title": "Koboi yang Kehilangan Topi dan Misteri di Balik Bukit Kecil",
+      "path": "chatgpt/benda/Koboi/koboi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.400326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-rasi-bintang.md",
+      "title": "Perburuan Koboi di Bawah Langit Zodiak",
+      "path": "chatgpt/benda/Koboi/koboi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.400326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-rawa-yang-seram.md",
+      "title": "Koboi Rawa Dan Misteri Topi Tersesat",
+      "path": "chatgpt/benda/Koboi/koboi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.401337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-rejeki-nomplok.md",
+      "title": "Koboi Pencetus Bank Kacang Polong",
+      "path": "chatgpt/benda/Koboi/koboi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.402346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-reklamasi-pantai.md",
+      "title": "Koboi di Tengah Lumpur dan Pasir Reklamasi",
+      "path": "chatgpt/benda/Koboi/koboi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.402747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rempah-rempah.md",
+      "title": "Rempah-Rempah Terakhir di Barat Liar",
+      "path": "chatgpt/benda/Koboi/koboi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.402747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rental-kendaraan-aneh.md",
+      "title": "Koboi dan Rahasia Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Koboi/koboi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.403750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-resep-nenek.md",
+      "title": "Resep Rahasia di Wild West",
+      "path": "chatgpt/benda/Koboi/koboi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.403750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-restoran.md",
+      "title": "Koboi, Restoran, dan Misteri Steak yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.403750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ribuan-akun-gmail.md",
+      "title": "Petualangan Email Koboi di Padang Digital",
+      "path": "chatgpt/benda/Koboi/koboi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.405131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-robot.md",
+      "title": "Duel di Tengah Gurun: Koboi, Robot, dan Satu Gelas Lemonade",
+      "path": "chatgpt/benda/Koboi/koboi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.406340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-rumah-kosong.md",
+      "title": "Koboi yang Tidak Pernah Masuk Rumah",
+      "path": "chatgpt/benda/Koboi/koboi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.406340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-rusa.md",
+      "title": "Koboi yang Diam-diam Takut Rusa",
+      "path": "chatgpt/benda/Koboi/koboi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.407347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sambal-pedas.md",
+      "title": "Polemik Koboi dan Sambal Pedas",
+      "path": "chatgpt/benda/Koboi/koboi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.407347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Antara Koboi dan Samurai di Padang Gurun Garam",
+      "path": "chatgpt/benda/Koboi/koboi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.408351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sarung-tangan.md",
+      "title": "Duel di Tengah Gurun: Kisah Koboi dan Sarung Tangan yang Terlalu Serius",
+      "path": "chatgpt/benda/Koboi/koboi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.409699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-science-fiction.md",
+      "title": "Koboi Bintang dan Mesin Kopi yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Koboi/koboi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.409699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sejarah.md",
+      "title": "Koboi yang Tersesat di Waktu",
+      "path": "chatgpt/benda/Koboi/koboi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.411111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penjahat Super dan Koboi dari Masa Depan yang Ketinggalan Kereta",
+      "path": "chatgpt/benda/Koboi/koboi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.411111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-selfie.md",
+      "title": "Ketika Koboi Bertemu Selfie di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.412418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-semak-belukar.md",
+      "title": "Koboi Semak Belukar dan Misteri Topi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.413116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-semboyan-perusahaan.md",
+      "title": "Koboi, Branding, dan Sapi yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Koboi/koboi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.413620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-senapan-mainan.md",
+      "title": "Duel Terhebat di Lembah Plastik",
+      "path": "chatgpt/benda/Koboi/koboi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.414135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-seniman-jalanan.md",
+      "title": "Koboi di Tengah Mural yang Salah Paham",
+      "path": "chatgpt/benda/Koboi/koboi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.414638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Revolusi Koboi",
+      "path": "chatgpt/benda/Koboi/koboi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.414638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sepatu-roda.md",
+      "title": "Duel di Jalan Asfalt: Kisah Koboi dan Sepatu Roda",
+      "path": "chatgpt/benda/Koboi/koboi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.414638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sepeda-onthel.md",
+      "title": "Duel di Jalan Berbatu: Koboi dan Sepeda Onthel",
+      "path": "chatgpt/benda/Koboi/koboi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.415640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-serangan-hama.md",
+      "title": "Koboi Kacau dan Invasi Belalang Peliharaan",
+      "path": "chatgpt/benda/Koboi/koboi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.415640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-serangga.md",
+      "title": "Koboi dengan Masalah Bersayap",
+      "path": "chatgpt/benda/Koboi/koboi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.416964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-siaran-radio.md",
+      "title": "Koboi Siaran Langsung di Radio Kaktus FM",
+      "path": "chatgpt/benda/Koboi/koboi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.416964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sinar-laser.md",
+      "title": "Koboi Laser dan Duel di Ladang Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.417942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-singkongubi.md",
+      "title": "Misteri Koboi Ubi dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Koboi/koboi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.417942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sinyal-asap.md",
+      "title": "Koboi yang Tak Bisa Membaca Sinyal",
+      "path": "chatgpt/benda/Koboi/koboi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.418866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sirkus.md",
+      "title": "Koboi Terakhir di Kota Sirkus",
+      "path": "chatgpt/benda/Koboi/koboi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.419365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sistem-operasi-DOS.md",
+      "title": "Koboi Digital dan DOS yang Tersesat",
+      "path": "chatgpt/benda/Koboi/koboi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.419365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sketsa-wajah.md",
+      "title": "Koboi dan Paradoks Sketsa Wajah",
+      "path": "chatgpt/benda/Koboi/koboi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.420367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-skripsi-mahasiswa.md",
+      "title": "Skripsi Sang Koboi Klasik",
+      "path": "chatgpt/benda/Koboi/koboi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.420367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-soto-jenis-baru.md",
+      "title": "Soto Koboi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.421492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sound-effects.md",
+      "title": "Koboi dan Simfoni Kekacauan di Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.421492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-spidol-warna.md",
+      "title": "Satu Koboi, Satu Spidol, dan Satu Misi Terlalu Berwarna",
+      "path": "chatgpt/benda/Koboi/koboi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.422327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Koboi dan Kunjungan Lapangan yang Hampir Berakhir Bencana",
+      "path": "chatgpt/benda/Koboi/koboi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.422742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-suara-atau-jejak-hewan.md",
+      "title": "Koboi yang Menguping Jejak Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.422742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-suara-bising.md",
+      "title": "Koboi, Kokpit, dan Kegaduhan Paling Aneh di Perbatasan",
+      "path": "chatgpt/benda/Koboi/koboi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.423819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-suara-jangkrik.md",
+      "title": "Koboi yang Takut Suara Jangkrik",
+      "path": "chatgpt/benda/Koboi/koboi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.423819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sumber-energi.md",
+      "title": "Koboi dan Misteri Sumber Energi di Padang Gersang",
+      "path": "chatgpt/benda/Koboi/koboi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.424820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sumpit.md",
+      "title": "Koboi Sumpit Dan Kue Bolu Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.424820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-sungai.md",
+      "title": "Koboi dan Sungai yang Menghitung Diri Sendiri",
+      "path": "chatgpt/benda/Koboi/koboi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.426189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-sunyi-senyap.md",
+      "title": "Koboi Koping Koplo dan Misteri Kota Sunyi",
+      "path": "chatgpt/benda/Koboi/koboi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.426189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-supermarket.md",
+      "title": "Koboi Belanja dengan Sepatu Boot Berderit",
+      "path": "chatgpt/benda/Koboi/koboi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.427391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-supernova-bintang.md",
+      "title": "Koboi Terakhir di Tengah Supernova",
+      "path": "chatgpt/benda/Koboi/koboi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.427893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-surat-dalam-botol.md",
+      "title": "Koboi Kesasar dan Misteri Surat dalam Botol",
+      "path": "chatgpt/benda/Koboi/koboi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.428448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-surplus-panen.md",
+      "title": "Panen Melimpah dan Koboi yang Bingung",
+      "path": "chatgpt/benda/Koboi/koboi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.428448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-suvenir-wisata.md",
+      "title": "Koboi di Toko Suvenir yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Koboi/koboi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.428448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-taman-bunga-liar.md",
+      "title": "Koboi Paling Tidak Logis di Taman Bunga Liar",
+      "path": "chatgpt/benda/Koboi/koboi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.429839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tambak-ikan.md",
+      "title": "Rahasia Kolam Lele dan Koboi yang Tidak Pernah Menunggang Kuda",
+      "path": "chatgpt/benda/Koboi/koboi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.429839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tanaman-karnivora.md",
+      "title": "Duel di Padang Karnivora",
+      "path": "chatgpt/benda/Koboi/koboi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.430905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tanaman-langka.md",
+      "title": "Tanaman yang Membuat Koboi Pensiun",
+      "path": "chatgpt/benda/Koboi/koboi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.431426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Koboi dan Kentang Raksasa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Koboi/koboi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.431426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tanda-baca-tambahan.md",
+      "title": "Koboi dan Petualangan Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.431426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-tanda-tangan.md",
+      "title": "Koboi yang Tertipu Kontrak",
+      "path": "chatgpt/benda/Koboi/koboi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.432743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tarian-hujan.md",
+      "title": "Koboi, Tarian Hujan, dan Sekantong Kacang Polong Misterius",
+      "path": "chatgpt/benda/Koboi/koboi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.432743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tas-belanja.md",
+      "title": "Tas Belanja Terakhir di Gurun Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.433658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tata-bahasa.md",
+      "title": "Revolusi Tata Bahasa di Kota Kaktus",
+      "path": "chatgpt/benda/Koboi/koboi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.433658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-teka-teki.md",
+      "title": "Misteri Topi Koboi yang Hilang",
+      "path": "chatgpt/benda/Koboi/koboi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.433658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-telegram.md",
+      "title": "Koboi dan Telegram yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Koboi/koboi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.434909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-telepati.md",
+      "title": "Duel Pikiran di Padang Gurun",
+      "path": "chatgpt/benda/Koboi/koboi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.434909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-telur-mata-sapi.md",
+      "title": "Duel di Dataran Renyah",
+      "path": "chatgpt/benda/Koboi/koboi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.435947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-tenaga-nuklir.md",
+      "title": "Koboi di Ladang Atom",
+      "path": "chatgpt/benda/Koboi/koboi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.435947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-teropong.md",
+      "title": "Perburuan Koboi dan Teropong Tersesat di Padang Pasir",
+      "path": "chatgpt/benda/Koboi/koboi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.437008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-tersandung.md",
+      "title": "Koboi Tersandung dan Legenda Sepatu Aneh",
+      "path": "chatgpt/benda/Koboi/koboi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.438936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-tidur.md",
+      "title": "Koboi yang Menulis Buku Panduan Tidur",
+      "path": "chatgpt/benda/Koboi/koboi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.438936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-toko-buku-loak.md",
+      "title": "Koboi dan Misteri Buku Terlarang",
+      "path": "chatgpt/benda/Koboi/koboi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.439937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tokoh-figuran.md",
+      "title": "Koboi yang Paling Tidak Diperhatikan di Barat",
+      "path": "chatgpt/benda/Koboi/koboi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.441442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Koboi Digital dan Aplikasi Persetujuan",
+      "path": "chatgpt/benda/Koboi/koboi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.442445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-traktiran.md",
+      "title": "Duel Daging Sapi di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Koboi/koboi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.442445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-traktor.md",
+      "title": "Koboi Traktor dan Perselisihan di Ladang Jagung",
+      "path": "chatgpt/benda/Koboi/koboi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.444254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-trenggiling.md",
+      "title": "Koboi, Trenggiling, dan Misteri Lahan Gembur",
+      "path": "chatgpt/benda/Koboi/koboi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.444818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-tulisan-sandi.md",
+      "title": "Rahasia Garpu Perak di Kota Debu",
+      "path": "chatgpt/benda/Koboi/koboi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.449955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-turis-dari-planet-lain.md",
+      "title": "Koboi Terakhir di Samping Restoran Cepat Saji",
+      "path": "chatgpt/benda/Koboi/koboi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.449955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-udara-pegunungan.md",
+      "title": "Koboi, Kuda, dan Udara yang Terlalu Segar",
+      "path": "chatgpt/benda/Koboi/koboi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.450957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-ukiran-tangan.md",
+      "title": "Seni Ukir Koboi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Koboi/koboi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.451971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-vampir.md",
+      "title": "Duel Tengah Malam di Kota Tanpa Matahari",
+      "path": "chatgpt/benda/Koboi/koboi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.451971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-vitamin-C.md",
+      "title": "Koboi Jeruk dan Misi Anti Skorbut",
+      "path": "chatgpt/benda/Koboi/koboi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.453193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "koboi-waktu.md",
+      "title": "Duel di Antara Detik",
+      "path": "chatgpt/benda/Koboi/koboi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.453914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-warung-pojok.md",
+      "title": "Koboi dan Warung Pojok yang Selalu Tertutup Pukul 2 Siang",
+      "path": "chatgpt/benda/Koboi/koboi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.453914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Koboi Malam Jumat dan Misteri Kandang Domba",
+      "path": "chatgpt/benda/Koboi/koboi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.454987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-wisata-alam.md",
+      "title": "Koboi dan Taman Nasional yang Membingungkan",
+      "path": "chatgpt/benda/Koboi/koboi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.455463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-wisata-kota.md",
+      "title": "Petualangan Koboi di Tengah Kota",
+      "path": "chatgpt/benda/Koboi/koboi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.455463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-zebra.md",
+      "title": "Koboi di Tengah Kekacauan Hitam Putih",
+      "path": "chatgpt/benda/Koboi/koboi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.456465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koboi-zombie.md",
+      "title": "Koboi yang Bosan dan Zombie yang Salah Sasaran",
+      "path": "chatgpt/benda/Koboi/koboi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.456465+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1769,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1769,
+  "lastUpdated": "2025-05-09T03:22:17.375143+00:00"
+}

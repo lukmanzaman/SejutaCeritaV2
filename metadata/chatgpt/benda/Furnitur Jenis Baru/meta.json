@@ -1,0 +1,3512 @@
+{
+  "name": "Furnitur Jenis Baru",
+  "path": "chatgpt/benda/Furnitur Jenis Baru",
+  "files": [
+    {
+      "name": "funitur-jenis-baru-Ayam.md",
+      "title": "Kursi Ayam Inovasi Meja Makan Masa Depan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.804263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Balon-Udara.md",
+      "title": "Revolusi Sofa yang Bisa Terbang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.805378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Ban-Bekas.md",
+      "title": "Revolusi Funitur yang Mencengangkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.805378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling dan Kursi Depresional",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.806822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Batu-Bata.md",
+      "title": "Revolusi Perabot dan Batu Bata yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.807364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Bawang-Putih.md",
+      "title": "Revolusi Furnitur dan Bawang Putih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.807834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Bebek.md",
+      "title": "Sofa Bebek dan Kursi yang Terbang ke Atas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.808375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Beras.md",
+      "title": "Perabotan Revolusioner dan Krisis Beras di Balik Dunia Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.808375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Botol-Kaca.md",
+      "title": "Revolusi Kursi yang Bikin Botol Kaca Cemburu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.809242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Buku-Catatan.md",
+      "title": "Revolusi Kursi yang Meninggalkan Catatan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.809242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Bunga-Mawar.md",
+      "title": "Kursi Mawar yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.809242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Cendol.md",
+      "title": "Cendol dan Kursi Multifungsi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.810666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Cermin.md",
+      "title": "Revolusi Kursi dan Refleksi yang Tidak Disengaja",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.811192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Cokelat-Batangan.md",
+      "title": "Kursi Cokelat Anti-Kriminal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.811675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Daftar-belanja.md",
+      "title": "Revolusi Rak Gaya Baru di Tengah Drama Belanja",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.811675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Furnitur dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.812665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Donat.md",
+      "title": "Revolusi Furnitur Donat: Kisah Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.812665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Drama-Radio.md",
+      "title": "Penyiar Radio dan Kursi Multidimensi yang Tidak Multidimensi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.812665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Ember-air.md",
+      "title": "Revolusi Ember dan Kursi yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.813667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Gamelan.md",
+      "title": "Revolusi Sofa Gamelan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.813667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Gelas.md",
+      "title": "Revolusi Kursi Minum: Solusi Futuristik yang Tidak Dibutuhkan Siapa-Siapa",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.814969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Gudang.md",
+      "title": "Gudang Penuh Ide dan Funitur Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.815419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Halaman-rumah.md",
+      "title": "Perabotan Revolusioner dan Halaman Rumah Berteknologi Tinggi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.815964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Ikan-tuna.md",
+      "title": "Revolusi Sofa Tuna dan Kekacauan di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.816552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Jalan-Setapak.md",
+      "title": "Kursi Lipat dan Jalan Setapak Berujung Aneh",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.816552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Jam-Dinding.md",
+      "title": "Mebel Revolusioner dan Jam Dinding yang Terlalu Menentukan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.817560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Jendela.md",
+      "title": "Kursi yang Bisa Berdiri Sambil Melihat Pemandangan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.817560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Jeruk.md",
+      "title": "Kursi Jeruk dengan Rasa Misteri",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.818595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kacang.md",
+      "title": "Kacang yang Mengubah Dunia Perabot",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.818595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kalkulator.md",
+      "title": "Kalkulator Sofa dan Revolusi Matematika di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.819684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kambing.md",
+      "title": "Revolusi Perabotan dan Kambing Berkepentingan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.820220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kasur.md",
+      "title": "Kasur Pintar yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.820696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kebun-binatang.md",
+      "title": "Safari Sofa dan Kebun Binatang yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.821170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Keju.md",
+      "title": "Revolusi Funitur dan Keju: Kisah Penemuan yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.821674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Meja Kendi: Kisah Funitur dan Tanah Liat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.822171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kentang-Goreng.md",
+      "title": "Kursi Kentang Goreng dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.822656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kerajinan-tangan.md",
+      "title": "Kursi Ganda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.822656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Keranjang.md",
+      "title": "Revolusi Keranjang Multifungsi dan Kursi yang Tidak Mau Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.823813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Kereta-Api.md",
+      "title": "Kursi Lipat Ekspres dan Petualangan Jalur Rel Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.824315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Kertas.md",
+      "title": "Kursi Lipat dengan Manual Instruksi Kertas 278 Halaman",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.824857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kipas-Angin.md",
+      "title": "Revolusi Funitur dan Kipas Angin dengan Teknologi Tercanggih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.825410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Kopi-Bubuk.md",
+      "title": "Kursi Kopi dan Revolusi Aromatik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.825410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Korek-Api.md",
+      "title": "Kursi Kecemasan dan Korek Api Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.825410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kue-lebaran.md",
+      "title": "Sofa Multifungsi dan Misteri Nastar yang Hilang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.826819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Kunci-Gembok.md",
+      "title": "Funitur Revolusioner dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.826819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Lampu-Minyak.md",
+      "title": "Sebuah Revolusi Lampu Minyak dan Furnitur yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.828569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Lem-Uhu.md",
+      "title": "Revolusi Kursi yang Terjebak Lem Uhu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.828569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Lilin.md",
+      "title": "Lilin Pintar dan Sofa Terintegrasi: Revolusi Dekorasi Rumah yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.829530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Lonceng.md",
+      "title": "Revolusi Meubel dan Lonceng yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.830102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Madu-Murni.md",
+      "title": "Revolusi Kursi dan Dilema Lebah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.830598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Mainan-Anak-anak.md",
+      "title": "Furnitur Serbaguna dan Masalah Mainan Anak-Anak",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.831084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Mangga.md",
+      "title": "Kursi Mangga Anti-Goyah dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.831084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Meja.md",
+      "title": "Revolusi Meja yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.831084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Menu-sarapan.md",
+      "title": "Kursi Sarapan Multitasking dan Revolusi Omelette",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.832307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Mie-Instan.md",
+      "title": "Kursi yang Tidak Pernah Lelah dan Sup Mie Instan Abadi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.832307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Nanas-Kaleng.md",
+      "title": "Rapat Rahasia dan Revolusi Nanas Kaleng",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.833564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Nyamuk.md",
+      "title": "Revolusi Perabot dan Nyamuk yang Terlalu Pintar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.833564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Obeng.md",
+      "title": "Revolusi Meja yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.834808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Oreo.md",
+      "title": "Kursi yang Menghargai Kudapan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.834808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Pakan-Ternak.md",
+      "title": "Kursi Pakan Ternak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.835810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Paku.md",
+      "title": "Revolusi Furnitur dan Paku yang Menyentuh Hati",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.835810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Panci.md",
+      "title": "Keajaiban Kursi Panci yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.837252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Patung.md",
+      "title": "Revolusi Furnitur dan Patung yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.837739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Pelelangan.md",
+      "title": "Lelang Sofa Yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.838229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Permen-Karet.md",
+      "title": "Revolusi Sofa Karet dengan Fitur Pengunyah Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.838229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Piring.md",
+      "title": "Revolusi Piring dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.839179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Pisang.md",
+      "title": "Revolusi Pisang di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.839748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Pohon-kelapa.md",
+      "title": "Revolusi Kursi Kelapa Dan Kekacauan Tropis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.839748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Roti-Bakar.md",
+      "title": "Kursi Roti Bakar dan Revolusi Sarapan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.839748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Roti-Tawar.md",
+      "title": "Revolusi Lembut di Dunia Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.841015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Sabun.md",
+      "title": "Sabun yang Menentukan Fungsi Funitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.841015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sandal-Jepit.md",
+      "title": "Penemuan Revolusioner yang Mengubah Dunia Sandal Jepit",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.842153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sapi.md",
+      "title": "Revolusi Sofa Sapi di Dunia Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.842777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sapu-Lidi.md",
+      "title": "Revolusi Furnitur dan Sapu Lidi yang Mengubah Dunia Kebersihan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.843282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Selai-Kacang.md",
+      "title": "Revolusi Funitur Baru dan Selai Kacang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.843282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Selang-Air.md",
+      "title": "Kursi Multifungsi dan Selang Air Penantang Banjir",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.844250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Semangka.md",
+      "title": "Kursi Semangka dan Dilema Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.844250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sendok-garpu.md",
+      "title": "Sendok Garpu Pintar dan Kursi yang Tidak Pernah Pas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.845253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sepatu.md",
+      "title": "Revolusi Meja Sepatu Multifungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.845253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Setrika.md",
+      "title": "Setrika Anti-Kerut dan Sofa yang Menghilangkan Stres",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.846710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sikat-Gigi.md",
+      "title": "Kursi Gigi dan Revolusi Kebersihan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.847272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Sisir.md",
+      "title": "Revolusi Sisir dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.847801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Sofa.md",
+      "title": "Revolusi Sofa dan Kursi Sepatu: Tren Furnitur yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.848360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Sosis.md",
+      "title": "Revolusi Sofa Multiguna dan Konspirasi Pasar Sosis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.848360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Sprei.md",
+      "title": "Revolusi Sprei dan Sofa Terompet",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.848360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Susu-Kaleng.md",
+      "title": "Kursi yang Mengubah Dunia (dan Susu Kaleng)",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.849847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Tanaman-hias.md",
+      "title": "Revolusi Sofa Hidroponik: Ketika Furnitur dan Flora Menjadi Satu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.850920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Tas-Sekolah.md",
+      "title": "Revolusi Kursi dan Tas Sekolah Anti-Gravitasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.851504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Teh-Hijau.md",
+      "title": "Pesta Teh Hijau di Kursi Keseimbangan Gravitasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.851504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Telur-Asin.md",
+      "title": "Revolusi Desain Kursi Telur Asin",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.852473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Tempe-Bacem.md",
+      "title": "Inovasi Furnitur Tempe Bacem dan Revolusi Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.852473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Terompet.md",
+      "title": "Terompet dan Kursi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.853520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Topi-Jerami.md",
+      "title": "Revolusi Desain dan Topi Jerami yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.853520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Uang-receh.md",
+      "title": "Kursi yang Menghitung Uang Koin",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.853520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-Udang-Goreng.md",
+      "title": "Mebel Udang Goreng: Revolusi Kuliner dan Interior Desain",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.854923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Wortel.md",
+      "title": "Kursi Wortel dan Revolusi Ruang Tamu Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.855419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-Yoghurt.md",
+      "title": "Funitur Revolusioner dan Yogurt Berperan dalam Evolusi Interior Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.855419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-action-figure.md",
+      "title": "Kursi Lipat dan Pasukan Miniatur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.856382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-akrobat.md",
+      "title": "Kursi Lipat dan Trapeze: Sebuah Revolusi Perabotan yang Gagal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.856382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-akuarium.md",
+      "title": "Kursi Akuarium Mewah: Revolusi Furnitur dan Masalah Keseimbangan Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.857321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-album-foto.md",
+      "title": "Kursi yang Membuat Orang Tersenyum",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.857838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-alien-miskroskopis.md",
+      "title": "Revolusi Kursi Pintar dan Koloni Alien Kecil",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.857838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-alternatif-dari-internet.md",
+      "title": "Kursi yang Menyimpan Internet",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.858926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-alun-alun.md",
+      "title": "Revolusi Kursi Berjalan di Alun-Alun Kota",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.858926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-alur-cerita.md",
+      "title": "Revolusi Kabinet Lipat 3000",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.858926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-anggota-DPR.md",
+      "title": "Kursi Pengakuan Multiguna dan Anggota DPR yang Bingung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.860188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-angin-ribut.md",
+      "title": "Revolusi Sofa Angin Ribut",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.860188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-angin.md",
+      "title": "Kursi Anti-Angin dan Revolusi Dekorasi Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.861131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-anjing-laut.md",
+      "title": "Revolusi Sofa Anjing Laut",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.861131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-arsip-digital.md",
+      "title": "Kursi Ergonomis dengan Arsip Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.862078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kursi yang Melebihi Fungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.862665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-asam-cuka.md",
+      "title": "Revolusi Meja Makan Beraroma Asam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.862665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-asuransi-yang-tidak-umum.md",
+      "title": "Revolusi Furnitur Lantai Tiga dan Asuransi Meja Lipat Plus",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.862665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-audisi-superhero.md",
+      "title": "Sofa Multiguna dan Kandidat Superhero yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.864098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-awan-mendung.md",
+      "title": "Revolusi Kursi yang Membenci Awan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.864098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-ayam-goreng.md",
+      "title": "Revolusi Ayam di Kursi Ayun Ayam Goreng",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.864098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-badai-salju.md",
+      "title": "Kursi Lipat Anti-Salju dan Badai yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.865511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bajak-laut.md",
+      "title": "Revolusi Sofa Bertema Bajak Laut",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.866091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-baju-baru.md",
+      "title": "Revolusi Sofa dan Gaun di Tengah Kekacauan Perdamaian",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.866619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-baju-bekas.md",
+      "title": "Revolusi Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.866619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-baju-hazmat.md",
+      "title": "Revolusi Sofa Antimikroba dan Baju Hazmat Desainer",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.867621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bakso.md",
+      "title": "Kursi Bakso yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.867985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-balsem-gosok.md",
+      "title": "Revolusi Funitur dan Balsem Gosok yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.868487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-banjir.md",
+      "title": "Sofa Anti-Gravitasi dan Malapetaka Banjir",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.868487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Revolusi Funitur dan Barang Konyol untuk Masa Depan yang Tidak Kita Butuhkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.869514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-barang-retro.md",
+      "title": "Kursi Retro Yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.869514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-barang-teraneh-yang-dijual-online.md",
+      "title": "Kursi Lipat yang Tidak Pernah Dilipat dan Sisi Gelap E-Commerce",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.869514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-bayangan.md",
+      "title": "Bayangan Kursi yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.870957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum dan Meja Multifungsi di Tengah Kota",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.870957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bekal-makanan.md",
+      "title": "Meja Piknik Portabel dan Kecerdasan Bekal Makanan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.871887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bekal-piknik.md",
+      "title": "Piknik Kursi yang Menghilang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.871887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-belalang.md",
+      "title": "Kursi Belalang: Revolusi Furnitur yang Mengguncang Dunia Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.872900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-belanja-bulanan.md",
+      "title": "Revolusi Belanja dan Sofa yang Tidak Mau Duduk Diam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.872900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-benda-luar-angkasa-supermassive.md",
+      "title": "Toko Sofa Gravitasi dan Lubang Hitam di Lantai Tiga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.873880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-berenang.md",
+      "title": "Kursi Renang Multifungsi dan Misteri Kolam Tanpa Dasar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.873880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-berita-dunia.md",
+      "title": "Kursi Paling Pintar yang Pernah Menghancurkan Konferensi Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.874960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-berjalan-mundur.md",
+      "title": "Revolusi Meja Mundur dan Kursi yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.874960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-berkedip.md",
+      "title": "Kursi Berkedip dan Revolusi Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.875809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-berkemah.md",
+      "title": "Perabotan Camping Nomor Satu Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.875809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-berkeringat.md",
+      "title": "Revolusi Sofa Berkeringat dan Dilema di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.876725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-berlari.md",
+      "title": "Lari dari Sofa yang Tak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.876725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bernyanyi.md",
+      "title": "Konser Furnitur dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.877767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bersih-bersih-mingguan.md",
+      "title": "Revolusi Furnitur Baru dan Drama Minggu Bersih-Bersih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.877767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bersin.md",
+      "title": "Revolusi Sofa Terinspirasi Bersin",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.877767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-beruang.md",
+      "title": "Kursi Beruang dan Revolusi Perabotan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.878964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bicara-cepat.md",
+      "title": "Penemuan Sofa Pintar Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.878964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-bintang-jatuh.md",
+      "title": "Fenomena Funitur dan Bintang Jatuh",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.879967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-bintang-laut.md",
+      "title": "Perabotan Revolusi dan Bintang Laut Penuh Intrik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.879967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-biografi.md",
+      "title": "Kursi yang Menentukan Takdir",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.881028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-bioluminescence.md",
+      "title": "Revolusi Sofa Bercahaya dalam Dunia Ritel",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.881028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-biskuit.md",
+      "title": "Kursi Biskuit yang Mengguncang Dunia Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.882030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bisnis-kripto-abal-abal.md",
+      "title": "Meja yang Membuat Anda Kaya atau Setidaknya Membuat Anda Percaya Itu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.882030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-bola-plastik.md",
+      "title": "Bola Plastik dan Revolusi Kursi Tiga Dimensi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.882030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bonus-pembelian.md",
+      "title": "Revolusi Sofa dan Bonus Pembelian yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.883433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-buah-ara.md",
+      "title": "Revolusi Furnitur Buah Ara",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.883433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-buah-labu.md",
+      "title": "Kursi Labu dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.884457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-buah-segar.md",
+      "title": "Revolusi Sofa dan Pisang Berdikari",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.884457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-budaya-amerika-americana.md",
+      "title": "Kursi Revolusi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.885539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-budaya-jepang.md",
+      "title": "Keajaiban Kursi Tatami Lipat dan Perjalanan Hidup Para Samurai Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.885539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-budaya-mesir-kuno.md",
+      "title": "Kursi Firaun dan Kecerdasan Arsitektur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.886440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-budaya-mesopotamia-kuno.md",
+      "title": "Revolusi Sofa Tertiar: Warisan Mesopotamia yang Justru Mengubah Ruang Tamu Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.886440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-budaya-viking.md",
+      "title": "Kursi Lipat Viking yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.887358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Revolusi Sofa Moduler dan Buku Panduan yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.887358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-bulan-purnama.md",
+      "title": "Malam Purnama dan Kursi yang Tak Pernah Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.887358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-burung-bangau.md",
+      "title": "Keajaiban Furnitur Lipat dan Burung Bangau yang Terlalu Profesional",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.888461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-burung-merak.md",
+      "title": "Kursi Evolusional dan Burung Merak yang Memiliki Agenda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.888461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-burung-merpati-pos.md",
+      "title": "Keajaiban Sofa Berpendingin dan Merpati Pos Bermisi Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.890137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-burung-pemakan-bangkai.md",
+      "title": "Inovasi Sofa dan Burung yang Tidak Disangka",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.890137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-burung-unta.md",
+      "title": "Bisnis Sofa dan Burung Unta yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.891057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-cabai.md",
+      "title": "Furnitur Cabai yang Mengguncang Dunia Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.891057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-catatan-kecil.md",
+      "title": "Revolusi Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.891057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-cegukan.md",
+      "title": "Mebel Antihik dan Konspirasi Cegukan Global",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.892464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kursi Elegan untuk Menaklukkan Mordor",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.892464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-cerita-pendek.md",
+      "title": "Keajaiban Kursi yang Tidak Pernah Dilihat Sebelumnya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.893493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-cerobong-asap.md",
+      "title": "Revolusi Cerobong dan Sofa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.893956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-daging-sapi-wagyu-termahal.md",
+      "title": "Kursi dengan Sensor Wagyu dan Revolusi Restoran Mahal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.893956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-danau.md",
+      "title": "Penemuan Kursi Amphibious dan Misteri Danau Sempit",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.894958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-daur-ulang.md",
+      "title": "Revolusi Sofa yang Tidak Tercapai",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.894958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-desain-font.md",
+      "title": "Pengusaha Kursi yang Menciptakan Font Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.894958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-desain-logo.md",
+      "title": "Revolusi Mebel dengan Sentuhan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.896284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-dinding-tembok.md",
+      "title": "Revolusi Kabinet dan Dinding yang Berbicara Secara Tidak Harfiah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.896284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-donasisumbangan.md",
+      "title": "Revolusi Sofa Pintar untuk Amal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.897408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-dosen-filsafat.md",
+      "title": "Seminar Filosofis dan Sofa yang Tidak Pernah Anda Duga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.897408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-drama-berseri.md",
+      "title": "Fenomena Kursi Suspensi Emosi dan Serial Drama Kantor",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.898451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-drama-sekolah.md",
+      "title": "Sekolah dengan Kursi yang Membuatmu Bertanya-tanya Tentang Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.898451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-drum-alat-musik.md",
+      "title": "Revolusi Sofa Drum yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.899313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ekonomi-global.md",
+      "title": "Revolusi Sofa Pintar dan Kekacauan Ekonomi Global",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.899313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ensiklopedia.md",
+      "title": "Misteri Lemari Kursipedia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.900315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-es-krim.md",
+      "title": "Kursi Es Krim dan Kekacauan Komersial",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.900691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-es-teh.md",
+      "title": "Meja Es Teh dan Revolusi Furnitur Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.900691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-etalase-toko.md",
+      "title": "Kursi yang Membalas Punggungmu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.901692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-fairytaledongeng.md",
+      "title": "Revolusi Lemari dan Pangeran yang Tertipu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.901692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-fans-club.md",
+      "title": "Klub Penggemar Kursi yang Membuat Sejarah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.901692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-fenomena-pasang-surut.md",
+      "title": "Meja Pasang Surut dan Kursi Antisipasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.903142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-film-berbiaya-murah.md",
+      "title": "Kursi Lipat Dua Arah dan Produksi Film yang Menghebohkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.903663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-film-kartun.md",
+      "title": "Kursi Kartun dan Proyek Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.903663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-firaun-mesir.md",
+      "title": "Kursi Empuk dan Firaun yang Tidak Nyaman",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.904641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-fosil.md",
+      "title": "Kursi Fosil dan Misteri Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.905501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-galaksi-bintang.md",
+      "title": "Revolusi Kursi Antar Galaksi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.905501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-game-komputer.md",
+      "title": "Kursi Gaming yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.905501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gang-kecil.md",
+      "title": "Gang Sofa dan Perabotan Multiguna",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.906893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-garam-himalaya.md",
+      "title": "Kursi Pijat yang Membuat Anda Menyesal Hidup di Zaman Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.906893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gas-mulia.md",
+      "title": "Kursi Ionium dan Gas Mulia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.906893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gaun-malam.md",
+      "title": "Revolusi Gaun Malam yang Tidak Sengaja Dimulai di Toko Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.908378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gaya-hidup-alternatif.md",
+      "title": "Kursi-Kursi yang Mengubah Kehidupan di Apartemen 3B",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.908378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gaya-potongan-rambut.md",
+      "title": "Revolusi Meja Rambut dan Tren Guntingan Lampu Neon",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.909267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-gedung-bertingkat.md",
+      "title": "Perabotan Rekreatif dan Gedung Paling Tak Efisien di Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.909775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gelembung-sabun.md",
+      "title": "Kursi Sabun dan Revolusi Kamar Mandi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.910272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-geografi.md",
+      "title": "Kursi Lipat yang Menemukan Bukit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.910272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gerakan-lambat.md",
+      "title": "Kursi Lenting dan Klub Yoga Gerakan Lambat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.911274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gerhana-bulan.md",
+      "title": "Revolusi Lemari Bulan dan Misteri Meja Lipat Lunar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.911274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gerimis.md",
+      "title": "Revolusi Kursi Anti-Gerimis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.912553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gitar.md",
+      "title": "Kursi Gitar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.912863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-golf-atau-olahraga-mahal-lain.md",
+      "title": "Sofa Berlapis Putt dan Klub Eksklusif Golf",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.913976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gosip-selebriti.md",
+      "title": "Kursi Lipat Anti-Gosip yang Mengubah Dunia Hiburan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.913976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-gunung-berapi.md",
+      "title": "Kursi Lava Super-Fleksibel dan Klub Vulkanik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.914996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-halilintar.md",
+      "title": "Kursi Halilintar yang Mengubah Dunia Perabot",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.914996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-halte-bus.md",
+      "title": "Halte Bus dan Sofa yang Tak Pernah Ketinggalan Jadwal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.915999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-hantu.md",
+      "title": "Kursi Pintar dan Misteri Cangkir Kopi yang Hilang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.915999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-harapan.md",
+      "title": "Kursi Harapan dan Revolusi Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.915999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-harmonika.md",
+      "title": "Revolusi Kursi Harmoni di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.917001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-harta-karun.md",
+      "title": "Kursi Antik dengan Peta Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.917001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-helm.md",
+      "title": "Helm dan Furnitur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.918008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-hewan-purba.md",
+      "title": "Rahasia Kursi Meja Multifungsi dan Jejak Brontosaurus yang Hilang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.918008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-hujan-es.md",
+      "title": "Revolusi Kursi Anti Hujan Es",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.919010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-hukum-fisika.md",
+      "title": "Kursi Anti-Jatuh dan Fisika yang Mengalahkan Gravitasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.919010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Kursi dan Konsonan yang Terlupakan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.920013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-hutan-lebat.md",
+      "title": "Misi Rahasia Kursi Lipat Model Baru di Tengah Hutan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.920013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-hutan-yang-lebat.md",
+      "title": "Perabotan Revolusioner dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.921016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ikan-asin.md",
+      "title": "Revolusi Kursi Asin: Antara Nyaman dan Gurih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.921016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ikan-hias.md",
+      "title": "Kursi yang Memelihara Ikan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.922035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-ikan-hiu.md",
+      "title": "Kursi Gigi Hiu dan Dilema Perabotan Anti-Arus",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.922035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-ikan-mas.md",
+      "title": "Kursi Ikan Mas Berteknologi Tinggi Membuat Dunia Gempar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.923048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-isi-dompet.md",
+      "title": "Revolusi Sofa Serbaguna dan Kejadian Celaka di Toko Perabot",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.923048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-isi-kulkas.md",
+      "title": "Perabot Ajaib dan Misteri Kulkas yang Selalu Kosong",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.923048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-isyarat-tangan.md",
+      "title": "Kursi yang Hanya Bisa Dipahami dengan Isyarat Tangan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.924061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-iuran-warga.md",
+      "title": "Kursi Multifungsi dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.924061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-jalan-buntu.md",
+      "title": "Sofa Hexagonal dan Labirin Mebel Misterius",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.925074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-jasa-pencucian.md",
+      "title": "Kursi Lipat Berinovasi dan Layanan Cuci yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.925074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-jejak-kaki.md",
+      "title": "Jejak Kaki di Karpet Bulu Liar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.926097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-joged-dangdut.md",
+      "title": "Kursi Goyang Dangdut Mutakhir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.926097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-junk-food.md",
+      "title": "Sofa Burger dan Meja Fries yang Mengubah Dunia Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.927122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kabut-tebal.md",
+      "title": "Kabut, Sofa, dan Revolusi Desain yang Terlalu Jauh",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.927122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kacamata-baca.md",
+      "title": "Revolusi Kacamata dan Sofa Optik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.928147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kacamata.md",
+      "title": "Penemuan Sofa-Kacamata dan Revolusi Estetika Absurditas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.929247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kaligrafi.md",
+      "title": "Meja Kursi Kaligrafi dan Misi Rahasia di Toko Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.929247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kamus.md",
+      "title": "Kamus Sofa dan Revolusi Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.929247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kantin-sekolah.md",
+      "title": "Misteri Bangku Kantin Multi-Fungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.930277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kantong-baju.md",
+      "title": "Revolusi Kantong Baju dan Sofa Multifungsional",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.930277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kapal-karam.md",
+      "title": "Sofa Apung dan Kapal yang Malang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.931294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kapal-pesiar.md",
+      "title": "Kapal Pesiar, Sofa Revolusioner, dan Masalah yang Tak Diduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.932307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kapal-selam.md",
+      "title": "Kursi Lipat Nautilus dan Misteri Kapal Selam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.932307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-karakter-NPC.md",
+      "title": "Revolusi Sofa yang Tidak Pernah Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.933328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kaset-pita.md",
+      "title": "Kursi Pita: Sebuah Revolusi Nyaman yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.933328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-keadaan-distopia.md",
+      "title": "Revolusi Sofa Serbaguna di Tengah Kekacauan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.934365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-keadaan-utopia.md",
+      "title": "Revolusi Sofa Hiperadaptif dan Kota yang Tidak Pernah Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.934365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kebahagiaan.md",
+      "title": "Kursi Kebahagiaan 3000",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.934365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kebijakan-pajak-baru.md",
+      "title": "Pajak Sofa Berdiri dan Revolusi Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.935392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kebingungan.md",
+      "title": "Revolusi Meja Kantor yang Tidak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.935392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kebosanan.md",
+      "title": "Kursi Perenung Berteknologi Tinggi dan Kebosanan yang Tak Berujung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.936435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kebun-sayur.md",
+      "title": "Revolusi Kebun Sayur dan Sofa Multifungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.936435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kecambah.md",
+      "title": "Meja yang Bisa Berkembang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.937461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kedinginan.md",
+      "title": "Kursi Termal Berteknologi Tinggi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.937461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kegalauan.md",
+      "title": "Kursi Empati dan Tragedi di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.938492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kegiatan-merambah-pantai.md",
+      "title": "Sofa Amfibi dan Misteri Pantai yang Tidak Berujung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.938492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kehabisan-persediaan.md",
+      "title": "Penemuan Kursi yang Tidak Bisa Diduduki dan Krisis Penjualan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.939517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kehausan.md",
+      "title": "Lemari Antihaus dan Revolusi Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.939517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kehidupan-santai.md",
+      "title": "Sofa yang Membingungkan dan Meja yang Membuat Anda Berpikir Dua Kali",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.939517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kekenyangan.md",
+      "title": "Penemuan Sofa Anti-Kenyang dan Revolusi Interior Rumah Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.940542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kelaparan.md",
+      "title": "Revolusi Sofa-Bakar dan Masalah Kelaparan Global",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.940542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kelelawar.md",
+      "title": "Kelelawar dan Kursi Lipat Otomatis: Revolusi Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.941566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kelomanghermit-crab.md",
+      "title": "Revolusi Kursi Kelomang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.941566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Sofa Ergonomis 3000",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.942596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kepanasan.md",
+      "title": "Kursi Berpendingin dan Misteri Sauna Kantor",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.942596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kepiting.md",
+      "title": "Kepiting dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.943622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Meja Kerang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.943622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-keripik.md",
+      "title": "Revolusi Mebel dan Keripik: Sebuah Kisah Pengusaha Visioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.943622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kerupuk.md",
+      "title": "Revolusi Sofa Kerupuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.944697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kesepian.md",
+      "title": "Kursi Berlubang dan Teka-teki Kesepian",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.944697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kisah-petualangan.md",
+      "title": "Petualangan Epik Kursi Lipat Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.945722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kliping-berita.md",
+      "title": "Meja Berita dan Kursi Pengintai: Revolusi Furnitur Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.945722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-koboi.md",
+      "title": "Koboi dan Kursi yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.946752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-koleksi-perangko.md",
+      "title": "Revolusi Sofa Multi-Guna dan Misteri Perangko Langka",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.946752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kombinasi-warna.md",
+      "title": "Warna-Warni Sofa dan Rahasia Tukang Kayu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.947777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-komputer-kuantum.md",
+      "title": "Kursi Pintar dan Komputer Kuantum yang Terlalu Baik Hati",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.947777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kopi-instan.md",
+      "title": "Revolusi Meja Kopi yang Terlalu Praktis untuk Logika",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.948801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kosmetik.md",
+      "title": "Sofa yang Membuat Anda Terlihat Lebih Muda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.948801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kota-bawah-tanah.md",
+      "title": "Revolusi Sofa Lipat dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.949826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kriteria-barang-mewah.md",
+      "title": "Revolusi Kursi yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.949826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kuda-terbang.md",
+      "title": "Kursi yang Bisa Menjaga Rahasia dan Kuda Pegasus untuk Semua Kalangan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.950856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kuliner-ekstrim.md",
+      "title": "Kursi dan Kuliner: Revolusi yang Tak Terduga di Dunia Sofa dan Sup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.950856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kunang-kunang.md",
+      "title": "Revolusi Furnitur yang Mengubah Malam Jadi Disko",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.950856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-kura-kura.md",
+      "title": "Strategi Kursi Kura-Kura yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.951898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-kursi-yg-nyaman.md",
+      "title": "Revolusi Kursi dan Dilema Kenyamanan Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.951898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lagu-pengantar-tidur.md",
+      "title": "Revolusi Sofa Pingsan dan Lullaby Komersial",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.952923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-lampu-hemat-energi.md",
+      "title": "Revolusi Perabotan dan Cahaya: Sebuah Kesalahpahaman yang Terang Benderang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.952923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-lapangan-kosong.md",
+      "title": "Kursi Lipat yang Tidak Dilipat di Lapangan yang Tidak Kosong",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.953947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-lauk-pauk.md",
+      "title": "Revolusi Meja Makan Serbaguna dan Dilema Sop Ayam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.953947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-laut-dalam.md",
+      "title": "Meja Bawah Laut yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.954977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lelucon.md",
+      "title": "Revolusi Sofa yang Tidak Tepat Guna",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.955496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lemari-besi.md",
+      "title": "Lemari Besi dan Sofa Multifungsi yang Tak Sengaja Menyebabkan Krisis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.955496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-libur-panjang.md",
+      "title": "Libur Panjang dan Sofa yang Membuatmu Tidak Mau Pulang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.956499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lorong-bawah-tanah.md",
+      "title": "Kursi Tanpa Sandaran dan Lorong yang Tidak Mengarah ke Mana-Mana",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.956842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lukisan-abstrak.md",
+      "title": "Klub Rahasia Sofa Multifungsi dan Galeri Kebutaan Artistik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.956842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-lukisan-gua.md",
+      "title": "Revolusi Furnitur dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.956842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Sofa Revolusioner di Tengah Konspirasi Perabotan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.957950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-lupa.md",
+      "title": "Desain Sofa yang Mengacaukan Ingatan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.957950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-makan.md",
+      "title": "Kursi Makan yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.959199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-makanan-fermentasi.md",
+      "title": "Kursi Fermentasi dan Revolusi Rasa di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.959199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mandi.md",
+      "title": "Revolusi Mandi dengan Furnitur Multifungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.960150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-manusia-masa-depan.md",
+      "title": "Revolusi Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.960150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-manusia-purba.md",
+      "title": "Kursi Evolusi dan Misteri Pria Berbulu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.961152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-marketing.md",
+      "title": "Kursi yang Menentukan Karier Anda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.961544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-martabak.md",
+      "title": "Sofa Martabak dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.961544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mata-uang-kuno.md",
+      "title": "Kursi Antik dengan Sistem Pembayaran Perunggu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.962547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-matahari-terbenam.md",
+      "title": "Lounge Matahari Terbenam dan Kursi untuk Orang yang Tidak Mau Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.962547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-matahari-terbit.md",
+      "title": "Kursi Matahari dan Misteri di Subuh Hari",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.962547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-matematika.md",
+      "title": "Matematika Sofa dan Kursi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.963804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-memasak.md",
+      "title": "Revolusi Meja yang Menolak Jadi Meja",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.963804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-membaca-terbalik.md",
+      "title": "Usaha Meja yang Membaca Mundur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.964678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-membaca.md",
+      "title": "Furnitur Intelegensia dan Seni Membaca yang Tidak Biasa",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.965189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mengantuk.md",
+      "title": "Sofa yang Melawan Kantuk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.965189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-mengetik.md",
+      "title": "Kursi Pengetik Otentik yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.966106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-menguap-ngantuk.md",
+      "title": "Bisnis Sofa Tidur yang Mengubah Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.966106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mental-baja.md",
+      "title": "Kursi Baja dan Keajaiban Pikiran",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.966106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-mikroskop.md",
+      "title": "Revolusi Sofa Mikroskopik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.967545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mimpi-buruk.md",
+      "title": "Kursi Ergonomis yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.968762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-mimpi.md",
+      "title": "Kursi yang Bisa Memahami Mimpi Anda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.969261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-miniatur-hewan-plastik.md",
+      "title": "Revolusi Kursi dan Kejayaan Miniatur Kuda Laut",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.969261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-minuman-non-alkohol.md",
+      "title": "Kursi Toleransial dan Koktail Bebas Kewajiban",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.970263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-minuman-soda.md",
+      "title": "Kursi Karbonasi dan Revolusi Soda Dingin",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.970263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-minyak-angin.md",
+      "title": "Revolusi Minyak Angin dan Kursi yang Tidak Pernah Anda Duduki",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.970263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Furnitur dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.971263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-msg-monosodium-glutamat.md",
+      "title": "Kursi yang Bisa Membaca Rasa Gurih",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.971263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-mumi-mesir.md",
+      "title": "Kursi Firaun yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.972264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-musik-instrumental.md",
+      "title": "Kursi Sonofonik dan Kegilaan Kompetisi Simfoni",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.972264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-musim-gugur.md",
+      "title": "Revolusi Sofa Musim Gugur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.973287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-nada-musik.md",
+      "title": "Kursi yang Mengatur Mood dengan Nada Minor",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.973287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-nafsu-makan.md",
+      "title": "Kursi yang Menggoda Selera",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.973287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-nasi.md",
+      "title": "Kursi Nasi dan Kejayaan Restoran yang Terlupakan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.974711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-naskah-kuno.md",
+      "title": "Revolusi Sofa dan Naskah Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.974711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-nelayan.md",
+      "title": "Sofa Pemanggil Hujan dan Nelayan yang Bingung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.975635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-nostalgia.md",
+      "title": "Kursi Memori yang Mengubah Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.976129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-novel-klasik.md",
+      "title": "Furnitur Revolusioner dan Misteri Novel Klasik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.976129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Sofa Antibosan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.977131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-obat-nyamuk.md",
+      "title": "Revolusi Kursi Anti Nyamuk dan Misteri Bau Lavender",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.977131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-olahraga-tinju.md",
+      "title": "Sofa Tinju Revolusi Baru di Dunia Olahraga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.977131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-otak-yang-cerdas.md",
+      "title": "Revolusi Kursi Pintar dan Otak yang Terlampau Pandai",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.978573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kekacauan Balap Siput dan Sofa Ergonomis Berkecepatan Tinggi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.978573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-papan-reklame.md",
+      "title": "Revolusi Sofa Dinamis dan Papan Reklame Berbicara dengan Metafora",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.979573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-paracetamol.md",
+      "title": "Paracetamol dan Sofa Ergonomik Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.979573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pasar-tradisional.md",
+      "title": "Kursi Anti-Gravitasi dan Pasar Tradisional",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.980344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pedang-plastik.md",
+      "title": "Perabotan Revolusioner dan Kejayaan Pedang Plastik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.980344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pejalan-kaki.md",
+      "title": "Revolusi Sofa yang Mengubah Jalan Raya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.981281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pelangi-sore.md",
+      "title": "Revolusi Pelangi dan Kursi yang Punya Prinsip",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.981281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pembaca-berita.md",
+      "title": "Koran Pagi dan Kursi yang Mendefinisikan Ulang Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.981281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-penemuan-bersejarah.md",
+      "title": "Kursi Revolusi dan Rahasia Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.982577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pengetahuan-trivia.md",
+      "title": "Penemuan Kursi yang Membuat Orang Pintar Mendadak",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.982577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-penggemukan-ternak.md",
+      "title": "Revolusi Sofa dan Sapi: Inovasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.983812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-penghuni-apartemen.md",
+      "title": "Sofa yang Menolak Hidup Diam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.984152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-penghuni-gua.md",
+      "title": "Ketika Kursi Ergonomis Bertemu Penghuni Gua",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.984152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-penjual-kaki-lima.md",
+      "title": "Revolusi Eklektik di Trotoar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.985075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-penyakit-karangan.md",
+      "title": "Kursi Terapi yang Menyembuhkan Penyakit Imajinasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.985575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-penyu.md",
+      "title": "Perabot Revolusioner dan Penyu yang Menjadi Pahlawan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.985575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perang-makanan.md",
+      "title": "Revolusi Sofa Hingga Saus Terbang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.986577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perayaan-tahun-baru.md",
+      "title": "Sofa Pintar yang Membuat Pesta Tahun Baru Memanas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.986577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-perbaikan-jalan.md",
+      "title": "Kursi Lipat Anti-Gravitasi dan Jalan Aspal yang Hampir Cerdas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.986577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perbaikan-rumah.md",
+      "title": "Kursi Lipat yang Hampir Memperbaiki Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.988051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-percabangan-jalan-yang-membingungkan.md",
+      "title": "Meja Lipat Quantum dan Jalan Pilihan Memusingkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.988517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-perikanan.md",
+      "title": "Sofararium dan Sisi Gelap Industri Perikanan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.988517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perisa-makanan-buatan.md",
+      "title": "Kursi Lezat dan Meja Beraroma Vanila",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.989519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perjalaman-antariksa.md",
+      "title": "Kursi Lipat Antariksa dan Konspirasi Kabinet Kosmik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.989519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-perjalanan-darat.md",
+      "title": "Sofa Pemberontak dan Perjalanan Menuju Taman Tengah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.989519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-perjalanan-laut.md",
+      "title": "Kursi Lipat Antibadai dan Petualangan Lautan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.990983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-perjalanan-udara.md",
+      "title": "Kursi Lipat Terbang yang Menggemparkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.990983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-permainan-kartu.md",
+      "title": "Meja Penentu Nasib dan Turnamen Kartu Paling Absurd",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.990983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-permainan-sulap.md",
+      "title": "Pertunjukan Sulap dan Kursi yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.992434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga dan Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.992987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-permen-coklat.md",
+      "title": "Sofa Coklat dan Kursi Permen: Inovasi yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.993475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-permen-rasa-baru.md",
+      "title": "Sofa Pelahap dan Permen Rasa Pertanyaan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.993969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-persaingan-antar-kementrian.md",
+      "title": "Konferensi Fitur Funitur dan Krisis Kementerian",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.994480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-persilangan-hewan-antar-spesies.md",
+      "title": "Pasar Loak dan Sofa Berbulu Zebra",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.995033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Sofa dan Pohon Penopang Hidup",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.995033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pesawat-antik.md",
+      "title": "Kursi Tempur dan Pesawat Meja Dapur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.996437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pesta-tidak-jelas.md",
+      "title": "Furnitur Multifungsi dan Pesta Tanpa Konsep",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.996866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-peta-dunia.md",
+      "title": "Peta Dunia dan Furnitur yang Menyelesaikan Masalah Global",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.997426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-petir-menyambar.md",
+      "title": "Kursi Petir dan Sofa Anti-Badai: Revolusi Perabotan Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.997947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-piano.md",
+      "title": "Revolusi Piano Sofa yang Mengguncang Dunia Musik dan Interior",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.998587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pikiran.md",
+      "title": "Kursi Kontemplatif dan Dilema Kepemimpinan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.999115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pintu-gerbang.md",
+      "title": "Revolusi Meja yang Bisa Membuka Pintu Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.999115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-piring-terbang.md",
+      "title": "Revolusi Furnitur Lipat dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:31.999115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pisau.md",
+      "title": "Kursi Lipat Pisau Serbaguna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.000801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pistol-air.md",
+      "title": "Kursi Ergohiperaktif dan Duel Pistol Air di Mall Sumber Kenyamanan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.001381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pizza.md",
+      "title": "Meja Pizza dengan Sistem Keju Terintegrasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.001381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-plester-luka.md",
+      "title": "Sofa Serba Salah dan Plester Penyelesaian Praktis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.002298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pohon-tertinggi.md",
+      "title": "Revolusi Sofa dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.002816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-politik-nasional.md",
+      "title": "Kabinet Kursi Lipat dan Kekuasaan yang Goyah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.002816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-pomade.md",
+      "title": "Revolusi Meja Serbaguna dan Pomade Multifungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.003836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-poster-pengumuman.md",
+      "title": "Perabotan Revolusioner dan Poster Pengumuman yang Salah Tempat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.003836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-printer-makanan-3D.md",
+      "title": "Kursi Makan Pintar dan Printer Lasagna 3D",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.003836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-procrastination.md",
+      "title": "Kursi Pijat yang Terlalu Pintar untuk Kebaikan Anda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.005328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-protein-shake.md",
+      "title": "Revolusi Furnitur Protein Shake",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.005328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-pupuk-kandang.md",
+      "title": "Kursi Kompos Multifungsi dan Revolusi Pertanian Kota",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.006755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-putri-duyung.md",
+      "title": "Meja Terapi Putri Duyung dan Misteri Furnitur Revolusioner",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.007339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rakit.md",
+      "title": "Penemuan Revolusioner yang Mengubah Dunia Perabot dan Perahu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.007920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Kursi dan Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.007920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rambut-palsu.md",
+      "title": "Penemuan Revolusioner: Kursi Wigonomik dan Drama Salon Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.007920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ramuan-minuman.md",
+      "title": "Kursi Koktail dan Ramuan Rahasia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.009412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ransum-makanan.md",
+      "title": "Kursi Makan dan Rezeki Darurat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.009993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rasa-malas.md",
+      "title": "Revolusi Sofa yang Bisa Mengatur Hidup Anda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.010551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-rasa-penasaran.md",
+      "title": "Penemuan Sofa Tiga Dimensi yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.011058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-rasi-bintang.md",
+      "title": "Kursi Astrologi dan Misteri Rasi Bintang Baru",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.011561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rawa-yang-seram.md",
+      "title": "Fenomena Kursi Ambles di Rawa Dengklek",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.011561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-rejeki-nomplok.md",
+      "title": "Kursi Bahagia dan Fenomena Uang Tiba-Tiba",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.011561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-reklamasi-pantai.md",
+      "title": "Kursi Pantai Multifungsi dan Misteri Pasir yang Menghilang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.012992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-rempah-rempah.md",
+      "title": "Revolusi Furnitur Rasa Rempah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.012992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-rental-kendaraan-aneh.md",
+      "title": "Revolusi Sofa Berjalan Dan Mobil untuk Orang Pencinta Pelan-pelan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.014187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-resep-nenek.md",
+      "title": "Kursi Pemanggang dan Rahasia Keluarga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.014706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-restoran.md",
+      "title": "Restoran dengan Kursi yang Mengukur Kebahagiaan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.015266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ribuan-akun-gmail.md",
+      "title": "Kursi Sempurna untuk Manusia dengan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.016042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-robot.md",
+      "title": "Robot dan Furnitur yang Terlalu Pintar untuk Kebaikan Sendiri",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.016042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rumah-kosong.md",
+      "title": "Kompetisi Funitur Revolusioner di Rumah Kosong",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.016969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-rusa.md",
+      "title": "Parade Rusa dan Sofa yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.016969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sambal-pedas.md",
+      "title": "Perabot Revolusioner dan Sambal yang Hampir Membunuh",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.018190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pertarungan Dua Kursi dan Seorang Samurai",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.018599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan dan Sofa Berdiri Sendiri",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.019123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-science-fiction.md",
+      "title": "Kursi Gravitasi Negatif dan Revolusi Perabotan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.019622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sejarah.md",
+      "title": "Kursi Empat Kaki yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.020124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sekolah-bagi-calon-supervillain.md",
+      "title": "Kursi Jenius dan Akademi Kepahlawanan Terbalik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.020622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-selfie.md",
+      "title": "Revolusi Sofa Swafoto: Perabotan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.020622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-semak-belukar.md",
+      "title": "Revolusi Kursi dan Semak yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.021626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-semboyan-perusahaan.md",
+      "title": "Kursi yang Terlalu Banyak Fungsi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.023085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-senapan-mainan.md",
+      "title": "Revolusi Kursi dengan Senapan Mainan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.023085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-seniman-jalanan.md",
+      "title": "Kursi Lipat Revolusioner yang Mengubah Dunia Seni",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.024097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Desain Interior dan Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.024097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sepatu-roda.md",
+      "title": "Revolusi Keseimbangan di Dunia Perabot dan Sepatu Roda",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.025110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Revolusi Sofa Raksasa",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.025110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-serangan-hama.md",
+      "title": "Revolusi Kursi Multifungsi dan Serangan Rayap Bergaya Mafia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.026144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-serangga.md",
+      "title": "Revolusi Kursi Anti-Serangga dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.026144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-siaran-radio.md",
+      "title": "Kursi Pijat yang Menyiarkan Acara Radio",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.026144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sinar-laser.md",
+      "title": "Meja Kantor Dengan Gaya Laser",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.027169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-singkongubi.md",
+      "title": "Kursi Revolusi dan Keajaiban Pangan Lokal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.028201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sinyal-asap.md",
+      "title": "Meja Sinyal Asap dan Revolusi Dekorasi Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.028201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sirkus.md",
+      "title": "Kursi Lipat Sirkus dan Misteri Empuknya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.029225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sistem-operasi-DOS.md",
+      "title": "Kursi Pintar dan Sistem Operasi DOS",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.029225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sketsa-wajah.md",
+      "title": "Desainer Sofa dan Kasus Sketsa Wajah Misterius",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.030250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-skripsi-mahasiswa.md",
+      "title": "Furnitur Revolusioner dan Skripsi yang Hampir Membuat Gila",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.030250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-soto-jenis-baru.md",
+      "title": "Perabotan Revolusioner dan Misteri Soto Tak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.031274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sound-effects.md",
+      "title": "Rahasia di Balik Kursi Ergonomik Dengan Suara yang Mengguncang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.031274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-spidol-warna.md",
+      "title": "Kursi Yang Tidak Mau Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.031274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Sofa Pembelajaran Multifungsi di Pabrik Furnitur",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.032701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-suara-atau-jejak-hewan.md",
+      "title": "Kursi yang Menebak Jejak Burung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.033517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-suara-bising.md",
+      "title": "Revolusi Kursi Anti-Bisu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.033517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-suara-jangkrik.md",
+      "title": "Kursi Kontemplasi dan Simfoni Jangkrik",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.033517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sumber-energi.md",
+      "title": "Kursi Energi Solar dan Misteri Tersembunyi di Balik Pemanasan Punggung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.034939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-sumpit.md",
+      "title": "Revolusi Kursi dan Misteri Sumpit Bermagnet",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.034939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sungai.md",
+      "title": "Sofa Sungai Dan Masalah Logistik yang Tidak Terduga",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.034939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-sunyi-senyap.md",
+      "title": "Keajaiban Meja Kuning di Desa Kertajati",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.036349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-supermarket.md",
+      "title": "Penemuan Kursi Belanja dan Revolusi Supermarket",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.036349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-supernova-bintang.md",
+      "title": "Kursi Kosmik dan Supernova yang Tak Sengaja Dimulai",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.036349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-surat-dalam-botol.md",
+      "title": "Revolusi Kursi Botol: Temuan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.037350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-surplus-panen.md",
+      "title": "Revolusi Sofa Agronomis",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.038108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-suvenir-wisata.md",
+      "title": "Kursi yang Menyesuaikan Diri dan Magnet Kulkas yang Mengancam",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.038594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-taman-bunga-liar.md",
+      "title": "Perabot Revolusioner dan Taman Bunga yang Melibatkan Intelek",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.038594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tambak-ikan.md",
+      "title": "Rahasia Kursi Multifungsi dan Tambak Ikan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.039597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tanaman-karnivora.md",
+      "title": "Kursi yang Memakan dan Meja yang Memberi Makan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.039597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tanaman-langka.md",
+      "title": "Revolusi Sofa Fotosintesis dan Pohon Kopi Berjalan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.039597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kursi yang Tumbuh di Kebun dan Petani yang Bingung",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.040944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tanda-baca-tambahan.md",
+      "title": "Kursi yang Melatih Tata Bahasa",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.040944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tanda-tangan.md",
+      "title": "Revolusi Kursi Dengan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.041946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tarian-hujan.md",
+      "title": "Kursi Hujan dan Revolusi Tarian di Halaman Belakang",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.042293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tas-belanja.md",
+      "title": "Revolusi Sofa Lipat dan Tas Belanja yang Terlalu Pintar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.042293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tata-bahasa.md",
+      "title": "Kursi Gramator dan Revolusi Tata Bahasa",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.043224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-teka-teki.md",
+      "title": "Kursi yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.043224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-telegram.md",
+      "title": "Telegram Rahasia dan Kursi yang Tidak Pernah Duduk",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.043224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-telepati.md",
+      "title": "Sofa Pikiran dan Kursi Keputusan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.044600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-telur-mata-sapi.md",
+      "title": "Revolusi Perabotan dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.044600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tenaga-nuklir.md",
+      "title": "Kursi Nuklir dan Revolusi Dekorasi Rumah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.045487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-teropong.md",
+      "title": "Inovasi Fitur dan Teropong yang Mengubah Hidup (dan Ruang Tamu)",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.045976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tersandung.md",
+      "title": "Revolusi Sofa yang Tersandung di Dunia Desain",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.046494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tidur.md",
+      "title": "Inovasi Tidur dan Sofa yang Mengancam Kedamaian Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.046494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-toko-buku-loak.md",
+      "title": "Kursi yang Menjual Buku",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.047431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-tokoh-figuran.md",
+      "title": "Sofa Pengatur Takdir dan Tukang Cukur yang Misterius",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.047431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Funitur Baru dan Tombol Setuju yang Menyebabkan Keributan Digital",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.047431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-traktiran.md",
+      "title": "Revolusi Sofa dan Kudapan di Dunia Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.048604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-traktor.md",
+      "title": "Traktor Sofa dan Revolusi Dunia Perabot",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.048604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-trenggiling.md",
+      "title": "Trenggiling dan Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.049607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-tulisan-sandi.md",
+      "title": "Rahasia Meja Lipat Model Ypsilon",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.050117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-turis-dari-planet-lain.md",
+      "title": "Kursi Empat Dimensi dan Turis dengan Ransel Gravitasi",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.050117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-udara-pegunungan.md",
+      "title": "Revolusi Kursi Pegunungan dan Napas yang Terengah-engah",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.051023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-ukiran-tangan.md",
+      "title": "Revolusi Furnitur dan Ukiran Tangan untuk Kaum Modern yang Tidak Sabar",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.051522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-vampir.md",
+      "title": "Vampir, Kursi Lipat, dan Keajaiban Bisnis Modern",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.051522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-vitamin-C.md",
+      "title": "Vitamin C dan Kursi Keabadian",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.052524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-waktu.md",
+      "title": "Sebuah Sofa yang Mampu Mengulur Waktu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.052524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-warung-pojok.md",
+      "title": "Perabot Revolusi dan Warung Mie Paling Laris di Dunia",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.053596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kursi Lipat dan Kucing Jadi-Jadian Malam Jumat",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.053596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "funitur-jenis-baru-wisata-alam.md",
+      "title": "Wisata Hutan dan Kursi dengan Pedal",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.053596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-wisata-kota.md",
+      "title": "Tur Misterius dan Sofa yang Mencurigakan",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.055039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-zebra.md",
+      "title": "Revolusi Zebra Sofa dan Drama di Ruang Tamu",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.055039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "funitur-jenis-baru-zombie.md",
+      "title": "Revolusi Sofa Antizombie",
+      "path": "chatgpt/benda/Furnitur Jenis Baru/funitur-jenis-baru-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:32.056039+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1678,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1678,
+  "lastUpdated": "2025-05-09T03:21:22.612232+00:00"
+}

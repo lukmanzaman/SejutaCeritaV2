@@ -1,0 +1,3512 @@
+{
+  "name": "Alur Cerita",
+  "path": "chatgpt/benda/Alur Cerita",
+  "files": [
+    {
+      "name": "alur-cerita-Ayam.md",
+      "title": "Ayam yang Membenci Roti Bakar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.604922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Balon-Udara.md",
+      "title": "Konspirasi Angin dan Balon Udara yang Terlalu Serius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.605306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Kue Ulang Tahun yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.606080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Bantal-Guling.md",
+      "title": "Misteri Kompetisi Bantal Guling",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.606080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Batu-Bata.md",
+      "title": "Kisah Batu Bata yang Memecahkan Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.607101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih dan Klub Rahasia di Balik Dapur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.607101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Bebek.md",
+      "title": "Bebek di Tengah Konspirasi Keju",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.608145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Beras.md",
+      "title": "Persekongkolan Beras dan Tukang Jahit",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.608145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Botol-Kaca.md",
+      "title": "Botol Rahasia dan Strategi Keju",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.608145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Buku-Catatan.md",
+      "title": "Buku Catatan dan Kejadian yang Sangat Tidak Menyelamatkan Reputasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.609169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Bunga-Mawar.md",
+      "title": "Mawar-Mawar dan Misteri Birokrasi Perkotaan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.610201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Cendol.md",
+      "title": "Cendol Menciptakan Kekacauan di Konferensi Bisnis",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.610201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Cermin.md",
+      "title": "Cermin dan Misteri Mencukur Kumis di Dunia Nyata",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.611112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Cokelat-Batangan.md",
+      "title": "Konspirasi Cokelat Batangan di Balik Pintu Kantin",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.611688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Daftar-belanja.md",
+      "title": "Belanja yang Berakhir dengan Seminar Filosofi Kentang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.611688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.611688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Donat.md",
+      "title": "Misteri Besar Donat Menguap",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.613457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Drama-Radio.md",
+      "title": "Drama Radio di Balik Studio Misterius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.613457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Ember-air.md",
+      "title": "Ember Air dan Sekolah Kepemimpinan yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.614524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Gamelan.md",
+      "title": "Gamelan dan Misteri Kacang Mete yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.614524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Gelas.md",
+      "title": "Misteri Gelas yang Tidak Pernah Berisi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.615556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Gudang.md",
+      "title": "Gudang Misterius dan Konspirasi Meja Kecil",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.615556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Halaman-rumah.md",
+      "title": "Misteri Semak yang Terus Berjalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.615556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Ikan-tuna.md",
+      "title": "Misteri Tuna yang Hampir Membahayakan Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.616573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.616573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.617858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Jendela.md",
+      "title": "Jendela Kesalahpahaman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.618363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Jeruk.md",
+      "title": "Operasi Jeruk dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.618863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kacang.md",
+      "title": "Perjalanan Kacang Terlarang di Klub Pengupas Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.618863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kalkulator.md",
+      "title": "Petualangan Luar Biasa di Dunia Angka",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.619816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Kambing.md",
+      "title": "Kambing yang Mengerti Pajak",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.620377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kasur.md",
+      "title": "Kasur Kecil yang Membawa Masalah Besar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.620377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Kebun-binatang.md",
+      "title": "Ketika Keledai Jadi Direktur Kebun Binatang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.620377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Keju.md",
+      "title": "Strategi Keju dan Sebuah Konspirasi Supermarket",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.621947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Klub Penggemar Teh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.622488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Kentang-Goreng.md",
+      "title": "Perdebatan Rahasia di Balik Kentang Goreng Terbaik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.623034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Kerajinan-tangan.md",
+      "title": "Misteri Jarum Jahit yang Terlalu Pintar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.624094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Keranjang.md",
+      "title": "Keranjang Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.624569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kereta-Api.md",
+      "title": "Kereta Api dan Konspirasi Kertas Struk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.625571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kertas.md",
+      "title": "Kertas yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.625571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kipas-Angin.md",
+      "title": "Misteri Angin Sejuta Dolar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.625571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.626572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Korek-Api.md",
+      "title": "Korek Api dan Misteri Hilangnya Klub Rabu Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.627353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Kue-lebaran.md",
+      "title": "Resep Rahasia Kue Lebaran dan Misteri di Balik Tukang Jahit",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.627951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Misteri di Balik Lemari Es yang Tak Pernah Terkunci",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.628509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Lampu-Minyak.md",
+      "title": "Petualangan Rahasia Tim Penjaga Lampu Minyak",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.628997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Lem-Uhu.md",
+      "title": "Lem Uhu dan Misteri Kursi yang Tidak Bisa Digeser",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.629563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Lilin.md",
+      "title": "Misteri Lilin yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.629563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Lonceng.md",
+      "title": "Konspirasi Lonceng Tengah Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.630665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Madu-Murni.md",
+      "title": "Misteri Kasus Madu Murni di Desa Bunga Lebah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.631156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Mainan-Anak-anak.md",
+      "title": "Kejadian Tak Terduga di Toko Mainan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.631652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Mangga.md",
+      "title": "Mangga yang Mengubah Takdir Pasar Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.632148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Meja.md",
+      "title": "Sebuah Meja, Sebuah Misteri, dan Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.632699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Menu-sarapan.md",
+      "title": "Pancake yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.633261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Mie-Instan.md",
+      "title": "Ramuan Rahasia dan Kompetisi Mie Instan Terbesar di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.633261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Nanas-Kaleng.md",
+      "title": "Petualangan Nanas Kaleng di Tengah Konspirasi Supermarket",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.633261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Nyamuk.md",
+      "title": "Komplotan Nyamuk dan Misteri Desas-Desus di Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.634669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Obeng.md",
+      "title": "Obeng dan Misteri Meja Kayu yang Tidak Pernah Berdenting",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.635161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Oreo.md",
+      "title": "Misteri Paket Oreo yang Diburu Seluruh Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.635161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Pakan-Ternak.md",
+      "title": "Klub Rahasia Pakan Ternak dan Misteri Padang Rumput Hijau",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.636097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Paku.md",
+      "title": "Misteri Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.637113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Panci.md",
+      "title": "Misteri Panci yang Hilang dan Kambing yang Salah Paham",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.637725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Patung.md",
+      "title": "Misteri Patung yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.637725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Pelelangan.md",
+      "title": "Lelang Panci yang Tak Pernah Dipakai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.638698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Permen-Karet.md",
+      "title": "Permen Karet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.638698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Piring.md",
+      "title": "Piring Misterius dan Kafe Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.639782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Pisang.md",
+      "title": "Pisang Yang Mengubah Hari Senin",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.639782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Bisa Memilih Pemiliknya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.640864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Roti-Bakar.md",
+      "title": "Klub Penikmat Roti Bakar Rahasia di Balik Layar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.641595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar di Kota Tepung",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.641595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Sabun.md",
+      "title": "Sabun Konspirasi dan Misteri di Balik Pabrik Busana",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.642516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.642516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sapi.md",
+      "title": "Konspirasi Rahasia Sapi di Ladang Hijau",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.642516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sapu-Lidi.md",
+      "title": "Misteri Besar di Balik Kompetisi Sapu Lidi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.643925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang yang Mengubah Takdir Sebuah Desa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.644461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Selang-Air.md",
+      "title": "Misteri Selang Air yang Hilang di Tengah Hujan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.644461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Semangka.md",
+      "title": "Misteri Semangka yang Teramat Sangat Tidak Relevan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.645464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sendok-garpu.md",
+      "title": "Konspirasi Sendok Garpu di Balik Restoran Mewah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.645808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sepatu.md",
+      "title": "Sepatu Sial dan Misteri di Balik Ukuran 43",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.646436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Setrika.md",
+      "title": "Setrika dan Rahasia Pelipatan Dimensi Kain",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.646973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Penemuan Paling Penting Seabad Ini",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.646973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sisir.md",
+      "title": "Misteri Sisir dan Kelelawar dalam Salon Semi-Elit",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.646973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Sofa.md",
+      "title": "Insiden Sofa di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.648508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Sosis.md",
+      "title": "Misteri Sosis yang Tidak Pernah Dibumbui",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.649003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Sprei.md",
+      "title": "Misteri Sprei yang Tak Pernah Melipat Diri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.649556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.650056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.650549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Loker Nomor 17",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.650549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Teh-Hijau.md",
+      "title": "Teh Hijau dan Misteri Klub Rahasia Jumat Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.651552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Telur-Asin.md",
+      "title": "Konspirasi Dapur dan Telur Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.651552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Tempe-Bacem.md",
+      "title": "Misteri Besar di Balik Resep Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.652709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Terompet.md",
+      "title": "Terompet Misterius di Tengah Kompetisi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.653218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Klub Evaluasi Jamur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.653702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Uang-receh.md",
+      "title": "Konspirasi Uang Receh dan Misteri Mesin Fotokopi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.654229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.654229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-Wortel.md",
+      "title": "Misteri Wortel yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.654229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-Yoghurt.md",
+      "title": "Misteri Yoghurt Hilang di Desa Kepuh Melon",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.655731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-action-figure.md",
+      "title": "Persekongkolan Action Figure di Tengah Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.655731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-akrobat.md",
+      "title": "Akrobat dan Misteri Kehilangan Kopi di Festival Tahunan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.657198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-akuarium.md",
+      "title": "Misteri Akuarium dan Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.657198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-album-foto.md",
+      "title": "Album Foto yang Menyimpan Rahasia Marga Kolombus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.658360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-alien-miskroskopis.md",
+      "title": "Rahasia Besar di Dalam Gula Pasir",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.658854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-alternatif-dari-internet.md",
+      "title": "Strategi Rahasia Mencari Alternatif Internet yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.659399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-alun-alun.md",
+      "title": "Misteri Absurd dari Alun-Alun yang Tidak Pernah Beres",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.659983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-anggota-DPR.md",
+      "title": "Ketika Anggota DPR dan Seekor Kucing yang Tidak Ada Menjadi Isu Nasional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.659983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-angin-ribut.md",
+      "title": "Angin Ribut dan Misteri Kursi Bergeser",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.659983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-angin.md",
+      "title": "Rahasia Angin yang Terjebak di Tengah Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.661654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-anjing-laut.md",
+      "title": "Hari yang Aneh di Klub Anjing Laut",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.662148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Kartu Nama yang Tak Terhapus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.662638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Petualangan Kacau di Lantai Basement",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.663144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-asam-cuka.md",
+      "title": "Resep Rahasia Asam Cuka yang Mengubah Hidup",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.663767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Kucing yang Menyamar Jadi Ikan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.664355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-audisi-superhero.md",
+      "title": "Seleksi Superhero yang Tidak Begitu Super",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.664355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-awan-mendung.md",
+      "title": "Hujan yang Menolak Jatuh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.665480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ayam-goreng.md",
+      "title": "Misteri Renyah di Desa Kriuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.665946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-badai-salju.md",
+      "title": "Pertemuan di Kedai Es yang Tidak Pernah Cair",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.666507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bajak-laut.md",
+      "title": "Petualangan Kapten Gading dan Kompas yang Selalu Salah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.667260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-baju-baru.md",
+      "title": "Strategi Rahasia Penjahit dan Baju yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.667824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-baju-bekas.md",
+      "title": "Misteri Jas Tartan dan Klub Kebugaran Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.668437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-baju-hazmat.md",
+      "title": "Misteri Bau Tak Tertahankan di Laboratorium Desa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.668437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bakso.md",
+      "title": "Bakso Konspirasi dan Rahasia Meja Tujuh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.669482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Teori Konspirasi Terselubung",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.670012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-banjir.md",
+      "title": "Petualangan Mencari Penyumbat Banjir di Kota Paling Kering",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.670557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Karet Gelang Emas di Tengah Konspirasi Lokal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.670557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-barang-retro.md",
+      "title": "Misteri Mesin Ketik dan Klub Disko Tahun 70-an",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.670557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Terbesar Sejak Pisau Pemotong Mentega",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.672014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bayangan.md",
+      "title": "Pintu yang Selalu Terbuka Tapi Tidak Pernah Bisa Dimasuki",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.672014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum dan Klub Rahasia di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.672014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bekal-makanan.md",
+      "title": "Petualangan Bekal Makanan yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.673417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bekal-piknik.md",
+      "title": "Piknik di Tengah Kompetisi Mencari Sandwich Terselip",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.673417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-belalang.md",
+      "title": "Misteri Belalang dan Konspirasi Taman Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.673417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-belanja-bulanan.md",
+      "title": "Petualangan Epik di Lorong Belanja",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.674883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-benda-luar-angkasa-supermassive.md",
+      "title": "Misi Menjahit Kembali Lubang Spaghetti Kosmik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.674883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-berenang.md",
+      "title": "Renungan di Kolam Renang Kota Kecil",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.675997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-berita-dunia.md",
+      "title": "Konferensi Pers Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.676561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-berjalan-mundur.md",
+      "title": "Misteri Susu Tumpah dan Perjalanan Waktu yang Berbalik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.677072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-berkedip.md",
+      "title": "Misteri Berkedip dan Sepatu Malang yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.677583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-berkemah.md",
+      "title": "Kemah Malam dan Misteri Tenda yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.677583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-berkeringat.md",
+      "title": "Misteri Keringat yang Menguap di Tengah Perdebatan Filosofis",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.677583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-berlari.md",
+      "title": "Maraton Kopi Tercepat di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.678887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bernyanyi.md",
+      "title": "Konser Dadakan di Meja Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.678887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bersih-bersih-mingguan.md",
+      "title": "Persekongkolan Pel Serbaguna dan Jadwal yang Tak Pernah Sinkron",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.679980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bersin.md",
+      "title": "Bersin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.680672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-beruang.md",
+      "title": "Agen Detektif Beruang dan Sandiwara Kacang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.681173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bicara-cepat.md",
+      "title": "Sekolah Memasak dan Rahasia di Balik Sandwich yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.681751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bintang-jatuh.md",
+      "title": "Malam Saat Bintang Menjatuhkan Reputasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.682290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Restoran Pinggir Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.682776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-biografi.md",
+      "title": "Biografi Seorang Penemu yang Lupa Penemuan Sendiri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.682776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bioluminescence.md",
+      "title": "Lampu Hijau di Desa Bulan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.683778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-biskuit.md",
+      "title": "Misteri Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.683778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bisnis-kripto-abal-abal.md",
+      "title": "Uang Digital Dan Daging Sapi Panggang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.684960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Kejadian yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.685474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-bonus-pembelian.md",
+      "title": "Skema Bonus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.685474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-buah-ara.md",
+      "title": "Misteri Buah Ara yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.685474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-buah-labu.md",
+      "title": "Misteri Besar di Pasar Labu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.686862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-buah-segar.md",
+      "title": "Misteri Jeruk yang Tidak Pernah Busuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.686862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-budaya-amerika-americana.md",
+      "title": "Sepeda Tandem dan Misteri Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.687947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-budaya-jepang.md",
+      "title": "Misteri Nasi Goreng Samurai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.689070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-budaya-mesir-kuno.md",
+      "title": "Misteri Piramida yang Berujung di Kedai Kopi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.690159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pencuri Paku-paku Tanur dari Babilonia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.690159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-budaya-viking.md",
+      "title": "Tanduk Tertukar di Perjamuan Valhalla",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.691159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membuat Telur Rebus dan Bencana Besar yang Tidak Diduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.691159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-bulan-purnama.md",
+      "title": "Purnama dan Misteri Kue Keju yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.691159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-burung-bangau.md",
+      "title": "Misteri Burung Bangau di Tepi Kantor Desa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.692500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-burung-merak.md",
+      "title": "Misteri Burung Merak dan Kursi yang Tidak Pernah Digunakan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.692500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Surat Misterius yang Tak Terjawab",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.692500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-burung-pemakan-bangkai.md",
+      "title": "Seekor Burung Pemakan Bangkai dan Rahasia Kantor Pos",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.693987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-burung-unta.md",
+      "title": "Burung Unta di Tengah Konspirasi Taman Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.693987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-cabai.md",
+      "title": "Misteri Cabai yang Mengubah Jalannya Pemilu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.695162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-catatan-kecil.md",
+      "title": "Koper Ajaib yang Tidak Ajaib Sama Sekali",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.695825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-cegukan.md",
+      "title": "Cegukan yang Menyandera Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.696374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Cincin Itu Hanyut di Sungai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.696374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-cerita-pendek.md",
+      "title": "Misteri Gagalnya Sebuah Konser",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.696374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Keju Berlubang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.697806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.697806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-danau.md",
+      "title": "Misteri Danau dan Komplotan Penghuni yang Sangat Khusus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.697806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-daur-ulang.md",
+      "title": "Sepatu yang Tidak Pernah Tepat di Kaki yang Sama",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.699194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-desain-font.md",
+      "title": "Misteri Font Yang Hilang di Balik Typografi Toko Buku",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.699703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-desain-logo.md",
+      "title": "Logo Ajaib yang Tak Pernah Disangka",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.699703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-dinding-tembok.md",
+      "title": "Misteri Tembok yang Tidak Bisa Dicat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.700750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-donasisumbangan.md",
+      "title": "Donasi Misterius dan Seekor Ayam yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.701259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-dosen-filsafat.md",
+      "title": "Kebingungan Logis di Ruang Seminar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.701812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-drama-berseri.md",
+      "title": "Komite Lupa Nama Sendiri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.701812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-drama-sekolah.md",
+      "title": "Kompetisi Debat dengan Kursi Misterius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.701812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-drum-alat-musik.md",
+      "title": "Konser Drum yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.703456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-ekonomi-global.md",
+      "title": "Teori Teh Celup dan Ekonomi Global",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.703814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ensiklopedia.md",
+      "title": "Ensiklopedia Misterius yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.704911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-es-krim.md",
+      "title": "Konspirasi Es Krim dan Rahasia Toko Tutup Lebih Awal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.704911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-es-teh.md",
+      "title": "Misteri Es Teh yang Tak Pernah Cair",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.705932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-etalase-toko.md",
+      "title": "Misteri Etalase Toko yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.705932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-fairytaledongeng.md",
+      "title": "Sepatu Kaca dan Klub Diskusi Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.706935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-fans-club.md",
+      "title": "Kekacauan Klub Penggemar yang Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.706935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Piknik Terbesar di Pantai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.707938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-film-berbiaya-murah.md",
+      "title": "Misi Film Murah dengan Logika yang Nyeleneh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.707938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-film-kartun.md",
+      "title": "Petualangan Agen Rahasia yang Diam-Diam Membenci Wortel",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.708946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-firaun-mesir.md",
+      "title": "Mengapa Firaun Membutuhkan Kursus Akuntansi Modern",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.708946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-fosil.md",
+      "title": "Misteri Fosil yang Berubah Bentuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.709949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-funitur-jenis-baru.md",
+      "title": "Meja Kursi dan Lemari yang Memutar Nasib",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.709949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-galaksi-bintang.md",
+      "title": "Penemuan Sendok Kosmik di Pasar Malam Bintang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.710951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-game-komputer.md",
+      "title": "Paradox Pixel dan Mimpi Buruk Pemrograman",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.710951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gang-kecil.md",
+      "title": "Gang dengan Kode Rahasia Sempit",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.711971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.711971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gas-mulia.md",
+      "title": "Konferensi Gas Mulia dan Masalah Keseimbangan Alam Semesta",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.712976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gaun-malam.md",
+      "title": "Malam Misteri Gaun Merah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.712976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-gaya-hidup-alternatif.md",
+      "title": "Klub Pagi Tanpa Alarm",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.713978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-gaya-potongan-rambut.md",
+      "title": "Persekongkolan Potongan Rambut di Kota Rambutunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.713978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gedung-bertingkat.md",
+      "title": "Lift yang Tidak Mau Turun",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.714990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Misteri Toko Laundry yang Tertukar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.714990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-geografi.md",
+      "title": "Peta yang Tidak Bisa Diandalkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.716168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gerakan-lambat.md",
+      "title": "Kehidupan Lambat di Antrian Supermarket",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.716918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-gerhana-bulan.md",
+      "title": "Misteri Kucing Merah dan Gerhana Bulan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.716918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-gerimis.md",
+      "title": "Gerimis yang Mengungkap Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.717920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-gitar.md",
+      "title": "Ketika Gitar Menjadi Alat Penyelesaian Pajak di Desa Paling Aneh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.717920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Karpet Merah dan Misteri Bola Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.718920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gosip-selebriti.md",
+      "title": "Skandal Tukang Ledeng dan Rahasia Hollywood",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.718920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-gunung-berapi.md",
+      "title": "Rahasia Gunung Berapi yang Tidak Pernah Meletus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.720008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-halilintar.md",
+      "title": "Hari yang Menggelegar di Desa Petir Kencana",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.720592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-halte-bus.md",
+      "title": "Petualangan di Halte Bus yang Tak Pernah Dilewati Bus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.721110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-hantu.md",
+      "title": "Klub Diskusi dengan Anggota yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.721110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-harapan.md",
+      "title": "Klub Teh dan Paradoks Harapan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.722114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-harmonika.md",
+      "title": "Konser Harmoni yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.722114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-harta-karun.md",
+      "title": "Misteri Peta Harta Karun yang Tidak Sengaja Dicuci",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.722114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-helm.md",
+      "title": "Helm yang Mengetahui Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.723411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-hewan-purba.md",
+      "title": "Rahasia Fosil Ayam Raksasa di Balik Peternakan Pinggiran Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.724418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-hujan-es.md",
+      "title": "Sebuah Hari Bersalut Bola Es",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.725052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-hukum-fisika.md",
+      "title": "Lomba Lari Kuantum di Tengah Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.725561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf Baru yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.726071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-hutan-lebat.md",
+      "title": "Petualangan Aneh di Hutan Lebat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.726573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-hutan-yang-lebat.md",
+      "title": "Misteri Peta yang Memalukan di Tengah Hutan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.726573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-ikan-asin.md",
+      "title": "Misteri Ikan Asin yang Mengubah Takdir",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.727575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-ikan-hias.md",
+      "title": "Pertemuan Rahasia di Kolam Koi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.727575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ikan-hiu.md",
+      "title": "Hiu yang Tertarik pada Karir di Dunia Perbankan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.727575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ikan-mas.md",
+      "title": "Ikan Mas dan Klub Rahasia Pemecah Misteri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.729035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-isi-dompet.md",
+      "title": "Dompet Misterius dan Misteri Uang yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.729481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-isi-kulkas.md",
+      "title": "Kulkas dan Konspirasi Salad yang Tak Terselesaikan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.730034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-isyarat-tangan.md",
+      "title": "Misteri Di Balik Konferensi Isyarat Tangan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.730603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-iuran-warga.md",
+      "title": "Klub Iuran Warga dan Misteri Cawan Plastik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.731111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-jalan-buntu.md",
+      "title": "Konspirasi Buntut Sepatu di Lantai Tiga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.731701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-jasa-pencucian.md",
+      "title": "Mesin Cuci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.731701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-jejak-kaki.md",
+      "title": "Misteri Jejak Sepatu di Tengah Lapangan Golf",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.731701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-joged-dangdut.md",
+      "title": "Rahasia Joged Dangdut di Balik Kasus Hilangnya Sandal Misterius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.733282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-junk-food.md",
+      "title": "Persekongkolan Nugget Ayam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.733282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kabut-tebal.md",
+      "title": "Kabut Misterius di Pasar Minggu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.734286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kacamata-baca.md",
+      "title": "Misteri Kacamata yang Mengubah Perspektif",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.734789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kacamata.md",
+      "title": "Kekacauan di Balik Kacamata Tertukar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.735306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kaligrafi.md",
+      "title": "Kaligrafi Pembawa Malapetaka dan Komunitas Pecinta Huruf",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.735306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kamus.md",
+      "title": "Misteri Kamus yang Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.736306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kantin-sekolah.md",
+      "title": "Misteri Menu Rahasia di Kantin Sekolah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.736306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kantong-baju.md",
+      "title": "Kantong Misterius dan Kebetulan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.736306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kapal-karam.md",
+      "title": "Kapal Karam dan Misteri Kebab yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.737803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kapal-pesiar.md",
+      "title": "Kapten Kapal Pesiar dan Misteri Kerupuk Udang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.738494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kapal-selam.md",
+      "title": "Petualangan Kapal Selam Paling Absurd di Laut Biru",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.739044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-karakter-NPC.md",
+      "title": "Kafe Misterius di Tengah-Tengah Kota yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.739044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kaset-pita.md",
+      "title": "Kaset Pita yang Mendadak Jadi Bukti Kriminal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.740047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-keadaan-distopia.md",
+      "title": "Kota Tanpa Kepala Polisi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.740047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-keadaan-utopia.md",
+      "title": "Kota dengan Sepatu Terbesar di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.740047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kebahagiaan.md",
+      "title": "Rahasia Gelang Karet Warna-warni di Pasar Minggu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.741411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kebijakan-pajak-baru.md",
+      "title": "Pajak Sarapan dan Dilema Masyarakat Pembuat Roti",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.741411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kebingungan.md",
+      "title": "Misteri Sosis yang Berlari",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.742476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kebosanan.md",
+      "title": "Klub Kebosanan Paling Membosankan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.743139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kebun-sayur.md",
+      "title": "Misteri Zucchini yang Menghilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.743139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kecambah.md",
+      "title": "Kecambah yang Mengubah Hidup Pak Selamet",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.744133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kedinginan.md",
+      "title": "Klub Pendingin Dada-dada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.744133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kegalauan.md",
+      "title": "Kekacauan di Balik Toko Roti",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.745111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kegiatan-merambah-pantai.md",
+      "title": "Konspirasi Tersembunyi di Balik Kursus Merambah Pantai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.745111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kehabisan-persediaan.md",
+      "title": "Toko Roti dan Misteri Tepung Yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.745111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kehausan.md",
+      "title": "Kehausan di Tengah Konspirasi Air Minum",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.746685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kehidupan-santai.md",
+      "title": "Ketika Toko Kelontong Kecil Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.746685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kekenyangan.md",
+      "title": "Restoran dengan Kursi yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.747688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kelaparan.md",
+      "title": "Restoran Tertutup dan Rahasia Kelaparan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.747688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kelelawar.md",
+      "title": "Mimpi Buruk di Gudang Kelelawar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.747688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kelomanghermit-crab.md",
+      "title": "Rahasia Kelomang di Balik Birokrasi Pantai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.748688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Hilang di Festival Dangdut",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.750063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kepanasan.md",
+      "title": "Lembaga Pemadam Kekeliruan dan Kepanasan Global",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.750063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kepiting.md",
+      "title": "Misteri Kepiting di Koridor Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.750063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Kerang dan Inspektur Makanan yang Bermasalah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.751270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-keripik.md",
+      "title": "Misteri Keripik yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.752124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kerupuk.md",
+      "title": "Konspirasi Kerupuk dan Keamanan Nasional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.752666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kesepian.md",
+      "title": "Klub Sepi dan Misteri yang Tak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.752666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kisah-petualangan.md",
+      "title": "Perjalanan Sepatu yang Tak Pernah Cocok",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.753668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kliping-berita.md",
+      "title": "Berita Misterius di Balik Mangkuk Bubur Ayam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.753668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-koboi.md",
+      "title": "Persekutuan Koboi Pecinta Kucing di Lembah Kering",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.753668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-koleksi-perangko.md",
+      "title": "Skandal Perangko dan Misteri Teh Earl Grey",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.754668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kombinasi-warna.md",
+      "title": "Kompetisi Cat Tembok dan Mafia Palet Warna",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.754668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-komputer-kuantum.md",
+      "title": "Misteri Komputer Kuantum dan Sandwich yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.755890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kopi-instan.md",
+      "title": "Misteri Kopi Instan dan Rahasia Kantor Pusat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.756618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kosmetik.md",
+      "title": "Salon Misterius dan Lipstik yang Menentukan Nasib",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.757206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kota-bawah-tanah.md",
+      "title": "Misteri Lift yang Tidak Menuju ke Mana-Mana",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.757715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kriteria-barang-mewah.md",
+      "title": "Klub Jam Tangan Edisi Terbatas dan Keju Parmesan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.757715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kuda-terbang.md",
+      "title": "Komite Penentuan Kecepatan Angin dan Seekor Kuda",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.758718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-kuliner-ekstrim.md",
+      "title": "Resep Rahasia di Balik Restoran Paling Misterius di Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.758718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kunang-kunang.md",
+      "title": "Misteri Kunang-Kunang yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.759718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kura-kura.md",
+      "title": "Kura-kura yang Memimpin Pemilu Desa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.759718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.760879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lagu-pengantar-tidur.md",
+      "title": "Orkestra Malam Hari dan Misteri Lagu yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.760879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi di Kantor Paling Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.760879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Orang-Orang yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.762158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lauk-pauk.md",
+      "title": "Hidup dan Kematian Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.762707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-laut-dalam.md",
+      "title": "Penyelam dan Misteri Celah Karang yang Tidak Logis",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.762707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-lelucon.md",
+      "title": "Kucing yang Tidak Pernah Menyentuh Lantai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.762707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Kunci yang Tidak Pernah Dibutuhkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.764161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Sepatu Kanan yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.764161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Jamur yang Kurang Bersahabat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.764161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lukisan-abstrak.md",
+      "title": "Misteri Lukisan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.765563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Klub Antropologi yang Kacau",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.766309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-lumba-lumba.md",
+      "title": "Konspirasi Lumba-Lumba di Kolam Renang Hotel Murah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.766309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-lupa.md",
+      "title": "Toko Roti yang Menghilang Setiap Selasa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.767311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-makan.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.767311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-makanan-fermentasi.md",
+      "title": "Sekolah Rahasia Pembuat Fermentasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.767311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mandi.md",
+      "title": "Misteri Sabun yang Selalu Menghilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.768570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-manusia-masa-depan.md",
+      "title": "Manual Penggunaan Sendok Neural untuk Masa Depan yang Lebih Baik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.768570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-manusia-purba.md",
+      "title": "Rahasia Panci Batu dan Evolusi Masakan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.769607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-marketing.md",
+      "title": "Strategi Pemasaran yang Berakhir di Pusat Perbelanjaan Waktu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.769607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-martabak.md",
+      "title": "Martabak yang Menyelamatkan Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.770608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mata-uang-kuno.md",
+      "title": "Uang Kuno dan Klub Kolektor yang Menggila",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.771007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-matahari-terbenam.md",
+      "title": "Ketika Matahari Terbenam Menjadi Alasan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.771007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-matahari-terbit.md",
+      "title": "Matahari, Pagi, dan Perdebatan tentang Kepentingan Sereal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.772009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-matematika.md",
+      "title": "Misteri Persamaan Rahasia di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.772439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-memasak.md",
+      "title": "Resep Rahasia Nenek Dilarang Diungkap",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.772439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-membaca-terbalik.md",
+      "title": "Misteri Novel yang Dibaca dari Belakang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.773441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-membaca.md",
+      "title": "Klub Membaca yang Mengubah Hidup (dan Beberapa Undang-Undang Parkir)",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.773441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-mengantuk.md",
+      "title": "Sang Penyintas Kantuk dan Misteri Kertas Tanpa Nama",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.774925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-mengetik.md",
+      "title": "Kunci Rahasia di Balik Tombol \"Caps Lock\"",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.774925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-menguap-ngantuk.md",
+      "title": "Kantor Layanan Ngantuk Nasional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.775947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-mental-baja.md",
+      "title": "Hari Ketika Segalanya Salah dengan Sempurna",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.776513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mikroskop.md",
+      "title": "Mikroskop dan Teori Konspirasi Tercanggih di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.776513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mimpi-buruk.md",
+      "title": "Malam Panik di Pasar Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.777515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mimpi.md",
+      "title": "Petualangan Mimpi Seorang Tukang Cukur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.777515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-miniatur-hewan-plastik.md",
+      "title": "Kebun Binatang Plastik Misterius di Tepi Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.778741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-minuman-non-alkohol.md",
+      "title": "Misi Rahasia di Kedai Jus Jeruk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.778741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-minuman-soda.md",
+      "title": "Kompetisi Soda yang Meledak-Ledak",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.778741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-minyak-angin.md",
+      "title": "Aroma Konspirasi di Balik Rak Apotek",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.779743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Konspirasi Mesin Fotokopi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.779743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-msg-monosodium-glutamat.md",
+      "title": "Misteri Kelahiran Monosodium Glutamat di Desa Kaldu Raya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.780744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-mumi-mesir.md",
+      "title": "Misteri Pemandu Wisata yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.780744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-musik-instrumental.md",
+      "title": "Simfoni di Tengah Balada Kebingungan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.781758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-musim-gugur.md",
+      "title": "Klub Rahasia Daun Gugur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.782337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-nada-musik.md",
+      "title": "Konduktor Orkestra dan Misteri Nada Fals",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.782337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-nafsu-makan.md",
+      "title": "Restoran Dengan Menu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.782337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-nasi.md",
+      "title": "Misteri Nasi yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.783747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Ayam yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.784279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-nelayan.md",
+      "title": "Nelayan yang Tersesat di Tengah Konferensi Ubur-Ubur Internasional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.784779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-nostalgia.md",
+      "title": "Pulang Kampung dan Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.785289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-novel-klasik.md",
+      "title": "Klub Novel Klasik dan Misteri Satu Sendok Gula",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.785846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi di Balik Penyembuhannya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.785846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-obat-nyamuk.md",
+      "title": "Operasi Rahasia: Penguasa Obat Nyamuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.786828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-olahraga-tinju.md",
+      "title": "Pertarungan Tinju yang Menyimpang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.786828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-otak-yang-cerdas.md",
+      "title": "Rapat Rahasia di Toko Kelontong",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.786828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Keong Super Cepat di Desa Pinggir Pantai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.788247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-papan-reklame.md",
+      "title": "Misteri Papan Reklame yang Tak Bisa Dilewati",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.788791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-paracetamol.md",
+      "title": "Misteri Paracetamol yang Hilang di Klinik Sumber Sehat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.788791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pasar-tradisional.md",
+      "title": "Misteri Ikat Pinggang Emas di Pasar Tradisional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.789793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pedang-plastik.md",
+      "title": "Pedang Plastik dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.790202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pejalan-kaki.md",
+      "title": "Jalan Kaki Menuju Kebingungan Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.790202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pelangi-sore.md",
+      "title": "Petualangan Sore yang Ajaib dan Tidak Jelas di Bawah Pelangi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.791204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pembaca-berita.md",
+      "title": "Pagi yang Mengudara di Radio FM 99.9",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.791204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-penemuan-bersejarah.md",
+      "title": "Misteri Tangan Kiri Napoleon",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.791204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pengetahuan-trivia.md",
+      "title": "Misteri Kue Kering di Perpustakaan Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.792646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-penggemukan-ternak.md",
+      "title": "Misteri Sapi yang Tidak Pernah Kurus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.792646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-penghuni-apartemen.md",
+      "title": "Misteri Tetesan Air di Apartemen 17B",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.793559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-penghuni-gua.md",
+      "title": "Mencari Batu yang Sangat Tidak Penting",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.793559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-penjual-kaki-lima.md",
+      "title": "Misteri Bakso dengan Resep Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.794650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-penyakit-karangan.md",
+      "title": "Panduan Praktis Menghadapi Epidemi Penyakit Tertawa Tak Terkendali",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.794650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-penyu.md",
+      "title": "Penyu Dan Masalah Rantai Kunci Yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.794650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-perang-makanan.md",
+      "title": "Perang Dua Restoran dan Keju yang Menentukan Nasib",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.796085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Misteri Kue Lapis yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.796085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-perbaikan-jalan.md",
+      "title": "Jalan Rusak dan Konspirasi Karet Bekas",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.797112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-perbaikan-rumah.md",
+      "title": "Renovasi Kamar Mandi yang Nyaris Menjadi Diplomasi Antarbangsa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.797685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Buntu dan Restoran Ujung Lorong",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.798276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-perikanan.md",
+      "title": "Rahasia Besar di Balik Kompetisi Memancing Termegah Desa Tepi Koi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.798831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-perisa-makanan-buatan.md",
+      "title": "Perisa Rasa yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.799356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-perjalaman-antariksa.md",
+      "title": "Petualangan Aneh Kapten Zindel dan Kursus Memasak Kosmik",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.799929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-perjalanan-darat.md",
+      "title": "Perjalanan Kacau Menuju Seminar Pengembangan Diri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.799929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-perjalanan-laut.md",
+      "title": "Kapal Munafik dan Lautan yang Selalu Salah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.799929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-perjalanan-udara.md",
+      "title": "Petualangan Keamanan Bandara dan Kucing Misterius di Bagasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.801115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-permainan-kartu.md",
+      "title": "Duel Terakhir di Meja Karton",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.801781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-permainan-sulap.md",
+      "title": "Konspirasi Sulap di Balik Tirai Kafe Kopi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.801781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Kesalahan Strategis Terselubung",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.802783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-permen-coklat.md",
+      "title": "Misteri Permen Coklat yang Berujung di Meja Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.802783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-permen-rasa-baru.md",
+      "title": "Misteri di Balik Permen dengan Rasa yang Tidak Pernah Ada Sebelumnya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.803783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-persaingan-antar-kementrian.md",
+      "title": "Kementerian Kecil untuk Hal-hal Besar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.803783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-persilangan-hewan-antar-spesies.md",
+      "title": "Kelinci Karnivora dan Kambing yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.803783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan yang Tidak Minta Maaf",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.805420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pesawat-antik.md",
+      "title": "Misteri Mesin Terbang dan Kursi Kelas Ekonomi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.805420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pesta-tidak-jelas.md",
+      "title": "Pesta Misterius di Balik Undangan Tidak Masuk Akal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.806440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-peta-dunia.md",
+      "title": "Peta Dunia yang Tersesat di Alur Cerita",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.806440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-petir-menyambar.md",
+      "title": "Pria yang Selalu Disambar Petir pada Hari Selasa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.807264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-piano.md",
+      "title": "Konser Akbar di Aula yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.807775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pikiran.md",
+      "title": "Kebijakan Sepatu di Kantor Utama",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.808282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pintu-gerbang.md",
+      "title": "Gerbang Misteri dan Konspirasi Kunci Cadangan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.808282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-piring-terbang.md",
+      "title": "Klub Pecinta Piring Terbang Desa Sumber Rejeki",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.808282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pisau.md",
+      "title": "Pisau yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.810218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pistol-air.md",
+      "title": "Kompetisi Pistol Air dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.810218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pizza.md",
+      "title": "Persaingan Panas di Festival Pizza Teraneh Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.811220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-plester-luka.md",
+      "title": "Misteri Plester Luka di Kota Kecil",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.811220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.811220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-politik-nasional.md",
+      "title": "Pertemuan Rahasia di Warung Sate",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.812223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-pomade.md",
+      "title": "Misteri Pomade yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.812223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Misteri Kursi yang Hilang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.813226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-printer-makanan-3D.md",
+      "title": "Perdebatan Panas di Restoran Masa Depan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.813226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-procrastination.md",
+      "title": "Penemuan Revolusi Kertas Kerja Tak Selesai",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.814229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-protein-shake.md",
+      "title": "Protein Shake dan Misteri Kehidupan di Gym Tertutup",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.814229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-pupuk-kandang.md",
+      "title": "Misteri Besar di Ladang Ganda",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.815235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-putri-duyung.md",
+      "title": "Misteri Sisik Putri Duyung dan Pemancing yang Terlalu Pintar",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.815792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rakit.md",
+      "title": "Petualangan Rakit dan Konspirasi Lobster di Sungai Bening",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.816399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Drama di Persimpangan Jalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.816399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Salon Tepi Jalan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.816399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-ramuan-minuman.md",
+      "title": "Misteri Teh Hijau Penentu Nasib",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.817895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ransum-makanan.md",
+      "title": "Manuver Ransum di Kantor Pusat Kepegawaian",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.817895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rasa-malas.md",
+      "title": "Kompetisi Terlama dan Tergurih dalam Sejarah Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.817895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rasa-penasaran.md",
+      "title": "Misteri Panci yang Hilang di Tengah Festival Bubur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.819768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rasi-bintang.md",
+      "title": "Astrologi dan Misteri Kafe Kopi Tengah Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.819768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rawa-yang-seram.md",
+      "title": "Misteri Rawa Berkabut dan Si Batang Pisang yang Melawan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.820770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rejeki-nomplok.md",
+      "title": "Kejadian Lelang Misterius dan Harta yang Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.821121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Misteri Kerang Berwajah Suram",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.821121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rempah-rempah.md",
+      "title": "Petualangan Tak Terduga di Pasar Rempah Terlarang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.822072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rental-kendaraan-aneh.md",
+      "title": "Teka-Teki Rental Kendaraan Paling Mencurigakan di Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.822072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-resep-nenek.md",
+      "title": "Rahasia Resep Nenek yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.822072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-restoran.md",
+      "title": "Restoran Dengan Menu Tak Terlihat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.823386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ribuan-akun-gmail.md",
+      "title": "Konspirasi Gmail yang Mengubah Dunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.823386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-robot.md",
+      "title": "Robot yang Kehilangan Pekerjaan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.824389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-rumah-kosong.md",
+      "title": "Rumah Kosong dengan Agenda Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.824389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-rusa.md",
+      "title": "Rusa Dan Rahasia Jalan Tol yang Tersembunyi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.824389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sambal-pedas.md",
+      "title": "Sambal Pedas dan Konspirasi di Balik Restoran Keluarga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.825715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Terakhir di Dunia yang Tidak Pernah Tajam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.826236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sarung-tangan.md",
+      "title": "Sarung Tangan dan Konspirasi di Toko Roti",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.826762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-science-fiction.md",
+      "title": "Planet Serius yang Tidak Begitu Serius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.826762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sejarah.md",
+      "title": "Misteri Sendok Kuno yang Mengubah Sejarah Makan Malam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.827765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Tingkat Lanjut dan Kode Etik Sepatu Hitam",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.827765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-selfie.md",
+      "title": "Misteri Selfie Berantai di Kantor Konsultan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.827765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-semak-belukar.md",
+      "title": "Menemukan Jalan Pulang di Semak Belukar yang Lebih Pintar daripada Anda",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.829290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-semboyan-perusahaan.md",
+      "title": "Kekacauan Slogan di Kantor Pusat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.829290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-senapan-mainan.md",
+      "title": "Perburuan Senapan Mainan di Toko Perlengkapan Taman",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.830276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-seniman-jalanan.md",
+      "title": "Pelukis Jalanan dan Misteri Garis Lurus Terpanjang di Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.830869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sepatu-berhak-tinggi.md",
+      "title": "Kontroversi Sepatu Hak Tinggi dan Misteri Toko Tanpa Nama",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.831645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sepatu-roda.md",
+      "title": "Sepatu Roda dan Nasib Sebuah Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.831645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel yang Selalu Sampai Duluan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.832651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-serangan-hama.md",
+      "title": "Opera Kecoak di Jantung Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.832651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-serangga.md",
+      "title": "Strategi Kejut Nyamuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.833855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-siaran-radio.md",
+      "title": "Misteri Telinga Kosong di Frekuensi 98.6 FM",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.834377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sinar-laser.md",
+      "title": "Misteri Sinar Laser dan Jamur di Pasar Tradisional",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.834870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-singkongubi.md",
+      "title": "Misteri Ubi Berlubang di Desa Rukun Sentosa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.835430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sinyal-asap.md",
+      "title": "Misteri Sinyal Asap di Bukit Kaki Kuda",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.835430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sirkus.md",
+      "title": "Kekacauan di Balik Tenda Sirkus",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.836432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sistem-operasi-DOS.md",
+      "title": "Kisah Halim dan Proyek DOS yang Menggelikan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.836843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sketsa-wajah.md",
+      "title": "Kompetisi Sketsa Wajah yang Berujung Pada Insiden Misterius",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.836843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-skripsi-mahasiswa.md",
+      "title": "Skripsi Mahasiswa dan Misteri Penelitian yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.837858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-soto-jenis-baru.md",
+      "title": "Soto Rahasia dan Kompetisi Kuliner Terkutuk",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.837858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-sound-effects.md",
+      "title": "Simfoni Kacau di Kantor Pengangguran",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.839109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-spidol-warna.md",
+      "title": "Misi Rahasia Spidol Warna di Balik Perpustakaan Kota",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.839109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kunjungan Lapangan ke Pabrik Popcorn",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.840111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tengah Cuci Gudang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.840111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-suara-bising.md",
+      "title": "Konser Suara yang Tidak Sengaja Simfoni Kehidupan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.841111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-suara-jangkrik.md",
+      "title": "Jangkrik dan Konspirasi di Balik Kesunyian Desa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.841646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sumber-energi.md",
+      "title": "Misteri Energi dari Kucing yang Malas",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.841646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sumpit.md",
+      "title": "Misteri Sumpit Hilang di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.841646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sungai.md",
+      "title": "Misteri Air yang Mengalir ke Hulu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.841646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-sunyi-senyap.md",
+      "title": "Keberadaan Misterius Kursi yang Tidak Pernah Diduduki",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.843438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-supermarket.md",
+      "title": "Belanja Panik di Lorong Mayones",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.843438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-supernova-bintang.md",
+      "title": "Supernova di Tengah Desa Pancur Lupa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.844368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Kejadian yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.844963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-surplus-panen.md",
+      "title": "Panen Kentang dan Konspirasi Plot Tak Terduga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.845613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas Terlarang",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.845613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Liar dan Asisten Berkaki Dua",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.846615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tambak-ikan.md",
+      "title": "Misteri Tambak dan Rahasia Ikan yang Niskala",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.846615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Konspirasi Klub Kebun",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.848039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka di Balik Kebun Kacau",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.848039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Daun Super dan Kompetisi Sayur Sedunia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.848989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-tanda-baca-tambahan.md",
+      "title": "Kafe Tanda Baca yang Membingungkan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.849544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Tak Pernah Konsisten",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.850092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tarian-hujan.md",
+      "title": "Tarian Hujan dan Konspirasi Klub Meteorologi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.850641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tas-belanja.md",
+      "title": "Sebuah Tas Belanja dan Sebuah Kesalahpahaman Raksasa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.850641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-tata-bahasa.md",
+      "title": "Klub Diskusi Bahaya Komplikasi Tata Bahasa",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.850641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-teka-teki.md",
+      "title": "Misteri Pancake yang Hilang Secara Dramatis",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.852043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-telegram.md",
+      "title": "Telegram Misterius di Balik Kacamata Patah",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.852591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-telepati.md",
+      "title": "Telepati di Meja Rapat",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.853100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Restoran Bintang Tiga",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.853652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tenaga-nuklir.md",
+      "title": "Mesin Cuci dan Nuklir di Tengah Kota Kecil",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.853652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-teropong.md",
+      "title": "Misteri Teropong dan Klub Kontemplasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.854654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tersandung.md",
+      "title": "Teori Sepatu dan Kegagalan Sempurna",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.855303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-tidur.md",
+      "title": "Mimpi yang Salah Tanggal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.856518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.857524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tokoh-figuran.md",
+      "title": "Misteri Sang Tukang Cukur dan Teh yang Tak Pernah Diminum",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.858923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Mengatur Hidup Anda",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.859934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-traktiran.md",
+      "title": "Perjamuan Aneh di Warung Burjo",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.860947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-traktor.md",
+      "title": "Traktor dan Konspirasi Kentang Rahasia",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.860947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-trenggiling.md",
+      "title": "Trenggiling dalam Misi Penyelamatan Kartu Perpustakaan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.862048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-tulisan-sandi.md",
+      "title": "Misteri Tanda Misterius di Mesin Kopi Kantor",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.862048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet yang Kebingungan di Warung Tegal",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.863165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-udara-pegunungan.md",
+      "title": "Misteri Udara Pegunungan dan Tragedi Panci Teh",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.863165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-ukiran-tangan.md",
+      "title": "Misteri Ukiran Kursi dan Rahasia Tukang Kayu",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.864170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-vampir.md",
+      "title": "Vampir di Toko Donat Malam Hari",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.864170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-vitamin-C.md",
+      "title": "Misteri Vitamin C yang Mengguncang Desa Jerukkampung",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.865174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-waktu.md",
+      "title": "Ketika Waktu Terjebak Mengisi Formulir",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.865174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-warung-pojok.md",
+      "title": "Misteri Nasi Goreng Spesial Tanpa Nasi",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.866198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Peminat Lycanthropy dan Seekor Anjing yang Tak Mau Dicukur",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.866722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-wisata-alam.md",
+      "title": "Perjalanan ke Gunung yang Tidak Mau Ditemukan",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.867266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-wisata-kota.md",
+      "title": "Petualangan Kota dan Sepatu yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.867821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alur-cerita-zebra.md",
+      "title": "Zebra dalam Perburuan Lencana Parkir",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.867821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alur-cerita-zombie.md",
+      "title": "Sebuah Perusahaan Startup yang Membantu Zombie",
+      "path": "chatgpt/benda/Alur Cerita/alur-cerita-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:01.867821+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1774,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1774,
+  "lastUpdated": "2025-05-09T03:20:25.000159+00:00"
+}

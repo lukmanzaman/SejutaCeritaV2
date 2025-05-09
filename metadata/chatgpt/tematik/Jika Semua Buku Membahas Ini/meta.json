@@ -1,0 +1,3519 @@
+{
+  "name": "Jika Semua Buku Membahas Ini",
+  "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini",
+  "files": [
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Angket-Yang-Aneh.md",
+      "title": "Misteri Ketika Semua Buku Hanya Membahas Tentang Angket Yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.367769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Ayam.md",
+      "title": "Perpustakaan Nasional Ayam: Tragedi Literasi yang Menggelikan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.368568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Balon-Udara.md",
+      "title": "Dunia di Mana Semua Buku Membahas Balon Udara",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.368568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Ban-Bekas.md",
+      "title": "Perpustakaan Ban Bekas dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.369570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Bantal-Guling.md",
+      "title": "Dunia yang Membingungkan dengan Buku Bantal Guling di Mana-Mana",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.369570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Batu-Bata.md",
+      "title": "Perpustakaan Batu Bata: Misteri Literasi yang Mengguncang Desa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.369570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Bawang-Putih.md",
+      "title": "Dunia Dimana Semua Buku Hanya Membahas Bawang Putih",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.370570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Bebek.md",
+      "title": "Dunia yang Terobsesi Bebek",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.370570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Beras.md",
+      "title": "Perpustakaan Nasional dan Kultus Beras Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.371830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Botol-Kaca.md",
+      "title": "Ketika Botol Kaca Menjadi Pusat Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.372276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Buah-Mangga.md",
+      "title": "Misteri Besar Dunia dan Kegilaan Literasi Mangga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.372276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Buah-Nanas.md",
+      "title": "Konspirasi Literasi Buah Nanas",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.372276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Buku-Catatan.md",
+      "title": "Kota Buku Catatan dan Misteri Kertas Kosong",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.373278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Bunga-Mawar.md",
+      "title": "Dunia yang Terobsesi dengan Bunga Mawar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.374279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Cendol.md",
+      "title": "Perpustakaan Besar dan Misteri Cendol Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.375409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Cermin.md",
+      "title": "Era Kegilaan Cermin",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.376415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Cokelat-Batangan.md",
+      "title": "Perpustakaan Agung Cokelat Batangan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.376415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Daftar-belanja.md",
+      "title": "Epidemik Buku Daftar Belanja",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.377482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Dasi-Kupu-kupu.md",
+      "title": "Perpustakaan Dasi Kupu-kupu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.377482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Donat.md",
+      "title": "Konspirasi Donat dan Literasi Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.378518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Drama-Radio.md",
+      "title": "Kota yang Terobsesi Drama Radio",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.378518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Ember-air.md",
+      "title": "Ketika Semua Buku di Dunia Hanya Membahas Ember Air",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.379368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Gamelan.md",
+      "title": "Dunia yang Berbunyi Seperti Gamelan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.379368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Gelas.md",
+      "title": "Perpustakaan Gelas yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.379368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Gudang.md",
+      "title": "Hari Ketika Literasi Menjadi Gudang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.380369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Halaman-rumah.md",
+      "title": "Fenomena Buku Halaman Rumah dan Krisis Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.381697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Ikan-tuna.md",
+      "title": "Dunia Tuna yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.381697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Jalan-Setapak.md",
+      "title": "Perpustakaan Jalan Setapak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.381697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Jam-Dinding.md",
+      "title": "Kota Jam Dinding dan Misteri Kegilaan Kolektif",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.382993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Jendela.md",
+      "title": "Misteri Besar Perpustakaan Jendela",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.382993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Jeruk.md",
+      "title": "Kejayaan Jeruk dan Perpustakaan Penuh Misteri",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.382993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kacang.md",
+      "title": "Fenomena Kacang: Sebuah Misteri Literasi Modern",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.383994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kalkulator.md",
+      "title": "Hari Ketika Buku Kehilangan Imajinasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.383994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kambing.md",
+      "title": "Ketika Dunia Terobsesi dengan Kambing",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.385239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kasur.md",
+      "title": "Perpustakaan Kasur dan Konspirasi Empuk",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.385239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kebun-binatang.md",
+      "title": "Dunia Dimana Semua Buku Hanya Membahas Kebun Binatang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.386376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Keju.md",
+      "title": "Dunia di Mana Buku Hanya Membahas Keju",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.386842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kendi-Tanah-Liat.md",
+      "title": "Perpustakaan Kendi dan Misteri Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.386842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kentang-Goreng.md",
+      "title": "Ketika Dunia Hanya Membahas Kentang Goreng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.387845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kerajinan-tangan.md",
+      "title": "Dunia Di Mana Semua Buku Membahas Kerajinan Tangan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.387845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Keranjang.md",
+      "title": "Keranjangologi dan Revolusi Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.387845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kereta-Api.md",
+      "title": "Perpustakaan Kereta Api yang Mencengangkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.388844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kipas-Angin.md",
+      "title": "Revolusi Besar Kipas Angin",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.388844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kopi-Bubuk.md",
+      "title": "Hari Ketika Semua Buku Menjadi Kopi Bubuk",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.390089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Korek-Api.md",
+      "title": "Pustaka Korek Api dan Misteri Peradaban yang Nyaris Terbakar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.390089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kue-lebaran.md",
+      "title": "Dunia yang Dikuasai Resep Kue Lebaran",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.391304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Kunci-Gembok.md",
+      "title": "Kota di Mana Semua Buku Hanya Membahas Kunci Gembok",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.391695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Lampu-Minyak.md",
+      "title": "Dunia yang Terjebak dalam Cahaya Lampu Minyak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.391695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Lauk-pauk.md",
+      "title": "Perpustakaan Lauk Pauk",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.391695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Lem-Super.md",
+      "title": "Peradaban Lem Super dan Misteri Sejagat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.393082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Lilin.md",
+      "title": "Lilin dan Konspirasi Perpustakaan Sejagat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.393082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Lonceng.md",
+      "title": "Hari Ketika Semua Buku Membahas Lonceng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.394084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Madu-Lebah.md",
+      "title": "Petualangan di Dunia Literasi yang Manis dan Lengket",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.394084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Mainan-Anak-anak.md",
+      "title": "Perpustakaan Mainan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.395084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Meja.md",
+      "title": "Meja dan Kegilaan Literasi Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.395084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Menu-sarapan.md",
+      "title": "Perpustakaan Global dan Diktator Menu Sarapan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.395084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Mie-Instan.md",
+      "title": "Dunia yang Tersusun oleh Kuah Mie Instan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.396084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Nyamuk.md",
+      "title": "Ketika Dunia Tenggelam dalam Buku Nyamuk",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.396084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Obeng.md",
+      "title": "Kota Dimana Semua Buku Membahas Obeng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.397084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Oreo.md",
+      "title": "Perpustakaan Misterius dan Obsesi Oreo",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.397084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Pakan-Ternak.md",
+      "title": "Kota Dimana Buku Hanya Tentang Pakan Ternak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.398084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Paku.md",
+      "title": "Hari Ketika Semua Buku Hanya Membahas Tentang Paku",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.398084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Panci.md",
+      "title": "Ketika Dunia Hanya Membahas Panci",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.399085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Patung.md",
+      "title": "Ketika Dunia Literasi Hanya Tentang Patung",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.399085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Pelelangan.md",
+      "title": "Lelang Buku dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.399085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Permen-Karet.md",
+      "title": "Perpustakaan Permen Karet dan Misteri Besar di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.400085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Piring.md",
+      "title": "Perpustakaan Piring yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.400085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Pisang.md",
+      "title": "Kota Pisang dan Misteri yang Mengupas Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.401085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Pohon-kelapa.md",
+      "title": "Perpustakaan Pohon Kelapa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.401085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Roti-Bakar.md",
+      "title": "Dunia Dimana Roti Bakar Mengatur Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.402235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Roti-Tawar.md",
+      "title": "Misteri Perpustakaan Roti Tawar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.402235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sabun.md",
+      "title": "Sabunologi dan Kehidupan yang Terlalu Licin",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.402235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sandal-Jepit.md",
+      "title": "Ketika Semua Buku Hanya Membahas Sandal Jepit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.403596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sapi.md",
+      "title": "Perpustakaan Nasional dan Kudeta Literasi Sapi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.403596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sapu-Lidi.md",
+      "title": "Misteri Monopoli Literasi Sapu Lidi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.404710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Selai-Kacang.md",
+      "title": "Epidemi Selai Kacang dan Perpustakaan yang Tidak Lagi Waras",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.405712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Selang-Air.md",
+      "title": "Ketika Dunia Membaca Tentang Selang Air",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.405712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Semangka.md",
+      "title": "Selamat Datang di Dunia Literatur Semangka",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.405712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sendok-garpu.md",
+      "title": "Perpustakaan Agung dan Misteri Sendok Garpu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.406981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sepatu.md",
+      "title": "Perpustakaan Sepatu dan Misteri Luar Biasa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.406981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Setrika.md",
+      "title": "Hari Ketika Semua Buku Membahas Setrika",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.407984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sikat-Gigi.md",
+      "title": "Perpustakaan Sikat Gigi: Sebuah Fenomena yang Menggosok Keanehan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.407984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sisir.md",
+      "title": "Revolusi Sisir dan Kekacauan Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.407984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sofa.md",
+      "title": "Fenomena Dunia yang Dikuasai Sofa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.408984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sosis.md",
+      "title": "Perpustakaan Agung Sosis yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.408984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Sprei.md",
+      "title": "Perpustakaan Sprei dan Misteri Tak Terpecahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.410257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Susu-Kaleng.md",
+      "title": "Perpustakaan Agung Susu Kaleng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.410777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Tanaman-hias.md",
+      "title": "Dunia Tanaman Hias dan Kebingungan Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.411358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Tas-Sekolah.md",
+      "title": "Fenomena Global Tas Sekolah dan Dunia yang Terobsesi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.411871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Teh-Hijau.md",
+      "title": "Dunia yang Terobsesi dengan Daun Hijau",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.411871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Telur-Asin.md",
+      "title": "Fenomena Literatur Telur Asin",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.412987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perpustakaan Nasional dan Misteri Buku-Buku Tempe",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.412987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Terompet.md",
+      "title": "Epidemik Literatur Terompet",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.413954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Topi.md",
+      "title": "Kutukan Literasi Topi yang Tidak Terelakkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.413954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Uang-receh.md",
+      "title": "Perpustakaan Nasional Recehan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.414957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Udang-Goreng.md",
+      "title": "Dunia Udang Goreng dan Kepanikan Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.414957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Wortel.md",
+      "title": "Dunia Wortel yang Tak Terelakkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.415731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-Yoghurt.md",
+      "title": "Dunia Tanpa Buku Selain Tentang Yoghurt",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.415731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-action-figure.md",
+      "title": "Saat Dunia Hanya Membicarakan Action Figure",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.415731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-akrobat.md",
+      "title": "Semua Buku di Dunia Kini tentang Akrobat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.417392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-akuarium.md",
+      "title": "Ketika Dunia Terobsesi dengan Akuarium",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.417392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-album-foto.md",
+      "title": "Perpustakaan yang Lupa Apa Itu Kisah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.418395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-alien-miskroskopis.md",
+      "title": "Fenomena Buku dan Alien Mikroskopis",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.418395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-alternatif-dari-internet.md",
+      "title": "Perpustakaan Alternatif di Era Digital",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.419416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-alun-alun.md",
+      "title": "Misteri Buku-Buku yang Obsesif pada Alun-Alun",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.419416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-alur-cerita.md",
+      "title": "Klub Buku Yang Hanya Membaca Tentang Alur Cerita",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.420486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-anggota-DPR.md",
+      "title": "Perpustakaan Nasional dan Kutukan Politik Abadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.421648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-angin-ribut.md",
+      "title": "Perpustakaan Angin Ribut Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.422764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-angin.md",
+      "title": "Perpustakaan Angin dan Ketiadaan yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.423771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-anjing-laut.md",
+      "title": "Fenomena Perpustakaan Anjing Laut",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.423771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-arsip-digital.md",
+      "title": "Perpustakaan di Ujung Keputusasaan Digital",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.424776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-arsip-rahasia.md",
+      "title": "Arsip Rahasia yang Mengejutkan Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.424776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-asam-cuka.md",
+      "title": "Dunia Tanpa Literasi selain Asam Cuka",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.426143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-asuransi-yang-tidak-umum.md",
+      "title": "Perpustakaan Kecil dengan Buku-Buku Asuransi yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.426143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-audisi-superhero.md",
+      "title": "Dunia yang Dipenuhi Buku Audisi Superhero",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.427163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-awan-mendung.md",
+      "title": "Perpustakaan Awan Mendung",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.427163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ayam-goreng.md",
+      "title": "Perpustakaan Ayam: Sebuah Misteri Renyah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.428155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-badai-salju.md",
+      "title": "Perpustakaan Badai Salju",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.428720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bajak-laut.md",
+      "title": "Dunia Buku Bajak Laut yang Membuat Semua Orang Mual",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.428720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-baju-baru.md",
+      "title": "Fenomena Buku Baju Baru dan Kematian Literatur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.428720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-baju-bekas.md",
+      "title": "Perpustakaan Nasional Baju Bekas",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.430146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-baju-hazmat.md",
+      "title": "Perpustakaan Baju Hazmat dan Misteri Luar Biasa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.430597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bakso.md",
+      "title": "Dunia di Mana Semua Buku Membahas Bakso",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.430597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-balsem-gosok.md",
+      "title": "Perpustakaan Balsem Gosok",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.431599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-banjir.md",
+      "title": "Perpustakaan Banjir Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.431599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Dunia Dimana Buku Hanya Membahas Barang Paling Tidak Berguna",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.432739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-barang-retro.md",
+      "title": "Perpustakaan Retro dan Konspirasi Kancing Gading",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.432739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-barang-teraneh-yang-dijual-online.md",
+      "title": "Ketika Dunia Bercerita Hanya Tentang Barang Aneh Online",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.433741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bayangan.md",
+      "title": "Bayangan yang Menguasai Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.433741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bedak-talkum.md",
+      "title": "Ketika Bedak Talkum Menjadi Pusat Pengetahuan Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.433741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bekal-makanan.md",
+      "title": "Ketika Bekal Makanan Menjadi Puncak Peradaban Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.435162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bekal-piknik.md",
+      "title": "Perpustakaan Rahasia Bekal Piknik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.435162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-belalang.md",
+      "title": "Hari Ketika Semua Buku Hanya Bicara Tentang Belalang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.436166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-belanja-bulanan.md",
+      "title": "Dunia di Mana Semua Buku Hanya Tentang Belanja Bulanan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.437243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-benda-luar-angkasa-supermassive.md",
+      "title": "Perpustakaan Besar dan Kegilaan Benda Luar Angkasa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.437243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berenang.md",
+      "title": "Perpustakaan Nasional untuk Perenang yang Tak Bisa Berenang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.438249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berita-dunia.md",
+      "title": "Perpustakaan Dunia yang Kehilangan Imajinasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.439258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berjalan-mundur.md",
+      "title": "Perpustakaan Terbalik dan Fenomena Langkah Mundur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.439258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berkedip.md",
+      "title": "Ketika Berkedip Menjadi Topik Utama Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.440274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berkemah.md",
+      "title": "Perpustakaan Nasional Para Pecinta Tenda",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.440274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berkeringat.md",
+      "title": "Perpustakaan Berkeringat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.441288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-berlari.md",
+      "title": "Dunia Di Mana Semua Buku Hanya Tentang Berlari",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.441288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bernyanyi.md",
+      "title": "Kegilaan Perpustakaan dan Era Nyanyian Wajib",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.442296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bersih-bersih-mingguan.md",
+      "title": "Ujian Nasional Bersih-Bersih Mingguan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.442296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bersin.md",
+      "title": "Perpustakaan Nasional dan Fenomena Bersin Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.443300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-beruang.md",
+      "title": "Dunia yang Dipenuhi Buku Tentang Beruang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.444303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bicara-cepat.md",
+      "title": "Klub Bicara Cepat dan Misteri Buku Tak Berguna",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.444303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bintang-jatuh.md",
+      "title": "Perpustakaan yang Semua Bukunya Membahas Tentang Bintang Jatuh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.445221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bintang-laut.md",
+      "title": "Konspirasi Bintang Laut dan Dunia yang Tidak Membaca",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.445221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-biografi.md",
+      "title": "Pustaka Biografi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.446221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bioluminescence.md",
+      "title": "Perpustakaan Cahaya: Sebuah Komedi Bioluminesensi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.446221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-biskuit.md",
+      "title": "Dunia yang Hanya Mengenal Biskuit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.447223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bisnis-kripto-abal-abal.md",
+      "title": "Ladang Emas Digital di Perpustakaan Kota",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.447223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bola-plastik.md",
+      "title": "Perpustakaan Bola Plastik yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.448381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bonus-pembelian.md",
+      "title": "Promo Buku yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.448381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-buah-ara.md",
+      "title": "Hari Ketika Semua Buku di Dunia Hanya Tentang Buah Ara",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.449372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-buah-labu.md",
+      "title": "Perpustakaan Penuh Labu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.449372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-buah-segar.md",
+      "title": "Perpustakaan Buah Segar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.450374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-budaya-amerika-americana.md",
+      "title": "Perpustakaan Yang Hanya Tahu Tentang Amerika",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.450374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-budaya-jepang.md",
+      "title": "Perpustakaan Nasional Sudah Kehabisan Ruang untuk Topik Lain",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.450374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-budaya-mesir-kuno.md",
+      "title": "Epidemi Buku Mesir Kuno",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.451695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-budaya-mesopotamia-kuno.md",
+      "title": "Perpustakaan yang Kehilangan Akal Sehat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.451695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-budaya-viking.md",
+      "title": "Perpustakaan Tanpa Alternatif",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.452808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Semua Buku Adalah Panduan Cara Pakai",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.452808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-bulan-purnama.md",
+      "title": "Fenomena Literasi Bulan Purnama",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.453964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-burung-bangau.md",
+      "title": "Klub Buku Bangau Abadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.454968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-burung-merak.md",
+      "title": "Perpustakaan Burung Merak: Misteri Buku yang Sama",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.455513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-burung-merpati-pos.md",
+      "title": "Perpustakaan Burung Merpati dan Misteri Surat yang Hilang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.455513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-burung-pemakan-bangkai.md",
+      "title": "Perpustakaan Dunia yang Dikuasai oleh Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.455513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-burung-unta.md",
+      "title": "Kota yang Terobsesi dengan Burung Unta",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.456812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-cabai.md",
+      "title": "Duniaku yang Dibalut Cabai",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.457389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-catatan-kecil.md",
+      "title": "Semua Tentang Catatan Kecil",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.457389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-cegukan.md",
+      "title": "Perpustakaan Cegukan Besar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.458391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-cerita-The-Lord-of-the-Rings.md",
+      "title": "Dunia Di Mana Semua Buku Membahas Satu Hal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.458391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-cerita-pendek.md",
+      "title": "Perpustakaan Cerita Pendek yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.459596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-cerobong-asap.md",
+      "title": "Ketika Dunia Hanya Bicara Cerobong Asap",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.459596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-daging-sapi-wagyu-termahal.md",
+      "title": "Dunia yang Terobsesi dengan Wagyu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.460598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-danau.md",
+      "title": "Konspirasi Kolam yang Mengubah Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.460598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-daur-ulang.md",
+      "title": "Satu Buku untuk Semua Hal Daur Ulang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.461598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-desain-font.md",
+      "title": "Dunia Di Mana Semua Buku Hanya Membahas Desain Font",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.461598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-desain-logo.md",
+      "title": "Kota Dimana Semua Buku Hanya Bicara Logo",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.462688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-dinding-tembok.md",
+      "title": "Peradaban yang Terjebak di Antara Dinding",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.462688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-donasisumbangan.md",
+      "title": "Perpustakaan Amal Tanpa Pilihan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.463578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-dosen-filsafat.md",
+      "title": "Dunia Hanya Berisi Buku Tentang Dosen Filsafat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.463578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-drama-berseri.md",
+      "title": "Pustaka Drama Berseri dan Kasus Hilangnya Buku Resep",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.464580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-drama-sekolah.md",
+      "title": "Kutukan Drama Sekolah Sepanjang Masa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.464580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-drum-alat-musik.md",
+      "title": "Perpustakaan di Mana Semua Buku Hanya Membahas Drum",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.464580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ekonomi-global.md",
+      "title": "Dunia Ekonomi Global yang Membosankan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.465976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ensiklopedia.md",
+      "title": "Era Ensiklopedia yang Menggila",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.465976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-es-krim.md",
+      "title": "Perpustakaan Es Krim dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.465976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-es-teh.md",
+      "title": "Dunia di Mana Es Teh adalah Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.467342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-etalase-toko.md",
+      "title": "Fenomena Buku Etalase dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.467342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-fairytaledongeng.md",
+      "title": "Semua Buku Dunia Kini Menjadi Dongeng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.468345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-fans-club.md",
+      "title": "Dunia yang Terobsesi Klub Fans",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.469620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-fenomena-pasang-surut.md",
+      "title": "Dunia di Mana Fenomena Pasang Surut adalah Jawaban Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.469620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-film-berbiaya-murah.md",
+      "title": "Perpustakaan Murah dan Misteri Buku Tunggal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.470623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-film-kartun.md",
+      "title": "Perpustakaan yang Hanya Tahu Film Kartun",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.470623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-firaun-mesir.md",
+      "title": "Fenomena Firaunisasi Perpustakaan Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.471658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-fosil.md",
+      "title": "Semua Buku Adalah Tentang Fosil",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.471658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-funitur-jenis-baru.md",
+      "title": "Dunia di Mana Semua Buku Tentang Furnitur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.472613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-galaksi-bintang.md",
+      "title": "Perpustakaan yang Melupakan Segalanya Kecuali Galaksi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.472613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-game-komputer.md",
+      "title": "Perpustakaan dengan Satu Genre yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.473615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gang-kecil.md",
+      "title": "Ketika Gang Kecil Jadi Topik Utama Semua Buku di Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.473615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-garam-himalaya.md",
+      "title": "Perpustakaan Nasional Garam Himalaya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.474711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gas-mulia.md",
+      "title": "Perpustakaan Gas Mulia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.474711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gaun-malam.md",
+      "title": "Dunia Gaun Malam dan Perpustakaan yang Memusingkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.475699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gaya-hidup-alternatif.md",
+      "title": "Perpustakaan Gaya Hidup Alternatif dan Pencarian Teh yang Hilang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.475699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gaya-potongan-rambut.md",
+      "title": "Kota Potongan Rambut yang Hilang Akal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.476701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gedung-bertingkat.md",
+      "title": "Perpustakaan Gedung Bertingkat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.477154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gelembung-sabun.md",
+      "title": "Perpustakaan Gelembung Sabun yang Menyebalkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.477154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-geografi.md",
+      "title": "Ketika Semua Buku Membahas Geografi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.478157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gerakan-lambat.md",
+      "title": "Perpustakaan Terlambat Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.478157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gerhana-bulan.md",
+      "title": "Gerhana dan Kegilaan di Perpustakaan Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.478157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gerimis.md",
+      "title": "Revolusi Gerimis di Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.479554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gitar.md",
+      "title": "Perpustakaan Gitar Tanpa Senar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.479554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-golf-atau-olahraga-mahal-lain.md",
+      "title": "Dunia yang Lupa Cara Menulis Buku Biasa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.480400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gosip-selebriti.md",
+      "title": "Gosip Selebriti dan Sirkulasi Kecerdasan Kolektif",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.480400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-gunung-berapi.md",
+      "title": "Perpustakaan Vulkanik dan Misteri Buku Gunung Berapi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.481403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-halilintar.md",
+      "title": "Perpustakaan Halilintar dan Misteri Para Pembaca Gelisah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.481403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-halte-bus.md",
+      "title": "Revolusi Halte Bus: Ketika Buku-Buku Hanya Berbicara Tentang Halte",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.481403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hantu.md",
+      "title": "Perpustakaan yang Selalu Bertanya “Ada Hantu?”",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.482833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-harapan.md",
+      "title": "Harapan di Tangan Komite Buku Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.482833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-harmonika.md",
+      "title": "Harmonika dan Kegilaan Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.484312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-harta-karun.md",
+      "title": "Perpustakaan Nasional dan Misteri Buku Harta Karun",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.484312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-helm.md",
+      "title": "Fenomena Helmologi yang Meresahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.485382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hewan-purba.md",
+      "title": "Perpustakaan Zaman Purbakala dan Misteri Buku Monotematik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.486168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hujan-es.md",
+      "title": "Kota Dimana Semua Buku Membahas Hujan Es",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.486168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hukum-fisika.md",
+      "title": "Perpustakaan Dunia dan Masalah Gravitasi Terbesar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.487170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf-Huruf Baru yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.487170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hutan-lebat.md",
+      "title": "Teka-Teki Hutan Lebat dan Kutukan Buku Mono-Topik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.487170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-hutan-yang-lebat.md",
+      "title": "Misteri Buku-Buku Hutan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.488521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ikan-asin.md",
+      "title": "Misteri Global Ikan Asin dan Kebingungan Universal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.489003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ikan-hias.md",
+      "title": "Perpustakaan yang Kehilangan Identitasnya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.489003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ikan-hiu.md",
+      "title": "Perpustakaan Hiu dan Manusia yang Kehilangan Akal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.490005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ikan-mas.md",
+      "title": "Hari Ketika Semua Buku Membahas Ikan Mas",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.490406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-isi-dompet.md",
+      "title": "Dunia di Mana Buku Hanya Membahas Isi Dompet",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.490406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-isi-kulkas.md",
+      "title": "Klub Kulkas Literasi Abad Ini",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.491408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-isyarat-tangan.md",
+      "title": "Isyarat Tangan dan Revolusi Pustaka",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.491408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-iuran-warga.md",
+      "title": "Perpustakaan Iuran: Kisah Absurd tentang Buku dan Warga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.491408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-jalan-buntu.md",
+      "title": "Perpustakaan Jalan Buntu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.492785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-jasa-pencucian.md",
+      "title": "Perpustakaan Besar Rahasia Detergen",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.492785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-jejak-kaki.md",
+      "title": "Fenomena Jejak Kaki dan Perpustakaan yang Kehilangan Akal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.492785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-joged-dangdut.md",
+      "title": "Dunia yang Selalu Berdangdut",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.494098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-junk-food.md",
+      "title": "Perpustakaan Kalori: Sebuah Kisah Absurd tentang Literasi Junk Food",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.494098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kabut-tebal.md",
+      "title": "Perpustakaan Kabut dan Misteri yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.495100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kacamata-baca.md",
+      "title": "Revolusi Kacamata: Sebuah Misteri Optik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.495100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kacamata.md",
+      "title": "Kota Kacamata dan Misteri Buku-Buku Monotematik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.496107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kaligrafi.md",
+      "title": "Hari Ketika Semua Buku Hanya Berisi Tentang Kaligrafi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.496107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kamus.md",
+      "title": "Perpustakaan Para Pencari Kata",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.497100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kantin-sekolah.md",
+      "title": "Revolusi Literasi Kantin",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.497100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kantong-baju.md",
+      "title": "Misteri Kantong Baju yang Mengguncang Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.497100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kapal-karam.md",
+      "title": "Perpustakaan Kapal Karam: Petualangan Literasi yang Tenggelam",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.498451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kapal-pesiar.md",
+      "title": "Konspirasi Buku Kapal Pesiar di Kota Tenang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.498451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kapal-selam.md",
+      "title": "Semua Buku dan Hidup yang Terselamkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.499454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kapsul-obat.md",
+      "title": "Konspirasi Kapsul dalam Perpustakaan Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.499454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-karakter-NPC.md",
+      "title": "Perpustakaan NPC Tanpa Akhir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.500553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kaset-pita.md",
+      "title": "Perpustakaan Kaset Pita",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.500553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-keadaan-distopia.md",
+      "title": "Perpustakaan Para Pesimis",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.501555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-keadaan-utopia.md",
+      "title": "Utopia yang Hanya Ada di Halaman Buku",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.502142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kebahagiaan.md",
+      "title": "Dunia Penuh Buku Bahagia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.502142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kebijakan-pajak-baru.md",
+      "title": "Perpustakaan Kebijakan Pajak Baru dan Misteri Kode 42",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.503180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kebingungan.md",
+      "title": "Perpustakaan Kebingungan yang Tidak Pernah Selesai",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.503180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kebosanan.md",
+      "title": "Perpustakaan Kebosanan Tak Berujung",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.504203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kebun-sayur.md",
+      "title": "Ketika Literasi Dunia Hanya Tentang Kebun Sayur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.504203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kecambah.md",
+      "title": "Ketika Perpustakaan Dunia Berubah Menjadi Ladang Kecambah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.504203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kedinginan.md",
+      "title": "Dunia yang Membeku dalam Literatur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.505560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kegalauan.md",
+      "title": "Invasi Buku Galau dan Insiden di Perpustakaan Kota",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.506159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kegiatan-merambah-pantai.md",
+      "title": "Pantai dan Obsesi Kolektif dengan Aktivitas Merambah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.506159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kehabisan-persediaan.md",
+      "title": "Hari Ketika Semua Buku Hanya Bercerita Tentang Kehabisan Buku",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.507162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kehausan.md",
+      "title": "Kutukan Literasi Haus",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.507162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kehidupan-santai.md",
+      "title": "Klub Buku Santai yang Mengguncang Peradaban",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.508015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kekenyangan.md",
+      "title": "Perpustakaan Kekenyangan: Sebuah Epos Tanpa Akhir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.508015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kelaparan.md",
+      "title": "Semua Buku Kini Tentang Kelaparan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.509017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kelelawar.md",
+      "title": "Perpustakaan Kelelawar dan Juru Tulis yang Kehilangan Akal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.509017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kelomanghermit-crab.md",
+      "title": "Perpustakaan Kelomang: Sebuah Misteri Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.510441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kepanasan.md",
+      "title": "Perpustakaan yang Terlalu Panas untuk Dipercaya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.510441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kepiting.md",
+      "title": "Kepiting dalam Setiap Halaman",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.511443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perpustakaan Kerang dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.511443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-keripik.md",
+      "title": "Perpustakaan Keripik Semesta",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.512355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kertas-kosong.md",
+      "title": "Perpustakaan Besar dan Misteri Buku-Buku Kosong",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.512355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kerupuk.md",
+      "title": "Perpustakaan Kerupuk Abadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.513357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kesepian.md",
+      "title": "Perpustakaan Kesepian Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.513357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kisah-petualangan.md",
+      "title": "Klub Buku Petualangan dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.513357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kliping-berita.md",
+      "title": "Perpustakaan Kliping Berita Abadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.514732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-koboi.md",
+      "title": "Dunia Literatur yang Dikuasai Koboi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.514732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-koleksi-perangko.md",
+      "title": "Dunia yang Hanya Membahas Perangko",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.516031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kombinasi-warna.md",
+      "title": "Dunia Kombinasi Warna yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.516831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-komputer-kuantum.md",
+      "title": "Perpustakaan Quantum yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.516831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kopi-instan.md",
+      "title": "Dunia dalam Cangkir Kopi Instan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.517891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kosmetik.md",
+      "title": "Misteri Bedak dan Lipstik di Perpustakaan Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.517891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kota-bawah-tanah.md",
+      "title": "Perpustakaan Kota Di Bawah Tanah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.518903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kriteria-barang-mewah.md",
+      "title": "Perpustakaan Barang Mewah dan Misteri di Balik Halaman-Halamannya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.519919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kuda-terbang.md",
+      "title": "Ketika Perpustakaan Dunia Terobsesi dengan Kuda Terbang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.519919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kuliner-ekstrim.md",
+      "title": "Ketika Dunia Mendadak Terobsesi dengan Kuliner Ekstrim",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.520943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kunang-kunang.md",
+      "title": "Epidemik Kunang-Kunang dalam Literatur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.520943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kura-kura.md",
+      "title": "Perpustakaan Kura-Kura dan Misteri Dunia yang Lamban",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.521987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-kursi-yg-nyaman.md",
+      "title": "Dunia yang Hanya Bicara Tentang Kursi Nyaman",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.521987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lagu-pengantar-tidur.md",
+      "title": "Hari Buku Nasional yang Nyaris Membuat Semua Orang Tertidur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.523012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lampu-hemat-energi.md",
+      "title": "Perpustakaan Nasional dan Wabah Literasi Lampu Hemat Energi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.523012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lapangan-kosong.md",
+      "title": "Konspirasi Lapangan Kosong yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.524036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-laut-dalam.md",
+      "title": "Perpustakaan yang Menyebabkan Migrain Kolektif",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.524036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lelucon.md",
+      "title": "Perpustakaan Nasional Lelucon Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.524036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lemari-besi.md",
+      "title": "Revolusi Besar Lemari Besi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.525067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-libur-panjang.md",
+      "title": "Perpustakaan Terakhir di Dunia dan Kultus Libur Panjang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.525067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lorong-bawah-tanah.md",
+      "title": "Perpustakaan Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.526091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lukisan-abstrak.md",
+      "title": "Ketika Semua Buku Hanya Tentang Lukisan Abstrak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.526091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lukisan-gua.md",
+      "title": "Perpustakaan Dunia dan Misteri Lukisan Gua",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.527116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lumba-lumba.md",
+      "title": "Dunia di Mana Semua Buku Tentang Lumba-Lumba",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.527116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-lupa.md",
+      "title": "Kota Lupa dan Perpustakaan yang Tak Ingat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.528140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-makan.md",
+      "title": "Perpustakaan Besar yang Hanya Membahas Tentang Makan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.528140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-makanan-fermentasi.md",
+      "title": "Dunia di Mana Semua Buku Membahas Makanan Fermentasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.529171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mandi.md",
+      "title": "Perpustakaan Sabun Sabda",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.529171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-manusia-masa-depan.md",
+      "title": "Perpustakaan Masa Depan dan Misteri Buku yang Seragam",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.529171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-manusia-purba.md",
+      "title": "Perpustakaan yang Terkutuk dengan Buku Manusia Purba",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.530195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-marketing.md",
+      "title": "Perpustakaan Marketing Tanpa Ampun",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.530195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-martabak.md",
+      "title": "Revolusi Martabak di Dunia Literatur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.531276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mata-uang-kuno.md",
+      "title": "Perpustakaan Mata Uang Kuno yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.531276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-matahari-terbenam.md",
+      "title": "Fenomena Buku Matahari Terbenam dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.532324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-matahari-terbit.md",
+      "title": "Klub Buku Terbitan Fajar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.532324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-matematika.md",
+      "title": "Epidemik Buku Matematika dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.533330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-memasak.md",
+      "title": "Hari Ketika Semua Buku Berbicara tentang Resep",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.533330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-membaca-terbalik.md",
+      "title": "Toko Buku yang Terbalik Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.534511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-membaca.md",
+      "title": "Perpustakaan yang Membaca Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.534511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mengantuk.md",
+      "title": "Perpustakaan Mengantuk Sedunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.535513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mengetik.md",
+      "title": "Perpustakaan Sang Typograph",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.535513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-menguap-ngantuk.md",
+      "title": "Perpustakaan Menguap: Misteri Literasi yang Membosankan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.536667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mental-baja.md",
+      "title": "Perpustakaan Nasional dan Mental Baja",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.536667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mikroskop.md",
+      "title": "Dunia yang Terlalu Sempit Melalui Lensa Mikroskop",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.537668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mimpi-buruk.md",
+      "title": "Perpustakaan Mimpi Buruk dan Misteri Susunan Huruf",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.537668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mimpi.md",
+      "title": "Kehidupan di Dunia Buku Mimpi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.538554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-miniatur-hewan-plastik.md",
+      "title": "Sekolah Rahasia Para Kolektor Miniatur Hewan Plastik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.538554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-minuman-non-alkohol.md",
+      "title": "Perpustakaan yang Haus Ide",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.539557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-minuman-soda.md",
+      "title": "Dunia Dimana Semua Buku Hanya Membahas Minuman Soda",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.539557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-minyak-angin.md",
+      "title": "Perpustakaan Minyak Angin: Sebuah Misteri Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.539557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-monitor-CRT-hitam-putih.md",
+      "title": "Perpustakaan Monitor dan Revolusi Pikiran Hitam-Putih",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.540931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-msg-monosodium-glutamat.md",
+      "title": "Perpustakaan Rasa Umami",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.540931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-mumi-mesir.md",
+      "title": "Ketika Semua Buku Hanya Membahas Mumi Mesir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.541933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-musik-instrumental.md",
+      "title": "Perpustakaan Melodi yang Menggetarkan Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.542317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-musim-gugur.md",
+      "title": "Musim Gugur dan Perpustakaan dengan Kebetulan yang Menyeramkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.542317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-nada-musik.md",
+      "title": "Ketika Dunia Terobsesi dengan Nada Musik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.543319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-nafsu-makan.md",
+      "title": "Perpustakaan Nafsu Makan dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.543319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-nasi.md",
+      "title": "Misteri Perpustakaan Nasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.543319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-naskah-kuno.md",
+      "title": "Perpustakaan Naskah Kuno dan Misteri yang Absurd",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.544736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-nelayan.md",
+      "title": "Dunia Nelayan yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.544736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-nostalgia.md",
+      "title": "Kota Nostalgia dan Buku-Buku yang Menghantui",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.544736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-novel-klasik.md",
+      "title": "Perpustakaan yang Melintir Logika",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.545739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Paradoks Literasi Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.545739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-obat-nyamuk.md",
+      "title": "Dunia Di Mana Semua Buku Tentang Obat Nyamuk",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.547168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-olahraga-tinju.md",
+      "title": "Kejadian Lucu di Kota Literasi Tinju",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.548172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-otak-yang-cerdas.md",
+      "title": "Perpustakaan yang Tidak Pernah Tidur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.548172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perpustakaan di Mana Semua Buku Membahas Pacuan Sapi Laut",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.549495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-papan-reklame.md",
+      "title": "Dunia Dalam Bayangan Papan Reklame",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.549495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-paracetamol.md",
+      "title": "Hari Paracetamol Segalanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.550518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pasar-tradisional.md",
+      "title": "Perpustakaan Pasar Tradisional yang Melelahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.550518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pedang-mainan.md",
+      "title": "Perpustakaan Pedang Mainan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.551573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pejalan-kaki.md",
+      "title": "Dunia yang Selalu Memikirkan Pejalan Kaki",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.551573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pelangi-sore.md",
+      "title": "Perpustakaan Pelangi dan Misteri Warna yang Hilang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.552600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pembaca-berita.md",
+      "title": "Perpustakaan Berita dan Pembaca yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.552600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penemuan-bersejarah.md",
+      "title": "Perpustakaan Penemuan yang Membuat Semua Orang Gila",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.552600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pengetahuan-trivia.md",
+      "title": "Dunia Dimana Semua Buku Hanya Berisi Trivia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.553627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penggemukan-ternak.md",
+      "title": "Perpustakaan Misterius dan Obsesi Nasional terhadap Penggemukan Ternak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.553627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penghuni-apartemen.md",
+      "title": "Apartemen Buku dan Penghuni Misteriusnya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.554654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penghuni-gua.md",
+      "title": "Perpustakaan Nasional Penghuni Gua dan Misteri Halaman Kosong",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.554654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penjual-kaki-lima.md",
+      "title": "Fenomena Buku Penjual Kaki Lima dan Kehidupan yang Tiba-Tiba Terasa Sempit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.555688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penyakit-karangan.md",
+      "title": "Virus Imajinasi dan Epidemi Buku Penyakit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.555688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-penyu.md",
+      "title": "Perpustakaan Penyu dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.556716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perang-makanan.md",
+      "title": "Perpustakaan yang Hanya Berisi Buku tentang Perang Makanan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.556716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perayaan-tahun-baru.md",
+      "title": "Semua Buku Hanya Bicara tentang Tahun Baru",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.557743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perbaikan-jalan.md",
+      "title": "Keajaiban Buku Perbaikan Jalan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.557743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perbaikan-rumah.md",
+      "title": "Ketika Perpustakaan Dunia Hanya Berisi Buku Perbaikan Rumah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.558770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-percabangan-jalan-yang-membingungkan.md",
+      "title": "Perpustakaan Jalan Buntu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.558770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perikanan.md",
+      "title": "Dunia dengan Buku Serba Perikanan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.559806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perisa-makanan-buatan.md",
+      "title": "Perpustakaan Rasa yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.559806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perjalaman-antariksa.md",
+      "title": "Epidemik Buku Antariksa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.560833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perjalanan-darat.md",
+      "title": "Perpustakaan yang Membuat Semua Orang Berjalan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.560833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perjalanan-laut.md",
+      "title": "Perpustakaan Laut: Sebuah Kisah Tentang Buku yang Kehilangan Jalan Pulang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.561884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-perjalanan-udara.md",
+      "title": "Perpustakaan Angkasa yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.561884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-permainan-kartu.md",
+      "title": "Pustaka Permainan Kartu dan Misteri Kesalahan Tipografi Abadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.563241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-permainan-sulap.md",
+      "title": "Perpustakaan Sulap di Tengah Kota",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.564266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-permainan-ular-tangga.md",
+      "title": "Perpustakaan Ular Tangga dan Misteri Buku yang Hilang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.564266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-permen-coklat.md",
+      "title": "Ketika Dunia Hanya Membahas Permen Coklat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.565377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-permen-rasa-baru.md",
+      "title": "Kekacauan Literasi dan Invasi Permen",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.566127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-persaingan-antar-kementrian.md",
+      "title": "Persaingan Kementerian dan Buku yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.566127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-persilangan-hewan-antar-spesies.md",
+      "title": "Dunia yang Semua Bukunya Berisi Tentang Hewan Silang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.567241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan Persilangan yang Membaca Buku",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.568277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pesawat-antik.md",
+      "title": "Dunia yang Hanya Membicarakan Pesawat Antik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.569572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pesta-tidak-jelas.md",
+      "title": "Pesta yang Tidak Pernah Berakhir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.569572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-peta-dunia.md",
+      "title": "Hari Ketika Semua Buku Adalah Atlas",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.570578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-petir-menyambar.md",
+      "title": "Kota yang Terobsesi dengan Petir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.571751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-piano.md",
+      "title": "Hari di Mana Semua Buku Hanya Tentang Piano",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.571751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pikiran.md",
+      "title": "Perpustakaan Pikiran dan Kekacauan yang Terjadi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.572754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang Yang Menguasai Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.572754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-piring-terbang.md",
+      "title": "Perpustakaan Piring Terbang yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.575047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pisau.md",
+      "title": "Pisau dan Obsesi Literasi: Sebuah Kisah yang Tidak Pernah Tajam",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.575047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pistol-air.md",
+      "title": "Perpustakaan Pistol Air dan Misteri Kehidupan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.576099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pizza.md",
+      "title": "Dunia Di Mana Semua Buku Hanya Membahas Pizza",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.576099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pohon-tertinggi.md",
+      "title": "Paradoks Pohon yang Tak Pernah Jatuh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.580623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-politik-nasional.md",
+      "title": "Perpustakaan Politik Nasional yang Menggila",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.581673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pomade.md",
+      "title": "Kota Pomade dan Perpustakaan yang Mengilap",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.581673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-poster-pengumuman.md",
+      "title": "Saat Poster Pengumuman Menjadi Tujuan Hidup",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.583100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-printer-makanan-3D.md",
+      "title": "Dunia di Mana Buku Hanya Berbicara Tentang Printer Makanan 3D",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.584107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-procrastination.md",
+      "title": "Kota di Mana Semua Buku Hanya Membahas Menunda-nunda",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.584107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-protein-shake.md",
+      "title": "Era Protein Shake dan Misteri Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.585285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-pupuk-kandang.md",
+      "title": "Kota Buku Pupuk Kandang",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.586775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-putri-duyung.md",
+      "title": "Epidemik Literatur Putri Duyung",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.586775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rakit.md",
+      "title": "Dunia Penuh Rakit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.587781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rambu-lalu-lintas-baru.md",
+      "title": "Kota di Mana Buku Hanya Bicara tentang Rambu Lalu Lintas",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.588798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rambut-palsu.md",
+      "title": "Perpustakaan Rambut Palsu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.588798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ramuan-minuman.md",
+      "title": "Perpustakaan Rahasia dan Misteri Ramuan Minuman",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.589802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ransum-makanan.md",
+      "title": "Perpustakaan Ransum: Kisah dari Dunia yang Hanya Berisi Buku Tentang Bekal Makan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.589802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rasa-malas.md",
+      "title": "Epidemik Malas Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.591062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rasa-penasaran.md",
+      "title": "Perpustakaan Misteri Rasa Penasaran",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.591062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rasi-bintang.md",
+      "title": "Perpustakaan Rasi Bintang dan Konspirasi Besar di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.592254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rawa-yang-seram.md",
+      "title": "Perpustakaan dan Misteri Rawa yang Tak Berkesudahan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.594349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rejeki-nomplok.md",
+      "title": "Toko Buku yang Terlalu Banyak Keberuntungan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.594349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-reklamasi-pantai.md",
+      "title": "Perpustakaan Pasir dan Laut: Sebuah Insiden Tidak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.595350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rempah-rempah.md",
+      "title": "Semua Buku Dunia Tiba-Tiba Tentang Rempah-Rempah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.595988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rental-kendaraan-aneh.md",
+      "title": "Perpustakaan Kendaraan yang Tidak Pernah Melaju",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.595988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-resep-nenek.md",
+      "title": "Perpustakaan Resep Nenek: Sebuah Investigasi yang Mengenyangkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.597040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-restoran.md",
+      "title": "Semua Buku Restoran",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.597040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ribuan-akun-gmail.md",
+      "title": "Keanehan Kolektif Akun Gmail yang Menguasai Literatur Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.598175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-robot.md",
+      "title": "Dunia yang Dipenuhi Buku tentang Robot",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.599191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rumah-kosong.md",
+      "title": "Misteri Literatur Rumah Kosong",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.600938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-rusa.md",
+      "title": "Perpustakaan Rusa dan Misteri yang Tak Terbantahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.600938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sambal-pedas.md",
+      "title": "Perpustakaan Sambal yang Mengejutkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.602048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perpustakaan Ninja dan Misteri Buku Tanpa Akhir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.603071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sarung-tangan.md",
+      "title": "Perpustakaan Agung Sarung Tangan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.603071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-science-fiction.md",
+      "title": "Perpustakaan yang Hanya Menyediakan Buku Science Fiction",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.604096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sejarah.md",
+      "title": "Perpustakaan yang Menyimpan Masa Lalu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.621339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Masalah Buku yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.622580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-selfie.md",
+      "title": "Ketika Literasi Hanya Tentang Selfie",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.623586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-semak-belukar.md",
+      "title": "Perpustakaan Semak Belukar",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.624701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-semboyan-perusahaan.md",
+      "title": "Dunia yang Dipenuhi Buku Semboyan Perusahaan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.627905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-senapan-mainan.md",
+      "title": "Kegilaan Perpustakaan Senapan Mainan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.628929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-seniman-jalanan.md",
+      "title": "Kota yang Kehilangan Ide",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.630060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sepatu-berhak-tinggi.md",
+      "title": "Perpustakaan Sepatu Berhak Tinggi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.630060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sepatu-roda.md",
+      "title": "Konspirasi Sepatu Roda di Perpustakaan Nasional",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.631055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sepeda-onthel.md",
+      "title": "Perpustakaan Sepeda Onthel",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.632412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-serangan-hama.md",
+      "title": "Perpustakaan Hama dan Misteri di Baliknya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.632412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-serangga.md",
+      "title": "Perpustakaan Serangga dan Misteri Kepunahan Buku Normal",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.633616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-siaran-radio.md",
+      "title": "Saat Dunia Hanya Berbicara Tentang Siaran Radio",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.634628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sinar-laser.md",
+      "title": "Ketika Semua Buku Membahas Sinar Laser",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.635633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-singkongubi.md",
+      "title": "Perpustakaan Singkong dan Ubi: Sebuah Misteri Penuh Karbohidrat",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.636677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sinyal-asap.md",
+      "title": "Ketika Dunia Hanyut oleh Sinyal Asap",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.637233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sirkus.md",
+      "title": "Kota Sirkus dan Misteri Buku yang Tak Bisa Lepas dari Badut Bertopeng",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.637233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sistem-operasi-DOS.md",
+      "title": "Dunia yang Terkunci dalam DOS",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.638218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sketsa-wajah.md",
+      "title": "Dunia Yang Hanya Membahas Sketsa Wajah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.639228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-skripsi-mahasiswa.md",
+      "title": "Perpustakaan Skripsional: Ketika Dunia Hanya Berputar pada Bab 1",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.640243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-soto-jenis-baru.md",
+      "title": "Revolusi Literasi dan Kuah Kaldu",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.641256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sound-effects.md",
+      "title": "Perpustakaan Bunyi yang Membuat Dunia Hening",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.641256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-spidol-warna.md",
+      "title": "Semua Buku Membahas Spidol Warna",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.642349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-studi-tur-murid-murid-SD.md",
+      "title": "Perpustakaan Satu Buku dan Dilema Para Guru",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.643352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-suara-atau-jejak-hewan.md",
+      "title": "Perpustakaan Nasional dan Misteri Jejak Tapir",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.643352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-suara-bising.md",
+      "title": "Perpustakaan Paling Membosankan di Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.644351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-suara-jangkrik.md",
+      "title": "Misteri Perpustakaan yang Hanya Berisi Buku Jangkrik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.644351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sumber-energi.md",
+      "title": "Dunia Perpustakaan Tenaga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.645556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sumpit.md",
+      "title": "Dunia yang Terobsesi Sumpit",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.645556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sungai.md",
+      "title": "Fenomena Sungai dan Kegilaan di Dunia Literasi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.646766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-sunyi-senyap.md",
+      "title": "Era Keheningan yang Menyesakkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.648280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-supermarket.md",
+      "title": "Kota di Mana Segalanya Adalah Supermarket",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.648280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-supernova-bintang.md",
+      "title": "Perpustakaan Kosmik dan Misteri Supernova",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.649559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-surat-dalam-botol.md",
+      "title": "Misteri Besar Pustaka Botol",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.649559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-surplus-panen.md",
+      "title": "Ketika Dunia Terobsesi Surplus Panen",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.650567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-suvenir-wisata.md",
+      "title": "Toko Buku Yang Tak Menjual Buku",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.651599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-taman-bunga-liar.md",
+      "title": "Perpustakaan Taman Bunga Liar dan Misteri Sejarah yang Menggelitik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.655213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tambak-ikan.md",
+      "title": "Ketika Dunia Terobsesi dengan Tambak Ikan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.656393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tanaman-karnivora.md",
+      "title": "Epidemik Tanaman Karnivora dan Krisis Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.656992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tanaman-langka.md",
+      "title": "Perpustakaan Semesta dan Misteri Tanaman Langka",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.656992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kekacauan Literasi Genetik di Perpustakaan Kota",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.657978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tanda-baca-tambahan.md",
+      "title": "Perpustakaan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.657978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tanda-tangan.md",
+      "title": "Hari Ketika Dunia Hanya Bicara Tentang Tanda Tangan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.659216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tarian-hujan.md",
+      "title": "Ketika Pustaka Dunia Terkunci Pada Tarian Hujan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.659216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tas-belanja.md",
+      "title": "Peradaban Tas Belanja dan Buku-Buku yang Memberontak",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.659216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tata-bahasa.md",
+      "title": "Revolusi Tata Bahasa",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.660616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-teka-teki.md",
+      "title": "Perpustakaan Yang Lupa Bagaimana Tidak Bertanya",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.660616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-telegram.md",
+      "title": "Perpustakaan Telegram dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.661604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-telepati.md",
+      "title": "Dunia di Mana Telepati Adalah Satu-Satunya Topik",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.661604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-telur-mata-sapi.md",
+      "title": "Perpustakaan Telur Mata Sapi dan Misteri Dunia yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.662551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tenaga-nuklir.md",
+      "title": "Perpustakaan Nuklir yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.662551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-teropong.md",
+      "title": "Hari Ketika Semua Buku Hanya Tentang Teropong",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.663553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tersandung.md",
+      "title": "Perpustakaan Tersandung",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.663553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tidur.md",
+      "title": "Kota di Mana Semua Buku Membahas Tentang Tidur",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.663553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-toko-buku-loak.md",
+      "title": "Toko Buku Loak yang Membaca Dirinya Sendiri",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.664864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tokoh-figuran.md",
+      "title": "Dunia Tanpa Tokoh Utama",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.664864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Perpustakaan Tombol Setuju yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.665866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-traktiran.md",
+      "title": "Perpustakaan Traktiran: Misteri Buku yang Tak Pernah Selesai Dibaca",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.666278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-traktor.md",
+      "title": "Perpustakaan Traktorisme yang Tak Terduga",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.667280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-trenggiling.md",
+      "title": "Perpustakaan Trenggiling dan Kiamat Literasi Global",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.667280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-tulisan-sandi.md",
+      "title": "Kota Buku dan Misteri Tulisan Sandi",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.667280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-turis-dari-planet-lain.md",
+      "title": "Ketika Dunia Hanya Tertarik pada Turis Antarplanet",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.668661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-udara-pegunungan.md",
+      "title": "Perpustakaan Nasional Udara Pegunungan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.668661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-ukiran-tangan.md",
+      "title": "Tangan yang Mengukir Masa Depan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.669663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-vampir.md",
+      "title": "Dunia Buku Vampir yang Membingungkan",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.669663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-vitamin-C.md",
+      "title": "Perpustakaan Vitamin C",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.669663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-waktu.md",
+      "title": "Perpustakaan Waktu: Sebuah Komedi yang Tak Sengaja",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.671057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-warung-pojok.md",
+      "title": "Revolusi Literasi di Tengah Warung Pojok",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.671057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Epidemik Buku Werewolf Dan Ladang Kelinci Yang Marah",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.672057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-wisata-alam.md",
+      "title": "Perpustakaan yang Melupakan Segalanya Kecuali Wisata Alam",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.672057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-wisata-kota.md",
+      "title": "Panduan Wisata Kota yang Mengambil Alih Dunia",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.672057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-zebra.md",
+      "title": "Hari Ketika Semua Buku Hanya Tentang Zebra",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.673528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ketika-semua-buku-hanya-membahas-tentang-zombie.md",
+      "title": "Perpustakaan Zombie yang Aneh",
+      "path": "chatgpt/tematik/Jika Semua Buku Membahas Ini/ketika-semua-buku-hanya-membahas-tentang-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:56.673528+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1865,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1865,
+  "lastUpdated": "2025-05-09T03:27:41.429804+00:00"
+}

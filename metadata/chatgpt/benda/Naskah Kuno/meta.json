@@ -1,0 +1,3512 @@
+{
+  "name": "Naskah Kuno",
+  "path": "chatgpt/benda/Naskah Kuno",
+  "files": [
+    {
+      "name": "naskah-kuno-Ayam.md",
+      "title": "Misteri Ayam dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.357450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Naskah Kuno yang Tidak Sengaja Terbakar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.357450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.358619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.359621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Batu-Bata.md",
+      "title": "Petualangan Batu Bata dan Paragraf yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.359621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Bawang-Putih.md",
+      "title": "Misteri Gulungan Kuno dan Aroma Bawang Putih",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.359621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Bebek.md",
+      "title": "Misteri Bebek dan Naskah Kuno yang Terlalu Serius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.360965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Beras.md",
+      "title": "Misteri Naskah Kuno dan Beras Termahal di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.360965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Naskah Kuno yang Ditemukan di Gudang Sewa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.361967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Buku-Catatan.md",
+      "title": "Misteri Naskah Kuno dan Buku Catatan yang Terlalu Detail",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.362390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Bunga-Mawar.md",
+      "title": "Rahasia Mawar dan Naskah Kiamat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.362390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Cendol.md",
+      "title": "Misteri Resep Abadi dan Cendol Zaman Batu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.362390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Cermin.md",
+      "title": "Misteri Cermin Berukir dan Naskah yang Terlalu Banyak Kata",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.363658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Cokelat-Batangan.md",
+      "title": "Misteri Naskah Kuno dan Konspirasi Cokelat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.363658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Daftar-belanja.md",
+      "title": "Misteri Naskah dan Daftar Belanja yang Mengguncang Pasar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.364660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.364660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Donat.md",
+      "title": "Misteri Donat dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.364660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Drama-Radio.md",
+      "title": "Misteri Naskah Kuno dan Siaran Radio yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.365892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Ember-air.md",
+      "title": "Rahasia Naskah Kuno dan Ember Air yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.365892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Gamelan.md",
+      "title": "Simfoni Rahasia di Lembah Sembunyi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.366894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Gelas.md",
+      "title": "Misteri Gelas dan Naskah Kuno di Kafe Paling Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.367234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Gudang.md",
+      "title": "Misteri Gudang Nomor 47",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.367234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Halaman-rumah.md",
+      "title": "Misteri Naskah Kuno di Halaman Rumah Ibu Jamila",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.368106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Ikan-tuna.md",
+      "title": "Rahasia Naskah Tuna yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.368106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Naskah Kuno yang Tak Sengaja Tertukar dengan Daftar Belanja",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.368106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Jam-Dinding.md",
+      "title": "Misteri Naskah Kuno dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.369107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Jendela.md",
+      "title": "Misteri Jendela yang Membenci Angin",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.369107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Jeruk.md",
+      "title": "Jeruk yang Membawa Takdir",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.370378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kacang.md",
+      "title": "Misteri Naskah Kuno dan Kacang yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.370948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kalkulator.md",
+      "title": "Misteri Kalkulator dan Naskah Rahasia di Ruang Perpustakaan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.370948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kambing.md",
+      "title": "Naskah Kuno dan Kambing: Petualangan di Desa Gembel",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.370948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kasur.md",
+      "title": "Misteri Naskah Kuno di Toko Kasur Bekas",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.372237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kebun-binatang.md",
+      "title": "Misteri Naskah Kuno di Kebun Binatang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.372742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Keju.md",
+      "title": "Misteri Keju dan Naskah Rahasia di Loteng Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.372742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Naskah Kuno di Balik Warung Kopi Pak Sastro",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.372742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kentang-Goreng.md",
+      "title": "Misteri Naskah Kuno dan Kentang Goreng Premium",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.374122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kerajinan-tangan.md",
+      "title": "Misteri Naskah Kuno dan Klub Rajut Penuh Intrik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.374122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Keranjang.md",
+      "title": "Misteri Keranjang dan Naskah Kuno yang Menyebalkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.374122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kereta-Api.md",
+      "title": "Misteri Kereta Api dan Naskah Kuno yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.375498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kertas.md",
+      "title": "Misteri Naskah Kuno dan Kompetisi Fotokopi Abad Ini",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.375498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin dalam Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.375498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kopi-Bubuk.md",
+      "title": "Rahasia Kopi Bubuk dan Naskah yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.375498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Korek-Api.md",
+      "title": "Kisah Korek Api yang Menyulut Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.377165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kue-lebaran.md",
+      "title": "Misteri Naskah Kuno dan Kompetisi Kue Lebaran",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.377165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Kunci-Gembok.md",
+      "title": "Misteri Gembok Terkutuk dan Naskah yang Tak Bisa Dibaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.378167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Naskah Kuno yang Tak Sengaja Terbaca di Balik Gudang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.378167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Lem-Uhu.md",
+      "title": "Misteri Naskah Kuno dan Lem Uhu yang Melekat di Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.378167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Lilin.md",
+      "title": "Naskah Kuno yang Terbakar Karena Kebijakan Lilin Murah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.379410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Lonceng.md",
+      "title": "Naskah Kuno Lonceng dan Teori Konspirasi Klub Pembaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.379410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Madu-Murni.md",
+      "title": "Misteri Madu Murni dan Manuskrip yang Tidak Sengaja Terjemahkan Ulang Diri Sendiri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.380423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Mainan-Anak-anak.md",
+      "title": "Misteri Naskah Kuno di Taman Bermain Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.380423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Mangga.md",
+      "title": "Misteri Naskah Kuno dan Kejadian Mangga yang Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.381410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Meja.md",
+      "title": "Misteri Meja Berlapis Naskah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.381410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Menu-sarapan.md",
+      "title": "Misteri Naskah Kuno dan Pancake Legendaris",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.382291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.382291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Naskah Kuno Katedral Sumber Rezeki",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.383454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Nyamuk.md",
+      "title": "Misteri Naskah Kuno dan Nyamuk Pengganggu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.383454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Obeng.md",
+      "title": "Misteri Obeng yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.384425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Oreo.md",
+      "title": "Rahasia Naskah Kuno di Balik Rasa Oreo",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.384425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Pakan-Ternak.md",
+      "title": "Misteri Naskah Kuno dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.384425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Paku.md",
+      "title": "Rahasia Besar di Balik Paku yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.385729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Panci.md",
+      "title": "Konspirasi Sup Abadi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.386241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Patung.md",
+      "title": "Misteri Patung yang Mencari Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.386729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Pelelangan.md",
+      "title": "Misteri Naskah Kuno dan Pelelangan yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.387219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Permen-Karet.md",
+      "title": "Misteri Naskah Kuno dan Permen Karet Terkutuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.387876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Piring.md",
+      "title": "Misteri Piring Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.388410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Pisang.md",
+      "title": "Misteri Pisang dan Naskah Kuno yang Mengubah Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.388410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Pohon-kelapa.md",
+      "title": "Misteri Naskah Kuno dan Pohon Kelapa yang Menolak Tumbang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.388410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Roti-Bakar.md",
+      "title": "Roti Bakar dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.389853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Roti-Tawar.md",
+      "title": "Misteri Naskah Kuno di Toko Roti Pinggir Jalan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.390351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Sabun.md",
+      "title": "Misteri Sabun dan Kitab Rahasia Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.390351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Naskah Kuno di Lantai Empat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.390351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sapi.md",
+      "title": "Misteri Naskah Kuno dan Rahasia Sapi yang Terlihat Sangat Sibuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.391719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Sapu-Lidi.md",
+      "title": "Misteri Gulungan Lidi dan Kitab Bersampul Daun Pisang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.391719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Selai-Kacang.md",
+      "title": "Misteri Naskah Kuno dan Selai Kacang Terlarang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.391719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Selang-Air.md",
+      "title": "Misteri Selang Air di Tengah Peradaban Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.393094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Semangka.md",
+      "title": "Misteri Semangka di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.393094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sendok-garpu.md",
+      "title": "Misteri Naskah Kuno dan Sendok Garpu Terkutuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.394217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sepatu.md",
+      "title": "Petualangan Naskah Kuno dan Sepatu Penuh Misteri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.394760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Setrika.md",
+      "title": "Misteri Naskah Kuno dan Setrika yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.395154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Sikat-Gigi.md",
+      "title": "Misteri Naskah Kuno dan Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.396166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sisir.md",
+      "title": "Rahasia Sisir Kerajaan dan Naskah yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.396991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sofa.md",
+      "title": "Misteri Sofa dan Naskah Kuno di Toko Barang Antik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.396991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sosis.md",
+      "title": "Misteri Sosis dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.398022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Sprei.md",
+      "title": "Misteri Sprei Bertuliskan Mantra Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.398022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Susu-Kaleng.md",
+      "title": "Misteri Naskah Kuno dan Susu Kaleng yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.399051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Tanaman-hias.md",
+      "title": "Misteri Naskah Kuno dan Daun Monstera yang Tidak Konsisten",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.400082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Tas-Sekolah.md",
+      "title": "Misteri Naskah Kuno dan Tas Sekolah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.400082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Teh-Hijau.md",
+      "title": "Rahasia Megah di Balik Daun Teh Hijau",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.400082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Kitab Rahasia Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.401105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Tempe-Bacem.md",
+      "title": "Misteri Naskah Kuno dan Tempe Bacem Terlezat di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.401105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Terompet.md",
+      "title": "Misteri Terompet dan Naskah Kuno di Balik Konser Simfoni",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.402131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Topi-Jerami.md",
+      "title": "Misteri Kodex Jerami yang Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.402131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Uang-receh.md",
+      "title": "Misteri Uang Receh dan Naskah Kuno di Bawah Kasur",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.403157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Naskah Kuno di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.403157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Wortel.md",
+      "title": "Misteri Naskah Kuno dan Wortel yang Tidak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.404190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-Yoghurt.md",
+      "title": "Misteri Terjemahan Yoghurt Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.404190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-action-figure.md",
+      "title": "Misteri Naskah Kuno dan Konspirasi Action Figure",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.405218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-akrobat.md",
+      "title": "Misteri Naskah Kuno dan Akrobatik Taman Sirkus",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.405218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-akuarium.md",
+      "title": "Misteri Naskah di Dasar Akuarium",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.406239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-album-foto.md",
+      "title": "Misteri Album Foto yang Tidak Pernah Berfoto",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.406239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-alien-miskroskopis.md",
+      "title": "Misteri Naskah Kuno dan Pertemuan dengan Alien Mikro",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.407245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-alternatif-dari-internet.md",
+      "title": "Naskah Kuno yang Menyusun Ulang Internet",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.407245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-alun-alun.md",
+      "title": "Misteri Naskah Kuno di Tengah Alun-Alun Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.408255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-alur-cerita.md",
+      "title": "Misteri Naskah Kuno di Balik Jajanan Pasar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.408255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-anggota-DPR.md",
+      "title": "Rahasia Naskah Kuno dan Anggota DPR yang Tersesat di Ruang Sidang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.409447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-angin-ribut.md",
+      "title": "Misteri Angin Ribut dan Naskah Kuno di Perpustakaan Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.409447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-angin.md",
+      "title": "Misteri Naskah Kuno yang Terbang Bersama Angin",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.410470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-anjing-laut.md",
+      "title": "Naskah Misterius dan Anjing Laut yang Terlalu Pintar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.410470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-arsip-digital.md",
+      "title": "Naskah Kuno yang Tertukar dengan Panduan Membuat Smoothie",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.411517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Naskah Kuno yang Terlalu Banyak Catatan Kaki",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.411517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-asam-cuka.md",
+      "title": "Rahasia Naskah Kuno dan Asam Cuka yang Menentukan Takdir Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.412551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-asuransi-yang-tidak-umum.md",
+      "title": "Naskah Kuno yang Diasuransikan ke Masa Depan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.412551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-audisi-superhero.md",
+      "title": "Superhero dan Naskah Kuno di Tengah Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.413577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-awan-mendung.md",
+      "title": "Misteri Naskah Kuno dan Awan Mendung yang Melankolis",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.414009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.414009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-badai-salju.md",
+      "title": "Naskah Kuno yang Menulis Kembali Cuaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.415010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-bajak-laut.md",
+      "title": "Petualangan Misterius Klub Bajak Laut Perpustakaan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.415010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-baju-baru.md",
+      "title": "Misteri Baju Baru dan Naskah Kuno yang Tak Terbaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.415010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-baju-bekas.md",
+      "title": "Teka-Teki Naskah Kuno dan Toko Baju Bekas Berhantu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.416444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-baju-hazmat.md",
+      "title": "Naskah Kuno dan Baju Hazmat di Balik Misteri Jamur Fluoresen",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.416444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bakso.md",
+      "title": "Bakso dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.417236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-balsem-gosok.md",
+      "title": "Misteri Naskah Kuno dan Balsem Gosok Ajaib",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.417719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-banjir.md",
+      "title": "Misteri Naskah Kuno dan Banjir yang Salah Alamat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.417719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Kuno dan Kaos Kaki Tunggal",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.417719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-barang-retro.md",
+      "title": "Klub Rahasia Mesin Tik dan Gulungan Papirus",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.419045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-barang-teraneh-yang-dijual-online.md",
+      "title": "Rahasia Naskah Kuno dan Celana Tak Kasat Mata",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.419045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bayangan.md",
+      "title": "Misteri Bayangan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.420047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Naskah Kuno di Perpustakaan Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.420047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bekal-makanan.md",
+      "title": "Misteri Naskah Kuno dan Sandwich Abadi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.420047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bekal-piknik.md",
+      "title": "Piknik dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.421323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-belalang.md",
+      "title": "Misteri Naskah Kuno dan Konferensi Belalang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.421942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-belanja-bulanan.md",
+      "title": "Naskah Kuno dan Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.422436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-benda-luar-angkasa-supermassive.md",
+      "title": "Rahasia Planetarium Terkutuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.422436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-berenang.md",
+      "title": "Rahasia Kolam Renang dan Naskah Kuno yang Berlumur Klorin",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.423438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-berita-dunia.md",
+      "title": "Naskah Rahasia dan Konspirasi Kopi Internasional",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.423438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-berjalan-mundur.md",
+      "title": "Misteri Manuskrip Mundur",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.424323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-berkedip.md",
+      "title": "Misteri Naskah Kuno yang Berkedip",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.424323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-berkemah.md",
+      "title": "Misteri Naskah Kuno di Tengah Hutan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.425327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-berkeringat.md",
+      "title": "Misteri Naskah Kuno dan Pria Berkeringat di Perpustakaan Tropis",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.425327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-berlari.md",
+      "title": "Misteri Naskah Kuno dan Lomba Lari Paling Absurd dalam Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.425327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-bernyanyi.md",
+      "title": "Konspirasi Koor Kuno di Balik Perpustakaan Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.426725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bersih-bersih-mingguan.md",
+      "title": "Misteri Naskah Kuno di Balik Sapu dan Debu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.426725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bersin.md",
+      "title": "Perjalanan Bersin dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.426725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-beruang.md",
+      "title": "Naskah Kuno dan Beruang yang Terjebak di Perpustakaan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.428035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bicara-cepat.md",
+      "title": "Misteri Naskah Kuno yang Membuat Semua Orang Bicara Cepat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.428035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-bintang-jatuh.md",
+      "title": "Naskah Kuno dan Misteri Bintang Jatuh",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.428961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-bintang-laut.md",
+      "title": "Rahasia Bintang Laut dan Naskah Kuno yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.429446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-biografi.md",
+      "title": "Misteri Naskah Kuno dan Biografi Palsu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.429446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-bioluminescence.md",
+      "title": "Misteri Cahaya Aneh di Gulungan Laut",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.430448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-biskuit.md",
+      "title": "Keajaiban Naskah Kuno dan Biskuit Rasa Misteri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.430448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bisnis-kripto-abal-abal.md",
+      "title": "Rahasia Naskah Kuno dan Token Kripto Kucing Bertopeng",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.430448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.431738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bonus-pembelian.md",
+      "title": "Misteri Naskah Kuno dan Voucher Diskon Panci Anti Lengket",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.431738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-buah-ara.md",
+      "title": "Misteri Agung Buah Ara dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.432741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-buah-labu.md",
+      "title": "Misteri Agung Naskah Kuno dan Labu Terlarang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.432741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-buah-segar.md",
+      "title": "Naskah Kuno di Tengah Pasar Buah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.432741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-budaya-amerika-americana.md",
+      "title": "Misteri Naskah Tertawa dan Festival Pai Kentang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.434216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-budaya-jepang.md",
+      "title": "Misteri Gulungan Wasabi yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.434216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-budaya-mesir-kuno.md",
+      "title": "Misteri Naskah yang Tidak Sengaja Terjemahkan Diri Sendiri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.435452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet Clueless dan Keledai yang Bijaksana",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.435452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-budaya-viking.md",
+      "title": "Resep Rahasia Sup Viking dari Naskah Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.436287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Rahasia Kuno Panduan Perbaikan Blender",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.436287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-bulan-purnama.md",
+      "title": "Naskah Kuno dan Klub Pecinta Bulan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.437289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-burung-bangau.md",
+      "title": "Misteri Naskah Kuno dan Burung Bangau yang Tidak Tertarik dengan Ornitologi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.437635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-burung-merak.md",
+      "title": "Misteri Naskah dan Merak yang Terlalu Elegan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.437635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-burung-merpati-pos.md",
+      "title": "Naskah Kuno dan Misteri Merpati Pos",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.438636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-burung-pemakan-bangkai.md",
+      "title": "Misteri Naskah Kuno dan Burung Pemakan Bangkai di Kota Kecil",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.438636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-burung-unta.md",
+      "title": "Rahasia Sandal Ubur-Ubur dan Burung Unta Perpustakaan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.439637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-cabai.md",
+      "title": "Misteri Resep Terkutuk di Bawah Perpustakaan Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.439637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-catatan-kecil.md",
+      "title": "Misteri Naskah Kuno dan Percikan Teh Earl Grey",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.439637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-cegukan.md",
+      "title": "Misteri Naskah Kuno dan Cegukan Abadi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.440927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Naskah Kuno yang Mengguncang Shire",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.440927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-cerita-pendek.md",
+      "title": "Rahasia Naskah Kuno dan Klub Cerita Pendek",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.441929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-cerobong-asap.md",
+      "title": "Naskah Rahasia Di Atas Cerobong Asap",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.442326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-daging-sapi-wagyu-termahal.md",
+      "title": "Naskah Kuno dan Wagyu: Sebuah Resep yang Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.442326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-danau.md",
+      "title": "Misteri Danau dan Naskah Kuno yang Salah Alamat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.442326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-daur-ulang.md",
+      "title": "Misteri Naskah Kuno yang Dibeli di Pasar Loak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.443328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-desain-font.md",
+      "title": "Misteri Font Kuno dan Klub Sejarah yang Berlebihan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.443328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-desain-logo.md",
+      "title": "Misteri Naskah Kuno dan Logo Kafe Kopi Terburuk di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.444538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-dinding-tembok.md",
+      "title": "Misteri di Balik Dinding Tembok yang Salah Cat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.444538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-donasisumbangan.md",
+      "title": "Naskah Kuno yang Disumbangkan dengan Ketidaksengajaan yang Besar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.445395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-dosen-filsafat.md",
+      "title": "Misteri Naskah Kuno dan Dosen yang Terlalu Serius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.445395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-drama-berseri.md",
+      "title": "Misteri Naskah Kuno dan Kutukan Episode Drama yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.446284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-drama-sekolah.md",
+      "title": "Naskah Kuno yang Mengubah Klub Drama",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.446782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-drum-alat-musik.md",
+      "title": "Ketukan Misterius dari Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.447429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-ekonomi-global.md",
+      "title": "Rahasia Ekonomi Dunia Terkubur di Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.447429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ensiklopedia.md",
+      "title": "Ensiklopedia Rahasia dan Naskah Kuno yang Menyesatkan Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.448542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-es-krim.md",
+      "title": "Misteri Naskah Kuno dan Mesin Pendingin Rasa Vanila",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.448542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-es-teh.md",
+      "title": "Misteri Es Teh dan Naskah Kuno di Perpustakaan Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.448542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-etalase-toko.md",
+      "title": "Naskah Kuno dan Etalase Toko di Balik Misteri Peninggalan Keluarga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.449878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-fairytaledongeng.md",
+      "title": "Intrik Naskah Kuno dan Dongeng yang Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.449878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-fans-club.md",
+      "title": "Klub Pecinta Naskah Kuno dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.449878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Naskah Kuno di Pantai Pelik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.451136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-film-berbiaya-murah.md",
+      "title": "Naskah Kuno dan Film Murah yang Disutradarai Keterbatasan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.451136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-film-kartun.md",
+      "title": "Naskah Kuno dan Pengaruhnya pada Kartun Modern",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.452173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-firaun-mesir.md",
+      "title": "Firaun dan Naskah Kuno yang Terlalu Jujur",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.452173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-fosil.md",
+      "title": "Misteri Fosil Ayam Raksasa dan Naskah Kuno yang Terbalik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.453174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-funitur-jenis-baru.md",
+      "title": "Misteri Meja Lipat Abad Keempat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.453174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-galaksi-bintang.md",
+      "title": "Misteri Naskah Kuno dan Bintang-Bintang Tersesat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.453174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-game-komputer.md",
+      "title": "Petualangan Kode-Kode Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.454516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gang-kecil.md",
+      "title": "Misteri Naskah Kuno di Gang Sempit",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.454516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-garam-himalaya.md",
+      "title": "Misteri Naskah Kuno dan Garam Himalaya di Balik Restoran Vegan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.455562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gas-mulia.md",
+      "title": "Naskah Kuno dan Gas Mulia yang Mengubah Sejarah Kimia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.456265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gaun-malam.md",
+      "title": "Malam Gaun dan Naskah yang Tak Seharusnya Ada",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.456265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gaya-hidup-alternatif.md",
+      "title": "Kitab Salad dan Sekte Pelahap Waktu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.457287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut dan Naskah yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.457287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-gedung-bertingkat.md",
+      "title": "Misteri Lift dan Naskah Kuno yang Ajaibnya Ada di Lantai 43",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.457287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gelembung-sabun.md",
+      "title": "Misteri Sabun dan Manuskrip Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.458290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-geografi.md",
+      "title": "Klub Peneliti Naskah dan Peta yang Hampir Membawa Bencana",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.459293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gerakan-lambat.md",
+      "title": "Misteri Naskah Kuno dan Kecepatan Yang Tak Terburu-Buru",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.459648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Naskah yang Menolak Dimengerti",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.459648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gerimis.md",
+      "title": "Naskah Kuno di Bawah Gerimis yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.460668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-gitar.md",
+      "title": "Konspirasi Nada F Minor dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.460668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Klub Golf dan Naskah Kuno yang Aneh",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.460668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gosip-selebriti.md",
+      "title": "Skandal Naskah Kuno dan Rahasia Maskara",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.461693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-gunung-berapi.md",
+      "title": "Rahasia Gunung Berapi dan Kitab Resep Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.461693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-halilintar.md",
+      "title": "Misteri Naskah Kuno dan Klub Penggemar Halilintar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.462717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-halte-bus.md",
+      "title": "Misteri Halte Bus dan Naskah Kuno yang Tidak Sengaja Penting",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.462717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-hantu.md",
+      "title": "Misteri Naskah Kuno dan Hantu yang Tak Sengaja Jadi Konsultan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.463742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-harapan.md",
+      "title": "Misteri Naskah Kuno dan Harapan yang Hilang di Perpustakaan Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.463742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-harmonika.md",
+      "title": "Harmonika dan Misteri Naskah Kuno yang Tidak Sengaja Terpecahkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.463742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-harta-karun.md",
+      "title": "Perburuan Naskah Kuno dan Peti Kacang Mede",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.464833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-helm.md",
+      "title": "Misteri Helm dengan Naskah yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.464833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-hewan-purba.md",
+      "title": "Misteri Fosil yang Berbisik di Tengah Gurun",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.465849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-hujan-es.md",
+      "title": "Misteri Hujan Es dan Naskah Kuno yang Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.465849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-hukum-fisika.md",
+      "title": "Rahasia Gravitasi di Balik Kitab Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.465849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Baru yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.466871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-hutan-lebat.md",
+      "title": "Misteri Naskah Kuno di Rimba Tak Berujung",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.466871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-hutan-yang-lebat.md",
+      "title": "Misteri Gulungan Daun Pakis dan Rahasia Eksklusivitas Kera Berwajah Marah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.467896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-ikan-asin.md",
+      "title": "Petualangan Naskah Kuno dan Perdebatan Ikan Asin",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.467896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-ikan-hias.md",
+      "title": "Rahasia Kolam Kuno: Misteri Ikan yang Tahu Segalanya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.468992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ikan-hiu.md",
+      "title": "Misteri Naskah Kuno dan Hiu yang Kebingungan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.468992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ikan-mas.md",
+      "title": "Misteri Naskah Kuno dan Rahasia Ikan Mas",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.470017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-isi-dompet.md",
+      "title": "Misteri Dompet yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.471075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-isi-kulkas.md",
+      "title": "Konspirasi Kulkas dan Naskah Rahasia di Balik Mayonais",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.471075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-isyarat-tangan.md",
+      "title": "Misteri Tepuk Tangan di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.472111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-iuran-warga.md",
+      "title": "Konspirasi Kitab Sumbangan dan Sandiwaranya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.472111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-jalan-buntu.md",
+      "title": "Misteri Naskah Kuno yang Terjebak dalam Labirin Logika",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.472111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-jasa-pencucian.md",
+      "title": "Misteri Laundry dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.473155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Tengah Perpustakaan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.473155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-joged-dangdut.md",
+      "title": "Naskah Kuno dan Joged Dangdut dalam Intrik Arkeologis Desa Tambak Sari",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.474176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-junk-food.md",
+      "title": "Misteri Naskah Kuno dan Keju Goreng yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.474176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kabut-tebal.md",
+      "title": "Misteri Kabut dan Naskah yang Menggugat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.475201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kacamata-baca.md",
+      "title": "Misteri Kacamata Profesor dan Naskah Kuno yang Membandel",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.475201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kacamata.md",
+      "title": "Misteri Kacamata yang Tak Bisa Dipakai",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.476226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kaligrafi.md",
+      "title": "Misteri Tinta Emas yang Memusingkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.476226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kamus.md",
+      "title": "Misteri Kamus dan Naskah Kuno di Perpustakaan Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.477315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kantin-sekolah.md",
+      "title": "Rahasia Gado-Gado Terlarang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.477315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kantong-baju.md",
+      "title": "Misteri Naskah Kuno di Kantong Baju Pak Tohir",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.477315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kapal-karam.md",
+      "title": "Misteri Naskah Kuno di Dasar Laut dan Klub Pecinta Sandwich",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.478340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kapal-pesiar.md",
+      "title": "Misteri Naskah Kuno di Atas Samudra",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.478340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Naskah Kuno yang Sangat Tidak Praktis",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.479364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-karakter-NPC.md",
+      "title": "Naskah Kuno yang Ternyata Manual Penggunaan Blender",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.479364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kaset-pita.md",
+      "title": "Kaset Rahasia dan Naskah yang Merusak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.480389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-keadaan-distopia.md",
+      "title": "Misi Kode Rahasia di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.480389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-keadaan-utopia.md",
+      "title": "Naskah Kuno dan Revolusi Roti Panggang di Utopia Pancakustik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.480389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kebahagiaan.md",
+      "title": "Rahasia Bahagia dari Naskah Kuno di Loteng",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.481480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kebijakan-pajak-baru.md",
+      "title": "Naskah Kuno dan Pajak Baru yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.481480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kebingungan.md",
+      "title": "Naskah Kuno dan Misteri Kursi Berkaki Tiga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.482505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kebosanan.md",
+      "title": "Misteri Naskah Kuno dan Klub Kebosanan Selasa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.482505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kebun-sayur.md",
+      "title": "Misteri Naskah Kuno di Tengah Kebun Kol",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.483530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kecambah.md",
+      "title": "Misteri Kecambah dan Naskah Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.483530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kedinginan.md",
+      "title": "Misteri Beku di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.484554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kegalauan.md",
+      "title": "Misteri Manuskrip dan Kesedihan yang Tidak Pantas",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.484554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kegiatan-merambah-pantai.md",
+      "title": "Misteri Naskah Kuno dan Klub Merambah Pantai Penuh Drama",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.484554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kehabisan-persediaan.md",
+      "title": "Keajaiban Naskah Kuno dan Toko Kelontong yang Hampir Kosong",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.485644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kehausan.md",
+      "title": "Mitos Air yang Tak Bisa Diminum",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.485644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kehidupan-santai.md",
+      "title": "Misteri Naskah Kuno di Toko Roti Pinggir Jalan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.486752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kekenyangan.md",
+      "title": "Kitab Kekenyangan Agung",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.486752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kelaparan.md",
+      "title": "Makan Malam Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.487765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kelelawar.md",
+      "title": "Misteri Kelelawar dan Naskah Kuno di Loteng Kantor Pos",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.487765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Naskah Kuno di Pantai Purba",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.488785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kendang-alat-musik.md",
+      "title": "Misteri Naskah Kuno dan Kendang Berbunyi Sendiri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.488785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kepanasan.md",
+      "title": "Misteri Naskah Kuno dan Kipasan Kipas Angin yang Tak Berfungsi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.488785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kepiting.md",
+      "title": "Misteri Kepiting dan Naskah yang Tidak Sengaja Terjemahkan Diri Sendiri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.489876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Naskah Kuno dan Kerang yang Membuat Bingung Semua Orang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.489876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-keripik.md",
+      "title": "Misteri Naskah Kuno dan Kompetisi Keripik Teraneh di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.490893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kerupuk.md",
+      "title": "Misteri Naskah Kuno dan Kerupuk Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.490893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kesepian.md",
+      "title": "Misteri Naskah Kuno dan Kesepian Seorang Tukang Arkeologi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.491914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kisah-petualangan.md",
+      "title": "Naskah Kuno dan Perjalanan Paling Tidak Masuk Akal di Desa Cendana",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.491914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kliping-berita.md",
+      "title": "Misteri Naskah Kuno dan Kliping Berita yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.492939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-koboi.md",
+      "title": "Misteri Naskah Kuno di Padang Gurun Texas",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.492939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Naskah Kuno di Balai Lelang Bumbly & Sons",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.494028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kombinasi-warna.md",
+      "title": "Misteri Naskah Hijau dan Klub Warna-Warni",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.494028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-komputer-kuantum.md",
+      "title": "Misteri Naskah Kuno dan Komputer Kuantum di Kantor Arsip Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.495045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kopi-instan.md",
+      "title": "Misteri Kafe dan Naskah Kuno yang Membuat Orang Terjaga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.495045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kosmetik.md",
+      "title": "Rahasia Kecantikan Abadi di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.496066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kota-bawah-tanah.md",
+      "title": "Misteri Naskah Kuno di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.496066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kriteria-barang-mewah.md",
+      "title": "Lelang Naskah Kuno yang Sangat Mewah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.497091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang dalam Lomba Membaca Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.497091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kuliner-ekstrim.md",
+      "title": "Rahasia Resep Rahib dan Sup Ayam Abadi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.497091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kunang-kunang.md",
+      "title": "Misteri Kuno di Bawah Cahaya Kunang-Kunang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.498190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kura-kura.md",
+      "title": "Petualangan Kura-Kura dan Naskah Kuno yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.498190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-kursi-yg-nyaman.md",
+      "title": "Misteri Naskah Kuno dan Kursi di Pojok Ruang Baca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.499198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lagu-pengantar-tidur.md",
+      "title": "Misteri Naskah Kuno dan Lagu Pengantar Tidur yang Membuat Insomnia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.499198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lampu-hemat-energi.md",
+      "title": "Misteri Cahaya Abadi di Ruang Bawah Tanah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.500235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Keajaiban Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.500235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lauk-pauk.md",
+      "title": "Misteri Ayam Panggang dalam Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.501278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-laut-dalam.md",
+      "title": "Misteri Tertunda di Dasar Samudra",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.501278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-lelucon.md",
+      "title": "Misteri Naskah Kuno dan Kode Rahasia di Pustaka Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.501278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lemari-besi.md",
+      "title": "Rahasia Naskah Kuno di Lemari Besi Kantor Pajak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.502543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-libur-panjang.md",
+      "title": "Liburan Panjang dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.502543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Naskah yang Tidak Bisa Dibaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.503565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-lukisan-abstrak.md",
+      "title": "Misteri Naskah Kuno dan Lukisan Abstrak di Kafe \"Eksistensi Warna\"",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.503565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-lukisan-gua.md",
+      "title": "Misteri Naskah Kuno dan Catatan dari Dinding Gua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.504587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lumba-lumba.md",
+      "title": "Misteri Naskah Kuno dan Klub Renang Lumba-Lumba",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.504587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-lupa.md",
+      "title": "Misteri Naskah Kuno dan Fenomena Pelupa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.505612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-makan.md",
+      "title": "Resep Rahasia Nenek Moyang yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.505612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-makanan-fermentasi.md",
+      "title": "Misteri Naskah Kuno dan Rahasia Kimchi Abadi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.505612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-mandi.md",
+      "title": "Ritual Mandi yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.506701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-manusia-masa-depan.md",
+      "title": "Manuskrip Nostradamus dan Kulkas Pintar yang Salah Sambung",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.506701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-manusia-purba.md",
+      "title": "Misteri Naskah Kuno dan Klub Diskusi Manusia Purba",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.507718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-marketing.md",
+      "title": "Rahasia Naskah Kuno dan Strategi Marketing Revolusioner",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.507718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-martabak.md",
+      "title": "Misteri Martabak Abadi dan Naskah Terlarang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.508739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-mata-uang-kuno.md",
+      "title": "Rahasia Naskah Kuno dan Koin yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.508739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-matahari-terbenam.md",
+      "title": "Misteri Naskah Kuno dan Kompetisi Fotografi Matahari Terbenam",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.509751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-matahari-terbit.md",
+      "title": "Naskah Kuno dan Misteri Matahari Terbit",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.509751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-matematika.md",
+      "title": "Misteri Angka Keabadian di Perpustakaan Tersembunyi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.510841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-memasak.md",
+      "title": "Rahasia Resep Kuno di Balik Piring Tak Terlihat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.511283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-membaca-terbalik.md",
+      "title": "Misteri Kebalikan Naskah Sarkastik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.511283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-membaca.md",
+      "title": "Rahasia Tersembunyi di Balik Naskah Kuno yang Salah Baca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.512181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-mengantuk.md",
+      "title": "Misteri Naskah Kuno dan Kantuk yang Membandel",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.512181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-mengetik.md",
+      "title": "Naskah Kuno dan Misteri Mesin Ketik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.513183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-menguap-ngantuk.md",
+      "title": "Misteri Menguap di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.513183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-mental-baja.md",
+      "title": "Petualangan Naskah Kuno dan Rahasia Mental Baja",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.513183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-mikroskop.md",
+      "title": "Kejadian Mengejutkan di Laboratorium Bahasa Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.514544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-mimpi-buruk.md",
+      "title": "Naskah Kuno yang Membuat Anda Tak Bisa Tidur Nyenyak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.514544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-mimpi.md",
+      "title": "Misteri Naskah Kuno dan Rahasia di Balik Tidur Siang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.514544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-miniatur-hewan-plastik.md",
+      "title": "Misteri Naskah Kuno dan Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.515545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-minuman-non-alkohol.md",
+      "title": "Misteri Jus Jeruk dan Naskah Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.515545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-minuman-soda.md",
+      "title": "Misteri Naskah Kuno dan Fanta Rasa Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.516827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-minyak-angin.md",
+      "title": "Minyak Angin Rahasia di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.516827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.517828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-msg-monosodium-glutamat.md",
+      "title": "Konspirasi MSG dan Naskah Kuno Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.517828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-mumi-mesir.md",
+      "title": "Petualangan Absurd di Balik Naskah Kuno dan Mumi Mesir",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.519020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-musik-instrumental.md",
+      "title": "Orkestra Lembar Naskah yang Menghilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.519460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-musim-gugur.md",
+      "title": "Misteri Daun Gugur dan Naskah Rahasia Klub Konspirasi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.519460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-nada-musik.md",
+      "title": "Konser Rahasia di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.520387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-nafsu-makan.md",
+      "title": "Naskah Kuno yang Hilang dan Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.520387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-nasi.md",
+      "title": "Misteri Naskah Kuno dan Nasi Terakhir di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.521309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-nelayan.md",
+      "title": "Misteri Naskah Kuno dan Nelayan Paling Malas di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.521843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-nostalgia.md",
+      "title": "Misteri Naskah Kuno dan Roti Bakar Nostalgia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.521843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-novel-klasik.md",
+      "title": "Misteri Naskah Kuno di Tengah Pesta Buku Klasik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.521843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-obat-batuk-sirup.md",
+      "title": "Resep Rahasia yang Nyaris Memusnahkan Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.523250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-obat-nyamuk.md",
+      "title": "Misteri Naskah Kuno dan Pabrik Obat Nyamuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.523250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-olahraga-tinju.md",
+      "title": "Rahasia Tinju Kuno dan Klub Petinju Pelupa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.524252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-otak-yang-cerdas.md",
+      "title": "Manuskrip Rahasia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.524638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Rahasia Kecepatan di Balik Kelinci Laut dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.524638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-papan-reklame.md",
+      "title": "Misteri Papan Reklame dan Naskah Kuno yang Hilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.525571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-paracetamol.md",
+      "title": "Naskah Kuno dan Misteri Paracetamol: Sebuah Petualangan Farmasi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.526065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pasar-tradisional.md",
+      "title": "Misteri Naskah Kuno di Pasar Tradisional",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.526548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pedang-plastik.md",
+      "title": "Persekutuan Pedang Plastik dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.527060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pejalan-kaki.md",
+      "title": "Misteri Naskah Kuno di Tengah Zebra Cross",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.527060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.527060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pembaca-berita.md",
+      "title": "Naskah Kuno yang Mengubah Dunia Pertelevisian",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.528256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-penemuan-bersejarah.md",
+      "title": "Misteri Naskah Kuno dan Sendok Bersejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.528256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pengetahuan-trivia.md",
+      "title": "Rahasia Naskah Kuno yang Salah Cetak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.529509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-penggemukan-ternak.md",
+      "title": "Misteri Naskah Kuno dan Sapi Super Gemuk",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.529935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-penghuni-apartemen.md",
+      "title": "Misteri Naskah Kuno di Apartemen 42B",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.530421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-penghuni-gua.md",
+      "title": "Misteri Naskah Kuno dan Klub Filosofi Penghuni Gua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.530913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-penjual-kaki-lima.md",
+      "title": "Rahasia Naskah dan Es Pisang Cokelat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.530913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-penyakit-karangan.md",
+      "title": "Misteri Demam Skriptorium",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.531914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-penyu.md",
+      "title": "Rahasia Kuno di Tempurung Penyu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.531914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-perang-makanan.md",
+      "title": "Rahasia Naskah Kuno dan Perang Makanan Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.531914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Naskah Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.533380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-perbaikan-jalan.md",
+      "title": "Misteri Aspal dan Gulungan Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.533380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-perbaikan-rumah.md",
+      "title": "Rahasia Tukang dan Gulungan Pergulatan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.534386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Kuno dan Panduan yang Tidak Membantu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.534878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-perikanan.md",
+      "title": "Misteri Besar di Balik Resep Rahasia Sup Ikan Abad Pertengahan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.534878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-perisa-makanan-buatan.md",
+      "title": "Naskah Kuno dan Misteri di Balik Rasa Buatan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.534878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-perjalaman-antariksa.md",
+      "title": "Manuskrip Kuno dan Kapal Lintas Galaksi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.536219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-perjalanan-darat.md",
+      "title": "Perjalanan Epik Demi Naskah Kuno yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.536219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-perjalanan-laut.md",
+      "title": "Misteri Kapal Angin dan Naskah Kuno yang Salah Terjemah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.537221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-perjalanan-udara.md",
+      "title": "Rahasia Font Helvetica Dalam Gulungan Purba",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.537221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-permainan-kartu.md",
+      "title": "Misteri Kartu Asal Peradaban yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.537221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-permainan-sulap.md",
+      "title": "Rahasia Naskah Kuno dan Pesulap yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.538486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-permainan-ular-tangga.md",
+      "title": "Misteri Ular-Tangga Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.538486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-permen-coklat.md",
+      "title": "Misteri Naskah Kuno dan Dilema Coklat Berlapis Gula",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.538486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-permen-rasa-baru.md",
+      "title": "Naskah Kuno Rahasia dan Permen Rasa Karedok",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.539755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-persaingan-antar-kementrian.md",
+      "title": "Naskah Rahasia dan Perang Mentarisme",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.540314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-persilangan-hewan-antar-spesies.md",
+      "title": "Persilangan Aneh dan Misteri Gulungan Bulu-Bulu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.540314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Daun Kuno dan Tomat Berkumis",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.541316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pesawat-antik.md",
+      "title": "Naskah Kuno dan Pesawat Antik di Tengah Misteri Klub Aviasi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.541316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pesta-tidak-jelas.md",
+      "title": "Pesta Manuskrip dan Misteri Terjemahan yang Menggelikan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.541316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-peta-dunia.md",
+      "title": "Naskah Kuno dan Peta Dunia yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.542772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-petir-menyambar.md",
+      "title": "Petir yang Menyambar Naskah Kuno di Puncak Bukit",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.542772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-piano.md",
+      "title": "Konser Misteri di Perpustakaan Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.543627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pikiran.md",
+      "title": "Rahasia Naskah Kuno di Rak Buku Diskonan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.544118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang Menuju Gudang Beras Tersembunyi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.544118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-piring-terbang.md",
+      "title": "Naskah Kuno, Piring Terbang, dan Pasar Minggu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.545120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pisau.md",
+      "title": "Misteri Pisau yang Tidak Pernah Diasah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.545507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-pistol-air.md",
+      "title": "Rahasia Basah dari Biara Tersembunyi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.545507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pizza.md",
+      "title": "Pizza Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.546509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-plester-luka.md",
+      "title": "Misteri Plester Luka dan Warisan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.546509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pohon-tertinggi.md",
+      "title": "Misteri Dedaunan dan Rahasia Abad Lalu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.546509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-politik-nasional.md",
+      "title": "Naskah Kuno yang Mengguncang Pemilu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.547903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pomade.md",
+      "title": "Rahasia Rambut Mengkilap Para Nabi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.547903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman dan Naskah Kuno yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.547903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-printer-makanan-3D.md",
+      "title": "Misteri Resep Rahasia Nenek Moyang dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.549888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-procrastination.md",
+      "title": "Misteri Naskah Kuno dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.549888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-protein-shake.md",
+      "title": "Naskah Kuno dan Kekeliruan Protein Shake",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.550926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-pupuk-kandang.md",
+      "title": "Misteri Aroma di Balik Pustaka Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.550926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-putri-duyung.md",
+      "title": "Putri Duyung yang Buta Huruf dan Naskah Kuno yang Salah Kirim",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.552251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rakit.md",
+      "title": "Misteri Rakit dan Naskah Kuno yang Tak Sengaja Terjemahkan Hidupnya Sendiri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.552251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Naskah Kuno dan Rambu Lalu Lintas yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.553253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu Para Pustakawan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.553253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ramuan-minuman.md",
+      "title": "Rahasia Naskah Kuno dan Ramuan Minuman Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.554275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ransum-makanan.md",
+      "title": "Naskah Kuno dan Ransum Makanan dalam Petualangan Arkeologi yang Absurd",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.554275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rasa-malas.md",
+      "title": "Misteri Naskah Kuno dan Si Malas yang Tak Sengaja Jadi Pahlawan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.554275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rasa-penasaran.md",
+      "title": "Misteri Naskah Kuno dan Klub Pecinta Sandwich",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.555300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rasi-bintang.md",
+      "title": "Misteri Rasi Bintang dan Si Penerjemah Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.555300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rawa-yang-seram.md",
+      "title": "Misteri Naskah Kuno di Rawa Berbisik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.556326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rejeki-nomplok.md",
+      "title": "Keajaiban Naskah Kuno dan Warisan Tiba-Tiba",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.556326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-reklamasi-pantai.md",
+      "title": "Misteri Manuskrip dan Pantai Pasir yang Menghilang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.557359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rempah-rempah.md",
+      "title": "Rahasia Bumbu Rahasia dan Kitab Pelik Restoran Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.557359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rental-kendaraan-aneh.md",
+      "title": "Misteri Naskah Kuno dan Mobil Rental dengan Kursi Pijat Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.558385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-resep-nenek.md",
+      "title": "Misteri Naskah Kuno dan Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.558385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-restoran.md",
+      "title": "Restoran Manuskrip Rahasia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.559411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-ribuan-akun-gmail.md",
+      "title": "Misteri Naskah Kuno dan Ribuan Akun Gmail yang Tiba-tiba Aktif",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.559411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-robot.md",
+      "title": "Misteri Robot Pembaca Tulisan Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.560437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-rumah-kosong.md",
+      "title": "Rumah Kosong dan Naskah yang Tak Seharusnya Dibaca",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.560437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-rusa.md",
+      "title": "Misteri Naskah Kuno dan Rusa yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.561492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sambal-pedas.md",
+      "title": "Sambal Pedas Rahasia dan Naskah Misterius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.561492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Kitab Rahasia Samurai yang Tidak Sengaja Terbalik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.562520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.562520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-science-fiction.md",
+      "title": "Rahasia Fosforikus dan Naskah Kuno yang Meledak-ledak",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.563547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sejarah.md",
+      "title": "Misteri Sandal Hilang Sang Ahli Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.563547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Rahasia Para Penjahat dan Naskah Kuno Penuh Kelakar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.564576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-selfie.md",
+      "title": "Naskah Kuno dan Selfie yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.564576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-semak-belukar.md",
+      "title": "Misteri Naskah Kuno di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.564576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-semboyan-perusahaan.md",
+      "title": "Perusahaan Naskah Kuno dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.565667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-senapan-mainan.md",
+      "title": "Misteri Naskah Kuno dan Insiden Senapan Mainan di Balai Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.565667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-seniman-jalanan.md",
+      "title": "Misteri Naskah Kuno di Tangan Seniman Jalanan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.566695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Sepatu Hak Tinggi dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.566695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.567722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel dan Naskah Kuno yang Menantang Logika",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.567722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-serangan-hama.md",
+      "title": "Misteri Naskah Kuno dan Serangan Hama Semut Sersan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.568750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-serangga.md",
+      "title": "Misteri Naskah Kuno dan Serangga Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.568750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-siaran-radio.md",
+      "title": "Misteri Naskah Kuno dan Siaran Radio Tengah Malam",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.569784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sinar-laser.md",
+      "title": "Sekte Naskah dan Sinar Laser di Balai Desa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.569784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-singkongubi.md",
+      "title": "Misteri Naskah Kuno dan Komplotan Singkong Konspiratif",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.569784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sinyal-asap.md",
+      "title": "Naskah Kuno yang Tak Sengaja Terbakar Jadi Sinyal Asap",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.570812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sirkus.md",
+      "title": "Misteri Naskah Kuno di Balik Akrobat Sirkus",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.570812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sistem-operasi-DOS.md",
+      "title": "Misteri Manuskrip dan DOS yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.571838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sketsa-wajah.md",
+      "title": "Misteri Naskah Kuno dan Sketsa Wajah Tersesat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.571838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-skripsi-mahasiswa.md",
+      "title": "Rahasia Skripsi yang Terkunci di Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.572864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-soto-jenis-baru.md",
+      "title": "Rahasia Naskah Kuno dan Soto Rasa Misterius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.572864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sound-effects.md",
+      "title": "Misteri Naskah yang Tahu Kapan Harus Diam",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.573899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-spidol-warna.md",
+      "title": "Misteri Naskah Kuno dan Keajaiban Spidol Warna",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.573899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Naskah Kuno dan Kacang Hijau Misterius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.573899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-suara-atau-jejak-hewan.md",
+      "title": "Perburuan Jejak Ayam di Perpustakaan Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.574925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-suara-bising.md",
+      "title": "Misteri di Balik Perpustakaan dan Mesin Fotokopi Berisik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.574925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dan Naskah Kuno yang Terlalu Berisik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.575952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sumber-energi.md",
+      "title": "Misteri Energi Tersembunyi dan Naskah Kuno yang Menyebalkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.575952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-sumpit.md",
+      "title": "Misteri Sumpit Penguasa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.577001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sungai.md",
+      "title": "Misteri Naskah Kuno dan Sungai yang Tidak Berhenti Mengalir Mundur",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.577001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-sunyi-senyap.md",
+      "title": "Misteri Naskah Kuno di Perpustakaan Paling Sunyi Sedunia",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.578035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-supermarket.md",
+      "title": "Ketika Naskah Kuno Bertemu Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.578035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-supernova-bintang.md",
+      "title": "Misteri Naskah Kuno dan Ledakan Bintang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.579061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.579061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-surplus-panen.md",
+      "title": "Panen Melimpah dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.580087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-suvenir-wisata.md",
+      "title": "Misteri Naskah Kuno dan Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.580087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-taman-bunga-liar.md",
+      "title": "Misteri Naskah Kuno dan Bunga yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.581411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tambak-ikan.md",
+      "title": "Misteri Naskah Kuno dan Tambak Ikan Penuh Intrik",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.581411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-tanaman-karnivora.md",
+      "title": "Rahasia Leluhur di Tengah Kebun Botani",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.581411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-tanaman-langka.md",
+      "title": "Misteri Tanaman yang Menolak Tumbuh",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.582728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Tanaman yang Membuat Dunia Bertanya",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.583224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-tanda-baca-tambahan.md",
+      "title": "Misteri Tanda Baca yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.583731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tanda-tangan.md",
+      "title": "Misteri Naskah Kuno dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.583731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tarian-hujan.md",
+      "title": "Misteri Naskah Hujan yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.583731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tas-belanja.md",
+      "title": "Misteri Tas Belanja di Perpustakaan Tua",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.585154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tata-bahasa.md",
+      "title": "Naskah Kuno yang Hampir Membuat Dunia Runtuh Karena Tata Bahasa",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.585797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-teka-teki.md",
+      "title": "Misteri Naskah Rahasia dan Teka-Teki Paling Absurd",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.586282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-telegram.md",
+      "title": "Misteri Telegram dari Sang Ahli Naskah",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.586782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-telepati.md",
+      "title": "Naskah Kuno dan Telepati di Balik Warung Soto",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.587283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-telur-mata-sapi.md",
+      "title": "Naskah Kuno yang Mengungkap Rahasia Telur Mata Sapi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.587992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tenaga-nuklir.md",
+      "title": "Manuskrip Nuklir dan Kehebohan di Perpustakaan Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.587992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-teropong.md",
+      "title": "Misteri Naskah Kuno Dan Klub Pengintip Galaksi",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.589156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tersandung.md",
+      "title": "Naskah Kuno dan Misteri Sandungan Tak Terduga",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.589156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-tidur.md",
+      "title": "Misteri Tidur Abadi di Perpustakaan Tertutup",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.589156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-toko-buku-loak.md",
+      "title": "Naskah Kuno Rahasia di Balik Rak Diskon",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.590514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tokoh-figuran.md",
+      "title": "Misteri Teater dan Naskah Kuno yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.591175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Misteri Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.591801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-traktiran.md",
+      "title": "Misteri Traktiran dan Ramalan dari Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.592323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-traktor.md",
+      "title": "Misteri Traktor Kuno dan Naskah yang Terlupakan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.592323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-trenggiling.md",
+      "title": "Misteri Terjaga di Perut Trenggiling",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.593326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-tulisan-sandi.md",
+      "title": "Naskah Kuno dan Tulisan Sandi di Tengah Keabsurdan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.593676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-turis-dari-planet-lain.md",
+      "title": "Misteri Naskah Kuno dan Turis Berkulit Hijau Pucat",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.594521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-udara-pegunungan.md",
+      "title": "Misteri Tulisan yang Muncul Hanya di Ketinggian 2000 Meter",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.594521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Papan Pemotong Roti",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.595530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-vampir.md",
+      "title": "Seminar Vampir dan Kebangkitan Naskah yang Salah Tulis",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.595530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Naskah Kuno",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.597035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-waktu.md",
+      "title": "Paradoks Jam Saku dan Teks Kuno Misterius",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.597035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-warung-pojok.md",
+      "title": "Misteri Naskah Kuno dan Rahasia Soto Warung Pojok",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.598047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Gulungan Kuno dan Klub Rahasia Pencinta Lycanthropy",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.598047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-wisata-alam.md",
+      "title": "Misteri Naskah Kuno di Taman Nasional",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.599071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "naskah-kuno-wisata-kota.md",
+      "title": "Misteri Naskah Kuno di Balik Tur Kereta Kota",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.599071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-zebra.md",
+      "title": "Misteri Naskah Kuno dan Zebra yang Sangat Merisaukan",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.600105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naskah-kuno-zombie.md",
+      "title": "Misteri Naskah Kuno dan Zombie dalam Perpustakaan Nasional",
+      "path": "chatgpt/benda/Naskah Kuno/naskah-kuno-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:19.600105+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1788,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1788,
+  "lastUpdated": "2025-05-09T03:22:55.512160+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Kliping Berita",
+  "path": "chatgpt/benda/Kliping Berita",
+  "files": [
+    {
+      "name": "kliping-berita-Ayam.md",
+      "title": "Kliping Berita dan Ayam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.943976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Balon-Udara.md",
+      "title": "Kronik Balon Udara dan Berita yang Gagal Dimengerti",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.944494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Ban-Bekas.md",
+      "title": "Misteri Kliping Berita dan Pemuda Pencinta Ban Bekas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.945128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.945684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Batu-Bata.md",
+      "title": "Konspirasi Bata dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.945684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Bawang-Putih.md",
+      "title": "Konspirasi Kliping Berita dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.946690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Bebek.md",
+      "title": "Bebek yang Membongkar Skandal Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.946690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Beras.md",
+      "title": "Misteri Besar di Balik Beras dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.946690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Botol-Kaca.md",
+      "title": "Misteri Kliping Berita dan Botol Kaca di Warung Kopi Pinggir Jalan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.947692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Buku-Catatan.md",
+      "title": "Misteri Kliping Berita dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.948348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Bunga-Mawar.md",
+      "title": "Klub Kliping Berita dan Bunga Mawar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.948348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Cendol.md",
+      "title": "Kisah Investigasi Cendol dan Kliping Berita yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.948348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Cermin.md",
+      "title": "Misteri Kliping Berita dan Cermin yang Selalu Tertawa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.949696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Cokelat-Batangan.md",
+      "title": "Konspirasi Cokelat dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.949696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Daftar-belanja.md",
+      "title": "Misteri Menghilangnya Tisu Toilet di Tengah Berita Sensasi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.949696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dan Kliping Berita yang Aneh",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.951074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Donat.md",
+      "title": "Donat yang Menggulingkan Fakta",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.952125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Drama-Radio.md",
+      "title": "Misteri Siaran Radio Dan Kliping Berita yang Mengguncang Kafe Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.952125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Ember-air.md",
+      "title": "Misteri Ember dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.953092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Gamelan.md",
+      "title": "Klub Kliping Berita dan Orkestra Gamelan Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.953092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Gelas.md",
+      "title": "Kliping Berita dan Gelas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.954020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Gudang.md",
+      "title": "Gudang Misteri dan Kliping Berita yang Tak Terkait",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.954020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Halaman-rumah.md",
+      "title": "Misteri Metafisik di Halaman Depan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.954020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Ikan-tuna.md",
+      "title": "Tuna dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.955078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Jalan-Setapak.md",
+      "title": "Konspirasi Kliping Berita di Jalan Setapak Seribu Langkah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.955078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Jam-Dinding.md",
+      "title": "Jam Dinding dan Kliping Berita yang Memecahkan Skandal Terbesar di Desa Sumbersenti",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.955078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Jendela.md",
+      "title": "Misteri Kliping Berita dan Jendela Penuh Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.956342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Jeruk.md",
+      "title": "Jeruk, Kliping Berita, dan Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.957525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kacang.md",
+      "title": "Misteri Kliping Berita dan Kacang yang Mengubah Hari Minggu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.958109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Kalkulator.md",
+      "title": "Kalkulator, Kliping Berita, dan Misteri Harga Mi Instan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.958109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kambing.md",
+      "title": "Misteri Kambing yang Mengubah Dunia Pers",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.959090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kasur.md",
+      "title": "Insiden Kasur dan Kliping Berita yang Menjadi Bencana Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.959090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Kliping Berita yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.960346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Keju.md",
+      "title": "Misteri Keju dan Kliping Berita yang Mengguncang Desa Cempluk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.960721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.960721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kentang-Goreng.md",
+      "title": "Klub Jurnalis Kliping Berita dan Kentang Goreng yang Tragis tapi Lucu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.961692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kerajinan-tangan.md",
+      "title": "Sajian Kolase Berita untuk Festival Kerajinan: Eksperimen Seni atau Konspirasi?",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.962215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Keranjang.md",
+      "title": "Keranjang Konspirasi dan Kliping yang Mencurigakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.962215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kereta-Api.md",
+      "title": "Misteri Kliping Berita dan Kereta Api yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.963157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kertas.md",
+      "title": "Misteri Kliping Berita dan Kertas Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.963157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Kipas-Angin.md",
+      "title": "Misteri Angin Panik di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.963157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kopi-Bubuk.md",
+      "title": "Konspirasi Kopi Bubuk dan Kliping Berita yang Mengguncang Kantor Redaksi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.964349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Korek-Api.md",
+      "title": "Klub Kolektor Korek Api dan Kliping Berita yang Hampir Membahayakan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.964349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Kliping Berita yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.965363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Kunci-Gembok.md",
+      "title": "Misteri Kliping Berita dan Kunci Gembok yang Tak Terbuka",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.965363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Kliping Berita yang Mengguncang Desa Ujung Sumbu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.966367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Lem-Uhu.md",
+      "title": "Misteri Besar Kliping Berita dan Kekuatan Lem Uhu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.967324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Lilin.md",
+      "title": "Kliping Berita dan Lilin Konspirasi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.967324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Lonceng.md",
+      "title": "Misteri Lonceng yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.967324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Madu-Murni.md",
+      "title": "Misteri Madu Murni dan Kliping Berita yang Meledak",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.968326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Mainan-Anak-anak.md",
+      "title": "Skandal Playground dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.968326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Mangga.md",
+      "title": "Konspirasi Mangga dan Kliping Misteri",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.969329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Meja.md",
+      "title": "Meja yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.969329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Menu-sarapan.md",
+      "title": "Klub Sarapan dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.970391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Mie-Instan.md",
+      "title": "Mie Instan dan Masalah Kliping Berita yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.970391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Nanas-Kaleng.md",
+      "title": "Misteri Agung Nanas Kaleng di Arisan Bu RT",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.971393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Nyamuk.md",
+      "title": "Klub Kliping Berita dan Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.971393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Obeng.md",
+      "title": "Ujian Kehidupan: Kliping Berita dan Obeng",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.972368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Oreo.md",
+      "title": "Misteri Kliping Berita dan Oreo yang Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.972368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Pakan-Ternak.md",
+      "title": "Rahasia di Balik Ladang Pakan Ternak dan Kliping Berita yang Mencurigakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.973370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Paku.md",
+      "title": "Paku dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.973370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Panci.md",
+      "title": "Misteri Panci yang Membakar Dunia Jurnalisme Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.973370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Patung.md",
+      "title": "Misteri Patung Berita di Taman Kota",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.974644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Pelelangan.md",
+      "title": "Lelang Kliping Berita dan Misteri Tukang Kertas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.975277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Permen-Karet.md",
+      "title": "Misteri Kliping Berita dan Permen Karet Rasa Cuka Apel",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.975277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Piring.md",
+      "title": "Misteri Piring dan Klub Kliping Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.976176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Pisang.md",
+      "title": "Operasi Pisang dalam Kehidupan Modern",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.976176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Menyelamatkan Karier Investigatif",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.976176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Roti-Bakar.md",
+      "title": "Roti Bakar yang Menjadi Bintang Media Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.977178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Roti-Tawar.md",
+      "title": "Roti Tawar dan Kliping Berita yang Menjadi Kunci Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.977178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Sabun.md",
+      "title": "Ketika Kliping Berita Bertemu Sabun: Sebuah Insiden di Desa Penuh Misteri",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.978372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sandal-Jepit.md",
+      "title": "Insiden Misterius Sandal Jepit dan Kliping Berita di Kota Belimbing",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.978372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sapi.md",
+      "title": "Investigasi Sapi dan Kliping Berita yang Memicu Keributan di Desa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.978372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sapu-Lidi.md",
+      "title": "Konspirasi Terbesar Sapu Lidi dalam Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.979703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Selai-Kacang.md",
+      "title": "Konspirasi Selai Kacang dan Kliping Berita yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.979703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Selang-Air.md",
+      "title": "Kejadian Aneh di Klub Kolektor Selang Air",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.980708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Semangka.md",
+      "title": "Misteri Semangka dan Kliping Berita yang Menggoyahkan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.981749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sendok-garpu.md",
+      "title": "Skandal Misterius di Balik Koleksi Sendok Garpu Berkode Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.982754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Sepatu.md",
+      "title": "Misteri Kliping Berita dan Sepasang Sepatu yang Terlalu Bersih",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.982754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Setrika.md",
+      "title": "Perang Kliping Berita dan Setrika di Tengah Komunitas Pecinta Laundry",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.983848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Kliping Berita di Toko Kelontong Pak Jonan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.983848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Sisir.md",
+      "title": "Misteri Sisir yang Menghilang di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.985054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Sofa.md",
+      "title": "Sofa yang Menyimpan Rahasia Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.985054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Sosis.md",
+      "title": "Konspirasi Sosis dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.985054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Sprei.md",
+      "title": "Misteri Sprei yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.986056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Susu-Kaleng.md",
+      "title": "Investigasi Susu Kaleng dan Kliping Berita yang Nyaris Memecahkan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.986907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Tanaman-hias.md",
+      "title": "Klub Tanaman Hias dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.986907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Tas-Sekolah.md",
+      "title": "Misteri Kliping Berita dan Tas Sekolah yang Mengubah Karier",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.986907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Teh-Hijau.md",
+      "title": "Klub Kliping Berita dan Misteri Teh Hijau",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.987909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Telur-Asin.md",
+      "title": "Investigasi Telur Asin dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.988724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Tempe-Bacem.md",
+      "title": "Misteri Kliping Berita dan Konspirasi Tempe Bacem",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.988724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Terompet.md",
+      "title": "Konspirasi Terompet yang Menggelegar di Ruang Baca",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.988724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Topi-Jerami.md",
+      "title": "Klub Penggemar Topi Jerami dan Skandal Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.990140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Uang-receh.md",
+      "title": "Konspirasi Uang Receh dan Kliping Berita Kota Kecil",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.990140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Udang-Goreng.md",
+      "title": "Kasus Hilangnya Udang Goreng di Tengah Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.991141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-Wortel.md",
+      "title": "Operasi Wortel Rahasia di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.991141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-Yoghurt.md",
+      "title": "Skandal Yoghurt Nasional dan Klub Kolektor Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.991141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-action-figure.md",
+      "title": "Klub Kliping Berita dan Konspirasi Figure Plastik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.992594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-akrobat.md",
+      "title": "Sirkus Berita yang Hampir Membuat Semua Orang Patah Tulang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.992594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-akuarium.md",
+      "title": "Akuarium Penuh Berita dan Seekor Ikan yang Sangat Tidak Tertarik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.993444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-album-foto.md",
+      "title": "Klub Detektif Foto dan Kliping Cemas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.993444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-alien-miskroskopis.md",
+      "title": "Misteri Alien Mikroskopis dan Kliping Berita yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.994447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-alternatif-dari-internet.md",
+      "title": "Klub Peneliti Kebenaran di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.994447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-alun-alun.md",
+      "title": "Misteri Besar di Alun-Alun Kota: Kliping Berita dan Seekor Ayam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.994447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-alur-cerita.md",
+      "title": "Misteri Besar di Balik Kompetisi \"Kucing Tercepat di Dunia\"",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.995746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-anggota-DPR.md",
+      "title": "Ketika Kliping Berita Menjadi Senjata Politik yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.995746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-angin-ribut.md",
+      "title": "Kliping Berita dan Angin Ribut di Balik Hilangnya 37 Payung",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.996748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-angin.md",
+      "title": "Konspirasi Angin dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.997486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-anjing-laut.md",
+      "title": "Klub Kliping Berita dan Anjing Laut yang Salah Paham",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.997486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-arsip-digital.md",
+      "title": "Konspirasi Arsip Digital dan Misteri Mesin Fotokopi Abadi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.997486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-arsip-rahasia.md",
+      "title": "Klub Kliping Mingguan dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.998488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-asam-cuka.md",
+      "title": "Klub Rahasia Pecinta Asam Cuka dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.999261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Kerugian Akibat Kabar Burung",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.999261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-audisi-superhero.md",
+      "title": "Mencari Pahlawan Super dari Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:59.999261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-awan-mendung.md",
+      "title": "Misteri Awan Mendung dan Kliping Berita yang Mengganggu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.000751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-ayam-goreng.md",
+      "title": "Ayam Goreng dan Kliping Berita Misterius yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.000751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-badai-salju.md",
+      "title": "Klub Pecinta Kliping dan Badai Salju yang Menggagalkan Rencana",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.000751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bajak-laut.md",
+      "title": "Saat Bajak Laut Bertemu Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.002115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-baju-baru.md",
+      "title": "Misteri Mantel Bermotif Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.002115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-baju-bekas.md",
+      "title": "Revolusi Mode di Tangan Kliping Berita dan Lemari Usang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.003117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-baju-hazmat.md",
+      "title": "Klub Investigasi Kliping dan Kebingungan Hazmat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.003117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bakso.md",
+      "title": "Bakso yang Menjadi Berita Hangat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.003894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-balsem-gosok.md",
+      "title": "Konspirasi Balsem Gosok dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.003894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-banjir.md",
+      "title": "Klub Pemungut Kliping dan Misteri Banjir Tanpa Hujan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.004896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Kolektor Barang Tak Berguna dan Kliping Berita Terlupakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.004896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-barang-retro.md",
+      "title": "Klub Kliping Berita dan Mesin Ketik Terlarang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.006347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-barang-teraneh-yang-dijual-online.md",
+      "title": "Penjual Kaus Kaki untuk Gurita dan Kliping Berita yang Salah Alamat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.006347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bayangan.md",
+      "title": "Bayangan Misterius di Ruang Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.007349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bedak-talkum.md",
+      "title": "Klub Investigasi Bedak Talkum dan Kliping Korban",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.007349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bekal-makanan.md",
+      "title": "Ketika Kliping Berita dan Bekal Makanan Menjadi Sorotan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.008103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bekal-piknik.md",
+      "title": "Piknik Rahasia di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.008103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-belalang.md",
+      "title": "Skandal Belalang di Tengah Koleksi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.009105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-belanja-bulanan.md",
+      "title": "Kliping Berita dan Misteri Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.009105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Kliping Berita Menjadi Kunci Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.009105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-berenang.md",
+      "title": "Klub Renang dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.010429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-berita-dunia.md",
+      "title": "Klub Diskusi Berita Dunia yang Menemukan Sesuatu yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.010429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-berjalan-mundur.md",
+      "title": "Misteri Waktu Mundur di Toko Kliping Kusuma",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.010429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-berkedip.md",
+      "title": "Misteri Berkedip dan Kliping Koran yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.011432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-berkemah.md",
+      "title": "Ketika Kliping Berita Mengarahkan Perkemahan ke Insiden Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.011432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-berkeringat.md",
+      "title": "Ketika Kliping Berita dan Keringat Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.012719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-berlari.md",
+      "title": "Misteri Pelari Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.012719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bernyanyi.md",
+      "title": "Konser Kliping Berita di Balik Kasus Hilangnya Kucing",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.013721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bersih-bersih-mingguan.md",
+      "title": "Klub Kliping dan Kekacauan Debu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.014964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bersin.md",
+      "title": "Klub Kliping dan Kejadian Bersin Global",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.014964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-beruang.md",
+      "title": "Kolektor Kliping dan Beruang Penyuka Berita Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.014964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bicara-cepat.md",
+      "title": "Kebijakan Parkir dan Burung Beo yang Tidak Sengaja Jadi Viral",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.016189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bintang-jatuh.md",
+      "title": "Fenomena Jatuhnya Bintang dan Kebingungan Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.016189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bintang-laut.md",
+      "title": "Bintang Laut dan Kliping Berita di Tengah Konspirasi Pasir Pantai",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.017210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-biografi.md",
+      "title": "Ketika Kliping Berita Bertemu Biografi dalam Sebuah Konspirasi Miniatur",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.017210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bioluminescence.md",
+      "title": "Misteri Terang di Tengah Kegelapan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.018211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-biskuit.md",
+      "title": "Klub Kliping dan Konspirasi Serbuk Biskuit",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.018211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto dan Misteri Kliping Berita yang Mencurigakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.019210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bola-plastik.md",
+      "title": "Konspirasi Bola Plastik di Kota Kecil",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.019210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.019210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-buah-ara.md",
+      "title": "Misteri Buah Ara dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.020638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-buah-labu.md",
+      "title": "Kliping Berita dan Kompetisi Labu Terbesar di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.020638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-buah-segar.md",
+      "title": "Perang Stroberi dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.021801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-budaya-amerika-americana.md",
+      "title": "Misteri Panci Pai yang Hilang di Festival Labu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.021801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-budaya-jepang.md",
+      "title": "Kliping Berita, Samurai Kucing, dan Konspirasi Paling Gila di Kyoto",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.022892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-budaya-mesir-kuno.md",
+      "title": "Misteri Kliping Berita dan Dewan Perkamen Mesir Kuno",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.022892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-budaya-mesopotamia-kuno.md",
+      "title": "Perpustakaan Misterius dan Ramalan Tablet yang Salah Cetak",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.023975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-budaya-viking.md",
+      "title": "Viking yang Salah Tafsir",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.023975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membuat Sandwich dan Berita tentang Alien yang Terjebak di Tol",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.025107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-bulan-purnama.md",
+      "title": "Fenomena Kliping Berita di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.025632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-burung-bangau.md",
+      "title": "Klub Rahasia Kliping dan Bangau: Sebuah Konspirasi Burung",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.025632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-burung-merak.md",
+      "title": "Investigasi Burung Merak Berita Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.026628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.026628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.026628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-burung-unta.md",
+      "title": "Operasi Rahasia Klub Burung Unta dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.028460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-cabai.md",
+      "title": "Misteri Kliping Berita dan Cabai Terpedas di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.029062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-catatan-kecil.md",
+      "title": "Kehidupan Rahasia Tukang Kliping dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.029634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-cegukan.md",
+      "title": "Seorang Jurnalis dan Cegukan Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.029634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kehebohan Misteri Kliping Berita dan Cincin Kuno",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.029634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-cerita-pendek.md",
+      "title": "Klub Pembaca Berita yang Menjadi Detektif Keliling",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.030637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-cerobong-asap.md",
+      "title": "Kliping Berita dan Misteri Asap yang Mengepul",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.030637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kliping Berita: Investigasi di Balik Harga Fantastis",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.032016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-danau.md",
+      "title": "Misteri Danau dan Kliping Berita yang Tak Boleh Dibaca",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.032016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-daur-ulang.md",
+      "title": "Daur Ulang Berita: Sebuah Twist yang Cerdas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.033240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-desain-font.md",
+      "title": "Klub Rahasia Desain Font dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.033755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-desain-logo.md",
+      "title": "Klub Kliping dan Logo dengan Misi Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.033755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-dinding-tembok.md",
+      "title": "Dinding Berita dan Konspirasi Wallpaper",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.034672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-donasisumbangan.md",
+      "title": "Koran Bekas dan Donasi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.035183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-dosen-filsafat.md",
+      "title": "Kliping Misteri dan Seminar Filsafat Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.035183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-drama-berseri.md",
+      "title": "Investigasi Surreal di Balik Kliping Koran Bekas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.035183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-drama-sekolah.md",
+      "title": "Klub Kliping Berita dan Skema Teater Terbesar dalam Sejarah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.036610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-drum-alat-musik.md",
+      "title": "Festival Drum dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.036610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-ekonomi-global.md",
+      "title": "Klub Investor dan Teka-Teki Harga Alpukat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.037870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ensiklopedia.md",
+      "title": "Misteri Kucing yang Menulis Surat Pembaca",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.037870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-es-krim.md",
+      "title": "Misteri Kliping Berita yang Hilang dan Rahasia Es Krim Rasa Tiram",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.038890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-es-teh.md",
+      "title": "Kliping Berita Hari Ini dan Es Teh yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.039288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-etalase-toko.md",
+      "title": "Etalase Toko yang Menyimpan Semua Jawaban",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.039288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-fairytaledongeng.md",
+      "title": "Peri, Pangeran, dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.040228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-fans-club.md",
+      "title": "Klub Fans dan Misteri Kliping Berita yang Mencurigakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.040228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.040228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-film-berbiaya-murah.md",
+      "title": "Film Dokumenter Kliping Berita Palsu dan Rahasia Sutradara Hemat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.041655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-film-kartun.md",
+      "title": "Tikus Kartun dan Kliping Berita yang Menghancurkan Karier Politik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.041655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-firaun-mesir.md",
+      "title": "Kliping Berita dan Misteri Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.041655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-fosil.md",
+      "title": "Misteri Fosil Dinosaurus dan Artikel tentang Panci Presto",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.043020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-funitur-jenis-baru.md",
+      "title": "Penemuan Sofa Berita yang Mengubah Dunia Perabotan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.043020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-galaksi-bintang.md",
+      "title": "Konspirasi Kliping dan Klub Bintang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.044176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-game-komputer.md",
+      "title": "Klub Berita Game dan Konspirasi Jempol Kritis",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.044176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-gang-kecil.md",
+      "title": "Detektif Gang Sempit dan Misteri Kliping Berita Berlubang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.045178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-garam-himalaya.md",
+      "title": "Klub Kliping Berita dan Garam Himalaya",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.045178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-gas-mulia.md",
+      "title": "Komplotan Gas Mulia dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.045178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gaun-malam.md",
+      "title": "Gaun Malam dan Kliping Berita yang Memecahkan Kasus",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.046577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gaya-hidup-alternatif.md",
+      "title": "Klub Kliping Berita dan Diet Berbasis Cahaya Matahari",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.046577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gaya-potongan-rambut.md",
+      "title": "Klub Rahasia Tukang Cukur dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.046577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-gedung-bertingkat.md",
+      "title": "Misteri Lift yang Tidak Pernah Sampai ke Lantai Dua Puluh Tiga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.047938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gelembung-sabun.md",
+      "title": "Skandal Gelembung Sabun dan Kliping Berita Terlarang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.047938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-geografi.md",
+      "title": "Misteri Peta yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.048941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gerakan-lambat.md",
+      "title": "Klub Penikmat Gerakan Lambat dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.049318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-gerhana-bulan.md",
+      "title": "Malam Kliping Misteri dan Kue Keju Lunar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.049318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-gerimis.md",
+      "title": "Misteri Mengapa Gerimis Lebih Pintar dari Kita Semua",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.050320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gitar.md",
+      "title": "Kabar Aneh di Balik Senar Keenam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.050736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.050736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gosip-selebriti.md",
+      "title": "Pesta Rahasia di Balik Kliping Gosip",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.051739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-gunung-berapi.md",
+      "title": "Klub Gunung Meletus dan Kasus Kliping yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.051739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-halilintar.md",
+      "title": "Investigasi Kliping Berita dan Halilintar yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.051739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-halte-bus.md",
+      "title": "Misteri Kliping Berita di Halte Bus",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.053118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-hantu.md",
+      "title": "Hantu dalam Rubrik Kabar Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.053923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-harapan.md",
+      "title": "Kliping Berita dan Harapan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.053923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-harmonika.md",
+      "title": "Harmonika dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.054874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-harta-karun.md",
+      "title": "Misteri Surat Kabar dan Perburuan Harta yang Menggelikan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.054874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-helm.md",
+      "title": "Helm Berita dan Konspirasi Ayam Terbang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.055855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-hewan-purba.md",
+      "title": "Fosil, Fakta, dan Konspirasi di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.055855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-hujan-es.md",
+      "title": "Kliping Berita Hujan Es dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.055855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-hukum-fisika.md",
+      "title": "Teori Apung Koran di Tengah Hujan Lebat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.057120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Surat Kabar yang Menciptakan Huruf Baru",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.057120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-hutan-lebat.md",
+      "title": "Misteri Kliping Berita dan Hutan yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.058123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-hutan-yang-lebat.md",
+      "title": "Misteri Kliping Berita di Hutan Kembar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.058123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-ikan-asin.md",
+      "title": "Misteri Ikan Asin dan Kliping Berita di Desa Tepian Laut",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.058123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-ikan-hias.md",
+      "title": "Klub Jurnalisme Ikan dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.059581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ikan-hiu.md",
+      "title": "Ketika Kliping Berita Mengungkap Konspirasi Hiu Bersepatu Roda",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.059581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ikan-mas.md",
+      "title": "Petualangan Luar Biasa Jurnalistik Sebuah Akuarium",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.060581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-isi-dompet.md",
+      "title": "Dompet Misterius Dan Kliping Berita yang Nyaris Relevan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.060581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-isi-kulkas.md",
+      "title": "Misteri Kulkas dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.061603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-isyarat-tangan.md",
+      "title": "Teka-Teki Kliping dan Isyarat Tangan di Kantor Pos Kecil",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.061603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-iuran-warga.md",
+      "title": "Warga Rukun Tetangga 13 dan Misteri Kliping Berita yang Mengguncang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.062605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-jalan-buntu.md",
+      "title": "Klub Kliping Berita dan Misteri Jalan Buntu di Gang Sepatu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.063122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-jasa-pencucian.md",
+      "title": "Skandal Cuci Liputan di Balik Tirai Laundry Lembut Lestari",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.063122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-jejak-kaki.md",
+      "title": "Jejak Misteri di Festival Kliping Berita Tahunan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.064067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut Antar Pewarta dengan Kliping Berita sebagai Senjata",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.064067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-junk-food.md",
+      "title": "Ketika Junk Food Mengubah Jalannya Peradaban",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.064067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kabut-tebal.md",
+      "title": "Kabut Tebal dan Kliping Berita yang Menyembunyikan Kebenaran",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.065497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kacamata-baca.md",
+      "title": "Misteri Kacamata dan Kliping Berita yang Membingungkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.065497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kacamata.md",
+      "title": "Misteri Kacamata yang Membaca Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.065497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kaligrafi.md",
+      "title": "Klub Kaligrafi dan Kliping Berita Rahasia di Balik Ruang Fotokopi Kantor",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.067240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kamus.md",
+      "title": "Klub Kamus dan Kliping Berita yang Membuat Dunia Gempar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.067240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kantin-sekolah.md",
+      "title": "Misteri Nasi Goreng Kantin dan Kliping Berita yang Terlalu Nyata",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.067240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kantong-baju.md",
+      "title": "Kliping Berita di Kantong Baju dan Misteri yang Tak Terlupakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.068643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kapal-karam.md",
+      "title": "Kapal Karam dan Kliping Berita Ilegal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.068643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kapal-pesiar.md",
+      "title": "Misteri Kliping Berita di Atas Samudra",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.069646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kapal-selam.md",
+      "title": "Kapal Selam dan Kliping Berita Rahasia di Laci Kantor",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.069646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-karakter-NPC.md",
+      "title": "Klub Peneliti Kliping yang Hampir Tapi Tidak Sepenuhnya Mengerti Apa yang Mereka Cari",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.069646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kaset-pita.md",
+      "title": "Klub Investigasi Kaset Pita dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.071076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-keadaan-distopia.md",
+      "title": "Klub Kliping Berita dan Pemberontakan Panci Presto",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.071607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-keadaan-utopia.md",
+      "title": "Kliping Berita yang Mengancam Kesempurnaan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.071607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kebahagiaan.md",
+      "title": "Klub Kliping Kebahagiaan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.071607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kebijakan-pajak-baru.md",
+      "title": "Pajak Baru dan Kejadian Paling Aneh di Redaksi Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.072958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kebingungan.md",
+      "title": "Investigasi Lapar yang Membingungkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.073528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kebosanan.md",
+      "title": "Klub Kliping Berita dan Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.073528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kebun-sayur.md",
+      "title": "Klub Kliping Berita dan Misteri Parsley Raksasa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.073528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kecambah.md",
+      "title": "Misteri Globalisasi Kecambah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.074961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kedinginan.md",
+      "title": "Sebuah Kasus Misterius di Ruang Pendingin Surat Kabar Kota",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.076028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kegalauan.md",
+      "title": "Klub Pengumpul Kliping Berita dan Dilema Kecoa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.077008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kegiatan-merambah-pantai.md",
+      "title": "Klub Kliping Pantai yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.077008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kehabisan-persediaan.md",
+      "title": "Ketika Rak Supermarket Menangis",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.078045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kehausan.md",
+      "title": "Klub Kliping Kehausan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.078045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kehidupan-santai.md",
+      "title": "Misteri Kopi Dingin dan Kliping Berita yang Tak Sengaja",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.078922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kekenyangan.md",
+      "title": "Misteri Kekenyangan yang Membuat Heboh Berita Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.078922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kelaparan.md",
+      "title": "Klub Kliping Kelaparan dan Teka-Teki Sandwich Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.078922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kelelawar.md",
+      "title": "Kelelawar Pemberita dan Misteri Kertas yang Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.080199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kelomanghermit-crab.md",
+      "title": "Kliping Berita dan Kelomang yang Terjebak Dalam Skandal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.080199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kendang-alat-musik.md",
+      "title": "Klub Kendang dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.081523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kepanasan.md",
+      "title": "Strategi Menemukan Kebenaran di Balik Kliping dan Kepanasan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.082046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kepiting.md",
+      "title": "Kepiting yang Memberitakan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.082620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Investigasi Kerang yang Tidak Sengaja Menjadi Viral",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.083184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-keripik.md",
+      "title": "Misteri Keripik dan Kliping Berita yang Mencengangkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.083184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kerupuk.md",
+      "title": "Kerupuk, Kliping Berita, dan Konspirasi Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.084201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kesepian.md",
+      "title": "Klub Kliping Kesepian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.084780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kisah-petualangan.md",
+      "title": "Klub Kliping Berita dan Misteri Celana Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.084780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-koboi.md",
+      "title": "Koboi dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.085913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-koleksi-perangko.md",
+      "title": "Misteri Klub Filatelis dan Kliping Berita yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.086492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kombinasi-warna.md",
+      "title": "Klub Warna dan Kejadian Penggempar Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.087111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-komputer-kuantum.md",
+      "title": "Kliping Berita dan Misteri Komputer Kuantum",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.087111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Jurnalisme Tabloid",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.088204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kosmetik.md",
+      "title": "Kehebohan Di Balik Kliping Berita & Kosmetik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.088681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kota-bawah-tanah.md",
+      "title": "Kliping Berita dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.088681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kriteria-barang-mewah.md",
+      "title": "Klub Kolektor Koran dan Sofa Berlian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.089683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kuda-terbang.md",
+      "title": "Kejanggalan di Balik Sayap yang Mengepak",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.089683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kuliner-ekstrim.md",
+      "title": "Klub Rahasia Jurnalistik dan Juru Masak Berbahaya",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.090742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-kunang-kunang.md",
+      "title": "Kliping Berita dan Konspirasi Serangga Fluoresen",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.090742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Kliping Berita yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.091793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-kursi-yg-nyaman.md",
+      "title": "Konspirasi Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.091793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-lagu-pengantar-tidur.md",
+      "title": "Penulis Berita yang Ingin Membuat Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.093139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lampu-hemat-energi.md",
+      "title": "Investigasi Lampu Hemat Energi yang Tidak Hemat-Hemat Amat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.093858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lapangan-kosong.md",
+      "title": "Misteri Turnamen Frisbee di Lapangan Kosong",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.093858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-lauk-pauk.md",
+      "title": "Kebenaran di Balik Berita Lauk Pauk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.094860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-laut-dalam.md",
+      "title": "Misteri Ikan yang Tertarik Berita Utama",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.095363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lelucon.md",
+      "title": "Klub Berita Harian dan Misteri Kucing yang Selalu Tertawa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.095924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lemari-besi.md",
+      "title": "Misteri Kliping Berita dan Lemari Besi yang Tidak Bisa Dibuka",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.095924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-libur-panjang.md",
+      "title": "Libur Panjang, Kliping Berita, dan Misteri Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.095924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lorong-bawah-tanah.md",
+      "title": "Klub Pecinta Kliping Berita dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.097482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lukisan-abstrak.md",
+      "title": "Misteri Lukisan yang Menyerupai Kepala Editor",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.097482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lukisan-gua.md",
+      "title": "Misteri Gua dan Kliping Berita di Ruang Tamu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.098526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-lumba-lumba.md",
+      "title": "Lomba Lumba-Lumba dan Kliping Berita yang Membingungkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.099058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-lupa.md",
+      "title": "Kliping Berita dan Hilangnya Kakek di Balik Kebiasaan Lupa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.099579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-makan.md",
+      "title": "Restoran Kliping Berita dan Sajian yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.100150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-makanan-fermentasi.md",
+      "title": "Pengungkapan Misteri Kelezatan yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.100150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-mandi.md",
+      "title": "Klub Jurnalis Mandi Pagi dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.100150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-manusia-masa-depan.md",
+      "title": "Masa Depan, Mesin Fotokopi, dan Berita yang Tak Lagi Masuk Akal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.101677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-manusia-purba.md",
+      "title": "Salah Paham Paleolitik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.101677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-marketing.md",
+      "title": "Pemasaran Misterius dari Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.102618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-martabak.md",
+      "title": "Misteri Kliping Berita dan Martabak yang Mengguncang Kampung Bayangan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.102618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-mata-uang-kuno.md",
+      "title": "Klub Kolektor yang Kehilangan Tujuan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.103545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-matahari-terbenam.md",
+      "title": "Klub Matahari Terbenam dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.103545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-matahari-terbit.md",
+      "title": "Matahari Terbit dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.104566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-matematika.md",
+      "title": "Misteri Statistik dan Kliping Berita di Kafe Nonsensikal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.104566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-memasak.md",
+      "title": "Klub Masak dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.104566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-membaca-terbalik.md",
+      "title": "Kejadian Aneh di Lantai Dua Kantor Harian \"Berita Terbalik\"",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.105681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-membaca.md",
+      "title": "Klub Pembaca Kliping yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.105681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-mengantuk.md",
+      "title": "Petualangan Kliping Berita di Tengah Kantuk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.106953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-mengetik.md",
+      "title": "Ketika Kliping Berita Menjadi Kunci Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.108189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-menguap-ngantuk.md",
+      "title": "Klub Kliping Berita dan Sindrom Ngantuk Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.109198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-mental-baja.md",
+      "title": "Klub Pemotong Kliping Berita dan Kompetisi Mental Baja",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.109198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-mikroskop.md",
+      "title": "Klub Kliping Mikroskopik yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.110208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-mimpi-buruk.md",
+      "title": "Korban Kliping dan Mimpi yang Tidak Sengaja Menciptakan Kultus",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.110208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-mimpi.md",
+      "title": "Misteri Kliping Berita dan Kucing Bermimpi Jadi Politisi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.111220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Kliping Berita dan Museum Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.111220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-minuman-non-alkohol.md",
+      "title": "Misteri Jus Stroberi dan Kliping Berita yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.112223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-minuman-soda.md",
+      "title": "Konspirasi Soda dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.112223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-minyak-angin.md",
+      "title": "Konspirasi Minyak Angin dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.112223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-monitor-CRT-hitam-putih.md",
+      "title": "Klub Kliping dan Konspirasi Televisi Hitam Putih",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.113225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-msg-monosodium-glutamat.md",
+      "title": "Operasi Rahasia MSG dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.113225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-mumi-mesir.md",
+      "title": "Konspirasi Mumi dan Kliping Berita di Kantor Redaksi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.114228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-musik-instrumental.md",
+      "title": "Orkestra di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.114228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Burung Penyebar Kliping Koran",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.115232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-nada-musik.md",
+      "title": "Misteri Nada Sumbang di Ruang Redaksi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.115232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-nafsu-makan.md",
+      "title": "Klub Kliping Berita dan Kontroversi Restoran Gaib",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.116235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-nasi.md",
+      "title": "Konferensi Akbar Kliping Berita dan Nasi: Sebuah Revolusi Kuliner yang Membingungkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.116235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-naskah-kuno.md",
+      "title": "Misteri Sandwich Abadi dan Gulungan Naskah Ubur-Ubur",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.117238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-nelayan.md",
+      "title": "Kliping Berita Misterius dan Nelayan yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.117238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-nostalgia.md",
+      "title": "Klub Kliping Berita dan Teori Konspirasi Nostalgia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.118240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-novel-klasik.md",
+      "title": "Petualangan Surat Kabar dan Austen",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.118240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Konspirasi Berita Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.119244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-obat-nyamuk.md",
+      "title": "Investigasi Misterius di Balik Obat Nyamuk dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.119244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-olahraga-tinju.md",
+      "title": "Kliping Berita Misterius dan Tinju Beraroma Lemon",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.119244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-otak-yang-cerdas.md",
+      "title": "Ketika Kliping Berita dan Otak Cerdas Bertemu di Sebuah Kompetisi Absurditas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.120247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Siput di Tengah Krisis Media Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.121264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-papan-reklame.md",
+      "title": "Konspirasi Papan Reklame dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.121264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-paracetamol.md",
+      "title": "Konspirasi Kliping Berita dan Paracetamol yang Mengguncang Dunia Kesehatan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.122267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pasar-tradisional.md",
+      "title": "Sensasi Harian dan Misteri Pisang Terbang di Pasar Tradisional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.122267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pedang-plastik.md",
+      "title": "Klub Kliping Berita dan Pedang Plastik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.123327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pejalan-kaki.md",
+      "title": "Keajaiban Laporan Lalu Lintas dan Pejalan Kaki Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.123327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pelangi-sore.md",
+      "title": "Konspirasi Pelangi dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.123327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pembaca-berita.md",
+      "title": "Breaking News Comedy",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.124330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-penemuan-bersejarah.md",
+      "title": "Berita Lama dan Sphinx yang Satu-Satunya Tersenyum",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.125044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pengetahuan-trivia.md",
+      "title": "Keanehan di Balik Klub Trivia dan Stiker Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.125044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-penggemukan-ternak.md",
+      "title": "Investigasi Eksklusif: Misteri Berat Sapi Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.126045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-penghuni-apartemen.md",
+      "title": "Misteri Kliping Berita dan Apartemen No. 12",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.126045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-penghuni-gua.md",
+      "title": "Misteri Penghuni Gua dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.126045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-penjual-kaki-lima.md",
+      "title": "Misteri Besar di Balik Kliping Berita dan Sate Ayam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.127487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-penyakit-karangan.md",
+      "title": "Kliping Berita dan Epidemi Sindrom Tertawa Tak Bisa Berhenti",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.127487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-penyu.md",
+      "title": "Penyu Bernama Harold dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.128487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-perang-makanan.md",
+      "title": "Pertempuran Kuliner di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.129106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perayaan-tahun-baru.md",
+      "title": "Kliping Berita Pengubah Takdir di Malam Tahun Baru",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.129106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-perbaikan-jalan.md",
+      "title": "Misteri Jalan Rusak dan Kliping Berita Ajaib",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.130108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perbaikan-rumah.md",
+      "title": "Renovasi Yang Mengubah Dunia (Secara Sangat Tidak Sengaja)",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.130108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Kliping Berita dan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.130108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-perikanan.md",
+      "title": "Misteri Kliping Berita dan Perikanan Skandal di Kota Pinggiran",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.131380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perisa-makanan-buatan.md",
+      "title": "Rasa yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.131380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perjalaman-antariksa.md",
+      "title": "Berita Luar Angkasa dan Teka-Teki Sandwich Ayam di Orbit",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.132382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perjalanan-darat.md",
+      "title": "Perjalanan Misterius di Tengah Berita Aneh",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.132382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Misteri Kliping Berita yang Mengganggu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.133391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-perjalanan-udara.md",
+      "title": "Maskapai dengan Bonus Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.133391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-permainan-kartu.md",
+      "title": "Klub Kliping Berita dan Kartu Kacau",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.134402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-permainan-sulap.md",
+      "title": "Magician dan Kliping Berita yang Menghilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.134402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Kliping Berita di Tengah Konferensi Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.135429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-permen-coklat.md",
+      "title": "Misteri Coklat dan Kliping Berita yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.135429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-permen-rasa-baru.md",
+      "title": "Klub Kliping dan Misteri Permen Rasa Baru",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.136479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-persaingan-antar-kementrian.md",
+      "title": "Perang Kliping Berita dan Kasus Misterius di Kementerian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.136479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-persilangan-hewan-antar-spesies.md",
+      "title": "Konspirasi Genetik di Balik Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.137511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Tanaman Berkaki dan Berita yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.137511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik yang Dikuak dari Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.138489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pesta-tidak-jelas.md",
+      "title": "Pesta Kliping Berita yang Meragukan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.138489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-peta-dunia.md",
+      "title": "Peta Dunia dan Kliping Berita Rahasia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.139491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-petir-menyambar.md",
+      "title": "Kliping Berita dan Petir yang Memiliki Selera Humor Aneh",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.139491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-piano.md",
+      "title": "Kliping Berita dan Piano: Sebuah Kisah Penuh Kekacauan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.139491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pikiran.md",
+      "title": "Berita Kliping Misterius dan Pikiran yang Berantakan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.140779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Kliping Berita Tak Masuk Akal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.140779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-piring-terbang.md",
+      "title": "Kliping Berita dan Piring Terbang di Desa Sukadamai",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.141769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pisau.md",
+      "title": "Klub Kliping dan Pisau: Investigasi yang Tak Sengaja",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.141769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pistol-air.md",
+      "title": "Kabar Buruk dan Pistol Air",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.142731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pizza.md",
+      "title": "Pizza, Kliping Berita, dan Konspirasi Tepung",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.142731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-plester-luka.md",
+      "title": "Misteri Plester Luka dan Kliping Berita yang Mengguncang Desa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.143668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pohon-tertinggi.md",
+      "title": "Misteri Surat Kabar dan Pohon yang Tak Tergapai",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.143668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-politik-nasional.md",
+      "title": "Pembelian Kursi Lipat untuk Upacara dan Konspirasi Luar Biasa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.143668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-pomade.md",
+      "title": "Misteri Pomade dan Kliping Berita yang Menghebohkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.144782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-poster-pengumuman.md",
+      "title": "Klub Diskusi Poster dan Kliping: Skandal Ikan Asin",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.144782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-printer-makanan-3D.md",
+      "title": "Persekongkolan Kliping Berita dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.145985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-procrastination.md",
+      "title": "Klub Kliping Berita dan Seni Menunda-nunda yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.145985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-protein-shake.md",
+      "title": "Protein Shake dan Kliping Berita: Panduan Bertahan Hidup di Dunia Absurd",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.147155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-pupuk-kandang.md",
+      "title": "Misteri Pupuk Kandang dan Kliping Berita yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.147155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-putri-duyung.md",
+      "title": "Misteri Kliping Berita dan Putri Duyung yang Gelisah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.148157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rakit.md",
+      "title": "Rakit Misterius yang Mengubah Jalan Sejarah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.148157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Misterius dan Berita Sensasi: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.148157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rambut-palsu.md",
+      "title": "Konspirasi Rambut Palsu dan Kliping Berita Rahasia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.149650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ramuan-minuman.md",
+      "title": "Ramuan yang Mengubah Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.149650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ransum-makanan.md",
+      "title": "Operasi Rahasia Klub Penyusun Ransum",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.150651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-rasa-malas.md",
+      "title": "Klub Kliping Berita dan Konspirasi Sofa",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.151109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rasa-penasaran.md",
+      "title": "Misteri Kliping Berita dan Kursi yang Tidak Pernah Duduk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.151109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rasi-bintang.md",
+      "title": "Kamis yang Terjebak dalam Rasi Bintang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.152111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-rawa-yang-seram.md",
+      "title": "Misteri Kliping Berita dan Rawa yang Berbisik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.152111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rejeki-nomplok.md",
+      "title": "Strategi Kliping Berita dan Keajaiban Rejeki Nomplok",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.152111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-reklamasi-pantai.md",
+      "title": "Proyek Reklamasi dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.153111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rempah-rempah.md",
+      "title": "Mencari Resep Rahasia di Balik Kliping Berita dan Bubuk Kari",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.153111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rental-kendaraan-aneh.md",
+      "title": "Misteri Rental Mobil dan Kliping Berita yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.154392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-resep-nenek.md",
+      "title": "Rahasia Kliping Berita dan Kue Bolu Atmosferik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.154392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-restoran.md",
+      "title": "Restoran Rahasia dan Fenomena Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.155366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-ribuan-akun-gmail.md",
+      "title": "Rahasia Dibalik Klub Kliping Gmail Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.155366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-robot.md",
+      "title": "Robot dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.156368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kliping Berita yang Tidak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.156368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-rusa.md",
+      "title": "Rusa, Kliping Berita, dan Teori Konspirasi Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.157179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.157179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai yang Mencari Kliping Berita Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.157179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan dan Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.158697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-science-fiction.md",
+      "title": "Planetarium dan Kasus Pekerjaan Termurah di Galaksi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.158697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sejarah.md",
+      "title": "Konspirasi Sandal Jepit dan Napoleon yang Tertukar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.159698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan Terencana dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.160290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-selfie.md",
+      "title": "Investigasi Kliping Berita dan Selfie Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.160290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-semak-belukar.md",
+      "title": "Konspirasi Kliping Berita dan Semak Belukar Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.161292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-semboyan-perusahaan.md",
+      "title": "Kantor Berita dan Semboyan yang Mengubah Dunia (atau Setidaknya Mencobanya)",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.161292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-senapan-mainan.md",
+      "title": "Misteri Kliping Berita dan Senapan Mainan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.162109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-seniman-jalanan.md",
+      "title": "Kecelakaan Seni Tingkat Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.162109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kliping Berita yang Menghancurkan Karier",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.162109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sepatu-roda.md",
+      "title": "Sepatu Roda yang Mengubah Sejarah Lokal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.163562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.163562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-serangan-hama.md",
+      "title": "Ketika Kliping Berita Menyelamatkan Kota dari Serangan Kumbang Penggerek Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.163562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-serangga.md",
+      "title": "Misteri Kliping Berita dan Serangga yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.165161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-siaran-radio.md",
+      "title": "Siaran Radio yang Mengubah Nasib Penerbit Kliping",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.165795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sinar-laser.md",
+      "title": "Operasi Kliping Laser yang Hampir Tidak Sengaja",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.165795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-singkongubi.md",
+      "title": "Misteri Kliping Berita dan Konspirasi Singkong Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.166797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sinyal-asap.md",
+      "title": "Operasi Rahasia Komunitas Tukang Asap",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.166797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sirkus.md",
+      "title": "Sirkus Berita dan Misteri Gajah Tak Kasatmata",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.166797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sistem-operasi-DOS.md",
+      "title": "Misteri Kliping Berita dan DOS yang Menggerogoti Waktu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.168136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Kliping Berita yang Menyebabkan Kepanikan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.168136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-skripsi-mahasiswa.md",
+      "title": "Misteri Kliping Berita dan Skripsi yang Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.168136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-soto-jenis-baru.md",
+      "title": "Misteri Soto Berita Nasional",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.169138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sound-effects.md",
+      "title": "Investigasi Kliping Berita dan Bunyi Aneh di Ruang Tamu",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.170628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-spidol-warna.md",
+      "title": "Misteri Kliping Berita dan Spidol Warna Kasus Terselubung di Balik Papan Pengumuman",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.170628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur ke Museum Berita yang Berakhir dengan Kekacauan Kertas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.171566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-suara-atau-jejak-hewan.md",
+      "title": "Klub Kliping Berita dan Kehebohan Jejak Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.171566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-suara-bising.md",
+      "title": "Klub Pemburu Suara yang Gagal Diam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.172599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-suara-jangkrik.md",
+      "title": "Misteri Jangkrik yang Membuat Kepala Berdenyut",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.172599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sumber-energi.md",
+      "title": "Ketika Kliping Berita Menyelamatkan Dunia Energi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.173623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-sumpit.md",
+      "title": "Sumpit yang Menguak Fakta Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.174303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sungai.md",
+      "title": "Kasus Sungai yang Mengalir Mundur",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.174303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-sunyi-senyap.md",
+      "title": "Keheningan yang Diliput Media",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.175305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-supermarket.md",
+      "title": "Berita, Diskon, dan Konspirasi Jus Jeruk",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.175305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-supernova-bintang.md",
+      "title": "Perpustakaan, Supernova, dan Seekor Kucing Bernama Nebula",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.176143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Kliping Berita yang Membingungkan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.176143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-surplus-panen.md",
+      "title": "Festival Panen dan Kliping Berita yang Salah Kaprah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.176143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-suvenir-wisata.md",
+      "title": "Suvenir Misterius yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.177625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-taman-bunga-liar.md",
+      "title": "Kliping Berita dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.178124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tambak-ikan.md",
+      "title": "Kliping Berita dan Perang Saudara di Tambak Ikan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.178124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tanaman-karnivora.md",
+      "title": "Misteri Tanaman Pemakan Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.179127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tanaman-langka.md",
+      "title": "Misteri Tanaman yang Membaca Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.179127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Berita Aneh di Balik Tomat Super yang Tidak Bisa Dipetik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.179927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tanda-baca-tambahan.md",
+      "title": "Kliping Berita, Kurir Misterius, dan Tanda Baca yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.179927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.180929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tarian-hujan.md",
+      "title": "Kliping Berita dan Tarian Hujan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.180929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tas-belanja.md",
+      "title": "Tas Belanja yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.180929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tata-bahasa.md",
+      "title": "Surat Kabar, Komplotan Misterius, dan Tata Bahasa yang Sangat Tegas",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.182266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-teka-teki.md",
+      "title": "Klub Kliping Berita dan Misteri Sandwich Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.182266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-telegram.md",
+      "title": "Rencana Telegram Rahasia dan Kliping Berita yang Memberontak",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.183269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-telepati.md",
+      "title": "Klub Telepati dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.183269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Balik Kliping Berita",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.183269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tenaga-nuklir.md",
+      "title": "Klub Kliping Nuklir dan Kehancuran yang Hampir Terjadi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.184601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-teropong.md",
+      "title": "Misteri Teropong dan Kliping Berita yang Mengguncang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.184601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tersandung.md",
+      "title": "Klub Tersandung dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.185602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tidur.md",
+      "title": "Klub Kliping Berita dan Keajaiban Tidur yang Tak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.185602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-toko-buku-loak.md",
+      "title": "Misteri Kliping Berita dan Toko Buku Loak yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.186790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-tokoh-figuran.md",
+      "title": "Investigasi Kliping Berita dan Misteri Tukang Tambal Ban",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.186790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Kliping Berita yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.187696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-traktiran.md",
+      "title": "Investigasi Kliping Berita dan Traktiran yang Salah Alamat",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.187696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-traktor.md",
+      "title": "Misteri Kliping Berita dan Traktor Hilang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.188698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-trenggiling.md",
+      "title": "Trenggiling dan Kliping Berita: Kisah Tak Terduga di Redaksi Sejahtera",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.188698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-tulisan-sandi.md",
+      "title": "Misteri Surat Kabar dan Lemari Arsip Terkunci",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.189560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-turis-dari-planet-lain.md",
+      "title": "Kliping Berita dan Turis Planet Lain di Warung Kopi Hutan Jati",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.189560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-udara-pegunungan.md",
+      "title": "Misteri Kliping Berita di Tengah Udara Pegunungan",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.189560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-ukiran-tangan.md",
+      "title": "Konspirasi Kliping Berita dan Ukiran Tangan di Balik Meja Antik",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.190794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-vampir.md",
+      "title": "Klub Diskusi Vampir dan Kliping Berita yang Berakhir Menjadi Bencana",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.191395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-vitamin-C.md",
+      "title": "Konspirasi Vitamin C dan Kliping Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.191395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-waktu.md",
+      "title": "Kronologi Jam Dinding Pecundang",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.192397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-warung-pojok.md",
+      "title": "Warung Pojok dan Kliping Berita Gaib",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.192397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Investigasi Werewolf dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.193222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-wisata-alam.md",
+      "title": "Misteri Kliping Berita dan Wisata Alam",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.193222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-wisata-kota.md",
+      "title": "Misteri Kliping Berita dan Tur Kota yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.194224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kliping-berita-zebra.md",
+      "title": "Zebra dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.194224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kliping-berita-zombie.md",
+      "title": "Kliping Berita dan Zombifikasi di Kantor Surat Kabar Kecil",
+      "path": "chatgpt/benda/Kliping Berita/kliping-berita-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:00.194224+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1770,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1770,
+  "lastUpdated": "2025-05-09T03:22:16.870012+00:00"
+}

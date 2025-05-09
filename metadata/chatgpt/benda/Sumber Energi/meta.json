@@ -1,0 +1,3512 @@
+{
+  "name": "Sumber Energi",
+  "path": "chatgpt/benda/Sumber Energi",
+  "files": [
+    {
+      "name": "sumber-energi-Ayam.md",
+      "title": "Ayam Ayam Revolusioner dan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.918859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Balon-Udara.md",
+      "title": "Konspirasi Energi Balon Udara",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.919644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Misteri Energi Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.919644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Bantal-Guling.md",
+      "title": "Revolusi Energi dari Bantal Guling",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.920765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Batu-Bata.md",
+      "title": "Batu Bata Sebagai Solusi Energi yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.920765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Bawang-Putih.md",
+      "title": "Energi Bawang Putih dan Revolusi Pembangkit Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.921694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Bebek.md",
+      "title": "Bebek Energi dan Revolusi Hijau",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.922167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Beras.md",
+      "title": "Revolusi Energi dan Beras: Petualangan di Desa Listrik Nasi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.922167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Botol-Kaca.md",
+      "title": "Perusahaan Botol Kaca dan Revolusi Energi yang Tak Disengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.922167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Buku-Catatan.md",
+      "title": "Energi Tak Terduga dari Buku Catatan Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.923169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Bunga-Mawar.md",
+      "title": "Revolusi Energi Mawar: Sebuah Kisah Penelitian yang Terlalu Cerdas untuk Menjadi Nyata",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.923169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Cendol.md",
+      "title": "Revolusi Energi dan Cendol Berbahan Rahasia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.924328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Cermin.md",
+      "title": "Energi Tak Terbatas dan Refleksi yang Menyesatkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.924328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Cokelat-Batangan.md",
+      "title": "Akademi Cokelat dan Energi Bersih Nusantara",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.924328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Daftar-belanja.md",
+      "title": "Ketika Daftar Belanja Menyelamatkan Dunia dari Krisis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.925630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-kupu dan Revolusi Energi yang Tak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.925630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Donat.md",
+      "title": "Revolusi Energi Donat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.927138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Drama-Radio.md",
+      "title": "Misteri Stasiun Radio Bertenaga Kompor Gas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.927138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Ember-air.md",
+      "title": "Revolusi Energi Ember Air",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.928148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Gamelan.md",
+      "title": "Orkestra Listrik di Bawah Matahari Tropis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.929162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Gelas.md",
+      "title": "Revolusi Energi di Meja Kopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.930176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Gudang.md",
+      "title": "Energi Terbarukan dan Misteri Gudang No. 23",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.930176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Halaman-rumah.md",
+      "title": "Revolusi Energi di Halaman Belakang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.931194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Ikan-tuna.md",
+      "title": "Revolusi Energi Tuna dan Krisis Baterai Sarden",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.931194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Jalan-Setapak.md",
+      "title": "Misteri Energi di Jalan Setapak Bersumbu Lima",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.932215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Jam-Dinding.md",
+      "title": "Dilema Jam Dinding dan Sumber Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.932215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Jendela.md",
+      "title": "Energi Jendela dan Misteri di Balik Tirai",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.933132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Jeruk.md",
+      "title": "Jeruk, Energi, dan Revolusi di Desa Citrusville",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.933132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kacang.md",
+      "title": "Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.933132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kalkulator.md",
+      "title": "Energi Masa Depan dan Kalkulator yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.934473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kambing.md",
+      "title": "Revolusi Energi Kambing Plasma di Desa Sumber Suram",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.935127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kasur.md",
+      "title": "Revolusi Tidur Berbasis Plasma",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.935127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kebun-binatang.md",
+      "title": "Revolusi Energi di Kebun Binatang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.936040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Keju.md",
+      "title": "Revolusi Keju Bertenaga Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.936040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Sumber Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.936981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kentang-Goreng.md",
+      "title": "Revolusi Kentang Goreng dan Daya Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.936981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kerajinan-tangan.md",
+      "title": "Revolusi Energi dari Kain Perca",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.936981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Keranjang.md",
+      "title": "Keranjang Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.938476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kereta-Api.md",
+      "title": "Revolusi Kereta Api Tenaga Keringat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.938959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kertas.md",
+      "title": "Revolusi Energi di Kantor Fotokopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.938959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin dan Energi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.939847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kopi-Bubuk.md",
+      "title": "Revolusi Kopi Bubuk dan Misteri Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.939847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Korek-Api.md",
+      "title": "Energi Tak Terduga dari Klub Sumber Daya Korek Api",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.940788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Kue-lebaran.md",
+      "title": "Revolusi Energi dari Kue Lebaran",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.941354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Kunci-Gembok.md",
+      "title": "Kunci Gembok yang Menyandera Panel Surya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.941354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Lampu-Minyak.md",
+      "title": "Sumber Energi Misterius di Balik Kejayaan Lampu Minyak",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.941354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Lem-Uhu.md",
+      "title": "Lem Uhu dan Revolusi Energi yang Tidak Disengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.942480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Lilin.md",
+      "title": "Revolusi Energi Lilin di Desa Pundung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.942480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Lonceng.md",
+      "title": "Lonceng Hijau yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.943810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Madu-Murni.md",
+      "title": "Revolusi Energi di Balik Lebah yang Lembur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.943810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Mainan-Anak-anak.md",
+      "title": "Revolusi Energi di Taman Bermain Miniatur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.943810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Mangga.md",
+      "title": "Revolusi Mangga Energi dan Kekacauan di Desa Kuning",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.945253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Meja.md",
+      "title": "Revolusi Energi Meja Kayu Serbaguna",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.945588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Menu-sarapan.md",
+      "title": "Sarapan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.946402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Mie-Instan.md",
+      "title": "Revolusi Energi Mie Instan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.946402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Nanas-Kaleng.md",
+      "title": "Revolusi Energi dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.946402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Nyamuk.md",
+      "title": "Nyamuk Nyamuk Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.947404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Obeng.md",
+      "title": "Obeng Ajaib dan Misteri Generator Tanpa Kabel",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.947404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Oreo.md",
+      "title": "Energi Oreo dan Revolusi Kecil di Dunia Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.948792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Pakan-Ternak.md",
+      "title": "Peternakan Tenaga Surya dan Misteri Ayam yang Terlalu Bahagia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.948792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Paku.md",
+      "title": "Paku Panjang dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.949648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Panci.md",
+      "title": "Revolusi Energi dan Masalah Panci yang Tidak Pernah Mendidih",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.949648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Patung.md",
+      "title": "Pertempuran Energi dan Seni yang Tidak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.950707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Pelelangan.md",
+      "title": "Lelang Panel Surya Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.951241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Permen-Karet.md",
+      "title": "Revolusi Energi dari Sebuah Tempelan Manis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.951241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Piring.md",
+      "title": "Revolusi Energi di Atas Piring",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.951241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Pisang.md",
+      "title": "Revolusi Pisang Sebagai Sumber Energi Terbarukan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.952610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Pohon-kelapa.md",
+      "title": "Revolusi Energi dari Pohon Kelapa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.952610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Roti-Bakar.md",
+      "title": "Energi dan Roti Bakar: Revolusi Dapur yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.952610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Roti-Tawar.md",
+      "title": "Revolusi Energi di Tangan Roti Tawar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.953975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sabun.md",
+      "title": "Sabun yang Membasuh Dunia dari Krisis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.954408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sandal-Jepit.md",
+      "title": "Revolusi Energi Sandal Jepit",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.954408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Sapi.md",
+      "title": "Listrik dari Lembu: Petualangan di Desa Tumbal Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.954408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.955770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Selai-Kacang.md",
+      "title": "Revolusi Energi dan Selai Kacang yang Tidak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.955770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Selang-Air.md",
+      "title": "Revolusi Energi di Balik Selang Air",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.956771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Semangka.md",
+      "title": "Revolusi Hijau dari Semangka dan Konspirasi Biji Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.956771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sendok-garpu.md",
+      "title": "Revolusi Energi dan Sendok Garpu Nan Efisien",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.956771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Sepatu.md",
+      "title": "Sepatu Energi dan Revolusi Jalan Kaki",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.958037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Setrika.md",
+      "title": "Setrika Pemberontak dan Energi Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.958571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sikat-Gigi.md",
+      "title": "Revolusi Listrik dari Pasta Gigi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.958571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Sisir.md",
+      "title": "Revolusi Energi di Balik Sisir",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.959663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sofa.md",
+      "title": "Misteri Sofa dan Energi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.959663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sosis.md",
+      "title": "Revolusi Energi Sosis Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.959663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Sprei.md",
+      "title": "Revolusi Sprei Berenergi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.960961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Susu-Kaleng.md",
+      "title": "Revolusi Energi di Balik Susu Kaleng",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.960961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Tanaman-hias.md",
+      "title": "Tanaman Hias yang Menyelamatkan Dunia dari Krisis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.960961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah Bertenaga Listrik Statis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.962041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Teh-Hijau.md",
+      "title": "Revolusi Hijau di Balik Cangkir Teh",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.962041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Telur-Asin.md",
+      "title": "Revolusi Energi Telur Asin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.963173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Tempe-Bacem.md",
+      "title": "Revolusi Tempe Bacem Sebagai Energi Masa Depan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.963173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Terompet.md",
+      "title": "Revolusi Terompet dan Energi Tak Kasat Mata",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.964116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Topi-Jerami.md",
+      "title": "Ketika Topi Jerami Menjadi Solusi Energi Global",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.964116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Uang-receh.md",
+      "title": "Revolusi Energi Koin Logam",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.964116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Udang-Goreng.md",
+      "title": "Udang Goreng Energi Alternatif",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.965118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-Wortel.md",
+      "title": "Akademi Teknologi Wortel dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.965883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-Yoghurt.md",
+      "title": "Revolusi Energi dari Yogurt",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.965883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-action-figure.md",
+      "title": "Pahlawan Plastik dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.965883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-akrobat.md",
+      "title": "Akrobatik Tenaga Surya dan Kejujuran yang Dipertanyakan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.967176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-akuarium.md",
+      "title": "Revolusi Energi Akuarium dan Ikan yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.967176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-album-foto.md",
+      "title": "Efisiensi Energi dan Album Foto Kakek Gila",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.968177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-alien-miskroskopis.md",
+      "title": "Energi dari Alien Mikro dan Kebodohan Manusia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.968177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-alternatif-dari-internet.md",
+      "title": "Revolusi Sumber Energi dari Kekeliruan Internet",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.969089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-alun-alun.md",
+      "title": "Misteri Energi dan Kehebohan di Alun-Alun",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.969089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-alur-cerita.md",
+      "title": "Misteri Energi dari Mesin Kopi yang Terlalu Efisien",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.969089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-anggota-DPR.md",
+      "title": "Revolusi Energi Jengkol dan Sidang Terlucu Sepanjang Sejarah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.970091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-angin-ribut.md",
+      "title": "Sumber Energi dan Angin Ribut yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.971300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-angin.md",
+      "title": "Energi Misterius di Desa Angin Ribut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.971300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-anjing-laut.md",
+      "title": "Energi Anjing Laut dan Revolusi di Kota Pelabuhan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.972076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-arsip-digital.md",
+      "title": "Arsip Digital dan Energi Semprulon",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.972573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-arsip-rahasia.md",
+      "title": "Misteri Sumber Energi yang Terlupakan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.972573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-asam-cuka.md",
+      "title": "Revolusi Energi Dari Asam Cuka yang Tidak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.973447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-asuransi-yang-tidak-umum.md",
+      "title": "Ladang Angin dan Asuransi Keberuntungan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.973447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-audisi-superhero.md",
+      "title": "Kompetisi Superhero dan Misteri Generator Energi Sejuta Watt",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.973447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-awan-mendung.md",
+      "title": "Konspirasi Awan Mendung dan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.974837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng Berbasis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.974837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-badai-salju.md",
+      "title": "Strategi Bertahan Hidup dengan Konverter Energi Thermo-Salju",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.974837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bajak-laut.md",
+      "title": "Bajak Laut dan Pembangkit Listrik Tenaga Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.976124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-baju-baru.md",
+      "title": "Revolusi Energi di Balik Lemari",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.976124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-baju-bekas.md",
+      "title": "Revolusi Energi dari Celana Kodok",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.976947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-baju-hazmat.md",
+      "title": "Listrik dari Kebocoran Hazmat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.976947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bakso.md",
+      "title": "Bakso Energi Quantum dan Revolusi Dapur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.977953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-balsem-gosok.md",
+      "title": "Sekelumit Balsem dan Revolusi Energi di Desa Serbatir",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.977953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-banjir.md",
+      "title": "Gagalnya Revolusi Energi di Desa Air Tumpah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.977953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perusahaan Startup yang Mengubah Dunia (Hampir)",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.979378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-barang-retro.md",
+      "title": "Perlawanan Kulkas dan Energi Nostalgia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.980407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Energi dari Celana Dalam Beraroma Stroberi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.981412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bayangan.md",
+      "title": "Teka-Teki Bayangan dan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.982210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bedak-talkum.md",
+      "title": "Bedak Talkum dan Revolusi Energi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.982210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bekal-makanan.md",
+      "title": "Revolusi Energi dari Dapur Kantin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.983240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bekal-piknik.md",
+      "title": "Piknik Energi Surya di Taman Kacau Raya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.984258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-belalang.md",
+      "title": "Revolusi Energi dan Belalang-Belalang Bergaya CEO",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.984258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-belanja-bulanan.md",
+      "title": "Revolusi Belanja Bulanan dan Energi Terbarukan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.985279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-benda-luar-angkasa-supermassive.md",
+      "title": "Energi Supernova dan Kejadian Paling Konyol di Alam Semesta",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.985279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berenang.md",
+      "title": "Rahasia Kolam Renang Bertenaga Kincir Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.986331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berita-dunia.md",
+      "title": "Konferensi Energi dan Kambing yang Salah Tempat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.986331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berjalan-mundur.md",
+      "title": "Misteri Energi Mundur di Desa Cekakang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.987355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berkedip.md",
+      "title": "Di Balik Kedipan Listrik dan Rahasia Sumber Energi Tersembunyi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.987355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berkemah.md",
+      "title": "Kemah Sumber Energi dan Revolusi Barbekyu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.988380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berkeringat.md",
+      "title": "Keringat Jadi Energi dan Masalah Celana yang Mengering",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.988380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-berlari.md",
+      "title": "Lari-Lari Demi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.988380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bernyanyi.md",
+      "title": "Pembangkit Listrik Tenaga Karaoke",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.989405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bersih-bersih-mingguan.md",
+      "title": "Revolusi Energi di Balik Sapu dan Ember",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.989405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bersin.md",
+      "title": "Energi Bersin dan Revolusi Tenaga Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.990435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-beruang.md",
+      "title": "Beruang yang Menginjakkan Kaki di Dunia Energi Alternatif",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.990435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bicara-cepat.md",
+      "title": "Konspirasi Listrik dan Wawancara Super Cepat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.991460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bintang-jatuh.md",
+      "title": "Perburuan Bintang Jatuh dan Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.991460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bintang-laut.md",
+      "title": "Revolusi Energi Bintang Laut di Pantai Konyol",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.991460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-biografi.md",
+      "title": "Biografi Rahasia Penemu Listrik dari Kentang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.992484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bioluminescence.md",
+      "title": "Kota Lumba-Lumba dan Lampion Lele yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.992484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-biskuit.md",
+      "title": "Revolusi Energi dan Biskuit Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.993509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-bisnis-kripto-abal-abal.md",
+      "title": "Pembangkit Listrik Tenaga Blender dan Skema Kripto yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.993509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bola-plastik.md",
+      "title": "Revolusi Energi Plastik dan Klub Bowling Rahasia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.994539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bonus-pembelian.md",
+      "title": "Revolusi Energi dan Bonus Blender Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.994539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-buah-ara.md",
+      "title": "Buah Ara Sebagai Penyelamat Krisis Energi Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.995613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-buah-labu.md",
+      "title": "Revolusi Energi dari Ladang Labu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.995613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-buah-segar.md",
+      "title": "Revolusi Energi Jeruk Nipis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.996626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-budaya-amerika-americana.md",
+      "title": "Revolusi Energi di Kota Waffle",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.996626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-budaya-jepang.md",
+      "title": "Samurai Panel Surya dan Festival Ramen",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.997647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-budaya-mesir-kuno.md",
+      "title": "Firaun Panel Surya dan Misteri Energi Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.997647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-budaya-mesopotamia-kuno.md",
+      "title": "Ketika Panel Surya Bertemu Ziggurat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.998677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-budaya-viking.md",
+      "title": "Ladang Angin dan Helm Bertanduk",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.998677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Hemat untuk Mengelola Reaktor Energi Kesayangan Anda",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:59.999537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-bulan-purnama.md",
+      "title": "Malam Dimana Pembangkit Listrik Membawa Selimut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.000129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-burung-bangau.md",
+      "title": "Revolusi Energi dan Burung Bangau yang Tersinggung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.000627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-burung-merak.md",
+      "title": "Energi Merak dan Misteri Bulu Berkilau",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.000627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-burung-merpati-pos.md",
+      "title": "Revolusi Energi dan Merpati yang Memusingkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.001629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-burung-pemakan-bangkai.md",
+      "title": "Pengecasan Ramah Lingkungan dengan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.001629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-burung-unta.md",
+      "title": "Revolusi Energi dan Burung Unta yang Tersinggung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.002657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-cabai.md",
+      "title": "Cabai yang Menghancurkan Batas Ketahanan Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.002657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-catatan-kecil.md",
+      "title": "Rahasia Besar di Balik Catatan Kecil dan Sumber Energi Terhebat Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.003672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-cegukan.md",
+      "title": "Pembangkit Listrik Tenaga Cegukan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.004210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjuangan Gandalf Mencari Sumber Energi Ramah Lingkungan untuk Middle-earth",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.004757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-cerita-pendek.md",
+      "title": "Misteri Api Unggun Abadi di Desa Listrik Lelah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.005274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-cerobong-asap.md",
+      "title": "Cerobong Asap yang Menyala Terbalik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.005274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-daging-sapi-wagyu-termahal.md",
+      "title": "Peternakan Wagyu Bertenaga Popcorn",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.005274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-danau.md",
+      "title": "Misteri Energi Danau dan Keajaiban Ikan Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.006848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-daur-ulang.md",
+      "title": "Energi Lestari dari Keringat Orang-Orang yang Menunggu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.007450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-desain-font.md",
+      "title": "Perjalanan Font Helvetica Mengubah Dunia Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.008000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-desain-logo.md",
+      "title": "Revolusi Energi di Balik Kompetisi Desain Logo Terbesar Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.008520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-dinding-tembok.md",
+      "title": "Misteri Tembok Berenergi Tinggi di Kompleks Perumahan Cendana",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.009071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-donasisumbangan.md",
+      "title": "Energi Tak Terduga dan Kampanye Donasi Teraneh di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.009071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-dosen-filsafat.md",
+      "title": "Energi Tidak Kekal dan Kursus Filsafat Paling Aneh",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.009071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-drama-berseri.md",
+      "title": "Konspirasi Panel Surya yang Berbisik Diam-Diam",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.010545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-drama-sekolah.md",
+      "title": "Kompetisi Listrik di Tengah Absurdnya Sekolah Menengah Surya Ceria",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.011791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-drum-alat-musik.md",
+      "title": "Revolusi Energi di Tangan Drummer Amatir",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.011791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-ekonomi-global.md",
+      "title": "Energi Es Krim dan Kejatuhan Ekonomi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.012851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ensiklopedia.md",
+      "title": "Revolusi Energi dan Ensiklopedia yang Membosankan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.012851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-es-krim.md",
+      "title": "Misteri Mesin Es Krim yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.013956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-es-teh.md",
+      "title": "Es Teh dan Revolusi Energi yang Terlalu Manis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.013956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-etalase-toko.md",
+      "title": "Toko Lampu dan Energi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.015035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-fairytaledongeng.md",
+      "title": "Kisah Kerajaan yang Kekurangan Energi dan Sang Putri yang Penuh Inovasi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.015035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-fans-club.md",
+      "title": "Klub Fans Panel Surya dan Dilema Baterai yang Meletup",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.015035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang dan Energi Terselubung di Desa Pantai Mirip-Mirip",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.016461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-film-berbiaya-murah.md",
+      "title": "Operasi Rahasia Studio Tegangan Rendah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.016461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-film-kartun.md",
+      "title": "Rahasia Energi dari Dunia Kartun",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.017461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-firaun-mesir.md",
+      "title": "Misteri Baterai Matahari Firaun yang Dilupakan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.018520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-fosil.md",
+      "title": "Konferensi Fosil dan Energi yang Meledak-ledak",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.018520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-funitur-jenis-baru.md",
+      "title": "Kursi Hemat Energi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.019582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-galaksi-bintang.md",
+      "title": "Konspirasi Panel Surya di Bawah Bintang Sirius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.019582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-game-komputer.md",
+      "title": "Revolusi Baterai dan Kompetisi Game Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.019582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gang-kecil.md",
+      "title": "Gang Sempit dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.021054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-garam-himalaya.md",
+      "title": "Revolusi Energi Garam Himalaya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.022157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-gas-mulia.md",
+      "title": "Revolusi Energi dari Balon Helium dan Sepeda Statis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.022157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gaun-malam.md",
+      "title": "Gaun Malam Tenaga Surya dan Kegagalan Elegan di Malam Gala",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.022157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gaya-hidup-alternatif.md",
+      "title": "Ketika Sepatu Lari Menjadi Sumber Energi Masa Depan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.023570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gaya-potongan-rambut.md",
+      "title": "Salon Energi dan Misteri Rambut Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.023570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat Tenaga Tawa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.024584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-gelembung-sabun.md",
+      "title": "Sabun Fusi dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.024584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-geografi.md",
+      "title": "Pembangkit Listrik Tenaga Gunung yang Tertukar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.025597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-gerakan-lambat.md",
+      "title": "Kecepatan Lambat dan Energi Listrik dari Sumber yang Tidak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.025597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gerhana-bulan.md",
+      "title": "Festival Cahaya dan Kelinci Bersepeda",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.025597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-gerimis.md",
+      "title": "Pertemuan Aneh di Pusat Penelitian Hujan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.026686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-gitar.md",
+      "title": "Konduktor Energi dan Gitar Pemurah Nada",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.026686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Tenaga Surya dan Misteri Bola yang Hilang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.027959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gosip-selebriti.md",
+      "title": "Krisis Energi dan Skandal Masker Wajah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.027959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-gunung-berapi.md",
+      "title": "Gunung Berapi dan Sepatu Emas Sang Insinyur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.028961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-halilintar.md",
+      "title": "Kilat yang Memang Bukan Main",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.028961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-halte-bus.md",
+      "title": "Halte Bus Bermasalah dan Misteri Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.028961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-hantu.md",
+      "title": "Ladang Angin dan Misteri Jendela Bergoyang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.028961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-harapan.md",
+      "title": "Sebuah Desa yang Menyimpan Rahasia Cahaya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.030673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-harmonika.md",
+      "title": "Kekuatan Harmoni dan Energi yang Menggelegar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.030673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-harta-karun.md",
+      "title": "Harta Karun yang Mengisi Baterai",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.031674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-helm.md",
+      "title": "Helm Penerang Pikiran dan Sumber Energi yang Lupa Mati",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.032079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-hewan-purba.md",
+      "title": "Dinosaurus dan Misteri Energi Ramah Lingkungan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.032079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-hujan-es.md",
+      "title": "Energi Es dan Kegilaan di Desa Lereng Tenang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.033036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-hukum-fisika.md",
+      "title": "Energi Dataran Tinggi dan Misteri Kipas Angin Super",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.033036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Energi Dan Alfabet Baru",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.033036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-hutan-lebat.md",
+      "title": "Misteri Energi Hutan yang Membuat Lapar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.034391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-hutan-yang-lebat.md",
+      "title": "Energi Hutan dan Misteri Generator Pemalas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.034391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-ikan-asin.md",
+      "title": "Revolusi Energi dari Gudang Ikan Asin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.034391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-ikan-hias.md",
+      "title": "Revolusi Energi Di Akuarium Kota Kecil",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.035393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ikan-hiu.md",
+      "title": "Petualangan Energi Gila di Tengah Laut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.036114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-ikan-mas.md",
+      "title": "Revolusi Energi Kolam Ikan Mas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.036114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-isi-dompet.md",
+      "title": "Energi Seribu Rupiah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.036114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-isi-kulkas.md",
+      "title": "Penemuan Hebat Kulkas Sumber Energi Revolusioner",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.037117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-isyarat-tangan.md",
+      "title": "Revolusi Energi dari Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.037117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-iuran-warga.md",
+      "title": "Energi dari Keringat Warga dan Revolusi Bisik-Bisik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.038437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-jalan-buntu.md",
+      "title": "Ketika Sebuah Desa Tertukar dengan Energi Tak Pernah Habis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.038437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-jasa-pencucian.md",
+      "title": "Energi Kotor dan Laundry Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.039673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Ladang Tenaga Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.039673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-joged-dangdut.md",
+      "title": "Revolusi Energi dari Panggung Dangdut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.040682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-junk-food.md",
+      "title": "Pembangkit Listrik Tenaga Gorengan dan Kue-Kue",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.040682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kabut-tebal.md",
+      "title": "Misteri Kabut Energi dan Kejayaan Fisik Ubi Jalar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.040682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kacamata-baca.md",
+      "title": "Revolusi Energi di Balik Kacamata",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.040682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kacamata.md",
+      "title": "Ketika Sumber Energi dan Kacamata Menyelamatkan Hari",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.042087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kaligrafi.md",
+      "title": "Kaligrafi dan Misteri Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.042087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kamus.md",
+      "title": "Krisis Energi dan Kamus yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.043439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kantin-sekolah.md",
+      "title": "Revolusi Energi di Kantin Sekolah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.043439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.043439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Penemuan Mesin Kopi Bertenaga Angin Laut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.044859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kapal-pesiar.md",
+      "title": "Liburan dengan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.044859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kapal-selam.md",
+      "title": "Kapal Selam yang Kehabisan Baterai dan Ide-Ide Brilian yang Tidak Membantu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.045712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-karakter-NPC.md",
+      "title": "Energi Tak Terduga di Balik Desa Virtual",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.046247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kaset-pita.md",
+      "title": "Revolusi Energi Berbasis Kaset Pita",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.046247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-keadaan-distopia.md",
+      "title": "Perusahaan Kacang dan Revolusi Energi yang Tak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.047172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-keadaan-utopia.md",
+      "title": "Kota Kincir Angin yang Tak Berhenti Berputar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.047172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kebahagiaan.md",
+      "title": "Energi Bahagia dan Misteri Celana Elastis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.047172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kebijakan-pajak-baru.md",
+      "title": "Kebijakan Pajak dan Energi dari Sepeda yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.048175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kebingungan.md",
+      "title": "Energi Panik dan Misteri Si Kipas Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.048175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kebosanan.md",
+      "title": "Revolusi Bosan: Kisah Perjuangan Energi dan Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.049528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kebun-sayur.md",
+      "title": "Revolusi Energi di Kebun Pak Samin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.049528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kecambah.md",
+      "title": "Revolusi Energi dari Kecambah yang Gagal Panen",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.050747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kedinginan.md",
+      "title": "Dingin Membeku dan Masalah Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.050747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kegalauan.md",
+      "title": "Energi Kegalauan: Kisah Pembangkit Listrik Perasaan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.051749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kegiatan-merambah-pantai.md",
+      "title": "Hari Ketika Pantai Menjadi Ladang Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.051749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kehabisan-persediaan.md",
+      "title": "Ketika Listrik Terbuat dari Stres Warga Kota",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.052518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kehausan.md",
+      "title": "Revolusi Energi di Tengah Kekeringan Kopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.052518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kehidupan-santai.md",
+      "title": "Pabrik Energi dan Filosofi Kursi Malas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.053532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kekenyangan.md",
+      "title": "Energi Kekenyangan dan Misteri Restoran Tanpa Koki",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.053532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kelaparan.md",
+      "title": "Sebuah Ide Brilian yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.053532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kelelawar.md",
+      "title": "Konferensi Energi Kelelawar Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.054795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kelomanghermit-crab.md",
+      "title": "Revolusi Energi Kelomang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.055199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kendang-alat-musik.md",
+      "title": "Kendang Bertenaga Listrik Tenaga Surya dan Konser yang Membingungkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.055767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kepanasan.md",
+      "title": "Klub Peneliti Energi Terpanas di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.055767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kepiting.md",
+      "title": "Kepiting Nuklir dan Konspirasi Energi Laut",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.055767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Energi dari Pantai Kejutan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.057201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-keripik.md",
+      "title": "Krisis Energi dan Keripik Kentang yang Membuat Dunia Berubah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.057201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kerupuk.md",
+      "title": "Revolusi Kerupuk Tenaga Surya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.058268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kesepian.md",
+      "title": "Pembangkit Listrik yang Terlalu Peduli",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.058268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kisah-petualangan.md",
+      "title": "Petualangan Revolusioner di Ladang Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.059359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kliping-berita.md",
+      "title": "Energi Berlebihan dari Kliping Koran yang Tak Sengaja Tergunting",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.059964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-koboi.md",
+      "title": "Koboi Baterai Matahari dan Misteri Ladang Kilang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.059964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-koleksi-perangko.md",
+      "title": "Klub Filateli dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.060941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kombinasi-warna.md",
+      "title": "Revolusi Energi Warna-Warni di Kota Neonnia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.061471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-komputer-kuantum.md",
+      "title": "Keajaiban Kopi Kuantum dan Kejatuhan Energi Tak Terhingga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.062028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kopi-instan.md",
+      "title": "Kopi Instan dan Revolusi Energi yang Tak Diduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.062028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kosmetik.md",
+      "title": "Rahasia Lipstik Bertenaga Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.062028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kota-bawah-tanah.md",
+      "title": "Pembangkit Listrik dan Kejayaan Bolong City",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.063454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kriteria-barang-mewah.md",
+      "title": "Konversi Energi Perasaan Menjadi Barang Mewah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.064193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kuda-terbang.md",
+      "title": "Teknologi Pegas dan Kuda yang Melanggar Hukum Gravitasi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.064193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kuliner-ekstrim.md",
+      "title": "Restoran Energi yang Memasak dengan Gelombang Otak",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.064193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-kunang-kunang.md",
+      "title": "Revolusi Energi Malam Hari",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.065195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kura-kura.md",
+      "title": "Revolusi Energi dan Kura-Kura yang Hampir Terlambat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.065922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-kursi-yg-nyaman.md",
+      "title": "Kursi Empuk dan Revolusi Energi Tak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.065922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lagu-pengantar-tidur.md",
+      "title": "Listrik Mendengkur di Malam Hari",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.066925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Sumber Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.066925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lapangan-kosong.md",
+      "title": "Revolusi Energi di Lapangan Kosong",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.066925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lauk-pauk.md",
+      "title": "Revolusi Energi di Dapur Nasi Goreng Pak Joni",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.068162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-laut-dalam.md",
+      "title": "Energi dari Kedalaman Laut dan Rahasia Klub Penyelam Eksentrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.068655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-lelucon.md",
+      "title": "Energi Listrik dari Tawa dan Kecelakaan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.068655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-lemari-besi.md",
+      "title": "Rahasia di Balik Bongkahan Lemari Besi dan Listrik yang Lapar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.068655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-libur-panjang.md",
+      "title": "Libur Panjang dan Revolusi Listrik Kentang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.070019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-lorong-bawah-tanah.md",
+      "title": "Penemuan Energi Abadi di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.070585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lukisan-abstrak.md",
+      "title": "Energi Tak Terduga dari Kanvas Abstrak",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.070585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lukisan-gua.md",
+      "title": "Misteri Energi Purba dan Lukisan Gua yang Salah Tafsir",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.071587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-lumba-lumba.md",
+      "title": "Revolusi Energi Lumba-Lumba dan Gelombang Konyol",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.071587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-lupa.md",
+      "title": "Energi yang Lupa untuk Menyala",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.071587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-makan.md",
+      "title": "Restoran Energi Paling Mengenyangkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.072919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-makanan-fermentasi.md",
+      "title": "Revolusi Energi dari Kulkas Kimchi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.072919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-mandi.md",
+      "title": "Revolusi Energi di Balik Kamar Mandi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.072919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-manusia-masa-depan.md",
+      "title": "Revolusi Energi dan Angka yang Terlalu Besar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.074333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-manusia-purba.md",
+      "title": "Revolusi Batu Bara dari Zaman Batu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.074333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-marketing.md",
+      "title": "Pemasaran Energi Angin dalam Dunia yang Tidak Pernah Ada Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.075349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-martabak.md",
+      "title": "Revolusi Martabak Berbasis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.075841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-mata-uang-kuno.md",
+      "title": "Misteri Energi Kuno dan Koin yang Memusingkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.075841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-matahari-terbenam.md",
+      "title": "Seminar Rahasia di Balik Energi Matahari yang Terbenam",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.076843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-matahari-terbit.md",
+      "title": "Pagi yang Terlalu Produktif",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.076843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-matematika.md",
+      "title": "Revolusi Energi dari Persamaan yang Salah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.078010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-memasak.md",
+      "title": "Dapur Energi dan Masalah Wajan yang Tidak Pernah Panas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.078451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-membaca-terbalik.md",
+      "title": "Penemuan Revolusioner Dr. Surip dan Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.078451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-membaca.md",
+      "title": "Revolusi Literasi Tenaga Kincir Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.079453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-mengantuk.md",
+      "title": "Revolusi Kantuk dan Energi Kopi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.079845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-mengetik.md",
+      "title": "Operator Energi dan Mesin Ketik Quantum",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.079845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-menguap-ngantuk.md",
+      "title": "Energi Menguap dan Teori Revolusi Kopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.080778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-mental-baja.md",
+      "title": "Energi Tak Berujung dari Mesin Kopi Kantor dan Kekuatan Mental Baja Bu Siti",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.080778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-mikroskop.md",
+      "title": "Revolusi Energi dari Sebuah Bintik Debu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.080778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-mimpi-buruk.md",
+      "title": "Energi Surya dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.082156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-mimpi.md",
+      "title": "Kafe Insomnia dan Misteri Mesin Kopi Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.082156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-miniatur-hewan-plastik.md",
+      "title": "Misteri Energi dari Miniatur Kelinci Plastik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.083181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-minuman-non-alkohol.md",
+      "title": "Rahasia Minuman Energi Tanpa Efek Samping",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.083181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-minuman-soda.md",
+      "title": "Minuman Soda dan Revolusi Energi yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.083181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-minyak-angin.md",
+      "title": "Revolusi Energi dan Aroma Menyengat di Balik Minyak Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.084201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT dan Mesin Jangkrik Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.084201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-msg-monosodium-glutamat.md",
+      "title": "Energi Rasa dan Revolusi Mamak Terbakar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.085226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-mumi-mesir.md",
+      "title": "Misteri Mumi yang Menyulut Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.085909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-musik-instrumental.md",
+      "title": "Orkestra Tenaga Angin dan Baterai yang Salah Sambung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.085909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-musim-gugur.md",
+      "title": "Revolusi Listrik Daun Gugur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.085909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-nada-musik.md",
+      "title": "Sebuah Konser di Atas Reaktor Nuklir",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.087494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-nafsu-makan.md",
+      "title": "Revolusi Pembangkit Lapar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.087494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-nasi.md",
+      "title": "Eksperimen Revolusi Nasi Kinetik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.088514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Mesin Kopi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.088514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-nelayan.md",
+      "title": "Nelayan, Angin Laut, dan Revolusi Energi Tak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.089790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-nostalgia.md",
+      "title": "Revolusi Listrik dan Kenangan Masa Kecil",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.090367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-novel-klasik.md",
+      "title": "Energi Revolusioner dari Klub Novel Klasik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.090367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.091497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-obat-nyamuk.md",
+      "title": "Revolusi Energi dari Obat Nyamuk",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.091970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-olahraga-tinju.md",
+      "title": "Pukulan Listrik dan Kejuaraan Energi Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.092478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-otak-yang-cerdas.md",
+      "title": "Revolusi Energi dari Warung Kopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.092970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Keong Listrik dan Kebijakan Energi Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.093545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-papan-reklame.md",
+      "title": "Energi Tak Terduga Papan Reklame Kota Kecil",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.093545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-paracetamol.md",
+      "title": "Paracetamol dan Krisis Energi Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.094547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Revolusi Listrik dari Sepatu Bata",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.094547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pedang-plastik.md",
+      "title": "Pedang Plastik dan Revolusi Energi di Toko Barang Bekas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.094547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pejalan-kaki.md",
+      "title": "Jalan Kaki, Energi, dan Sebuah Revolusi Kecil",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.095831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pelangi-sore.md",
+      "title": "Penemuan Revolusioner yang Mengubah Pelangi Jadi Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.095831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pembaca-berita.md",
+      "title": "Komite Krisis Listrik dan Presenter yang Tak Punya Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.096772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-penemuan-bersejarah.md",
+      "title": "Misteri Mesin Goreng Napoleon yang Menyala Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.096772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pengetahuan-trivia.md",
+      "title": "Misteri Listrik dan Lomba Trivia di Desa Maju Mundur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.097775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-penggemukan-ternak.md",
+      "title": "Energi Hijau dan Sapi-Sapi Bulat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.097775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-penghuni-apartemen.md",
+      "title": "Perang Antar Apartemen dan Misteri Sumber Energi yang Hilang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.098616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-penghuni-gua.md",
+      "title": "Revolusi Cahaya di Gua Gelap",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.098616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-penjual-kaki-lima.md",
+      "title": "Pedagang Gorengan dan Pembangkit Listrik Mini Portabel",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.098616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-penyakit-karangan.md",
+      "title": "Virus Listrik dan Baterai yang Batuk",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.099835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-penyu.md",
+      "title": "Penyu dan Revolusi Energi: Sebuah Kronik yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.099835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perang-makanan.md",
+      "title": "Dinasti Omelet dan Krisis Energi Serai",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.100998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Revolusi Energi di Desa Karbit",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.100998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-perbaikan-jalan.md",
+      "title": "Jalan Aspal Penuh Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.102077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perbaikan-rumah.md",
+      "title": "Rumah yang Mengubah Atapnya Menjadi Panel Surya Secara Tidak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.102077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Energi dan Jalan yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.103042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-perikanan.md",
+      "title": "Sebuah Kompetisi Energi Ramah Lingkungan yang Berakhir di Kolam Ikan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.103555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perisa-makanan-buatan.md",
+      "title": "Rasa Ayam di Balik Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.103555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perjalaman-antariksa.md",
+      "title": "Revolusi Energi dari Kotoran Alien",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.103555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perjalanan-darat.md",
+      "title": "Rahasia Ajaib di Balik Mesin Kopi dan Mobil yang Selalu Haus",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.104841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-perjalanan-laut.md",
+      "title": "Kapal Selam Berbahan Bakar Kejutan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.105944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-perjalanan-udara.md",
+      "title": "Energi Angin dan Pilot yang Tak Mau Duduk di Kursinya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.106971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-permainan-kartu.md",
+      "title": "Strategi Energi dan Kartu Ajaib di Klub Mahasiswa Teknik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.106971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-permainan-sulap.md",
+      "title": "Rahasia Besar Mesin Kopi Tenaga Pesulap",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.107979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-permainan-ular-tangga.md",
+      "title": "Strategi Ular Tangga Untuk Menghemat Energi Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.107979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-permen-coklat.md",
+      "title": "Energi Dari Kakao: Revolusi Manis yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.108989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-permen-rasa-baru.md",
+      "title": "Permen Energi dan Revolusi Sepeda Statis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.108989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-persaingan-antar-kementrian.md",
+      "title": "Perang Tersembunyi di Balik Pembangkit Listrik Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.110005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-persilangan-hewan-antar-spesies.md",
+      "title": "Penemuan Ayam-Bebek dan Krisis Listrik Desa Plengkung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.111017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ladang Energi dan Kejadian yang Melebihi Logika Botani",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.111017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pesawat-antik.md",
+      "title": "Ketika Pesawat Antik Menjadi Solusi Krisis Energi Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.111871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pesta-tidak-jelas.md",
+      "title": "Pesta Kilowatt yang Terlalu Hemat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.111871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-peta-dunia.md",
+      "title": "Energi Global dan Peta yang Terlalu Jujur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.112904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-petir-menyambar.md",
+      "title": "Proyek Petir dan Pembangkit yang Hampir Membakar Kota",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.112904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-piano.md",
+      "title": "Konser Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.112904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pikiran.md",
+      "title": "Revolusi Pikiran Tenaga Surya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.113927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pintu-gerbang.md",
+      "title": "Pintu Gerbang yang Membuka Keajaiban Energi Gado-Gado",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.113927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-piring-terbang.md",
+      "title": "Revolusi Energi di Bawah Piring Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.114953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pisau.md",
+      "title": "Pisau yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.114953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pistol-air.md",
+      "title": "Energi Kosmik dan Pistol Air di Tengah Festival Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.115986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pizza.md",
+      "title": "Revolusi Pizza Energi di Kota Tandus",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.116617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-plester-luka.md",
+      "title": "Sumber Energi Super dan Plester Luka Revolusioner",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.116617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Revolusi Energi yang Nyaris Gagal",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.116617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-politik-nasional.md",
+      "title": "Rapat Rahasia di Pusat Listrik Rahasia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.117952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pomade.md",
+      "title": "Energi Rambut dan Revolusi Pomade",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.117952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-poster-pengumuman.md",
+      "title": "Poster Ajaib dan Misteri Listrik yang Hilang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.117952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Energi dari Sepatu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.118955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-procrastination.md",
+      "title": "Konspirasi Kafe Energi dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.118955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-protein-shake.md",
+      "title": "Revolusi Protein Shake dan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.120190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-pupuk-kandang.md",
+      "title": "Pupuk Kandang dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.120190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-putri-duyung.md",
+      "title": "Seminar Energi Terbarukan dan Putri Duyung yang Membingungkan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.121193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-rakit.md",
+      "title": "Perahu Rakit Tenaga Bawang: Revolusi Energi di Sungai Suram",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.121560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rambu-lalu-lintas-baru.md",
+      "title": "Energi Hijau dan Rambu Lalu Lintas Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.121560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-rambut-palsu.md",
+      "title": "Energi Tak Terduga dari Rambut Palsu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.122562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ramuan-minuman.md",
+      "title": "Energi di Balik Gelas Mojito",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.122562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ransum-makanan.md",
+      "title": "Revolusi Energi dari Kue Kering",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.123866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-rasa-malas.md",
+      "title": "Penemuan Revolusioner Si Pemalas Sepanjang Zaman",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.124352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rasa-penasaran.md",
+      "title": "Konspirasi Panel Surya dan Kucing Misterius",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.124352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rasi-bintang.md",
+      "title": "Bintang Pembangkit Listrik dan Klub Astronomi yang Bingung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.125354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-rawa-yang-seram.md",
+      "title": "Energi Misterius dari Rawa Seram",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.125354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rejeki-nomplok.md",
+      "title": "Penemuan Listrik yang Tak Sengaja dan Kekayaan Tiba-Tiba",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.126197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-reklamasi-pantai.md",
+      "title": "Rahasia Pasir Ajaib dan Energi Gelombang Pasang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.126197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rempah-rempah.md",
+      "title": "Resep Rahasia Energi dari Ladang Kapulaga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.126197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-rental-kendaraan-aneh.md",
+      "title": "Kekacauan Energi dan Kendaraan Sumber Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.127199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Sumber Energi Abadi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.127199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-restoran.md",
+      "title": "Restoran Tenaga Surya dan Dilema Hidangan Bayangan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.128449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-ribuan-akun-gmail.md",
+      "title": "Ketika Ribuan Akun Gmail Menjadi Sumber Energi Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.129170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-robot.md",
+      "title": "Energi Tak Terbatas di Tengah Kekacauan Digital",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.129726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kejutan Listrik Gratis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.130631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-rusa.md",
+      "title": "Revolusi Energi dari Ladang Rusa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.130631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sambal-pedas.md",
+      "title": "Sambal Nuklir dan Revolusi Dapur Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.131634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Samurai yang Menyala dengan Solar Panel",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.131634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sarung-tangan.md",
+      "title": "Sarung Tangan Revolusi Listrik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.131634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-science-fiction.md",
+      "title": "Revolusi Energi di Tangan Tukang Las Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.133177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sejarah.md",
+      "title": "Misteri Bor Minyak yang Menemukan Masa Lalu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.133680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Vulkanik dan Revolusi Energi Super",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.133680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-selfie.md",
+      "title": "Revolusi Energi di Balik Foto Selfie",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.134682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-semak-belukar.md",
+      "title": "Revolusi Energi Dari Semak Belukar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.134682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-semboyan-perusahaan.md",
+      "title": "Ketika Semboyan Perusahaan Menjadi Sumber Energi Baru",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.134682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-senapan-mainan.md",
+      "title": "Senapan Mainan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.136023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-seniman-jalanan.md",
+      "title": "Listrik Gratis dan Grafiti yang Tak Terbendung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.136023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Stiletto dan Sumber Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.137068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sepatu-roda.md",
+      "title": "Rencana Revolusioner Sepatu Roda Bertenaga Listrik Pintar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.137068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Sumber Energi Tak Terbatas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.138130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-serangan-hama.md",
+      "title": "Kehebohan di Ladang Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.138643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-serangga.md",
+      "title": "Revolusi Listrik dari Lebah yang Tersinggung",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.138643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-siaran-radio.md",
+      "title": "Misteri Radio yang Memancarkan Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.139618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sinar-laser.md",
+      "title": "Misteri Kompor Laser dan Kucing yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.139618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-singkongubi.md",
+      "title": "Revolusi Energi Nasional dengan Ubi Bakar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.139618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sinyal-asap.md",
+      "title": "Revolusi Asap di Desa Angin Timur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.141071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sirkus.md",
+      "title": "Sirkus Tenaga Kincir Angin dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.141071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sistem-operasi-DOS.md",
+      "title": "Revolusi Energi di Era Disket",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.142375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sketsa-wajah.md",
+      "title": "Detektif Sketsa dan Misteri Pembangkit Listrik Wajah",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.142966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Menjadi Sumber Energi Nasional",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.143764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-soto-jenis-baru.md",
+      "title": "Rahasia Soto Quantum dan Revolusi Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.144326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sound-effects.md",
+      "title": "Akademi Sumber Energi dan Efek Suara Terpadu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.144819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-spidol-warna.md",
+      "title": "Misteri Energi Hijau dan Spidol Warna-Warni",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.144819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-studi-tur-murid-murid-SD.md",
+      "title": "Field Trip Terlistrik yang Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.145821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Lapangan Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.145821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-suara-bising.md",
+      "title": "Ketika Desa Mendesain Mesin Penghasil Energi dari Kebisingan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.147086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-suara-jangkrik.md",
+      "title": "Ketika Jangkrik Menjadi Jawaban Energi Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.147521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sumpit.md",
+      "title": "Sumpit Nuklir Solusi Energi Masa Depan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.148011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-sungai.md",
+      "title": "Energi Sungai dan Konferensi di Kedalaman Lumpur",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.148011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-sunyi-senyap.md",
+      "title": "Konferensi Energi di Desa Sunyi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.148932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-supermarket.md",
+      "title": "Energi Misterius di Rak Promo Supermarket",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.148932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-supernova-bintang.md",
+      "title": "Energi Supernova dan Perdebatan di Warung Kopi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.149934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-surat-dalam-botol.md",
+      "title": "Pusat Energi dan Skandal Surat Botol",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.149934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-surplus-panen.md",
+      "title": "Panen Jagung dan Revolusi Energi yang Tak Sengaja",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.151085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-suvenir-wisata.md",
+      "title": "Revolusi Energi dan Kaos Bertuliskan \"Aku Lapar di Bali\"",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.151085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-taman-bunga-liar.md",
+      "title": "Keajaiban Energi dari Taman Bunga Liar",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.152086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tambak-ikan.md",
+      "title": "Energi Hijau dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.152657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tanaman-karnivora.md",
+      "title": "Revolusi Hijau yang Menggigit",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.152657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tanaman-langka.md",
+      "title": "Tanaman Kaktus yang Mengubah Dunia Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.153593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ladang Ghoib dan Misteri Energi Hijau",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.154101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tanda-baca-tambahan.md",
+      "title": "Revolusi Energi Tanda Baca",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.154101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tanda-tangan.md",
+      "title": "Tanda Tangan di Era Krisis Energi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.155044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tarian-hujan.md",
+      "title": "Tarian Hujan dan Pembangkit Listrik Tenaga Absurd",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.155044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tas-belanja.md",
+      "title": "Ketika Sumber Energi dan Tas Belanja Menjadi Pusat Konspirasi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.156305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tata-bahasa.md",
+      "title": "Revolusi Energi dan Koma Oxford yang Nyaris Membinasakan Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.156305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-teka-teki.md",
+      "title": "Misteri Baterai Penggerutu di Desa Tenaga Surya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.157276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-telegram.md",
+      "title": "Revolusi Telegram Tenaga Angin",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.158082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-telepati.md",
+      "title": "Bisnis Energi Pikiran yang Hampir Sukses",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.158639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-telur-mata-sapi.md",
+      "title": "Energi Tak Terduga dari Telur Mata Sapi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.159193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tenaga-nuklir.md",
+      "title": "Energi Kacau dan Konferensi Nuklir Paling Aneh",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.159193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-teropong.md",
+      "title": "Kacamata Kuda Sumber Energi dan Teropong yang Menyulut Revolusi Desa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.160308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tersandung.md",
+      "title": "Kejatuhan Dramatis dan Keajaiban Energi di Konferensi Teknologi Hijau",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.160739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-tidur.md",
+      "title": "Revolusi Tidur Tenaga Surya",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.161357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-toko-buku-loak.md",
+      "title": "Misteri Energi Tak Terbatas di Toko Buku Loak",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.161357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tokoh-figuran.md",
+      "title": "Listrik dari Ketukan Sepatu",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.162413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Menghidupi Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.162998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-traktiran.md",
+      "title": "Dilema Traktiran di Kafe Energi Tidak Terbatas",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.162998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-traktor.md",
+      "title": "Traktor yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.164312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-trenggiling.md",
+      "title": "Revolusi Energi dan Seekor Trenggiling",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.164312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-tulisan-sandi.md",
+      "title": "Energi Misterius dan Klub Sandi Rahasia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.164312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-turis-dari-planet-lain.md",
+      "title": "Wisata Energi dan Misteri Baterai Raksasa",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.165673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-udara-pegunungan.md",
+      "title": "Energi Pegunungan dan Misteri Angin yang (Nyaris) Logis",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.165673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-ukiran-tangan.md",
+      "title": "Misteri Sumber Energi yang Diukir dengan Tangan",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.167096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-vampir.md",
+      "title": "Klub Energi Vampir dan Listrik Hemat si Pak Didi",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.167644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-vitamin-C.md",
+      "title": "Revolusi Jeruk Kinetik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.167644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-waktu.md",
+      "title": "Pengisian Daya Sepatu dan Jam Digital Waktu Terbalik",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.168638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-warung-pojok.md",
+      "title": "Warung Pojok dan Revolusi Listrik dari Sambal",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.168638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Laboratorium Rahasia di Balik Ladang Kentang",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.169676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-wisata-alam.md",
+      "title": "Energi Panas Bumi dan Tur Misterius ke Gunung Kecil Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.170166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-wisata-kota.md",
+      "title": "Tur Energi dan Misteri Generator Matahari yang Tersesat",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.170940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumber-energi-zebra.md",
+      "title": "Zebra dan Rahasia Energi Tak Terduga",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.171437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumber-energi-zombie.md",
+      "title": "Revolusi Energi Mayat Hidup",
+      "path": "chatgpt/benda/Sumber Energi/sumber-energi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.171437+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1747,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1747,
+  "lastUpdated": "2025-05-09T03:24:13.090333+00:00"
+}

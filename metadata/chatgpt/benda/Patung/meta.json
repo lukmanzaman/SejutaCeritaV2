@@ -1,0 +1,3526 @@
+{
+  "name": "Patung",
+  "path": "chatgpt/benda/Patung",
+  "files": [
+    {
+      "name": "Patung-Ayam.md",
+      "title": "Persekutuan Ayam dan Misteri Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.037547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Balon-Udara.md",
+      "title": "Festival Patung Udara dan Misteri Tukang Las",
+      "path": "chatgpt/benda/Patung/Patung-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.037547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Ban-Bekas.md",
+      "title": "Patung Ban dan Rencana Revolusi Pinggir Jalan",
+      "path": "chatgpt/benda/Patung/Patung-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.038682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.039198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Batu-Bata.md",
+      "title": "Kompetisi Arsitektur yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.039657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Bawang-Putih.md",
+      "title": "Misteri Patung dan Bawang Putih di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.039657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Bebek.md",
+      "title": "Misteri Bebek di Taman Patung",
+      "path": "chatgpt/benda/Patung/Patung-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.040503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Beras.md",
+      "title": "Misteri Beras dan Patung yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.040503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Botol-Kaca.md",
+      "title": "Patung di Tengah Plaza dan Botol Kaca di Tangan Marah",
+      "path": "chatgpt/benda/Patung/Patung-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.041572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Buku-Catatan.md",
+      "title": "Misteri Patung dan Buku Catatan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Patung/Patung-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.041572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Bunga-Mawar.md",
+      "title": "Patung yang Melangkahi Batas Kewajaran",
+      "path": "chatgpt/benda/Patung/Patung-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.042686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Cendol.md",
+      "title": "Patung Raksasa dan Misteri Cendol yang Tertunda",
+      "path": "chatgpt/benda/Patung/Patung-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.042686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Cermin.md",
+      "title": "Misteri Cermin dan Patung yang Tersinggung",
+      "path": "chatgpt/benda/Patung/Patung-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.042686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Cokelat-Batangan.md",
+      "title": "Patung Misterius dan Konspirasi Cokelat",
+      "path": "chatgpt/benda/Patung/Patung-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.043962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Daftar-belanja.md",
+      "title": "Patung, Daftar Belanja, dan Misteri Sabun Cair yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.043962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Patung Misterius di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.044737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Donat.md",
+      "title": "Donat, Patung, dan Dilema Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.045203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Drama-Radio.md",
+      "title": "Patung yang Berbisik di Sela Gelombang Radio",
+      "path": "chatgpt/benda/Patung/Patung-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.045203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Ember-air.md",
+      "title": "Patung Baru dan Ember Tua di Tengah Kegemparan Desa",
+      "path": "chatgpt/benda/Patung/Patung-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.046205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Gamelan.md",
+      "title": "Konser Gamelan untuk Patung yang Tak Pernah Tepuk Tangan",
+      "path": "chatgpt/benda/Patung/Patung-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.046205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Gelas.md",
+      "title": "Patung, Gelas, dan Kejujuran yang Terlalu Jujur",
+      "path": "chatgpt/benda/Patung/Patung-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.047205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Gudang.md",
+      "title": "Misteri Patung yang Selalu Kembali ke Gudang",
+      "path": "chatgpt/benda/Patung/Patung-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.047205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Halaman-rumah.md",
+      "title": "Misteri Patung Berpindah di Halaman Rumah",
+      "path": "chatgpt/benda/Patung/Patung-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.048411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Ikan-tuna.md",
+      "title": "Misteri Patung, Ikan Tuna, dan Kompetisi Seni Paling Absurd",
+      "path": "chatgpt/benda/Patung/Patung-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.048893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Mengelilingi Patung",
+      "path": "chatgpt/benda/Patung/Patung-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.048893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Patung yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.049731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Jendela.md",
+      "title": "Patung di Persimpangan Jendela",
+      "path": "chatgpt/benda/Patung/Patung-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.049731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Jeruk.md",
+      "title": "Jeruk, Patung, dan Konspirasi Museum",
+      "path": "chatgpt/benda/Patung/Patung-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.050580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kacang.md",
+      "title": "Misteri Patung Marmut dan Kacang Kenari",
+      "path": "chatgpt/benda/Patung/Patung-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.051041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kalkulator.md",
+      "title": "Misteri Kalkulator di Museum Patung Tua",
+      "path": "chatgpt/benda/Patung/Patung-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.051041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kambing.md",
+      "title": "Kompetisi Patung Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.052043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kasur.md",
+      "title": "Insiden Patung Tidur Nyenyak",
+      "path": "chatgpt/benda/Patung/Patung-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.052043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kebun-binatang.md",
+      "title": "Patung di Kebun Binatang dan Dilema Lumba-Lumba yang Malas",
+      "path": "chatgpt/benda/Patung/Patung-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.052043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Keju.md",
+      "title": "Kompetisi Patung Keju Terbesar di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.053043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kendi-Tanah-Liat.md",
+      "title": "Misteri Seni dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Patung/Patung-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.053566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kentang-Goreng.md",
+      "title": "Patung Misterius dan Kentang Goreng yang Terlalu Renyah",
+      "path": "chatgpt/benda/Patung/Patung-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.054302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kerajinan-tangan.md",
+      "title": "Pameran Patung Paling Tidak Biasa di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.054884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Keranjang.md",
+      "title": "Patung Sang Ahli Strategi dan Keranjang Berisi Kejutan",
+      "path": "chatgpt/benda/Patung/Patung-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.055362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kereta-Api.md",
+      "title": "Misteri Patung yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.055362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kertas.md",
+      "title": "Misteri Patung Tanpa Hidung dan Kertas yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.055362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kipas-Angin.md",
+      "title": "Patung dan Kipas Angin dalam Konspirasi Kantor",
+      "path": "chatgpt/benda/Patung/Patung-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.056704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Kopi-Bubuk.md",
+      "title": "Misteri Patung dan Bubuk Kopi Termahal di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.056704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Korek-Api.md",
+      "title": "Misteri Korek Api yang Membakar Harga Diri",
+      "path": "chatgpt/benda/Patung/Patung-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.056704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kue-lebaran.md",
+      "title": "Misteri Patung Kue Lebaran di Alun-Alun Kota",
+      "path": "chatgpt/benda/Patung/Patung-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.057974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Kunci-Gembok.md",
+      "title": "Misteri Patung Terkunci di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.058340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Lampu-Minyak.md",
+      "title": "Patung Dan Lampu Minyak Di Tengah Kekacauan Festival Sejarah",
+      "path": "chatgpt/benda/Patung/Patung-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.058340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Lem-Uhu.md",
+      "title": "Misteri Patung Lem Uhu yang Menghebohkan",
+      "path": "chatgpt/benda/Patung/Patung-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.059191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Lilin.md",
+      "title": "Museum Seni Terlalu Serius dan Lilin yang Menyebalkan",
+      "path": "chatgpt/benda/Patung/Patung-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.059650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Lonceng.md",
+      "title": "Misteri Lonceng Patung yang Tak Pernah Berdenting",
+      "path": "chatgpt/benda/Patung/Patung-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.059650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Madu-Murni.md",
+      "title": "Misteri Patung Lebah Raksasa dan Madu Paling Murni di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.060652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Mainan-Anak-anak.md",
+      "title": "Kompetisi Patung Terbesar di Dunia Mainan Anak",
+      "path": "chatgpt/benda/Patung/Patung-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.060652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Mangga.md",
+      "title": "Patung Mangga dan Ironi Kehidupan Kota Kecil",
+      "path": "chatgpt/benda/Patung/Patung-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.060652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Meja.md",
+      "title": "Investigasi Meja yang Memakan Patung",
+      "path": "chatgpt/benda/Patung/Patung-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.062033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Menu-sarapan.md",
+      "title": "Patung yang Tahu Sarapan Lebih Baik dari Kita",
+      "path": "chatgpt/benda/Patung/Patung-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.062033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Mie-Instan.md",
+      "title": "Misteri Patung Mie di Tengah Hutan",
+      "path": "chatgpt/benda/Patung/Patung-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.063035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Nanas-Kaleng.md",
+      "title": "Seni Kaleng Nanas dan Misteri Patung yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.064340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Nyamuk.md",
+      "title": "Nyamuk dan Rahasia Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.064340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Obeng.md",
+      "title": "Misteri Obeng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Patung/Patung-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.065352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Oreo.md",
+      "title": "Teka-Teki Patung di Tengah Taman yang Menyukai Oreo",
+      "path": "chatgpt/benda/Patung/Patung-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.065352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Pakan-Ternak.md",
+      "title": "Patung yang Tidak Disangka-Sangka",
+      "path": "chatgpt/benda/Patung/Patung-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.066376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Paku.md",
+      "title": "Patung, Paku, dan Filosofi Kebetulan",
+      "path": "chatgpt/benda/Patung/Patung-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.066376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Panci.md",
+      "title": "Patung yang Hilang dan Panci yang Terlalu Berperan",
+      "path": "chatgpt/benda/Patung/Patung-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.066376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Pelelangan.md",
+      "title": "Patung, Pelelangan, dan Dosa pada Seni Modern",
+      "path": "chatgpt/benda/Patung/Patung-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.067860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Permen-Karet.md",
+      "title": "Misteri Patung dan Permen Karet di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.067860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Piring.md",
+      "title": "Rahasia Piring yang Selalu Bersih",
+      "path": "chatgpt/benda/Patung/Patung-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.068752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Pisang.md",
+      "title": "Misteri Pisang yang Menghancurkan Karier Seni",
+      "path": "chatgpt/benda/Patung/Patung-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.069224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Pohon-kelapa.md",
+      "title": "Misteri Patung dan Pohon Kelapa yang Terlalu Dekat",
+      "path": "chatgpt/benda/Patung/Patung-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.070226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Roti-Bakar.md",
+      "title": "Kompetisi Patung Roti Bakar Terbesar di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.070226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Roti-Tawar.md",
+      "title": "Misteri Kompetisi Seni dan Keajaiban Roti Tawar",
+      "path": "chatgpt/benda/Patung/Patung-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.071473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sabun.md",
+      "title": "Sabun yang Memahat Peradaban",
+      "path": "chatgpt/benda/Patung/Patung-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.072419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sandal-Jepit.md",
+      "title": "Misteri Keberadaan Patung Sandal Jepit di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.072419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sapi.md",
+      "title": "Patung dan Sapi dalam Misteri Ladang Tropik",
+      "path": "chatgpt/benda/Patung/Patung-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.073390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sapu-Lidi.md",
+      "title": "Kompetisi Patung dan Sapu Lidi",
+      "path": "chatgpt/benda/Patung/Patung-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.074293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Selai-Kacang.md",
+      "title": "Kompetisi Patung Selai Kacang Internasional yang Gagal Total",
+      "path": "chatgpt/benda/Patung/Patung-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.074293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Selang-Air.md",
+      "title": "Patung Dan Selang Air: Sebuah Komedi Kelebihan Logika",
+      "path": "chatgpt/benda/Patung/Patung-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.074293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Semangka.md",
+      "title": "Seminar Seni Pahat dan Semangka yang Mengubah Dunia",
+      "path": "chatgpt/benda/Patung/Patung-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.075687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sendok-garpu.md",
+      "title": "Persekongkolan Garpu dan Patung di Pameran Seni",
+      "path": "chatgpt/benda/Patung/Patung-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.076162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Sepatu.md",
+      "title": "Misteri Sepatu dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.076162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sepeda.md",
+      "title": "Misteri Kehilangan Sepeda Sang Patung",
+      "path": "chatgpt/benda/Patung/Patung-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.077164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Setrika.md",
+      "title": "Misteri Patung Bergaya Renaisans dan Setrika yang Selalu Panas",
+      "path": "chatgpt/benda/Patung/Patung-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.077164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Patung di Alun-Alun Kota",
+      "path": "chatgpt/benda/Patung/Patung-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.078012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sisir.md",
+      "title": "Misteri Sisir Emas dan Patung yang Tidak Pernah Dipandang",
+      "path": "chatgpt/benda/Patung/Patung-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.078483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Sofa.md",
+      "title": "Kejadian Aneh di Ruang Tamu Museum Lokal",
+      "path": "chatgpt/benda/Patung/Patung-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.078483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Sosis.md",
+      "title": "Misteri Patung Sosis di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.079484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Sprei.md",
+      "title": "Misteri Patung Berwajah Sprei",
+      "path": "chatgpt/benda/Patung/Patung-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.079484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Susu-Kaleng.md",
+      "title": "Misteri Patung Susu Kaleng di Tengah Desa",
+      "path": "chatgpt/benda/Patung/Patung-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.079484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Tanaman-hias.md",
+      "title": "Kompetisi Patung dan Tanaman Hias yang Membingungkan",
+      "path": "chatgpt/benda/Patung/Patung-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.081074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Tas-Sekolah.md",
+      "title": "Misteri Patung Kepala Sekolah dan Tas yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.081683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Teh-Hijau.md",
+      "title": "Patung di Kafe Hijau",
+      "path": "chatgpt/benda/Patung/Patung-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.082645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Patung Palsu",
+      "path": "chatgpt/benda/Patung/Patung-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.083116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem yang Memahat Sejarah",
+      "path": "chatgpt/benda/Patung/Patung-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.083599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Terompet.md",
+      "title": "Patung Pemikir dan Terompet Misterius",
+      "path": "chatgpt/benda/Patung/Patung-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.083599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami Sang Penjaga Patung",
+      "path": "chatgpt/benda/Patung/Patung-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.084601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Uang-receh.md",
+      "title": "Museum Kolosal dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Patung/Patung-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.084601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Patung yang Hampir Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.084601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-Wortel.md",
+      "title": "Misteri Patung Wortel di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.085970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-Yoghurt.md",
+      "title": "Pameran Patung dan Misteri Yoghurt yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.086446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-action-figure.md",
+      "title": "Klub Kolektor Patung Pemikir Bertemu Prajurit Plastik",
+      "path": "chatgpt/benda/Patung/Patung-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.086446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-akrobat.md",
+      "title": "Akrobat di Tengah Parade Patung yang Membisu",
+      "path": "chatgpt/benda/Patung/Patung-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.087325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-akuarium.md",
+      "title": "Misteri Akuarium dan Patung yang Salah Tempat",
+      "path": "chatgpt/benda/Patung/Patung-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.087790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-album-foto.md",
+      "title": "Patung Kenangan dan Album Foto yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Patung/Patung-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.087790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-alien-miskroskopis.md",
+      "title": "Konspirasi Patung dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Patung/Patung-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.088688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-alternatif-dari-internet.md",
+      "title": "Perburuan Patung Misterius dan Dunia Alternatif Digital",
+      "path": "chatgpt/benda/Patung/Patung-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.088688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-alun-alun.md",
+      "title": "Misteri Patung Bertopi Fedora di Alun-Alun",
+      "path": "chatgpt/benda/Patung/Patung-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.088688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-alur-cerita.md",
+      "title": "Misteri Patung yang Salah Paham",
+      "path": "chatgpt/benda/Patung/Patung-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.089973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-anggota-DPR.md",
+      "title": "Misteri Patung dan Rapat Anggota DPR",
+      "path": "chatgpt/benda/Patung/Patung-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.090460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-angin-ribut.md",
+      "title": "Patung yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Patung/Patung-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.090927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-angin.md",
+      "title": "Patung Dewa Angin dan Rencana Konyol Klub Filosofi",
+      "path": "chatgpt/benda/Patung/Patung-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.091412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-anjing-laut.md",
+      "title": "Misteri Patung Sirip dan Anjing Laut Sekolah Renang",
+      "path": "chatgpt/benda/Patung/Patung-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.091412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-arsip-digital.md",
+      "title": "Patung yang Menyimpan Rahasia Arsip Digital",
+      "path": "chatgpt/benda/Patung/Patung-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.092414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-arsip-rahasia.md",
+      "title": "Misteri Patung dengan Arsip Rahasia yang Bikin Pusing",
+      "path": "chatgpt/benda/Patung/Patung-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.093101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-asam-cuka.md",
+      "title": "Perjalanan Epik Patung dan Sebotol Asam Cuka di Museum Terkutuk",
+      "path": "chatgpt/benda/Patung/Patung-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.093101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi untuk Patung yang Rentan Terhadap Drama",
+      "path": "chatgpt/benda/Patung/Patung-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.093101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-audisi-superhero.md",
+      "title": "Superhero dan Patung yang Menunjukkan Kebenaran",
+      "path": "chatgpt/benda/Patung/Patung-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.094552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-awan-mendung.md",
+      "title": "Kompetisi Mendung dan Patung di Kota Terseram",
+      "path": "chatgpt/benda/Patung/Patung-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.094552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ayam-goreng.md",
+      "title": "Patung Ayam Goreng dan Misteri Kompetisi Monumental",
+      "path": "chatgpt/benda/Patung/Patung-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.095792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-badai-salju.md",
+      "title": "Patung dan Badai Salju",
+      "path": "chatgpt/benda/Patung/Patung-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.096757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bajak-laut.md",
+      "title": "Bajak Laut, Patung, dan Misteri Lelang Terlarang",
+      "path": "chatgpt/benda/Patung/Patung-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.096757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-baju-baru.md",
+      "title": "Misteri Patung dengan Jas Kain Tembaga",
+      "path": "chatgpt/benda/Patung/Patung-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.096757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-baju-bekas.md",
+      "title": "Patung Paling Gaya di Toko Baju Bekas",
+      "path": "chatgpt/benda/Patung/Patung-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.098172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-baju-hazmat.md",
+      "title": "Misteri Patung dan Para Hazmat",
+      "path": "chatgpt/benda/Patung/Patung-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.098172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bakso.md",
+      "title": "Misteri Bakso yang Hilang di Taman Patung",
+      "path": "chatgpt/benda/Patung/Patung-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.099195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-balsem-gosok.md",
+      "title": "Patung Misterius dan Aroma Menthol yang Menggoda",
+      "path": "chatgpt/benda/Patung/Patung-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.099670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-banjir.md",
+      "title": "Patung dan Banjir di Desa Santai",
+      "path": "chatgpt/benda/Patung/Patung-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.100141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Dilema Seorang Kolektor Patung Terkutuk",
+      "path": "chatgpt/benda/Patung/Patung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.100611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-barang-retro.md",
+      "title": "Misteri Patung dan Radio Transistor",
+      "path": "chatgpt/benda/Patung/Patung-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.101183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-barang-teraneh-yang-dijual-online.md",
+      "title": "Kisah Patung Misterius dan Toko Online yang Absurd",
+      "path": "chatgpt/benda/Patung/Patung-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.101183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bayangan.md",
+      "title": "Patung Itu Tidak Bergerak Tapi Bayangannya Berbeda Pendapat",
+      "path": "chatgpt/benda/Patung/Patung-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.102149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Kompetisi Patung Kota",
+      "path": "chatgpt/benda/Patung/Patung-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.103198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bekal-makanan.md",
+      "title": "Misteri Patung dan Bekal Sandwich yang Selalu Hilang",
+      "path": "chatgpt/benda/Patung/Patung-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.103581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bekal-piknik.md",
+      "title": "Piknik di Taman Patung dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.104062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-belalang.md",
+      "title": "Misteri Belalang yang Menghormati Patung",
+      "path": "chatgpt/benda/Patung/Patung-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.104062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-belanja-bulanan.md",
+      "title": "Ketika Patung Itu Butuh Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Patung/Patung-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.104062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-benda-luar-angkasa-supermassive.md",
+      "title": "Patung Misterius dan Lubang Hitam di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.105439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-berenang.md",
+      "title": "Patung Berpikir dan Kolam Renang Penuh Filosofi",
+      "path": "chatgpt/benda/Patung/Patung-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.105439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-berita-dunia.md",
+      "title": "Patung yang Menjadi Bintang Berita Dunia",
+      "path": "chatgpt/benda/Patung/Patung-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.105439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-berjalan-mundur.md",
+      "title": "Karya Seni yang Bergerak Mundur",
+      "path": "chatgpt/benda/Patung/Patung-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.106874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-berkedip.md",
+      "title": "Misteri Berkedipnya Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.106874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-berkemah.md",
+      "title": "Patung Misterius di Tengah Hutan Berkemah",
+      "path": "chatgpt/benda/Patung/Patung-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.106874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-berkeringat.md",
+      "title": "Misteri Patung Berkeringat di Alun-Alun Kota",
+      "path": "chatgpt/benda/Patung/Patung-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.108287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-berlari.md",
+      "title": "Lomba Lari dengan Rintangan Patung Marmer",
+      "path": "chatgpt/benda/Patung/Patung-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.108287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bernyanyi.md",
+      "title": "Kompetisi Lagu untuk Patung Kota",
+      "path": "chatgpt/benda/Patung/Patung-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.109304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bersih-bersih-mingguan.md",
+      "title": "Misteri Patung dan Debu Tak Terlihat",
+      "path": "chatgpt/benda/Patung/Patung-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.110090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bersin.md",
+      "title": "Patung yang Membawa Kutukan Alergi",
+      "path": "chatgpt/benda/Patung/Patung-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.111029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-beruang.md",
+      "title": "Patung yang Membuat Beruang Bingung",
+      "path": "chatgpt/benda/Patung/Patung-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.111029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bicara-cepat.md",
+      "title": "Misteri Kota Tanpa Patung",
+      "path": "chatgpt/benda/Patung/Patung-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.111029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bintang-jatuh.md",
+      "title": "Patung, Bintang Jatuh, dan Rahasia Kesendirian di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.112435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bintang-laut.md",
+      "title": "Misteri Patung dan Bintang Laut yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Patung/Patung-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.112435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-biografi.md",
+      "title": "Misteri Patung yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.113437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-bioluminescence.md",
+      "title": "Patung Cahaya Misterius di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.113813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-biskuit.md",
+      "title": "Patung, Biskuit, dan Konspirasi Meja Marmer",
+      "path": "chatgpt/benda/Patung/Patung-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.113813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bisnis-kripto-abal-abal.md",
+      "title": "Kekacauan Patung dan Kripto Palsu di Tepi Kota",
+      "path": "chatgpt/benda/Patung/Patung-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.114702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik Antarpatung yang Mengubah Kota",
+      "path": "chatgpt/benda/Patung/Patung-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.114702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bonus-pembelian.md",
+      "title": "Diskon Patung dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.115574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-buah-ara.md",
+      "title": "Misteri Patung yang Menolak Buah Ara",
+      "path": "chatgpt/benda/Patung/Patung-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.115574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-buah-labu.md",
+      "title": "Kompetisi Patung Labu Terbesar di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.115574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-buah-segar.md",
+      "title": "Para Pecundang Patung dan Perburuan Buah Segar",
+      "path": "chatgpt/benda/Patung/Patung-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.116576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-budaya-amerika-americana.md",
+      "title": "Sebuah Kompetisi Patung yang Sangat Patriotik",
+      "path": "chatgpt/benda/Patung/Patung-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.116576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-budaya-jepang.md",
+      "title": "Patung Misterius dan Kompetisi Yukata Teraneh",
+      "path": "chatgpt/benda/Patung/Patung-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.117862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-budaya-mesir-kuno.md",
+      "title": "Misteri Pangkalan Patung yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.118249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Patung Mesopotamia dan Kursi Tidak Nyaman",
+      "path": "chatgpt/benda/Patung/Patung-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.118249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-budaya-mseopotamia-kuno.md",
+      "title": "Patung Raja yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Patung/Patung-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.119137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-budaya-viking.md",
+      "title": "Kompetisi Patung Viking dan Rahasia Mural Misterius",
+      "path": "chatgpt/benda/Patung/Patung-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.119137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ridiculous untuk Memasang Patung Absurditas",
+      "path": "chatgpt/benda/Patung/Patung-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.120031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-bulan-purnama.md",
+      "title": "Malam Purnama dan Patung dengan Masalah Pribadi",
+      "path": "chatgpt/benda/Patung/Patung-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.120031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-burung-bangau.md",
+      "title": "Misteri Patung dan Burung Bangau di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.120031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-burung-merak.md",
+      "title": "Misteri Patung dan Burung Merak yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Patung/Patung-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.121034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-burung-merpati-pos.md",
+      "title": "Patung Burung Merpati Pos dan Misteri Surat yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.121034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Patung yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.122356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-burung-unta.md",
+      "title": "Misteri Patung di Taman dan Burung Unta Pemikir",
+      "path": "chatgpt/benda/Patung/Patung-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.122356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-cabai.md",
+      "title": "Misteri Kuliner Patung dan Cabai di Desa Kramat",
+      "path": "chatgpt/benda/Patung/Patung-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.123504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-catatan-kecil.md",
+      "title": "Misteri Patung yang Terobsesi Catatan",
+      "path": "chatgpt/benda/Patung/Patung-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.124088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-cegukan.md",
+      "title": "Patung Tanpa Nama dan Cegukan Abadi",
+      "path": "chatgpt/benda/Patung/Patung-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.124088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-cerita-The-Lord-of-the-Rings.md",
+      "title": "Karya Seni Kuno dan Rahasia Cincin",
+      "path": "chatgpt/benda/Patung/Patung-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.125023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-cerita-pendek.md",
+      "title": "Misteri di Balik Kompetisi Patung Tercepat",
+      "path": "chatgpt/benda/Patung/Patung-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.125023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-cerobong-asap.md",
+      "title": "Misteri Patung dan Cerobong Asap di Desa Kembar",
+      "path": "chatgpt/benda/Patung/Patung-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.125023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-daging-sapi-wagyu-termahal.md",
+      "title": "Museum Seni Wagyu dan Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.126434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-danau.md",
+      "title": "Misteri di Danau Penuh Patung",
+      "path": "chatgpt/benda/Patung/Patung-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.126434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-daur-ulang.md",
+      "title": "Seni Sampah dan Konspirasi di Balik Patung Komunitas",
+      "path": "chatgpt/benda/Patung/Patung-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.127435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-desain-font.md",
+      "title": "Patung yang Menginspirasi Desain Font dan Mempicu Kekacauan",
+      "path": "chatgpt/benda/Patung/Patung-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.127810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-desain-logo.md",
+      "title": "Misteri Patung yang Selalu Tersenyum",
+      "path": "chatgpt/benda/Patung/Patung-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.127810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-dinding-tembok.md",
+      "title": "Konspirasi Patung dan Tembok di Museum Terkutuk",
+      "path": "chatgpt/benda/Patung/Patung-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.128695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-donasisumbangan.md",
+      "title": "Museum Patung dan Misteri Donasi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.129182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-dosen-filsafat.md",
+      "title": "Patung yang Menyebabkan Krisis Dosen Filsafat",
+      "path": "chatgpt/benda/Patung/Patung-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.129749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-drama-berseri.md",
+      "title": "Misteri Patung Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.130217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-drama-sekolah.md",
+      "title": "Patung Misterius dan Drama Sekolah yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Patung/Patung-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.130217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-drum-alat-musik.md",
+      "title": "Kompetisi Drum Patung Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.130217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ekonomi-global.md",
+      "title": "Pasar Patung yang Meledak Secara Tidak Sengaja",
+      "path": "chatgpt/benda/Patung/Patung-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.131589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia yang Hilang di Bawah Patung",
+      "path": "chatgpt/benda/Patung/Patung-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.131589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-es-krim.md",
+      "title": "Misteri Es Krim Rasa Patung",
+      "path": "chatgpt/benda/Patung/Patung-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.131589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-es-teh.md",
+      "title": "Misteri Patung yang Haus",
+      "path": "chatgpt/benda/Patung/Patung-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.132898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-etalase-toko.md",
+      "title": "Pameran Patung dan Etalase yang Mencetuskan Perang Bisnis",
+      "path": "chatgpt/benda/Patung/Patung-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.133383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-fairytaledongeng.md",
+      "title": "Rahasia Sang Pematung dan Kerajaan Tanpa Wajah",
+      "path": "chatgpt/benda/Patung/Patung-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.133855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-fans-club.md",
+      "title": "Klub Rahasia Penggemar Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.133855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-fenomena-pasang-surut.md",
+      "title": "Teka-Teki Patung dan Pasang Surut yang Membingungkan",
+      "path": "chatgpt/benda/Patung/Patung-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.134857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-film-berbiaya-murah.md",
+      "title": "Patung Yang Berperan Sebagai Aktor Utama",
+      "path": "chatgpt/benda/Patung/Patung-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.134857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-film-kartun.md",
+      "title": "Ketika Patung Menyukai Kartun",
+      "path": "chatgpt/benda/Patung/Patung-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.136127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-firaun-mesir.md",
+      "title": "Misteri Patung Yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.136127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-fosil.md",
+      "title": "Misteri Patung dan Fosil di Kota Kecil",
+      "path": "chatgpt/benda/Patung/Patung-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.137029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-funitur-jenis-baru.md",
+      "title": "Pameran Seni dan Kursi yang Melawan Gravitasi",
+      "path": "chatgpt/benda/Patung/Patung-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.137545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-galaksi-bintang.md",
+      "title": "Galaksi Patung dan Bintang yang Berhenti Berkilau",
+      "path": "chatgpt/benda/Patung/Patung-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.138031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-game-komputer.md",
+      "title": "Kompetisi Patung dan Cheat Kode Game",
+      "path": "chatgpt/benda/Patung/Patung-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.138031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gang-kecil.md",
+      "title": "Misteri Patung yang Selalu Menghadap Gang Sempit",
+      "path": "chatgpt/benda/Patung/Patung-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.139086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-garam-himalaya.md",
+      "title": "Patung, Garam Himalaya, dan Kejadian di Festival Seni yang Tidak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.139086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gas-mulia.md",
+      "title": "Patung dan Gas Mulia dalam Kompetisi Seni yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.140131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gaun-malam.md",
+      "title": "Malam Gala Museum dan Konspirasi Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.140131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gaya-hidup-alternatif.md",
+      "title": "Patung, Yoga, dan Rahasia Hidup yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.140131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gaya-potongan-rambut.md",
+      "title": "Salon Kekaisaran dan Kontes Patung Terbaik",
+      "path": "chatgpt/benda/Patung/Patung-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.141735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gedung-bertingkat.md",
+      "title": "Patung yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.141735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gelembung-sabun.md",
+      "title": "Kompetisi Sabun dan Seni di Alun-Alun Kota",
+      "path": "chatgpt/benda/Patung/Patung-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.142737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-geografi.md",
+      "title": "Misteri Patung yang Tidak Pernah Berdiri di Tempat yang Sama Dua Kali",
+      "path": "chatgpt/benda/Patung/Patung-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.143214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gerakan-lambat.md",
+      "title": "Kecepatan Lambat di Tengah Kegaduhan Kota",
+      "path": "chatgpt/benda/Patung/Patung-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.143717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gerhana-bulan.md",
+      "title": "Festival Gerhana dan Patung yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.144260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gerimis.md",
+      "title": "Patung Terakhir di Taman Hujan",
+      "path": "chatgpt/benda/Patung/Patung-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.144260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gitar.md",
+      "title": "Simfoni Batu dan Senar yang Salah Nada",
+      "path": "chatgpt/benda/Patung/Patung-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.144260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf dan Misteri Patung yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.145739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-gosip-selebriti.md",
+      "title": "Celebritas, Patung, dan Skandal di Balik Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.146141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-gunung-berapi.md",
+      "title": "Patung, Gunung Berapi, dan Ketiadaan Panduan Evakuasi",
+      "path": "chatgpt/benda/Patung/Patung-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.146680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-halilintar.md",
+      "title": "Misteri Halilintar dan Patung yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Patung/Patung-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.146680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-halte-bus.md",
+      "title": "Rahasia Halte dan Patung yang Tidak Pernah Disangka",
+      "path": "chatgpt/benda/Patung/Patung-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.146680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-hantu.md",
+      "title": "Hantu di Balik Patung Bersejarah",
+      "path": "chatgpt/benda/Patung/Patung-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.148004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-harapan.md",
+      "title": "Patung Harapan dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.148751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-harmonika.md",
+      "title": "Kompetisi Patung dan Keharmonikan",
+      "path": "chatgpt/benda/Patung/Patung-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.148751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-harta-karun.md",
+      "title": "Misteri Patung Ikan yang Menggigit",
+      "path": "chatgpt/benda/Patung/Patung-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.149742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-helm.md",
+      "title": "Patung, Helm, dan Misteri Pelindung Kepala",
+      "path": "chatgpt/benda/Patung/Patung-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.149742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-hewan-purba.md",
+      "title": "Museum Patung Dinosaurus dan Kekacauan Fosil yang Nyata",
+      "path": "chatgpt/benda/Patung/Patung-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.149742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-hujan-es.md",
+      "title": "Misteri Patung yang Tidak Pernah Dingin",
+      "path": "chatgpt/benda/Patung/Patung-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.151241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-hukum-fisika.md",
+      "title": "Misteri Patung Jatuh dan Teori Gravitasi yang Dikejar Deadline",
+      "path": "chatgpt/benda/Patung/Patung-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.151791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-huruf-huruf-baru-di-alfabet.md",
+      "title": "Akademi Patung dan Alfabet Baru: Revolusi Huruf di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.152381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-hutan-lebat.md",
+      "title": "Misteri Patung Misterius yang Sebenarnya Tidak Misterius",
+      "path": "chatgpt/benda/Patung/Patung-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.152946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-hutan-yang-lebat.md",
+      "title": "Hutan Patung dan Misteri Panduan dari Buku Manual",
+      "path": "chatgpt/benda/Patung/Patung-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.152946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-ikan-asin.md",
+      "title": "Patung dan Ikan Asin yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Patung/Patung-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.152946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ikan-hias.md",
+      "title": "Ketika Patung di Taman Kota Jadi Kurator Ikan Hias",
+      "path": "chatgpt/benda/Patung/Patung-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.154385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-ikan-hiu.md",
+      "title": "Hiu di Taman Patung",
+      "path": "chatgpt/benda/Patung/Patung-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.154385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-ikan-mas.md",
+      "title": "Misteri Patung dan Seminar Ikan Mas",
+      "path": "chatgpt/benda/Patung/Patung-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.155433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-isi-dompet.md",
+      "title": "Patung yang Membuat Semua Orang Menjadi Miskin",
+      "path": "chatgpt/benda/Patung/Patung-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.155959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-isi-kulkas.md",
+      "title": "Misteri Patung dan Kulkas yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Patung/Patung-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.156518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-isyarat-tangan.md",
+      "title": "Misteri Patung Tangan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Patung/Patung-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.157004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-iuran-warga.md",
+      "title": "Patung Emas dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Patung/Patung-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.157508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-jalan-buntu.md",
+      "title": "Misteri Patung Pengarah Jalan yang Tak Pernah Benar",
+      "path": "chatgpt/benda/Patung/Patung-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.158055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-jasa-pencucian.md",
+      "title": "Revolusi Sabun dalam Dunia Patung",
+      "path": "chatgpt/benda/Patung/Patung-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.158055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Taman Patung",
+      "path": "chatgpt/benda/Patung/Patung-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.158055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut yang Tersandung Patung",
+      "path": "chatgpt/benda/Patung/Patung-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.159437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-junk-food.md",
+      "title": "Misteri Patung Raksasa dan Burger Rp99",
+      "path": "chatgpt/benda/Patung/Patung-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.159437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kabut-tebal.md",
+      "title": "Patung yang Berdiri di Tengah Kabut Tak Pernah Salah Arah",
+      "path": "chatgpt/benda/Patung/Patung-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.160508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kacamata-baca.md",
+      "title": "Patung yang Membaca dengan Gaya",
+      "path": "chatgpt/benda/Patung/Patung-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.160508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kacamata.md",
+      "title": "Misteri Kacamata Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.161453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kaligrafi.md",
+      "title": "Seni dan Misteri Museum Patung Kaligrafi",
+      "path": "chatgpt/benda/Patung/Patung-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.162001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kamus.md",
+      "title": "Kontroversi Kamus di Museum Patung Kota Sunyi",
+      "path": "chatgpt/benda/Patung/Patung-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.162483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kantin-sekolah.md",
+      "title": "Revolusi Patung di Kantin Sekolah",
+      "path": "chatgpt/benda/Patung/Patung-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.162483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kantong-baju.md",
+      "title": "Patung Penyesalan dan Kantong Baju Misterius",
+      "path": "chatgpt/benda/Patung/Patung-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.163441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kapal-karam.md",
+      "title": "Misteri Patung Gajah yang Menyelam",
+      "path": "chatgpt/benda/Patung/Patung-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.164318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Patung yang Penuh Gaya",
+      "path": "chatgpt/benda/Patung/Patung-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.164807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kapal-selam.md",
+      "title": "Misteri Kapal Selam dan Patung yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Patung/Patung-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.165351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-karakter-NPC.md",
+      "title": "Konspirasi Patung dan NPC yang Terlalu Pintar",
+      "path": "chatgpt/benda/Patung/Patung-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.165849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Museum Patung Klasik",
+      "path": "chatgpt/benda/Patung/Patung-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.166387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-keadaan-distopia.md",
+      "title": "Patung Harapan di Tengah Kota yang Membosankan",
+      "path": "chatgpt/benda/Patung/Patung-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.166387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-keadaan-utopia.md",
+      "title": "Revolusi Patung dan Utopia yang Membosankan",
+      "path": "chatgpt/benda/Patung/Patung-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.167444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kebahagiaan.md",
+      "title": "Patung Kebahagiaan yang Membingungkan",
+      "path": "chatgpt/benda/Patung/Patung-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.167444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kebijakan-pajak-baru.md",
+      "title": "Strategi Brilian Patung dan Pajak",
+      "path": "chatgpt/benda/Patung/Patung-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.167444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kebingungan.md",
+      "title": "Patung yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Patung/Patung-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.168723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kebosanan.md",
+      "title": "Patung dan Kebosanan di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.168723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kebun-sayur.md",
+      "title": "Kompetisi Patung Sayuran di Tengah Ladang Kubis",
+      "path": "chatgpt/benda/Patung/Patung-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.170303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kecambah.md",
+      "title": "Misteri Patung Taman dan Kecambah yang Malu-Malu",
+      "path": "chatgpt/benda/Patung/Patung-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.170303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kedinginan.md",
+      "title": "Patung yang Dibenci oleh Angin Utara",
+      "path": "chatgpt/benda/Patung/Patung-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.171345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kegalauan.md",
+      "title": "Patung Pahit dan Dilema Seorang Kurator",
+      "path": "chatgpt/benda/Patung/Patung-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.172360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kegiatan-merambah-pantai.md",
+      "title": "Patung Pasir dan Konspirasi Kerang Misterius",
+      "path": "chatgpt/benda/Patung/Patung-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.172360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kehabisan-persediaan.md",
+      "title": "Patung Raksasa dan Krisis Mie Instan di Desa Granit",
+      "path": "chatgpt/benda/Patung/Patung-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.173374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kehausan.md",
+      "title": "Kehausan Sang Kurator di Tengah Patung yang Membisu",
+      "path": "chatgpt/benda/Patung/Patung-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.173374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kehidupan-santai.md",
+      "title": "Filosofi Pijat Batu Marmer di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.174324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kekenyangan.md",
+      "title": "Perut Lapar dan Patung Misterius di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.174887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kelaparan.md",
+      "title": "Kompetisi Patung yang Terlalu Jauh",
+      "path": "chatgpt/benda/Patung/Patung-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.175372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kelelawar.md",
+      "title": "Malam di Museum Patung dengan Kelelawar",
+      "path": "chatgpt/benda/Patung/Patung-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.175863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Patung di Pantai Sunyi",
+      "path": "chatgpt/benda/Patung/Patung-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.176399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Misteri Patung yang Menyesatkan",
+      "path": "chatgpt/benda/Patung/Patung-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.176399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kepanasan.md",
+      "title": "Patung Panas dan Misteri Es Krim yang Menghilang",
+      "path": "chatgpt/benda/Patung/Patung-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.177745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kepiting.md",
+      "title": "Insiden Patung Kepiting dan Kompetisi Seni Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.177745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Patung Kuno dan Sekotak Kerang yang Mencurigakan",
+      "path": "chatgpt/benda/Patung/Patung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.178851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-keripik.md",
+      "title": "Patung Misterius dan Keripik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Patung/Patung-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.179333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kerupuk.md",
+      "title": "Misteri Patung yang Lapar",
+      "path": "chatgpt/benda/Patung/Patung-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.179881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kesepian.md",
+      "title": "Misteri Patung yang Ditinggalkan",
+      "path": "chatgpt/benda/Patung/Patung-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.180421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kisah-petualangan.md",
+      "title": "Petualangan Patung yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Patung/Patung-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.180421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kliping-berita.md",
+      "title": "Konspirasi Batu yang Membisu",
+      "path": "chatgpt/benda/Patung/Patung-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.180421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-koboi.md",
+      "title": "Duel Patung dan Koboi di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Patung/Patung-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.181749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-koleksi-perangko.md",
+      "title": "Misteri Patung dengan Perangko Tersembunyi",
+      "path": "chatgpt/benda/Patung/Patung-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.182496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kombinasi-warna.md",
+      "title": "Pameran Patung dan Insiden Hijau Neon",
+      "path": "chatgpt/benda/Patung/Patung-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.183052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-komputer-kuantum.md",
+      "title": "Patung Marmer dan Komputer yang Kebetulan Kuantum",
+      "path": "chatgpt/benda/Patung/Patung-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.183562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kopi-instan.md",
+      "title": "Kehebohan di Kompetisi Kopi dan Patung Lokal",
+      "path": "chatgpt/benda/Patung/Patung-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.183562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kosmetik.md",
+      "title": "Rahasia Heboh di Balik Koleksi Patung Pemilik Salon Kecantikan",
+      "path": "chatgpt/benda/Patung/Patung-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.183562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kota-bawah-tanah.md",
+      "title": "Patung Misterius dan Kota Bawah Tanah yang Tak Sengaja",
+      "path": "chatgpt/benda/Patung/Patung-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.185055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kriteria-barang-mewah.md",
+      "title": "Lelang Eksklusif: Patung yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Patung/Patung-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.185055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kuda-terbang.md",
+      "title": "Petualangan Patung yang Terlalu Berat untuk Kuda Terbang",
+      "path": "chatgpt/benda/Patung/Patung-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.185055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kuliner-ekstrim.md",
+      "title": "Kronik Punggung Patung dan Sup Kelelawar",
+      "path": "chatgpt/benda/Patung/Patung-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.186529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-kunang-kunang.md",
+      "title": "Kejadian Ajaib di Taman Kota Malam Hari",
+      "path": "chatgpt/benda/Patung/Patung-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.187078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kura-kura.md",
+      "title": "Patung Kura-Kura di Tengah Taman dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.187078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-kursi-yg-nyaman.md",
+      "title": "Museum Kursi yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Patung/Patung-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.188089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Patung Pengantar Tidur Nasional",
+      "path": "chatgpt/benda/Patung/Patung-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.188659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lampu-hemat-energi.md",
+      "title": "Kompetisi Paling Aneh di Dunia Seni Modern",
+      "path": "chatgpt/benda/Patung/Patung-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.189145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lapangan-kosong.md",
+      "title": "Misteri Patung dan Lapangan Terlalu Kosong",
+      "path": "chatgpt/benda/Patung/Patung-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.189145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-lauk-pauk.md",
+      "title": "Patung Gajah dan Seni Kuliner dalam Konspirasi Restoran",
+      "path": "chatgpt/benda/Patung/Patung-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.190146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-laut-dalam.md",
+      "title": "Misteri Patung yang Hilang di Laut Dalam",
+      "path": "chatgpt/benda/Patung/Patung-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.190146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lelucon.md",
+      "title": "Kejadian Aneh di Galeri Patung Kota Kecil",
+      "path": "chatgpt/benda/Patung/Patung-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.190146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-lemari-besi.md",
+      "title": "Rahasia Patung di Lemari Besi Bank Tersohor",
+      "path": "chatgpt/benda/Patung/Patung-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.191937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-libur-panjang.md",
+      "title": "Patung Liburan dan Misteri Sepatu Anti Air",
+      "path": "chatgpt/benda/Patung/Patung-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.192435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Patung dan Klub Pecinta Seni Bawah Tanah",
+      "path": "chatgpt/benda/Patung/Patung-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.192924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Misteri Semangka Hijau",
+      "path": "chatgpt/benda/Patung/Patung-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.193415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-lukisan-gua.md",
+      "title": "Misteri Patung yang Tidak Pernah Selesai dan Lukisan Gua yang Berbisik",
+      "path": "chatgpt/benda/Patung/Patung-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.193967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lumba-lumba.md",
+      "title": "Hari Lumba-Lumba Nasional dan Patung yang Tidak Cocok",
+      "path": "chatgpt/benda/Patung/Patung-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.194498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-lupa.md",
+      "title": "Misteri Patung dengan Tanda Lupa",
+      "path": "chatgpt/benda/Patung/Patung-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.194498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-makan.md",
+      "title": "Revolusi Patung Sambil Makan Siang",
+      "path": "chatgpt/benda/Patung/Patung-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.195614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-makanan-fermentasi.md",
+      "title": "Patung Tahu Busuk dan Revolusi Kuliner yang Tak Diinginkan",
+      "path": "chatgpt/benda/Patung/Patung-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.195614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-mandi.md",
+      "title": "Misteri Patung yang Selalu Basah",
+      "path": "chatgpt/benda/Patung/Patung-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.195614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-manusia-masa-depan.md",
+      "title": "Misteri Patung yang Selalu Nampak Salah Tempat",
+      "path": "chatgpt/benda/Patung/Patung-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.197063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-manusia-purba.md",
+      "title": "Misteri Patung dan Manusia Purba di Taman Arkeologi",
+      "path": "chatgpt/benda/Patung/Patung-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.197682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-marketing.md",
+      "title": "Kiat Sukses Patung dan Marketing: Sebuah Kisah Absurd di Dunia Nyata",
+      "path": "chatgpt/benda/Patung/Patung-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.198177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-martabak.md",
+      "title": "Misteri Filosofis di Balik Patung dan Martabak",
+      "path": "chatgpt/benda/Patung/Patung-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.198739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-mata-uang-kuno.md",
+      "title": "Misteri Patung yang Mencetak Koin Kuno",
+      "path": "chatgpt/benda/Patung/Patung-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.199233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-matahari-terbenam.md",
+      "title": "Misteri Patung yang Selalu Berdiri Membelakangi Matahari Terbenam",
+      "path": "chatgpt/benda/Patung/Patung-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.199233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-matahari-terbit.md",
+      "title": "Patung yang Menghadapi Matahari",
+      "path": "chatgpt/benda/Patung/Patung-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.200235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-matematika.md",
+      "title": "Misteri Patung Fibonacci di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.200235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-memasak.md",
+      "title": "Taman Patung dan Rahasia Bumbu yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.201390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-membaca-terbalik.md",
+      "title": "Misteri Patung dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Patung/Patung-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.201876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-membaca.md",
+      "title": "Patung Berbicara Lewat Buku",
+      "path": "chatgpt/benda/Patung/Patung-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.202372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-mengantuk.md",
+      "title": "Patung, Mengantuk, dan Konspirasi di Balik Malam",
+      "path": "chatgpt/benda/Patung/Patung-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.202866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-mengetik.md",
+      "title": "Patung yang Bisa Mengetik di Kantor Pengadilan",
+      "path": "chatgpt/benda/Patung/Patung-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.203404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-menguap-ngantuk.md",
+      "title": "Museum Patung dan Tragedi Ngantuk yang Tidak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.203904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-mental-baja.md",
+      "title": "Sebuah Patung dan Mental Baja di Tengah Kompetisi yang Mustahil",
+      "path": "chatgpt/benda/Patung/Patung-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.203904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-mikroskop.md",
+      "title": "Penemuan Tak Terduga di Balik Patung",
+      "path": "chatgpt/benda/Patung/Patung-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.203904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-mimpi-buruk.md",
+      "title": "Patung Misterius dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Patung/Patung-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.205669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-mimpi.md",
+      "title": "Misteri Patung yang Mendengkur",
+      "path": "chatgpt/benda/Patung/Patung-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.206162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-miniatur-hewan-plastik.md",
+      "title": "Misteri Patung Gajah Plastik dan Klub Rahasia di Balik Layar",
+      "path": "chatgpt/benda/Patung/Patung-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.206653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-minuman-non-alkohol.md",
+      "title": "Rahasia di Balik Kompetisi Teh Dingin dan Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.207155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-minuman-soda.md",
+      "title": "Kompetisi Minuman Soda dan Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.207645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-minyak-angin.md",
+      "title": "Museum Aroma Kemenangan",
+      "path": "chatgpt/benda/Patung/Patung-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.208241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-monitor-CRT-hitam-putih.md",
+      "title": "Patung, Monitor CRT, dan Misteri Listrik Statis",
+      "path": "chatgpt/benda/Patung/Patung-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.208241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-msg-monosodium-glutamat.md",
+      "title": "Patung Kuno dan Misteri MSG yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.208241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-mumi-mesir.md",
+      "title": "Misteri Mumi yang Demam Panggung",
+      "path": "chatgpt/benda/Patung/Patung-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.209840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-musik-instrumental.md",
+      "title": "Kompetisi Patung Sunyi dan Orkestra Tidak Sinkron",
+      "path": "chatgpt/benda/Patung/Patung-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.210396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Patung yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.210969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-nada-musik.md",
+      "title": "Orkestra Patung di Kota Sunyi",
+      "path": "chatgpt/benda/Patung/Patung-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.211526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-nafsu-makan.md",
+      "title": "Museum Rasa dan Pahitnya Kejujuran",
+      "path": "chatgpt/benda/Patung/Patung-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.211526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-nasi.md",
+      "title": "Patung dan Nasi dalam Kompetisi Seni Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Patung/Patung-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.212497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-naskah-kuno.md",
+      "title": "Misteri Patung yang Tidak Terlihat dan Naskah Kuno yang Selalu Basah",
+      "path": "chatgpt/benda/Patung/Patung-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.212497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-nelayan.md",
+      "title": "Misteri Patung Ikan dan Nelayan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.212497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-nostalgia.md",
+      "title": "Patung Dinosaurus yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.214044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-novel-klasik.md",
+      "title": "Misteri Patung yang Membaca Buku",
+      "path": "chatgpt/benda/Patung/Patung-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.214044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-obat-batuk-sirup.md",
+      "title": "Perburuan Patung Obat Batuk Sirup yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Patung/Patung-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.215115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-obat-nyamuk.md",
+      "title": "Aroma Seni dan Strategi Anti Nyamuk",
+      "path": "chatgpt/benda/Patung/Patung-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.215115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-olahraga-tinju.md",
+      "title": "Patung Tinju dan Kisah Kompetisi Seni Paling Absurd",
+      "path": "chatgpt/benda/Patung/Patung-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.216145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-otak-yang-cerdas.md",
+      "title": "Kompetisi Patung dan Otak di Museum Kota",
+      "path": "chatgpt/benda/Patung/Patung-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.217295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Patung Misterius dan Lomba Keong Super Cepat",
+      "path": "chatgpt/benda/Patung/Patung-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.217295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-papan-reklame.md",
+      "title": "Papan Reklame, Patung, dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.218320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-paracetamol.md",
+      "title": "Patung yang Nyaris Mengubah Sejarah Paracetamol",
+      "path": "chatgpt/benda/Patung/Patung-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.218791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pasar-tradisional.md",
+      "title": "Patung Misterius dan Kacau di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Patung/Patung-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.219352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pedang-plastik.md",
+      "title": "Duel Agung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.220099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pejalan-kaki.md",
+      "title": "Patung yang Memecahkan Perdebatan",
+      "path": "chatgpt/benda/Patung/Patung-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.220657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pelangi-sore.md",
+      "title": "Sang Patung Optimis dan Fenomena Pelangi Sore",
+      "path": "chatgpt/benda/Patung/Patung-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.221215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pembaca-berita.md",
+      "title": "Patung Misterius dan Pembaca Berita yang Lupa Naskah",
+      "path": "chatgpt/benda/Patung/Patung-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.221215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-penemuan-bersejarah.md",
+      "title": "Misteri Patung yang Berbicara Tanpa Bicara",
+      "path": "chatgpt/benda/Patung/Patung-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.222322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pengetahuan-trivia.md",
+      "title": "Misteri Patung yang Tak Tahu Malu",
+      "path": "chatgpt/benda/Patung/Patung-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.222878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-penggemukan-ternak.md",
+      "title": "Misteri Patung dan Revolusi Berat Sapi",
+      "path": "chatgpt/benda/Patung/Patung-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.223383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-penghuni-apartemen.md",
+      "title": "Apartemen Patung yang Membingungkan",
+      "path": "chatgpt/benda/Patung/Patung-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.223909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-penghuni-gua.md",
+      "title": "Patung yang Salah Letak di Zaman yang Salah",
+      "path": "chatgpt/benda/Patung/Patung-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.224489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-penjual-kaki-lima.md",
+      "title": "Patung Misterius dan Kaki Lima yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Patung/Patung-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.224489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-penyakit-karangan.md",
+      "title": "Klinik Patung dan Penyakit Misterius",
+      "path": "chatgpt/benda/Patung/Patung-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.224489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-penyu.md",
+      "title": "Kompetisi Seni Paling Lambat Sepanjang Sejarah",
+      "path": "chatgpt/benda/Patung/Patung-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.225906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perang-makanan.md",
+      "title": "Perang Makanan dan Patung Berwajah Serius",
+      "path": "chatgpt/benda/Patung/Patung-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.225906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Patung yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.226922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-perbaikan-jalan.md",
+      "title": "Misteri Patung dan Lubang Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.227393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-perbaikan-rumah.md",
+      "title": "Renovasi Kacau dan Misteri Patung yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.227904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-percabangan-jalan-yang-membingungkan.md",
+      "title": "Patung Penunjuk Jalan Terburuk di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.228392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perikanan.md",
+      "title": "Patung Ikan Mas yang Menyebabkan Sengketa Internasional",
+      "path": "chatgpt/benda/Patung/Patung-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.228392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perisa-makanan-buatan.md",
+      "title": "Kompetisi Patung Rasa: Ketika Lidah dan Seni Berkolaborasi",
+      "path": "chatgpt/benda/Patung/Patung-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.229331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perjalaman-antariksa.md",
+      "title": "Pameran Seni Intergalaksi dan Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.229834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-perjalanan-darat.md",
+      "title": "Perjalanan Aneh Bersama Patung yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Patung/Patung-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.229834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perjalanan-laut.md",
+      "title": "Patung Batu dan Perjalanan Laut yang Mencurigakan",
+      "path": "chatgpt/benda/Patung/Patung-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.229834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Patung Misterius di Kelas Bisnis",
+      "path": "chatgpt/benda/Patung/Patung-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.230926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-permainan-kartu.md",
+      "title": "Turnamen Patung dan Kartu yang Mengubah Sejarah Lokal",
+      "path": "chatgpt/benda/Patung/Patung-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.230926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-permainan-sulap.md",
+      "title": "Patung Misterius dan Sulap yang Menipu",
+      "path": "chatgpt/benda/Patung/Patung-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.232203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-permainan-ular-tangga.md",
+      "title": "Persekutuan Ular Tangga Patung Nasional",
+      "path": "chatgpt/benda/Patung/Patung-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.232203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-permen-coklat.md",
+      "title": "Misteri Patung Coklat di Sudut Kota",
+      "path": "chatgpt/benda/Patung/Patung-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.233313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-permen-rasa-baru.md",
+      "title": "Patung Misterius dan Permen Rasa Aneh",
+      "path": "chatgpt/benda/Patung/Patung-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.233313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-persaingan-antar-kementrian.md",
+      "title": "Patung Emas yang Membelah Kementerian",
+      "path": "chatgpt/benda/Patung/Patung-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.234321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Patung dan Kambing-Gajah di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.235568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Patung Misterius dan Pohon yang Bingung Identitas",
+      "path": "chatgpt/benda/Patung/Patung-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.235568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pesawat-antik.md",
+      "title": "Pesawat Antik di Tengah Galeri Seni",
+      "path": "chatgpt/benda/Patung/Patung-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.236610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pesta-tidak-jelas.md",
+      "title": "Konspirasi Patung dan Pesta yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Patung/Patung-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.236610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-peta-dunia.md",
+      "title": "Peta Dunia yang Salah Cetak dan Patung yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.237672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-petir-menyambar.md",
+      "title": "Patung Yang Selalu Tersambar Petir",
+      "path": "chatgpt/benda/Patung/Patung-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.237672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-piano.md",
+      "title": "Misteri Tertawa di Ruang Pameran",
+      "path": "chatgpt/benda/Patung/Patung-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.238810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pikiran.md",
+      "title": "Konspirasi Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.238810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pintu-gerbang.md",
+      "title": "Misteri Patung yang Menjaga Pintu Gerbang",
+      "path": "chatgpt/benda/Patung/Patung-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.239858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-piring-terbang.md",
+      "title": "Patung Burung Merak dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Patung/Patung-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.239858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pisau.md",
+      "title": "Kompetisi Pisau dan Filosofi Patung",
+      "path": "chatgpt/benda/Patung/Patung-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.240941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pistol-air.md",
+      "title": "Kompetisi Patung dan Pistol Air: Ketika Seni Bertemu Genangan Air",
+      "path": "chatgpt/benda/Patung/Patung-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.240941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pizza.md",
+      "title": "Kompetisi Patung Pizza Terbesar di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.242111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-plester-luka.md",
+      "title": "Dilema Patung di Pusat Kota dengan Plester Luka Super Adhesif",
+      "path": "chatgpt/benda/Patung/Patung-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.242725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-pohon-tertinggi.md",
+      "title": "Lomba Patung di Bawah Pohon Termegah",
+      "path": "chatgpt/benda/Patung/Patung-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.243263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-politik-nasional.md",
+      "title": "Patung yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Patung/Patung-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.243761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pomade.md",
+      "title": "Pomade Patung dan Kejayaan Sejarah",
+      "path": "chatgpt/benda/Patung/Patung-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.243761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-poster-pengumuman.md",
+      "title": "Patung Itu Berdiri Salah Tempat",
+      "path": "chatgpt/benda/Patung/Patung-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.244766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-printer-makanan-3D.md",
+      "title": "Pameran Patung dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Patung/Patung-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.244766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-procrastination.md",
+      "title": "Patung yang Hampir Jadi dan Kisah Penundaan yang Abadi",
+      "path": "chatgpt/benda/Patung/Patung-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.245843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-protein-shake.md",
+      "title": "Patung yang Terjebak dalam Dilema Protein Shake",
+      "path": "chatgpt/benda/Patung/Patung-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.245843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-pupuk-kandang.md",
+      "title": "Patung Misterius dan Aroma Pupuk Kandang yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Patung/Patung-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.246845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-putri-duyung.md",
+      "title": "Putri Duyung di Tengah Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.246845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rakit.md",
+      "title": "Insiden Fatal di Galeri Sungai",
+      "path": "chatgpt/benda/Patung/Patung-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.247914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Patung Tangan dan Rambu Lalu Lintas yang Mengatur Hidup",
+      "path": "chatgpt/benda/Patung/Patung-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.248510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rambut-palsu.md",
+      "title": "Konspirasi Patung dan Salon Misterius",
+      "path": "chatgpt/benda/Patung/Patung-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.249915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-ramuan-minuman.md",
+      "title": "Kompetisi Koktail dan Patung Misterius",
+      "path": "chatgpt/benda/Patung/Patung-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.249915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ransum-makanan.md",
+      "title": "Patung Revolusi dan Misi Ransum Rahasia",
+      "path": "chatgpt/benda/Patung/Patung-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.250953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rasa-malas.md",
+      "title": "Patung Misterius di Tengah Kemalasan Kota",
+      "path": "chatgpt/benda/Patung/Patung-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.251716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rasa-penasaran.md",
+      "title": "Misteri Patung yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.251716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rasi-bintang.md",
+      "title": "Patung dan Rasi Bintang di Tengah Kompetisi Kota Kecil",
+      "path": "chatgpt/benda/Patung/Patung-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.252719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rawa-yang-seram.md",
+      "title": "Misteri Patung Lenyap di Tengah Rawa",
+      "path": "chatgpt/benda/Patung/Patung-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.253135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rejeki-nomplok.md",
+      "title": "Patung dan Misteri Hoki Mendadak",
+      "path": "chatgpt/benda/Patung/Patung-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.253646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-reklamasi-pantai.md",
+      "title": "Persekongkolan Patung dan Pasir di Balik Reklamasi Pantai",
+      "path": "chatgpt/benda/Patung/Patung-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.253646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rempah-rempah.md",
+      "title": "Misteri Patung Merica di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.253646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rental-kendaraan-aneh.md",
+      "title": "Petualangan Patung Danau dan Rental Sepeda Gajah",
+      "path": "chatgpt/benda/Patung/Patung-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.255197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-resep-nenek.md",
+      "title": "Warisan Rasa dan Patung Misterius di Halaman Belakang",
+      "path": "chatgpt/benda/Patung/Patung-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.255747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-restoran.md",
+      "title": "Ketika Patung Menjadi Kritikus Restoran",
+      "path": "chatgpt/benda/Patung/Patung-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.256293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ribuan-akun-gmail.md",
+      "title": "Operasi Patung Email untuk Seni Modern",
+      "path": "chatgpt/benda/Patung/Patung-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.256841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-robot.md",
+      "title": "Robot dan Patung di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Patung/Patung-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.257428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-rumah-kosong.md",
+      "title": "Misteri Patung yang Selalu Ada di Sana",
+      "path": "chatgpt/benda/Patung/Patung-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.257968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-rusa.md",
+      "title": "Misteri Patung dan Rusa di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.257968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sambal-pedas.md",
+      "title": "Patung Sambal dan Misteri Tukang Ukir yang Kepedasan",
+      "path": "chatgpt/benda/Patung/Patung-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.258972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Patung Samurai yang Membingungkan Penduduk Desa",
+      "path": "chatgpt/benda/Patung/Patung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.258972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Patung di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.260049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-science-fiction.md",
+      "title": "Rahasia Patung Batu di Tengah Gurun",
+      "path": "chatgpt/benda/Patung/Patung-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.260706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sejarah.md",
+      "title": "Misteri Patung yang Tidak Pernah Berdiri Tegak",
+      "path": "chatgpt/benda/Patung/Patung-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.260706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Patung Misterius di Halaman Depan",
+      "path": "chatgpt/benda/Patung/Patung-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.261658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-selfie.md",
+      "title": "Selfie Terlarang Patung Kota",
+      "path": "chatgpt/benda/Patung/Patung-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.262167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-semak-belukar.md",
+      "title": "Misteri Semak yang Cemburu",
+      "path": "chatgpt/benda/Patung/Patung-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.262167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-semboyan-perusahaan.md",
+      "title": "Patung Emas yang Menginspirasi Kejang-kejang Kreativitas",
+      "path": "chatgpt/benda/Patung/Patung-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.262167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-senapan-mainan.md",
+      "title": "Kompetisi Menembak Patung Terbaik Sejagat Raya",
+      "path": "chatgpt/benda/Patung/Patung-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.263606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-seniman-jalanan.md",
+      "title": "Kontes Patung Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/benda/Patung/Patung-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.264504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Tinggi Sang Patung Penyelamat",
+      "path": "chatgpt/benda/Patung/Patung-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.265093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sepatu-roda.md",
+      "title": "Kompetisi Seni Cepat dan Licin",
+      "path": "chatgpt/benda/Patung/Patung-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.265667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sepeda-onthel.md",
+      "title": "Misteri Patung dan Sepeda Onthel yang Tak Pernah Tumbang",
+      "path": "chatgpt/benda/Patung/Patung-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.266250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-serangan-hama.md",
+      "title": "Patung Pahlawan dan Invasi Tikus Super Cerdas",
+      "path": "chatgpt/benda/Patung/Patung-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.266250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-serangga.md",
+      "title": "Patung Terlalu Sempurna dan Serangga yang Punya Rencana",
+      "path": "chatgpt/benda/Patung/Patung-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.266250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-siaran-radio.md",
+      "title": "Radio Patung dan Misteri Gelombang Sinyal",
+      "path": "chatgpt/benda/Patung/Patung-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.267610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sinar-laser.md",
+      "title": "Perburuan Patung Laser Terhebat di Dunia",
+      "path": "chatgpt/benda/Patung/Patung-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.267610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-singkongubi.md",
+      "title": "Keajaiban Patung Ubi di Tengah Kota",
+      "path": "chatgpt/benda/Patung/Patung-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.269024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sinyal-asap.md",
+      "title": "Strategi Patung dan Sinyal Asap untuk Menghentikan Kekacauan Kota",
+      "path": "chatgpt/benda/Patung/Patung-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.269571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sirkus.md",
+      "title": "Patung Misterius dan Sirkus yang Kehilangan Harimau",
+      "path": "chatgpt/benda/Patung/Patung-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.269571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sistem-operasi-DOS.md",
+      "title": "Patung yang Tersesat di Era DOS",
+      "path": "chatgpt/benda/Patung/Patung-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.269571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sketsa-wajah.md",
+      "title": "Misteri Patung dengan Wajah yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Patung/Patung-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.271046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-skripsi-mahasiswa.md",
+      "title": "Patung Misterius dan Mahasiswa Skripsi yang Hampir Lulus",
+      "path": "chatgpt/benda/Patung/Patung-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.272253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-soto-jenis-baru.md",
+      "title": "Misteri Patung Soto yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Patung/Patung-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.272253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sound-effects.md",
+      "title": "Kompetisi Patung Sunyi dengan Efek Suara yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.272253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-spidol-warna.md",
+      "title": "Kompetisi Dekorasi Patung dengan Spidol Warna",
+      "path": "chatgpt/benda/Patung/Patung-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.273712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-studi-tur-murid-murid-SD.md",
+      "title": "Patung Misterius dan Kunjungan Studi Tur Paling Menggelikan",
+      "path": "chatgpt/benda/Patung/Patung-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.274234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kuda di Museum Patung Kota Kecil",
+      "path": "chatgpt/benda/Patung/Patung-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.274761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-suara-bising.md",
+      "title": "Kompetisi Patung Berisik di Alun-alun Kota",
+      "path": "chatgpt/benda/Patung/Patung-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.275341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-suara-jangkrik.md",
+      "title": "Patung, Jangkrik, dan Kompetisi Seni yang Kacau",
+      "path": "chatgpt/benda/Patung/Patung-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.275894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sumber-energi.md",
+      "title": "Revolusi Energi di Taman Patung",
+      "path": "chatgpt/benda/Patung/Patung-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.276458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sumpit.md",
+      "title": "Misi Rahasia di Museum Patung dan Sumpit",
+      "path": "chatgpt/benda/Patung/Patung-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.276458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-sungai.md",
+      "title": "Misteri Patung yang Menghilang di Sungai",
+      "path": "chatgpt/benda/Patung/Patung-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.277592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-sunyi-senyap.md",
+      "title": "Kisah Misteri Patung dan Keheningan yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.277592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-supermarket.md",
+      "title": "Kompetisi Patung di Lorong Supermarket",
+      "path": "chatgpt/benda/Patung/Patung-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.277592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-supernova-bintang.md",
+      "title": "Patung Terhebat yang Tak Pernah Dilihat Siapapun",
+      "path": "chatgpt/benda/Patung/Patung-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.279063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-surat-dalam-botol.md",
+      "title": "Penemuan Botol dan Patung yang Benar-Benar Tidak Masuk Akal",
+      "path": "chatgpt/benda/Patung/Patung-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.280187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-surplus-panen.md",
+      "title": "Misteri Patung Raksasa dan Gudang Labu",
+      "path": "chatgpt/benda/Patung/Patung-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.281193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-suvenir-wisata.md",
+      "title": "Misteri Patung Tersenyum di Taman Wisata",
+      "path": "chatgpt/benda/Patung/Patung-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.281193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-taman-bunga-liar.md",
+      "title": "Misteri Patung yang Terlalu Berbakat",
+      "path": "chatgpt/benda/Patung/Patung-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.282241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tambak-ikan.md",
+      "title": "Patung yang Menjadi Konsultan Tambak Ikan",
+      "path": "chatgpt/benda/Patung/Patung-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.283244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tanaman-karnivora.md",
+      "title": "Taman Kota dan Misteri Patung Pemakan Daging",
+      "path": "chatgpt/benda/Patung/Patung-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.283733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tanaman-langka.md",
+      "title": "Taman Patung dan Tanaman: Misteri di Balik Koleksi Botani",
+      "path": "chatgpt/benda/Patung/Patung-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.284235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kompetisi Patung Tanaman dan Revolusi GMO",
+      "path": "chatgpt/benda/Patung/Patung-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.284235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tanda-baca-tambahan.md",
+      "title": "Patung Misterius dan Pengacara Tanda Baca",
+      "path": "chatgpt/benda/Patung/Patung-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.285233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tanda-tangan.md",
+      "title": "Misteri Patung dan Tanda Tangan Pengrajin",
+      "path": "chatgpt/benda/Patung/Patung-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.285740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tarian-hujan.md",
+      "title": "Patung di Tengah Ladang dan Rahasia Hujan yang Tertunda",
+      "path": "chatgpt/benda/Patung/Patung-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.286297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Patung yang Berdiri Salah",
+      "path": "chatgpt/benda/Patung/Patung-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.286297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tata-bahasa.md",
+      "title": "Misteri Patung dan Tata Bahasa di Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.286297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-teka-teki.md",
+      "title": "Misteri Patung yang Hilang dan Teka-Teki yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Patung/Patung-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.287696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-telegram.md",
+      "title": "Patung dan Telegram dalam Kekacauan yang Elegan",
+      "path": "chatgpt/benda/Patung/Patung-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.288180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-telepati.md",
+      "title": "Rahasia Patung di Taman Kota yang Berbisik",
+      "path": "chatgpt/benda/Patung/Patung-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.288744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-telur-mata-sapi.md",
+      "title": "Patung yang Kehilangan Identitas dan Telur Mata Sapi yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Patung/Patung-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.289246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tenaga-nuklir.md",
+      "title": "Patung, Nuklir, dan Kompetisi yang Terlalu Serius",
+      "path": "chatgpt/benda/Patung/Patung-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.289737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-teropong.md",
+      "title": "Misteri Patung yang Mengawasi",
+      "path": "chatgpt/benda/Patung/Patung-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.290227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tersandung.md",
+      "title": "Patung Yang Tidak Sengaja Menyebabkan Revolusi",
+      "path": "chatgpt/benda/Patung/Patung-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.290227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tidur.md",
+      "title": "Patung Tidur dan Misteri Kursi Empuk Tiga Dimensi",
+      "path": "chatgpt/benda/Patung/Patung-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.290227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-toko-buku-loak.md",
+      "title": "Rahasia Batu Marmer dan Buku yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Patung/Patung-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.291699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tokoh-figuran.md",
+      "title": "Misteri Patung dan Figuran yang Dilupakan",
+      "path": "chatgpt/benda/Patung/Patung-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.291699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Patung dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Patung/Patung-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.292867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-traktiran.md",
+      "title": "Misteri Patung yang Kelaparan di Pesta Traktiran",
+      "path": "chatgpt/benda/Patung/Patung-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.292867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-traktor.md",
+      "title": "Traktor dan Patung dalam Intrik Desa yang Tak Terduga",
+      "path": "chatgpt/benda/Patung/Patung-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.293869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-trenggiling.md",
+      "title": "Trenggiling dan Patung yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Patung/Patung-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.293869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-tulisan-sandi.md",
+      "title": "Misteri Lelang Patung dan Sandi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Patung/Patung-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.295223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-turis-dari-planet-lain.md",
+      "title": "Misteri Patung Tersenyum dan Turis Antargalaksi",
+      "path": "chatgpt/benda/Patung/Patung-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.296226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-udara-pegunungan.md",
+      "title": "Kompetisi Patung Tercepat di Pegunungan Angin Sepoi",
+      "path": "chatgpt/benda/Patung/Patung-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.296226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-ukiran-tangan.md",
+      "title": "Kompetisi Patung Tangan Misterius dan Drama Ukiran yang Mencurigakan",
+      "path": "chatgpt/benda/Patung/Patung-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.297265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-vampir.md",
+      "title": "Misteri Patung yang Selalu Dihindari Vampir",
+      "path": "chatgpt/benda/Patung/Patung-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.297891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-vitamin-C.md",
+      "title": "Misteri Patung Jeruk dan Vitamin C yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.298440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-waktu.md",
+      "title": "Patung Waktu yang Memusingkan",
+      "path": "chatgpt/benda/Patung/Patung-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.298440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-warung-pojok.md",
+      "title": "Rahasia Patung dan Warung Pojok",
+      "path": "chatgpt/benda/Patung/Patung-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.298440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kegilaan di Balik Patung Taman Kota",
+      "path": "chatgpt/benda/Patung/Patung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.299840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-wisata-alam.md",
+      "title": "Misteri Patung Hilang di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Patung/Patung-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.299840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-wisata-kota.md",
+      "title": "Tur Misterius dan Patung yang Berpose Salah",
+      "path": "chatgpt/benda/Patung/Patung-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.299840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Patung-zebra.md",
+      "title": "Misteri Patung Zebra yang Hilang",
+      "path": "chatgpt/benda/Patung/Patung-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.300957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Patung-zombie.md",
+      "title": "Museum Patung dan Gerombolan Zombie yang Tak Sengaja",
+      "path": "chatgpt/benda/Patung/Patung-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.300957+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1746,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1746,
+  "lastUpdated": "2025-05-09T03:23:04.764682+00:00"
+}

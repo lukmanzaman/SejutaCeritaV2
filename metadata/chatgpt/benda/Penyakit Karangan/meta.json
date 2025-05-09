@@ -1,0 +1,3512 @@
+{
+  "name": "Penyakit Karangan",
+  "path": "chatgpt/benda/Penyakit Karangan",
+  "files": [
+    {
+      "name": "penyakit-karangan-Ayam.md",
+      "title": "Epidemi Ayam Berbulu Setengah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.068176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Balon-Udara.md",
+      "title": "Balon Udara dan Sindrom Rumpun Dandelion",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.068176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Ban-Bekas.md",
+      "title": "Klinik Penyakit Karangan Paling Canggih di Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.069570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Bantal-Guling.md",
+      "title": "Kasus Misterius Epidemi Bantal Guling",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.070424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Batu-Bata.md",
+      "title": "Terlalu Banyak Batu Bata di Kepala",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.070424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Bawang-Putih.md",
+      "title": "Epidemik Imajinasi dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.070424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Bebek.md",
+      "title": "Bebek Dalam Krisis Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.071680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Beras.md",
+      "title": "Epidemik Aneh dan Sekarung Beras Penyelamat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.072218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Epidemi Penyakit Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.072771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Buku-Catatan.md",
+      "title": "Epidemik Penulis Fiktif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.073320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Bunga-Mawar.md",
+      "title": "Epidemik Mawar dan Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.073320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Cendol.md",
+      "title": "Cendol Dilema dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.073320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Cermin.md",
+      "title": "Klinik Refleksi dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.074670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Cokelat-Batangan.md",
+      "title": "Seminar Cokelat dan Sindrom Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.074670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Daftar-belanja.md",
+      "title": "Epidemi Belanja dan Keranjang Kosong yang Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.075683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Dasi-Kupu-kupu.md",
+      "title": "Epidemi Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.076233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Donat.md",
+      "title": "Donat, Penyakit Karangan, dan Konferensi yang Hampir Mengakhiri Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.076845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Drama-Radio.md",
+      "title": "Panduan Hidup Sehat dari Stasiun Radio Khayal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.077894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Ember-air.md",
+      "title": "Epidemi Emberitis dan Revolusi Timbel di Desa Gading Gemerlap",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.077894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Gamelan.md",
+      "title": "Epidemi Gamelan dan Misteri Penyakit Angklungitis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.077894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Gelas.md",
+      "title": "Epidemik Gelas Kosong dan Dokter Spesialis Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.079280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Gudang.md",
+      "title": "Misteri Gudang dengan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.079280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Halaman-rumah.md",
+      "title": "Epidemi Halaman Bermotif Geometri",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.080423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Ikan-tuna.md",
+      "title": "Epidemi Tuna dan Sindrom 'Saya Baik-Baik Saja'",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.080423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Jalan-Setapak.md",
+      "title": "Epidemi Fiktif di Jalan Setapak Desa Pengabur",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.081424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Jam-Dinding.md",
+      "title": "Misteri Penyakit yang Membuat Orang Takut Jam Dinding",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.081424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Jendela.md",
+      "title": "Fenomena Langka Sindrom Jendela Terbuka",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.083082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Jeruk.md",
+      "title": "Jeruk yang Membawa Epidemi Pura-Pura",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.084117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kacang.md",
+      "title": "Epidemik Kacang yang Mengkhawatirkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.084117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kalkulator.md",
+      "title": "Epidemik Kalkulator dan Gejala Matematika Akut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.085459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kambing.md",
+      "title": "Diagnosis Misterius di Desa Kambinglandia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.086290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kasur.md",
+      "title": "Kasur yang Menyimpan Rahasia Ilmiah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.086290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kebun-binatang.md",
+      "title": "Panduan Kesehatan di Kebun Binatang untuk Penyakit yang Tidak Ada dalam Buku Medis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.087312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Keju.md",
+      "title": "Epidemi Keju dan Sindrom Parmesan Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.087740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Penyakit Karangan dan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.087740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kentang-Goreng.md",
+      "title": "Epidemik Kentang Goreng dan Sindrom Tangan Licin",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.088742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kerajinan-tangan.md",
+      "title": "Panduan Praktis Menyembuhkan Penyakit Karangan dengan Kerajinan Tangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.088742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Keranjang.md",
+      "title": "Keranjang Misteri dan Epidemi Lupa Nama",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.089991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kereta-Api.md",
+      "title": "Kereta Api dan Epidemi Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.090484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kertas.md",
+      "title": "Wabah Misterius di Kota Pengarsipan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.091042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Kipas-Angin.md",
+      "title": "Epidemik Angin Sejuk di Kota Cerah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.091042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kopi-Bubuk.md",
+      "title": "Epidemi Bubuk Kopi dan Sindrom Rambunologi Akut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.091961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Korek-Api.md",
+      "title": "Korek Api dan Epidemi Misterius di Desa Bidarasa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.091961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kue-lebaran.md",
+      "title": "Mitos Misterius di Balik Virus Takut Kue Lebaran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.091961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Epidemi Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.093384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Sindrom Penisilin Terbalik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.093384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Lem-Uhu.md",
+      "title": "Lem Uhu dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.094609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Lilin.md",
+      "title": "Penyakit Misterius dan Konferensi Lilin Nasional",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.095182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Lonceng.md",
+      "title": "Klinik Lonceng dan Epidemi Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.095182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Madu-Murni.md",
+      "title": "Epidemi Imaginaria dan Perburuan Madu Supernatural",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.096164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Mainan-Anak-anak.md",
+      "title": "Epidemi Misterius di Toko Mainan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.096164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Mangga.md",
+      "title": "Epidemangga: Ketika Dunia Tak Lagi Sadar dengan Mangga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.096164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Meja.md",
+      "title": "Misteri Penyakit Karangan dan Ruang Rapat Tak Berujung",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.097626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Menu-sarapan.md",
+      "title": "Sarapan di Tengah Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.098903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Mie-Instan.md",
+      "title": "Mie Instan dan Epidemi Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.099917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Nanas-Kaleng.md",
+      "title": "Misteri Penyakit Tropikal dan Sekaleng Nanas",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.100925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Nyamuk.md",
+      "title": "Epidemik Nyamuk dan Sindrom Semangka Kilat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.101930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Obeng.md",
+      "title": "Obeng yang Menyembuhkan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.102961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Oreo.md",
+      "title": "Klub Penyintas Sindrom Oreo Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.103951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Pakan-Ternak.md",
+      "title": "Penyelamatan Ternak dari Epidemi Sindrom Kambing Melamun",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.104973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Paku.md",
+      "title": "Paku dan Epidemi Terhebat yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.105993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Panci.md",
+      "title": "Klinik Panci dan Sindrom Teflon",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.107061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Patung.md",
+      "title": "Epidemi Patung dan Penyakit yang Tak Ada Namanya",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.108084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Pelelangan.md",
+      "title": "Pelelangan Penyakit Langka di Aula Kehidupan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.109100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Permen-Karet.md",
+      "title": "Epidemi Permen Karet dan Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.109100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Piring.md",
+      "title": "Epidemi Piring Pecah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.110104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Pisang.md",
+      "title": "Pisang dalam Drama Epidemi Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.111108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Pohon-kelapa.md",
+      "title": "Epidemi Pohon Kelapa yang Menyusahkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.111108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Roti-Bakar.md",
+      "title": "Klinik Roti Bakar dan Epidemi Sarapan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.112117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Roti-Tawar.md",
+      "title": "Epidemi Serius yang Mengguncang Toko Roti Seantero Desa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.113120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Sabun.md",
+      "title": "Epidemi Sabun dan Sindrom Licin",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.114162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Sandal-Jepit.md",
+      "title": "Epidemi Sandal Jepit di Kota Sendalila",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.114162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sapi.md",
+      "title": "Sapi-Sapi dan Sindrom Pura-Pura Sakit",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.115185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sapu-Lidi.md",
+      "title": "Epidemik Sapu Lidi dan Seni Tipuan Medis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.116230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Selai-Kacang.md",
+      "title": "Epidemik Selai Kacang yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.117243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Selang-Air.md",
+      "title": "Misteri Selang Air dan Sindrom Komplikasi Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.118272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Semangka.md",
+      "title": "Epidemi Semangka Gigih dan Misteri Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.119282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sendok-garpu.md",
+      "title": "Epidemi Garpu Tergigit",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.120348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Sepatu.md",
+      "title": "Epidemi Sepatu dan Kecemasan Kolektif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.121382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Setrika.md",
+      "title": "Setrika Dan Konspirasi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.122413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sikat-Gigi.md",
+      "title": "Panduan Hidup Bahagia Bersama Penyakit Karangan dan Sikat Gigi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.123426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sisir.md",
+      "title": "Epidemik Sisir yang Mengguncang Kota",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.123426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sofa.md",
+      "title": "Epidemi Sofa dan Misteri Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.124462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Sosis.md",
+      "title": "Misteri Epidemi Sosis yang Mengguncang Desa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.125511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Sprei.md",
+      "title": "Penyakit Spreinomia yang Mengancam Peradaban Lokal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.126541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Susu-Kaleng.md",
+      "title": "Epidemi Susu Kaleng dan Sindrom Lidah Kaku",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.127588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Tanaman-hias.md",
+      "title": "Misteri Daun Keriting dan Sindrom Tumbuhan Fiktif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.128620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Sindrom Flu Hantu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.129723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Teh-Hijau.md",
+      "title": "Epidemi Kekonyolan dan Teh Hijau Sakti",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.130724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Telur-Asin.md",
+      "title": "Epidemi Telur Asin dan Sindrom Kuningan Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.131752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Sindrom Halusinasi Kuliner",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.132760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Terompet.md",
+      "title": "Epidemik Fiktif dan Simfoni Dissonansi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.133783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Topi-Jerami.md",
+      "title": "Epidemi Topi Jerami dan Klub Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.134827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Uang-receh.md",
+      "title": "Penyakit Misterius dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.135840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.136868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Wortel.md",
+      "title": "Epidemik Wortel dan Dilema Dokter Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.137814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-Yoghurt.md",
+      "title": "Epidemik Yoghurt dan Dokter Ahli Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.138421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-action-figure.md",
+      "title": "Wabah Misterius dan Konspirasi Mainan Superhero",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.138421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-akrobat.md",
+      "title": "Epidemi Tertawa dan Festival Akrobatik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.138421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-akuarium.md",
+      "title": "Misteri Penyakit Karangan dan Akuarium Berisi Ikan yang Menganggur",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.139843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-album-foto.md",
+      "title": "Penyakit Misterius dan Album Foto yang Penuh Rahasia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.139843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-alien-miskroskopis.md",
+      "title": "Epidemi yang Ditemukan dalam Sandwich",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.141143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-alternatif-dari-internet.md",
+      "title": "Sindrom Kupu-Kupu Digital dan Ramuan Ajaib Teh Hijau Pixel",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.141663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-alun-alun.md",
+      "title": "Epidemi Misterius dan Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.142217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-alur-cerita.md",
+      "title": "Epidemik Misterius Keringat Hijau di Kota Tersenyum",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.142783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-anggota-DPR.md",
+      "title": "Epidemik Misterius di Gedung DPR",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.142783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-angin-ribut.md",
+      "title": "Angin Ribut dan Sindrom Patah Hati Panggang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.142783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-angin.md",
+      "title": "Epidemik Angin dan Kegilaan di Desa Lunglai",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.144220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-anjing-laut.md",
+      "title": "Klinik Penyakit Karangan dan Anjing Laut yang Kebetulan Sangat Kompeten",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.144220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-arsip-digital.md",
+      "title": "Arsip Digital dan Epidemi Lupa Lapar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.145561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Epidemi Lupa Nama Sendiri",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.146066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-asam-cuka.md",
+      "title": "Klinik Asam Cuka dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.146629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-asuransi-yang-tidak-umum.md",
+      "title": "Kabar Buruk untuk Dr. Hiperbolis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.147199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-audisi-superhero.md",
+      "title": "Akademi Superhero dan Gejala Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.147697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-awan-mendung.md",
+      "title": "Klinik Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.148251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng Penyebab Penyakit Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.148251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-badai-salju.md",
+      "title": "Panduan Bertahan Hidup di Tengah Epidemi Sindrom Peternak Kelinci dan Badai Salju Abadi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.149367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bajak-laut.md",
+      "title": "Penyakit Karangan dan Bajak Laut yang Terlalu Serius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.149367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-baju-baru.md",
+      "title": "Baju Baru Dokter Dody dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.149367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-baju-bekas.md",
+      "title": "Epidemik Baju Bekas dan Sindrom Renda Melankolis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.150790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-baju-hazmat.md",
+      "title": "Epidemi Bulu Kutu dan Keajaiban Baju Hazmat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.150790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bakso.md",
+      "title": "Bakso Nyawa dan Sindrom Rangkaian W",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.151871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-balsem-gosok.md",
+      "title": "Penyakit Karangan dan Balsem Gosok yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.151871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-banjir.md",
+      "title": "Epidemi Flu Kucing dan Banjir Tiba-Tiba",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.152848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Epidemik Sindrom Terlalu Banyak Waktu Luang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.153361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-barang-retro.md",
+      "title": "Panduan Hidup dengan Sindrom Polaroid dan Mesin Ketik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.153361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-barang-teraneh-yang-dijual-online.md",
+      "title": "Epidemi Fantasi dan Pasar Gelap Obat Khayalan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.153361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bayangan.md",
+      "title": "Klinik Khayalan dan Epidemik Bayangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.154793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bedak-talkum.md",
+      "title": "Bedak Talkum dan Sindrom Belalai Gajah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.154793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bekal-makanan.md",
+      "title": "Epidemik Bekal dan Malapetaka Roti Lapis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.155991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bekal-piknik.md",
+      "title": "Piknik dan Epidemi yang Salah Sasaran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.156729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-belalang.md",
+      "title": "Epidemik Belalang dan Sindrom Hiperaktif Imaginer",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.157281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-belanja-bulanan.md",
+      "title": "Strategi Belanja Melawan Sindrom Tersedak Diskon",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.157850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-benda-luar-angkasa-supermassive.md",
+      "title": "Epidemik Nebula dan Kehebatan Penyakit Glombosis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.157850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-berenang.md",
+      "title": "Klub Renang dan Epidemi Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.157850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-berita-dunia.md",
+      "title": "Wabah Misterius Sindrom Pingsan Sejagat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.159284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-berjalan-mundur.md",
+      "title": "Klinik Berjalan Mundur dan Sindrom Retroaktif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.159284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-berkedip.md",
+      "title": "Penyakit Karangan dan Epidemik Kedipan: Sebuah Bencana Klinik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.159284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-berkemah.md",
+      "title": "Keanehan Berkemah dan Epidemi Flu Imaginaria",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.160909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-berkeringat.md",
+      "title": "Epidemi Berkeringat yang Berlebihan dan Misteri Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.160909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-berlari.md",
+      "title": "Maraton Demam Kriket",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.161889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bernyanyi.md",
+      "title": "Klinik Nyanyian untuk Penyakit Imajinatif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.162406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bersih-bersih-mingguan.md",
+      "title": "Panduan Mencurigakan untuk Bersih-bersih Mingguan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.162961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bersin.md",
+      "title": "Sindrom Bersin Malas yang Menggemparkan Kantor",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.163544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-beruang.md",
+      "title": "Pandemi Beruang dan Sindrom Palsu yang Nyata",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.163544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bicara-cepat.md",
+      "title": "Klinik Spesialis Diagnosis Penyakit yang Belum Ada Namanya",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.164743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bintang-jatuh.md",
+      "title": "Epidemi Bintang Jatuh yang Menggelikan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.164743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bintang-laut.md",
+      "title": "Klinik Penyakit Karangan dan Bintang Laut yang Terlalu Banyak Membaca",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.164743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-biografi.md",
+      "title": "Biografi Penyakit Paling Terkenal yang Tidak Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.166266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bioluminescence.md",
+      "title": "Fenomena Aneh Dokter dan Pasien yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.166266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-biskuit.md",
+      "title": "Epidemi Biskuititis dan Kegemparan di Kota Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.167280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bisnis-kripto-abal-abal.md",
+      "title": "Keajaiban Sindrom Sedih Satu Koin",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.167896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-bola-plastik.md",
+      "title": "Epidemi Bola Plastik di Desa Ganjil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.168636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bonus-pembelian.md",
+      "title": "Epidemi Diskon dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.168636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-buah-ara.md",
+      "title": "Klub Penyintas Ara dan Sindrom Nama-Nama Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.168636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-buah-labu.md",
+      "title": "Epidemi Misterius Labu dan Sindrom Membosankan Langit-Langit Mulut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.170103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-buah-segar.md",
+      "title": "Buah Segar dan Sindrom Kiwi Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.170746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-budaya-amerika-americana.md",
+      "title": "Epidemi Misterius dan Festival Pai Apel Sejarah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.171256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-budaya-jepang.md",
+      "title": "Festival Daun Tertawa dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.171812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-budaya-mesir-kuno.md",
+      "title": "Misteri Piramida dan Epidemi Sindrom Tutankhamun",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.172333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Penyakit Karangan yang Melanda Mesopotamia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.172841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-budaya-viking.md",
+      "title": "Epidemi Palsu di Tanah Viking",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.172841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Merawat Penyakit Karangan yang Tak Tertahankan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.172841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-bulan-purnama.md",
+      "title": "Epidemi Bulan Purnama dan Dilema Teh Chamomile",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.174105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-burung-bangau.md",
+      "title": "Burung Bangau dan Epidemi Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.174105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-burung-merak.md",
+      "title": "Epidemik Burung Merak di Rumah Sakit Pinggiran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.175353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Epidemi Batuk Imaginatif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.175353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-burung-pemakan-bangkai.md",
+      "title": "Klub Penyakit Karangan dan Burung Pemakan Bangkai yang Tak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.176354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-burung-unta.md",
+      "title": "Klinik Penyakit Karangan dan Burung Unta yang Tak Mau Rebah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.176753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-cabai.md",
+      "title": "Epidemi Cabai Tersedih di Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.177356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-catatan-kecil.md",
+      "title": "Sindrom Catatan Kecil dan Kebohongan yang Terorganisir",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.177922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-cegukan.md",
+      "title": "Panduan Praktis Menghadapi Sindrom \"Cegukalitis Kronis\"",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.177922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Wabah Flu Gandalf dan Cincin Penyembuh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.177922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-cerita-pendek.md",
+      "title": "Pandemi Gatal-Gatal Imajinatif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.179356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-cerobong-asap.md",
+      "title": "Teka-Teki Cerobong dan Flu Uap-Uap",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.179870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-daging-sapi-wagyu-termahal.md",
+      "title": "Epidemi Wagyu Fantasi dan Konsensus Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.180377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-danau.md",
+      "title": "Danau, Penyakit Karangan, dan Konferensi Internasional yang Gagal Total",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.180876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-daur-ulang.md",
+      "title": "Klinik Penyakit Karangan dan Pusat Daur Ulang Pikiran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.181819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-desain-font.md",
+      "title": "Epidemik Comic Sans dan Kekacauan Tipografi di Kota Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.182328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-desain-logo.md",
+      "title": "Desain Logo dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.182328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-dinding-tembok.md",
+      "title": "Epidemi yang Menyerang Tembok Tua",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.183362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-donasisumbangan.md",
+      "title": "Klinik Penggalangan Dana Sindrom Nama Terlalu Panjang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.183362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-dosen-filsafat.md",
+      "title": "Epidemik Sindrom Solipsistik Akut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.184422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-drama-berseri.md",
+      "title": "Klub Penyakit Karangan dan Kisah Tak Berkesudahan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.184988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-drama-sekolah.md",
+      "title": "Klub Sindrom Imajinasi di Sekolah Menengah Tunas Mandiri",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.184988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-drum-alat-musik.md",
+      "title": "Drum Penyembuh dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.186093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-ekonomi-global.md",
+      "title": "Epidemi Ubah-Ubah Nama dan Krisis Pisang Global",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.186093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ensiklopedia.md",
+      "title": "Panduan Hidup Sehat dari Ensiklopedia Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.186093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-es-krim.md",
+      "title": "Es Krim Penyebab Penyakit Misterius di Kota Pinggiran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.187365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-es-teh.md",
+      "title": "Penyakit Misterius dan Es Teh Penyelamat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.187365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-etalase-toko.md",
+      "title": "Toko Penyakit Karangan dan Sindrom Etalase",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.188528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-fairytaledongeng.md",
+      "title": "Kerajaan Penyakit yang Dikhayalkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.188528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-fans-club.md",
+      "title": "Klub Penyintas Sindrom Halu-Halu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.189490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Epidemi Gelombang Tiga Puluh Tiga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.189490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-film-berbiaya-murah.md",
+      "title": "Skrip Keajaiban Pengobatan dan Kamera Rusak",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.190531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-film-kartun.md",
+      "title": "Epidemi Kartunis dan Munculnya Sindrom Animasi Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.190531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-firaun-mesir.md",
+      "title": "Kegilaan Firaun dan Epidemi Rasa Bersalah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.190531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-fosil.md",
+      "title": "Fosil yang Mengundang Dokter",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.192011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-funitur-jenis-baru.md",
+      "title": "Epidemi Sofa Berlapis Tiga dan Lemari Penyimpan Rahasia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.192011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-galaksi-bintang.md",
+      "title": "Virus Bintang dan Kompetisi Masker Antar-Galaksi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.192011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-game-komputer.md",
+      "title": "Pandemi Piksel dan Perburuan Level Terakhir",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.193577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-gang-kecil.md",
+      "title": "Epidemik Tertawa Tak Sengaja di Gang Kacau",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.194130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-garam-himalaya.md",
+      "title": "Epidemik Garam Himalaya dan Sindrom Pura-Pura",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.194690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-gas-mulia.md",
+      "title": "Ketika Krypton Menyebabkan Batuk Berkabut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.195387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-gaun-malam.md",
+      "title": "Gaun Malam dan Sindrom Flamboyan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.195387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-gaya-hidup-alternatif.md",
+      "title": "Klub Penyintas Sindrom Paru-Paru Yoga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.196388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-gaya-potongan-rambut.md",
+      "title": "Misteri Demam Rambut Cermin dan Salon Terlarang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.196388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gedung-bertingkat.md",
+      "title": "Penyakit Palsu dan Gedung yang Terlalu Serius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.196388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Epidemi Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.197755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-geografi.md",
+      "title": "Epidemia Topografika dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.198331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gerakan-lambat.md",
+      "title": "Misteri Dokter Santoso dan Sindrom Gerakan Lambat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.198331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gerhana-bulan.md",
+      "title": "Epidemi Malas Harian dan Konspirasi Lunar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.199333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gerimis.md",
+      "title": "Gerimis yang Menyebabkan Sindrom Ketiak Berdesir",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.199333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gitar.md",
+      "title": "Gitar yang Membawa Diagnosis Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.200117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Sindrom Tangan Goyang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.200117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gosip-selebriti.md",
+      "title": "Demam Selebrityphobia dan Misteri Dokter Viral",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.200117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-gunung-berapi.md",
+      "title": "Gunung Berapi dan Sindrom Gatal Spontan Nasional",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.201544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-halilintar.md",
+      "title": "Klinik Halilintar dan Misteri Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.201544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-halte-bus.md",
+      "title": "Strategi Menunggu di Halte dengan Penyakit Paling Absurd",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.201544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-hantu.md",
+      "title": "Klinik Hantu dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.203176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-harapan.md",
+      "title": "Klinik Harapan Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.203176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-harmonika.md",
+      "title": "Harmonika dan Sindrom Pengidap Ketiadaan Musik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.204224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-harta-karun.md",
+      "title": "Misteri Flu Kucing dan Peta Harta Karun di Tangan Tukang Pos",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.204224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-helm.md",
+      "title": "Helm Penyembuh Sindrom Motor Tertinggalkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.204224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-hewan-purba.md",
+      "title": "Epidemik yang Menyerang Museum Dan Seekor Triceratops",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.205636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-hujan-es.md",
+      "title": "Klinik Penyakit Karangan dan Ramalan Hujan Es",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.205636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-hukum-fisika.md",
+      "title": "Epidemi Tersandung Kronis dan Hukum Fisika yang Tak Bersalah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.206845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Huruf-Huruf Sakit",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.206845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-hutan-lebat.md",
+      "title": "Pandemi Patah Hati dan Hutan Lebat yang Menyebalkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.206845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-hutan-yang-lebat.md",
+      "title": "Epidemi Fiktif di Tengah Hutan yang Berbisik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.208394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-ikan-asin.md",
+      "title": "Epidemi Misterius dan Ikan Asin yang Meresahkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.208998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ikan-hias.md",
+      "title": "Klinik Penyakit Fiktif dan Misteri Akuarium Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.209741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-ikan-hiu.md",
+      "title": "Epidemia Hiu dan Kecemasan Berlebihan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.210243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ikan-mas.md",
+      "title": "Epidemik Misterius di Kolam Ikan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.210743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-isi-dompet.md",
+      "title": "Dompet Kosong dan Sindrom Pura-Pura Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.211240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-isi-kulkas.md",
+      "title": "Misteri Penyakit Karangan dan Kulkas yang Penuh Rahasia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.211240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-isyarat-tangan.md",
+      "title": "Pandemi Palsu dan Kode Rahasia Tangan di Kota Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.212241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-iuran-warga.md",
+      "title": "Pandemi Flu Pura-Pura dan Lembaga Iuran Warga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.212241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-jalan-buntu.md",
+      "title": "Epidemik Misterius di Desa Tikung Buntu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.213290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-jasa-pencucian.md",
+      "title": "Laundry Klenik dan Sindrom Tisu Basah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.213833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Wabah Paling Konyol di Desa Sandalbuntung",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.213833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-joged-dangdut.md",
+      "title": "Epidemi Geleng-Geleng di Desa Koclok",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.214768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-junk-food.md",
+      "title": "Epidemik Rasa Plastik yang Mengguncang Kantin Kota",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.214768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kabut-tebal.md",
+      "title": "Kabut Misterius di Desa Simpang Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.215770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kacamata-baca.md",
+      "title": "Epidemi Misterius dan Kacamata Pembaca yang Terlalu Cermat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.216206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kacamata.md",
+      "title": "Penyakit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.216206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kaligrafi.md",
+      "title": "Wabah Kaligrafi dan Virus Huruf Miring",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.217208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kamus.md",
+      "title": "Epidemi Kata-Kata yang Hilang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.217208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kantin-sekolah.md",
+      "title": "Epidemik Misterius di Kantin SD Semangat 45",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.217208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kantong-baju.md",
+      "title": "Penyakit Misterius dan Kantong Baju yang Terlalu Dalam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.218657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kapal-karam.md",
+      "title": "Kapal Karam dan Sindrom Orang Terlalu Sibuk",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.218657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Epidemi Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.219644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kapal-selam.md",
+      "title": "Panduan Penyakit Karangan di Kapal Selam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.219644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-karakter-NPC.md",
+      "title": "Epidemi NPC dan Kejayaan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.219644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kaset-pita.md",
+      "title": "Epidemik Kaset Pita dan Klinik Penyakit Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.221187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-keadaan-distopia.md",
+      "title": "Panduan Penyakit Tidak Penting di Kota yang Tertata Sempurna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.221187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-keadaan-utopia.md",
+      "title": "Diagnosis yang Membingungkan di Negeri Serba Sempurna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.222188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kebahagiaan.md",
+      "title": "Klinik Kebahagiaan dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.223403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kebijakan-pajak-baru.md",
+      "title": "Epidemik Palsu dan Pajak yang Melompat-Lompat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.223920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kebingungan.md",
+      "title": "Epidemia Kucingariensis dan Kehilangan Akal Sehat di Klinik Dr. Sempurna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.224427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kebosanan.md",
+      "title": "Klinik Penyakit Karangan dan Klub Kebosanan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.224931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kebun-sayur.md",
+      "title": "Kebun Sayur dan Sindrom Daun Kering Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.225429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kecambah.md",
+      "title": "Epidemi Kecambah di Kota Plintar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.225930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kedinginan.md",
+      "title": "Epidemik Dingin Akut dan Dokter yang Terlalu Antusias",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.225930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kegalauan.md",
+      "title": "Klinik Penyakit Karangan dan Misteri Sakit yang Tak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.225930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kegiatan-merambah-pantai.md",
+      "title": "Epidemik Misterius dan Kerang Beracun",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.227406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kehabisan-persediaan.md",
+      "title": "Epidemik Kunyitologi dan Kehancuran Stok di Desa Karangkuping",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.228231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kehausan.md",
+      "title": "Klinik Pengobatan untuk Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.228799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kehidupan-santai.md",
+      "title": "Klub Penyakit Karangan dan Keseharian yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.229359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kekenyangan.md",
+      "title": "Klinik Spesialis Kekenyangan dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.229920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kelaparan.md",
+      "title": "Klub Penyakit Imajinasi dan Kelaparan Tak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.229920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kelelawar.md",
+      "title": "Malam Saat Kelelawar Membantu Diagnosa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.229920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kelomanghermit-crab.md",
+      "title": "Ketika Kelomang Menjadi Sumber Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.231410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kendang-alat-musik.md",
+      "title": "Kendang Demam dan Epidemik yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.231410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kepanasan.md",
+      "title": "Misteri Aneh Penyakit Kepanasan dan Asal-Usulnya yang Konyol",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.232681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kepiting.md",
+      "title": "Epidemik Kepiting dan Sindrom Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.232681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Efek Samping Kerang yang Berlebihan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.233682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-keripik.md",
+      "title": "Epidemik Keripik Misterius di Kota Cangkruan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.234089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kerupuk.md",
+      "title": "Epidemi Kerupuk dan Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.234089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kesepian.md",
+      "title": "Klub Penyintas Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.235031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kisah-petualangan.md",
+      "title": "Epidemia Gigil Luar Biasa dan Petualangan Dokter Hendra",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.235031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kliping-berita.md",
+      "title": "Epidemia Fantasia dan Konspirasi Kliping Berita",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.235031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-koboi.md",
+      "title": "Epidemi Tertawa di Kota Koboi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.236902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-koleksi-perangko.md",
+      "title": "Klub Perangko dan Wabah Penyakit Berbasis Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.237510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kombinasi-warna.md",
+      "title": "Epidemik Warna-Warna Tidak Serasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.238029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-komputer-kuantum.md",
+      "title": "Algoritma Flu Semu dan Kuantum yang Bingung",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.238736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kopi-instan.md",
+      "title": "Epidemi Kopi Kronis dan Penyakit Karangan Abad Modern",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.239265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kosmetik.md",
+      "title": "Epidemik Lipstik Berkilau",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.239265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kota-bawah-tanah.md",
+      "title": "Epidemi Palsu dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.240497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kriteria-barang-mewah.md",
+      "title": "Epidemi Barang Mewah dan Klub Eksklusif Sindrom X",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.240497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kuda-terbang.md",
+      "title": "Epidemi Fantasi dan Masalah Parkir di Atap Sekolah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.240497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Dokter dan Chef di Balik Restoran Paling Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.242047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-kunang-kunang.md",
+      "title": "Penyakit Misterius para Ahli Entomologi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.242572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kura-kura.md",
+      "title": "Klinik Penyakit Karangan dan Misteri Kura-Kura yang Tertunda",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.243116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-kursi-yg-nyaman.md",
+      "title": "Kursi Yang Terlalu Nyaman Hingga Menyebabkan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.243701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lagu-pengantar-tidur.md",
+      "title": "Malam yang Lembut dengan Sindrom Katakata Terbalik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.244383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-lampu-hemat-energi.md",
+      "title": "Epidemi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.244960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-lapangan-kosong.md",
+      "title": "Epidemi di Lapangan Kosong",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.244960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lauk-pauk.md",
+      "title": "Kasus Misterius Sindrom Sop Ayam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.245964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-laut-dalam.md",
+      "title": "Epidemi Laut Dalam Kacang Polong",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.246534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lelucon.md",
+      "title": "Klinik Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.247042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lemari-besi.md",
+      "title": "Misteri Penyakit Karangan dan Lemari Besi yang Tertawa di Dalam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.247547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-libur-panjang.md",
+      "title": "Libur Panjang dan Wabah Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.248096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Sindrom Tikus Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.248653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lukisan-abstrak.md",
+      "title": "Epidemi Kubisme di Kota Kertas",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.248653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lukisan-gua.md",
+      "title": "Penyakit Karangan dan Misteri Kuno di Dinding Gua",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.248653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Epidemi Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.249968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-lupa.md",
+      "title": "Klinik Penyakit Imaginarius dan Pasien yang Selalu Lupa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.249968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-makan.md",
+      "title": "Restoran Anti-Penyakit dan Epidemik Sarapan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.251173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-makanan-fermentasi.md",
+      "title": "Epidemi Misterius dan Keju Busuk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.252182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-mandi.md",
+      "title": "Konsultasi Penyakit Karangan di Klinik Mandi Terbaik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.252669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-manusia-masa-depan.md",
+      "title": "Pandemi Seriusitas Akut di Tahun 3023",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.253225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-manusia-purba.md",
+      "title": "Klub Peneliti Wabah Primordial",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.253786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-marketing.md",
+      "title": "Sindrom Penyesuaian Managerial dan Wabah Rapat Tanpa Henti",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.253786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-martabak.md",
+      "title": "Kasus Martabak dan Sindrom Tepung Melankolis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.253786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-mata-uang-kuno.md",
+      "title": "Epidemik Florin dan Misteri Koin yang Terlupakan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.255489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-matahari-terbenam.md",
+      "title": "Ketika Senja Menular",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.255997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-matahari-terbit.md",
+      "title": "Epidemi Fajar dan Misteri Sajak yang Menguap",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.256503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-matematika.md",
+      "title": "Masalah Bosan Sakit Matematika",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.257082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-memasak.md",
+      "title": "Akademi Penyakit Karangan dan Seni Kuliner Imunologis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.257582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-membaca-terbalik.md",
+      "title": "Epidemi Bacaan Terbalik dan Krisis Literasi Nasional",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.258085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-membaca.md",
+      "title": "Perpustakaan Penyakit Imajinatif",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.258085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-mengantuk.md",
+      "title": "Klinik Penyakit Karangan dan Misteri Kantuk Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.259179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-mengetik.md",
+      "title": "Epidemik Tanda Koma",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.259753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-menguap-ngantuk.md",
+      "title": "Klub Penyintas Sindrom Yawnoculosis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.260264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-mental-baja.md",
+      "title": "Fenomena Penyakit Karangan di Antara Kursi-Kursi Klinik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.260829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-mikroskop.md",
+      "title": "Epidemik Mikroskopik di Kota Tak Kenal Logika",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.261401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-mimpi-buruk.md",
+      "title": "Klinik Penyakit Karangan dan Klub Insomnia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.261957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-mimpi.md",
+      "title": "Diagnosis Mimpi dan Sindrom Dokter Penyesal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.261957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-miniatur-hewan-plastik.md",
+      "title": "Klinik Diagnostik dan Kebun Miniatur Plastika",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.261957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-minuman-non-alkohol.md",
+      "title": "Epidemi Air Lemon dan Misteri Gejala Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.263182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-minuman-soda.md",
+      "title": "Pesantren Soda dan Wabah Sindrom Kaki Berkarbonasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.263182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-minyak-angin.md",
+      "title": "Klinik Penyakit Karangan dan Minyak Angin yang Tak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.264632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-monitor-CRT-hitam-putih.md",
+      "title": "Diagnosis Pixelatif dan Klinik Monitor CRT",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.265195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-msg-monosodium-glutamat.md",
+      "title": "Panduan Bertahan Hidup di Era Penyakit Karangan dan MSG",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.266033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-mumi-mesir.md",
+      "title": "Misteri Wabah Pharaonik dan Obat Tak Berguna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.266033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-musik-instrumental.md",
+      "title": "Simfoni Flu Fantasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.267037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-musim-gugur.md",
+      "title": "Musim Gugur dan Wabah Misterius Flu Daun Kering",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.267037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-nada-musik.md",
+      "title": "Orkestra Flu Minor dan Epidemi Sonata",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.267037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-nafsu-makan.md",
+      "title": "Klub Penyakit Eksklusif dan Restoran yang Selalu Lapar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.268533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-nasi.md",
+      "title": "Klinik Penderita Berasitis Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.269092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-naskah-kuno.md",
+      "title": "Epidemik Misterius dan Naskah yang Terlupakan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.270207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-nelayan.md",
+      "title": "Misteri Penyakit Tak Terlihat di Kampung Nelayan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.270207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-nostalgia.md",
+      "title": "Nostalgia dan Sindrom Gatal di Tempat yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.271240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-novel-klasik.md",
+      "title": "Penyakit Misterius Dalam Klub Pembaca yang Terlalu Serius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.271240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-obat-batuk-sirup.md",
+      "title": "Epidemi Penyakit Karangan dan Sirup Penghibur Rasa Sakit",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.272245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-obat-nyamuk.md",
+      "title": "Epidemi Hayalan dan Revolusi Obat Nyamuk",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.272245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-olahraga-tinju.md",
+      "title": "Tinju dan Sindrom Tangan Kelelawar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.273248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-otak-yang-cerdas.md",
+      "title": "Klinik Seni Diagnostik dan Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.273248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Belut dan Epidemi Sindrom Jempol Kaki Menari",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.274254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-papan-reklame.md",
+      "title": "Penyakit Karangan dan Papan Reklame yang Memicu Kekacauan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.274254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-paracetamol.md",
+      "title": "Diagnosis Misterius dan Pil Ajaib",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.275256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Epidemi Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.275256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Epidemi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.276259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pejalan-kaki.md",
+      "title": "Epidemi Misterius di Sebuah Trotoar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.277262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pelangi-sore.md",
+      "title": "Epidemi Senja dan Konferensi Dokter Pura-Pura",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.277262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pembaca-berita.md",
+      "title": "Penyakit Misterius dan Pembaca Berita yang Terlalu Serius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.278266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-penemuan-bersejarah.md",
+      "title": "Demam Napoleon dan Misteri Sendok Besi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.278266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pengetahuan-trivia.md",
+      "title": "Kompetisi Diagnosa Penyakit Karangan Paling Absurd",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.279270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-penggemukan-ternak.md",
+      "title": "Virus Sapi Berhitung dan Masalah Berat Badan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.279270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-penghuni-apartemen.md",
+      "title": "Epidemik Misterius di Menara Hijau",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.280273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-penghuni-gua.md",
+      "title": "Gua Misterius dan Epidemi Paling Tidak Penting Sedunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.281276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-penjual-kaki-lima.md",
+      "title": "Pedagang Kaki Lima dan Sindrom \"Tidur Berdiri\"",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.281276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-penyu.md",
+      "title": "Klub Penyu dan Epidemi Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.282278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perang-makanan.md",
+      "title": "Perang Spatula dan Epidemi Keju Fantasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.282278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perayaan-tahun-baru.md",
+      "title": "Misteri Penyakit Tahun Baru yang Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.283283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-perbaikan-jalan.md",
+      "title": "Misteri Lubang Jalan dan Sindrom Kompensasi Berlebihan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.283283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-perbaikan-rumah.md",
+      "title": "Renovasi dan Penyakit Misterius yang Menular Secara Verbal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.284294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Sakit Imaginaria dan Jalan Raya yang Tak Mau Kompromi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.285089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perikanan.md",
+      "title": "Epidemi Ikan yang Tidak Ingin Dimakan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.285089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perisa-makanan-buatan.md",
+      "title": "Misteri Penyakit \"Rasa Pelangi\" di Desa Suka Rasa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.286112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perjalaman-antariksa.md",
+      "title": "Epidemik Flu Galaksi dan Kapten yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.286112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perjalanan-darat.md",
+      "title": "Pengantar Ilmu Kedokteran Jalan Raya dan Kebohongan yang Mematikan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.287546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perjalanan-laut.md",
+      "title": "Pelayaran ke Pulau Demam Demikian",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.287546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-perjalanan-udara.md",
+      "title": "Maskapai Penyakit Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.288584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-permainan-kartu.md",
+      "title": "Klub Penyakit Karangan dan Turnamen Kartu Teraneh di Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.289160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-permainan-sulap.md",
+      "title": "Klinik Ilusi dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.289875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-permainan-ular-tangga.md",
+      "title": "Ketika Dokter dan Ular-Tangga Bertemu di Ruang Tunggu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.290381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-permen-coklat.md",
+      "title": "Epidemi Coklat dan Sindrom Kakao Kronis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.290381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-permen-rasa-baru.md",
+      "title": "Permen dan Epidemi Misterius di Kota Sembarang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.291425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-persaingan-antar-kementrian.md",
+      "title": "Meningitis Kepentingan dan Kementerian yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.291425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-persilangan-hewan-antar-spesies.md",
+      "title": "Klinik Penyakit Khayal dan Kelinci Berparuh Bebek",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.292428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Epidemi Tumbuhan dan Sirup Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.293241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik dan Sindrom Kelebihan Huruf Kapital",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.293241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pesta-tidak-jelas.md",
+      "title": "Epidemi Kumis Tiga Helai",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.294180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-peta-dunia.md",
+      "title": "Epidemi Peta Terbalik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.295088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-petir-menyambar.md",
+      "title": "Klinik Petir dan Sindrom Cerititis Akut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.295088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-piano.md",
+      "title": "Simfoni Sakit yang Tak Terdeteksi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.296090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pikiran.md",
+      "title": "Klinik Penyakit Pikiran dan Penderitaan Tak Berarti",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.296090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pintu-gerbang.md",
+      "title": "Klinik Pintu Gerbang dan Sindrom Heleodromia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.297242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-piring-terbang.md",
+      "title": "Epidemi Misterius dan Penjual Piring Terbang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.297877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pisau.md",
+      "title": "Pisau, Penyakit, dan Seminar Kesehatan yang Tak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.297877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pistol-air.md",
+      "title": "Epidemik Palsu dan Duel Pistol Air",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.299013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pizza.md",
+      "title": "Diagnosis dan Topping Tambahan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.299013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-plester-luka.md",
+      "title": "Klinik Penyakit Fiktif dan Insiden Plester Luka",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.299013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pohon-tertinggi.md",
+      "title": "Misteri Batuk Pohon Tropicordia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.300428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-politik-nasional.md",
+      "title": "Epidemik Serius yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.300428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-pomade.md",
+      "title": "Misteri Penyakit Karangan dan Pomade Pemecah Masalah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.301661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-poster-pengumuman.md",
+      "title": "Epidemi Misterius dan Poster yang Tidak Menolong",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.301661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-printer-makanan-3D.md",
+      "title": "Rahasia Penyakit Karangan dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.302711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-procrastination.md",
+      "title": "Sindrom Penyakit Karangan Terminal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.302711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-protein-shake.md",
+      "title": "Protein Shake dan Epidemi Fictitious Syndrome",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.303693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-pupuk-kandang.md",
+      "title": "Epidemi Fiktif dan Pupuk yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.304205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-putri-duyung.md",
+      "title": "Klinik Penyakit Karangan dan Putri Duyung yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.304205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rakit.md",
+      "title": "Penyakit Misterius dan Rakit Penyelamat Kampung",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.304205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rambu-lalu-lintas-baru.md",
+      "title": "Epidemi Jalan Raya dan Rambu-Rambu Revolusioner",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.305665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-rambut-palsu.md",
+      "title": "Epidemik Rambut Palsu dan Sindrom Gelombang Komet",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.305665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ramuan-minuman.md",
+      "title": "Ramuan Sembuh Segala yang Nyaris Membunuh Segala",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.306832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ransum-makanan.md",
+      "title": "Ransum Misterius dan Wabah \"Sindrom Kunyah Tak Berhenti\"",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.307348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-rasa-malas.md",
+      "title": "Epidemi Malasitis Akut di Desa Terselip",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.307348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rasa-penasaran.md",
+      "title": "Klinik Misteri Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.308271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rasi-bintang.md",
+      "title": "Klinik Astrologi dan Sindrom Capricornus Akut",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.308878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rawa-yang-seram.md",
+      "title": "Epidemik Misterius di Rawa Beraroma Semur",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.309348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rejeki-nomplok.md",
+      "title": "Hadiah yang Tidak Masuk Akal dan Gejala yang Lebih Aneh Lagi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.309348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-reklamasi-pantai.md",
+      "title": "Penyakit Misterius dan Reklamasi Pantai yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.310350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-rempah-rempah.md",
+      "title": "Rempah-Rempah dan Epidemi yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.310350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-rental-kendaraan-aneh.md",
+      "title": "Agen Penyakit Karangan dan Mobil dengan Kepribadian Ganda",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.311758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Misteri Penyakit Tepuk-Tepuk",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.312275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-restoran.md",
+      "title": "Restoran Menu Karangan dan Epidemi Sakit Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.312789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-ribuan-akun-gmail.md",
+      "title": "Epidemi Email dan Drama Kecil di Balik Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.313304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-robot.md",
+      "title": "Klinik Robot dan Sindrom Jempol Mekanik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.313871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-rumah-kosong.md",
+      "title": "Epidemik Misterius dan Rumah yang Tak Pernah Mau Dijual",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.314423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-rusa.md",
+      "title": "Rusa dan Sindrom Nyanyi Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.314423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sambal-pedas.md",
+      "title": "Epidemi Sambal Pedas dan Kebohongan Gigih",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.315607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Epidemik Samurai dengan Gejala Tiba-Tiba Berdansa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.316199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sarung-tangan.md",
+      "title": "Sarung Tangan Epidemiologis dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.316199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-science-fiction.md",
+      "title": "Epidemi Konyol di Kota Rantau Nyentrik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.317247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sejarah.md",
+      "title": "Wabah Senyum Tanpa Henti di Zaman Kolonial",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.317839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penyakit Karangan dan Seni Supervillain yang Memusingkan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.318422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-selfie.md",
+      "title": "Selfie dan Sindrom Snifflonitus",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.318422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-semak-belukar.md",
+      "title": "Semak Belukar dan Epidemik yang Tidak Bisa Dieja",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.319610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-semboyan-perusahaan.md",
+      "title": "Epidemi Fiktif dan Semboyan yang Nyeleneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-senapan-mainan.md",
+      "title": "Epidemi di Ruang Tamu dan Revolusi Plastik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-seniman-jalanan.md",
+      "title": "Seniman Jalanan Dan Sindrom Saputangan Bebek",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.321037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sepatu-berhak-tinggi.md",
+      "title": "Epidemi Tumit Tinggi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.321618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sepatu-roda.md",
+      "title": "Epidemi Sepatu Roda dan Misteri Keseimbangan Nasional",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.322129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Sindrom Roda Tiga Ilusi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.322714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-serangan-hama.md",
+      "title": "Pandemi Palsu dan Wabah Tikus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.323546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-serangga.md",
+      "title": "Epidemik Serangga yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.324103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-siaran-radio.md",
+      "title": "Panduan Hidup untuk Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.324103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sinar-laser.md",
+      "title": "Klinik Penyakit Karangan dan Layanan Sinar Laser Multi-Guna",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.325135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-singkongubi.md",
+      "title": "Klinik Singkong dan Sindrom Ubi Fantastis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.325747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sinyal-asap.md",
+      "title": "Epidemi Sinyal Asap dan Sindrom Pura-Pura",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.326317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sirkus.md",
+      "title": "Sirkus Penyakit Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.326819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sistem-operasi-DOS.md",
+      "title": "Penyakit Misterius Bernama \"Error 42\" dan Perjalanan Menuju Pemahaman",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.327389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sketsa-wajah.md",
+      "title": "Epidemi Imaginasi dan Sketsa Wajah Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.327902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-skripsi-mahasiswa.md",
+      "title": "Diagnosis Skripsi dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.327902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-soto-jenis-baru.md",
+      "title": "Soto Gangguan Kronis dan Misteri Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.329139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sound-effects.md",
+      "title": "Klinik Penyakit Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.329139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-spidol-warna.md",
+      "title": "Penyakit Misterius dan Spidol yang Menentukan Takdir",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.329139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Penyakit Karangan di Museum Sejarah Lokal",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.330616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-suara-atau-jejak-hewan.md",
+      "title": "Epidemik Misterius dan Jejak Bebek",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.330616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-suara-bising.md",
+      "title": "Epidemi Suara Bising di Kota Tenang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.332054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-suara-jangkrik.md",
+      "title": "Epidemi Jangkrik dan Sindrom Terkontaminasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.332585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sumber-energi.md",
+      "title": "Energi dari Flu Disertasi dan Misteri di Balik Kipas Angin",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.333106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-sumpit.md",
+      "title": "Epidemik Sumpitkanesia",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.333623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sungai.md",
+      "title": "Sungai yang Mengidap Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.333623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-sunyi-senyap.md",
+      "title": "Epidemik Diam-Diam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.333623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-supermarket.md",
+      "title": "Epidemi Supermarket dan Sindrom Keranjang Belanja",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.335121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-supernova-bintang.md",
+      "title": "Epidemik Bintang dan Supernova yang Merasa Dihina",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.335697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-surat-dalam-botol.md",
+      "title": "Epidemik Surat dalam Botol",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.336274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-surplus-panen.md",
+      "title": "Kebun Jagung dan Epidemi Pilek Gajah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.336274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-suvenir-wisata.md",
+      "title": "Epidemi Suvenir dan Klinik Penyakit Imajinasi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.337277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-taman-bunga-liar.md",
+      "title": "Epidemi Imajinasi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.337618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tambak-ikan.md",
+      "title": "Misteri Penyakit Karangan yang Mengubah Nasib Tambak",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.338081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tanaman-karnivora.md",
+      "title": "Taman Botani dan Sindrom Daun Kesemutan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.338081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tanaman-langka.md",
+      "title": "Misteri Penyakit Tiruan di Taman Botani",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.339333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kejadian Aneh di Laboratorium Biogenetika",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.339918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tanda-baca-tambahan.md",
+      "title": "Panduan Bertahan Hidup dari Penyakit Karangan dan Simfoni Tanda Baca",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.340435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tanda-tangan.md",
+      "title": "Epidemik Tanda Tangan yang Menggelitik",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.340935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tarian-hujan.md",
+      "title": "Epidemik Tari Hujan dan Sindrom Serius Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.341441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tas-belanja.md",
+      "title": "Tas Belanja dan Sindrom Imunitas Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.341942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tata-bahasa.md",
+      "title": "Epidemi Tanda Baca yang Hilang",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.341942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-teka-teki.md",
+      "title": "Misteri Batuk yang Berbahaya",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.341942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-telegram.md",
+      "title": "Misteri Telegram dan Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.343128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-telepati.md",
+      "title": "Pesta Diagnosa dan Dilema Pikiran",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.343128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-telur-mata-sapi.md",
+      "title": "Epidemi Telur Mata Sapi dan Sindrom Aneh di Kota Kecil",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.344531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tenaga-nuklir.md",
+      "title": "Nuklir, Flu Fiktif, dan Teori Konspirasi Keluarga Parkit",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.345536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-teropong.md",
+      "title": "Teropong dan Sindrom Fata Morgana",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.345536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tersandung.md",
+      "title": "Epidemi Tersandung di Kota Pangkal Patah",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.346699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tidur.md",
+      "title": "Penyakit Tidur Akibat Menulis Surat Dokter Sendiri",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.346699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-toko-buku-loak.md",
+      "title": "Epidemik Buku Berdebu di Kota Tak Bernama",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.347723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tokoh-figuran.md",
+      "title": "Epidemi Angin Kentut yang Mengguncang Desa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.347723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Penyakit Karangan dan Tombol Setuju dalam Aplikasi Kesehatan yang Melebihi Logika",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.348889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-traktiran.md",
+      "title": "Traktiran Terlarang di Rumah Sakit Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.348889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-traktor.md",
+      "title": "Traktor dan Epidemi Karangan yang Menyita Desa",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.349902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-trenggiling.md",
+      "title": "Akademi Peneliti Penyakit Karangan dan Trenggiling Misterius",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.349902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-tulisan-sandi.md",
+      "title": "Epidemik Rahasia Kode Garis Miring",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.351022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Epidemi Paling Kreatif di Bumi",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.351022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-udara-pegunungan.md",
+      "title": "Klinik Penyakit Karangan di Lereng Pegunungan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.352024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-ukiran-tangan.md",
+      "title": "Misteri Gatal dan Ukiran yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.352024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-vampir.md",
+      "title": "Klinik Khusus Penyakit Karangan",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.353442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-vitamin-C.md",
+      "title": "Misteri Penyakit Karangan dan Keajaiban Vitamin C",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.353442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-waktu.md",
+      "title": "Klub Penyakit Karangan dan Jam Dinding yang Tak Pernah Berdetak",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.354444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-warung-pojok.md",
+      "title": "Epidemik Misterius di Warung Pojok",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.354841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Penyintas Penyakit Langka dan Misteri Cakar Tengah Malam",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.354841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-wisata-alam.md",
+      "title": "Tersesat di Antara Gejala Penyakit Karangan dan Hutan Tropis",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.355820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-wisata-kota.md",
+      "title": "Panduan Wisata dan Epidemi yang Tidak Terduga",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.355820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penyakit-karangan-zebra.md",
+      "title": "Zebra yang Terjebak Diagnosis Aneh",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.355820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "penyakit-karangan-zombie.md",
+      "title": "Epidemi Zombie yang Didorong oleh Penyakit Palsu",
+      "path": "chatgpt/benda/Penyakit Karangan/penyakit-karangan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:27.357053+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1746,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1746,
+  "lastUpdated": "2025-05-09T03:23:10.463324+00:00"
+}

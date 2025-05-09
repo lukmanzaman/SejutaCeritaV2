@@ -1,0 +1,3519 @@
+{
+  "name": "Alat Canggih Urusan Khusus",
+  "path": "chatgpt/tematik/Alat Canggih Urusan Khusus",
+  "files": [
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Angket-Yang-Aneh.md",
+      "title": "Mesin Angket dan Misteri Survei yang Mustahil",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.007653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ayam.md",
+      "title": "Revolusi Ayam dan Alat Canggih yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.008866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Balon-Udara.md",
+      "title": "Ketika Balon Udara Menjadi Teknologi Tingkat Tinggi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.010284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Mesin Pemroses Unik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.010284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bantal-Guling.md",
+      "title": "Pusat Inovasi Teknologi Bantal Guling yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.011338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Batu-Bata.md",
+      "title": "Revolusi Dunia Batu Bata",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.011338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bawang-Putih.md",
+      "title": "Revolusi Bawang Putih dan Mesin Pengupas Paling Ambisius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.012343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bebek.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia Bebek",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.012343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Beras.md",
+      "title": "Teknologi Berasifikasi dan Revolusi Nasi Nasional",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.013655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Botol-Kaca.md",
+      "title": "Alat Sempurna yang Diciptakan untuk Masalah Botol Kaca",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.014834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buah-Mangga.md",
+      "title": "Teknologi Terbaik yang Tidak Dibutuhkan Siapapun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.014834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buah-Nanas.md",
+      "title": "Penemuan Revolusioner Pemisah Mata Nanas Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.015832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buku-Catatan.md",
+      "title": "Penemu Buku Catatan yang Terlalu Canggih untuk Dibutuhkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.015832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bunga-Mawar.md",
+      "title": "Alat Canggih untuk Urusan Bunga Mawar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.016907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cendol.md",
+      "title": "Teknologi Revolusi Cendol dan Konspirasi Gelas Plastik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.016907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cermin.md",
+      "title": "Revolusi Kaca Pemantul dan Drama di Balik Teknologinya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.018264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cokelat-Batangan.md",
+      "title": "Keajaiban Mesin Penentu Nasib Cokelat Batangan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.018264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Daftar-belanja.md",
+      "title": "Mesin Daftar Belanja yang Menentukan Takdir",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.018264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Dasi-Kupu-kupu.md",
+      "title": "Mesin Paling Canggih untuk Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.019740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Donat.md",
+      "title": "Donat, Teknologi, dan Kasus Kriminal yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.019740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Drama-Radio.md",
+      "title": "Drama Radio dan Mesin Suara Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.020830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ember-air.md",
+      "title": "Revolusi Ember Air Pintar dalam Dunia yang Tidak Begitu Membutuhkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.020830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gamelan.md",
+      "title": "Revolusi Gamelan Digital dan Misteri Suara Ngambang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.022035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gelas.md",
+      "title": "Mesin Pencuci Gelas yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.023481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gudang.md",
+      "title": "Gudang Penuh Drama dan Alat Canggih yang Benar-Benar Tidak Perlu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.024527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Halaman-rumah.md",
+      "title": "Mesin Potong Rumput yang Menghitung Pajak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.024527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ikan-tuna.md",
+      "title": "Alat Rahasia yang Mengubah Dunia Tuna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.025602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jalan-Setapak.md",
+      "title": "Teknologi Jalan Setapak dan Revolusi Kotak Pelindung Sepatu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.027843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jam-Dinding.md",
+      "title": "Revolusi Teknologi Jam Dinding dan Kasus Tik-Tok yang Menegangkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.029015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jendela.md",
+      "title": "Jendela yang Terlalu Rumit untuk Kebaikan Siapapun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.030060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jeruk.md",
+      "title": "Jeruktronik 5000 dan Misteri Jeruk yang Terlalu Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.030060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kacang.md",
+      "title": "Keajaiban Mesin Otomatisasi Kacang Universal",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.034057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kalkulator.md",
+      "title": "Kalkulator Takdir dan Revolusi Matematika Kopi Susu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.035098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kambing.md",
+      "title": "Revolusi Kambing Digital dan Alat yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.036116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kasur.md",
+      "title": "Teknologi Revolusioner Pengatur Kasur dan Konspirasi Lembut",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.037241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kebun-binatang.md",
+      "title": "Rahasia Mesin Pemetik Bulu Burung Unta Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.037241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Keju.md",
+      "title": "Revolusi Keju dan Mesin Pemotong Lubang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.038079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Teknologi Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.039118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Revolusi Teknologi yang Tak Diperlukan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.039118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kerajinan-tangan.md",
+      "title": "Mesin Jahit Paling Rumit di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.040158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Keranjang.md",
+      "title": "Keranjangologi dan Alat Revolusioner Penyelamat Sayur Sempit",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.041212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kereta-Api.md",
+      "title": "Rahasia di Balik Mesin Omnicron-RAIL 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.041212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kipas-Angin.md",
+      "title": "Mesin Pencari Angin Bersertifikat ISO 9001",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.042328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Alat Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.042328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Korek-Api.md",
+      "title": "Korek Api dan Konspirasi Teknologi Tingkat Tinggi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.043374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kue-lebaran.md",
+      "title": "Mesin Rahasia di Balik Nastar Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.044871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kunci-Gembok.md",
+      "title": "Perusahaan Kunci Gembok Pintar dan Masalah yang Tidak Pernah Anda Sadari",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.044871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lampu-Minyak.md",
+      "title": "Proyek Revolusi Lampu Minyak 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.045970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lauk-pauk.md",
+      "title": "Revolusi Lauk Pauk dan Mesin Pemutar Ikan Sambal-O-Matic",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.045970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lem-Super.md",
+      "title": "Mesin Penjahit Kesempurnaan yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.046974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lilin.md",
+      "title": "Revolusi Teknologi Lilin dan Kegagalannya yang Agung",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.047975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lonceng.md",
+      "title": "Lonceng Pintar dan Kejanggalan Teknologi Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.047975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Madu-Lebah.md",
+      "title": "Revolusi Teknologi dan Madu: Mesin Pemisah Pollenator 9000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.049405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Mainan-Anak-anak.md",
+      "title": "Revolusi Teknologi dalam Dunia Mainan dan Krisis Identitas Seorang Ayah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.049405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Meja.md",
+      "title": "Revolusi Teknologi Meja dan Kekacauan Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.050414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Menu-sarapan.md",
+      "title": "Perangkat Sarapan yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.050414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Mie-Instan.md",
+      "title": "Revolusi Mie Instan dan Mesin Pencipta Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.051515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Nyamuk.md",
+      "title": "Teknologi Anti-Nyamuk Paling Inovatif Sepanjang Masa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.051515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Obeng.md",
+      "title": "Revolusi Alat Obeng yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.052527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Oreo.md",
+      "title": "Komedi Di Balik Mesin Pemisah Oreo",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.053631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pakan-Ternak.md",
+      "title": "Revolusi Kandang Ayam dan Mesin Pakan Ternak Berbasis AI",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.053631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Paku.md",
+      "title": "Revolusi Teknologi Paku: Sebuah Inovasi yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.054638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Panci.md",
+      "title": "Panci Canggih dan Revolusi Dapur Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.054638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Patung.md",
+      "title": "Mesin Pemahat Emosi dan Revolusi Seni Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.055644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pelelangan.md",
+      "title": "Alat Pelelangan Terhebat Sepanjang Masa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.056644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Permen-Karet.md",
+      "title": "Mesin Pencabut Permen Karet dan Kisah Revolusi Kecil di Dunia Gigi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.056644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Piring.md",
+      "title": "Revolusi Piring dan Drama di Balik Teknologi Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.056644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pisang.md",
+      "title": "Pisangtronik dan Revolusi Kemapanan di Dunia Buah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.057994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pohon-kelapa.md",
+      "title": "Teknologi Revolusioner dan Pohon Kelapa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.059196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Roti-Bakar.md",
+      "title": "Penemu Roti Bakar yang Mengecoh Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.059196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.060216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sabun.md",
+      "title": "Rahasia Sabun Berteknologi Tinggi dan Revolusi Mandi Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.061262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Revolusi Teknologi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.061262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sapi.md",
+      "title": "Revolusi Teknologi untuk Sapi yang (Tidak) Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.062280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dalam Era Teknologi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.062280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang dan Mesin Pengoles Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.063280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Selang-Air.md",
+      "title": "Revolusi Selang Air dan Para Ahli yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.063280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Semangka.md",
+      "title": "Teknologi Serius untuk Masalah yang Tak Pernah Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.064280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sendok-garpu.md",
+      "title": "Revolusi Teknologi di Dunia Peralatan Makan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.065279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sepatu.md",
+      "title": "Sepatu dan Revolusi Teknologi di Dunia Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.065279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Setrika.md",
+      "title": "Misteri Setrika Otomatis dan Kehebohan Kampung Belimbing",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.066351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi yang Hampir Menghancurkan Peradaban",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.066351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sisir.md",
+      "title": "Teknologi Sisir Otomatis dan Revolusi Rambut Lurus",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.067459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sofa.md",
+      "title": "Mesin Pencocok Sofa Ultimatron 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.067459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sosis.md",
+      "title": "Heboh Mesin Pemurni Sosis Omnigadget 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.068468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sprei.md",
+      "title": "Teknologi Sprei yang Mengubah Dunia (Tapi Tidak Juga)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.069468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Susu-Kaleng.md",
+      "title": "Perusahaan Startup dan Mesin Pemindai Kode Susu Kaleng",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.069468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tanaman-hias.md",
+      "title": "Revolusi Tanaman Hias dan Mesin Penyemir Daun Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.070600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tas-Sekolah.md",
+      "title": "Teknologi Revolusioner yang Mengubah Dunia Tas Sekolah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.070600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Teh-Hijau.md",
+      "title": "Revolusi Teh Hijau dan Mesin Pencampur yang Tidak Membutuhkan Kehidupan Sosial",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.071949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Telur-Asin.md",
+      "title": "Telur Asin dan Mesin Pencetak Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.071949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Mesin Perontok Biji Kedelai yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.073065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Terompet.md",
+      "title": "Mesin Terompet Anti-Kiamat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.074085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Topi.md",
+      "title": "Revolusi Topi dan Kecanggihan Alat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.074085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Uang-receh.md",
+      "title": "Mesin Penghitung Receh Otomatis dan Revolusi Ekonomi Kecil-Kecilan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.075109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Revolusi Teknologi yang Tak Pernah Kita Minta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.076146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Wortel.md",
+      "title": "Revolusi Wortel dan Perangkat yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.076146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-Yoghurt.md",
+      "title": "Revolusi Yoghurt: Ketika Teknologi dan Fermentasi Bertemu di Piring Sarapan Anda",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.077147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-action-figure.md",
+      "title": "Revolusi Mainan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.077147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-akrobat.md",
+      "title": "Akademi Akrobatik dan Alat yang Terlalu Spesifik untuk Kemanusiaan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.078146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-akuarium.md",
+      "title": "Revolusi Akuarium dan Alat yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.079445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-album-foto.md",
+      "title": "Album Foto dan Mesin Pengingat Kenangan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.079445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-alien-miskroskopis.md",
+      "title": "Profesor dan Mesin Penakluk Alien Kuno Berukuran Nano",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.080477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-alternatif-dari-internet.md",
+      "title": "Mesin Alternet dan Kebingungan Global",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.081506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-alun-alun.md",
+      "title": "Alat Canggih yang Mengubah Alun-Alun Jadi Pusat Segala Hal Kacau (Tapi Berfungsi)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.081506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-alur-cerita.md",
+      "title": "Mesin Plotomatik dan Misteri Jam Dinding",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.082534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-anggota-DPR.md",
+      "title": "Alat Canggih dan Seni Menyusun Rapat yang Tak Pernah Dimulai",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.082534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-angin-ribut.md",
+      "title": "Prototipe Revolusioner Penjinak Angin Ribut dan Satu Setelan Jas yang Sangat Tidak Perlu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.083548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-angin.md",
+      "title": "Angin Pintar dan Kompetisi Tanpa Arah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.084547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-anjing-laut.md",
+      "title": "Proyek Rahasia Sir Walrus dan Mesin Pijat Hidung Berteknologi Tinggi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.084547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-arsip-digital.md",
+      "title": "Alat Arsip Digital yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.085546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Mesin Penghapus Kenyataan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.086546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-asam-cuka.md",
+      "title": "Revolusi Hidup Oleh Mesin Asam Cuka",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.087770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-asuransi-yang-tidak-umum.md",
+      "title": "Mesin Klaim Asuransi untuk Hal-Hal yang Tidak Pernah Terjadi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.087770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-audisi-superhero.md",
+      "title": "Mesin Penentu Nilai Superhero dan Kekacauan di Baliknya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.088977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-awan-mendung.md",
+      "title": "Operasi Awan Mendung dan Mesin Penebar Keputusasaan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.088977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng dan Mesin Tanpa Arti",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.089997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-badai-salju.md",
+      "title": "Inovasi Salju yang Membuat Kepala Pusing",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.091023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bajak-laut.md",
+      "title": "Kapten Selai Kacang dan Mesin Pelacak Topi Bajak Laut",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.091023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-baru.md",
+      "title": "Mesin Jahit Supersonik dengan Kecerdasan Pura-Pura",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.092082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-bekas.md",
+      "title": "Revolusi Lemari Bekas dan Mesin Pengelola Trauma Fashion",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.093128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-hazmat.md",
+      "title": "Revolusi Mode Hazmat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.093128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bakso.md",
+      "title": "Bakso 3000 dan Kegagalan Revolusi Kuliner",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.094142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-balsem-gosok.md",
+      "title": "Alat Balsem Gosok yang Menyebabkan Revolusi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.095397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-banjir.md",
+      "title": "Teknologi Canggih Penjaga Sempak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.095397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Hebat yang Mengubah Cara Kita Tidak Membutuhkan Apapun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.096415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-retro.md",
+      "title": "Mesin Retrofix dan Kisah Para Pecinta Barang Berdebu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.097442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-teraneh-yang-dijual-online.md",
+      "title": "Mesin Pemindai Keberadaan Cawan Sereal Bertanda Tangan Selebriti",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.097442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bayangan.md",
+      "title": "Bayangan yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.098451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum di Tangan Teknologi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.099452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bekal-makanan.md",
+      "title": "Kantin Revolusioner dan Mesin Bekal Makanan Multidimensi Rasa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.099452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bekal-piknik.md",
+      "title": "Teknologi Piknik yang Mengubah Dunia (Secara Harfiah)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.100451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-belalang.md",
+      "title": "Belalang dan Teknologi: Revolusi Dunia yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.101453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-belanja-bulanan.md",
+      "title": "Revolusi Belanja Bulanan dan Alat Canggih Bernama \"Keranjang Quantum\"",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.102453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Alat Luar Angkasa Supermassive Dipakai untuk Mengaduk Kopi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.102453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berenang.md",
+      "title": "Teknologi Canggih untuk Renang dan Kucing yang Tidak Terlalu Suka Air",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.103858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berita-dunia.md",
+      "title": "Mesin Berita yang Membuat Dunia Kacau Balau",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.103858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berjalan-mundur.md",
+      "title": "Revolusi Sepatu Mundur: Solusi Absurd untuk Masalah yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.105100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkedip.md",
+      "title": "Teknologi Berkedip dan Revolusi Industri Mata",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.105100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkemah.md",
+      "title": "Teknologi Berkemah yang Mengubah Hidup Penduduk Desa Kebingungan Besar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.106142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkeringat.md",
+      "title": "Keringat dan Revolusi Teknologi: Kisah Alat yang Melebihi Ekspektasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.107301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-berlari.md",
+      "title": "Pelatih Lari Pintar dan Misteri Sepatu Tak Pernah Usang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.107301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bernyanyi.md",
+      "title": "Mesin Nyanyi dan Konser yang Berakhir di Kantor Polisi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.108344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bersih-bersih-mingguan.md",
+      "title": "Pembersih yang Terlalu Cerdas untuk Kebaikan Kita",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.108344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bersin.md",
+      "title": "Mesin Bersin Otomatis dan Kesengsaraan di Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.109388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-beruang.md",
+      "title": "Teknologi dan Beruang yang Terlalu Dimanjakan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.110429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bicara-cepat.md",
+      "title": "Mesin Bicara Cepat dan Revolusi Rapat Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.111448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bintang-jatuh.md",
+      "title": "Departemen Urusan Bintang Jatuh dan Alat Paling Tidak Berguna yang Paling Berguna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.112473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bintang-laut.md",
+      "title": "Alat yang Mengubah Hidup Bintang Laut Secara Drastis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.112473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-biografi.md",
+      "title": "Mesin Biografi dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.113486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bioluminescence.md",
+      "title": "Cahaya yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.114484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-biskuit.md",
+      "title": "Revolusi Biskuit dan Mesin Dekriminalisasi Crumbs",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.115486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bisnis-kripto-abal-abal.md",
+      "title": "Alat Jenius untuk Misi Kripto yang Tak Perlu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.115486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bola-plastik.md",
+      "title": "Revolusi Bola Plastik dan Alat Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.116572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bonus-pembelian.md",
+      "title": "Detektif Bonus dan Mesin Kalkulasi Diskon",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.117598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-ara.md",
+      "title": "Konspirasi Buah Ara dan Mesin Pemilah Pori-Pori",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.117598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-labu.md",
+      "title": "Revolusi Labu dan Mesin Misterius di Dapur Pak Joko",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.118633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-segar.md",
+      "title": "Penemuan Luar Biasa yang Mengubah Dunia Buah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.119673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-amerika-americana.md",
+      "title": "Peran Toaster Analitis dalam Penyelamatan Budaya Cheeseburger",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.119673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-jepang.md",
+      "title": "Mesin Tempura-San dan Revolusi Zen Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.120833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-mesir-kuno.md",
+      "title": "Keajaiban Alat Canggih untuk Mengelola Mumi yang Kehilangan Identitas",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.121835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-mesopotamia-kuno.md",
+      "title": "Mesin Penerjemah Bahasa Mesopotamia dan Masalah Dengan Kalender",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.122833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-viking.md",
+      "title": "Rahasia di Balik Mesin Pemanggang Helm Viking Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.122833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup untuk Memahami Panduan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.123836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-bulan-purnama.md",
+      "title": "Mesin Pemotret Bayangan Bulan Purnama",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.123836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-bangau.md",
+      "title": "Bangau, Teknologi, dan Kopi Dingin di Taman Nasional",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.125106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-merak.md",
+      "title": "Teknologi Revolusioner untuk Kemegahan Burung Merak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.126129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-merpati-pos.md",
+      "title": "Perusahaan Startup yang Mengubah Nasib Merpati Pos",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.127156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-pemakan-bangkai.md",
+      "title": "Alat Pemanggil Burung Pemakan Bangkai Terpintar di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.127156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-unta.md",
+      "title": "Sebuah Alat Revolusioner yang Mengubah Dunia Burung Unta Selamanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.128180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-cabai.md",
+      "title": "Cabai dan Mesin Kejeniusan di Balik Rasa Pedas",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.129205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-catatan-kecil.md",
+      "title": "Misteri Pena Elektronik yang Terlalu Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.129205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-cegukan.md",
+      "title": "Teknologi Cegukan dan Revolusi Bisnis Air Mineral",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.130240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Kisah Lain di Balik Mesin Penterjemah Tengwar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.131266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerita-pendek.md",
+      "title": "Mesin Cerita Singkat 3000 dan Kegagalannya yang Brilian",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.132292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerobong-asap.md",
+      "title": "Revolusi Cerobong dan Misteri Asap Penipu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.132292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia di Balik Mesin Wagyu Integratif 5000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.133324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-danau.md",
+      "title": "Mesin Danau Multifungsi yang Meruntuhkan Harga Diri Desa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.133324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-daur-ulang.md",
+      "title": "Mesin Daur Ulang yang Terlalu Cerdas",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.134355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-desain-font.md",
+      "title": "Mesin Fontomatic dan Kasus Kehancuran Branding",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.134355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-desain-logo.md",
+      "title": "Mesin Logo Dan Rahasia Di Baliknya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.135392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-dinding-tembok.md",
+      "title": "Alat Canggih yang Membuat Hidup Lebih Sulit",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.136565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-donasisumbangan.md",
+      "title": "Revolusi Kotak Amal Pintar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.136565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-dosen-filsafat.md",
+      "title": "Mesin Penjawab Pertanyaan yang Tidak Pernah Ditanyakan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.137577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-drama-berseri.md",
+      "title": "Mesin Pengurai Konflik untuk Penulis Drama Berseri",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.138576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-drama-sekolah.md",
+      "title": "Revolusi Teknologi di Balik Layar Drama Sekolah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.138576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-drum-alat-musik.md",
+      "title": "Drumatis: Revolusi Perkusi yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.139855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ekonomi-global.md",
+      "title": "Mesin Pasar dan Kegilaan Ekonomi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.140887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ensiklopedia.md",
+      "title": "Mesin Ensiklopedia dan Keajaiban Tangan Manusia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.140887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-es-krim.md",
+      "title": "Laboratorium Es Krim dan Mesin Pemikir Rasa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.141899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-es-teh.md",
+      "title": "Revolusi Di Dunia Minuman Dingin",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.141899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-etalase-toko.md",
+      "title": "Revolusi Etalase: Keajaiban Teknologi yang Tak Siapa Pun Butuhkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.143008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-fairytaledongeng.md",
+      "title": "Alat Canggih dan Dilema Keseimbangan Kisah Dongeng",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.143008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-fans-club.md",
+      "title": "Klub Penggemar Perang Laser dan Mesin Penghisap Kesetiaan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.144047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-fenomena-pasang-surut.md",
+      "title": "Mesin Pasang Surut dan Kisah Kacau di Pelabuhan Sejahtera",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.145082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-film-berbiaya-murah.md",
+      "title": "Inovasi Teknologi Murah yang Hampir Menghancurkan Industri Film",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.145082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-film-kartun.md",
+      "title": "Mesin Pembuat Efek Kartun dan Revolusi Dalam Dunia Penyiaran",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.146115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-firaun-mesir.md",
+      "title": "Piramida Tertunda dan Mesin Pengantri Firaun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.146115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-fosil.md",
+      "title": "Fosil, Kue, dan Mesin yang Terlalu Pintar untuk Urusan Sendiri",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.147129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-funitur-jenis-baru.md",
+      "title": "Dilema Kursi Berpola Quantum",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.148170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-galaksi-bintang.md",
+      "title": "Mekanik Bintang dan Alat Paling Tidak Berguna di Galaksi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.148170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-game-komputer.md",
+      "title": "Mesin Berlebihan untuk Hal yang Tidak Perlu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.149187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gang-kecil.md",
+      "title": "Gang Canggih dan Perangkap Kejutan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.150186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Mesin yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.150186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gas-mulia.md",
+      "title": "Misteri Tabung Gas Mulia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.151185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaun-malam.md",
+      "title": "Gaun Malam dan Mesin Penyulap yang Tidak Dibutuhkan Siapa Pun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.152187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaya-hidup-alternatif.md",
+      "title": "Panduan Hidup Sehat dari Alat yang Terlalu Canggih untuk Dibutuhkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.152187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaya-potongan-rambut.md",
+      "title": "Salon dan Revolusi Teknologi: Rahasia Dibalik Mesin Pemotong Rambut Berbasis Algoritma",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.153409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gedung-bertingkat.md",
+      "title": "Liftologinator 3000 dan Revolusi Gedung Bertingkat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.154442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gelembung-sabun.md",
+      "title": "Seminar Rahasia Tentang Gelembung Sabun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.154442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-geografi.md",
+      "title": "Kartograf Digital dan Misteri Gunung yang Tidak Ada",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.155481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerakan-lambat.md",
+      "title": "Revolusi Lambat di Dunia Cepat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.155481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Mesin yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.156523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerimis.md",
+      "title": "Hujan Mikro dan Mesin Gerimis Terpadu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.156523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gitar.md",
+      "title": "Konferensi Gitar Paling Mencengangkan di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.157537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Paling Canggih yang Pernah Diciptakan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.158609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gosip-selebriti.md",
+      "title": "Mesin Gosip dan Skandal yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.158609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-gunung-berapi.md",
+      "title": "Seminar Penggunaan Kaos Kaki Vulkanik untuk Keamanan Gunung Berapi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.159635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-halilintar.md",
+      "title": "Alat Pengendali Halilintar dan Konspirasi Festival Petir",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.160651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-halte-bus.md",
+      "title": "Alat Pendeteksi Kedatangan Bus yang Mengubah Hidup",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.160651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hantu.md",
+      "title": "Agen Properti dan Vacuum Hantu Berteknologi Tinggi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.161999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-harapan.md",
+      "title": "Mesin Harapan dan Kekacauan di Balik Penggunaannya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.163029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-harmonika.md",
+      "title": "Alat Canggih untuk Harmonika dan Kekacauan Sebuah Desa Kecil",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.163029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-harta-karun.md",
+      "title": "Peta Digital yang Hanya Bisa Dibaca Saat Sarapan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.164042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-helm.md",
+      "title": "Helm Canggih dan Revolusi Kepala Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.165043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hewan-purba.md",
+      "title": "Klub Eksklusif untuk Kolektor Fosil Hidup",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.166042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hujan-es.md",
+      "title": "Mesin Penjinak Hujan Es dan Konspirasi Toko Serba Ada",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.166042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hukum-fisika.md",
+      "title": "Mesin Evaluasi Kecepatan Cuci Tangan dan Insiden di Kantor Pusat Fisika Terapan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.167115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Pengungsi Huruf dan Mesin Alfabetik Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.168203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hutan-lebat.md",
+      "title": "Penemuan Revolusioner yang Mengubah Hutan Selamanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.169217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-hutan-yang-lebat.md",
+      "title": "Penemuan Hebat yang Mengubah Kehidupan Satwa dan Penyelamatnya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.169217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-asin.md",
+      "title": "Revolusi Teknologi Ikan Asin dan Insiden di Kantor Kelurahan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.170217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-hias.md",
+      "title": "Teknologi Revolusioner yang Membuat Ikan Hias Menjadi Selebriti",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.171216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-hiu.md",
+      "title": "Teknologi yang Membuat Ikan Hiu Jadi Influencer",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.171216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-mas.md",
+      "title": "Revolusi Teknologi Akuarium dan Pekerjaan yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.172217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-isi-dompet.md",
+      "title": "Dompet Sakti dan Rahasia Dibaliknya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.172217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-isi-kulkas.md",
+      "title": "Robot Kulkas dan Drama Ikan Beku",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.173668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-isyarat-tangan.md",
+      "title": "Revolusi Isyarat Tangan dan Mesin yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.173668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-iuran-warga.md",
+      "title": "Mesin Pembayaran Otomatis Paling Rumit di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.174782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-jalan-buntu.md",
+      "title": "Mesin Pemecah Jalan Buntu Terbaik yang Pernah Diciptakan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.174782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-jasa-pencucian.md",
+      "title": "Detergen Ultrasonik dan Konspirasi Mesin Pengering",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.175792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-jejak-kaki.md",
+      "title": "Jejak Kaki dan Revolusi Teknologi yang Tak Disangka",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.175792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-joged-dangdut.md",
+      "title": "Teknologi Joged Dangdut yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.176791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-junk-food.md",
+      "title": "Mesin Revolusi Sambal Kentang Goreng",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.176791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kabut-tebal.md",
+      "title": "Kabut, Kacang, dan Komedi: Sebuah Alat yang Mengubah Dunia (Hanya Sedikit)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.177923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kacamata-baca.md",
+      "title": "Teknologi Kacamata Superkompleks dan Kesalahpahaman yang Nyaris Global",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.178926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kacamata.md",
+      "title": "Teknologi Revolusioner untuk Kacamata dan Konspirasi Kantin Sekolah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.178926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kaligrafi.md",
+      "title": "Revolusi Tinta dan Pena Digital Serta Bencana Akhir Pekan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.179926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kamus.md",
+      "title": "Kamus Digital dan Konspirasi Para Ahli Semantik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.180926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kantin-sekolah.md",
+      "title": "Kantin Sekolah dengan Teknologi Menggelikan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.180926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kantong-baju.md",
+      "title": "Kantong Baju dan Revolusi Miniaturisasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.181927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-karam.md",
+      "title": "Penemuan Hebat yang Membuat Insinyur Kapal Menangis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.181927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-pesiar.md",
+      "title": "Konspirasi Mesin Penangkal Mabuk Laut yang Berlebihan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.182980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-selam.md",
+      "title": "Manual Rahasia untuk Pemeliharaan Celana Selam",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.182980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapsul-obat.md",
+      "title": "Mesin Perisa Rasa Pil dan Drama di Balik Layar Farmasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.184126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-karakter-NPC.md",
+      "title": "Perusahaan Algoritma dan Kegagalan Dramatis NPC",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.184126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kaset-pita.md",
+      "title": "Revolusi Kaset Pita dan Mesin Pengurai Masalah Pita Kusut",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.185134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-keadaan-distopia.md",
+      "title": "Revolusi Mesin Peminum Teh di Tengah Kekacauan yang Terkontrol",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.186135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-keadaan-utopia.md",
+      "title": "Kehebohan Manajemen Keseimbangan Utopia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.186135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebahagiaan.md",
+      "title": "Kebahagiaan Instan dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.187596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebijakan-pajak-baru.md",
+      "title": "Pajak dan Mesin Penghitung Revisi Kebijakan yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.188599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebingungan.md",
+      "title": "Mesin Kebingungan Universal Tercanggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.188599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebosanan.md",
+      "title": "Mesin Pencipta Masalah Terbaik di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.189600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebun-sayur.md",
+      "title": "Kebun Sayur yang Lebih Rumit dari Mesin Waktu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.190600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kecambah.md",
+      "title": "Mesin Kecambah Paling Serius di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.190600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kedinginan.md",
+      "title": "Teknologi Canggih untuk Kedinginan yang Mengubah Dunia (atau Setidaknya, Mencoba)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.191600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kegalauan.md",
+      "title": "Penemuan Hebat Paling Tidak Berguna di Dunia Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.192601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kegiatan-merambah-pantai.md",
+      "title": "Teknologi Masa Depan untuk Masalah yang Tidak Ada",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.192601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehabisan-persediaan.md",
+      "title": "Mesin Pengelola Krisis Sarden",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.192601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehausan.md",
+      "title": "Mesin Pemenuh Dahaga dan Kehausan yang Tak Pernah Reda",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.194098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehidupan-santai.md",
+      "title": "Mesin Pangkas Rumput yang Merasa Terlalu Terampil untuk Tugasnya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.195106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kekenyangan.md",
+      "title": "Kebijakan Perut Pintar dan Mesin Pengukur Kekenyangan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.195106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelaparan.md",
+      "title": "Alat Canggih Pemecah Kelaparan yang Tidak Pernah Diinginkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.196149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelelawar.md",
+      "title": "Teknologi BatNav dan Konspirasi di Balik Festival Malam",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.196149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelomanghermit-crab.md",
+      "title": "Revolusi Teknologi Kelomang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.197169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kepanasan.md",
+      "title": "Alat Super Canggih untuk Kepanasan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.198205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kepiting.md",
+      "title": "Revolusi Kepiting: Alat Canggih untuk Masalah yang Tak Pernah Kita Pikirkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.198205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri di Balik Mesin Pembuka Kerang Otomatis Mark IX",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.199408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-keripik.md",
+      "title": "Revolusi Keripik dan Mesin yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.199408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kertas-kosong.md",
+      "title": "Mesin Penghitung Makna Kertas Kosong",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.200435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kerupuk.md",
+      "title": "Kerupuk dan Revolusi Teknologi Abad Ini",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.200435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kesepian.md",
+      "title": "Mesin Pencetak Sahabat Palsu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.201469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kisah-petualangan.md",
+      "title": "Petualangan dengan Kacamata Pencari Plot",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.202510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kliping-berita.md",
+      "title": "Mesin Kliping Superintenden dan Kasus Berita yang Tidak Pernah Dimuat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.202510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-koboi.md",
+      "title": "Koboi, Mesin Pemintal Jerami, dan Dilema Revolusioner",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.203541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-koleksi-perangko.md",
+      "title": "Mesin Kolektor Prangko dan Krisis Internasional yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.204574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kombinasi-warna.md",
+      "title": "Palet Warna untuk Kecemasan Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.204574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-komputer-kuantum.md",
+      "title": "Sekotak Kopi Kuantum yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.205612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kopi-instan.md",
+      "title": "Mesin Kopi Instan dan Ilmu Penaklukan Waktu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.205612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kosmetik.md",
+      "title": "Rahasia Kulit Mulus di Dunia yang Tidak Pernah Tahu Kapan Harus Berhenti",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.206659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kota-bawah-tanah.md",
+      "title": "Alat Canggih dan Misteri Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.206659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kriteria-barang-mewah.md",
+      "title": "Evaluator Kemewahan Otomatis dan Kegilaan di Baliknya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.207672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kuda-terbang.md",
+      "title": "Komedi Kuda Terbang dan Alat Canggih yang Hanya Berguna untuk Itu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.208716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kuliner-ekstrim.md",
+      "title": "Revolusi Kuliner di Bawah Komando Spatula Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.208716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kunang-kunang.md",
+      "title": "Mesin Revolusioner Penangkap Cahaya Malam",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.209731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kura-kura.md",
+      "title": "Revolusi Teknologi untuk Kura-Kura",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.209731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-kursi-yg-nyaman.md",
+      "title": "Kursi Paling Nyaman di Dunia yang Hampir Membawa Akhir Zaman",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.210831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lagu-pengantar-tidur.md",
+      "title": "Orkestra Keseimbangan Tidur: Revolusi Teknologi yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.211857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi dan Mesin Penerjemah Cahaya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.211857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lapangan-kosong.md",
+      "title": "Alat Canggih untuk Mengurus Lapangan Kosong",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.212859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-laut-dalam.md",
+      "title": "Misteri Insinyur Laut Dalam dan Alat yang Terlalu Canggih untuk Kebaikan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.213858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lelucon.md",
+      "title": "Mesin Pengukur Kualitas Ledakan Tawa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.214860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lemari-besi.md",
+      "title": "Teknisi Lemari Besi dan Kasus Kunci Misterius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.214860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-libur-panjang.md",
+      "title": "Pelatih Libur Panjang yang Membuat Semua Malu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.215858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lorong-bawah-tanah.md",
+      "title": "Revolusi Teknologi untuk Lorong Bawah Tanah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.216860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lukisan-abstrak.md",
+      "title": "Mesin Abstraksi Total dan Penipuan Estetika Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.216860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lukisan-gua.md",
+      "title": "Revolusi Kecanggihan dalam Dunia Lukisan Gua",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.217860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lumba-lumba.md",
+      "title": "Konspirasi Sonar di Kafe Lumba-Lumba",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.218861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-lupa.md",
+      "title": "Alat Pelupa Instan: Solusi Modern untuk Kenangan yang “Terlalu Berlebihan”",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.218861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-makan.md",
+      "title": "Revolusi Tak Terlihat di Dunia Kuliner",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.219984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-makanan-fermentasi.md",
+      "title": "Klub Rahasia Para Pecinta Fermentasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.219984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mandi.md",
+      "title": "Revolusi Mandi Masa Kini",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.221014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-manusia-masa-depan.md",
+      "title": "Rencana Besar Mesin Penjaga Tisu Toilet",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.221014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-manusia-purba.md",
+      "title": "Mesin Penghitung Jumlah Mamalia Berbulu untuk Manusia Purba",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.222045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-marketing.md",
+      "title": "Revolusi Mesin Pemasaran Keju Virtual",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.222045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-martabak.md",
+      "title": "Martabaktronik 3000 dan Revolusi Kuliner Pinggir Jalan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.223076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mata-uang-kuno.md",
+      "title": "Para Ahli Koin dan Mesin yang Tak Berguna Namun Berguna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.223076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-matahari-terbenam.md",
+      "title": "Teknologi Mega-Sunset 3000 dan Perjuangan Hidup Si Pencipta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.224116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-matahari-terbit.md",
+      "title": "Alat Pengatur Matahari Bangun",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.225151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-matematika.md",
+      "title": "Alat Canggih untuk Menghitung Kegagalan Hidup",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.225151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-memasak.md",
+      "title": "Teknologi Canggih yang Mengubah Dunia Kuliner dan Takdir Sebuah Keluarga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.226187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-membaca-terbalik.md",
+      "title": "Mesin Pembaca Terbalik dan Revolusi Dunia Sastra",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.227188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-membaca.md",
+      "title": "Mesin Pembaca yang Membawa Bencana",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.227188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mengantuk.md",
+      "title": "Revolusi Tidur Siang dan Alat Canggih yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.228496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mengetik.md",
+      "title": "Mesin Ketik Canggih dan Revolusi Miskomunikasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.228496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-menguap-ngantuk.md",
+      "title": "Mesin Penguap Otomatis dan Revolusi Kantuk Nasional",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.229506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mental-baja.md",
+      "title": "Penemuan Revolusioner yang Mengubah Dunia Pelatihan Mental",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.229506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mikroskop.md",
+      "title": "Revolusi Mikroskopik di Laboratorium Kopi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.230876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mimpi-buruk.md",
+      "title": "Mesin Mimpi Buruk Paling Tidak Praktis Sedunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.231910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mimpi.md",
+      "title": "Proyek Ambisius Mesin Pembersih Mimpi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.231910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-miniatur-hewan-plastik.md",
+      "title": "Revolusi Plastik: Miniatur Hewan dan Perang Global atas Keimutan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.232950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-minuman-non-alkohol.md",
+      "title": "Mesin Pembuat Teh yang Lebih Pintar dari Anda",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.232950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-minuman-soda.md",
+      "title": "Mesin Soda Paling Rumit di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.233980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-minyak-angin.md",
+      "title": "Revolusi Minyak Angin dan Perangkat Pemurni Aroma",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.233980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Misi Penyelamatan yang Absurditasnya Tak Terelakkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.235013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa dan Mesin Pendekode Glutamat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.235013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-mumi-mesir.md",
+      "title": "Mesin Pengering Kafan: Revolusi Teknologi yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.236049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-musik-instrumental.md",
+      "title": "Konduktor dan Orkestra Terpintar di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.237084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-musim-gugur.md",
+      "title": "Mesin Pengendali Daun Jatuh dan Kegagalannya yang Megah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.237084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-nada-musik.md",
+      "title": "Mesin Nada dan Konduktor yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.238118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-nafsu-makan.md",
+      "title": "Perangkat Pemakan Profesional dan Revolusi Sop Bayangan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.238118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-nasi.md",
+      "title": "Revolusi Nasi dan Kembalinya Tukang Bubur ke Meja Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.239160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-naskah-kuno.md",
+      "title": "Mesin Pelindung Huruf Patah dan Konspirasi Kertas Kuno",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.240193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-nelayan.md",
+      "title": "Peralatan Nelayan yang Mengubah Dunia (dan Membingungkan Semua Orang)",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.240193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-nostalgia.md",
+      "title": "Mesin Kenangan dengan Teknologi yang Menyusahkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.241261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-novel-klasik.md",
+      "title": "Mesin Penulis yang Menghancurkan Logika",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.241261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-obat-batuk-sirup.md",
+      "title": "Kegagalan Epik Mesin Optimalisasi Obat Batuk Sirup",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.242299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-obat-nyamuk.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia Nyamuk",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.243334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-olahraga-tinju.md",
+      "title": "Revolusi Tinju dan Mesin Penghitung Pukulan Tidak Berguna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.243334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-otak-yang-cerdas.md",
+      "title": "Penghasilan Total Dari Mesin Yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.244371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Teknologi Canggih dan Pacuan Siput: Revolusi Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.244371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-papan-reklame.md",
+      "title": "Revolusi Papan Reklame dan Mesin Pemasang Emosi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.245410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-paracetamol.md",
+      "title": "Paracetamol dan Alat yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.246547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pasar-tradisional.md",
+      "title": "Penemuan Revolusioner untuk Pasar Tradisional",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.246547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pedang-mainan.md",
+      "title": "Revolusi Pedang Mainan yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.247579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pejalan-kaki.md",
+      "title": "Trotoar Canggih dan Sepatu Penentu Takdir",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.248612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pelangi-sore.md",
+      "title": "Teknologi Pelangi Sore di Balik Konspirasi Warna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.248612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pembaca-berita.md",
+      "title": "Pembaca Berita yang Selalu Benar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.249654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penemuan-bersejarah.md",
+      "title": "Penemuan Sejarah Terhebat yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.250686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pengetahuan-trivia.md",
+      "title": "Mesin Trivia dan Permasalahan Listrik Kota",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.250686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penggemukan-ternak.md",
+      "title": "Mesin Penggemuk Sapi yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.251720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penghuni-apartemen.md",
+      "title": "Teknologi Canggih untuk Apartemen yang Terlalu Sibuk Menjadi Apartemen",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.251720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penghuni-gua.md",
+      "title": "Revolusi Batu yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.252759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penjual-kaki-lima.md",
+      "title": "Mesin Canggih Penjual Tahu yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.253803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penyakit-karangan.md",
+      "title": "Mesin Diagnosa Penyakit yang Menyebabkan Lebih Banyak Penyakit",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.253803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-penyu.md",
+      "title": "Revolusi Pengelolaan Penyu dan Mesin Pemrograman Krustasium",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.254841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perang-makanan.md",
+      "title": "Perang Donat Hari Jumat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.254841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perayaan-tahun-baru.md",
+      "title": "Mesin Resolusi Tahun Baru dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.255862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perbaikan-jalan.md",
+      "title": "Jalan Pintas Menuju Kekacauan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.255862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perbaikan-rumah.md",
+      "title": "Revolusi Renovasi Rumah dengan Penangkap Paku Quantum",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.256916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalur Pintar 3000 dan Dilemanya yang Tak Berujung",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.257952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perikanan.md",
+      "title": "Robot Pemancing dan Konspirasi Ikan Lele",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.257952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perisa-makanan-buatan.md",
+      "title": "Perisa Sintetis dan Revolusi Makanan Tak Terlihat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.258987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalaman-antariksa.md",
+      "title": "Kursi Lipat Antariksa dan Dilema Sandwich Mikrogravitasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.260020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-darat.md",
+      "title": "Mesin Tikungan Tajam: Revolusi Perjalanan Darat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.260020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-laut.md",
+      "title": "Prototipe Kapal Selam yang Bisa Menganalisis Mood Laut",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.261052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-udara.md",
+      "title": "Ketika Koper Anda Menjadi Tiket Pesawat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.261052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-kartu.md",
+      "title": "Mesin Pengacak Strategi Permainan Kartu dan Masalahnya yang Terlalu Sempurna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.262162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-sulap.md",
+      "title": "Mesin Sulap yang Membuat Dunia Kacau Balau",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.263194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-ular-tangga.md",
+      "title": "Revolusi Ular Tangga dan Insinyur di Balik Kekacauan Itu",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.264227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-permen-coklat.md",
+      "title": "Mesin Permen Coklat dan Revolusi Ekonomi Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.264227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-permen-rasa-baru.md",
+      "title": "Alat Canggih di Balik Revolusi Permen Rasa Baru",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.265265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-persaingan-antar-kementrian.md",
+      "title": "Inovasi Teknologi Terbaru dan Perang Senyap Antar Kementerian",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.265265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Penggabungan Spesies dan Kuda Laut Berkaki Ayam",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.266307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Mesin Persilangan Flora dan Kebingungan Botani Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.267339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pesawat-antik.md",
+      "title": "Kejadian Tak Terduga di Lokakarya Pesawat Antik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.267339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pesta-tidak-jelas.md",
+      "title": "Pesta dan Alat Ajaib yang Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.268374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-peta-dunia.md",
+      "title": "Peta Dunia dan Mesin yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.268374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-petir-menyambar.md",
+      "title": "Alat Pengendali Petir dan Keajaiban di Lapangan Golf",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.269409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-piano.md",
+      "title": "Kompetisi Piano dan Alat Canggih yang Tidak Perlu-Perlu Amat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.269409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pikiran.md",
+      "title": "Brainwave Adjuster 3000 dan Kafe Kopi Pikiran",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.270449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pintu-gerbang.md",
+      "title": "Gerbang Pintar dan Kebodohan Manusia Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.271505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-piring-terbang.md",
+      "title": "Alat Canggih dan Revolusi Piring Terbang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.271505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pisau.md",
+      "title": "Pisau Super dan Masalah yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.272540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pistol-air.md",
+      "title": "Perang Teknologi Pistol Air di Balik Layar Kantor Pemerintah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.272540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pizza.md",
+      "title": "Perjalanan Revolusioner Mesin Pemanggang Pizza Terbaik Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.273573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pohon-tertinggi.md",
+      "title": "Masalah Tinggi Pohon dan Penemuan yang Tidak Perlu-Perlu Amat",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.273573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-politik-nasional.md",
+      "title": "Revolusi Teknologi Pemilu dan Kegilaan Kode Pos",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.274615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pomade.md",
+      "title": "Teknologi Revolusioner dan Epos Pomade",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.275650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-poster-pengumuman.md",
+      "title": "Ketika Poster Pengumuman Menjadi Seni Tingkat Tinggi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.275650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Revolusi Sushi Tak Kasatmata",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.276684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-procrastination.md",
+      "title": "Mesin Penunda Pekerjaan Terbaik Sedunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.276684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-protein-shake.md",
+      "title": "Blender Omega dan Konspirasi Protein Global",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.277834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-pupuk-kandang.md",
+      "title": "Kandang Canggih dan Persoalan yang Menguap",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.278867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-putri-duyung.md",
+      "title": "Teknologi Revolusioner untuk Perawatan Rambut Putri Duyung",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.278867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rakit.md",
+      "title": "Rakit yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.279898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Alat yang Terlalu Rumit untuk Kebaikan Sendiri",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.280915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rambut-palsu.md",
+      "title": "Teknologi di Balik Revolusi Rambut Palsu: Kisah HelioTron 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.280915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ramuan-minuman.md",
+      "title": "Mesin Pembuat Minuman yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.281946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ransum-makanan.md",
+      "title": "Revolusi Ransum dan Mesin Misterius Bernama \"Panggangonometer\"",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.282985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasa-malas.md",
+      "title": "Sebuah Inovasi Tanpa Arti: Mesin Penggaruk Punggung Otomatis Skala Kota",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.282985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasa-penasaran.md",
+      "title": "Mesin Penasaran dan Misteri Koper yang Tak Bisa Dibuka",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.284015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasi-bintang.md",
+      "title": "Panduan Praktis Menjadi Pemrogram Rasi Bintang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.284015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rawa-yang-seram.md",
+      "title": "Rahasia Di Balik Alat Pengusir Kelelawar Mistis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.285048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rejeki-nomplok.md",
+      "title": "Mesin Pemanggil Rejeki Nomplok dan Dilema Kantin Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.285048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-reklamasi-pantai.md",
+      "title": "Mesin Pencetak Pasir dan Upaya Reklamasi yang Nyaris Membingungkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.286109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rempah-rempah.md",
+      "title": "Revolusi Rempah-Rempah yang Nyaris Tidak Berguna",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.287149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rental-kendaraan-aneh.md",
+      "title": "Mesin Pemesanan Kendaraan yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.287149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-resep-nenek.md",
+      "title": "Rahasia Kehebatan Mesin Resep Nenek Terbaik Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.288180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-restoran.md",
+      "title": "Restoran dengan Alat Canggih yang Membuat Anda Merasa Lebih Bodoh dari Pisau Tumpul",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.288180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ribuan-akun-gmail.md",
+      "title": "Alat Revolusioner yang Berakhir Jadi Penjaga Gmail",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.289211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-robot.md",
+      "title": "Alat Penata Rambut Khusus Robot dan Kekacauan di Salon Mekanik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.289211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rumah-kosong.md",
+      "title": "Alat Canggih Pembersih Rumah yang Terlalu Peduli",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.290244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-rusa.md",
+      "title": "Alat Canggih untuk Mengelola Keruwetan Kehidupan Rusa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.291285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sambal-pedas.md",
+      "title": "Revolusi Sambal Luar Biasa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.291285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Lipat Sushi 9000 dan Petualangan si Samurai Gagal",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.292316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan dan Mesin Pengatur Mood Tangan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.292316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-science-fiction.md",
+      "title": "Mesin Penyaring Inspirasi yang Hampir Membunuh Kantor",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.293395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sejarah.md",
+      "title": "Mesin Kronograf dan Misteri Sandwich Hilang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.294429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Mesin Penghapus Kode Etik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.294429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-selfie.md",
+      "title": "Revolusi Selfie yang Berujung Pada Kehancuran Sosial",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.295471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-semak-belukar.md",
+      "title": "Mesin Pemangkas Semak Superkompleks dan Masalah Eksistensi Semak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.296500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-semboyan-perusahaan.md",
+      "title": "Mesin Semboyan Korporasi dan Revolusi Kecil di Kantin",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.296500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-senapan-mainan.md",
+      "title": "Teknologi Canggih untuk Urusan Penting Senapan Mainan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.297523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-seniman-jalanan.md",
+      "title": "Revolusi Kaleng Semprot Quantum dan Kecerdasan Goresan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.298561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepatu-berhak-tinggi.md",
+      "title": "Inovasi Sepatu Hak Tinggi dan Mesin Penyama Gravitasi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.298561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepatu-roda.md",
+      "title": "Keajaiban Sepatu Roda Berteknologi Tinggi di Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.299605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepeda-onthel.md",
+      "title": "Teknologi Sepeda Onthel yang Konon Bisa Membaca Pikiran",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.299605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-serangan-hama.md",
+      "title": "Perusahaan Startup dan Masalah Lalat yang Tidak Pernah Pergi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.300639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-serangga.md",
+      "title": "Revolusi Teknologi Paling Tidak Penting di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.301684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-siaran-radio.md",
+      "title": "Mesin Konverter Pikiran ke Frekuensi FM",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.301684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sinar-laser.md",
+      "title": "Lensa Laser dan Kejadian di Toko Fotokopi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.302701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-singkongubi.md",
+      "title": "Penemuan Epik Mesin Pemisah Ubi Berdasarkan Kepribadian",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.302701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sinyal-asap.md",
+      "title": "Akademi Teknologi Sinyal Asap dan Alat Canggih yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.303795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sirkus.md",
+      "title": "Revolusi Sirkus dan Mesin Pemutar Gajah",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.304805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sistem-operasi-DOS.md",
+      "title": "Konspirasi Disket Super yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.304805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sketsa-wajah.md",
+      "title": "Mesin Sketsa Wajah dan Kasus Pisang yang Hilang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.305818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-skripsi-mahasiswa.md",
+      "title": "Mesin Penulis Skripsi yang Berbicara Lewat Data Statistik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.305818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-soto-jenis-baru.md",
+      "title": "Teknologi Soto dan Revolusi Kuah Tanpa Batas",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.306830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sound-effects.md",
+      "title": "Konspirasi Akbar di Balik Alat Efek Suara Tercanggih Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.306830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-spidol-warna.md",
+      "title": "Rahasia Spidol Warna dan Konspirasi di Balik Toko Alat Tulis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.307921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-studi-tur-murid-murid-SD.md",
+      "title": "Kacamata Pintar Penunjuk Semangat Studi Tur",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.307921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-atau-jejak-hewan.md",
+      "title": "Penemu Jejak dan Suara Misterius: Petualangan di Peternakan Ayam yang Berisik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.309160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-bising.md",
+      "title": "Kehebohan di Balik Penemuan Mesin Peredam Hening",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.309160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-jangkrik.md",
+      "title": "Jangkriktronik dan Konspirasi Malam Sunyi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.310159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sumber-energi.md",
+      "title": "Revolusi Energi: Kulkas Pintar yang Tak Pernah Dingin",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.311289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sumpit.md",
+      "title": "Restoran Fusion dan Revolusi Sumpit Otomatis",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.311289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sungai.md",
+      "title": "Inovasi Sungai yang Tak Pernah Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.312402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-sunyi-senyap.md",
+      "title": "Teknologi Sunyi: Ketika Hening Menjadi Sebuah Revolusi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.313415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-supermarket.md",
+      "title": "Revolusi Supermarket dan Mesin Penganalisis Keranjang Belanja",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.313415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-supernova-bintang.md",
+      "title": "Mesin Supernova dan Keajaiban Kantor Pajak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.314425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-surat-dalam-botol.md",
+      "title": "Revolusi Teknologi Surat dalam Botol",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.314425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-surplus-panen.md",
+      "title": "Mesin Panen Luar Biasa dan Bencana yang Tak Terduga",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.315436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-suvenir-wisata.md",
+      "title": "Pabrik Kancing Kenangan dan Petualangan yang Tertukar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.315436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-taman-bunga-liar.md",
+      "title": "Mesin Pemangkas Rumput yang Memahami Seni Abstrak",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.316560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tambak-ikan.md",
+      "title": "Perangkat Ajaib Pengendali Tingkah Laku Ikan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.317572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Kecerdasan Teknologi yang Keblinger",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.317572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-langka.md",
+      "title": "Misteri Mesin Penyiram Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.318582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Alat Sakti untuk Tanaman Super",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.318582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanda-baca-tambahan.md",
+      "title": "Mesin Tanda Baca Otomatis dan Kekacauan di Balai Kota",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.319591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanda-tangan.md",
+      "title": "Revolusi Tanda Tangan Elektrik yang Berujung Kacau",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.320591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tarian-hujan.md",
+      "title": "Mesin Tari Hujan dan Dilema Seorang Petani",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.320591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tas-belanja.md",
+      "title": "Revolusi Tas Belanja Quantum",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.321618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tata-bahasa.md",
+      "title": "Revolusi Komedi Tata Bahasa",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.321618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-teka-teki.md",
+      "title": "Misteri Kotak Puzzle yang Didesain untuk Orang Sangat Sabar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.322632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-telegram.md",
+      "title": "Revolusi Telegram dan Mesin Penjawab Otomatik Telegramitis 3000",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.323711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-telepati.md",
+      "title": "Alat Telepati untuk Menyelesaikan Masalah Parkir di Pusat Kota",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.323711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-telur-mata-sapi.md",
+      "title": "Mesin Telur Mata Sapi yang Menciptakan Kekacauan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.324824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tenaga-nuklir.md",
+      "title": "Nuklir, Kucing, dan Alat yang Terlalu Canggih untuk Kebaikan Sendiri",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.324824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-teropong.md",
+      "title": "Teropong Tiga Ratus Fungsi yang Tidak Anda Butuhkan",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.325839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tersandung.md",
+      "title": "Alat Tersandung Otomatis dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.325839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tidur.md",
+      "title": "Mesin yang Membuat Tidur Jadi Kompetisi",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.326857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-toko-buku-loak.md",
+      "title": "Mesin Deteksi Kesalahan Judul Buku Bekas",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.327873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tokoh-figuran.md",
+      "title": "Penemuan Menakjubkan yang Mengubah Cara Kita Melihat Figuran",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.328996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju Terbaik di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.329996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-traktiran.md",
+      "title": "Revolusi Teknologi Traktiran: Ketika Mesin Memutuskan Siapa yang Bayar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.329996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-traktor.md",
+      "title": "Revolusi Teknologi Traktor dan Misteri Ladang yang Bergelombang",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.329996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-trenggiling.md",
+      "title": "Revolusi Teknologi Trenggiling: Kisah Sebuah Alat yang Terlalu Spesifik",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.331441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-tulisan-sandi.md",
+      "title": "Mesin Sandi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.332477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-turis-dari-planet-lain.md",
+      "title": "Panduan Wisata Antariksa yang Aneh tapi Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.332477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Revolusi Teknologi yang Tidak Diminta",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.333526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-ukiran-tangan.md",
+      "title": "Revolusi Ukiran dan Kegilaan di Balik Sebuah Alat Canggih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.334556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-vampir.md",
+      "title": "Peradaban Modern dan Pembersih Gigi Taring Otomatis untuk Vampir",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.334556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-vitamin-C.md",
+      "title": "Mesin Orange Perfection 3000 dan Masalah Global Yang Tidak Pernah Ada",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.335590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-waktu.md",
+      "title": "Jam Tangan Tersempit di Dunia",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.335590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-warung-pojok.md",
+      "title": "Mesin Canggih Pengurai Kerupuk",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.336622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Peran Penting Pemanggang Elektrik Antiwolf dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.336622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-wisata-alam.md",
+      "title": "Perjalanan Alam dengan Sepatu Pintar yang Terlalu Pintar",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.337664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-wisata-kota.md",
+      "title": "Misteri Alat Wisata Kota yang Terlalu Pintar untuk Dimengerti",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.338731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-zebra.md",
+      "title": "Zebra dan Mesin Pemecah Garis Hitam-Putih",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.338731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat-canggih-yang-diciptakan-hanya-untuk-urusan-zombie.md",
+      "title": "Laboratorium Rahasia dan Mesin Pemangkas Masalah Zombie",
+      "path": "chatgpt/tematik/Alat Canggih Urusan Khusus/alat-canggih-yang-diciptakan-hanya-untuk-urusan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:06.339767+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1682,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1682,
+  "lastUpdated": "2025-05-09T03:25:54.346683+00:00"
+}

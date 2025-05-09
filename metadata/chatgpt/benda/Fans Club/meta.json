@@ -1,0 +1,3512 @@
+{
+  "name": "Fans Club",
+  "path": "chatgpt/benda/Fans Club",
+  "files": [
+    {
+      "name": "fans-club-Ayam.md",
+      "title": "Klub Ayam dan Misteri Topeng Emas",
+      "path": "chatgpt/benda/Fans Club/fans-club-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.138286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Balon-Udara.md",
+      "title": "Klub Fanatik Balon Udara dan Misteri Angin Arah Selatan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.138286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Ban-Bekas.md",
+      "title": "Klub Penggemar Ban Bekas dan Misteri Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.139297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Bantal-Guling.md",
+      "title": "Klub Penggemar Bantal Guling dan Aksi Revolusi Lembut",
+      "path": "chatgpt/benda/Fans Club/fans-club-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.139297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Batu-Bata.md",
+      "title": "Klub Penggemar Batu Bata: Sebuah Fenomena yang Tak Terkira",
+      "path": "chatgpt/benda/Fans Club/fans-club-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.140310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Bawang-Putih.md",
+      "title": "Klub Rahasia Pecinta Bawang Putih",
+      "path": "chatgpt/benda/Fans Club/fans-club-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.140310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Bebek.md",
+      "title": "Klub Bebek yang Menolak Berenang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.141336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Beras.md",
+      "title": "Klub Beras dan Keajaiban Nasi Organik",
+      "path": "chatgpt/benda/Fans Club/fans-club-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.141336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Botol-Kaca.md",
+      "title": "Klub Botol Kaca dan Misteri Keanggotaan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.142360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Buku-Catatan.md",
+      "title": "Klub Penggemar Paling Serius yang Pernah Ada",
+      "path": "chatgpt/benda/Fans Club/fans-club-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.142360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Bunga-Mawar.md",
+      "title": "Klub Mawar dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.143385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Cendol.md",
+      "title": "Klub Penggemar dan Cendol yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.143385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Cermin.md",
+      "title": "Klub Refleksi Ketika Ego dan Kaca Bertemu",
+      "path": "chatgpt/benda/Fans Club/fans-club-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.144409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Cokelat-Batangan.md",
+      "title": "Klub Rahasia Penggemar Cokelat Batangan dan Misteri yang Tak Disangka",
+      "path": "chatgpt/benda/Fans Club/fans-club-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.144409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Daftar-belanja.md",
+      "title": "Klub Penggemar dan Daftar Belanja: Sebuah Kisah yang Sarat Logika",
+      "path": "chatgpt/benda/Fans Club/fans-club-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.144409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Dasi-Kupu-kupu.md",
+      "title": "Klub Eksekutif Dasi Kupu-Kupu dan Misteri Kain Licin",
+      "path": "chatgpt/benda/Fans Club/fans-club-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.145440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Donat.md",
+      "title": "Klub Donat dan Konspirasi Topping Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.145440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Drama-Radio.md",
+      "title": "Klub Rahasia Pecinta Drama Radio di Balik Layar",
+      "path": "chatgpt/benda/Fans Club/fans-club-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.146938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Ember-air.md",
+      "title": "Klub Ember Air dan Kekacauan Tidak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.146938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Gamelan.md",
+      "title": "Klub Gamelan Rahasia dan Misteri Suara Tersesat",
+      "path": "chatgpt/benda/Fans Club/fans-club-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.147939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Gelas.md",
+      "title": "Klub Gelas di Balik Misteri Penggemar",
+      "path": "chatgpt/benda/Fans Club/fans-club-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.147939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Gudang.md",
+      "title": "Fans Club Fiasco di Gudang Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.149216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Halaman-rumah.md",
+      "title": "Klub Penggemar dan Misteri Halaman Rumah yang Menggemparkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.149686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Ikan-tuna.md",
+      "title": "Klub Penggemar Ikan Tuna dan Kompetisi yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.150168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Keanggotaan Fans Club Teraneh di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.150642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Jam-Dinding.md",
+      "title": "Klub Jam Dinding dan Konspirasi Detik yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.151323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Jendela.md",
+      "title": "Klub Fans Jendela dan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.151323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Jeruk.md",
+      "title": "Kultus Jeruk dan Rahasia Vitamin C",
+      "path": "chatgpt/benda/Fans Club/fans-club-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.151323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kacang.md",
+      "title": "Klub Pecinta Kacang dan Misteri Malam Selasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.152703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kalkulator.md",
+      "title": "Klub Pecinta Kalkulator dan Misteri Angka 42",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.152703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Kambing.md",
+      "title": "Klub Penggemar Kambing dan Keajaiban Wol Terkutuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.152703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kasur.md",
+      "title": "Klub Penggemar Kasur dan Misteri Ketegangan Dini Hari",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.154132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kebun-binatang.md",
+      "title": "Klub Pengagum Zebra dan Perjuangan Mereka Melawan Kandang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.154510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Keju.md",
+      "title": "Klub Rahasia Pecinta Keju dan Kebenaran yang Tersembunyi",
+      "path": "chatgpt/benda/Fans Club/fans-club-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.155075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Kendi-Tanah-Liat.md",
+      "title": "Klub Rahasia Pecinta Kendi: Misteri dan Kegilaan di Balik Sebuah Tanah Liat",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.155075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kentang-Goreng.md",
+      "title": "Klub Rahasia Penyembah Renyah",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.155957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Kerajinan-tangan.md",
+      "title": "Klub Penggemar Kain Flanel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.156733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Keranjang.md",
+      "title": "Klub Penggemar Keranjang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.156733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Kereta-Api.md",
+      "title": "Klub Rahasia Penggemar Kereta Api dan Misteri Tiket Emas",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.156733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kertas.md",
+      "title": "Klub Kertas Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.158227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kipas-Angin.md",
+      "title": "Klub Pemuja Angin dan Konferensi Nasional Kipas Angin",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.158227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kopi-Bubuk.md",
+      "title": "Klub Kopi Bubuk dan Perang Besar Merek Dagang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.159228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Korek-Api.md",
+      "title": "Korek Api dan Rahasia Klub Fans Paling Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.159642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Kue-lebaran.md",
+      "title": "Fenomena Fans Club Kue Lebaran yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.160111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Kunci-Gembok.md",
+      "title": "Klub Penggemar Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.160111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Lampu-Minyak.md",
+      "title": "Klub Penggemar Lampu Minyak dan Misteri yang Terbakar",
+      "path": "chatgpt/benda/Fans Club/fans-club-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.160111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Lem-Uhu.md",
+      "title": "Pertemuan Rahasia Klub Fans Lem Uhu",
+      "path": "chatgpt/benda/Fans Club/fans-club-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.161620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Lilin.md",
+      "title": "Klub Lilin dan Rahasia Api Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.161620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Lonceng.md",
+      "title": "Rahasia Lonceng di Balik Fans Club Paling Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.163117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Madu-Murni.md",
+      "title": "Klub Rahasia Pecinta Madu dan Tragedi Toples Keempat",
+      "path": "chatgpt/benda/Fans Club/fans-club-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.163117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Mainan-Anak-anak.md",
+      "title": "Klub Rahasia Penggemar Boneka Plastik",
+      "path": "chatgpt/benda/Fans Club/fans-club-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.164570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Mangga.md",
+      "title": "Klub Mangga dan Kultus Penggemar yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Fans Club/fans-club-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.164974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Meja.md",
+      "title": "Klub Meja dan Fans yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.165626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Menu-sarapan.md",
+      "title": "Klub Sarapan Omelet Tanpa Telur",
+      "path": "chatgpt/benda/Fans Club/fans-club-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.165626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Mie-Instan.md",
+      "title": "Klub Penggemar Mie Instan dan Misteri Rasa Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.166628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Nanas-Kaleng.md",
+      "title": "Klub Rahasia Penyembah Nanas Kaleng",
+      "path": "chatgpt/benda/Fans Club/fans-club-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.167061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Nyamuk.md",
+      "title": "Klub Penggemar Nyamuk dan Fenomena Misterius di Ruang Tamu",
+      "path": "chatgpt/benda/Fans Club/fans-club-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.167542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Obeng.md",
+      "title": "Obeng Emas dan Klub Fans yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Fans Club/fans-club-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.167542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Oreo.md",
+      "title": "Klub Rahasia Penggemar Oreo dan Misteri Rasa yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.168574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Pakan-Ternak.md",
+      "title": "Klub Fans dan Misteri Pakan Ternak: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Fans Club/fans-club-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.168939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Paku.md",
+      "title": "Klub Penggemar Paku dan Misteri Rekrutmen Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.168939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Panci.md",
+      "title": "Klub Panci dan Kejayaan yang Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.169813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Patung.md",
+      "title": "Klub Patung dan Keajaiban Kecoa Marmer",
+      "path": "chatgpt/benda/Fans Club/fans-club-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.169813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Pelelangan.md",
+      "title": "Klub Penggemar dan Misteri Pelelangan Uang Receh",
+      "path": "chatgpt/benda/Fans Club/fans-club-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.170816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Permen-Karet.md",
+      "title": "Klub Pengunyah dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Fans Club/fans-club-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.171380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Piring.md",
+      "title": "Klub Fans dan Revolusi Piring",
+      "path": "chatgpt/benda/Fans Club/fans-club-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.171380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Pisang.md",
+      "title": "Pisang, Fans Club, dan Konspirasi Kulit Terpeleset",
+      "path": "chatgpt/benda/Fans Club/fans-club-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.171380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Pohon-kelapa.md",
+      "title": "Klub Eksklusif Penggemar Pohon Kelapa",
+      "path": "chatgpt/benda/Fans Club/fans-club-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.172578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Roti-Bakar.md",
+      "title": "Klub Roti Bakar dan Rahasia Keju yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.172578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Roti-Tawar.md",
+      "title": "Klub Roti Tawar dan Kompetisi yang Hampir Membakar Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.173862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Sabun.md",
+      "title": "Klub Sabun Nan Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.174397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Klub Penggemar Tak Terkalahkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.174883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sapi.md",
+      "title": "Klub Penggemar Sapi dan Misteri Susu yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.174883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sapu-Lidi.md",
+      "title": "Persekutuan Sapu Lidi yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.175781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Selai-Kacang.md",
+      "title": "Klub Selai Kacang dan Rahasia Toples Emas",
+      "path": "chatgpt/benda/Fans Club/fans-club-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.176252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Selang-Air.md",
+      "title": "Klub Penggemar Selang Air dan Mitos Penyemprot Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.176252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Semangka.md",
+      "title": "Klub Semangka dan Misteri Anggota yang Tak Pernah Hadir",
+      "path": "chatgpt/benda/Fans Club/fans-club-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.177253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Sendok-garpu.md",
+      "title": "Klub Penggemar dan Sendok Garpu Termahal di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.177253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sepatu.md",
+      "title": "Klub Sepatu dan Misteri Sol yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.177253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Setrika.md",
+      "title": "Klub Setrika dan Konspirasi Kebutuhan Rumah Tangga",
+      "path": "chatgpt/benda/Fans Club/fans-club-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.178479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sikat-Gigi.md",
+      "title": "Klub Penggemar dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.178479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sisir.md",
+      "title": "Klub Sisir Terbaik yang Pernah Ada",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.179950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Sofa.md",
+      "title": "Klub Sofa Nasional dan Pertempuran untuk Kenyamanan Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.179950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sosis.md",
+      "title": "Fans Club Sosis dan Misi Rahasia di Balik Pabrik",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.181000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Sprei.md",
+      "title": "Klub Penyembah Sprei dan Konspirasi Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.181000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Susu-Kaleng.md",
+      "title": "Klub Susu Kaleng dan Misteri Kejuaraan Rasa Karamel Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.181000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Tanaman-hias.md",
+      "title": "Klub Penggemar Daun Monstera dan Kode Rahasia di Baliknya",
+      "path": "chatgpt/benda/Fans Club/fans-club-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.182432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Tas-Sekolah.md",
+      "title": "Klub Tas dan Misteri Selempang Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.182432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau dan Klub Fans yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.182432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Telur-Asin.md",
+      "title": "Klub Penggemar Telur Asin dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.183911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Tempe-Bacem.md",
+      "title": "Perang Dingin Fans Club Tempe Bacem",
+      "path": "chatgpt/benda/Fans Club/fans-club-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.183911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Terompet.md",
+      "title": "Klub Terompet dan Misteri Suara Peradaban",
+      "path": "chatgpt/benda/Fans Club/fans-club-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.184932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Topi-Jerami.md",
+      "title": "Klub Rahasia Topi Jerami dan Kebangkitan Buah Pisang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.184932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Uang-receh.md",
+      "title": "Klub Receh dan Misteri Koin Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.184932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-Udang-Goreng.md",
+      "title": "Klub Penggemar Udang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.186221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Wortel.md",
+      "title": "Klub Penggemar Wortel dan Misteri Jambore Tahunan",
+      "path": "chatgpt/benda/Fans Club/fans-club-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.186221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-Yoghurt.md",
+      "title": "Klub Penggemar Yoghurt Rasa Misteri",
+      "path": "chatgpt/benda/Fans Club/fans-club-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.186221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-action-figure.md",
+      "title": "Klub Penggemar Tersembunyi dan Dilema Figur Aksi",
+      "path": "chatgpt/benda/Fans Club/fans-club-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.187679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-akrobat.md",
+      "title": "Klub Penggemar yang Terlalu Serius dan Akrobat yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Fans Club/fans-club-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.187679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-akuarium.md",
+      "title": "Klub Eksklusif dan Dilema Akuarium Raksasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.187679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-album-foto.md",
+      "title": "Klub Foto dan Misteri Album yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Fans Club/fans-club-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.189034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-alien-miskroskopis.md",
+      "title": "Klub Penggemar dan Alien Mikroskopis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.189034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-alternatif-dari-internet.md",
+      "title": "Klub Penggemar Terkutuk Tanpa Sambungan Internet",
+      "path": "chatgpt/benda/Fans Club/fans-club-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.190331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-alun-alun.md",
+      "title": "Klub Penggemar yang Merancang Revolusi Alun-Alun",
+      "path": "chatgpt/benda/Fans Club/fans-club-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.190331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-alur-cerita.md",
+      "title": "Persekutuan Rahasia Penggemar Tisu Basah",
+      "path": "chatgpt/benda/Fans Club/fans-club-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.190331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-anggota-DPR.md",
+      "title": "Klub Penggemar dan Misteri Kancing Jas Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.191787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-angin-ribut.md",
+      "title": "Klub Penggemar yang Tertiup Angin",
+      "path": "chatgpt/benda/Fans Club/fans-club-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.191787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-angin.md",
+      "title": "Klub Pemuja Angin dan Kebutuhan Akan Jaket yang Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.191787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-anjing-laut.md",
+      "title": "Klub Penggemar Anjing Laut yang Terjebak dalam Omong Kosong",
+      "path": "chatgpt/benda/Fans Club/fans-club-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.193156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-arsip-digital.md",
+      "title": "Klub Fans dan Arsip Digital yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Fans Club/fans-club-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.193156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-arsip-rahasia.md",
+      "title": "Klub Penggemar Misterius dan Arsip Rahasia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.193156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-asam-cuka.md",
+      "title": "Klub Penggemar Asam Cuka dan Misteri Kehidupan",
+      "path": "chatgpt/benda/Fans Club/fans-club-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.194585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-asuransi-yang-tidak-umum.md",
+      "title": "Klub Fans dan Polis Pelindung Tumpahan Sup",
+      "path": "chatgpt/benda/Fans Club/fans-club-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.195185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-audisi-superhero.md",
+      "title": "Klub Superhero dan Audisi Paling Canggung dalam Sejarah",
+      "path": "chatgpt/benda/Fans Club/fans-club-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.195185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-awan-mendung.md",
+      "title": "Klub Pengagum Awan Mendung dan Kekacauan yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.196082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ayam-goreng.md",
+      "title": "Klub Penggemar Ayam Goreng dan Misteri Rasa Renyah",
+      "path": "chatgpt/benda/Fans Club/fans-club-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.196082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-badai-salju.md",
+      "title": "Klub Penggemar dan Rahasia Salju Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.197159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bajak-laut.md",
+      "title": "Klub Fanatik Bajak Laut dan Misteri Keju Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.197159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-baju-baru.md",
+      "title": "Klub Pemuja Mantel Hujan dan Perburuan Baju Baru yang Legendaris",
+      "path": "chatgpt/benda/Fans Club/fans-club-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.197974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-baju-bekas.md",
+      "title": "Klub Rahasia Kaus Oblong Bertanda Tangan",
+      "path": "chatgpt/benda/Fans Club/fans-club-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.198465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-baju-hazmat.md",
+      "title": "Fans Fanatik dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Fans Club/fans-club-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.198970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bakso.md",
+      "title": "Klub Bakso Nasional dan Revolusi Sendok Garpu",
+      "path": "chatgpt/benda/Fans Club/fans-club-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.198970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-balsem-gosok.md",
+      "title": "Klub Penggemar dan Konspirasi Minyak Gosok",
+      "path": "chatgpt/benda/Fans Club/fans-club-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.199881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-banjir.md",
+      "title": "Banjir di Tengah Kegilaan Fans Club",
+      "path": "chatgpt/benda/Fans Club/fans-club-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.199881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Penggemar Sendok Lipat dan Dilema Kegunaan",
+      "path": "chatgpt/benda/Fans Club/fans-club-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.199881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-barang-retro.md",
+      "title": "Klub Rahasia Pecinta Radio Boombox",
+      "path": "chatgpt/benda/Fans Club/fans-club-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.201163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-barang-teraneh-yang-dijual-online.md",
+      "title": "Klub Rahasia dan Perdagangan Celana Dalam untuk Dinosaurus",
+      "path": "chatgpt/benda/Fans Club/fans-club-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.201163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bayangan.md",
+      "title": "Bayangan yang Jadi Ketua Fans Club Secara Tak Sengaja",
+      "path": "chatgpt/benda/Fans Club/fans-club-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.202460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bedak-talkum.md",
+      "title": "Klub Bedak Talkum dan Kultus Kesempurnaan Wajah",
+      "path": "chatgpt/benda/Fans Club/fans-club-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.203500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bekal-makanan.md",
+      "title": "Klub Penggemar Bekal Makanan dan Kejadian yang Tak Terduga di Balai Desa",
+      "path": "chatgpt/benda/Fans Club/fans-club-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.204017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bekal-piknik.md",
+      "title": "Piknik Fans Club yang Berakhir dengan Audit Sandwich",
+      "path": "chatgpt/benda/Fans Club/fans-club-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.204503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-belalang.md",
+      "title": "Klub Belalang dan Rahasia Peringkat Nasional",
+      "path": "chatgpt/benda/Fans Club/fans-club-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.205012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-belanja-bulanan.md",
+      "title": "Klub Penggemar Obsesif dan Keajaiban Diskon Detergen",
+      "path": "chatgpt/benda/Fans Club/fans-club-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.205012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Penggemar Lubang Hitam dengan Ambisi yang Tergelincir",
+      "path": "chatgpt/benda/Fans Club/fans-club-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.205012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-berenang.md",
+      "title": "Klub Renang Paling Loyal Sedunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.206508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-berita-dunia.md",
+      "title": "Klub Penggemar yang Mengubah Jalannya Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.207067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-berjalan-mundur.md",
+      "title": "Klub Fans yang Berjalan Mundur",
+      "path": "chatgpt/benda/Fans Club/fans-club-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.207067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-berkedip.md",
+      "title": "Klub Berkedip Paling Serius Sedunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.208064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-berkemah.md",
+      "title": "Klub Penggemar Paling Setia di Dunia Berkemah",
+      "path": "chatgpt/benda/Fans Club/fans-club-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.208724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-berkeringat.md",
+      "title": "Klub Penggemar Paling Basah di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.208724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-berlari.md",
+      "title": "Klub Penggemar Lari yang Tak Sengaja Menjadi Kultus Kecepatan",
+      "path": "chatgpt/benda/Fans Club/fans-club-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.208724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bernyanyi.md",
+      "title": "Klub Penggemar dan Lagu yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Fans Club/fans-club-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.210068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bersih-bersih-mingguan.md",
+      "title": "Klub Penggemar dan Drama Sapu Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Fans Club/fans-club-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.210068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bersin.md",
+      "title": "Klub Penggemar Bersin Terbesar di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.211605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-beruang.md",
+      "title": "Klub Fans Beruang yang Gagal Paham",
+      "path": "chatgpt/benda/Fans Club/fans-club-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.211605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bicara-cepat.md",
+      "title": "Klub Fans Resminya Orang Tak Tahu Diri",
+      "path": "chatgpt/benda/Fans Club/fans-club-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.212606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bintang-jatuh.md",
+      "title": "Klub Pengagum Batu Angkasa Luar",
+      "path": "chatgpt/benda/Fans Club/fans-club-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.212939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bintang-laut.md",
+      "title": "Klub Penggemar dan Bintang Laut yang Tersinggung",
+      "path": "chatgpt/benda/Fans Club/fans-club-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.213447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-biografi.md",
+      "title": "Klub Penggemar dan Lelaki yang Tidak Pernah Hidup",
+      "path": "chatgpt/benda/Fans Club/fans-club-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.213988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bioluminescence.md",
+      "title": "Klub Cahaya Hijau dan Rahasia Keanggotaan yang Menyala",
+      "path": "chatgpt/benda/Fans Club/fans-club-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.214483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-biskuit.md",
+      "title": "Liga Biskuit Internasional dan Kekacauan Tepung Gandum",
+      "path": "chatgpt/benda/Fans Club/fans-club-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.214483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bisnis-kripto-abal-abal.md",
+      "title": "Klub Penggemar dan Koin Kripto Paling Gagal Sedunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.215467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bola-plastik.md",
+      "title": "Klub Pengagum Bola Plastik Sempurna",
+      "path": "chatgpt/benda/Fans Club/fans-club-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.215467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-bonus-pembelian.md",
+      "title": "Klub Penggemar dan Bonus Pembelian yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.215467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-buah-ara.md",
+      "title": "Klub Ara dan Misteri Konferensi Buah",
+      "path": "chatgpt/benda/Fans Club/fans-club-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.217229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-buah-labu.md",
+      "title": "Klub Penggemar Labu dan Misteri Festival Tahunan",
+      "path": "chatgpt/benda/Fans Club/fans-club-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.217229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-buah-segar.md",
+      "title": "Klub Jeruk Nipis dan Rahasia Pisang Terlarang",
+      "path": "chatgpt/benda/Fans Club/fans-club-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.218231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-budaya-amerika-americana.md",
+      "title": "Klub Penggemar Elvis dan Misteri Mesin Pembuat Hotdog",
+      "path": "chatgpt/benda/Fans Club/fans-club-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.218592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-budaya-jepang.md",
+      "title": "Klub Fans Shogun Ramen dan Kompetisi Kicauan Burung Samurai",
+      "path": "chatgpt/benda/Fans Club/fans-club-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.219199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-budaya-mesir-kuno.md",
+      "title": "Klub Penggemar Firaun dan Misteri Sandal Terkutuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.219199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-budaya-mesopotamia-kuno.md",
+      "title": "Klub Penggemar Dewa-Dewi Mesopotamia yang Berakhir di Pesta Karaoke",
+      "path": "chatgpt/benda/Fans Club/fans-club-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.220201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-budaya-viking.md",
+      "title": "Klub Penggemar Viking dan Kejuaraan Helm Bertanduk",
+      "path": "chatgpt/benda/Fans Club/fans-club-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.220201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Klub Fans dan Seni Membaca Petunjuk Manual",
+      "path": "chatgpt/benda/Fans Club/fans-club-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.220201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-bulan-purnama.md",
+      "title": "Klub Penggemar Purnama dan Misteri Kue Keju",
+      "path": "chatgpt/benda/Fans Club/fans-club-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.221592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-burung-bangau.md",
+      "title": "Klub Bangau dan Misteri Sarang yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.222100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-burung-merak.md",
+      "title": "Klub Penggemar dengan Keangkuhan Penuh Warna",
+      "path": "chatgpt/benda/Fans Club/fans-club-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.222670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-burung-merpati-pos.md",
+      "title": "Kompetisi Fans Club dan Burung Merpati Pos yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.223181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-burung-pemakan-bangkai.md",
+      "title": "Klub Penggemar dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Fans Club/fans-club-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.223759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-burung-unta.md",
+      "title": "Klub Penggemar Burung Unta dan Misteri Langkah Besar",
+      "path": "chatgpt/benda/Fans Club/fans-club-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.224321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-cabai.md",
+      "title": "Klub Penggemar Cabai dan Kompetisi Rasa Pedas Terakhir",
+      "path": "chatgpt/benda/Fans Club/fans-club-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.224321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-catatan-kecil.md",
+      "title": "Klub Penggemar dan Rahasia di Antara Post-it",
+      "path": "chatgpt/benda/Fans Club/fans-club-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.224321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-cegukan.md",
+      "title": "Klub Penggemar dan Misteri Cegukan Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.225941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-cerita-The-Lord-of-the-Rings.md",
+      "title": "Klub Rahasia Pecinta Cincin di Balik Toko Fotokopi",
+      "path": "chatgpt/benda/Fans Club/fans-club-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.226483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-cerita-pendek.md",
+      "title": "Klub Pengagum Bawang Goreng",
+      "path": "chatgpt/benda/Fans Club/fans-club-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.226997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-cerobong-asap.md",
+      "title": "Klub Fans dan Misteri Asap",
+      "path": "chatgpt/benda/Fans Club/fans-club-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.227498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Klub Penggemar Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.228355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-danau.md",
+      "title": "Klub Pemancingan Paling Berprestasi di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.228914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-daur-ulang.md",
+      "title": "Klub Penggemar dan Daur Ulang Tersulit di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.228914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-desain-font.md",
+      "title": "Klub Penggemar Font dan Kasus Huruf yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.228914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-desain-logo.md",
+      "title": "Klub Penggemar dan Logo yang Hampir Membawa Revolusi",
+      "path": "chatgpt/benda/Fans Club/fans-club-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.230541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-dinding-tembok.md",
+      "title": "Klub Pemuja Tembok dan Keanggotaan yang Sulit Dipahami",
+      "path": "chatgpt/benda/Fans Club/fans-club-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.231320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-donasisumbangan.md",
+      "title": "Klub Rahasia Pecinta Kaktus dan Misteri Donasi Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.231829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-dosen-filsafat.md",
+      "title": "Klub Pengagum Dosen dan Keberadaan Kue yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Fans Club/fans-club-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.232376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-drama-berseri.md",
+      "title": "Klub Penggemar dan Misteri Episode yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.232970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-drama-sekolah.md",
+      "title": "Klub Penggemar Rahasia dan Kehebohan Drama Sekolah",
+      "path": "chatgpt/benda/Fans Club/fans-club-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.232970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-drum-alat-musik.md",
+      "title": "Klub Tepuk Tangan dan Kejayaan Drum Terkutuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.232970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ekonomi-global.md",
+      "title": "Klub Fans untuk Ekonomi Global",
+      "path": "chatgpt/benda/Fans Club/fans-club-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.234413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-ensiklopedia.md",
+      "title": "Kekacauan Klub Penggemar dan Ensiklopedia",
+      "path": "chatgpt/benda/Fans Club/fans-club-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.234413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-es-krim.md",
+      "title": "Klub Es Krim dan Rahasia Rasa yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.234413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-es-teh.md",
+      "title": "Klub Rahasia Pecinta Es Teh dan Misteri Tetesan Es",
+      "path": "chatgpt/benda/Fans Club/fans-club-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.235912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-etalase-toko.md",
+      "title": "Klub Pemuja Etalase Toko",
+      "path": "chatgpt/benda/Fans Club/fans-club-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.236552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-fairytaledongeng.md",
+      "title": "Klub Fans Cinderella dan Kekuatan Sepatu Kaca",
+      "path": "chatgpt/benda/Fans Club/fans-club-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.236552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-fenomena-pasang-surut.md",
+      "title": "Klub Penggemar Air Pasang dan Pergumulan dengan Gravitasi",
+      "path": "chatgpt/benda/Fans Club/fans-club-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.237470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-film-berbiaya-murah.md",
+      "title": "Klub Penggemar Paling Setia dan Film yang Hampir Tidak Jadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.237967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-film-kartun.md",
+      "title": "Klub Rahasia Penghitung Episod Kartun",
+      "path": "chatgpt/benda/Fans Club/fans-club-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.238519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-firaun-mesir.md",
+      "title": "Klub Pemuja Firaun dan Misteri Pita Tak Berujung",
+      "path": "chatgpt/benda/Fans Club/fans-club-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.238519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-fosil.md",
+      "title": "Klub Penggemar Fosil dan Misteri Dinosaurus yang Mencurigakan",
+      "path": "chatgpt/benda/Fans Club/fans-club-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.238519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-funitur-jenis-baru.md",
+      "title": "Klub Rahasia Penggemar Sofa Inovatif",
+      "path": "chatgpt/benda/Fans Club/fans-club-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.239916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-galaksi-bintang.md",
+      "title": "Klub Fanatik Pancaran Cahaya",
+      "path": "chatgpt/benda/Fans Club/fans-club-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.239916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-game-komputer.md",
+      "title": "Klub Penggemar Game Paling Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.241588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gang-kecil.md",
+      "title": "Klub Fans dan Gang Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.242591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-garam-himalaya.md",
+      "title": "Klub Penggemar Garam Himalaya dan Konferensi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.242591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gas-mulia.md",
+      "title": "Klub Penggemar Gas Mulia dan Misteri Balon Helium Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.243594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gaun-malam.md",
+      "title": "Gaun Malam dan Pemujaan Misterius di Aula Komunitas",
+      "path": "chatgpt/benda/Fans Club/fans-club-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.243594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Pecinta Jamur dan Seni Membuat Baret dari Daun Pisang",
+      "path": "chatgpt/benda/Fans Club/fans-club-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.244727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-gaya-potongan-rambut.md",
+      "title": "Klub Penggemar dan Potongan Rambut yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.245254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gedung-bertingkat.md",
+      "title": "Konspirasi Lift Lantai 42",
+      "path": "chatgpt/benda/Fans Club/fans-club-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.245948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gelembung-sabun.md",
+      "title": "Klub Sabun dan Fans Paling Setia di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.245948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-geografi.md",
+      "title": "Klub Penggemar Gunung yang Tersesat di Peta",
+      "path": "chatgpt/benda/Fans Club/fans-club-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.246850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-gerakan-lambat.md",
+      "title": "Klub Penggemar Kecepatan Lamban",
+      "path": "chatgpt/benda/Fans Club/fans-club-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.247425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gerhana-bulan.md",
+      "title": "Klub Penggemar yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.247425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-gerimis.md",
+      "title": "Klub Penggemar Gerimis dan Keabadian Payung",
+      "path": "chatgpt/benda/Fans Club/fans-club-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.248600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gitar.md",
+      "title": "Klub Penggemar Gitar dan Revolusi Senar Tak Berguna",
+      "path": "chatgpt/benda/Fans Club/fans-club-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.248600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf yang Mencintai Sand Trap",
+      "path": "chatgpt/benda/Fans Club/fans-club-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.248600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gosip-selebriti.md",
+      "title": "Klub Pengagum Resmi untuk Misteri Selebriti",
+      "path": "chatgpt/benda/Fans Club/fans-club-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.250021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-gunung-berapi.md",
+      "title": "Klub Penggemar Gunung Berapi dan Misteri Asap Mencurigakan",
+      "path": "chatgpt/benda/Fans Club/fans-club-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.250601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-halilintar.md",
+      "title": "Klub Halilintar dan Misteri Suara Guntur di Toilet Umum",
+      "path": "chatgpt/benda/Fans Club/fans-club-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.251153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-halte-bus.md",
+      "title": "Fans Club Halte Bus yang Hampir Tidak Masuk Akal",
+      "path": "chatgpt/benda/Fans Club/fans-club-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.251153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-hantu.md",
+      "title": "Klub Penggemar dan Pertemuan dengan Hantu di Ruang Karaoke",
+      "path": "chatgpt/benda/Fans Club/fans-club-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.252628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-harapan.md",
+      "title": "Klub Penggemar Janitor Fantastis dan Harapan yang Sederhana",
+      "path": "chatgpt/benda/Fans Club/fans-club-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.252628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-harmonika.md",
+      "title": "Klub Fans Misterius dan Harmonika Bertuah",
+      "path": "chatgpt/benda/Fans Club/fans-club-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.253759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-harta-karun.md",
+      "title": "Perburuan Harta Karun Klub Penggemar Pria Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.254334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-helm.md",
+      "title": "Klub Helm Sejati: Revolusi di Balik Pelindung Kepala",
+      "path": "chatgpt/benda/Fans Club/fans-club-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.254884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-hewan-purba.md",
+      "title": "Klub Penggemar Dinosaurus yang Hampir Menghancurkan Ekonomi Lokal",
+      "path": "chatgpt/benda/Fans Club/fans-club-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.254884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-hujan-es.md",
+      "title": "Klub Penggemar Es Batu dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Fans Club/fans-club-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.254884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-hukum-fisika.md",
+      "title": "Klub Penggemar Gravitasi dan Misteri Celana yang Melayang",
+      "path": "chatgpt/benda/Fans Club/fans-club-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.256341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-huruf-huruf-baru-di-alfabet.md",
+      "title": "Klub Fans Huruf Baru dan Revolusi Alfabetik di Kafe N",
+      "path": "chatgpt/benda/Fans Club/fans-club-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.257511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-hutan-lebat.md",
+      "title": "Klub Penggemar yang Tersesat di Hutan Lebat",
+      "path": "chatgpt/benda/Fans Club/fans-club-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.258513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-hutan-yang-lebat.md",
+      "title": "Klub Penggemar yang Hilang di Hutan Tropis",
+      "path": "chatgpt/benda/Fans Club/fans-club-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.258513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-ikan-asin.md",
+      "title": "Klub Fans Ikan Asin dan Misteri Aroma yang Menghilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.259516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ikan-hias.md",
+      "title": "Klub Rahasia Pengagum Ikan Cupang yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Fans Club/fans-club-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.260441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ikan-hiu.md",
+      "title": "Klub Hiu dan Pertemuan yang Sangat Tidak Berbahaya",
+      "path": "chatgpt/benda/Fans Club/fans-club-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.261225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ikan-mas.md",
+      "title": "Klub Fans Ikan Mas dan Rahasia di Balik Kolam Kaca",
+      "path": "chatgpt/benda/Fans Club/fans-club-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.261225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-isi-dompet.md",
+      "title": "Klub Fans Dompet dan Misteri Uang yang Menghilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.262228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-isi-kulkas.md",
+      "title": "Klub Pecinta Kulkas dan Rahasia di Balik Pintu Pendingin",
+      "path": "chatgpt/benda/Fans Club/fans-club-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.262228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-isyarat-tangan.md",
+      "title": "Klub Rahasia Para Penggemar Jempol Kanan",
+      "path": "chatgpt/benda/Fans Club/fans-club-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.263268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-iuran-warga.md",
+      "title": "Klub Penggemar yang Membeli Hujan",
+      "path": "chatgpt/benda/Fans Club/fans-club-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.263268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-jalan-buntu.md",
+      "title": "Klub Penggemar dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Fans Club/fans-club-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.263268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-jasa-pencucian.md",
+      "title": "Klub Pencinta Sabun Berbusa dan Misteri Mesin Cuci Tanpa Akhir",
+      "path": "chatgpt/benda/Fans Club/fans-club-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.264606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-jejak-kaki.md",
+      "title": "Jejak Misterius dan Klub Penggemar Sepatu Ukuran 47",
+      "path": "chatgpt/benda/Fans Club/fans-club-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.265160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-joged-dangdut.md",
+      "title": "Klub Fans Dangdut dan Misteri Joged Tak Berkesudahan",
+      "path": "chatgpt/benda/Fans Club/fans-club-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.265944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-junk-food.md",
+      "title": "Klub Rahasia Penggemar Nugget Ayam",
+      "path": "chatgpt/benda/Fans Club/fans-club-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.265944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kabut-tebal.md",
+      "title": "Kabut Klub Penggemar dan Misteri yang Tidak Sengaja",
+      "path": "chatgpt/benda/Fans Club/fans-club-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.265944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kacamata-baca.md",
+      "title": "Klub Kacamata dan Misteri Lensa Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.267271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kacamata.md",
+      "title": "Klub Kacamata Terhebat di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.267271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kaligrafi.md",
+      "title": "Klub Penggemar Kaligrafi dan Misteri Huruf H",
+      "path": "chatgpt/benda/Fans Club/fans-club-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.268479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kamus.md",
+      "title": "Klub Penggemar Kamus dan Perburuan Definisi Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.268996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kantin-sekolah.md",
+      "title": "Rahasia Sup Misterius dan Klub Penggemar Paling Aneh di Sekolah",
+      "path": "chatgpt/benda/Fans Club/fans-club-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.268996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kantong-baju.md",
+      "title": "Klub Rahasia Pecinta Kantong Baju",
+      "path": "chatgpt/benda/Fans Club/fans-club-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.269922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kapal-karam.md",
+      "title": "Klub Penggemar dan Kapal yang Karam Secara Dramatis",
+      "path": "chatgpt/benda/Fans Club/fans-club-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.269922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kapal-pesiar.md",
+      "title": "Konspirasi di Atas Gelombang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.269922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kapal-selam.md",
+      "title": "Klub Penggemar dan Kapal Selam Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.271361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-karakter-NPC.md",
+      "title": "Klub Penggemar NPC dan Revolusi di Balik Layar",
+      "path": "chatgpt/benda/Fans Club/fans-club-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.271361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kaset-pita.md",
+      "title": "Klub Kaset Pita dan Misteri Lagu yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.271361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-keadaan-distopia.md",
+      "title": "Klub Penggemar Kacang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.273032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-keadaan-utopia.md",
+      "title": "Klub Penggemar Telur Rebus dan Kota Utopia yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.273566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kebahagiaan.md",
+      "title": "Klub Penggemar Keju dan Kebahagiaan yang Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.273566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Kultus Klub Penggemar",
+      "path": "chatgpt/benda/Fans Club/fans-club-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.274776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kebingungan.md",
+      "title": "Segalanya Berantakan di Klub Fans Kaktus Eksotis",
+      "path": "chatgpt/benda/Fans Club/fans-club-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.275303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kebosanan.md",
+      "title": "Klub Penggemar yang Terlalu Fanatik untuk Kebaikan Diri Mereka Sendiri",
+      "path": "chatgpt/benda/Fans Club/fans-club-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.275820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kebun-sayur.md",
+      "title": "Klub Tomat dan Konspirasi Daun Selada",
+      "path": "chatgpt/benda/Fans Club/fans-club-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.275820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kecambah.md",
+      "title": "Klub Penggemar Kecambah dan Revolusi Salad",
+      "path": "chatgpt/benda/Fans Club/fans-club-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.275820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kedinginan.md",
+      "title": "Klub Penggemar dan Pembekuan Imajiner",
+      "path": "chatgpt/benda/Fans Club/fans-club-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.277036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kegalauan.md",
+      "title": "Klub Penggemar Tersesat Dalam Duka",
+      "path": "chatgpt/benda/Fans Club/fans-club-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.277851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kegiatan-merambah-pantai.md",
+      "title": "Klub Penggemar dan Misteri Pasir yang Hilang di Pantai",
+      "path": "chatgpt/benda/Fans Club/fans-club-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.278371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kehabisan-persediaan.md",
+      "title": "Krisis Popcorn Klub Penggemar Aktor Serial Detektif",
+      "path": "chatgpt/benda/Fans Club/fans-club-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.278925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kehausan.md",
+      "title": "Klub Penggemar Air Mineral dan Tragedi Dehidrasi",
+      "path": "chatgpt/benda/Fans Club/fans-club-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.279430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kehidupan-santai.md",
+      "title": "Klub Penggemar Rahasia Teh Hijau dan Kursi Santai",
+      "path": "chatgpt/benda/Fans Club/fans-club-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.279430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kekenyangan.md",
+      "title": "Klub Penggemar yang Kelewat Kenyang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.279430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kelaparan.md",
+      "title": "Klub Penyembah Mangkuk Ramen Tak Terisi",
+      "path": "chatgpt/benda/Fans Club/fans-club-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.280867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kelelawar.md",
+      "title": "Klub Penggemar Kelelawar dan Misteri Sayap Malam",
+      "path": "chatgpt/benda/Fans Club/fans-club-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.280867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kelomanghermit-crab.md",
+      "title": "Perkumpulan Rahasia Penggemar Kelomang dan Rahasia Mereka yang Menggelikan",
+      "path": "chatgpt/benda/Fans Club/fans-club-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.281943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kendang-alat-musik.md",
+      "title": "Klub Kendang dan Kehebohan yang Tidak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.282450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kepanasan.md",
+      "title": "Klub Penggemar yang Terlalu Panas untuk Menyala",
+      "path": "chatgpt/benda/Fans Club/fans-club-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.283031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kepiting.md",
+      "title": "Kepiting, Klub Penggemar, dan Krisis Kolektif",
+      "path": "chatgpt/benda/Fans Club/fans-club-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.283031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Penggemar Kerang dan Misteri di Balik Cangkangnya",
+      "path": "chatgpt/benda/Fans Club/fans-club-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.283971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-keripik.md",
+      "title": "Konvensi Fans Club dan Misteri Keripik Rasa Mustahil",
+      "path": "chatgpt/benda/Fans Club/fans-club-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.284900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kerupuk.md",
+      "title": "Klub Penggemar Kerupuk Renyah Persatuan",
+      "path": "chatgpt/benda/Fans Club/fans-club-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.284900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kesepian.md",
+      "title": "Klub Pengagum Bangku Kosong",
+      "path": "chatgpt/benda/Fans Club/fans-club-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.285947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kisah-petualangan.md",
+      "title": "Klub Penggemar Terkutuk dan Misteri Kereta Api yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.286411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kliping-berita.md",
+      "title": "Klub Penggemar dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.286411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-koboi.md",
+      "title": "Klub Koboi Terakhir di Tengah Kota",
+      "path": "chatgpt/benda/Fans Club/fans-club-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.287412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-koleksi-perangko.md",
+      "title": "Klub Penggemar Perangko dan Misteri Seharga Dua Puluh Lima Rupiah",
+      "path": "chatgpt/benda/Fans Club/fans-club-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.287412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kombinasi-warna.md",
+      "title": "Klub Fans dan Dilema Warna yang Mengguncang Dunia (Secara Lokal)",
+      "path": "chatgpt/benda/Fans Club/fans-club-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.287412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-komputer-kuantum.md",
+      "title": "Fans Club Komputer Kuantum dan Misteri Teh Hangat",
+      "path": "chatgpt/benda/Fans Club/fans-club-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.288869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kopi-instan.md",
+      "title": "Klub Kopi Instan dan Misteri Keanggotaan Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.288869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kosmetik.md",
+      "title": "Klub Rahasia Penggemar Lipstik dan Konspirasi Lip Gloss",
+      "path": "chatgpt/benda/Fans Club/fans-club-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.290442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kota-bawah-tanah.md",
+      "title": "Klub Penggemar Paling Rahasia di Dunia Bawah",
+      "path": "chatgpt/benda/Fans Club/fans-club-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.290950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kriteria-barang-mewah.md",
+      "title": "Klub Pengagum Barang yang Tidak Mungkin",
+      "path": "chatgpt/benda/Fans Club/fans-club-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.291445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kuda-terbang.md",
+      "title": "Klub Penggemar dan Misteri Kuda Terbang",
+      "path": "chatgpt/benda/Fans Club/fans-club-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.291932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kuliner-ekstrim.md",
+      "title": "Klub Penggemar Lalat Panggang dan Revolusi Rasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.292435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kunang-kunang.md",
+      "title": "Klub Kunang-Kunang dan Penemuan Hebat yang Tak Hebat",
+      "path": "chatgpt/benda/Fans Club/fans-club-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.293266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-kura-kura.md",
+      "title": "Klub Eksklusif Penyu Tercepat di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.293266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-kursi-yg-nyaman.md",
+      "title": "Klub Rahasia Kursi Empuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.293266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-lagu-pengantar-tidur.md",
+      "title": "Klub Penggemar Goyang-Goyang dan Misteri Lullaby",
+      "path": "chatgpt/benda/Fans Club/fans-club-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.294797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lampu-hemat-energi.md",
+      "title": "Klub Lampu Hemat Energi dan Kekacauan di Balik Popularitasnya",
+      "path": "chatgpt/benda/Fans Club/fans-club-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.295280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-lapangan-kosong.md",
+      "title": "Klub Penggemar Setia dan Lapangan yang Tak Pernah Terisi",
+      "path": "chatgpt/benda/Fans Club/fans-club-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.295280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-lauk-pauk.md",
+      "title": "Klub Rahasia Pecinta Sayur Asem",
+      "path": "chatgpt/benda/Fans Club/fans-club-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.296190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-laut-dalam.md",
+      "title": "Klub Penggemar Tuna Raksasa dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Fans Club/fans-club-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.296691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lelucon.md",
+      "title": "Klub Penggemar Paling Serius Sedunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.297199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lemari-besi.md",
+      "title": "Klub Fans dan Lemari Besi Penuh Misteri",
+      "path": "chatgpt/benda/Fans Club/fans-club-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.297199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-libur-panjang.md",
+      "title": "Klub Penggemar dan Misteri Libur Panjang",
+      "path": "chatgpt/benda/Fans Club/fans-club-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.297199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lorong-bawah-tanah.md",
+      "title": "Klub Penggemar Rahasia dan Lorong Bawah Tanah yang Tidak Seberapa Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.298450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-lukisan-abstrak.md",
+      "title": "Fans Club dan Misteri Warna-Warna Tanpa Nama",
+      "path": "chatgpt/benda/Fans Club/fans-club-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.298450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lukisan-gua.md",
+      "title": "Klub Penggemar Paling Bersejarah di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.299676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lumba-lumba.md",
+      "title": "Klub Penggemar dan Konferensi Lumba-Lumba",
+      "path": "chatgpt/benda/Fans Club/fans-club-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.300102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-lupa.md",
+      "title": "Klub Penggemar Penggemar Klub",
+      "path": "chatgpt/benda/Fans Club/fans-club-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.300588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-makan.md",
+      "title": "Klub Pecinta Kuliner Misterius dan Pizza yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Fans Club/fans-club-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.301074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-makanan-fermentasi.md",
+      "title": "Klub Fans Tempe Level Dewa",
+      "path": "chatgpt/benda/Fans Club/fans-club-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.301595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-mandi.md",
+      "title": "Klub Mandi Rutin Ibu-Ibu Perkasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.302378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-manusia-masa-depan.md",
+      "title": "Klub Penggemar Paling Populer di Tahun 2407",
+      "path": "chatgpt/benda/Fans Club/fans-club-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.302378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-manusia-purba.md",
+      "title": "Klub Penggemar Gua dan Misteri Sisa Dinosaurus",
+      "path": "chatgpt/benda/Fans Club/fans-club-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.303379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-marketing.md",
+      "title": "Klub Rahasia Penggemar Sabun dan Strategi Pemasaran Paling Jenius",
+      "path": "chatgpt/benda/Fans Club/fans-club-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.303379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-martabak.md",
+      "title": "Klub Penggemar Martabak yang Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.304400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-mata-uang-kuno.md",
+      "title": "Klub Kolektor Dinar dan Drama di Balik Kursi Plastik",
+      "path": "chatgpt/benda/Fans Club/fans-club-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.304400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-matahari-terbenam.md",
+      "title": "Klub Senja Paling Eksklusif di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.305586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-matahari-terbit.md",
+      "title": "Klub Pengagum Matahari Pagi",
+      "path": "chatgpt/benda/Fans Club/fans-club-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.306088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-matematika.md",
+      "title": "Klub Pecinta Bilangan Prima dan Misteri Sandwich Keju",
+      "path": "chatgpt/benda/Fans Club/fans-club-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.306088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-memasak.md",
+      "title": "Klub Penggemar Piring Kosong",
+      "path": "chatgpt/benda/Fans Club/fans-club-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.306983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-membaca-terbalik.md",
+      "title": "Klub Penggemar Penulis Misterius yang Membaca Terbalik",
+      "path": "chatgpt/benda/Fans Club/fans-club-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.306983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-membaca.md",
+      "title": "Klub Pembaca Buku Tercepat di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.306983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-mengantuk.md",
+      "title": "Klub Tidur Siang dan Rahasia Dunia yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.308494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-mengetik.md",
+      "title": "Klub Ketikan dan Misteri Keyboard yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.308494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-menguap-ngantuk.md",
+      "title": "Klub Penguap Nasional dan Misteri Piala Kopi Raksasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.309495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-mental-baja.md",
+      "title": "Klub Mental Baja dan Kursi Favorit yang Dipertaruhkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.310000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-mikroskop.md",
+      "title": "Klub Mikroskop dengan Visi yang Terlalu Besar",
+      "path": "chatgpt/benda/Fans Club/fans-club-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.310489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-mimpi-buruk.md",
+      "title": "Klub Penggemar dan Malam yang (Tidak) Terlupakan",
+      "path": "chatgpt/benda/Fans Club/fans-club-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.310972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-mimpi.md",
+      "title": "Klub Penggemar Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.311464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-miniatur-hewan-plastik.md",
+      "title": "Klub Rahasia Kolektor Miniatur Terbesar di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.311955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Pecinta Air Mineral Hangat",
+      "path": "chatgpt/benda/Fans Club/fans-club-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.311955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-minuman-soda.md",
+      "title": "Klub Rahasia Pecinta Soda dan Misteri Gelembung Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.311955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-minyak-angin.md",
+      "title": "Klub Peminat Minyak Angin dan Misteri Aroma Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.313373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-monitor-CRT-hitam-putih.md",
+      "title": "Klub Rahasia Para Pengagum Monitor CRT",
+      "path": "chatgpt/benda/Fans Club/fans-club-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.314377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-msg-monosodium-glutamat.md",
+      "title": "Klub Rahasia Penggemar MSG",
+      "path": "chatgpt/benda/Fans Club/fans-club-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.315012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-mumi-mesir.md",
+      "title": "Klub Pecinta Firaun dan Misteri Pita Kain Lenyap",
+      "path": "chatgpt/benda/Fans Club/fans-club-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.315012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-musik-instrumental.md",
+      "title": "Klub Penggemar Klarinet dan Misteri Not-Not Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.316020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-musim-gugur.md",
+      "title": "Klub Daun Gugur dan Misteri Fans Fanatik",
+      "path": "chatgpt/benda/Fans Club/fans-club-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.316674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-nada-musik.md",
+      "title": "Klub Nada Minor dan Konspirasi Bunyi",
+      "path": "chatgpt/benda/Fans Club/fans-club-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.317243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-nafsu-makan.md",
+      "title": "Klub Penggemar Kentang Goreng Termahal di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.317243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-nasi.md",
+      "title": "Klub Penggemar Nasi dan Konspirasi Misterius di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Fans Club/fans-club-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.318382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-naskah-kuno.md",
+      "title": "Klub Pecinta Naskah Kuno dan Misteri Sup Ayam Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.318382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-nelayan.md",
+      "title": "Klub Penggemar Sirip Emas dan Misteri Jaring Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.319387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-nostalgia.md",
+      "title": "Klub Nostalgia dan Rahasia Celengan Kucing",
+      "path": "chatgpt/benda/Fans Club/fans-club-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.320126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-novel-klasik.md",
+      "title": "Klub Pecinta Novel yang Hampir Membakar Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.320697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-obat-batuk-sirup.md",
+      "title": "Klub Penggemar Obat Batuk Sirup dan Misteri Keberadaan Rasanya",
+      "path": "chatgpt/benda/Fans Club/fans-club-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.321217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-obat-nyamuk.md",
+      "title": "Klub Penggemar Tertutup dan Obat Nyamuk Revolusioner",
+      "path": "chatgpt/benda/Fans Club/fans-club-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.321770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-olahraga-tinju.md",
+      "title": "Klub Tinju dan Misteri Pita Merah",
+      "path": "chatgpt/benda/Fans Club/fans-club-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.322281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-otak-yang-cerdas.md",
+      "title": "Klub Penggemar Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.322281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Klub Penggemar Semangat dan Lomba Siput Tercepat di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.323417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-papan-reklame.md",
+      "title": "Klub Penggemar Papan Reklame yang Penuh Dedikasi",
+      "path": "chatgpt/benda/Fans Club/fans-club-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.323951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-paracetamol.md",
+      "title": "Klub Paracetamol dan Konspirasi Pil Penghilang Sakit",
+      "path": "chatgpt/benda/Fans Club/fans-club-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.324453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pasar-tradisional.md",
+      "title": "Klub Fans dan Misteri Semangka Pasar Tradisional",
+      "path": "chatgpt/benda/Fans Club/fans-club-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.324950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pedang-plastik.md",
+      "title": "Perang Fans Club dan Pedang Plastik",
+      "path": "chatgpt/benda/Fans Club/fans-club-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.325500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pejalan-kaki.md",
+      "title": "Kongres Nasional Fans Club Bertemu Pejalan Kaki Tersesat",
+      "path": "chatgpt/benda/Fans Club/fans-club-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.326063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pelangi-sore.md",
+      "title": "Klub Pengagum Pelangi Sore dan Misteri Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.326063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pembaca-berita.md",
+      "title": "Klub Fans Pembaca Berita dan Misteri Jas Hujan Biru",
+      "path": "chatgpt/benda/Fans Club/fans-club-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.326063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-penemuan-bersejarah.md",
+      "title": "Klub Fanatik Pemuja Garpu dan Misteri Fosil Raksasa",
+      "path": "chatgpt/benda/Fans Club/fans-club-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.327420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pengetahuan-trivia.md",
+      "title": "Klub Trivia Rahasia yang Menguasai Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.328240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-penggemukan-ternak.md",
+      "title": "Klub Penggemar dan Misteri Bobot Sapi",
+      "path": "chatgpt/benda/Fans Club/fans-club-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.328753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-penghuni-apartemen.md",
+      "title": "Klub Fans dan Misteri Penghuni Apartemen",
+      "path": "chatgpt/benda/Fans Club/fans-club-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.328753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-penghuni-gua.md",
+      "title": "Klub Penggemar dan Penghuni Gua yang Antusias",
+      "path": "chatgpt/benda/Fans Club/fans-club-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.329683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-penjual-kaki-lima.md",
+      "title": "Klub Fans dan Misteri Bakso Abadi",
+      "path": "chatgpt/benda/Fans Club/fans-club-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.330245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-penyakit-karangan.md",
+      "title": "Klub Penyintas Sindrom Bantal Kosong",
+      "path": "chatgpt/benda/Fans Club/fans-club-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.330245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-penyu.md",
+      "title": "Klub Penggemar Penyu dan Misteri Tempurung Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.330245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-perang-makanan.md",
+      "title": "Klub Rahasia Penggemar Pudding dan Pertempuran Epik di Kantin",
+      "path": "chatgpt/benda/Fans Club/fans-club-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.331831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-perayaan-tahun-baru.md",
+      "title": "Klub Penggemar Paling Serius di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.332386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan dan Fans Club Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.332386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-perbaikan-rumah.md",
+      "title": "Klub Penggemar dan Paku yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.333394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Fans Club yang Nyaris Epik",
+      "path": "chatgpt/benda/Fans Club/fans-club-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.333394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-perikanan.md",
+      "title": "Klub Penggemar Ikan Mas dan Kompetisi yang Mengguncang Kota",
+      "path": "chatgpt/benda/Fans Club/fans-club-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.334401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-perisa-makanan-buatan.md",
+      "title": "Klub Rahasia Pencicip Rasa Buatan",
+      "path": "chatgpt/benda/Fans Club/fans-club-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.335445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-perjalaman-antariksa.md",
+      "title": "Klub Penggemar Kapten Roket dan Perjalanan Menuju Planet Ladida",
+      "path": "chatgpt/benda/Fans Club/fans-club-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.336631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-perjalanan-darat.md",
+      "title": "Fans Club dan Misi Rahasia ke Kota Kentang",
+      "path": "chatgpt/benda/Fans Club/fans-club-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.336631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-perjalanan-laut.md",
+      "title": "Klub Penggemar Kapal Pesiar dan Misteri Tanaman Air yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.337642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-perjalanan-udara.md",
+      "title": "Klub Penggemar Pemburu Kursi Dekat Jendela",
+      "path": "chatgpt/benda/Fans Club/fans-club-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.338062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-permainan-kartu.md",
+      "title": "Klub Kartu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.338576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-permainan-sulap.md",
+      "title": "Klub Penggemar dan Trik Sulap yang Terlalu Jenius",
+      "path": "chatgpt/benda/Fans Club/fans-club-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.339067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-permainan-ular-tangga.md",
+      "title": "Klub Tangga Fansatik dan Strategi Revolusi Ular",
+      "path": "chatgpt/benda/Fans Club/fans-club-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.339067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-permen-coklat.md",
+      "title": "Klub Penggemar Coklat dan Misteri Rasa Baru",
+      "path": "chatgpt/benda/Fans Club/fans-club-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.340068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-permen-rasa-baru.md",
+      "title": "Klub Rasa dan Misteri Permen Warna Abu-Abu",
+      "path": "chatgpt/benda/Fans Club/fans-club-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.341082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-persaingan-antar-kementrian.md",
+      "title": "Klub Fans Rahasia dan Perang Celoteh Kementerian",
+      "path": "chatgpt/benda/Fans Club/fans-club-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.341521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Rahasia Penggemar Kelinci Bebek",
+      "path": "chatgpt/benda/Fans Club/fans-club-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.342012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Klub Peminat Kentang dan Mangga: Sebuah Revolusi Botani yang Tak Terduga",
+      "path": "chatgpt/benda/Fans Club/fans-club-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.342012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pesawat-antik.md",
+      "title": "Klub Rahasia Penggemar Pesawat Antik dan Misteri Kopi Luwak",
+      "path": "chatgpt/benda/Fans Club/fans-club-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.342926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pesta-tidak-jelas.md",
+      "title": "Klub Penggemar yang Berakhir di Taman Hiburan Kosong",
+      "path": "chatgpt/benda/Fans Club/fans-club-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.343414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-peta-dunia.md",
+      "title": "Klub Fans dan Misteri Peta Dunia yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.343414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-petir-menyambar.md",
+      "title": "Klub Petir dan Rahasia Tersambar",
+      "path": "chatgpt/benda/Fans Club/fans-club-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.344416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-piano.md",
+      "title": "Simfoni Kekacauan di Klub Fans Piano",
+      "path": "chatgpt/benda/Fans Club/fans-club-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.344416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pikiran.md",
+      "title": "Klub Pikiran Bertemu Tuhan Penulis",
+      "path": "chatgpt/benda/Fans Club/fans-club-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.344416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pintu-gerbang.md",
+      "title": "Klub Gerbang Sempurna",
+      "path": "chatgpt/benda/Fans Club/fans-club-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.345991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-piring-terbang.md",
+      "title": "Klub Fans UFO dan Kontroversi Piring Terbang",
+      "path": "chatgpt/benda/Fans Club/fans-club-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.346569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pisau.md",
+      "title": "Klub Pisau dan Keajaiban Salad Buah",
+      "path": "chatgpt/benda/Fans Club/fans-club-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.347075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pistol-air.md",
+      "title": "Klub Rahasia Penyemprot Air Nasional",
+      "path": "chatgpt/benda/Fans Club/fans-club-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.347643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pizza.md",
+      "title": "Klub Penggemar Pizza dan Misteri Rasa Keju yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.348426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-plester-luka.md",
+      "title": "Klub Fans Plester Luka: Sebuah Fenomena yang Membingungkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.348426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-pohon-tertinggi.md",
+      "title": "Klub Penggemar Pohon yang Tumbuh Lebih Tinggi dari Harapan",
+      "path": "chatgpt/benda/Fans Club/fans-club-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.349647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-politik-nasional.md",
+      "title": "Komisi Politik Nasional dan Fans Club Paling Gila di Negara Ini",
+      "path": "chatgpt/benda/Fans Club/fans-club-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.349647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pomade.md",
+      "title": "Klub Rahasia Penggemar Pomade",
+      "path": "chatgpt/benda/Fans Club/fans-club-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.350816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Fans Club yang Terlalu Gigih",
+      "path": "chatgpt/benda/Fans Club/fans-club-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.350816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-printer-makanan-3D.md",
+      "title": "Klub Fans dan Revolusi Printer Makanan 3D",
+      "path": "chatgpt/benda/Fans Club/fans-club-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.352156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-procrastination.md",
+      "title": "Klub Penggemar yang Tidak Pernah Bertemu",
+      "path": "chatgpt/benda/Fans Club/fans-club-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.352156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-protein-shake.md",
+      "title": "Klub Protein Shake dan Misteri Bubuk Ajaib",
+      "path": "chatgpt/benda/Fans Club/fans-club-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.353104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-pupuk-kandang.md",
+      "title": "Klub Penggemar dan Aroma Kesetiaan",
+      "path": "chatgpt/benda/Fans Club/fans-club-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.353697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-putri-duyung.md",
+      "title": "Klub Penggemar dan Kemelut Sirip Tersembunyi",
+      "path": "chatgpt/benda/Fans Club/fans-club-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.353697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rakit.md",
+      "title": "Klub Penggemar Rakit dan Misteri Sungai Terkutuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.354819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-rambu-lalu-lintas-baru.md",
+      "title": "Klub Fans dan Misteri Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Fans Club/fans-club-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.354819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-rambut-palsu.md",
+      "title": "Klub Penggemar dan Revolusi Rambut Palsu",
+      "path": "chatgpt/benda/Fans Club/fans-club-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.354819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ramuan-minuman.md",
+      "title": "Klub Teh Rasa Kemenangan",
+      "path": "chatgpt/benda/Fans Club/fans-club-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.356513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-ransum-makanan.md",
+      "title": "Klub Penggemar Ransum Ayam Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.357087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rasa-malas.md",
+      "title": "Klub Penggemar Sofa Nasional",
+      "path": "chatgpt/benda/Fans Club/fans-club-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.357087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-rasa-penasaran.md",
+      "title": "Klub Penggemar Misterius dan Salad yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.358068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rasi-bintang.md",
+      "title": "Klub Penggemar Zodiak dan Misteri Hilangnya Kursi Rasi Bintang",
+      "path": "chatgpt/benda/Fans Club/fans-club-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.358068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rawa-yang-seram.md",
+      "title": "Klub Penggemar dan Misteri Rawa yang Menyedihkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.359064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rejeki-nomplok.md",
+      "title": "Klub Penggemar dan Rahasia Uang Jatuh dari Langit",
+      "path": "chatgpt/benda/Fans Club/fans-club-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.359064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-reklamasi-pantai.md",
+      "title": "Klub Penggemar Pasir dan Misteri Reklamasi Pantai",
+      "path": "chatgpt/benda/Fans Club/fans-club-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.359064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rempah-rempah.md",
+      "title": "Klub Penggemar Pala dan Kekacauan di Kota Rempah",
+      "path": "chatgpt/benda/Fans Club/fans-club-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.360667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-rental-kendaraan-aneh.md",
+      "title": "Klub Eksklusif untuk Penyewa Kendaraan Paling Absurd",
+      "path": "chatgpt/benda/Fans Club/fans-club-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.361226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-resep-nenek.md",
+      "title": "Klub Rahasia Penggemar Resep Nenek",
+      "path": "chatgpt/benda/Fans Club/fans-club-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.361794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-restoran.md",
+      "title": "Klub Penggemar dan Restoran yang Tak Sepenuhnya Nyata",
+      "path": "chatgpt/benda/Fans Club/fans-club-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.361794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-ribuan-akun-gmail.md",
+      "title": "Klub Fans Misterius dan 10.000 Gmail yang Tak Terbendung",
+      "path": "chatgpt/benda/Fans Club/fans-club-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.362796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-robot.md",
+      "title": "Klub Robot dan Misteri Penggemar Nomor 47",
+      "path": "chatgpt/benda/Fans Club/fans-club-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.362796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rumah-kosong.md",
+      "title": "Klub Penggemar dan Rumah Kosong yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Fans Club/fans-club-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.362796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-rusa.md",
+      "title": "Klub Fans Rusa yang Terlalu Serius",
+      "path": "chatgpt/benda/Fans Club/fans-club-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.364208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sambal-pedas.md",
+      "title": "Klub Rahasia Penggemar Sambal Pedas",
+      "path": "chatgpt/benda/Fans Club/fans-club-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.364208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Klub Penggemar Samurai dan Misteri Pedang Terakhir",
+      "path": "chatgpt/benda/Fans Club/fans-club-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.364208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-sarung-tangan.md",
+      "title": "Klub Penggemar dan Misteri Sarung Tangan Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.365682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-science-fiction.md",
+      "title": "Klub Penggemar untuk Alien yang Tidak Mau Terkenal",
+      "path": "chatgpt/benda/Fans Club/fans-club-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.366211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sejarah.md",
+      "title": "Klub Penggemar Napoleon yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Fans Club/fans-club-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.366738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-sekolah-bagi-calon-supervillain.md",
+      "title": "Klub Penggemar dan Sekolah Supervillain",
+      "path": "chatgpt/benda/Fans Club/fans-club-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.367352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-selfie.md",
+      "title": "Klub Selfie dan Serikat Penggemar Burung Kepodang",
+      "path": "chatgpt/benda/Fans Club/fans-club-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.367909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-semak-belukar.md",
+      "title": "Klub Semak Belukar dan Misteri Penggemar Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.368456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-semboyan-perusahaan.md",
+      "title": "Klub Fans Semboyan Perusahaan dan Spanduk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.368456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-senapan-mainan.md",
+      "title": "Klub Rahasia Pecinta Senapan Mainan yang Hampir Menguasai Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.368456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-seniman-jalanan.md",
+      "title": "Klub Penggemar Bunga Melati dan Seniman Jalanan Paling Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.370082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sepatu-berhak-tinggi.md",
+      "title": "Klub Sepatu yang Menginjak Ambisi",
+      "path": "chatgpt/benda/Fans Club/fans-club-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.370590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sepatu-roda.md",
+      "title": "Klub Fans Sepatu Roda Terhebat di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.371100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-sepeda-onthel.md",
+      "title": "Klub Sepeda Onthel Penuh Misteri",
+      "path": "chatgpt/benda/Fans Club/fans-club-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.371670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-serangan-hama.md",
+      "title": "Klub Lebah dan Misteri Kecoak yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Fans Club/fans-club-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.372210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-serangga.md",
+      "title": "Klub Penggemar Kumbang yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Fans Club/fans-club-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.372210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-siaran-radio.md",
+      "title": "Klub Fanatik Radio dan Kompetisi Nama Paling Membosankan",
+      "path": "chatgpt/benda/Fans Club/fans-club-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.372210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sinar-laser.md",
+      "title": "Klub Fans dan Komplotan Laser di Balik Panggung",
+      "path": "chatgpt/benda/Fans Club/fans-club-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.373688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-singkongubi.md",
+      "title": "Klub Rahasia Penggemar Singkong",
+      "path": "chatgpt/benda/Fans Club/fans-club-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.373688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sinyal-asap.md",
+      "title": "Klub Penggemar yang Sangat Tergila-Gila dan Sinyal Asap yang Sangat Salah Arah",
+      "path": "chatgpt/benda/Fans Club/fans-club-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.373688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sirkus.md",
+      "title": "Klub Penggemar Badut dengan Perjanjian Rahasia",
+      "path": "chatgpt/benda/Fans Club/fans-club-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.375404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sistem-operasi-DOS.md",
+      "title": "Klub Penggemar DOS dan Misteri Keyboard yang Menghilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.375404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sketsa-wajah.md",
+      "title": "Klub Penggemar dan Kasus Hidung yang Menghilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.376502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-skripsi-mahasiswa.md",
+      "title": "Klub Fans dan Krisis Skripsi",
+      "path": "chatgpt/benda/Fans Club/fans-club-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.377004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-soto-jenis-baru.md",
+      "title": "Klub Penggemar Soto dan Misteri Kuah Ungu",
+      "path": "chatgpt/benda/Fans Club/fans-club-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.377525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sound-effects.md",
+      "title": "Klub Penggemar Efek Suara Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.378055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-spidol-warna.md",
+      "title": "Klub Spidol Warna dan Kejayaan yang Tak Disangka",
+      "path": "chatgpt/benda/Fans Club/fans-club-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.378055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-studi-tur-murid-murid-SD.md",
+      "title": "Klub Penggemar Misterius dan Petualangan SD",
+      "path": "chatgpt/benda/Fans Club/fans-club-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.379135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-suara-atau-jejak-hewan.md",
+      "title": "Klub Penggemar dengan Jejak Misterius",
+      "path": "chatgpt/benda/Fans Club/fans-club-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.379630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-suara-bising.md",
+      "title": "Klub Kebisingan dan Misteri Akustik",
+      "path": "chatgpt/benda/Fans Club/fans-club-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.379630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-suara-jangkrik.md",
+      "title": "Klub Penggemar dan Misteri Jangkrik Berbisik",
+      "path": "chatgpt/benda/Fans Club/fans-club-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.379630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-sumber-energi.md",
+      "title": "Klub Fans Listrik dan Misteri Energi yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.381112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sumpit.md",
+      "title": "Persekutuan Misterius Penggemar Sumpit",
+      "path": "chatgpt/benda/Fans Club/fans-club-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.381755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-sungai.md",
+      "title": "Klub Penggemar dan Misteri Aliran Sungai",
+      "path": "chatgpt/benda/Fans Club/fans-club-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.381755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-sunyi-senyap.md",
+      "title": "Klub Penggemar yang Sunyi",
+      "path": "chatgpt/benda/Fans Club/fans-club-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.381755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-supermarket.md",
+      "title": "Klub Penggemar dan Revolusi Keranjang Belanja",
+      "path": "chatgpt/benda/Fans Club/fans-club-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.383138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-supernova-bintang.md",
+      "title": "Klub Pemuja Bintang dan Supernova yang Kelewat Terlalu",
+      "path": "chatgpt/benda/Fans Club/fans-club-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.383138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-surat-dalam-botol.md",
+      "title": "Klub Pengagum Kode Rahasia dan Surat dalam Botol",
+      "path": "chatgpt/benda/Fans Club/fans-club-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.384151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-surplus-panen.md",
+      "title": "Klub Penggemar Semangka dan Krisis Gudang Terlalu Penuh",
+      "path": "chatgpt/benda/Fans Club/fans-club-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.384727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-suvenir-wisata.md",
+      "title": "Klub Penggemar Suvenir Terburuk Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.384727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-taman-bunga-liar.md",
+      "title": "Klub Penggemar dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Fans Club/fans-club-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.385730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tambak-ikan.md",
+      "title": "Klub Penggemar dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Fans Club/fans-club-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.385730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tanaman-karnivora.md",
+      "title": "Klub Penggemar Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Fans Club/fans-club-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.385730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tanaman-langka.md",
+      "title": "Klub Pecinta Tanaman Langka dan Misteri Bunga yang Tidak Mau Mekar",
+      "path": "chatgpt/benda/Fans Club/fans-club-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.386982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Klub Rahasia Pecinta Tomat Supernova",
+      "path": "chatgpt/benda/Fans Club/fans-club-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.386982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-tanda-baca-tambahan.md",
+      "title": "Klub Titik Dua dan Tanda Baca yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.386982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tanda-tangan.md",
+      "title": "Klub Penggemar dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.388395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-tarian-hujan.md",
+      "title": "Klub Tarian Hujan dan Kaus Oblong Bertanda Tangan",
+      "path": "chatgpt/benda/Fans Club/fans-club-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.389006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tas-belanja.md",
+      "title": "Klub Fans Rahasia dan Tas Belanja Bermotif Alpukat",
+      "path": "chatgpt/benda/Fans Club/fans-club-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.389006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tata-bahasa.md",
+      "title": "Klub Eksklusif Pecinta Kata Yang Salah Tempat",
+      "path": "chatgpt/benda/Fans Club/fans-club-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.389916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-teka-teki.md",
+      "title": "Klub Penggemar dan Misteri Air Mineral",
+      "path": "chatgpt/benda/Fans Club/fans-club-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.389916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-telegram.md",
+      "title": "Klub Penggemar yang Terjebak di Grup Telegram",
+      "path": "chatgpt/benda/Fans Club/fans-club-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.389916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-telepati.md",
+      "title": "Klub Telepathic Kacang Jempol",
+      "path": "chatgpt/benda/Fans Club/fans-club-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.391299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-telur-mata-sapi.md",
+      "title": "Klub Rahasia Telur Mata Sapi",
+      "path": "chatgpt/benda/Fans Club/fans-club-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.391299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tenaga-nuklir.md",
+      "title": "Klub Penggemar Reaktor Nuklir dan Kompetisi Paling Tidak Rasional di Dunia",
+      "path": "chatgpt/benda/Fans Club/fans-club-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.392399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-teropong.md",
+      "title": "Klub Pengamat yang Tergila-Gila",
+      "path": "chatgpt/benda/Fans Club/fans-club-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.392399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tersandung.md",
+      "title": "Klub Penggemar yang Tersandung oleh Keadaan",
+      "path": "chatgpt/benda/Fans Club/fans-club-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.392399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-tidur.md",
+      "title": "Kegilaan Seminar Tidur Klub Penggemar Tidur Nasional",
+      "path": "chatgpt/benda/Fans Club/fans-club-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.393874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-toko-buku-loak.md",
+      "title": "Klub Penggemar Buku Langka dan Misteri Toko Buku Loak",
+      "path": "chatgpt/benda/Fans Club/fans-club-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.393874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-tokoh-figuran.md",
+      "title": "Klub Penggemar Tokoh Figuran Yang Tidak Disangka",
+      "path": "chatgpt/benda/Fans Club/fans-club-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.394770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Klub Tombol Setuju dan Keabsurdan Demokrasi Digital",
+      "path": "chatgpt/benda/Fans Club/fans-club-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.394770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-traktiran.md",
+      "title": "Traktiran Paling Tidak Masuk Akal dalam Sejarah Fans Club",
+      "path": "chatgpt/benda/Fans Club/fans-club-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.395797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-traktor.md",
+      "title": "Traktor dan Kultus Penggemar Paling Absurd di Desa Tertinggal",
+      "path": "chatgpt/benda/Fans Club/fans-club-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.395797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-trenggiling.md",
+      "title": "Klub Penggemar Trenggiling dan Misteri Serbuk Kuning",
+      "path": "chatgpt/benda/Fans Club/fans-club-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.395797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-tulisan-sandi.md",
+      "title": "Klub Penggemar dan Misteri Pesan Rahasia di Balik Tempe Goreng",
+      "path": "chatgpt/benda/Fans Club/fans-club-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.397184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-turis-dari-planet-lain.md",
+      "title": "Klub Penggemar dan Turis Planet Zog",
+      "path": "chatgpt/benda/Fans Club/fans-club-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.397184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-udara-pegunungan.md",
+      "title": "Klub Fans yang Menyebabkan Krisis Oksigen Pegunungan",
+      "path": "chatgpt/benda/Fans Club/fans-club-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.398424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-ukiran-tangan.md",
+      "title": "Klub Penggemar Ukiran Tangan dan Kasus Papan Kayu Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.398946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-vampir.md",
+      "title": "Klub Penggemar Malam Hari",
+      "path": "chatgpt/benda/Fans Club/fans-club-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.399523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-vitamin-C.md",
+      "title": "Klub Jeruk yang Penuh Vitamin",
+      "path": "chatgpt/benda/Fans Club/fans-club-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.400072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-waktu.md",
+      "title": "Klub Penggemar Waktu dan Piala Jam Pasir",
+      "path": "chatgpt/benda/Fans Club/fans-club-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.400599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-warung-pojok.md",
+      "title": "Perang Teh Tarik di Warung Pojok",
+      "path": "chatgpt/benda/Fans Club/fans-club-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.401144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Penggemar Aneh dan Seekor Manusia Jadi-Anjing",
+      "path": "chatgpt/benda/Fans Club/fans-club-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.401144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-wisata-alam.md",
+      "title": "Klub Penggemar dan Misteri Sepatu Bot yang Hilang",
+      "path": "chatgpt/benda/Fans Club/fans-club-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.402442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "fans-club-wisata-kota.md",
+      "title": "Klub Penggemar Paling Ambisius di Dunia Wisata",
+      "path": "chatgpt/benda/Fans Club/fans-club-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.402442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-zebra.md",
+      "title": "Klub Penggemar Zebra dan Konspirasi Garis Hitam-Putih",
+      "path": "chatgpt/benda/Fans Club/fans-club-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.403443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans-club-zombie.md",
+      "title": "Klub Penggemar Zombie yang Salah Paham",
+      "path": "chatgpt/benda/Fans Club/fans-club-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:30.403443+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1788,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1788,
+  "lastUpdated": "2025-05-09T03:21:19.473537+00:00"
+}

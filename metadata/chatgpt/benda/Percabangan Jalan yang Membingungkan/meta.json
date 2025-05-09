@@ -1,0 +1,3512 @@
+{
+  "name": "Percabangan Jalan yang Membingungkan",
+  "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan",
+  "files": [
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Ayam.md",
+      "title": "Misteri Jalan Buntu dan Ayam yang Selalu Menyeberang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.738329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Balon-Udara.md",
+      "title": "Misteri Balon Udara dan Jalan yang Terlalu Banyak Percabangannya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.738329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Ban-Bekas.md",
+      "title": "Petualangan di Jalan Buntu yang Tak Pernah Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.738329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Jalan Raya Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.739806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Batu-Bata.md",
+      "title": "Misteri Jalan-Jalan Yang Tidak Pernah Saling Bertemu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.739806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Bawang-Putih.md",
+      "title": "Jalan yang Berbau Bawang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.741077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Bebek.md",
+      "title": "Bebek dan Misteri Jalan Raya Spiral",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.741571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Beras.md",
+      "title": "Jalan Berliku dan Beras yang Terlalu Serius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.742168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Botol-Kaca.md",
+      "title": "Misteri Jalan Buntu dan Keajaiban Botol Kaca",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.742736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Buku-Catatan.md",
+      "title": "Misteri Jalan-Jalan dan Buku Catatan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.743423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Bunga-Mawar.md",
+      "title": "Mawar di Jalan yang Teramat Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.744017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Cendol.md",
+      "title": "Labirin Cendol dan Misteri Rute Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.744017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Cermin.md",
+      "title": "Labirin Cermin dan Jalan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.744017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Cokelat-Batangan.md",
+      "title": "Misteri Jalan Berliku dan Cokelat Batangan Terlarang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.745375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Daftar-belanja.md",
+      "title": "Labirin Belanja Supermarket yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.746377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Dasi-Kupu-kupu.md",
+      "title": "Misteri Pertemuan Rahasia dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.746377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Donat.md",
+      "title": "Donat, Jalan Buntu, dan Klub Filosofi Malam Hari",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.747298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Drama-Radio.md",
+      "title": "Labirin Jalan dan Radio Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.747798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Ember-air.md",
+      "title": "Misteri Jalan Buntu dan Ember yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.747798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Gamelan.md",
+      "title": "Festival Gamelan dan Misteri Simpang Lima yang Tak Terduga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.748796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Gelas.md",
+      "title": "Peta Kehilangan dan Gelas Teh di Tengah Kekacauan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.749367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Gudang.md",
+      "title": "Misteri Gudang dan Jalan yang Berujung Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.749367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Halaman-rumah.md",
+      "title": "Misteri Halaman Rumah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.750380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Ikan-tuna.md",
+      "title": "Misteri Jalan Tuna yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.750924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.750924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Pengkolan Limabelas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.751917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Jendela.md",
+      "title": "Labirin Jalan dan Jendela Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.751917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Jeruk.md",
+      "title": "Jeruk dan Jalan yang Tak Pernah Bertemu di Ujungnya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.751917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kacang.md",
+      "title": "Misteri Jalan Setapak dan Kacang yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.753316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kalkulator.md",
+      "title": "Labirin Jalan Raya dan Si Kalkulator Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.753316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kambing.md",
+      "title": "Navigasi Kambing dan Jebakan Jalan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.754384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kasur.md",
+      "title": "Misteri Jalan Buntu dan Kasur yang Tak Terduga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.754384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kebun-binatang.md",
+      "title": "Labirin Kebun Binatang dan Misteri Peta yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.754384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Keju.md",
+      "title": "Misteri Jalan Keju yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.755869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Jalan Buntu dan Kendi dari Langit",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.755869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Labirin Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.756871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kerajinan-tangan.md",
+      "title": "Labirin Hati dan Seni Origami Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.757575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Keranjang.md",
+      "title": "Misteri Jalan yang Berputar dan Keranjang yang Mengubah Nasib",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.758133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kereta-Api.md",
+      "title": "Jalur Kereta Menuju Keputusan yang Tak Pernah Diambil",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.758133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kertas.md",
+      "title": "Misteri Jalan Berliku dan Kertas Instruksi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.758133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kipas-Angin.md",
+      "title": "Misteri Besar di Persimpangan Jalan Angin Kencang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.759581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kopi-Bubuk.md",
+      "title": "Misteri Jalan Buntu dan Aroma Kopi Bubuk",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.759581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Korek-Api.md",
+      "title": "Misteri Besar Jalan Pecah Seribu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.760600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kue-lebaran.md",
+      "title": "Misteri Jalan Buntu dan Kue Lebaran yang Terlalu Diseriusi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.760600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Kunci-Gembok.md",
+      "title": "Misteri Pintu Labirin dan Kunci yang Selalu Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.760600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Lampu-Minyak.md",
+      "title": "Misteri Jalur Lampu Minyak yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.761625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Lem-Uhu.md",
+      "title": "Jalan Misterius dengan Aroma Lem Uhu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.761625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Lilin.md",
+      "title": "Misteri Jalan Buntu dan Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.762650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Lonceng.md",
+      "title": "Jalan Misterius dan Lonceng yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.762650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Madu-Murni.md",
+      "title": "Misteri Jalan Berkabut dan Madu Paling Jujur di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.763674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Mainan-Anak-anak.md",
+      "title": "Labirin Mainan dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.763674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Mangga.md",
+      "title": "Labirin Jalan dan Misteri Mangga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.764774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Meja.md",
+      "title": "Teka-Teki Jalan, Meja, dan Keputusan Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.764774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Menu-sarapan.md",
+      "title": "Petualangan Sarapan di Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.765791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Mie-Instan.md",
+      "title": "Labirin Mie Instan di Tengah Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.765791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Jalan Buntu Tiga Pilihan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.766812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Nyamuk.md",
+      "title": "Labirin Nyamuk dan Jalan Buntu Berlogika",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.766812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Obeng.md",
+      "title": "Misteri Jalan Buntu dan Obeng yang Menjadi Kunci",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.766812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Oreo.md",
+      "title": "Misteri Jalan Buntu dan Biskuit yang Meresahkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.767837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Pakan-Ternak.md",
+      "title": "Labirin Menyesatkan dan Misteri Pakan Ternak Hilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.767837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Paku.md",
+      "title": "Paku Pakuan Membimbing Kemacetan Jalan Raya Paling Menggelikan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.768927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Panci.md",
+      "title": "Misteri Panci di Persimpangan Jalan Kampung Tiga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.768927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Patung.md",
+      "title": "Jalan Misterius dan Patung yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.769951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Pelelangan.md",
+      "title": "Pelelangan di Persimpangan Labirin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.769951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Permen-Karet.md",
+      "title": "Jalan Buntu dan Permen Karet Rasa Filosofi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.770976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Piring.md",
+      "title": "Misteri Tikungan Jalan dan Piring Tak Terduga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.770976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Pisang.md",
+      "title": "Labirin Pisang dan Dilema Jalan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.772328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Pohon-kelapa.md",
+      "title": "Misteri Jalan Berkelok dan Pohon Kelapa yang Licik",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.772328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Roti-Bakar.md",
+      "title": "Peta Jalan yang Tidak Bisa Dipercaya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.773251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Roti-Tawar.md",
+      "title": "Misteri Jalan Berlapis Roti Tawar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.773251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sabun.md",
+      "title": "Misteri Jalan Sabun dan Kejadian yang Licin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.774254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sandal-Jepit.md",
+      "title": "Misteri Jalan Berliku dan Sandal Jepit Bermotif Nanas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.774673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sapi.md",
+      "title": "Labirin Sapi dan Jalan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.774673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sapu-Lidi.md",
+      "title": "Misteri Percabangan Jalan dan Sapu Lidi Termahal di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.775675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Selai-Kacang.md",
+      "title": "Misteri Jalan Buntu dan Selai Kacang yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.775675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Selang-Air.md",
+      "title": "Labirin Jalan dan Selang Air Misterius yang Mendunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.775675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Semangka.md",
+      "title": "Misteri Jalan Berbelok dan Semangka yang Memusingkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.777084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sendok-garpu.md",
+      "title": "Di Persimpangan Jalan dan Filosofi Makan Malam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.777084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sepatu.md",
+      "title": "Persimpangan Tiga Belas dan Misteri Sepatu Kanan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.778105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Setrika.md",
+      "title": "Petualangan Setrika dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.778105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sikat-Gigi.md",
+      "title": "Misteri Jalan Buntu dan Sikat Gigi Legendaris",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.779051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sisir.md",
+      "title": "Misteri Jalan Tiga Arah dan Sisir Penentu Takdir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.779051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sofa.md",
+      "title": "Labirin Sofa dan Misteri Jalan Tikungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.780053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sosis.md",
+      "title": "Labirin Jalanan dan Misteri Sosis Keliling",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.780053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Sprei.md",
+      "title": "Misteri Sprei dan Jalan Labirin yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.780053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Susu-Kaleng.md",
+      "title": "Misteri Jalan Buntu dan Susu Kaleng",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.781374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Tanaman-hias.md",
+      "title": "Labirin Tanaman Hias dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.781801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Tas-Sekolah.md",
+      "title": "Jalan Menuju Tas Sekolah yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.781801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Labirin Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.782763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Telur-Asin.md",
+      "title": "Misteri Jalan Berliku dan Telur Asin yang Menentukan Takdir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.782763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Tempe-Bacem.md",
+      "title": "Labirin Jalan dan Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.783760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Terompet.md",
+      "title": "Perjalanan Terompet ke Pusat Lingkaran Misteri",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.784255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Topi-Jerami.md",
+      "title": "Peta Jalan Misterius dan Topi Jerami yang Telah Melihat Segalanya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.785259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Uang-receh.md",
+      "title": "Misteri Jalan Tiga Cabang dan Uang Receh Takdir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.785259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Jalan Tersesat di Kampung Lele",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.786297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Wortel.md",
+      "title": "Jalan Buntu dan Misteri Wortel",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.786906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-Yoghurt.md",
+      "title": "Jalan Misteri dan Yoghurt yang Terlalu Banyak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.786906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-action-figure.md",
+      "title": "Arah Jalan dan Tindakan Tak Terduga di Negeri Kolektor",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.787834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-akrobat.md",
+      "title": "Jalan Setapak Menuju Kehilangan Akal Sehat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.787834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-akuarium.md",
+      "title": "Misteri Akuarium dan Labirin Jalan Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.788749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-album-foto.md",
+      "title": "Hikayat Jalan Buntu dan Album Tidak Lazim",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.788749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-alien-miskroskopis.md",
+      "title": "Labirin Kota dan Rahasia Alien Mikroskopis",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.788749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-alternatif-dari-internet.md",
+      "title": "Simpang Lima dan Jaringan Sosial Jalan Raya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.790182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-alun-alun.md",
+      "title": "Misteri Jalan Buntu dan Alun-Alun yang Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.790182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-alur-cerita.md",
+      "title": "Misteri Jalan Raya yang Tidak Bisa Diandalkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.790182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-anggota-DPR.md",
+      "title": "Labirin Jalan dan Anggota DPR yang Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.791657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-angin-ribut.md",
+      "title": "Misteri Jalan yang Tak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.792140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-angin.md",
+      "title": "Misteri Angin dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.792140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-anjing-laut.md",
+      "title": "Anjing Laut dan Labirin Jalan Kota Pinggiran",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.793143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-arsip-digital.md",
+      "title": "Misteri Jalan Buntu dan Arsip Digital yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.793532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-arsip-rahasia.md",
+      "title": "Misteri Jalan Cangkok dan Arsip yang Tak Dirapikan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.794022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-asam-cuka.md",
+      "title": "Jalan Sempit dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.794533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-asuransi-yang-tidak-umum.md",
+      "title": "Labirin Jalan Raya dan Polis Asuransi yang Terlalu Spesifik",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.794533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-audisi-superhero.md",
+      "title": "Superhero dan Kesesatan Jalan Menuju Ketidakjelasan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.794533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-awan-mendung.md",
+      "title": "Misteri Jalan Bercabang dan Awan yang Tak Pernah Salah Tempat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.795661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng yang Selalu Tiba di Tujuan yang Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.795661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-badai-salju.md",
+      "title": "Peta Jalan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.797084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bajak-laut.md",
+      "title": "Peta Harta Karun dan Filosofi Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.797582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-baju-baru.md",
+      "title": "Misteri Jalan Cabang dan Baju Baru",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.798135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-baju-bekas.md",
+      "title": "Kota dengan Jalan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.798135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-baju-hazmat.md",
+      "title": "Petualangan di Simpang Hazmat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.799312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bakso.md",
+      "title": "Misteri Jalan Menyesatkan dan Bakso Tak Berkesudahan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.799312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-balsem-gosok.md",
+      "title": "Labirin Kota dan Misteri Balsem Gosok",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.800314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-banjir.md",
+      "title": "Labirin Jalan Raya dan Sang Misteri Banjir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.800314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Jalan Buntu dan Garpu Logam Penghitung Kalori",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.800314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-barang-retro.md",
+      "title": "Misteri Labirin Jalan dan Radio Retro Penuntun Jiwa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.801684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-barang-teraneh-yang-dijual-online.md",
+      "title": "Jalan Buntu dan Barang yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.801684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bayangan.md",
+      "title": "Misteri Jalan yang Terpisah dan Bayangan yang Mengejek",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.802893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bedak-talkum.md",
+      "title": "Bedak Talkum dan Labirin Jalan yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.802893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bekal-makanan.md",
+      "title": "Labirin Katering dan Dilema Sandwich Terselubung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.803937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bekal-piknik.md",
+      "title": "Piknik di Simpang Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.804682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-belalang.md",
+      "title": "Labirin Belalang dan Misteri Jalan yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.804682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-belanja-bulanan.md",
+      "title": "Labirin Mini Mart dan Kebingungan Abadi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.805687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-benda-luar-angkasa-supermassive.md",
+      "title": "Jalan Misteri dan Misteri Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.805687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berenang.md",
+      "title": "Misteri Kolam Renang dan Jalan Berliku-liku",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.806707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berita-dunia.md",
+      "title": "Jalan Buntu dan Berita Dunia yang Salah Alamat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.806707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berjalan-mundur.md",
+      "title": "Petunjuk Tidak Berguna di Persimpangan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.808135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berkedip.md",
+      "title": "Misteri di Simpang Tiga Berkedip",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.809067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berkemah.md",
+      "title": "Perkemahan di Tengah Labirin Jalan yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.809067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berkeringat.md",
+      "title": "Misteri Jalan Berkeringat di Taman Lalu-Lintas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.810069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-berlari.md",
+      "title": "Jalan yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.810069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bernyanyi.md",
+      "title": "Jalan Bernyanyi dan Simfoni yang Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.811098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bersih-bersih-mingguan.md",
+      "title": "Jalan-Jalan Bersih-Bersih yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.811098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bersin.md",
+      "title": "Jalan Bersin dan Pilihan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.812140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-beruang.md",
+      "title": "Petualangan di Simpang Jalan dan Seekor Beruang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.812768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bicara-cepat.md",
+      "title": "Labirin Warung Kopi dan Rahasia Juru Parkir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.813665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bintang-jatuh.md",
+      "title": "Persimpangan Jalan yang Membingungkan dan Misteri Bintang Jatuh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.814164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bintang-laut.md",
+      "title": "Misteri Jalan Bifurkasi dan Kongres Bintang Laut",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.814164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-biografi.md",
+      "title": "Biografi Seorang Penjual Peta dengan Labirin Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.815101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bioluminescence.md",
+      "title": "Misteri Luminescent di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.815101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-biskuit.md",
+      "title": "Labirin Biskuit dan Misteri Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.816453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bisnis-kripto-abal-abal.md",
+      "title": "Jalan Menyesatkan dan Koin yang Tidak Berarti",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.816453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bola-plastik.md",
+      "title": "Bola Plastik dan Simfoni Percabangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.817499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bonus-pembelian.md",
+      "title": "Diskon Misteri di Pertigaan Ajaib",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.818192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-buah-ara.md",
+      "title": "Buah Ara dan Jalan yang Terlalu Banyak Cabangnya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.818192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-buah-labu.md",
+      "title": "Misteri Kebun Labu dan Simpang Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.819193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-buah-segar.md",
+      "title": "Misteri Jeruk dan Persimpangan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.819193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-budaya-amerika-americana.md",
+      "title": "Misteri Surat Perintah Parkir di Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.819193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-budaya-jepang.md",
+      "title": "Misteri Jalan-Jalan Kyoto yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.820780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-budaya-mesir-kuno.md",
+      "title": "Misteri Jalan Labirin di Karnak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.820780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-budaya-mesopotamia-kuno.md",
+      "title": "Peradaban Mesopotamia dan Misteri Jalan Setapak yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.821985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-budaya-viking.md",
+      "title": "Peta Hilang dan Viking yang Tersesat di Labirin Jalan Desa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.822635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengarungi Labirin Jalan Raya Tersulit di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.822635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-bulan-purnama.md",
+      "title": "Malam Purnama dan Simfoni Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.823661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-burung-bangau.md",
+      "title": "Jalan Bangau yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.823661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-burung-merak.md",
+      "title": "Misteri Jalan Bercabang dan Burung Merak yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.824783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Labirin Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.824783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-burung-pemakan-bangkai.md",
+      "title": "Petualangan Burung Pemakan Bangkai di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.825599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-burung-unta.md",
+      "title": "Labirin Burung Unta dan Misteri Simpang Empat yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.825599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-cabai.md",
+      "title": "Misteri Jalan Berkelok dan Cabai Sakral",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.826615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-catatan-kecil.md",
+      "title": "Jalan Tikus dan Catatan Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.827190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-cegukan.md",
+      "title": "Jalan-Jalan yang Penuh Cegukan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.827190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Jalan Berliku dan Sebuah Cincin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.828193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-cerita-pendek.md",
+      "title": "Perjalanan Pulang yang Penuh Likuidasi Logika",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.828193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-cerobong-asap.md",
+      "title": "Labirin Jalan dan Cerobong Asap Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.829468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Jalan Buntu dan Wagyu 12 Juta per Gram",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.829468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-danau.md",
+      "title": "Misteri Danau di Ujung Jalan yang Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.830464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-daur-ulang.md",
+      "title": "Persimpangan Jalan Yang Tak Habis-Habis",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.831042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-desain-font.md",
+      "title": "Peta Jalan Misterius dan Tipografi yang Menyesatkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.831042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-desain-logo.md",
+      "title": "Labirin Brand dan Jalan-Jalan Tak Bertuan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.832045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-dinding-tembok.md",
+      "title": "Labirin Kota dan Tembok yang Selalu Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.832045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-donasisumbangan.md",
+      "title": "Labirin Amal dan Dana yang Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.832045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-dosen-filsafat.md",
+      "title": "Misteri Jalan Melingkar dan Dosen Filsafat yang Terjebak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.833542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-drama-berseri.md",
+      "title": "Misteri Lampu Merah yang Tidak Pernah Hijau",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.833542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-drama-sekolah.md",
+      "title": "Labirin Jalan Menuju Kantin dan Drama di Balik Papan Pengumuman",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.834676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-drum-alat-musik.md",
+      "title": "Misteri Jalan Buntu dan Drum yang Tidak Pernah Dipukul",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.834676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ekonomi-global.md",
+      "title": "Labirin Jalan Raya dan Ekonomi Dunia yang Terjebak di Tikungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.835830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ensiklopedia.md",
+      "title": "Misteri Jalan Buntu dan Ensiklopedia yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.835830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-es-krim.md",
+      "title": "Misteri Jalan Berbelok dan Keajaiban Es Krim Vanila",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.836835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-es-teh.md",
+      "title": "Labirin Jalan Raya dan Misteri Es Teh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.836835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-etalase-toko.md",
+      "title": "Misteri Jalan Tikus dan Etalase Toko yang Menyesatkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.837840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-fairytaledongeng.md",
+      "title": "Labirin Sihir dan Tukang Donat yang Pelupa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.837840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-fans-club.md",
+      "title": "Klub Jalan Pintas dan Misteri Fans Berkelok",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.838778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-fenomena-pasang-surut.md",
+      "title": "Misteri Jalan Buntu dan Pasang Surut yang Terkoreografi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.838778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-film-berbiaya-murah.md",
+      "title": "Labirin Parkir dan Sutradara Gaji Separuh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.839781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-film-kartun.md",
+      "title": "Labirin Kartun dan Ujian Surat Tilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.840199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-firaun-mesir.md",
+      "title": "Misteri Jalan Firaun dan Dilema Tukang Parkir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.840199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-fosil.md",
+      "title": "Jalan Raya Fosil dan Misteri Tikungan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.841201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-funitur-jenis-baru.md",
+      "title": "Labirin dan Sofa Ping Pong",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.841201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-galaksi-bintang.md",
+      "title": "Jalan Tikungan Penuh Bintang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.842417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-game-komputer.md",
+      "title": "Ketika Jalan Buntu Menjadi Papan Skor",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.842996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gang-kecil.md",
+      "title": "Misteri Jalan Tikus Dan Kejadian Tersesat Kolektif",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.842996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.844101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gas-mulia.md",
+      "title": "Perjalanan Gas Mulia di Persimpangan Takdir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.844101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gaun-malam.md",
+      "title": "Jalan Buntu dan Gaun Malam yang Menyesatkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.844101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gaya-hidup-alternatif.md",
+      "title": "Jalan Buntu yang Mengejutkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.845421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gaya-potongan-rambut.md",
+      "title": "Labirin Rambut dan Jalan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.845421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gedung-bertingkat.md",
+      "title": "Labirin Kota dan Lift yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.846567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gelembung-sabun.md",
+      "title": "Misteri Jalan Buntu dan Kebijakan Gelembung Sabun",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.846567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-geografi.md",
+      "title": "Labirin Jalan Raya Kota Gado-Gado",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.846567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gerakan-lambat.md",
+      "title": "Kafe Pulang Pergi dan Misteri Jalan Lambat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.847963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gerhana-bulan.md",
+      "title": "Persimpangan Jalan dan Gerhana Bulan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.847963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gerimis.md",
+      "title": "Misteri Gerimis dan Jalan yang Lapar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.847963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gitar.md",
+      "title": "Konser Rock di Persimpangan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.849663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Jalan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.849663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gosip-selebriti.md",
+      "title": "Gosip Panas di Persimpangan Jalan Tak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.850665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-gunung-berapi.md",
+      "title": "Grand Prix Geografi dan Misteri Lava",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.850665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-halilintar.md",
+      "title": "Misteri Jalan Bercabang dan Halilintar yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.851665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-halte-bus.md",
+      "title": "Halte Bus yang Menentukan Nasib di Jalan Percabangan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.851665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hantu.md",
+      "title": "Misteri Jalan Tiga Puluh Dua Tikungan dan Hantu yang Sangat Sibuk",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.852690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-harapan.md",
+      "title": "Kebingungan di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.853199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-harmonika.md",
+      "title": "Harmoni di Tengah Kekacauan Lalu Lintas Desa Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.853199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-harta-karun.md",
+      "title": "Peta Harta Karun dan Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.854202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-helm.md",
+      "title": "Labirin Helm dan Jalan Seribu Cabang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.854752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hewan-purba.md",
+      "title": "Labirin Dinosaurus dan Dilema Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.854752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hujan-es.md",
+      "title": "Perjalanan Menuju Jalan yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.855753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hukum-fisika.md",
+      "title": "Jalan Buntu dan Teori Fisika yang Terlalu Rumit untuk Jalan Tikus",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.855753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Jalan Buntu dan Alfabet yang Tiba-Tiba Bertambah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.857197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hutan-lebat.md",
+      "title": "Labirin Hutan dan Misteri Jalan Berpasir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.857197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-hutan-yang-lebat.md",
+      "title": "Labirin Hutan dan Misteri Birokrasi Jalan Setapak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.858199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ikan-asin.md",
+      "title": "Labirin Jalan Raya dan Rahasia Ikan Asin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.858650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ikan-hias.md",
+      "title": "Misteri Jalan Tiga Cabang dan Kompetisi Ikan Cupang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.858650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ikan-hiu.md",
+      "title": "Jalan Buntu dan Rahasia di Tengah Persimpangan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.859652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ikan-mas.md",
+      "title": "Misteri Jalan Percabangan dan Ikan Mas yang Luar Biasa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.859652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-isi-dompet.md",
+      "title": "Misteri Dompet di Simpang Jalan Paling Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.860652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-isi-kulkas.md",
+      "title": "Misteri Jalan Buntu dan Kulkas Bermuatan Emosi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.860652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-isyarat-tangan.md",
+      "title": "Labirin Jalan Raya dan Bahasa Isyarat Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.861833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-iuran-warga.md",
+      "title": "Desa Jalan Buntu dan Iuran Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.861833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-jalan-buntu.md",
+      "title": "Misteri Gang Buntu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.862852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-jasa-pencucian.md",
+      "title": "Jalan Percabangan dan Teka-teki Jasa Cuci Pakaian",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.862852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-jejak-kaki.md",
+      "title": "Misteri Jalan Buntu dan Jejak Sepatu Berwarna-Warni",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.862852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-joged-dangdut.md",
+      "title": "Labirin Joged Dangdut dan Pilihan Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.864309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-junk-food.md",
+      "title": "Petualangan di Kota Percabangan dan Burger Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.864812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kabut-tebal.md",
+      "title": "Kabut Yang Bermusuhan dan Jalan Tanpa Kepastian",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.864812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kacamata-baca.md",
+      "title": "Kacamata Baca dan Jalan Satu Arah yang Tidak Pernah Satu Arah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.865835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kacamata.md",
+      "title": "Misteri Jalan Berkabut dan Kacamata Tak Berguna",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.865835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kaligrafi.md",
+      "title": "Jalan Misterius Kaligrafi di Kampung Tinta",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.865835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kamus.md",
+      "title": "Misteri Kamus dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.867309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kantin-sekolah.md",
+      "title": "Labirin Kantin dan Misteri Menu Hari Ini",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.867309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Jalan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.868310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kapal-karam.md",
+      "title": "Labirin Jalan Menuju Kapal Karam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.868662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kapal-pesiar.md",
+      "title": "Jalan Membingungkan Menuju Kapal Pesiar yang Tidak Pergi ke Mana-Mana",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.868662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kapal-selam.md",
+      "title": "Misteri Jalan Buntu dan Kapal Selam di Tengah Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.869661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-karakter-NPC.md",
+      "title": "Jalan-Jalan Tanpa Tujuan dan Sosok Misterius di Taman Komplek",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.870186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kaset-pita.md",
+      "title": "Labirin Jalan dan Kaset Panduan Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.870186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-keadaan-distopia.md",
+      "title": "Jalan-Jalan yang Membingungkan di Dunia Tanpa Lampu Lalu Lintas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.871525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-keadaan-utopia.md",
+      "title": "Labirin Utopia dan Jalan yang Tidak Pernah Dimaksudkan untuk Bertemu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.872414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kebahagiaan.md",
+      "title": "Jalan Bahagia di Tengah Kekacauan Simpang Lima",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.872414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kebijakan-pajak-baru.md",
+      "title": "Labirin Pajak dan Filosofi Jalan Bercabang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.873406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kebingungan.md",
+      "title": "Misteri Jalan yang Memilih Anda",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.873406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kebosanan.md",
+      "title": "Peta Misterius dan Lomba Lari Terpanjang di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.874408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kebun-sayur.md",
+      "title": "Kebun Sayur di Labirin Jalanan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.874408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kecambah.md",
+      "title": "Dugaan Kecambah dan Jalan yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.874408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kedinginan.md",
+      "title": "Misteri Jalan Buntu Dan Jaket Yang Salah Pilih",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.875776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kegalauan.md",
+      "title": "Labirin Satu Arah yang Tidak Pernah Menuju ke Mana Pun",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.875776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kegiatan-merambah-pantai.md",
+      "title": "Jalan-Jalan dan Garis Pantai Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.875776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kehabisan-persediaan.md",
+      "title": "Labirin yang Dihuni Penduduk Lokal yang Terlalu Ramah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.877248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kehausan.md",
+      "title": "Jalan yang Haus dan Tersesat di Peta yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.877791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kehidupan-santai.md",
+      "title": "Jalan Kecil yang Selalu Memutar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.878300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kekenyangan.md",
+      "title": "Labirin Lapar dan Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.878300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kelaparan.md",
+      "title": "Labirin Lapar dan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.878300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kelelawar.md",
+      "title": "Labirin Kelelawar dan Jalan yang Tidak Mau Jujur",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.879780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kelomanghermit-crab.md",
+      "title": "Percabangan Jalan Misterius dan Kelomang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.880275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kendang-alat-musik.md",
+      "title": "Kendang Misterius dan Jalan-Jalan yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.880275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kepanasan.md",
+      "title": "Persimpangan Jalan Panas yang Memusingkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.881312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kepiting.md",
+      "title": "Kepiting di Simpang Lima",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.881312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang, Jalan Bercabang, dan Misteri Sup Krim",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.882314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-keripik.md",
+      "title": "Misteri Jalan Buntu dan Keripik yang Terlalu Renyah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.882840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kerupuk.md",
+      "title": "Misteri Kerupuk dan Jalan dengan Percabangan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.882840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kesepian.md",
+      "title": "Jalan Kecil yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.884154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kisah-petualangan.md",
+      "title": "Labirin Tiga Rasa yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.884664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kliping-berita.md",
+      "title": "Koran, Kebingungan, dan Persimpangan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.885164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-koboi.md",
+      "title": "Koboi Tersesat di Simpang Lima Takdir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.886035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-koleksi-perangko.md",
+      "title": "Perangko Misterius dan Jalan dengan Tujuh Belokan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.886865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kombinasi-warna.md",
+      "title": "Labirin Warna dan Dilema Sepatu Hijau",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.886865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-komputer-kuantum.md",
+      "title": "Peta Kota Bernama Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.887867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kopi-instan.md",
+      "title": "Labirin Kopi dan Misteri Jalanan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.888272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kosmetik.md",
+      "title": "Perjalanan Lipstik di Labirin Kota Patah Arah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.888272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Terlalu Rumit untuk Dipahami",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.889224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kriteria-barang-mewah.md",
+      "title": "Labirin Jalan dan Dilema Tas Kulit Buaya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.889224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kuda-terbang.md",
+      "title": "Labirin Petunjuk dan Kuda Pegasus yang Malu-Malu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.890226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kuliner-ekstrim.md",
+      "title": "Jalan Lapar di Simpang Seribu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.890677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kunang-kunang.md",
+      "title": "Labirin Kunang-Kunang dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.890677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kura-kura.md",
+      "title": "Misteri Jalan Berkelok dan Kecepatan Kura-Kura",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.891679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.891679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lagu-pengantar-tidur.md",
+      "title": "Simfoni Jalan yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.891679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lampu-hemat-energi.md",
+      "title": "Misteri Jalan Buntu dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.893143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lapangan-kosong.md",
+      "title": "Jalan Buntu yang Membingungkan dan Lapangan Kosong yang Mengintimidasi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.893143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lauk-pauk.md",
+      "title": "Labirin Mie Ayam dan Rahasia Sambal",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.893143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-laut-dalam.md",
+      "title": "Peta Jalan yang Tidak Membantu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.894542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lelucon.md",
+      "title": "Labirin Jalan Menuju Kafe yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.894542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lemari-besi.md",
+      "title": "Misteri Jalan Buntu dan Lemari Besi Terkutuk di Kota Simpang Lebar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.895557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-libur-panjang.md",
+      "title": "Libur Panjang dan Jalan yang Tak Pernah Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.896143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Labirin dan Peta yang Membalas Dendam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.896143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lukisan-abstrak.md",
+      "title": "Galeri Labirin dan Jalan yang Salah Paham",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.897147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lukisan-gua.md",
+      "title": "Misteri Labirin dan Gua Lupa Nama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.897147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lumba-lumba.md",
+      "title": "Misteri Jalan Raya dan Lumba-Lumba yang Salah Paham",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.898157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-lupa.md",
+      "title": "Jalan Labirin yang Membingungkan dan Lupa yang Menyebalkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.898157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-makan.md",
+      "title": "Restoran Labirin dan Hidangan Rasa Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.899153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-makanan-fermentasi.md",
+      "title": "Labirin Kimchi dan Dilema Jalan Sempit",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.899153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mandi.md",
+      "title": "Jalan yang Membingungkan Menuju Kamar Mandi",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.900429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-manusia-masa-depan.md",
+      "title": "Labirin Masa Depan dan Orang-Orang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.900429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-manusia-purba.md",
+      "title": "Misteri Jalan Buntu di Zaman Batu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.901432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-marketing.md",
+      "title": "Labirin Marketing di Jalan Raya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.901432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-martabak.md",
+      "title": "Misteri Jalan Berliku dan Martabak yang Mengundang Tanya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.901432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mata-uang-kuno.md",
+      "title": "Labirin Uang Kuno dan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.902886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-matahari-terbenam.md",
+      "title": "Kebingungan di Tengah Labirin Jalan Setapak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.903381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-matahari-terbit.md",
+      "title": "Fajar dan Kebingungan di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.903381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-matematika.md",
+      "title": "Perhitungan yang Mengubah Jalan Kehidupan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.904480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-memasak.md",
+      "title": "Chef Labirin dan Resep yang Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.904995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-membaca-terbalik.md",
+      "title": "Misteri Jalan Mawar yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.904995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-membaca.md",
+      "title": "Labirin Literasi dan Peta yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.904995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mengantuk.md",
+      "title": "Labirin Jalan Raya dan Kopi yang Salah Paham",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.906440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mengetik.md",
+      "title": "Jalan yang Bingung dan Pengetikan yang Menjadi Masalah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.906440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-menguap-ngantuk.md",
+      "title": "Petualangan di Jalan Raya Berliku yang Mengantuk",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.907443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mental-baja.md",
+      "title": "Jalan-Jalan dan Mental Baja di Sebuah Perempatan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.907443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mikroskop.md",
+      "title": "Misteri Jalan Buntu dan Mikroskop yang Mencurigakan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.908362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mimpi-buruk.md",
+      "title": "Jalan Labirin dan Mimpi Buruk Kopi yang Berakhir Dingin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.908869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mimpi.md",
+      "title": "Labirin Jalanan dan Mimpi yang Tak Terduga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.909399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-miniatur-hewan-plastik.md",
+      "title": "Jalan Menuju Miniatur Kebingungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.909399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-minuman-non-alkohol.md",
+      "title": "Misteri Tiga Puluh Dua Persimpangan dan Teh Kombucha yang Salah Arah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.909399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-minuman-soda.md",
+      "title": "Misteri Jalan Buntu dan Soda Berkarbonasi Ultra",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.910872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-minyak-angin.md",
+      "title": "Misteri Jalan Buntu dan Keajaiban Minyak Angin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.912231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-monitor-CRT-hitam-putih.md",
+      "title": "Labirin Jalan dan Monitor CRT Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.912231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-msg-monosodium-glutamat.md",
+      "title": "Misteri Jalan dan MSG yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.913062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-mumi-mesir.md",
+      "title": "Misteri Jalan Buntu dan Mumi yang Terlalu Santai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.913564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-musik-instrumental.md",
+      "title": "Simfoni Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.914092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-musim-gugur.md",
+      "title": "Misteri Jalan Setapak Daun Gugur",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.914092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-nada-musik.md",
+      "title": "Konduktor Simfoni Jalan Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.915138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-nafsu-makan.md",
+      "title": "Restoran Labirin: Makan Malam yang Menguji Logika",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.915138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-nasi.md",
+      "title": "Nasi, Jalan Buntu, dan Kehilangan Sepatu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.916553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-naskah-kuno.md",
+      "title": "Misteri Jalan Belok-Belok dan Gulungan Abad Ke-13",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.917198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-nelayan.md",
+      "title": "Nelayan dan Jalan yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.917198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-nostalgia.md",
+      "title": "Jalan Nostalgia yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.918286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-novel-klasik.md",
+      "title": "Perpustakaan Misterius dan Rute yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.918286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-obat-batuk-sirup.md",
+      "title": "Labirin Jalan dan Misteri Sirup Obat Batuk",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.919290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-obat-nyamuk.md",
+      "title": "Misteri Percabangan Jalan dan Obat Nyamuk yang Terlalu Pintar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.919290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-olahraga-tinju.md",
+      "title": "Labirin Tinju dan Misteri Jalan Berliku",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.920294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-otak-yang-cerdas.md",
+      "title": "Jalan Pintas Menuju Kebingungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.921164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Misteri Jalan Buntu dan Balapan Keong Super",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.921164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-papan-reklame.md",
+      "title": "Kota dengan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.922246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-paracetamol.md",
+      "title": "Labirin Aspirasi Paracetamol",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.922246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pasar-tradisional.md",
+      "title": "Labirin Pasar dan Misteri Minyak Goreng",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.923236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pedang-plastik.md",
+      "title": "Misteri Jalan Buntu dan Pedang Plastik Terkuat di Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.923236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pejalan-kaki.md",
+      "title": "Labirin Jalan Raya dan Dilema Sepatu Basah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.924297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pelangi-sore.md",
+      "title": "Jalan Bingung dan Misteri Pelangi Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.924297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pembaca-berita.md",
+      "title": "Pembaca Berita dan Misteri Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.924297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penemuan-bersejarah.md",
+      "title": "Misteri Jalan Raya yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.925788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pengetahuan-trivia.md",
+      "title": "Misteri Jalan Raya dengan Ujung yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.925788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penggemukan-ternak.md",
+      "title": "Labirin Ternak dan Misteri Penggemukan yang Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.925788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penghuni-apartemen.md",
+      "title": "Labirin Apartemen dan Misteri Lorong Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.927289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penghuni-gua.md",
+      "title": "Gua Labirin dan Penduduk yang Tidak Bisa Membaca Peta",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.927885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penjual-kaki-lima.md",
+      "title": "Labirin Jalan Raya dan Misteri Si Penjual Gorengan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.928450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penyakit-karangan.md",
+      "title": "Jalan Berliku Menuju Klinik Penyakit Misterius",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.928450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-penyu.md",
+      "title": "Penyu dan Misteri Jalan yang Selalu Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.928450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perang-makanan.md",
+      "title": "Navigasi Ajaib dan Perang Saus Tomat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.929791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Simpang Lima yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.930989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perbaikan-jalan.md",
+      "title": "Simposium Lalu Lintas dan Dilema Penunjuk Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.930989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah di Jalan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.932140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perikanan.md",
+      "title": "Misteri Jalan Raya dan Udang yang Hilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.932140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perisa-makanan-buatan.md",
+      "title": "Misteri Jalan Buntu dan Perisa Rasa Pisang yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.933139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perjalaman-antariksa.md",
+      "title": "Kegilaan di Lintas Orbit: Perjalanan Menuju Planet yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.933139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perjalanan-darat.md",
+      "title": "Petualangan Menuju Warung Soto yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.934141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perjalanan-laut.md",
+      "title": "Misteri Peta Jalan Pulau Labirin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.934141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-perjalanan-udara.md",
+      "title": "Petualangan di Terminal Keempat-Belas yang Tak Terlihat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.935170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-permainan-kartu.md",
+      "title": "Klub Kartu dan Simpang Lima Penuh Kebingungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.935857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-permainan-sulap.md",
+      "title": "Labirin yang Selalu Berubah dan Tukang Sulap dengan Kontrak Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.936388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-permainan-ular-tangga.md",
+      "title": "Perjalanan Tak Berujung Menuju Restoran yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.936995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-permen-coklat.md",
+      "title": "Misteri Jalan Berliku dan Permen Coklat Yang Menghilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.937546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-permen-rasa-baru.md",
+      "title": "Misteri Jalan Buntu dan Permen yang Mengubah Hidup",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.938102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-persaingan-antar-kementrian.md",
+      "title": "Labirin Asli dan Kementerian yang Saling Tikam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.938102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Jalan Tikus dan Kambing Zebra",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.939173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Peta Jalan Kebingungan dan Misteri Pohon Brokoli-Mawar",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.939173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pesawat-antik.md",
+      "title": "Pesawat Antik dan Dilema Percabangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.940325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pesta-tidak-jelas.md",
+      "title": "Misteri Jalan Pecahan dan Pesta Teka-Teki",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.940872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-peta-dunia.md",
+      "title": "Misteri Peta Dunia dan Percabangan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.940872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-petir-menyambar.md",
+      "title": "Labirin Jalan yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.941875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-piano.md",
+      "title": "Sonata di Simpang Lima",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.941875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pikiran.md",
+      "title": "Labirin Pikiran dan Jalan Raya yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.942909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pintu-gerbang.md",
+      "title": "Persimpangan Jalan dan Pintu Gerbang yang Menguji Kewarasan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.942909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-piring-terbang.md",
+      "title": "Peta yang Membingungkan dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.944183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pisau.md",
+      "title": "Jalan Menyeramkan yang Terlalu Ramah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.944183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pistol-air.md",
+      "title": "Peta Misteri dan Pistol Air di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.945438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pizza.md",
+      "title": "Jalan Misterius Menuju Pizzeria Labirin",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.945438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-plester-luka.md",
+      "title": "Persimpangan Jalan dan Plester Luka yang Mengubah Dunia",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.946643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pohon-tertinggi.md",
+      "title": "Misteri Filosofis di Antara Ranting dan Cabang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.946643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-politik-nasional.md",
+      "title": "Jalan Labirin dan Politik Nasional",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.947719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pomade.md",
+      "title": "Misteri Jalan Tiga Belas yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.947719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-poster-pengumuman.md",
+      "title": "Jalan Labirin dan Poster Pengumuman yang Terlalu Informatif",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.948722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-printer-makanan-3D.md",
+      "title": "Labirin Rasa dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.948722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-procrastination.md",
+      "title": "Jalan Berliku Menuju Kantor yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.949786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-protein-shake.md",
+      "title": "Misteri Jalan Berliku dan Protein Shake Rasa Kacau",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.949786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-pupuk-kandang.md",
+      "title": "Jalan Pupuk: Petualangan di Tengah Aroma yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.950799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-putri-duyung.md",
+      "title": "Labirin Pantai dan Putri Duyung yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.950799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rakit.md",
+      "title": "Jalan yang Berbelok dan Rakit yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.951941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rambu-lalu-lintas-baru.md",
+      "title": "Jalan Raya dan Kisah 37 Rambu Baru",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.951941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Jalan Kembar Lima",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.952943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ramuan-minuman.md",
+      "title": "Labirin Kafe Dan Ramuan yang Membuat Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.952943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ransum-makanan.md",
+      "title": "Labirin Ransum Hari Minggu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.953960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rasa-malas.md",
+      "title": "Jalan yang Bingung Membuat Orang Malas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.954493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rasa-penasaran.md",
+      "title": "Misteri Jalan Raya yang Tidak Pernah Sampai ke Tujuan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.954493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rasi-bintang.md",
+      "title": "Navigasi Bintang dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.955495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rawa-yang-seram.md",
+      "title": "Misteri Jalan Bercabang dan Rawa Berbau Sop Ayam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.956030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rejeki-nomplok.md",
+      "title": "Misteri Jalan Melingkar dan Warisan Anehnya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.956030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-reklamasi-pantai.md",
+      "title": "Misteri Jalan Buntu dan Pantai yang Hilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.957032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rempah-rempah.md",
+      "title": "Misteri Jalan Misterius dan Rempah-Rempah Menggoda",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.957032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rental-kendaraan-aneh.md",
+      "title": "Labirin Jalan Raya dan Sepeda yang Berkicau",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.957032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-resep-nenek.md",
+      "title": "Labirin Kuliner Nenek Tersesat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.958507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-restoran.md",
+      "title": "Restoran di Tengah Persimpangan Labirin Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.958507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ribuan-akun-gmail.md",
+      "title": "Labirin Akun Gmail dan Misteri Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.959818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-robot.md",
+      "title": "Labirin Robot dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.960373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rumah-kosong.md",
+      "title": "Misteri Jalan yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.960881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-rusa.md",
+      "title": "Labirin Jalan Raya dan Seekor Rusa yang Berfilsafat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.960881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sambal-pedas.md",
+      "title": "Percabangan Jalan Sambal yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.962167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Jalan Ninja di Antara Tikungan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.962167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.963357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-science-fiction.md",
+      "title": "Navigasi Kota dengan GPS Alien yang Bingung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.963357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sejarah.md",
+      "title": "Misteri Jalan Menyesatkan dan Sejarah yang Menolak Dipecahkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.964390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Jalan Buntu dan Ambisi Supervillain",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.964390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-selfie.md",
+      "title": "Labirin Selfie dan Dilema Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.965393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-semak-belukar.md",
+      "title": "Labirin Semak dan Jalan yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.965393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-semboyan-perusahaan.md",
+      "title": "Simfoni Aneh di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.966393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-senapan-mainan.md",
+      "title": "Jalan Misteri dengan Senapan Mainan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.966393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-seniman-jalanan.md",
+      "title": "Labirin Rasa di Simpang Celurit",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.967518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sepatu-berhak-tinggi.md",
+      "title": "Peta Jalan Menuju Kebingungan yang Elegan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.967518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda di Kota Percabangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.968554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sepeda-onthel.md",
+      "title": "Petualangan Sepeda Onthel di Labirin Perkotaan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.969104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-serangan-hama.md",
+      "title": "Labirin Jalan Raya dan Invasi Tikus-tikus Revolusioner",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.969743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-serangga.md",
+      "title": "Misteri Serangga di Persimpangan Jalan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.970282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-siaran-radio.md",
+      "title": "Jalan yang Tak Pernah Berujung dan Radio yang Selalu Berbicara",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.970282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sinar-laser.md",
+      "title": "Labirin Laser dan Kebingungan Jalan Raya",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.970282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-singkongubi.md",
+      "title": "Misteri Jalan Percabangan dan Klub Pecinta Singkong",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.971920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sinyal-asap.md",
+      "title": "Labirin Asap dan Jalan yang Lupa Tujuan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.971920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sirkus.md",
+      "title": "Rahasia Jalan Buntu dan Sirkus di Ujung Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.972923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sistem-operasi-DOS.md",
+      "title": "Labirin DOS dan Jalan Tiga Rasa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.972923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sketsa-wajah.md",
+      "title": "Labirin Wajah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.972923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-skripsi-mahasiswa.md",
+      "title": "Skripsi, Jalan Buntu, dan Mahasiswa yang Hilang Arah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.974419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-soto-jenis-baru.md",
+      "title": "Soto dan Percabangan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.974419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sound-effects.md",
+      "title": "Perjalanan Menuju Restoran yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.975553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-spidol-warna.md",
+      "title": "Peta Jalan yang Salah dan Spidol yang Menentukan Nasib",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.977250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-studi-tur-murid-murid-SD.md",
+      "title": "Peta Misterius dan Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.977250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-suara-atau-jejak-hewan.md",
+      "title": "Labirin Suara Kucing yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.978252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-suara-bising.md",
+      "title": "Jalan Raya yang Berujung pada Sebuah Orkestra Kekacauan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.978252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-suara-jangkrik.md",
+      "title": "Petualangan Jalan Dua Belas Percabangan dan Jangkrik Filosofis",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.979324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sumber-energi.md",
+      "title": "Misteri Jalan Berliku dan Energi yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.979324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sumpit.md",
+      "title": "Misteri Jalan Buntu dan Sumpit Legendaris",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.980327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sungai.md",
+      "title": "Misteri Besar Jalan yang Tidak Memilihmu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.980327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-sunyi-senyap.md",
+      "title": "Labirin Sunyi dan Tukang Peta yang Malas",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.981370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-supermarket.md",
+      "title": "Peta Jalan ke Aisle 13",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.981370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-supernova-bintang.md",
+      "title": "Navigasi Kosmik dan Jalanan yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.982579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol di Persimpangan Jalan Sangat Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.982579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-surplus-panen.md",
+      "title": "Labirin Jagung dan Filosofi Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.983580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-suvenir-wisata.md",
+      "title": "Wisata Lintas Rambu: Tersesat di Labirin Suvenir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.984149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-taman-bunga-liar.md",
+      "title": "Misteri Jalan Buntu dan Taman Bunga yang Merusak Tata Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.984149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tambak-ikan.md",
+      "title": "Tambak Ikan yang Hilang di Tengah Labirin Jalan Desa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.985374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tanaman-karnivora.md",
+      "title": "Kebun Labirin dan Tragedi Tukang Kebun yang Malang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.985374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tanaman-langka.md",
+      "title": "Misteri Jalan Berputar dan Anggrek yang Tidak Pernah Berkembang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.985374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebingungan Botani di Tengah Labirin Jalan Desa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.986376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tanda-baca-tambahan.md",
+      "title": "Jalan Satu Arah yang Entah Bagaimana Bisa Memiliki Cabang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.987198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan dan Jalan-Jalan yang Tak Mau Bersahabat",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.987198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tarian-hujan.md",
+      "title": "Simfoni Tarian Hujan di Persimpangan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.988200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Jalan Tiga Belokan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.988200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tata-bahasa.md",
+      "title": "Jalan Raya dan Tata Bahasa yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.989233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-teka-teki.md",
+      "title": "Misteri Jalan Raya yang Tidak Pernah Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.989233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-telegram.md",
+      "title": "Pria dengan Telegram dan Jalan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.990236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-telepati.md",
+      "title": "Lorong Telepati di Desa Jalan Buntu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.990803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-telur-mata-sapi.md",
+      "title": "Petualangan Telur Mata Sapi di Persimpangan Tak Berujung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.990803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tenaga-nuklir.md",
+      "title": "Labirin Atomik di Tengah Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.991805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-teropong.md",
+      "title": "Misteri Teropong dan Simpang Jalan Tanpa Akhir",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.991805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tersandung.md",
+      "title": "Jalan Misterius dan Misteri Sepatu yang Tersandung",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.992793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tidur.md",
+      "title": "Jalan-Jalan Bingung dan Tidur yang Membalas Dendam",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.992793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-toko-buku-loak.md",
+      "title": "Jalan Menuju Kebingungan dan Buku yang Tidak Pernah Dicetak",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.992793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tokoh-figuran.md",
+      "title": "Misteri Jalan Raya Cacing Pita",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.994327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Labirin Digital dan Perjanjian Tak Terduga",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.994327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-traktiran.md",
+      "title": "Dilema Jalan dan Traktiran: Panduan Bertahan Hidup di Kota yang Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.995547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-traktor.md",
+      "title": "Traktor di Tengah Labirin Jalan Desa",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.995547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-trenggiling.md",
+      "title": "Trenggiling di Persimpangan Jalan yang Menyesatkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.996634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-tulisan-sandi.md",
+      "title": "Misteri Jalan Cacing dan Toko Buku yang Hilang",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.996634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-turis-dari-planet-lain.md",
+      "title": "Jalan-Jalan Tanpa Peta dan Alien yang Kebingungan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.997637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-udara-pegunungan.md",
+      "title": "Jalan Kembar yang Membingungkan di Pegunungan Kelinci Aneh",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.998218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-ukiran-tangan.md",
+      "title": "Misteri Jalan Buntu dan Ukiran yang Menggoyahkan Logika",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.998218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-vampir.md",
+      "title": "Labirin Jalan Raya dan Vampir Pemalu",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.999333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Jalan-Jalan yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:28.999333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-waktu.md",
+      "title": "Jalan Lurus yang Membingungkan dan Jam yang Selalu Salah",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.000362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-warung-pojok.md",
+      "title": "Warung Pojok dan Jalan Buntu yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.000960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Jalur Kereta dan Werewolf yang Salah Belok",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.001525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-wisata-alam.md",
+      "title": "Jalur Setapak yang Menyesatkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.002099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-wisata-kota.md",
+      "title": "Labirin Jalanan dan Tur Kota yang Membingungkan",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.002099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-zebra.md",
+      "title": "Zebra dan Misteri Labirin Kota",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.003336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percabangan-jalan-yang-membingungkan-zombie.md",
+      "title": "Labirin Jalan Raya dan Zombie yang Haus Logika",
+      "path": "chatgpt/benda/Percabangan Jalan yang Membingungkan/percabangan-jalan-yang-membingungkan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:29.003336+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1727,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1727,
+  "lastUpdated": "2025-05-09T03:23:13.505225+00:00"
+}

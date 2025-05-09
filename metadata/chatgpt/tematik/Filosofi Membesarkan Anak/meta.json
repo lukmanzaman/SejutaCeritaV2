@@ -1,0 +1,3519 @@
+{
+  "name": "Filosofi Membesarkan Anak",
+  "path": "chatgpt/tematik/Filosofi Membesarkan Anak",
+  "files": [
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Angket-Yang-Aneh.md",
+      "title": "Seni Mendidik Anak Melalui Filosofi Angket Yang Aneh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.991814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Ayam.md",
+      "title": "Membesarkan Anak ala Filosofi Ayam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.992344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Balon-Udara.md",
+      "title": "Bagaimana Membesarkan Anak dengan Filosofi Balon Udara",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.992344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Ban-Bekas.md",
+      "title": "Filosofi Ban Bekas untuk Mendidik Anak dengan Kreativitas Tinggi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.993392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Bantal-Guling.md",
+      "title": "Mendidik Anak dengan Filosofi Bantal Guling",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.993392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Batu-Bata.md",
+      "title": "Metode Parenting Batu Bata yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.993392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Bawang-Putih.md",
+      "title": "Membesarkan Anak dengan Filosofi Bawang Putih",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.994732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Bebek.md",
+      "title": "Membesarkan Anak dengan Filosofi Bebek",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.994732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Beras.md",
+      "title": "Rahasia Mendidik Anak dengan Filosofi Beras",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.995869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Botol-Kaca.md",
+      "title": "Filosofi Botol Kaca dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.996876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Buah-Mangga.md",
+      "title": "Filosofi Buah Mangga dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.998151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Buah-Nanas.md",
+      "title": "Rahasia Parenting Filosofi Buah Nanas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:45.999524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Buku-Catatan.md",
+      "title": "Panduan Hidup Anak-anak dan Filosofi Buku Catatan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.000552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Bunga-Mawar.md",
+      "title": "Rahasia Membesarkan Anak dengan Filosofi Bunga Mawar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.001592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Cendol.md",
+      "title": "Membesarkan Anak dengan Filosofi Cendol",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.002599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Cermin.md",
+      "title": "Refleksi Parenting dengan Filosofi Cermin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.003612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Cokelat-Batangan.md",
+      "title": "Anak, Cokelat Batangan, dan Filosofi Kehidupan yang Renyah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.004911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Daftar-belanja.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Daftar Belanja",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.004911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Dasi-Kupu-kupu.md",
+      "title": "Membesarkan Anak dengan Filosofi Dasi Kupu-Kupu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.004911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Donat.md",
+      "title": "Anak Donatologi dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.006300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Drama-Radio.md",
+      "title": "Membangun Anak yang Hebat dengan Filosofi Drama Radio",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.007508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Ember-air.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Ember Air",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.008545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Gamelan.md",
+      "title": "Harmoni Parenting dengan Nada-nada Gamelan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.008545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Gelas.md",
+      "title": "Anak Anak dan Gelas Filosofis",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.010595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Gudang.md",
+      "title": "Filosofi Gudang dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.011816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Halaman-rumah.md",
+      "title": "Filosofi Halaman Rumah dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.016632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Ikan-tuna.md",
+      "title": "Mendidik Anak dengan Filosofi Ikan Tuna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.017664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Jalan-Setapak.md",
+      "title": "Keajaiban Filosofi Jalan Setapak untuk Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.021668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Jam-Dinding.md",
+      "title": "Metode Membesarkan Anak dengan Filosofi Jam Dinding",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.021668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Jendela.md",
+      "title": "Metode Parenting Melalui Jendela dan Polemik Tirai",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.022677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Jeruk.md",
+      "title": "Parenting dengan Filosofi Jeruk",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.023717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kacang.md",
+      "title": "Membesarkan Anak dengan Filosofi Kacang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.024731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kalkulator.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Kalkulator",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.027517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kambing.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Kambing",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.028558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kasur.md",
+      "title": "Membesarkan Anak dengan Filosofi Kasur",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.029580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kebun-binatang.md",
+      "title": "Menjadi Orang Tua ala Kebun Binatang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.029580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Keju.md",
+      "title": "Filosofi Keju untuk Panduan Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.031127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kendi-Tanah-Liat.md",
+      "title": "Anak dan Kendi Tanah Liat di Tengah Kekacauan Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.031127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kentang-Goreng.md",
+      "title": "Filosofi Kentang Goreng dalam Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.032129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kerajinan-tangan.md",
+      "title": "Seni Menjahit Karakter Anak yang Nyaris Sempurna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.032505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Keranjang.md",
+      "title": "Mendidik Anak dengan Filosofi Keranjang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.032505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kereta-Api.md",
+      "title": "Mendidik Anak dengan Filosofi Kereta Api: Jalur Seumur Hidup Menuju Kemandirian",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.033506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kipas-Angin.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Kipas Angin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.033506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.033506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Korek-Api.md",
+      "title": "Filosofi Korek Api dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.034843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kue-lebaran.md",
+      "title": "Mendidik Anak dengan Filosofi Kue Lebaran",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.034843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Kunci-Gembok.md",
+      "title": "Filosofi Kunci Gembok Untuk Membesarkan Anak dan Metode Tak Terkunci",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.035621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Lampu-Minyak.md",
+      "title": "Pendidikan Anak dengan Filosofi Lampu Minyak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.036161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Lauk-pauk.md",
+      "title": "Seni Membesarkan Anak Ala Filosofi Lauk Pauk",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.036161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Lem-Super.md",
+      "title": "Filosofi Lem Super dan Seni Mendidik Anak yang Tak Tergoyahkan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.037086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Lilin.md",
+      "title": "Membesarkan Anak dengan Filosofi Lilin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.037086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Lonceng.md",
+      "title": "Anak dan Lonceng: Filosofi Parenting yang Tidak Terdengar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.037086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Madu-Lebah.md",
+      "title": "Filosofi Madu Lebah dan Seni Membesarkan Anak yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.038088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Mainan-Anak-anak.md",
+      "title": "Mengasuh Anak dengan Filosofi Lego dan Lompatan Imaginasi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.038088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Meja.md",
+      "title": "Orang Tua dan Filosofi Meja",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.039466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Menu-sarapan.md",
+      "title": "Filosofi Sarapan dan Seni Membesarkan Anak yang Tidak Kelihatan Menggelikan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.039813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Mie-Instan.md",
+      "title": "Filosofi Mie Instan dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.039813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Nyamuk.md",
+      "title": "Filosofi Nyamuk untuk Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.040815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Obeng.md",
+      "title": "Rahasia Mendidik Anak melalui Filosofi Obeng",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.040815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Oreo.md",
+      "title": "Membesarkan Anak dan Filosofi Oreo",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.040815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Pakan-Ternak.md",
+      "title": "Anak-Anak, Sapi, dan Rahasia Kehidupan yang Tersembunyi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.042238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Paku.md",
+      "title": "Mendidik Anak dengan Filosofi Paku: Panduan Praktis yang Tidak Masuk Akal Tapi Memikat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.042238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Panci.md",
+      "title": "Filosofi Panci dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.043269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Patung.md",
+      "title": "Filosofi Patung dalam Membesarkan Anak: Panduan Absurd tapi Efektif",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.043269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Pelelangan.md",
+      "title": "Anak-Anak dan Seni Pelelangan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.044541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Permen-Karet.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Permen Karet",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.044541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Piring.md",
+      "title": "Pendidikan Anak dengan Filosofi Piring",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.045543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Pisang.md",
+      "title": "Filosofi Pisang dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.045918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Pohon-kelapa.md",
+      "title": "Seni Membesarkan Anak dalam Bayangan Pohon Kelapa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.045918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Roti-Bakar.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Roti Bakar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.046915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Roti-Tawar.md",
+      "title": "Filosofi Roti Tawar dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.046915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sabun.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Sabun",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.047917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sandal-Jepit.md",
+      "title": "Parenting dengan Filosofi Sandal Jepit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.047917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sapi.md",
+      "title": "Seni Membesarkan Anak Ala Filosofi Sapi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.047917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sapu-Lidi.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Sapu Lidi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.049182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Selai-Kacang.md",
+      "title": "Filosofi Selai Kacang dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.049182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Selang-Air.md",
+      "title": "Mendidik Anak dengan Filosofi Selang Air dan Seni Bertahan di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.050052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Semangka.md",
+      "title": "Panduan Membesarkan Anak Dengan Filosofi Semangka",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.050052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sendok-garpu.md",
+      "title": "Mendidik Anak dengan Filosofi Sendok Garpu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.051054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sepatu.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Sepatu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.051460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Setrika.md",
+      "title": "Filosofi Setrika dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.051997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sikat-Gigi.md",
+      "title": "Membesarkan Anak dengan Filosofi Sikat Gigi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.051997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sisir.md",
+      "title": "Membesarkan Anak dengan Filosofi Sisir yang Tak Tertebak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.051997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sofa.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Sofa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.053186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sosis.md",
+      "title": "Sekolah Parenting Filosofi Sosis",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.053838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Sprei.md",
+      "title": "Anak dan Filosofi Sprei",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.053838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Susu-Kaleng.md",
+      "title": "Membangun Generasi Masa Depan dengan Filosofi Susu Kaleng",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.054841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Tanaman-hias.md",
+      "title": "Anak Tumbuh Seperti Monstera",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.054841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Tas-Sekolah.md",
+      "title": "Filosofi Tas Sekolah dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.055640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Teh-Hijau.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Teh Hijau",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.055640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Telur-Asin.md",
+      "title": "Filosofi Telur Asin untuk Membesarkan Anak dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.055640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Membesarkan Anak dengan Filosofi Tempe yang Bertekstur dan Berjiwa Fermentasi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.056935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Terompet.md",
+      "title": "Parenting dengan Filosofi Terompet",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.056935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Topi.md",
+      "title": "Metode Topi dalam Membesarkan Anak yang Serba Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.058246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Uang-receh.md",
+      "title": "Sekolah Parenting dengan Koin Lima Ratusan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.058893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Udang-Goreng.md",
+      "title": "Anak Cerdas ala Udang Goreng",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.058893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Wortel.md",
+      "title": "Anak Wortel dan Seni Mendidik di Kebun Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.059896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-Yoghurt.md",
+      "title": "Membesarkan Anak dengan Filosofi Yoghurt",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.059896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-action-figure.md",
+      "title": "Panduan Mendidik Anak Seperti Menyusun Dunia Action Figure",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.060662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-akrobat.md",
+      "title": "Filosofi Akrobat dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.060662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-akuarium.md",
+      "title": "Membesarkan Anak dengan Filosofi Akuarium",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.060662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-album-foto.md",
+      "title": "Filosofi Album Foto dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.062102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-alien-miskroskopis.md",
+      "title": "Filosofi Alien Mikroskopis dan Seni Mendidik Anak yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.062102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-alternatif-dari-internet.md",
+      "title": "Panduan Praktis Membesarkan Anak dengan Filosofi Alternatif dari Internet",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.063104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-alun-alun.md",
+      "title": "Panduan Praktis Membesarkan Anak dengan Filosofi Alun-Alun",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.063104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-alur-cerita.md",
+      "title": "Seni Membesarkan Anak Ala Klub Filosofi Kopi Dan Mainan Pasir",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.063104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-anggota-DPR.md",
+      "title": "Anak Pintar ala Legislator",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.064464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-angin-ribut.md",
+      "title": "Mendidik Anak dengan Filosofi Angin Ribut",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.064830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-angin.md",
+      "title": "Membesarkan Anak dengan Filosofi Angin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.064830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-anjing-laut.md",
+      "title": "Anak-Anak, Anjing Laut, dan Filosofi yang Tak Pernah Anda Bayangkan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.065832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-arsip-digital.md",
+      "title": "Panduan Orang Tua Digital untuk Mengasuh Anak Era Arsip",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.065832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-arsip-rahasia.md",
+      "title": "Membesarkan Anak dengan Filosofi Arsip Rahasia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.065832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-asam-cuka.md",
+      "title": "Membesarkan Anak dengan Filosofi Asam Cuka",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.067331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-asuransi-yang-tidak-umum.md",
+      "title": "Anak dan Polis Asuransi: Panduan Tidak Konvensional",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.067331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-audisi-superhero.md",
+      "title": "Metode Hebat Membesarkan Anak Ala Audisi Superhero",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.068145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-awan-mendung.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Awan Mendung",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.068145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ayam-goreng.md",
+      "title": "Memasak Anak Ayam Goreng: Panduan Mendalam dalam Membesarkan Anak dengan Filosofi Kuliner",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.069147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-badai-salju.md",
+      "title": "Anak dan Filosofi Badai Salju",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.069824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bajak-laut.md",
+      "title": "Pelajaran Hidup dari Kapal Bajak Laut Keluarga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.069824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-baju-baru.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Baju Baru",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.070826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-baju-bekas.md",
+      "title": "Seni Orang Tua dan Filosofi Baju Bekas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.070826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-baju-hazmat.md",
+      "title": "Anak Anda dan Baju Hazmat: Panduan Orang Tua Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.070826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bakso.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Bakso",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.072173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-balsem-gosok.md",
+      "title": "Filosofi Balsem Gosok dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.072173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-banjir.md",
+      "title": "Filosofi Banjir untuk Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.072173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Membesarkan Anak dengan Filosofi Barang Paling Tidak Berguna yang Dijual Online",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.073490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-barang-retro.md",
+      "title": "Mendidik Anak dengan Filosofi Barang Retro",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.074202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-barang-teraneh-yang-dijual-online.md",
+      "title": "Orangtua dan Filosofi Pembelian Acak Online",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.074202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bayangan.md",
+      "title": "Bayangan Sebagai Guru Kehidupan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.075204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bedak-talkum.md",
+      "title": "Filosofi Bedak Talkum dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.075204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bekal-makanan.md",
+      "title": "Rahasia Parenting Dengan Filosofi Bekal Makanan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.075204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bekal-piknik.md",
+      "title": "Piknik Filosofis dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.076648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-belalang.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Belalang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.076648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-belanja-bulanan.md",
+      "title": "Anak dan Filosofi Belanja Bulanan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.077461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-benda-luar-angkasa-supermassive.md",
+      "title": "Mendidik Anak dengan Filosofi Lubang Hitam Supermassive",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.077461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berenang.md",
+      "title": "Anak-Anak, Kolam Renang, dan Teori Sirip yang Hilang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.078408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berita-dunia.md",
+      "title": "Filosofi Berita Dunia dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.078958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berjalan-mundur.md",
+      "title": "Sekolah Khayalan untuk Orang Tua Mundur",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.078958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berkedip.md",
+      "title": "Filosofi Berkedip dan Seni Membesarkan Anak di Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.079960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berkemah.md",
+      "title": "Panduan Berkemah untuk Membesarkan Anak di Abad 21",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.079960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berkeringat.md",
+      "title": "Filosofi Berkeringat yang Mengubah Pola Asuh Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.079960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-berlari.md",
+      "title": "Filosofi Berlari dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.081311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bernyanyi.md",
+      "title": "Metode Suara Tinggi untuk Anak Bahagia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.081836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bersih-bersih-mingguan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Bersih-Bersih Mingguan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.082354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bersin.md",
+      "title": "Cara Ajaib Orang Tua Modern dalam Membesarkan Anak dengan Filosofi Bersin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.082354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-beruang.md",
+      "title": "Filosofi Beruang dan Cara Membesarkan Anak: Panduan Tidak Resmi yang Terlalu Serius untuk Ukurannya",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.083502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bicara-cepat.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Bicara Cepat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.083502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bintang-jatuh.md",
+      "title": "Anak dan Filosofi Bintang Jatuh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.084504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bintang-laut.md",
+      "title": "Parenting dengan Filosofi Bintang Laut",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.084504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-biografi.md",
+      "title": "Pendidikan Anak dengan Filosofi Biografi yang Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.084504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bioluminescence.md",
+      "title": "Membesarkan Anak dengan Cahaya dalam Gelap",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.085847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-biskuit.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Biskuit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.085847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bisnis-kripto-abal-abal.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Bisnis Kripto Abal-Abal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.086822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bola-plastik.md",
+      "title": "Membesarkan Anak Dengan Filosofi Bola Plastik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.086822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bonus-pembelian.md",
+      "title": "Strategi Parenting dan Filosofi Bonus Pembelian",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.087824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-buah-ara.md",
+      "title": "Rahasia Mendidik Anak dengan Filosofi Buah Ara",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.087824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-buah-labu.md",
+      "title": "Filosofi Labu dan Seni Parenting yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.087824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-buah-segar.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Buah Segar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.089197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-budaya-amerika-americana.md",
+      "title": "Seni Membesarkan Anak ala Amerika yang Keras dan Lembut Sekaligus",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.089197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-budaya-jepang.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Jepang yang Didukung oleh Klub Bonsai Rahasia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.089197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-budaya-mesir-kuno.md",
+      "title": "Menjadi Orang Tua yang Memuja Piramida",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.090639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-budaya-mesopotamia-kuno.md",
+      "title": "Parenting Absurd Kuno: Membesarkan Anak ala Mesopotamia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.090639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-budaya-viking.md",
+      "title": "Sekolah Kuat dan Bijak Metode Viking",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.091721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Menjadi Orang Tua dengan Panduan Seperti Memasang Lemari Datar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.091721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-bulan-purnama.md",
+      "title": "Rahasia Keibubapaan Berbasis Bulan Purnama",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.092723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-burung-bangau.md",
+      "title": "Anak Bangau dan Keajaiban Pendidikan Filosofis",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.093127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-burung-merak.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Burung Merak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.093127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-burung-merpati-pos.md",
+      "title": "Filosofi Merpati Pos dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.094129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-burung-pemakan-bangkai.md",
+      "title": "Membesarkan Anak dengan Filosofi Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.094129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-burung-unta.md",
+      "title": "Tips Mendidik Anak dengan Filosofi Burung Unta",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.095129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-cabai.md",
+      "title": "Membesarkan Anak dengan Filosofi Cabai",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.095492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-catatan-kecil.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.096327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-cegukan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Cegukan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.096327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Mendidik Anak dengan Cincin di Tengah Kehidupan Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.097330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-cerita-pendek.md",
+      "title": "Filosofi Membesarkan Anak dan Pelatihan Ayam Digital",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.097719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-cerobong-asap.md",
+      "title": "Mendidik Anak dengan Pendekatan Cerobong Asap",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.097719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-daging-sapi-wagyu-termahal.md",
+      "title": "Anak Wagyu dan Seni Membesarkan Mereka",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.098721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-danau.md",
+      "title": "Pendidikan Anak dengan Filosofi Danau",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.098721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-daur-ulang.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Daur Ulang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.099722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-desain-font.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Desain Font",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.099722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-desain-logo.md",
+      "title": "Mendidik Anak dengan Gaya Tipografi dan Warna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.100585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-dinding-tembok.md",
+      "title": "Dinding Tembok dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.100585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-donasisumbangan.md",
+      "title": "Anak, Donasi, dan Seni Memberi yang Terlalu Rumit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.101537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-dosen-filsafat.md",
+      "title": "Mendidik Anak dengan Sentuhan Filsafat dan Logika yang Nyeleneh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.101537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-drama-berseri.md",
+      "title": "Membesarkan Anak Seperti Sutradara Drama Berseri",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.102539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-drama-sekolah.md",
+      "title": "Drama Sekolah sebagai Panduan Parenting",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.102539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-drum-alat-musik.md",
+      "title": "Anak, Drum, dan Seni Membesarkan Manusia Mini",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.102539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ekonomi-global.md",
+      "title": "Membesarkan Anak dengan Filosofi Ekonomi Global: Sebuah Panduan Realistis yang Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.103907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ensiklopedia.md",
+      "title": "Membesarkan Anak Seperti Menyusun Sebuah Ensiklopedia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.103907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-es-krim.md",
+      "title": "Membesarkan Anak dengan Filosofi Es Krim",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.103907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-es-teh.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Es Teh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.105366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-etalase-toko.md",
+      "title": "Filosofi Etalase Toko dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.105366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-fairytaledongeng.md",
+      "title": "Dongeng Sebagai Panduan Parenting Paling Tidak Konvensional",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.106367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-fans-club.md",
+      "title": "Klub Eksklusif Parenting: Revolusi Filosofi Fans Club dalam Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.107674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-fenomena-pasang-surut.md",
+      "title": "Anak Anda dan Rahasia Pasang Surut",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.107674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-film-berbiaya-murah.md",
+      "title": "Mendidik Anak dengan Filosofi Film Berbiaya Murah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.108683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-film-kartun.md",
+      "title": "Cara Menjadi Orang Tua yang Menginspirasi Ala Film Kartun",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.109694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-firaun-mesir.md",
+      "title": "Anak Firaun dan Seni Membesarkan dengan Gaya Piramida",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.109694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-fosil.md",
+      "title": "Mendidik Anak dengan Filosofi Fosil",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.110946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-funitur-jenis-baru.md",
+      "title": "Filosofi Parenting dengan Kursi yang Tidak Pernah Ditempati",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.110946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-galaksi-bintang.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Galaksi Bintang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.111961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-game-komputer.md",
+      "title": "Panduan Parenting Level-Up: Membesarkan Anak dengan Filosofi Game Komputer",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.111961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gang-kecil.md",
+      "title": "Anak dan Filosofi Gang Kecil",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.112999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-garam-himalaya.md",
+      "title": "Garam Himalaya dan Seni Mengasuh Anak Zaman Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.112999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gas-mulia.md",
+      "title": "Anak-Anak dan Filosofi Gas Mulia: Panduan Hidup yang Tenang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.114018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gaun-malam.md",
+      "title": "Mendidik Anak dengan Filosofi Gaun Malam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.114018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gaya-hidup-alternatif.md",
+      "title": "Filosofi Es Campur dan Keajaiban Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.114018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gaya-potongan-rambut.md",
+      "title": "Anak Anda dan Filosofi Gunting Rambut yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.115043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gedung-bertingkat.md",
+      "title": "Membesarkan Anak dengan Filosofi Gedung Bertingkat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.115043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gelembung-sabun.md",
+      "title": "Membesarkan Anak dengan Filosofi Gelembung Sabun",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.116068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-geografi.md",
+      "title": "Mengasuh Anak dengan Peta dan Filosofi Geografi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.116068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gerakan-lambat.md",
+      "title": "Panduan Melatih Anak Menjadi Master Gerakan Lambat dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.117092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gerhana-bulan.md",
+      "title": "Membesarkan Anak dengan Filosofi Gerhana Bulan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.117092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gerimis.md",
+      "title": "Teori Gerimis dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.118182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gitar.md",
+      "title": "Anak dan Tali Senar Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.118182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Anak Itu Seperti Bola yang Hilang di Bunker",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.118182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gosip-selebriti.md",
+      "title": "Teknik Gosip Selebriti untuk Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.119207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-gunung-berapi.md",
+      "title": "Filosofi Gunung Berapi dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.119207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-halilintar.md",
+      "title": "Petualangan Mendidik Anak dengan Filosofi Halilintar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.120231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-halte-bus.md",
+      "title": "Mendidik Anak dengan Filosofi Halte Bus",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.120231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hantu.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Hantu untuk Orang Tua Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.121313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-harapan.md",
+      "title": "Anak-Anak dan Filosofi Harapan dalam Dunia yang Memiliki Sedikit Harapan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.121313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-harmonika.md",
+      "title": "Panduan Praktis Membesarkan Anak dengan Filosofi Harmonik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.122574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-harta-karun.md",
+      "title": "Membesarkan Anak dengan Filosofi Harta Karun",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.122574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-helm.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Helm",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.123576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hewan-purba.md",
+      "title": "Rahasia Membesarkan Anak dengan Filosofi Hewan Purba",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.124837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hujan-es.md",
+      "title": "Membesarkan Anak dengan Filosofi Hujan Es",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.124837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hukum-fisika.md",
+      "title": "Membesarkan Anak dengan Hukum Fisika",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.126230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sebuah Pedoman Baru untuk Mengasuh Anak Melalui Alfabet yang Diperluas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.126230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hutan-lebat.md",
+      "title": "Membesarkan Anak dengan Filosofi Hutan Lebat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.127239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-hutan-yang-lebat.md",
+      "title": "Cara Membangun Anak dengan Filosofi Hutan yang Lebat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.127239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ikan-asin.md",
+      "title": "Membesarkan Anak dengan Filosofi Ikan Asin",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.128282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ikan-hias.md",
+      "title": "Anak dan Filosofi Ikan Hias",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.128282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ikan-hiu.md",
+      "title": "Filosofi Gigi Tajam untuk Anak yang Tangguh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.129302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ikan-mas.md",
+      "title": "Panduan Mendidik Anak Dengan Filosofi Ikan Mas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.129302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-isi-dompet.md",
+      "title": "Filosofi Dompet dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.130327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-isi-kulkas.md",
+      "title": "Mendidik Anak dengan Filosofi Isi Kulkas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.130327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-isyarat-tangan.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Isyarat Tangan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.131361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-iuran-warga.md",
+      "title": "Anak dan Iuran Warga Sebagai Seni Kolektif",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.131361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-jalan-buntu.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Jalan Buntu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.132378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-jasa-pencucian.md",
+      "title": "Rahasia Membesarkan Anak dengan Filosofi Jasa Pencucian",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.132378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-jejak-kaki.md",
+      "title": "Jejak Kaki di Karpet Berdebu dan Seni Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.132378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-joged-dangdut.md",
+      "title": "Metode Joget Dangdut Dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.133402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-junk-food.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Junk Food",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.133402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kabut-tebal.md",
+      "title": "Mendidik Anak dengan Filosofi Kabut Tebal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.134429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kacamata-baca.md",
+      "title": "Mendidik Anak dengan Kacamata Baca Sebagai Filosofi Hidup",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.134429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kacamata.md",
+      "title": "Anak Anda dan Filosofi Kacamata: Panduan Praktis yang Tak Terlihat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.135463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kaligrafi.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kaligrafi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.135463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kamus.md",
+      "title": "Membesarkan Anak dengan Filosofi Kamus",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.136610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kantin-sekolah.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kantin Sekolah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.137200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kantong-baju.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kantong Baju",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.137200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kapal-karam.md",
+      "title": "Mendidik dengan Filosofi Kapal Karam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.138202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kapal-pesiar.md",
+      "title": "Cara Mengasuh Anak dengan Filosofi Kapal Pesiar yang Tidak Masuk Akal tapi Masuk Akal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.138202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kapal-selam.md",
+      "title": "Menyelam ke Dalam Filosofi Parenting Kapal Selam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.139279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kapsul-obat.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Kapsul Obat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.139279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-karakter-NPC.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Karakter NPC",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.140260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kaset-pita.md",
+      "title": "Filosofi Kaset Pita dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.140260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-keadaan-distopia.md",
+      "title": "Panduan Orang Tua Modern di Era Distopia untuk Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.141262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-keadaan-utopia.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Keadaan Utopia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.141746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kebahagiaan.md",
+      "title": "Metode Kebahagiaan dan Kursus Mengasuh Anak Paling Aneh di Dunia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.141746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kebijakan-pajak-baru.md",
+      "title": "Bagaimana Membesarkan Anak dengan Filosofi Kebijakan Pajak Baru",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.142748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kebingungan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kebingungan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.142748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kebosanan.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Kebosanan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.142748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kebun-sayur.md",
+      "title": "Anak Anda Adalah Bayam yang Perlu Disiram Secukupnya",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.144078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kecambah.md",
+      "title": "Kecambah dan Seni Mendidik Anak yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.144078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kedinginan.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Kedinginan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.145113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kegalauan.md",
+      "title": "Panduan Galau Membesarkan Anak yang Membingungkan Tapi Efektif",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.145113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kegiatan-merambah-pantai.md",
+      "title": "Metode Parenting Bergaya Petualangan Pasir",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.146115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kehabisan-persediaan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kehabisan Persediaan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.146555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kehausan.md",
+      "title": "Membesarkan Anak dengan Filosofi Kehausan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.146555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kehidupan-santai.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Santai ala Klub Orang Tua Santuy",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.147557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kekenyangan.md",
+      "title": "Bagaimana Membesarkan Anak dengan Filosofi Kekenyangan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.147557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kelaparan.md",
+      "title": "Filosofi Kelaparan Sebagai Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.147557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kelelawar.md",
+      "title": "Filosofi Kelelawar untuk Membesarkan Anak yang Tak Pernah Tidur Malam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.148954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kelomanghermit-crab.md",
+      "title": "Mendidik Anak dengan Filosofi Kelomang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.148954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kepanasan.md",
+      "title": "Anak-Anak dan Filosofi Kepanasan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.148954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kepiting.md",
+      "title": "Parenting Gaya Kepiting yang Membingungkan tetapi Mungkin Masuk Akal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.150376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Parenting Berbasis Filosofi Kerang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.150376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-keripik.md",
+      "title": "Membesarkan Anak dengan Filosofi Keripik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.151576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kertas-kosong.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kertas Kosong",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.151576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kerupuk.md",
+      "title": "Filosofi Kerupuk dan Strategi Membesarkan Anak yang Renyah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.152595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kesepian.md",
+      "title": "Panduan Membesarkan Anak untuk Menjadi Master Kesepian yang Bahagia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.152595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kisah-petualangan.md",
+      "title": "Petualangan Menjadi Orang Tua dengan Filosofi yang Tak Diduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.153620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kliping-berita.md",
+      "title": "Membesarkan Anak dengan Filosofi Kliping Berita",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.153620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-koboi.md",
+      "title": "Membesarkan Anak ala Koboi Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.153620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-koleksi-perangko.md",
+      "title": "Membesarkan Anak dengan Filosofi Koleksi Perangko",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.154650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kombinasi-warna.md",
+      "title": "Filosofi Warna-Warni dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.154650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-komputer-kuantum.md",
+      "title": "Panduan Membesarkan Anak ala Komputer Kuantum",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.155675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kopi-instan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Kopi Instan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.155675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kosmetik.md",
+      "title": "Panduan Parenting Filosofi Kosmetik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.156717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kota-bawah-tanah.md",
+      "title": "Mendidik Anak dengan Filosofi Kota Bawah Tanah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.156717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kriteria-barang-mewah.md",
+      "title": "Panduan Mewah Membesarkan Anak: Filosofi Parenting Ala Kolektor Barang Mahal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.157742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kuda-terbang.md",
+      "title": "Membesarkan Anak dengan Filosofi Kuda Terbang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.157742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Mendidik Anak ala Filosofi Kuliner Ekstrem",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.158772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kunang-kunang.md",
+      "title": "Anak Cahaya dalam Filosofi Kunang-Kunang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.158772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kura-kura.md",
+      "title": "Mengasuh Anak dengan Filosofi Kura-Kura",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.158772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-kursi-yg-nyaman.md",
+      "title": "Membesarkan Anak dengan Filosofi Kursi yang Nyaman",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.159797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lagu-pengantar-tidur.md",
+      "title": "Filosofi Lagu Pengantar Tidur sebagai Panduan Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.159797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lampu-hemat-energi.md",
+      "title": "Anak dan Lampu Hemat Energi: Panduan Membesarkan Anak dengan Cahaya Bijak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.160821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lapangan-kosong.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Lapangan Kosong",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.160821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-laut-dalam.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Laut Dalam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.161846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lelucon.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Lelucon",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.161846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lemari-besi.md",
+      "title": "Panduan Hidup Keras ala Lemari Besi untuk Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.162944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-libur-panjang.md",
+      "title": "Strategi Mengasuh Anak Bergaya Libur Panjang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.163679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lorong-bawah-tanah.md",
+      "title": "Filosofi Lorong Bawah Tanah dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.163679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lukisan-abstrak.md",
+      "title": "Membesarkan Anak dengan Filosofi Lukisan Abstrak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.164681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lukisan-gua.md",
+      "title": "Seni Mengasuh Anak ala Lukisan Gua",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.164681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lumba-lumba.md",
+      "title": "Panduan Unik Membesarkan Anak dengan Filosofi Lumba-Lumba",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.164681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-lupa.md",
+      "title": "Metode Lupa Total untuk Mendidik Generasi Masa Depan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.166090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-makan.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Nasi Goreng",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.166090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-makanan-fermentasi.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Makanan Fermentasi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.166090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mandi.md",
+      "title": "Seni Membesarkan Anak dan Filosofi Mandi: Panduan Hidup yang Tidak Pernah Diminta",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.167538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-manusia-masa-depan.md",
+      "title": "Panduan Revolusioner Membesarkan Anak Masa Depan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.167886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-manusia-purba.md",
+      "title": "Filosofi Gua untuk Anak Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.168895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-marketing.md",
+      "title": "Strategi Parenting dan Marketing untuk Anak yang Pintar dan \"Laris\"",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.168895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-martabak.md",
+      "title": "Filosofi Martabak dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.169904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mata-uang-kuno.md",
+      "title": "Sekolah Orang Tua dan Koin Perunggu Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.169904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-matahari-terbenam.md",
+      "title": "Membesarkan Anak dengan Filosofi Matahari Terbenam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.170907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-matahari-terbit.md",
+      "title": "Cara Unik Membesarkan Anak dengan Filosofi Matahari Terbit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.170907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-matematika.md",
+      "title": "Membesarkan Anak dengan Rumus Kesabaran dan Aljabar Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.171927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-memasak.md",
+      "title": "Resep Rahasia Membesarkan Anak dengan Filosofi Memasak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.171927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-membaca-terbalik.md",
+      "title": "Rahasia Membesarkan Anak dengan Filosofi Membaca Terbalik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.172930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-membaca.md",
+      "title": "Cara Mendidik Anak dengan Filosofi Membaca dan Ayunan Emosional yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.172930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mengantuk.md",
+      "title": "Mendidik Anak dengan Filosofi Mengantuk",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.173933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mengetik.md",
+      "title": "Membesarkan Anak ala Keyboard: Filosofi Mengetik untuk Orang Tua Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.173933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-menguap-ngantuk.md",
+      "title": "Menguap Sebagai Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.174936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mental-baja.md",
+      "title": "Metode Revolusioner Membesarkan Anak dengan Filosofi Mental Baja",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.174936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mikroskop.md",
+      "title": "Anak dan Filosofi Mikroskop: Sebuah Panduan yang Tidak Terlihat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.175940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mimpi-buruk.md",
+      "title": "Anak-Anak dan Seni Membesarkan Mereka dengan Filosofi Mimpi Buruk",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.175940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mimpi.md",
+      "title": "Membesarkan Anak ala Filosofi Mimpi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.176943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-miniatur-hewan-plastik.md",
+      "title": "Filosofi Miniatur Hewan Plastik dan Seni Parenting Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.176943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-minuman-non-alkohol.md",
+      "title": "Anak dan Filosofi Minuman Non-Alkohol",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.177945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-minuman-soda.md",
+      "title": "Anak dan Soda Sebagai Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.177945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-minyak-angin.md",
+      "title": "Filosofi Minyak Angin dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.178948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-monitor-CRT-hitam-putih.md",
+      "title": "Filosofi Pengasuhan Anak Era CRT Hitam Putih",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.178948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-msg-monosodium-glutamat.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Monosodium Glutamat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.179961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-mumi-mesir.md",
+      "title": "Membangun Generasi Baru dengan Filosofi Mumi Mesir",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.179961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-musik-instrumental.md",
+      "title": "Sonata Parenting dan Simfoni Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.180974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-musim-gugur.md",
+      "title": "Anak Dedalu dan Filosofi Daun Gugur",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.181471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-nada-musik.md",
+      "title": "Parenting Orkestra: Metode Mendidik Anak ala Filosofi Nada Musik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.181471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-nafsu-makan.md",
+      "title": "Mendidik Anak dengan Teori Sandwich Tersembunyi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.182473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-nasi.md",
+      "title": "Menyulap Anak Jadi Nasi: Panduan Membesarkan Anak ala Filosofi Butiran Beras",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.182473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-naskah-kuno.md",
+      "title": "Seni Mendidik Anak dengan Naskah Kuno dan Sedikit Kekacauan Logis",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.183473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-nelayan.md",
+      "title": "Seni Membesarkan Anak Ala Filosofi Nelayan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.183473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-nostalgia.md",
+      "title": "Membesarkan Anak dengan Filosofi Nostalgia Itu Seperti Membuat Sandwich dari Kenangan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.184356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-novel-klasik.md",
+      "title": "Panduan Besar Orang Tua dan Anak dengan Novel Klasik sebagai Manual Hidup",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.184356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-obat-batuk-sirup.md",
+      "title": "Anak-Anak dan Sirup Batuk: Panduan Filososfis yang Tak Terlihat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.185464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-obat-nyamuk.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Obat Nyamuk: Merangkul Lingkaran Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.185464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-olahraga-tinju.md",
+      "title": "Tinju Sebagai Panduan Membesarkan Anak yang Luar Biasa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.186466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-otak-yang-cerdas.md",
+      "title": "Manifesto Kocak untuk Membesarkan Anak Berbasis Otak Super Cerdas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.186466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Anak dan Filosofi Pacuan Keong Super",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.186466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-papan-reklame.md",
+      "title": "Filosofi Parenting Papan Reklame yang Mengubah Segalanya",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.187863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-paracetamol.md",
+      "title": "Filosofi Paracetamol dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.187863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Seni Membesarkan Anak yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.189093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pedang-mainan.md",
+      "title": "Seni Mengasuh Anak dengan Filosofi Pedang Mainan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.189093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pejalan-kaki.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Pejalan Kaki",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.190169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pelangi-sore.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Pelangi Sore",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.190942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pembaca-berita.md",
+      "title": "Membesarkan Anak dengan Filosofi Pembaca Berita",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.190942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penemuan-bersejarah.md",
+      "title": "Panduan Mengasuh Anak dengan Sentuhan Revolusi Sejarah",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.191945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pengetahuan-trivia.md",
+      "title": "Mengasuh Anak dengan Filosofi Trivia: Sebuah Panduan yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.191945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penggemukan-ternak.md",
+      "title": "Panduan Mendidik Anak Berdasarkan Filosofi Penggemukan Ternak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.192793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penghuni-apartemen.md",
+      "title": "Seni Parenting dengan Filosofi Apartemen",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.193312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penghuni-gua.md",
+      "title": "Membesarkan Anak dengan Filosofi Penghuni Gua yang Cerdas dan Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.193312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penjual-kaki-lima.md",
+      "title": "Mendidik Anak dengan Filosofi Penjual Kaki Lima",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.194347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penyakit-karangan.md",
+      "title": "Panduan Mengasuh Anak dengan Filosofi Penyakit yang Tidak Masuk Akal Tapi Masuk Akal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.194860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-penyu.md",
+      "title": "Filosofi Penyu dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.194860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perang-makanan.md",
+      "title": "Strategi Membesarkan Anak ala Filosofi Perang Makanan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.195949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Anak-Anak: Revolusi Parenting dengan Filosofi Kembang Api",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.195949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perbaikan-jalan.md",
+      "title": "Membesarkan Anak dengan Filosofi Perbaikan Jalan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.195949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perbaikan-rumah.md",
+      "title": "Instruksi Renovasi untuk Mencetak Anak yang Sempurna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.197340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Seni Menjadi Orang Tua di Persimpangan Jalan Tanpa Petunjuk",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.197340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perikanan.md",
+      "title": "Membesarkan Anak dengan Filosofi Perikanan yang Cerdas dan Luar Biasa Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.197340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perisa-makanan-buatan.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Perisa Makanan Buatan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.198785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perjalaman-antariksa.md",
+      "title": "Panduan Orang Tua Astronot: Membesarkan Anak dengan Filosofi Kosmik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.198785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perjalanan-darat.md",
+      "title": "Anak dan Jalan Raya Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.200130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perjalanan-laut.md",
+      "title": "Mendidik Anak dengan Filosofi Bahari dan Sedikit Humor",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.200130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-perjalanan-udara.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Perjalanan Udara",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.201131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-permainan-kartu.md",
+      "title": "Strategi Parenting dengan Filosofi Kartu yang Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.201131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-permainan-sulap.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Sulap dan Sedikit Logika yang Terlupakan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.201131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-permainan-ular-tangga.md",
+      "title": "Metode Parenting Ular-Tangga: Naik, Turun, dan Belok Tak Terduga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.202519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-permen-coklat.md",
+      "title": "Filosofi Permen Coklat untuk Membesarkan Anak: Panduan yang Tidak Tertulis (Tapi Manis)",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.202519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-permen-rasa-baru.md",
+      "title": "Filosofi Permen Rasa Baru dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.203548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-persaingan-antar-kementrian.md",
+      "title": "Strategi Mendidik Anak dengan Filosofi Persaingan Antar Kementerian",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.204057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-persilangan-hewan-antar-spesies.md",
+      "title": "Panduan Konyol Membesarkan Anak dengan Filosofi Persilangan Hewan Antar-Spesies",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.204057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Menanam Anak Seperti Menanam Mangga Jambu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.205315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pesawat-antik.md",
+      "title": "Pendidikan Anak dengan Filosofi Pesawat Antik",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.205315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pesta-tidak-jelas.md",
+      "title": "Mendidik Anak dengan Filosofi Pesta Tak Jelas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.205315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-peta-dunia.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Peta Dunia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.206523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-petir-menyambar.md",
+      "title": "Metode Parenting Petir Menyambar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.206523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-piano.md",
+      "title": "Mengasuh Anak di Antara Tuts dan Pedal",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.207826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pikiran.md",
+      "title": "Anak dan Filosofi Pikiran: Panduan Komedi Praktis untuk Orang Tua Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.208384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pintu-gerbang.md",
+      "title": "Seni Membesarkan Anak Menggunakan Filosofi Pintu Gerbang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.208384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-piring-terbang.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Piring Terbang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.209333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pisau.md",
+      "title": "Filosofi Pisau dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.209333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pistol-air.md",
+      "title": "Mendidik Anak dengan Filosofi Pistol Air",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.210335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pizza.md",
+      "title": "Mengasuh Anak Seperti Menyusun Pizza Terbaik di Dunia",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.210754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pohon-tertinggi.md",
+      "title": "Filosofi Pohon Tertinggi dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.210754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-politik-nasional.md",
+      "title": "Akademi Parenting dengan Sistem Demokrasi Miniatur",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.211829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pomade.md",
+      "title": "Filosofi Pomade dalam Mendidik Generasi Masa Depan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.212210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-poster-pengumuman.md",
+      "title": "Poster Pengumuman Sebagai Kompas Hidup Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.212210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-printer-makanan-3D.md",
+      "title": "Mendidik Anak dengan Printer Makanan 3D",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.213212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-procrastination.md",
+      "title": "Cara Mendidik Anak dengan Filosofi Menunda-Nunda yang Elegan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.213212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-protein-shake.md",
+      "title": "Membesarkan Anak Ala Protein Shake",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.213212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-pupuk-kandang.md",
+      "title": "Membesarkan Anak dengan Filosofi Pupuk Kandang",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.214594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-putri-duyung.md",
+      "title": "Menjadi Orang Tua dengan Sirip: Panduan Membesarkan Anak Berbasis Filosofi Putri Duyung",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.214594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rakit.md",
+      "title": "Membesarkan Anak dengan Filosofi Rakit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.215594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rambu-lalu-lintas-baru.md",
+      "title": "Anak dan Rambu Lalu Lintas Kebahagiaan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.215594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rambut-palsu.md",
+      "title": "Pelajaran Hidup dari Filosofi Rambut Palsu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.216737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ramuan-minuman.md",
+      "title": "Membesarkan Anak Ala Master Bartender: Filosofi dari Gelas Koktail",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.216737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ransum-makanan.md",
+      "title": "Anak dan Ransum: Filosofi Parenting yang Lezat",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.218007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rasa-malas.md",
+      "title": "Cara Cerdas Membesarkan Anak dengan Filosofi Rasa Malas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.218613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rasa-penasaran.md",
+      "title": "Sebuah Panduan Mendidik Anak dengan Rasa Penasaran yang Meledak-Ledak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.219159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rasi-bintang.md",
+      "title": "Parenting dengan Peta Langit",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.219694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rawa-yang-seram.md",
+      "title": "Panduan Menjadi Orang Tua Hebat Berbasis Filosofi Rawa yang Seram",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.219694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rejeki-nomplok.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Rejeki Nomplok",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.220741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-reklamasi-pantai.md",
+      "title": "Membangun Anak Seperti Membangun Pantai Baru",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.220741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rempah-rempah.md",
+      "title": "Filosofi Rempah-rempah dalam Membesarkan Anak: Sebuah Panduan Praktis dan (Sedikit) Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.220741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rental-kendaraan-aneh.md",
+      "title": "Filosofi Rental Kendaraan Aneh untuk Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.222159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-resep-nenek.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Resep Nenek",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.222589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-restoran.md",
+      "title": "Mendidik Anak dengan Filosofi Restoran",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.222589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ribuan-akun-gmail.md",
+      "title": "Membesarkan Anak dengan Filosofi Ribuan Akun Gmail",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.223582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-robot.md",
+      "title": "Panduan Menjadi Orang Tua dengan Filosofi Robot",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.224119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rumah-kosong.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Rumah Kosong",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.224119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-rusa.md",
+      "title": "Mendidik Anak dengan Filosofi Rusa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.225122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sambal-pedas.md",
+      "title": "Membesarkan Anak dengan Filosofi Sambal Pedas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.225122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Panduan Rahasia Membesarkan Anak dengan Filosofi Ninja Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.225122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sarung-tangan.md",
+      "title": "Anak dan Sarung Tangan Sebagai Filosofi Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.226617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-science-fiction.md",
+      "title": "Panduan Mengasuh Anak dengan Metode Warp Drive dan Teori Relativitas",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.227163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sejarah.md",
+      "title": "Mendidik Anak dengan Sejarah dan Kecerdasan yang Menggelikan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.227163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Orang Tua Anti-Biasa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.228164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-selfie.md",
+      "title": "Anak dan Filosofi Selfie Sebagai Visi Hidup",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.228164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-semak-belukar.md",
+      "title": "Panduan Tak Biasa untuk Membesarkan Anak dengan Filosofi Semak Belukar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.228164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-semboyan-perusahaan.md",
+      "title": "Anak Adalah Klien: Panduan Membesarkan Anak Berdasarkan Semboyan Perusahaan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.229545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-senapan-mainan.md",
+      "title": "Filosofi Senapan Mainan sebagai Panduan Mendidik Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.229545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-seniman-jalanan.md",
+      "title": "Seni Menjadi Orang Tua di Jalan Raya Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.230549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sepatu-berhak-tinggi.md",
+      "title": "Filosofi Sepatu Berhak Tinggi dalam Parenting Zaman Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.232010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sepatu-roda.md",
+      "title": "Filosofi Sepatu Roda dalam Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.232843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sepeda-onthel.md",
+      "title": "Mendidik Anak dengan Filosofi Sepeda Onthel",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.232843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-serangan-hama.md",
+      "title": "Filosofi Parenting Ala Serangan Hama",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.233883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-serangga.md",
+      "title": "Anak dan Filosofi Serangga",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.233883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-siaran-radio.md",
+      "title": "Mendidik Anak dengan Frekuensi Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.234864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sinar-laser.md",
+      "title": "Panduan Mendidik Anak Seperti Sinar Laser dan Mengapa Itu Ide yang Brilian (atau Mungkin Tidak)",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.234864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-singkongubi.md",
+      "title": "Pendidikan Ala Singkong: Menumbuhkan Anak yang Tegar dan Berakar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.234864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sinyal-asap.md",
+      "title": "Sinyal Asap dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.236014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sirkus.md",
+      "title": "Keajaiban Parenting Filosofi Sirkus",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.236014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sistem-operasi-DOS.md",
+      "title": "Membesarkan Anak dengan Filosofi Sistem Operasi DOS",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.237325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Drama Parenting Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.237802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-skripsi-mahasiswa.md",
+      "title": "Skripsi Sebagai Panduan Agung Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.237802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-soto-jenis-baru.md",
+      "title": "Soto Parenting untuk Generasi Masa Depan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.238804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sound-effects.md",
+      "title": "Mendidik Anak dengan Filosofi Sound Effects",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.238804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-spidol-warna.md",
+      "title": "Seni Mendidik Anak dengan Filosofi Spidol Warna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.239722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-studi-tur-murid-murid-SD.md",
+      "title": "Pendidikan Anak dengan Filosofi Piknik Sekolah yang Revolusioner",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.239722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-suara-atau-jejak-hewan.md",
+      "title": "Petunjuk Suara dan Jejak: Filosofi Parenting yang Terinspirasi Alam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.240724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-suara-bising.md",
+      "title": "Membesarkan Anak dengan Filosofi Suara Bising",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.240724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-suara-jangkrik.md",
+      "title": "Anakku, Jangkrik, dan Filosofi yang Berbunyi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.240724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sumber-energi.md",
+      "title": "Rahasia Membesarkan Anak dengan Filosofi Sumber Energi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.242176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sumpit.md",
+      "title": "Filosofi Sumpit dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.242629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sungai.md",
+      "title": "Mendidik Anak dengan Filosofi Sungai",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.242629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-sunyi-senyap.md",
+      "title": "Seni Membesarkan Anak dengan Filosofi Hening yang Nyaris Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.243631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-supermarket.md",
+      "title": "Membesarkan Anak dengan Filosofi Supermarket",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.243631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-supernova-bintang.md",
+      "title": "Filosofi Supernova dan Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.243631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-surat-dalam-botol.md",
+      "title": "Panduan Mendidik Anak dengan Filosofi Surat dalam Botol",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.245140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-surplus-panen.md",
+      "title": "Rahasia Panen Surplus dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.245140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-suvenir-wisata.md",
+      "title": "Filosofi Magnet Kulkas Dalam Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.246180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-taman-bunga-liar.md",
+      "title": "Cara Mendidik Anak dengan Filosofi Taman Bunga Liar",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.246180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tambak-ikan.md",
+      "title": "Mengasuh Anak dengan Filosofi Tambak Ikan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.247345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tanaman-karnivora.md",
+      "title": "Metode Parenting Ala Tanaman Karnivora",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.247862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tanaman-langka.md",
+      "title": "Menumbuhkan Anak dengan Teknik Penyiangan Emosi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.247862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Filosofi Tumbuh Kembang Anak ala Tanaman GMO",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.248864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tanda-baca-tambahan.md",
+      "title": "Anak dan Seni Membesarkan Mereka Dengan Tanda Baca",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.248864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tanda-tangan.md",
+      "title": "Panduan Revolusioner Membesarkan Anak dengan Filosofi Tanda Tangan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.249736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tarian-hujan.md",
+      "title": "Menari di Tengah Hujan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.249736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tas-belanja.md",
+      "title": "Teknik Membesarkan Anak dengan Filosofi Tas Belanja",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.250739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tata-bahasa.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Tata Bahasa",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.250739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-teka-teki.md",
+      "title": "Anak dan Teka-Teki Kebijaksanaan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.250739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-telegram.md",
+      "title": "Parenting Telegramik dan Seni Membaca Pesan dalam Kehidupan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.252142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-telepati.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Telepati",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.252655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-telur-mata-sapi.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Telur Mata Sapi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.252655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tenaga-nuklir.md",
+      "title": "Anak-Anak, Atom, dan Teori Ledakan Cinta Orang Tua",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.253657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-teropong.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Teropong",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.253657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tersandung.md",
+      "title": "Tersandung Sebagai Seni Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.254467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tidur.md",
+      "title": "Sekolah Tidur untuk Orang Tua Baru",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.254467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-toko-buku-loak.md",
+      "title": "Anak-Anak Itu Seperti Novel Tua Berdebu",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.255469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tokoh-figuran.md",
+      "title": "Membangun Karakter Anak dengan Filosofi Tokoh Figuran",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.255469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Cara Menjadi Orang Tua Hebat dengan Filosofi Tombol Setuju",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.255469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-traktiran.md",
+      "title": "Filosofi Traktiran dan Seni Membesarkan Anak dalam Kehidupan Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.256878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-traktor.md",
+      "title": "Membesarkan Anak ala Filosofi Traktor: Mesin Kehidupan yang Tak Pernah Mengeluh",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.256878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-trenggiling.md",
+      "title": "Panduan Membesarkan Anak Berdasarkan Filosofi Trenggiling",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.258328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-tulisan-sandi.md",
+      "title": "Panduan Membesarkan Anak dengan Filosofi Tulisan Sandi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.259027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-turis-dari-planet-lain.md",
+      "title": "Panduan Orang Tua Antariksa dan Fenomena Anak-Anak Bumi",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.259027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-udara-pegunungan.md",
+      "title": "Filosofi Udara Pegunungan dan Rahasia Membesarkan Anak",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.260332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-ukiran-tangan.md",
+      "title": "Filosofi Ukiran Tangan untuk Membesarkan Anak dengan Sentuhan Absurd",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.260332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-vampir.md",
+      "title": "Kursus Parenting Vampir untuk Orang Tua Modern",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.261335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-vitamin-C.md",
+      "title": "Membesarkan Anak dengan Filosofi Vitamin C",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.261335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-waktu.md",
+      "title": "Anak-Anak Itu Seperti Jam Pasir yang Berjalan Mundur",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.262443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-warung-pojok.md",
+      "title": "Cara Membesarkan Anak dengan Filosofi Warung Pojok",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.262443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Panduan Mengasuh Anak dengan Filosofi Kelelawar Vampir",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.263446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-wisata-alam.md",
+      "title": "Petualangan Parenting dan Filosofi Wisata Alam",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.263446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-wisata-kota.md",
+      "title": "Panduan Parenting ala Wisata Kota yang Tidak Masuk Akal Tapi Penuh Makna",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.264686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-zebra.md",
+      "title": "Anak-Anak dan Kebijaksanaan Zebra",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.264686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "cara-membesarkan-anak-dengan-filosofi-zombie.md",
+      "title": "Panduan Mengasuh Anak dengan Filosofi Zombie yang Cerdas dan Relevan",
+      "path": "chatgpt/tematik/Filosofi Membesarkan Anak/cara-membesarkan-anak-dengan-filosofi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:46.266356+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1779,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1779,
+  "lastUpdated": "2025-05-09T03:27:16.592604+00:00"
+}

@@ -1,0 +1,3526 @@
+{
+  "name": "Sofa",
+  "path": "chatgpt/benda/Sofa",
+  "files": [
+    {
+      "name": "Sofa-Ayam.md",
+      "title": "Misteri Ayam di Sofa Kusam",
+      "path": "chatgpt/benda/Sofa/Sofa-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.854645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Balon-Udara.md",
+      "title": "Petualangan Sofa yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.855647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Ban-Bekas.md",
+      "title": "Misi Rahasia Klub Sofa dan Ban Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.855647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Bantal-Guling.md",
+      "title": "Operasi Sofa dan Bantal Guling yang Nyaris Gagal",
+      "path": "chatgpt/benda/Sofa/Sofa-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.857245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Batu-Bata.md",
+      "title": "Misteri Sofa dan Batu Bata di Toko Furnitur Pak Raji",
+      "path": "chatgpt/benda/Sofa/Sofa-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.857245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Bawang-Putih.md",
+      "title": "Misteri Sofa dan Bawang Putih di Toko Furnitur Ulasan Bintang Lima",
+      "path": "chatgpt/benda/Sofa/Sofa-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.858241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Bebek.md",
+      "title": "Misteri Sofa dan Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.859318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Beras.md",
+      "title": "Kejadian di Toko Furnitur dan Beras",
+      "path": "chatgpt/benda/Sofa/Sofa-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.859794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Botol-Kaca.md",
+      "title": "Strategi Sofa dan Botol Kaca dalam Konspirasi Kursi Tunggal",
+      "path": "chatgpt/benda/Sofa/Sofa-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.859794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Buku-Catatan.md",
+      "title": "Misteri Sofa dan Buku Catatan yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.859794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Bunga-Mawar.md",
+      "title": "Rahasia Sofa di Toko Bunga Mawar",
+      "path": "chatgpt/benda/Sofa/Sofa-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.860796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Cendol.md",
+      "title": "Misteri di Balik Sofa Hijau dan Warung Cendol",
+      "path": "chatgpt/benda/Sofa/Sofa-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.860796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Cermin.md",
+      "title": "Konspirasi Sofa dan Cermin di Ruang Tunggu Kedokteran Gigi",
+      "path": "chatgpt/benda/Sofa/Sofa-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.862095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Cokelat-Batangan.md",
+      "title": "Sofa dan Cokelat Terakhir di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.862095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Daftar-belanja.md",
+      "title": "Ketika Sofa dan Daftar Belanja Menjadi Pusat Konspirasi",
+      "path": "chatgpt/benda/Sofa/Sofa-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.862095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu yang Terselip di Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.863196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Donat.md",
+      "title": "Kursi Empuk, Donat yang Hilang, dan Konspirasi Warung Kopi",
+      "path": "chatgpt/benda/Sofa/Sofa-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.863196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Drama-Radio.md",
+      "title": "Kasus Sofa yang Abadi",
+      "path": "chatgpt/benda/Sofa/Sofa-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.864197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Ember-air.md",
+      "title": "Kompetisi Sofa Basah Nasional",
+      "path": "chatgpt/benda/Sofa/Sofa-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.864197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Gamelan.md",
+      "title": "Konser Sofa di Balai Desa",
+      "path": "chatgpt/benda/Sofa/Sofa-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.864197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Gelas.md",
+      "title": "Strategi Brilian untuk Menyelamatkan Dunia dari Sofa dan Gelas",
+      "path": "chatgpt/benda/Sofa/Sofa-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.865493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Gudang.md",
+      "title": "Misteri Sofa Berwarna Hijau di Gudang yang Salah",
+      "path": "chatgpt/benda/Sofa/Sofa-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.865493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Halaman-rumah.md",
+      "title": "Misteri Taktis di Balik Sofa Halaman",
+      "path": "chatgpt/benda/Sofa/Sofa-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.866951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Ikan-tuna.md",
+      "title": "Kompetisi Nasional Sofa dan Tuna di Kota Kecil Jengkol",
+      "path": "chatgpt/benda/Sofa/Sofa-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.866951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Jalan-Setapak.md",
+      "title": "Misteri Sofa di Jalan Setapak",
+      "path": "chatgpt/benda/Sofa/Sofa-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.869163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Jam-Dinding.md",
+      "title": "Misteri Terbesar di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.869163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Jendela.md",
+      "title": "Petualangan Sofa dan Jendela dalam Seminar Filosofi",
+      "path": "chatgpt/benda/Sofa/Sofa-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.870165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Jeruk.md",
+      "title": "Kursi Empuk dan Misi Jeruk yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.872488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Kacang.md",
+      "title": "Sofa dan Kacang dalam Konspirasi Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.873552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kalkulator.md",
+      "title": "Perusahaan Sofa yang Mengatur Takdir",
+      "path": "chatgpt/benda/Sofa/Sofa-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.874614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kambing.md",
+      "title": "Sofa Antik dan Kambing yang Menggoyahkan Kepercayaan Diri",
+      "path": "chatgpt/benda/Sofa/Sofa-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.875685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Kasur.md",
+      "title": "Perang Dingin di Toko Furnitur",
+      "path": "chatgpt/benda/Sofa/Sofa-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.876966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Kebun-binatang.md",
+      "title": "Sofa di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Sofa/Sofa-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.876966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Keju.md",
+      "title": "Konspirasi Sofa dan Keju",
+      "path": "chatgpt/benda/Sofa/Sofa-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.878005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kendi-Tanah-Liat.md",
+      "title": "Sofa dan Kendi Tanah Liat yang Hampir Menjadi Penyebab Bencana Lingkungan",
+      "path": "chatgpt/benda/Sofa/Sofa-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.879063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kentang-Goreng.md",
+      "title": "Misi Sofa yang Terlupakan dan Kentang Goreng yang Harus Renyah",
+      "path": "chatgpt/benda/Sofa/Sofa-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.880178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kerajinan-tangan.md",
+      "title": "Rahasia Sofa Rajut Terselubung",
+      "path": "chatgpt/benda/Sofa/Sofa-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.880178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Keranjang.md",
+      "title": "Sofa Keranjang dan Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.881217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Kereta-Api.md",
+      "title": "Sofa yang Terjebak di Rel Kereta",
+      "path": "chatgpt/benda/Sofa/Sofa-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.882626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kertas.md",
+      "title": "Misteri Sofa Berlapis Kertas",
+      "path": "chatgpt/benda/Sofa/Sofa-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.883634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kipas-Angin.md",
+      "title": "Konspirasi Sofa dan Kipas Angin di Tengah Kota Hujan Permanen",
+      "path": "chatgpt/benda/Sofa/Sofa-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.883634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kopi-Bubuk.md",
+      "title": "Misteri Sofa dan Kopi Bubuk: Investigasi di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.884687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Korek-Api.md",
+      "title": "Peristiwa Aneh di Toko Perabot Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.885862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Kue-lebaran.md",
+      "title": "Misteri Sofa Hijau dan Kue Nastar yang Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.886406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Kunci-Gembok.md",
+      "title": "Misteri Sofa dan Kunci Gembok di Apartemen 4B",
+      "path": "chatgpt/benda/Sofa/Sofa-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.886947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Lampu-Minyak.md",
+      "title": "Peristiwa Sofa dan Lampu Minyak di Balik Tirai Misterius",
+      "path": "chatgpt/benda/Sofa/Sofa-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.886947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Lem-Uhu.md",
+      "title": "Misteri Sofa yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Sofa/Sofa-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.886947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Lilin.md",
+      "title": "Malam Lilin di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.888296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Lonceng.md",
+      "title": "Misteri Sofa dan Lonceng yang Tak Sengaja Menjadi Simbol Revolusi",
+      "path": "chatgpt/benda/Sofa/Sofa-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.888296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Madu-Murni.md",
+      "title": "Insiden Sofa dan Strategi Madu Murni",
+      "path": "chatgpt/benda/Sofa/Sofa-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.889320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Mainan-Anak-anak.md",
+      "title": "Misteri Sofa di Ruang Bermain",
+      "path": "chatgpt/benda/Sofa/Sofa-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.889934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Mangga.md",
+      "title": "Kursus Sofa dan Mangga 101",
+      "path": "chatgpt/benda/Sofa/Sofa-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.890449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Meja.md",
+      "title": "Perang Dingin di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.890942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Menu-sarapan.md",
+      "title": "Sarapan di Sofa yang Salah",
+      "path": "chatgpt/benda/Sofa/Sofa-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.891423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Mie-Instan.md",
+      "title": "Sofa Mewah dan Rahasia Resep Mie Instan",
+      "path": "chatgpt/benda/Sofa/Sofa-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.891423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Nanas-Kaleng.md",
+      "title": "Kejadian Aneh di Toko Sofa dan Kaleng",
+      "path": "chatgpt/benda/Sofa/Sofa-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.891423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Nyamuk.md",
+      "title": "Misteri Sofa dan Nyamuk yang Berujung pada Kepanikan",
+      "path": "chatgpt/benda/Sofa/Sofa-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.892823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Obeng.md",
+      "title": "Misteri Sofa Biru dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.892823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Oreo.md",
+      "title": "Sofa dan Oreo di Tengah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.893850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Pakan-Ternak.md",
+      "title": "Operasi Sofa dan Pakan Ternak di Tengah Krisis Desa",
+      "path": "chatgpt/benda/Sofa/Sofa-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.894354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Paku.md",
+      "title": "Sofa Misterius dan Paku Pengkhianat",
+      "path": "chatgpt/benda/Sofa/Sofa-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.894828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Panci.md",
+      "title": "Misteri Besar di Balik Sofa dan Panci",
+      "path": "chatgpt/benda/Sofa/Sofa-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.895296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Patung.md",
+      "title": "Rahasia di Balik Sofa dan Patung yang Salah Tempat",
+      "path": "chatgpt/benda/Sofa/Sofa-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.895819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Pelelangan.md",
+      "title": "Lelang Sofa Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.896884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Permen-Karet.md",
+      "title": "Sofa dan Permen Karet yang Menyatukan Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.898074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Piring.md",
+      "title": "Sofa Piring dan Misteri Pencucian Abadi",
+      "path": "chatgpt/benda/Sofa/Sofa-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.898652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Pisang.md",
+      "title": "Misteri Pisang dan Sofa di Ruang Tamu Edgar",
+      "path": "chatgpt/benda/Sofa/Sofa-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.899204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Pohon-kelapa.md",
+      "title": "Pohon Kelapa yang Mendambakan Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.899731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Roti-Bakar.md",
+      "title": "Misteri Sofa dengan Lapisan Roti Bakar",
+      "path": "chatgpt/benda/Sofa/Sofa-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.899731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Roti-Tawar.md",
+      "title": "Rahasia Sofa dan Roti Tawar di Balik Konspirasi Kecil di Kota Kecil",
+      "path": "chatgpt/benda/Sofa/Sofa-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.900601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sabun.md",
+      "title": "Pertarungan Epik di Toko Perabot dan Kebutuhan Rumah Tangga",
+      "path": "chatgpt/benda/Sofa/Sofa-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.900601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Sandal-Jepit.md",
+      "title": "Strategi Rahasia Sandal Jepit dan Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.900601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sapi.md",
+      "title": "Sofa Sapi dan Misteri Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.900601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Sapu-Lidi.md",
+      "title": "Misteri Sofa dan Sapu Lidi di Balik Hilangnya Pak RT",
+      "path": "chatgpt/benda/Sofa/Sofa-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.902444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Selai-Kacang.md",
+      "title": "Misteri Dibalik Sofa dan Selai Kacang",
+      "path": "chatgpt/benda/Sofa/Sofa-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.903081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Selang-Air.md",
+      "title": "Misteri di Balik Sofa Lembab dan Selang yang Licik",
+      "path": "chatgpt/benda/Sofa/Sofa-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.903625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Semangka.md",
+      "title": "Persaingan Sofa dan Semangka di Pusat Kebugaran",
+      "path": "chatgpt/benda/Sofa/Sofa-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.904097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Sendok-garpu.md",
+      "title": "Kompetisi Sofa dan Sendok Garpu",
+      "path": "chatgpt/benda/Sofa/Sofa-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.904577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sepatu.md",
+      "title": "Misteri Sepatu yang Selalu Hilang di Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.905111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Sepeda.md",
+      "title": "Sofa dan Sepeda: Kisah Persekongkolan yang Tak Diduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.905111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Setrika.md",
+      "title": "Misteri Sofa dan Setrika yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Sofa/Sofa-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.905111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sikat-Gigi.md",
+      "title": "Misteri Sofa yang Menolak Pindah",
+      "path": "chatgpt/benda/Sofa/Sofa-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.906571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sisir.md",
+      "title": "Skandal Sisir yang Tersangkut di Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.907596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sosis.md",
+      "title": "Sofa dan Sosis dalam Seminar Gaya Hidup Modern",
+      "path": "chatgpt/benda/Sofa/Sofa-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.908061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Sprei.md",
+      "title": "Konspirasi Sprei dan Sofa yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.908525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Susu-Kaleng.md",
+      "title": "Revolusi Sofa dan Susu Kaleng di Toko Barang Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.908990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Tanaman-hias.md",
+      "title": "Misteri Sofa dan Tanaman Hias yang Selalu Hijau",
+      "path": "chatgpt/benda/Sofa/Sofa-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.909456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Tas-Sekolah.md",
+      "title": "Sofa dan Tas Sekolah yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Sofa/Sofa-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.909456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Teh-Hijau.md",
+      "title": "Sofa dan Teh Hijau di Balik Komedi Daur Ulang",
+      "path": "chatgpt/benda/Sofa/Sofa-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.909456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Telur-Asin.md",
+      "title": "Misteri Sofa dengan Aroma Telur Asin",
+      "path": "chatgpt/benda/Sofa/Sofa-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.910573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Tempe-Bacem.md",
+      "title": "Misteri Sofa yang Tidak Bersahaja dan Tempe Bacem yang Terlalu Bersahaja",
+      "path": "chatgpt/benda/Sofa/Sofa-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.910573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Terompet.md",
+      "title": "Sofanya Keras Kepala dan Terompetnya Pemalu",
+      "path": "chatgpt/benda/Sofa/Sofa-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.911812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Topi-Jerami.md",
+      "title": "Misteri Sofa dan Topi Jerami di Tepi Lapangan Golf",
+      "path": "chatgpt/benda/Sofa/Sofa-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.911812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Uang-receh.md",
+      "title": "Koin Konyol dan Sofa yang Tidak Nyaman",
+      "path": "chatgpt/benda/Sofa/Sofa-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.911812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Udang-Goreng.md",
+      "title": "Misteri Sofa Beraroma Udang Goreng",
+      "path": "chatgpt/benda/Sofa/Sofa-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.911812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-Wortel.md",
+      "title": "Misteri Sofa dan Wortel yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.913181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-Yoghurt.md",
+      "title": "Misteri di Balik Sofa dan Yoghurt",
+      "path": "chatgpt/benda/Sofa/Sofa-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.913181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-action-figure.md",
+      "title": "Sofa dan Misteri Action Figure yang Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.914610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-akrobat.md",
+      "title": "Kompetisi Sofa Akrobatik di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Sofa/Sofa-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.915617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-akuarium.md",
+      "title": "Dilema Sofa dan Akuarium di Toko Perabotan",
+      "path": "chatgpt/benda/Sofa/Sofa-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.915617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-album-foto.md",
+      "title": "Rahasia Yang Terlipat di Antara Busa Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.916626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-alien-miskroskopis.md",
+      "title": "Persekongkolan Sofa dan Para Alien Mikroskopis",
+      "path": "chatgpt/benda/Sofa/Sofa-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.916626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-alternatif-dari-internet.md",
+      "title": "Sofa Alternatif dan Revolusi Dunia Maya",
+      "path": "chatgpt/benda/Sofa/Sofa-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.916626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-alun-alun.md",
+      "title": "Misteri Sofa di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Sofa/Sofa-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.917645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-alur-cerita.md",
+      "title": "Konspirasi Sofa di Balik Layar",
+      "path": "chatgpt/benda/Sofa/Sofa-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.917645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-anggota-DPR.md",
+      "title": "Perdebatan Sofa yang Mengguncang Sidang DPR",
+      "path": "chatgpt/benda/Sofa/Sofa-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.918653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-angin-ribut.md",
+      "title": "Ketika Sofa Menjadi Pahlawan Tak Terduga di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Sofa/Sofa-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.919659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-angin.md",
+      "title": "Sofa yang Terbang di Antara Logika dan Angin",
+      "path": "chatgpt/benda/Sofa/Sofa-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.919659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-anjing-laut.md",
+      "title": "Sofa dan Anjing Laut",
+      "path": "chatgpt/benda/Sofa/Sofa-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.919659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-arsip-digital.md",
+      "title": "Arsip Digital yang Tersangkut di Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.921107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-arsip-rahasia.md",
+      "title": "Sofa Rahasia dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.921576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-asam-cuka.md",
+      "title": "Misteri Sofa dan Asam Cuka di Toko Barang Antik",
+      "path": "chatgpt/benda/Sofa/Sofa-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.922091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-asuransi-yang-tidak-umum.md",
+      "title": "Petualangan Sofa Bermotif Kucing",
+      "path": "chatgpt/benda/Sofa/Sofa-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.922570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-audisi-superhero.md",
+      "title": "Sofa Seleksi dan Superhero yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.923039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-awan-mendung.md",
+      "title": "Petualangan Sofa di Bawah Awan Mendung",
+      "path": "chatgpt/benda/Sofa/Sofa-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.923527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-ayam-goreng.md",
+      "title": "Malam yang Sempurna di Tengah Sofa dan Ayam Goreng",
+      "path": "chatgpt/benda/Sofa/Sofa-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.923999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-badai-salju.md",
+      "title": "Sofa di Tengah Badai Salju",
+      "path": "chatgpt/benda/Sofa/Sofa-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.923999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bajak-laut.md",
+      "title": "Sofa dan Bajak Laut di Tengah Drama Kontrakan",
+      "path": "chatgpt/benda/Sofa/Sofa-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.923999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-baju-baru.md",
+      "title": "Sofa yang Menghancurkan Karir Mode",
+      "path": "chatgpt/benda/Sofa/Sofa-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.925540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-baju-bekas.md",
+      "title": "Sofa dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.925540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-baju-hazmat.md",
+      "title": "Rahasia Sofa dan Baju Hazmat di Balik Layar",
+      "path": "chatgpt/benda/Sofa/Sofa-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.926421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bakso.md",
+      "title": "Misi Rahasia Sofa dan Bakso",
+      "path": "chatgpt/benda/Sofa/Sofa-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.926421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-balsem-gosok.md",
+      "title": "Sofa Balsem dan Konspirasi Besar di Balik Nyeri Punggung",
+      "path": "chatgpt/benda/Sofa/Sofa-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.927325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-banjir.md",
+      "title": "Sofa yang Membawa Bencana",
+      "path": "chatgpt/benda/Sofa/Sofa-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.928425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Dilema Sofa dan Pembelian Online Paling Tidak Berguna",
+      "path": "chatgpt/benda/Sofa/Sofa-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.928425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-barang-retro.md",
+      "title": "Misi Rahasia Sofa dan Barang Retro",
+      "path": "chatgpt/benda/Sofa/Sofa-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.929686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-barang-teraneh-yang-dijual-online.md",
+      "title": "Sofa dan Operasi Rahasia di Dunia Belanja Online",
+      "path": "chatgpt/benda/Sofa/Sofa-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.929686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bayangan.md",
+      "title": "Bayangan Sofa dan Misteri yang Terjadi di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.930664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.931143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bekal-makanan.md",
+      "title": "Misteri Sofa dan Bekal Makanan di Ruang Tunggu Klinik",
+      "path": "chatgpt/benda/Sofa/Sofa-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.931678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bekal-piknik.md",
+      "title": "Piknik di Tengah Toko Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.932161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-belalang.md",
+      "title": "Misteri Sofa Belalang dan Kursi yang Tertukar",
+      "path": "chatgpt/benda/Sofa/Sofa-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.932161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-belanja-bulanan.md",
+      "title": "Sofa yang Terjebak di Tengah Tragedi Belanja Bulanan",
+      "path": "chatgpt/benda/Sofa/Sofa-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.933163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-benda-luar-angkasa-supermassive.md",
+      "title": "Sofa dan Misteri Gravitasi Terbesar Alam Semesta",
+      "path": "chatgpt/benda/Sofa/Sofa-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.933163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-berenang.md",
+      "title": "Strategi Sofa untuk Olimpiade Kolam Renang",
+      "path": "chatgpt/benda/Sofa/Sofa-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.934247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-berita-dunia.md",
+      "title": "Sofa Globalisasi dan Berita Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.934715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-berjalan-mundur.md",
+      "title": "Sofa yang Berjalan Mundur dan Misteri Kursi Pijat",
+      "path": "chatgpt/benda/Sofa/Sofa-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.934715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-berkedip.md",
+      "title": "Sofa yang Berkedip dan Misteri di Toko Furnitur Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.935638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-berkemah.md",
+      "title": "Sofa di Tengah Hutan",
+      "path": "chatgpt/benda/Sofa/Sofa-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.936177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-berkeringat.md",
+      "title": "Misteri Sofa Berkeringat di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.936709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-berlari.md",
+      "title": "Strategi Pelarian Sofa yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.936709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bernyanyi.md",
+      "title": "Sofa Karaoke Klub: Sebuah Kisah Tentang Nyanyian dan Kursi Lembut",
+      "path": "chatgpt/benda/Sofa/Sofa-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.936709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bersih-bersih-mingguan.md",
+      "title": "Sofa yang Membuat Jadwal Bersih-Bersih Jadi Mimpi Buruk",
+      "path": "chatgpt/benda/Sofa/Sofa-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.938060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bersin.md",
+      "title": "Kursi Sofa dan Konspirasi Bersin yang Mengocok Perut",
+      "path": "chatgpt/benda/Sofa/Sofa-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.938060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-beruang.md",
+      "title": "Sofa dan Beruang di Tengah Keabsurdan Kota Kecil",
+      "path": "chatgpt/benda/Sofa/Sofa-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.939065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bicara-cepat.md",
+      "title": "Kursi Sofa dan Perdebatan Cepat yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.939560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bintang-jatuh.md",
+      "title": "Malam Sofa dan Bintang Jatuh",
+      "path": "chatgpt/benda/Sofa/Sofa-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.939560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bintang-laut.md",
+      "title": "Misteri Terbesar di Toko Sofa Pantai",
+      "path": "chatgpt/benda/Sofa/Sofa-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.940520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-biografi.md",
+      "title": "Biografi di Atas Sofa yang Memecahkan Misteri",
+      "path": "chatgpt/benda/Sofa/Sofa-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.940520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bioluminescence.md",
+      "title": "Misteri Sofa Bersinar di Ruang Tamu Pak Joko",
+      "path": "chatgpt/benda/Sofa/Sofa-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.941394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-biskuit.md",
+      "title": "Sofa dan Biskuit di Balik Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Sofa/Sofa-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.941394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bisnis-kripto-abal-abal.md",
+      "title": "Sofa Investasi dan Skema Kripto Paling Nyeleneh",
+      "path": "chatgpt/benda/Sofa/Sofa-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.941394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-bola-plastik.md",
+      "title": "Kompetisi Sofa dan Bola Plastik: Kisah dari Balik Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.942752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bonus-pembelian.md",
+      "title": "Bonus Sofa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.942752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-buah-ara.md",
+      "title": "Konspirasi Sofa dan Buah Ara",
+      "path": "chatgpt/benda/Sofa/Sofa-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.944055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-buah-labu.md",
+      "title": "Sofa Labu dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Sofa/Sofa-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.944055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-buah-segar.md",
+      "title": "Sofa Buah Segar dan Konspirasi Tersembunyi",
+      "path": "chatgpt/benda/Sofa/Sofa-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.944783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-budaya-amerika-americana.md",
+      "title": "Sofa yang Mengubah Sejarah Perkotaan Amerika",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.945822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-budaya-jepang.md",
+      "title": "Misteri Sofa Futon Tak Tergoyahkan",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.945822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-budaya-mesir-kuno.md",
+      "title": "Petualangan Arkeolog Sofa dan Kutukan Pharaoh",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.946945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Sofa Mesopotamia dan Birokrasi Arkeologis",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.946945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-budaya-mseopotamia-kuno.md",
+      "title": "Sofa dan Rahasia Mesopotamia",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.946945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-budaya-viking.md",
+      "title": "Sofa yang Menyebabkan Perang Viking Modern",
+      "path": "chatgpt/benda/Sofa/Sofa-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.948068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Sofa yang Mungkin Membahayakan Hidup Anda",
+      "path": "chatgpt/benda/Sofa/Sofa-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.948068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-bulan-purnama.md",
+      "title": "Malam Sofa di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Sofa/Sofa-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.949096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-burung-bangau.md",
+      "title": "Misteri Sofa Hijau dan Bangau yang Terlalu Kritis",
+      "path": "chatgpt/benda/Sofa/Sofa-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.949871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-burung-merak.md",
+      "title": "Sofa Merah dan Burung Merak yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Sofa/Sofa-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.950383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-burung-merpati-pos.md",
+      "title": "Operasi Sofa dan Merpati Pos",
+      "path": "chatgpt/benda/Sofa/Sofa-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.950885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-burung-pemakan-bangkai.md",
+      "title": "Misteri Sofa Empuk dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sofa/Sofa-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.950885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-burung-unta.md",
+      "title": "Sofa dan Burung Unta yang Menolak Kebosanan",
+      "path": "chatgpt/benda/Sofa/Sofa-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.951764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-cabai.md",
+      "title": "Sebuah Sofa, Cabai, dan Kompetisi Memasak yang Berbahaya",
+      "path": "chatgpt/benda/Sofa/Sofa-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.951764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-catatan-kecil.md",
+      "title": "Sofa dan Catatan Kecil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.951764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-cegukan.md",
+      "title": "Sofa Cegukan dan Konspirasi di Toko Furnitur",
+      "path": "chatgpt/benda/Sofa/Sofa-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.953100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sofa Legendaris dan Jalan Menuju Mordor",
+      "path": "chatgpt/benda/Sofa/Sofa-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.953647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-cerita-pendek.md",
+      "title": "Misteri Sofa yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Sofa/Sofa-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.954191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-cerobong-asap.md",
+      "title": "Misteri Asap dan Sofa yang Tak Pernah Duduk Tenang",
+      "path": "chatgpt/benda/Sofa/Sofa-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.954730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-daging-sapi-wagyu-termahal.md",
+      "title": "Perburuan Sofa Wagyu yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.955268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-danau.md",
+      "title": "Misteri Danau dan Sofa yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Sofa/Sofa-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.955808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-daur-ulang.md",
+      "title": "Revolusi Sofa Bekas di Kampung Daur Ulang",
+      "path": "chatgpt/benda/Sofa/Sofa-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.955808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-desain-font.md",
+      "title": "Misteri Sofa Helvetica dan Konspirasi Desain Interior",
+      "path": "chatgpt/benda/Sofa/Sofa-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.955808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-desain-logo.md",
+      "title": "Sofa Logo dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.957292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-dinding-tembok.md",
+      "title": "Misteri Sofa yang Tak Pernah Pas",
+      "path": "chatgpt/benda/Sofa/Sofa-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.957292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-donasisumbangan.md",
+      "title": "Sofa Donasi dan Perjalanan yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.958294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-dosen-filsafat.md",
+      "title": "Sofa dan Sokrates di Ruang Tamu Kampus",
+      "path": "chatgpt/benda/Sofa/Sofa-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.958294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-drama-berseri.md",
+      "title": "Misteri Sofa di Episode Terakhir",
+      "path": "chatgpt/benda/Sofa/Sofa-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.958294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-drama-sekolah.md",
+      "title": "Sofa yang Mengubah Naskah Drama",
+      "path": "chatgpt/benda/Sofa/Sofa-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.959650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-drum-alat-musik.md",
+      "title": "Festival Sofa dan Drum: Sebuah Kompetisi Bunyi dan Duduk yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.960123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-ekonomi-global.md",
+      "title": "Sofa Ekspor dan Krisis Keuangan Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.960123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ensiklopedia.md",
+      "title": "Misteri Sofa dan Ensiklopedia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.961020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-es-krim.md",
+      "title": "Sofa dan Es Krim yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.961020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-es-teh.md",
+      "title": "Ketika Sofa dan Es Teh Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.962297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-etalase-toko.md",
+      "title": "Misteri Sofa yang Tergeser",
+      "path": "chatgpt/benda/Sofa/Sofa-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.962297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-fairytaledongeng.md",
+      "title": "Petualangan Sofa dan Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.962297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-fans-club.md",
+      "title": "Klub Sofa dan Misteri Dukungan Total",
+      "path": "chatgpt/benda/Sofa/Sofa-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.963745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-fenomena-pasang-surut.md",
+      "title": "Sofa dan Pasang Surut: Sebuah Epos yang Tidak Disangka",
+      "path": "chatgpt/benda/Sofa/Sofa-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.964294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-film-berbiaya-murah.md",
+      "title": "Sofa dan Sutradara Film Bencana Lokal",
+      "path": "chatgpt/benda/Sofa/Sofa-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.964850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-film-kartun.md",
+      "title": "Sofa yang Menyimpan Rahasia Tontonan",
+      "path": "chatgpt/benda/Sofa/Sofa-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.965418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-firaun-mesir.md",
+      "title": "Misteri Sofa yang Hilang dari Piramida Ketiga",
+      "path": "chatgpt/benda/Sofa/Sofa-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.965952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-fosil.md",
+      "title": "Misteri Sofa Antik dan Fosil yang Menghebohkan Museum",
+      "path": "chatgpt/benda/Sofa/Sofa-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.965952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa dan Kursi yang Bisa Pergi Sendiri",
+      "path": "chatgpt/benda/Sofa/Sofa-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.965952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-galaksi-bintang.md",
+      "title": "Misteri Sofa di Bawah Langit Galaksi",
+      "path": "chatgpt/benda/Sofa/Sofa-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.967380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-game-komputer.md",
+      "title": "Kode Rahasia di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.967380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gang-kecil.md",
+      "title": "Ketika Sofa Menjadi Alasan Sebuah Gang Kecil Menjadi Viral",
+      "path": "chatgpt/benda/Sofa/Sofa-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.968495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-garam-himalaya.md",
+      "title": "Sofa Terapi dan Garam Himalaya: Revolusi Klinik Kesehatan Alternatif",
+      "path": "chatgpt/benda/Sofa/Sofa-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.968998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-gas-mulia.md",
+      "title": "Sofa dan Gas Mulia dalam Konspirasi yang Tidak Mulia",
+      "path": "chatgpt/benda/Sofa/Sofa-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.968998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gaun-malam.md",
+      "title": "Gaun Malam, Sofa, dan Konspirasi Tak Terduga di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.969945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gaya-hidup-alternatif.md",
+      "title": "Filosofi Sofa dan Seni Hidup di Atasnya",
+      "path": "chatgpt/benda/Sofa/Sofa-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.970430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-gaya-potongan-rambut.md",
+      "title": "Misteri Sofa dan Potongan Rambut yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Sofa/Sofa-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.971074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gedung-bertingkat.md",
+      "title": "Rahasia Kursi Empuk dan Gedung yang Terus Meninggi",
+      "path": "chatgpt/benda/Sofa/Sofa-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.971074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gelembung-sabun.md",
+      "title": "Persekutuan Sofa dan Gelembung Sabun: Sebuah Petualangan yang Tidak Disengaja",
+      "path": "chatgpt/benda/Sofa/Sofa-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.972075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-geografi.md",
+      "title": "Sofa dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.972075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-gerakan-lambat.md",
+      "title": "Kursi Sofa yang Menyiksa",
+      "path": "chatgpt/benda/Sofa/Sofa-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.973349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gerhana-bulan.md",
+      "title": "Sofa, Gerhana Bulan, dan Kebingungan Kolektif di Malam Hari",
+      "path": "chatgpt/benda/Sofa/Sofa-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.973832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-gerimis.md",
+      "title": "Sofa dan Gerimis dalam Kecelakaan yang Sangat Tidak Sengaja",
+      "path": "chatgpt/benda/Sofa/Sofa-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.973832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-gitar.md",
+      "title": "Sofa dan Gitar yang Mengubah Sejarah Musik di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.973832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-golf-atau-olahraga-mahal-lain.md",
+      "title": "Sofa Golf dan Lintasan Kekacauan",
+      "path": "chatgpt/benda/Sofa/Sofa-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.975193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gosip-selebriti.md",
+      "title": "Sofa dan Gosip Selebriti: Konspirasi di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.975193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-gunung-berapi.md",
+      "title": "Sofa di Tepi Lava",
+      "path": "chatgpt/benda/Sofa/Sofa-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.975193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-halilintar.md",
+      "title": "Halilintar di Toko Sofa: Sebuah Studi Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sofa/Sofa-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.976649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-halte-bus.md",
+      "title": "Misi Sofa di Tengah Kenyataan Halte Bus",
+      "path": "chatgpt/benda/Sofa/Sofa-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.976649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-hantu.md",
+      "title": "Sofa dan Hantu di Tengah Kekeliruan Renovasi",
+      "path": "chatgpt/benda/Sofa/Sofa-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.976649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-harapan.md",
+      "title": "Sofa dan Harapan: Sebuah Kisah yang Nyaris Logis",
+      "path": "chatgpt/benda/Sofa/Sofa-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.977964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-harmonika.md",
+      "title": "Sofa dan Harmonika di Tengah Konspirasi Kota Kecil",
+      "path": "chatgpt/benda/Sofa/Sofa-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.977964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-harta-karun.md",
+      "title": "Harta Karun di Balik Sofa Berbahan Beludru",
+      "path": "chatgpt/benda/Sofa/Sofa-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.977964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-helm.md",
+      "title": "Sofa Helm yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.977964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-hewan-purba.md",
+      "title": "Fossil Sofa Dan Dinosaurus di Taman Perumahan",
+      "path": "chatgpt/benda/Sofa/Sofa-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.979344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-hujan-es.md",
+      "title": "Sofa dan Hujan Es yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sofa/Sofa-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.979344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-hukum-fisika.md",
+      "title": "Hukum Fisika dan Sofa yang Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Sofa/Sofa-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.980525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-huruf-huruf-baru-di-alfabet.md",
+      "title": "Sofa yang Membongkar Rahasia Huruf Baru",
+      "path": "chatgpt/benda/Sofa/Sofa-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.980525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-hutan-lebat.md",
+      "title": "Sofa di Tengah Hutan",
+      "path": "chatgpt/benda/Sofa/Sofa-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.981528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-hutan-yang-lebat.md",
+      "title": "Sofa di Hutan yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Sofa/Sofa-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.981528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-ikan-asin.md",
+      "title": "Sofa dan Ikan Asin yang Memicu Revolusi Kecil",
+      "path": "chatgpt/benda/Sofa/Sofa-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.981528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ikan-hias.md",
+      "title": "Sofa dan Ikan Hias yang Menciptakan Keajaiban Logistik",
+      "path": "chatgpt/benda/Sofa/Sofa-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.981528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-ikan-hiu.md",
+      "title": "Perburuan Sofa: Sebuah Kisah Ikan Hiu dan Ketidaknyamanan",
+      "path": "chatgpt/benda/Sofa/Sofa-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.982865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-ikan-mas.md",
+      "title": "Misteri Sofa Hilang dan Ikan Mas Nan Bijak",
+      "path": "chatgpt/benda/Sofa/Sofa-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.983663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-isi-dompet.md",
+      "title": "Sofa Kuning dan Misteri Dompet Ajaib",
+      "path": "chatgpt/benda/Sofa/Sofa-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.983663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-isi-kulkas.md",
+      "title": "Petualangan Sofa dan Kulkas dalam Pesta Kejujuran",
+      "path": "chatgpt/benda/Sofa/Sofa-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.984744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-isyarat-tangan.md",
+      "title": "Sofa Dalam Persidangan Tangan Misterius",
+      "path": "chatgpt/benda/Sofa/Sofa-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.984744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-iuran-warga.md",
+      "title": "Misteri Sofa dan Iuran Warga: Sebuah Drama Kolektif yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.985813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-jalan-buntu.md",
+      "title": "Jalan Buntu dan Sofa yang Tak Pernah Bersalah",
+      "path": "chatgpt/benda/Sofa/Sofa-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.985813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-jasa-pencucian.md",
+      "title": "Sofa yang Terjebak dalam Drama Jasa Pencucian",
+      "path": "chatgpt/benda/Sofa/Sofa-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.986869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-jejak-kaki.md",
+      "title": "Sofa yang Salah Tempat",
+      "path": "chatgpt/benda/Sofa/Sofa-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.986869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-joged-dangdut.md",
+      "title": "Konspirasi Sofa Klub Dangdut",
+      "path": "chatgpt/benda/Sofa/Sofa-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.987819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-junk-food.md",
+      "title": "Pertaruhan Sofa dan Kudapan Terlarang",
+      "path": "chatgpt/benda/Sofa/Sofa-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.987819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kabut-tebal.md",
+      "title": "Sofa dan Kabut Tebal di Tengah Konspirasi Desa Remang-Remang",
+      "path": "chatgpt/benda/Sofa/Sofa-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.988822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kacamata-baca.md",
+      "title": "Kompetisi Sofa dan Kacamata Baca yang Paling Tidak Relevan Sedunia",
+      "path": "chatgpt/benda/Sofa/Sofa-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.988822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kacamata.md",
+      "title": "Misteri Sofa yang Selalu Hilang di Toko Furnitur",
+      "path": "chatgpt/benda/Sofa/Sofa-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.988822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kaligrafi.md",
+      "title": "Misteri Kursi Empuk dan Seni Tulis Tangan",
+      "path": "chatgpt/benda/Sofa/Sofa-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.990247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kamus.md",
+      "title": "Kamus yang Menemukan Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.990247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kantin-sekolah.md",
+      "title": "Sofa di Kantin Sekolah",
+      "path": "chatgpt/benda/Sofa/Sofa-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.990247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kantong-baju.md",
+      "title": "Petualangan Sofa dan Kantong Baju di Toko Barang Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.991606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kapal-karam.md",
+      "title": "Sofa yang Menyelamatkan Armada",
+      "path": "chatgpt/benda/Sofa/Sofa-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.991606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kapal-pesiar.md",
+      "title": "Petualangan Sofa di Kapal Pesiar",
+      "path": "chatgpt/benda/Sofa/Sofa-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.992608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kapal-selam.md",
+      "title": "Operasi Sofa di Tengah Laut",
+      "path": "chatgpt/benda/Sofa/Sofa-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.992608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-karakter-NPC.md",
+      "title": "Kisah Sofa yang Selalu Ada di Sana",
+      "path": "chatgpt/benda/Sofa/Sofa-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.993370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kaset-pita.md",
+      "title": "Misi Rahasia Kaset Pita di Bawah Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.993370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-keadaan-distopia.md",
+      "title": "Sofa dan Revolusi Besar Penindasan Remote",
+      "path": "chatgpt/benda/Sofa/Sofa-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.993370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-keadaan-utopia.md",
+      "title": "Revolusi Sofa di Negeri Nirwana",
+      "path": "chatgpt/benda/Sofa/Sofa-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.994790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kebahagiaan.md",
+      "title": "Sofa yang Mengubah Jalan Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.994790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kebijakan-pajak-baru.md",
+      "title": "Sofa Pajak dan Revolusi Kenyamanan",
+      "path": "chatgpt/benda/Sofa/Sofa-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.994790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kebingungan.md",
+      "title": "Misteri Sofa yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Sofa/Sofa-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.995794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kebosanan.md",
+      "title": "Sofa yang Menyimpan Rahasia Ketidakbosanan",
+      "path": "chatgpt/benda/Sofa/Sofa-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.996484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kebun-sayur.md",
+      "title": "Misi Rahasia Sofa di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Sofa/Sofa-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.996484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kecambah.md",
+      "title": "Sofa dan Kecambah di Tengah Intrik Perusahaan",
+      "path": "chatgpt/benda/Sofa/Sofa-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.997442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kedinginan.md",
+      "title": "Strategi Bertahan Hidup dengan Sofa di Tengah Kedinginan",
+      "path": "chatgpt/benda/Sofa/Sofa-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.997442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kegalauan.md",
+      "title": "Kegalauan di Antara Sofa dan Kopi Dingin",
+      "path": "chatgpt/benda/Sofa/Sofa-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.998462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kegiatan-merambah-pantai.md",
+      "title": "Sofa Misterius dan Misi Merambah Pantai",
+      "path": "chatgpt/benda/Sofa/Sofa-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.998462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kehabisan-persediaan.md",
+      "title": "Tragedi Sofa dan Krisis Kacang Kedelai",
+      "path": "chatgpt/benda/Sofa/Sofa-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.998462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kehausan.md",
+      "title": "Sofa dan Kehausan yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.999797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kehidupan-santai.md",
+      "title": "Sofa Komplotan dan Misteri Teh Hangat",
+      "path": "chatgpt/benda/Sofa/Sofa-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.999797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kekenyangan.md",
+      "title": "Sofa yang Menuntut Kejujuran",
+      "path": "chatgpt/benda/Sofa/Sofa-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.999797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kelaparan.md",
+      "title": "Sofa dan Sandwich yang Selalu Menghilang",
+      "path": "chatgpt/benda/Sofa/Sofa-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:56.999797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kelelawar.md",
+      "title": "Misteri Sofa yang Ditinggalkan dan Kelelawar Malam",
+      "path": "chatgpt/benda/Sofa/Sofa-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.001481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kelomanghermit-crab.md",
+      "title": "Revolusi Sofa dan Kelomang",
+      "path": "chatgpt/benda/Sofa/Sofa-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.001481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kendang-alat-musik.md",
+      "title": "Sofa Kendang dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.001481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kepanasan.md",
+      "title": "Persekongkolan Sofa yang Mustahil",
+      "path": "chatgpt/benda/Sofa/Sofa-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.002483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kepiting.md",
+      "title": "Strategi Kepiting di Sofa yang Salah Tempat",
+      "path": "chatgpt/benda/Sofa/Sofa-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.003247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Sofa dan Kerang di Balik Investigasi Rahasia Restoran Pantai",
+      "path": "chatgpt/benda/Sofa/Sofa-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.003247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-keripik.md",
+      "title": "Strategi Sofa dan Keripik yang Tidak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.004189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kerupuk.md",
+      "title": "Misteri Sofa yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Sofa/Sofa-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.004189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kesepian.md",
+      "title": "Sofa yang Tak Pernah Ditinggalkan",
+      "path": "chatgpt/benda/Sofa/Sofa-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.004189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kisah-petualangan.md",
+      "title": "Sofa dan Misteri di Balik Klub Rahasia",
+      "path": "chatgpt/benda/Sofa/Sofa-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.005485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kliping-berita.md",
+      "title": "Sofa dan Kliping Berita yang Mengubah Takdir",
+      "path": "chatgpt/benda/Sofa/Sofa-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.005485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-koboi.md",
+      "title": "Sofa dan Koboi dalam Sebuah Insiden Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.005485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-koleksi-perangko.md",
+      "title": "Operasi Sofa dan Perangko yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.006870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kombinasi-warna.md",
+      "title": "Konflik Sofa dan Perancang Cat",
+      "path": "chatgpt/benda/Sofa/Sofa-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.006870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-komputer-kuantum.md",
+      "title": "Sofa yang Membenci Teori Kuantum",
+      "path": "chatgpt/benda/Sofa/Sofa-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.007872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-kopi-instan.md",
+      "title": "Misteri Sofa Hijau dan Aroma Kopi Instan",
+      "path": "chatgpt/benda/Sofa/Sofa-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.007872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kosmetik.md",
+      "title": "Kegilaan Sofa dan Lipstik di Tengah Kompetisi Kecantikan",
+      "path": "chatgpt/benda/Sofa/Sofa-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.008875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kota-bawah-tanah.md",
+      "title": "Sofa Rahasia di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Sofa/Sofa-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.008875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kriteria-barang-mewah.md",
+      "title": "Lelang Sofa Termahal di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.008875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kuda-terbang.md",
+      "title": "Sofa Terbang dan Kuda yang Tidak Mau Turun",
+      "path": "chatgpt/benda/Sofa/Sofa-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.010116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kuliner-ekstrim.md",
+      "title": "Kompetisi Sofa dan Kuliner Ekstrim: Sebuah Festival Ketidakwajaran",
+      "path": "chatgpt/benda/Sofa/Sofa-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.010116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kunang-kunang.md",
+      "title": "Rahasia Sofa dan Koloni Kunang-Kunang",
+      "path": "chatgpt/benda/Sofa/Sofa-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.011209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kura-kura.md",
+      "title": "Operasi Rahasia Sofa dan Kura-Kura",
+      "path": "chatgpt/benda/Sofa/Sofa-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.011209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-kursi-yg-nyaman.md",
+      "title": "Kompetisi Sofa dan Kursi Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.011209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lagu-pengantar-tidur.md",
+      "title": "Sofa yang Membuat Orang Lupa Tidur",
+      "path": "chatgpt/benda/Sofa/Sofa-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.012498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lampu-hemat-energi.md",
+      "title": "Petualangan Sofa Hijau dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Sofa/Sofa-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.012977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-lapangan-kosong.md",
+      "title": "Sofa Terakhir di Tengah Lapangan",
+      "path": "chatgpt/benda/Sofa/Sofa-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.012977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lauk-pauk.md",
+      "title": "Kompetisi Sofa dan Sambal: Sebuah Fenomena Kuliner",
+      "path": "chatgpt/benda/Sofa/Sofa-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.012977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-laut-dalam.md",
+      "title": "Sofa di Dasar Laut",
+      "path": "chatgpt/benda/Sofa/Sofa-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.014120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lelucon.md",
+      "title": "Sofa yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Sofa/Sofa-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.014920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-lemari-besi.md",
+      "title": "Misteri Sofa dan Lemari Besi yang Selalu Kehilangan Kunci",
+      "path": "chatgpt/benda/Sofa/Sofa-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.015393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-libur-panjang.md",
+      "title": "Misi Sofa dan Libur yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.015863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lorong-bawah-tanah.md",
+      "title": "Misi Sofa di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sofa/Sofa-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.015863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lukisan-abstrak.md",
+      "title": "Kejadian Aneh di Pameran Sofa dan Lukisan Abstrak",
+      "path": "chatgpt/benda/Sofa/Sofa-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.016783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-lukisan-gua.md",
+      "title": "Sofa dan Misteri di Gua Batu",
+      "path": "chatgpt/benda/Sofa/Sofa-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.016783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-lumba-lumba.md",
+      "title": "Rahasia di Balik Sofa Biru dan Lumba-Lumba yang Tersesat",
+      "path": "chatgpt/benda/Sofa/Sofa-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.016783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-lupa.md",
+      "title": "Misteri Sofa yang Tak Pernah Diingat",
+      "path": "chatgpt/benda/Sofa/Sofa-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.018131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-makan.md",
+      "title": "Misi Rahasia di Balik Sofa dan Nasi Goreng",
+      "path": "chatgpt/benda/Sofa/Sofa-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.018131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-makanan-fermentasi.md",
+      "title": "Konspirasi Sofa dan Asam Fermentasi",
+      "path": "chatgpt/benda/Sofa/Sofa-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.018131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mandi.md",
+      "title": "Petualangan Sofa dan Mandi di Kondominium Lantai Tujuh",
+      "path": "chatgpt/benda/Sofa/Sofa-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.019552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-manusia-masa-depan.md",
+      "title": "Sofa dan Revolusi Futura",
+      "path": "chatgpt/benda/Sofa/Sofa-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.020023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-manusia-purba.md",
+      "title": "Evolusi Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.020023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-marketing.md",
+      "title": "Sofa dan Seni Manipulasi Marketing",
+      "path": "chatgpt/benda/Sofa/Sofa-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.020023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-martabak.md",
+      "title": "Misteri Sofa yang Makan Martabak",
+      "path": "chatgpt/benda/Sofa/Sofa-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.021025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mata-uang-kuno.md",
+      "title": "Petualangan Sofa dan Drachma yang Terselip",
+      "path": "chatgpt/benda/Sofa/Sofa-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.021025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-matahari-terbenam.md",
+      "title": "Sofa dan Masalah Filosofis di Tepi Matahari Terbenam",
+      "path": "chatgpt/benda/Sofa/Sofa-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.022233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-matahari-terbit.md",
+      "title": "Matahari Terbit di Atas Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.022233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-matematika.md",
+      "title": "Sofa yang Menghitung",
+      "path": "chatgpt/benda/Sofa/Sofa-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.023235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-memasak.md",
+      "title": "Resep Rahasia di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.023235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-membaca-terbalik.md",
+      "title": "Sofa dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Sofa/Sofa-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.024271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-membaca.md",
+      "title": "Rahasia Sofa yang Tidak Pernah Dimaksudkan untuk Dibaca",
+      "path": "chatgpt/benda/Sofa/Sofa-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.024271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mengantuk.md",
+      "title": "Sofa Konspirasi di Balik Kantuk Massal",
+      "path": "chatgpt/benda/Sofa/Sofa-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.025288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mengetik.md",
+      "title": "Misteri Sofa Tak Tertandingi",
+      "path": "chatgpt/benda/Sofa/Sofa-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.025288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-menguap-ngantuk.md",
+      "title": "Sofa yang Menguap dan Klub Tidur Siang",
+      "path": "chatgpt/benda/Sofa/Sofa-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.025288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mental-baja.md",
+      "title": "Perang Sofa dan Mental Baja di Toko Furnitur",
+      "path": "chatgpt/benda/Sofa/Sofa-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.026624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mikroskop.md",
+      "title": "Penemuan Besar di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.026624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-mimpi-buruk.md",
+      "title": "Sofa yang Tidak Pernah Tenang",
+      "path": "chatgpt/benda/Sofa/Sofa-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.026624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-mimpi.md",
+      "title": "Sofa Mimpi dan Strategi Tidur yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Sofa/Sofa-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.028030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-miniatur-hewan-plastik.md",
+      "title": "Misteri Sofa dan Perusahaan Miniatur yang Cerdik",
+      "path": "chatgpt/benda/Sofa/Sofa-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.028030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-minuman-non-alkohol.md",
+      "title": "Rahasia Kursi Empuk dan Sirup Jeruk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.028030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-minuman-soda.md",
+      "title": "Sofa Minuman Soda dan Rahasia Keberuntungan yang Tak Sengaja",
+      "path": "chatgpt/benda/Sofa/Sofa-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.029031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-minyak-angin.md",
+      "title": "Misteri Sofa Bau Mint di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.029031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-monitor-CRT-hitam-putih.md",
+      "title": "Operasi Sofa dan Monitor CRT Misterius",
+      "path": "chatgpt/benda/Sofa/Sofa-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.030341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-msg-monosodium-glutamat.md",
+      "title": "Misteri Sofa dan Konspirasi MSG di Rumah Dudi",
+      "path": "chatgpt/benda/Sofa/Sofa-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.030341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-mumi-mesir.md",
+      "title": "Misteri Sofa Firaun",
+      "path": "chatgpt/benda/Sofa/Sofa-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.031716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-musik-instrumental.md",
+      "title": "Kompetisi Sofa Sonata di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.032717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-musim-gugur.md",
+      "title": "Sofa yang Tersesat di Musim Gugur",
+      "path": "chatgpt/benda/Sofa/Sofa-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.032717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-nada-musik.md",
+      "title": "Sofa Symphony",
+      "path": "chatgpt/benda/Sofa/Sofa-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.034161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-nafsu-makan.md",
+      "title": "Misteri Sofa yang Membuat Lapar",
+      "path": "chatgpt/benda/Sofa/Sofa-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.034161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-nasi.md",
+      "title": "Misteri Sofa dan Nasi di Balik Kompetisi Memasak",
+      "path": "chatgpt/benda/Sofa/Sofa-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.035160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-naskah-kuno.md",
+      "title": "Misteri Sofa dan Naskah Kuno yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Sofa/Sofa-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.037308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-nelayan.md",
+      "title": "Sofa Nelayan dan Petualangan di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.038371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-nostalgia.md",
+      "title": "Sofa Kenangan dan Sebuah Malam yang Kacau",
+      "path": "chatgpt/benda/Sofa/Sofa-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.038371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-novel-klasik.md",
+      "title": "Sofa dan Misteri Novel Klasik",
+      "path": "chatgpt/benda/Sofa/Sofa-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.039713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-obat-batuk-sirup.md",
+      "title": "Konspirasi Sofa dan Sirup",
+      "path": "chatgpt/benda/Sofa/Sofa-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.039713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-obat-nyamuk.md",
+      "title": "Konspirasi Sofa dan Koloni Nyamuk",
+      "path": "chatgpt/benda/Sofa/Sofa-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.040750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-olahraga-tinju.md",
+      "title": "Pelatih Tinju dan Sofa Warisan Misterius",
+      "path": "chatgpt/benda/Sofa/Sofa-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.040750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-otak-yang-cerdas.md",
+      "title": "Klub Sofa dan Misteri Otak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sofa/Sofa-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.041769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Sofa dan Kompetisi Pacuan Siput Super Raksasa",
+      "path": "chatgpt/benda/Sofa/Sofa-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.042780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-papan-reklame.md",
+      "title": "Sofa dan Papan Reklame dalam Perburuan Iklan Terlarang",
+      "path": "chatgpt/benda/Sofa/Sofa-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.043793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-paracetamol.md",
+      "title": "Sofa Paracetamol dan Misteri di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.043793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pasar-tradisional.md",
+      "title": "Sofa Rahasia Pasar Baru",
+      "path": "chatgpt/benda/Sofa/Sofa-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.044857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pedang-plastik.md",
+      "title": "Duel Epik di Ruang Tamu yang Sempit",
+      "path": "chatgpt/benda/Sofa/Sofa-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.045864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pejalan-kaki.md",
+      "title": "Ketika Sofa Menentukan Nasib Lalu Lintas Pejalan Kaki",
+      "path": "chatgpt/benda/Sofa/Sofa-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.045864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pelangi-sore.md",
+      "title": "Sofa Pelangi dan Misteri Sore yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.046929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pembaca-berita.md",
+      "title": "Sofa dan Pembaca Berita yang Terjebak dalam Drama Kursi",
+      "path": "chatgpt/benda/Sofa/Sofa-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.046929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-penemuan-bersejarah.md",
+      "title": "Sofa Misterius dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.047969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pengetahuan-trivia.md",
+      "title": "Sofa dan Tragedi Kuis Trivia yang Terlalu Serius",
+      "path": "chatgpt/benda/Sofa/Sofa-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.048988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-penggemukan-ternak.md",
+      "title": "Sofa Sapi dan Revolusi Pakan Silang",
+      "path": "chatgpt/benda/Sofa/Sofa-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.048988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-penghuni-apartemen.md",
+      "title": "Sofa yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Sofa/Sofa-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.050416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-penghuni-gua.md",
+      "title": "Sofa dan Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Sofa/Sofa-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.050416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-penjual-kaki-lima.md",
+      "title": "Sofa dan Rahasia Penjual Sate Ayam",
+      "path": "chatgpt/benda/Sofa/Sofa-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.051420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-penyakit-karangan.md",
+      "title": "Penyakit Sofa yang Tidak Pernah Ada di Buku Kedokteran",
+      "path": "chatgpt/benda/Sofa/Sofa-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.051420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-penyu.md",
+      "title": "Operasi Sofa dan Penyu di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.052663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perang-makanan.md",
+      "title": "Sofa dan Spaghetti: Perang yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.053664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perayaan-tahun-baru.md",
+      "title": "Sofa yang Membawa Kebahagiaan Tahun Baru",
+      "path": "chatgpt/benda/Sofa/Sofa-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.053664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perbaikan-jalan.md",
+      "title": "Sofa di Tengah Proyek Jalan Raya",
+      "path": "chatgpt/benda/Sofa/Sofa-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.054664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-perbaikan-rumah.md",
+      "title": "Renovasi Sofa dan Konspirasi Perbaikan Rumah",
+      "path": "chatgpt/benda/Sofa/Sofa-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.056075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-percabangan-jalan-yang-membingungkan.md",
+      "title": "Sofa dan Persimpangan Jalan Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.056075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perikanan.md",
+      "title": "Kursi Sofa dan Lobster yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.057294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-perisa-makanan-buatan.md",
+      "title": "Sofa dan Perisa Makanan: Sebuah Petualangan Rasa dan Kenyamanan",
+      "path": "chatgpt/benda/Sofa/Sofa-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.058850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-perjalaman-antariksa.md",
+      "title": "Sofa di Tengah Stellar Cruise",
+      "path": "chatgpt/benda/Sofa/Sofa-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.058850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perjalanan-darat.md",
+      "title": "Sofa yang Mengubah Pandangan Hidup di Jalan Raya",
+      "path": "chatgpt/benda/Sofa/Sofa-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.059851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perjalanan-laut.md",
+      "title": "Sofa di Lautan yang Tersesat",
+      "path": "chatgpt/benda/Sofa/Sofa-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.060866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-perjalanan-udara.md",
+      "title": "Kursi Empuk dan Langit Biru",
+      "path": "chatgpt/benda/Sofa/Sofa-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.063012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-permainan-kartu.md",
+      "title": "Keajaiban Sofa Berlapis Kartu",
+      "path": "chatgpt/benda/Sofa/Sofa-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.063012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-permainan-sulap.md",
+      "title": "Rahasia Sofa dan Pesulap Berjambul Merah",
+      "path": "chatgpt/benda/Sofa/Sofa-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.064029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-permainan-ular-tangga.md",
+      "title": "Sofa dan Ular Tangga di Tengah Kekacauan Logis",
+      "path": "chatgpt/benda/Sofa/Sofa-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.064029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-permen-coklat.md",
+      "title": "Sofa Permen Coklat dan Rahasia Klub Rahasia",
+      "path": "chatgpt/benda/Sofa/Sofa-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.064029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-permen-rasa-baru.md",
+      "title": "Sofa Rasa Permen dan Masalah Filosofis di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.065035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-persaingan-antar-kementrian.md",
+      "title": "Sofa Dalam Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Sofa/Sofa-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.065035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-persilangan-hewan-antar-spesies.md",
+      "title": "Sofa Itu Seekor Kuda",
+      "path": "chatgpt/benda/Sofa/Sofa-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.066043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Sofa dan Tumbuhan Kacau di Bawah Sinar Neon",
+      "path": "chatgpt/benda/Sofa/Sofa-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.066043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pesawat-antik.md",
+      "title": "Misteri Sofa Klasik dan Pesawat Antik",
+      "path": "chatgpt/benda/Sofa/Sofa-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.067048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pesta-tidak-jelas.md",
+      "title": "Sofa dan Pesta Misterius di Balik Tirai",
+      "path": "chatgpt/benda/Sofa/Sofa-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.067048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-peta-dunia.md",
+      "title": "Kartografi Sofa dalam Pencarian yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.067048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-petir-menyambar.md",
+      "title": "Sofa yang Dihantui oleh Ilmu Fisika",
+      "path": "chatgpt/benda/Sofa/Sofa-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.068053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-piano.md",
+      "title": "Konspirasi Sofa dan Piano di Balik Kompetisi Musik",
+      "path": "chatgpt/benda/Sofa/Sofa-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.068053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pikiran.md",
+      "title": "Strategi Sofa dan Pikiran yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.069115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pintu-gerbang.md",
+      "title": "Misteri Sofa yang Terjebak di Pintu Gerbang",
+      "path": "chatgpt/benda/Sofa/Sofa-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.069115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-piring-terbang.md",
+      "title": "Sofa dan Piring Terbang di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Sofa/Sofa-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.070156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pisau.md",
+      "title": "Sofa, Pisau, dan Lomba Dapur Termahal di Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.070156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pistol-air.md",
+      "title": "Kompetisi Sofa dan Pistol Air di Balai Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.071356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pizza.md",
+      "title": "Kejadian Aneh di Sofa Pemesan Pizza",
+      "path": "chatgpt/benda/Sofa/Sofa-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.071356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-plester-luka.md",
+      "title": "Misteri Plester Luka di Sofa yang Tidak Nyaman",
+      "path": "chatgpt/benda/Sofa/Sofa-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.072356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pohon-tertinggi.md",
+      "title": "Misteri Sofa di Puncak Pohon Tertinggi",
+      "path": "chatgpt/benda/Sofa/Sofa-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.072356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-politik-nasional.md",
+      "title": "Konspirasi Sofa dan Kekacauan Politik",
+      "path": "chatgpt/benda/Sofa/Sofa-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.072356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-pomade.md",
+      "title": "Operasi Sofa Dalam Pomade",
+      "path": "chatgpt/benda/Sofa/Sofa-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.073827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Sofa yang Tersesat",
+      "path": "chatgpt/benda/Sofa/Sofa-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.073827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-printer-makanan-3D.md",
+      "title": "Pertemuan Tak Terduga di Toko Sofa dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Sofa/Sofa-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.074655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-procrastination.md",
+      "title": "Konspirasi Sofa: Sebuah Penundaan yang Tak Berujung",
+      "path": "chatgpt/benda/Sofa/Sofa-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.075131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-protein-shake.md",
+      "title": "Kompetisi Sofa dan Protein Shake: Sebuah Kekacauan yang Berotot",
+      "path": "chatgpt/benda/Sofa/Sofa-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.075608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-pupuk-kandang.md",
+      "title": "Sofa Beraroma Ladang",
+      "path": "chatgpt/benda/Sofa/Sofa-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.076076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-putri-duyung.md",
+      "title": "Tragedi Sofa di Klub Renang",
+      "path": "chatgpt/benda/Sofa/Sofa-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.076076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rakit.md",
+      "title": "Petualangan Sofa dan Rakit di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.076076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rambu-lalu-lintas-baru.md",
+      "title": "Sofa dan Rambu Lalu Lintas yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sofa/Sofa-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.077078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rambut-palsu.md",
+      "title": "Operasi Sofa dan Rambut Palsu",
+      "path": "chatgpt/benda/Sofa/Sofa-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.077078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ramuan-minuman.md",
+      "title": "Sofa dan Koktail Misteri Lantai Tiga",
+      "path": "chatgpt/benda/Sofa/Sofa-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.078277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ransum-makanan.md",
+      "title": "Revolusi Sofa dan Ransum di Kantor Para Ahli Strategi",
+      "path": "chatgpt/benda/Sofa/Sofa-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.078277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rasa-malas.md",
+      "title": "Misteri Sofa yang Menolak Bergerak",
+      "path": "chatgpt/benda/Sofa/Sofa-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.078277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rasa-penasaran.md",
+      "title": "Sofa di Pusat Konspirasi",
+      "path": "chatgpt/benda/Sofa/Sofa-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.079469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rasi-bintang.md",
+      "title": "Konspirasi Sofa dan Zodiak Modern",
+      "path": "chatgpt/benda/Sofa/Sofa-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.079469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rawa-yang-seram.md",
+      "title": "Misteri Sofa di Tengah Rawa Berkabut",
+      "path": "chatgpt/benda/Sofa/Sofa-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.079469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rejeki-nomplok.md",
+      "title": "Ketika Sofa Menentukan Masa Depan",
+      "path": "chatgpt/benda/Sofa/Sofa-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.080471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-reklamasi-pantai.md",
+      "title": "Sofa di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Sofa/Sofa-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.081180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rempah-rempah.md",
+      "title": "Aroma Misteri di Balik Sofa Tua",
+      "path": "chatgpt/benda/Sofa/Sofa-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.081180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-rental-kendaraan-aneh.md",
+      "title": "Petualangan Sofa di Rental Kendaraan Sulaiman",
+      "path": "chatgpt/benda/Sofa/Sofa-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.081180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-resep-nenek.md",
+      "title": "Misteri Sofa dan Donat Rahasia Nenek",
+      "path": "chatgpt/benda/Sofa/Sofa-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.082281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-restoran.md",
+      "title": "Kursi Nyaman dan Restoran Mahal",
+      "path": "chatgpt/benda/Sofa/Sofa-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.082281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ribuan-akun-gmail.md",
+      "title": "Sofa dan Ribuan Akun Gmail dalam Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Sofa/Sofa-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.083359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-robot.md",
+      "title": "Robot dan Sofa yang Salah Tempat",
+      "path": "chatgpt/benda/Sofa/Sofa-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.083359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rumah-kosong.md",
+      "title": "Misteri Sofa yang Tak Pernah Duduk Tenang",
+      "path": "chatgpt/benda/Sofa/Sofa-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.084486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-rusa.md",
+      "title": "Perburuan Sofa Merah yang Melegenda",
+      "path": "chatgpt/benda/Sofa/Sofa-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.084965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sambal-pedas.md",
+      "title": "Kehebohan Sambal Pedas dan Sofa Berbulu Merah",
+      "path": "chatgpt/benda/Sofa/Sofa-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.085442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Sofa di Dojo Pinggiran Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.085920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sarung-tangan.md",
+      "title": "Misteri Sofa dan Sarung Tangan yang Tak Pernah Pas",
+      "path": "chatgpt/benda/Sofa/Sofa-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.085920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-science-fiction.md",
+      "title": "Sofa yang Menentukan Nasib Alam Semesta",
+      "path": "chatgpt/benda/Sofa/Sofa-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.085920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sejarah.md",
+      "title": "Sofa Perjanjian yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.087385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sekolah-bagi-calon-supervillain.md",
+      "title": "Kursi Empuk dan Ambisi Jahat",
+      "path": "chatgpt/benda/Sofa/Sofa-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.087385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-selfie.md",
+      "title": "Sofa Selfie dan Insiden Tanpa Logika",
+      "path": "chatgpt/benda/Sofa/Sofa-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.088392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-semak-belukar.md",
+      "title": "Sofa di Tengah Semak-Misteri",
+      "path": "chatgpt/benda/Sofa/Sofa-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.088392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-semboyan-perusahaan.md",
+      "title": "Kampanye Sofa dengan Semboyan yang Melelahkan",
+      "path": "chatgpt/benda/Sofa/Sofa-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.088392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-senapan-mainan.md",
+      "title": "Operasi Sofa dan Senapan Mainan",
+      "path": "chatgpt/benda/Sofa/Sofa-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.089480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-seniman-jalanan.md",
+      "title": "Sofa dan Seni di Antara Kekacauan Jalanan",
+      "path": "chatgpt/benda/Sofa/Sofa-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.089480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sepatu-berhak-tinggi.md",
+      "title": "Kasus Sofa yang Selalu Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.090505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sepatu-roda.md",
+      "title": "Balapan Sofa Tercepat di Kampung Halaman",
+      "path": "chatgpt/benda/Sofa/Sofa-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.090505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sepeda-onthel.md",
+      "title": "Petualangan Sofa dan Sepeda Onthel di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.091548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-serangan-hama.md",
+      "title": "Sofa Histeris dan Invasi Tikus Berkacamata",
+      "path": "chatgpt/benda/Sofa/Sofa-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.091548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-serangga.md",
+      "title": "Misteri Sofa dan Serangga yang Terlalu Pintar",
+      "path": "chatgpt/benda/Sofa/Sofa-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.092573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-siaran-radio.md",
+      "title": "Kejadian Aneh di Balik Sofa Biru",
+      "path": "chatgpt/benda/Sofa/Sofa-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.092573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sinar-laser.md",
+      "title": "Kursi yang Memancarkan Keajaiban Laser",
+      "path": "chatgpt/benda/Sofa/Sofa-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.093663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-singkongubi.md",
+      "title": "Sofa dan Singkong yang Menyatu dalam Kekacauan",
+      "path": "chatgpt/benda/Sofa/Sofa-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.093663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sinyal-asap.md",
+      "title": "Konspirasi Sofa dan Asap di Bukit Merah",
+      "path": "chatgpt/benda/Sofa/Sofa-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.094687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sirkus.md",
+      "title": "Misteri Sofa di Tengah Sirkus",
+      "path": "chatgpt/benda/Sofa/Sofa-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.094687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sistem-operasi-DOS.md",
+      "title": "Sofa dan DOS dalam Konspirasi Teknologi Kuno",
+      "path": "chatgpt/benda/Sofa/Sofa-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.095699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sketsa-wajah.md",
+      "title": "Sofa dan Sketsa Wajah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.095699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-skripsi-mahasiswa.md",
+      "title": "Skripsi di Atas Sofa Empuk",
+      "path": "chatgpt/benda/Sofa/Sofa-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.095699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-soto-jenis-baru.md",
+      "title": "Perdebatan Panas Antara Sofa dan Soto Super Sains",
+      "path": "chatgpt/benda/Sofa/Sofa-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.097272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sound-effects.md",
+      "title": "Sofa yang Berbisik dalam Diam",
+      "path": "chatgpt/benda/Sofa/Sofa-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.097272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-spidol-warna.md",
+      "title": "Misteri Sofa Warna-Warni di Ruang Tamu",
+      "path": "chatgpt/benda/Sofa/Sofa-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.097272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Sofa Hilang di Museum Histopia",
+      "path": "chatgpt/benda/Sofa/Sofa-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.098662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-suara-atau-jejak-hewan.md",
+      "title": "Misteri Sofa Berkaki Empat",
+      "path": "chatgpt/benda/Sofa/Sofa-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.098662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-suara-bising.md",
+      "title": "Misteri Sofa yang Menggelegar",
+      "path": "chatgpt/benda/Sofa/Sofa-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.099799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-suara-jangkrik.md",
+      "title": "Sofa Misterius dan Jangkrik yang Tak Mau Diam",
+      "path": "chatgpt/benda/Sofa/Sofa-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.099799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sumber-energi.md",
+      "title": "Rahasia Sofa yang Mengubah Dunia Energi",
+      "path": "chatgpt/benda/Sofa/Sofa-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.099799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-sumpit.md",
+      "title": "Misteri Sumpit yang Hilang di Dalam Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.101249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sungai.md",
+      "title": "Perjalanan Sofa Menuju Sungai",
+      "path": "chatgpt/benda/Sofa/Sofa-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.101249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-sunyi-senyap.md",
+      "title": "Sofa yang Terjebak dalam Keheningan",
+      "path": "chatgpt/benda/Sofa/Sofa-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.101249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-supermarket.md",
+      "title": "Sofa Paling Dicari di Supermarket",
+      "path": "chatgpt/benda/Sofa/Sofa-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.102692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-supernova-bintang.md",
+      "title": "Sofa Kosmik di Tengah Ledakan Supernova",
+      "path": "chatgpt/benda/Sofa/Sofa-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.102692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-surat-dalam-botol.md",
+      "title": "Surat Rahasia di Bawah Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.102692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-surplus-panen.md",
+      "title": "Revolusi Sofa dan Kejayaan Kentang",
+      "path": "chatgpt/benda/Sofa/Sofa-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.104072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-suvenir-wisata.md",
+      "title": "Perburuan Sofa yang Hilang di Toko Suvenir",
+      "path": "chatgpt/benda/Sofa/Sofa-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.104072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-taman-bunga-liar.md",
+      "title": "Sofa Pemberontak di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Sofa/Sofa-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.104072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tambak-ikan.md",
+      "title": "Sebuah Sofa di Pinggir Tambak",
+      "path": "chatgpt/benda/Sofa/Sofa-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.104072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tanaman-karnivora.md",
+      "title": "Petualangan Ridwan dan Tanaman Ganas di Toko Sofa Bekas",
+      "path": "chatgpt/benda/Sofa/Sofa-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.105485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tanaman-langka.md",
+      "title": "Perburuan Sofa yang Terlalu Nyaman dan Tanaman yang Terlalu Langka",
+      "path": "chatgpt/benda/Sofa/Sofa-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.105485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Perjuangan Sofa dan Tanaman GMO di Tengah Kompetisi Botani",
+      "path": "chatgpt/benda/Sofa/Sofa-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.106803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tanda-baca-tambahan.md",
+      "title": "Sofa yang Pandai Menyembunyikan Tanda Baca",
+      "path": "chatgpt/benda/Sofa/Sofa-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.106803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tanda-tangan.md",
+      "title": "Sofa yang Menandatangani Kontrak",
+      "path": "chatgpt/benda/Sofa/Sofa-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.106803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tarian-hujan.md",
+      "title": "Sofa dan Tarian Hujan di Tengah Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.108260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tas-belanja.md",
+      "title": "Petualangan Sofa dan Tas Belanja di Hari Minggu yang Kacau",
+      "path": "chatgpt/benda/Sofa/Sofa-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.108260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tata-bahasa.md",
+      "title": "Sofa dan Tata Bahasa di Tengah Kekacauan Kursus Bahasa Prancis",
+      "path": "chatgpt/benda/Sofa/Sofa-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.108260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-teka-teki.md",
+      "title": "Misteri Sofa dan Teka-Teki yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.109697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-telegram.md",
+      "title": "Telegram Misterius dan Sofa yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Sofa/Sofa-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.109697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-telepati.md",
+      "title": "Sofa Telepati dan Konferensi Pikiran yang Gagal Total",
+      "path": "chatgpt/benda/Sofa/Sofa-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.110789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-telur-mata-sapi.md",
+      "title": "Petualangan Sofa yang Terlalu Nyaman dan Telur Mata Sapi yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Sofa/Sofa-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.111262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tenaga-nuklir.md",
+      "title": "Kursi Empuk dan Reaktor",
+      "path": "chatgpt/benda/Sofa/Sofa-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.111804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-teropong.md",
+      "title": "Detektif Sofa dan Teropong Terlarang",
+      "path": "chatgpt/benda/Sofa/Sofa-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.112355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tersandung.md",
+      "title": "Sofa yang Mengatur Hidup",
+      "path": "chatgpt/benda/Sofa/Sofa-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.112355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-tidur.md",
+      "title": "Kompetisi Tidur di Sofa Paling Nyaman Sedunia",
+      "path": "chatgpt/benda/Sofa/Sofa-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.112355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-toko-buku-loak.md",
+      "title": "Misteri Sofa yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Sofa/Sofa-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.113701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tokoh-figuran.md",
+      "title": "Pertemuan Acak di Balik Sofa",
+      "path": "chatgpt/benda/Sofa/Sofa-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.113701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Sofa Menjadi Kunci Segala Persetujuan",
+      "path": "chatgpt/benda/Sofa/Sofa-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.114777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-traktiran.md",
+      "title": "Misteri Sofa Rusak dan Traktiran yang Tertunda",
+      "path": "chatgpt/benda/Sofa/Sofa-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.115442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-traktor.md",
+      "title": "Petualangan Sofa di Ladang Traktor",
+      "path": "chatgpt/benda/Sofa/Sofa-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.116001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-trenggiling.md",
+      "title": "Sofa dan Trenggiling di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Sofa/Sofa-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.116540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-tulisan-sandi.md",
+      "title": "Misteri Sofa dan Sandi yang Tak Terduga",
+      "path": "chatgpt/benda/Sofa/Sofa-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.116540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-turis-dari-planet-lain.md",
+      "title": "Sofa dan Tamunya yang Mengherankan",
+      "path": "chatgpt/benda/Sofa/Sofa-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.117704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-udara-pegunungan.md",
+      "title": "Misteri Sofa di Puncak Alpen",
+      "path": "chatgpt/benda/Sofa/Sofa-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.117704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-ukiran-tangan.md",
+      "title": "Misteri Ukiran Sofa dan Penemuan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sofa/Sofa-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.117704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-vampir.md",
+      "title": "Sofa Tua dan Vampir yang Terjebak Kredit",
+      "path": "chatgpt/benda/Sofa/Sofa-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.119199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-vitamin-C.md",
+      "title": "Vitamin C dan Sofa yang Membingungkan",
+      "path": "chatgpt/benda/Sofa/Sofa-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.119199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-waktu.md",
+      "title": "Petualangan Sofa Paling Membingungkan di Dunia Pengatur Waktu",
+      "path": "chatgpt/benda/Sofa/Sofa-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.120429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-warung-pojok.md",
+      "title": "Misteri Sofa di Warung Pojok",
+      "path": "chatgpt/benda/Sofa/Sofa-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.121019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Seekor Werewolf dan Sofa yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Sofa/Sofa-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.121515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-wisata-alam.md",
+      "title": "Petualangan Sofa di Lembah Hutan Pinus",
+      "path": "chatgpt/benda/Sofa/Sofa-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.122065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-wisata-kota.md",
+      "title": "Sofa Wisatawan yang Terjebak di Kota",
+      "path": "chatgpt/benda/Sofa/Sofa-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.122065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Sofa-zebra.md",
+      "title": "Zebra di Ruang Tamu dan Misteri Sofa yang Hilang",
+      "path": "chatgpt/benda/Sofa/Sofa-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.123202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sofa-zombie.md",
+      "title": "Sofa dan Zombie di Tengah Konspirasi Pembersihan Karpet",
+      "path": "chatgpt/benda/Sofa/Sofa-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:57.123688+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1782,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1782,
+  "lastUpdated": "2025-05-09T03:24:06.961746+00:00"
+}

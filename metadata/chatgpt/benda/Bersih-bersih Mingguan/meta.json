@@ -1,0 +1,3512 @@
+{
+  "name": "Bersih-bersih Mingguan",
+  "path": "chatgpt/benda/Bersih-bersih Mingguan",
+  "files": [
+    {
+      "name": "bersih-bersih-mingguan-Ayam.md",
+      "title": "Ayam, Debu, dan Jadwal Mingguan yang Tidak Berperasaan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.996205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Balon-Udara.md",
+      "title": "Klub Bersih-Bersih Balon Udara Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.996205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Keberadaan Debu yang Terlalu Teguh",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.997206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Bantal-Guling.md",
+      "title": "Pertanyaan yang Mengguncang Dunia: Siapa yang Mengundang Bantal Guling?",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.997206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Batu-Bata.md",
+      "title": "Sebuah Batu Bata di Tengah Perjuangan Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.998504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Bawang-Putih.md",
+      "title": "Misi Besar Bawang Putih dan Debu Debu Pengkhianat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.998504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Bebek.md",
+      "title": "Operasi Bebek dan Debu Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.999717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Beras.md",
+      "title": "Ritual Mingguan dan Misteri Beras yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.999717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Botol-Kaca.md",
+      "title": "Misteri Besar di Balik Botol Kaca dan Pel Pembersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.000722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Buku-Catatan.md",
+      "title": "Catatan Rahasia di Balik Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.000722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Bunga-Mawar.md",
+      "title": "Jadwal Bersih-Bersih yang Menghancurkan Diplomasi Mawar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.001764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Cendol.md",
+      "title": "Dilema Cendol dan Keajaiban Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.002410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Cermin.md",
+      "title": "Refleksi Palsu dan Kejahatan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.002410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Cokelat-Batangan.md",
+      "title": "Sabtu, Debu, dan Konspirasi Cokelat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.003414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Daftar-belanja.md",
+      "title": "Perang Epik Mop dan Daftar Belanja",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.003414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Dasi-Kupu-kupu.md",
+      "title": "Operasi Dasi Kupu-kupu dan Debu Tak Kasatmata",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.003414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Donat.md",
+      "title": "Donat yang Menentukan Takdir Ruangan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.004956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Drama-Radio.md",
+      "title": "Kekacauan Bersih-Bersih Mingguan dan Drama Radio",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.004956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Ember-air.md",
+      "title": "Revolusi Ember Air di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.004956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Gamelan.md",
+      "title": "Rahasia Gamelan dan Kain Pel Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.006494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Gelas.md",
+      "title": "Gelas Yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.006494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Gudang.md",
+      "title": "Kode Rahasia di Balik Gudang Tua",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.006494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Halaman-rumah.md",
+      "title": "Misteri Sabtu Pagi dan Reuni Tanaman Hias",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.006494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Ikan-tuna.md",
+      "title": "Operasi Tuna dan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.011873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Jalan-Setapak.md",
+      "title": "Persekongkolan Jalan Setapak dan Kebrutalan Sabtu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.011873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Pembersihan Mingguan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.012878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Jendela.md",
+      "title": "Jendela yang Tidak Pernah Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.012878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Jeruk.md",
+      "title": "Jeruk Kecil dan Misi Kebersihan Akbar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.012878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kacang.md",
+      "title": "Kacang, Debu, dan Misi Mingguan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.014422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kalkulator.md",
+      "title": "Perhitungan Chaos Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.014422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kambing.md",
+      "title": "Hari Ketika Kambing Menjadi Pakar Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.015970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kasur.md",
+      "title": "Revolusi Kasur dan Debu Abadi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.015970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kebun-binatang.md",
+      "title": "Hari Pembersihan dan Zebra yang Tersinggung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.015970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Keju.md",
+      "title": "Keju di Sudut Terakhir yang Tidak Pernah Dibersihkan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.017521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kendi-Tanah-Liat.md",
+      "title": "Bersih-Bersih Mingguan dan Kendi Tanah Liat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.017521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kentang-Goreng.md",
+      "title": "Minggu Bersih dan Misteri Kentang Goreng",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.018546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kerajinan-tangan.md",
+      "title": "Klub Kebersihan Mingguan dan Seni Rajutan yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.018546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Keranjang.md",
+      "title": "Keranjang Misteri dan Ritual Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.019677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kereta-Api.md",
+      "title": "Perjalanan Bersih-Bersih Mingguan yang Melelahkan di Kereta Api",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.019677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kertas.md",
+      "title": "Revolusi Kertas dan Misteri Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.020745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kipas-Angin.md",
+      "title": "Kipas Angin dan Revolusi Debu yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.020745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kopi-Bubuk.md",
+      "title": "Aroma Kekacauan di Tengah Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.021858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Korek-Api.md",
+      "title": "Keajaiban Korek Api dan Rutinitas Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.021858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kue-lebaran.md",
+      "title": "Operasi Lap Bersih dan Kue yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.022858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Kunci-Gembok.md",
+      "title": "Misteri Gembok yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.022858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Lampu-Minyak.md",
+      "title": "Rahasia Lampu Minyak dan Ritual Bersih-Bersih yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.024015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Lem-Uhu.md",
+      "title": "Operasi Bersih-Bersih Mingguan dan Keajaiban Lem Uhu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.024015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Lilin.md",
+      "title": "Pembersihan Mingguan dan Lilin Penerangan Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.025249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Lonceng.md",
+      "title": "Hari Minggu dan Lonceng yang Mengganggu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.026439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Madu-Murni.md",
+      "title": "Strategi Hebat Mengelola Debu dan Madu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.026439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Mainan-Anak-anak.md",
+      "title": "Operasi Mingguan dan Konspirasi Mainan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.027512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Mangga.md",
+      "title": "Mangga, Penyedot Debu, dan Teori Konspirasi Sabtu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.029520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Meja.md",
+      "title": "Rutinitas Meja yang Tidak Memahami Konsep Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.030521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Menu-sarapan.md",
+      "title": "Pagi yang Bersih dan Omelet yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.031633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Mie-Instan.md",
+      "title": "Perjalanan Epik dalam Dunia Bersih-Bersih dan Mie Instan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.031633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Nanas-Kaleng.md",
+      "title": "Misi Nanas Kaleng dan Ritual Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.033953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Nyamuk.md",
+      "title": "Sabtu Bersih dan Pembalasan Nyamuk",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.034956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Obeng.md",
+      "title": "Obeng yang Selalu Hilang Saat Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.035655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Oreo.md",
+      "title": "Rabu Bersih dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.036659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Pakan-Ternak.md",
+      "title": "Revolusi Sabtu Pagi di Kandang Ayam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.036659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Paku.md",
+      "title": "Ritual Mingguan dan Si Paku yang Selalu Ada",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.036659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Panci.md",
+      "title": "Panci Misterius dan Ritual Mingguan yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.037663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Patung.md",
+      "title": "Misteri Debu dan Patung yang Tak Terlihat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.038671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Pelelangan.md",
+      "title": "Lelang Mingguan dan Perburuan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.038671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Permen-Karet.md",
+      "title": "Misi Bersih-Bersih dan Konspirasi Permen Karet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.039925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Piring.md",
+      "title": "Ritual Mingguan dan Misteri Piring yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.039925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Pisang.md",
+      "title": "Klub Kebersihan Pisang dan Misteri Noda Tak Kasat Mata",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.040927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Pohon-kelapa.md",
+      "title": "Memanajemen Kekacauan Tropis",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.040927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Roti-Bakar.md",
+      "title": "Ritual Mingguan Pembersihan dan Roti Bakar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.042015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Roti-Tawar.md",
+      "title": "Roti Tawar dan Proklamasi Sabtu Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.043135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sabun.md",
+      "title": "Sabun Terakhir di Akhir Pekan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.043135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sandal-Jepit.md",
+      "title": "Sandal Jepit yang Membawa Perang Saudara Rumah Tangga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.044184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sapi.md",
+      "title": "Rahasia Sapi dan Ritual Vakum Sabtu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.044184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sapu-Lidi.md",
+      "title": "Sapuan Lidi dan Politik Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.045211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Selai-Kacang.md",
+      "title": "Selai Kacang dan Rahasia Rutin Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.045211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Selang-Air.md",
+      "title": "Sebuah Sabtu yang Terlalu Bersih di Jalan Mangga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.046360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Semangka.md",
+      "title": "Ritual Mingguan dan Semangka Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.046360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu di Minggu Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.047361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sepatu.md",
+      "title": "Sepatu Sepanjang Minggu dan Misteri Pembersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.047361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Setrika.md",
+      "title": "Strategi Besar untuk Menaklukkan Kekacauan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.047361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sikat-Gigi.md",
+      "title": "Perang Lantai Kamar Mandi dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.048362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sisir.md",
+      "title": "Operasi Sisir dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.048362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sofa.md",
+      "title": "Ritual Mingguan dan Sofa yang Tak Pernah Beranjak",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.049731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sosis.md",
+      "title": "Hari Pembersihan dan Sosis Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.049731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Sprei.md",
+      "title": "Pekan Besar Sprei dan Rahasia Warna-Warna Pastel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.050997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Susu-Kaleng.md",
+      "title": "Konspirasi Susu Kaleng dan Drama Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.050997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Tanaman-hias.md",
+      "title": "Drama Mingguan Antara Debu dan Daun",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.052249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Tas-Sekolah.md",
+      "title": "Rutinitas Mingguan dan Misteri Tas Sekolah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.052249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Teh-Hijau.md",
+      "title": "Kesepakatan Teh Hijau dan Vacuum Cleaner",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.053538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin dan Sapu Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.054542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Mantra Kesucian Kamar Kos",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.054542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Terompet.md",
+      "title": "Terompet, Debu, dan Ambisi Absurditas",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.054542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Topi-Jerami.md",
+      "title": "Rahasia Topi Jerami dan Kode Kebersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.055992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Uang-receh.md",
+      "title": "Operasi Receh di Balik Sofa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.055992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Udang-Goreng.md",
+      "title": "Perseteruan Abadi antara Vacuum Cleaner dan Udang Goreng",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.056996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-Wortel.md",
+      "title": "Obsesi Wortel dan Drama Mingguan di Rumah Pak Rustam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.056996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-Yoghurt.md",
+      "title": "Ritual Yoghurt dan Debu yang Tidak Pernah Dimengerti",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.056996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-action-figure.md",
+      "title": "Minggu Bersih-Bersih dan Perang Miniatur yang Tak Direncanakan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.058541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-akrobat.md",
+      "title": "Akrobatik di Tengah Debu yang Menari",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.059438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-akuarium.md",
+      "title": "Konspirasi Detergen dan Akuarium Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.059438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-album-foto.md",
+      "title": "Album Foto dan Sapu Ajaib (Bukan Secara Harfiah)",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.060441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-alien-miskroskopis.md",
+      "title": "Pembersih Debu dan Peradaban Alien di Karpet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.060441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-alternatif-dari-internet.md",
+      "title": "Klub Debu dan Revolusi Tanpa WiFi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.060441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-alun-alun.md",
+      "title": "Kejadian Luar Biasa di Alun-Alun Minggu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.062008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-alur-cerita.md",
+      "title": "Sabtu dengan Jendela yang Tak Pernah Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.062008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-anggota-DPR.md",
+      "title": "Operasi Debu dan Demokrasi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.063550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-angin-ribut.md",
+      "title": "Chaos di Balik Kain Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.063550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-angin.md",
+      "title": "Perang Epik Antara Debu dan Angin",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.063550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-anjing-laut.md",
+      "title": "Anjing Laut dan Kain Pel Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.065078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-arsip-digital.md",
+      "title": "Arsip Digital dan Debu Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.065078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-arsip-rahasia.md",
+      "title": "Arsip Rahasia Di Bawah Sofa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.065078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-asam-cuka.md",
+      "title": "Pembersih Terbaik yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.066363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-asuransi-yang-tidak-umum.md",
+      "title": "Strategi Luar Biasa Untuk Bersih-Bersih dan Asuransi Ketiak",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.066363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misi Mengepel Lantai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.067683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-awan-mendung.md",
+      "title": "Drama Minggu Kelabu dan Sapu Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.067683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ayam-goreng.md",
+      "title": "Minggu Bersih dan Konspirasi Ayam Goreng",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.068686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-badai-salju.md",
+      "title": "Kecemasan Sapuan Salju di Minggu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.068686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bajak-laut.md",
+      "title": "Kapten Bajak Laut dan Kesialan Detergen Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.069841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-baju-baru.md",
+      "title": "Kegilaan Pembersihan dan Baju Baru",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.069841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-baju-bekas.md",
+      "title": "Detergen Rahasia dan Misi Baju Bekas",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.070841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-baju-hazmat.md",
+      "title": "Operasi Sanitasi dan Sebuah Epidemik Mini di Perumahan Orchid Mews",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.070841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bakso.md",
+      "title": "Operasi Bakso dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.071974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-balsem-gosok.md",
+      "title": "Skema Rahasia di Balik Bersih-Bersih dan Balsem Gosok",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.071974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-banjir.md",
+      "title": "Minggu Bersih dan Kisah Banjir yang Tidak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.073151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pertarungan Epik Melawan Barang-Barang yang Tidak Berguna",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.073151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-barang-retro.md",
+      "title": "Minggu Bersih dan Rahasia Barang-Barang Retro",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.074445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-barang-teraneh-yang-dijual-online.md",
+      "title": "Jangan Pernah Meremehkan Sebuah Sikat Gigi Laser",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.075452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bayangan.md",
+      "title": "Bayangan Penuh Debu dan Dendam Tak Berujung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.075452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bedak-talkum.md",
+      "title": "Minggu, Bedak Talkum, dan Misteri Debu yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.076584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bekal-makanan.md",
+      "title": "Operasi Bersih-Bersih dan Bekal Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.076584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bekal-piknik.md",
+      "title": "Piknik dan Kekacauan Vakum yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.078067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-belalang.md",
+      "title": "Belalang dan Kekacauan Hari Minggu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.078067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-belanja-bulanan.md",
+      "title": "Persatuan Sapu, Ember, dan Daftar Belanja",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.079373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-benda-luar-angkasa-supermassive.md",
+      "title": "Operasi Bersih-Bersih Galaksi yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.080375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-berenang.md",
+      "title": "Kolam Renang dan Sikat Gigi Gagal Hebat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.080375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-berita-dunia.md",
+      "title": "Penyedot Debu dan Krisis Geopolitik",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.081456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-berjalan-mundur.md",
+      "title": "Ritual Aneh Pak Armand di Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.082461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-berkedip.md",
+      "title": "Ritual Mingguan dan Misteri Berkedip yang Menggetarkan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.082461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-berkemah.md",
+      "title": "Kemah dan Debu yang Tak Pernah Pergi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.083472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-berkeringat.md",
+      "title": "Lembur Lantai Licin dan Misteri Berkeringat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.084479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-berlari.md",
+      "title": "Pelari dengan Kain Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.084479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bernyanyi.md",
+      "title": "Hari Minggu dan Kompetisi Lagu Pembersih Terbaik",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.085498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bersin.md",
+      "title": "Debu, Bersin, dan Rencana Mingguan yang Gagal Total",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.086500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-beruang.md",
+      "title": "Beruang Itu Juga Butuh Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.086500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bicara-cepat.md",
+      "title": "Revolusi Bersih-Bersih Dan Wawancara Tercepat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.087705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Drama Minggu Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.088710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bintang-laut.md",
+      "title": "Minggu Bersih dan Drama Bintang Laut",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.088710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-biografi.md",
+      "title": "Kehidupan dan Debu: Sebuah Biografi Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.089710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bioluminescence.md",
+      "title": "Pembersihan Minggu Malam dan Cahaya yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.089710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-biskuit.md",
+      "title": "Petualangan Biskuit dan Debu yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.090711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bisnis-kripto-abal-abal.md",
+      "title": "Keajaiban Sabtu Pagi dan Janji Kaya Mendadak",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.091711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bola-plastik.md",
+      "title": "Kekacauan Mingguan dan Bola Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.092711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-bonus-pembelian.md",
+      "title": "Bonus Tak Terduga di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.093712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-buah-ara.md",
+      "title": "Klub Ara dan Ritual Vakum Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.094710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-buah-labu.md",
+      "title": "Perseteruan Abadi: Debu, Labu, dan Rencana yang Hampir Brilian",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.095711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-buah-segar.md",
+      "title": "Perang Melawan Jeruk Berbulu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.096710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-budaya-amerika-americana.md",
+      "title": "Misteri Serbet Kuno dan Dosa Debu di Rumah Amerika",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.096710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-budaya-jepang.md",
+      "title": "Rahasia di Balik Tatami yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.097712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-budaya-mesir-kuno.md",
+      "title": "Debu Firaun di Ruang Tamu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.097712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-budaya-mesopotamia-kuno.md",
+      "title": "Ritual Mingguan dan Pembersihan Debu Ziggurat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.099337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-budaya-viking.md",
+      "title": "Perdebatan Mop Emas di Aula Viking Modern",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.099337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membersihkan Rumah yang Misterius dan Tidak Perlu Ribet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.099337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-bulan-purnama.md",
+      "title": "Lembur Pembersihan di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.100898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-burung-bangau.md",
+      "title": "Bangau dan Jasa Kebersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.101620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-burung-merak.md",
+      "title": "Burung Merak dan Drama Minggu Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.102624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-burung-merpati-pos.md",
+      "title": "Kejadian Tak Terduga di Balik Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.102624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-burung-pemakan-bangkai.md",
+      "title": "Klub Kebersihan dan Kasus Burung Pemakan Bangkai yang Salah Paham",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.104182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-burung-unta.md",
+      "title": "Burung Unta dan Seni Bersih-Bersih Rumah Tangga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.105749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-cabai.md",
+      "title": "Misteri Sopir Vakum dan Cabai yang Meledak",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.105749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-catatan-kecil.md",
+      "title": "Dilema Kebersihan dan Catatan Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.107509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-cegukan.md",
+      "title": "Klub Cegukan dan Seni Bersih-Bersih yang Tak Sengaja Revolusioner",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.107509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Cincin Suci Terselip di Bawah Sofa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.109077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-cerita-pendek.md",
+      "title": "Tragedi Debu di Balik Lemari",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.109077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-cerobong-asap.md",
+      "title": "Klub Kebersihan Cerobong dan Kejadian Luar Biasa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.110635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Debu yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.110635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-danau.md",
+      "title": "Misteri Lumpur yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.112225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-daur-ulang.md",
+      "title": "Minggu Bersih-Bersih dan Misteri Kardus Tak Berujung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.112225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-desain-font.md",
+      "title": "Tipografi Debu dan Perang Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.112225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-desain-logo.md",
+      "title": "Logo dan Lantai: Kisah Keabsurdan yang Tersapu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.113788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-dinding-tembok.md",
+      "title": "Misteri Debu Abadi di Apartemen 4B",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.113788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-donasisumbangan.md",
+      "title": "Operasi Kaus Kaki Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.113788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-dosen-filsafat.md",
+      "title": "Filosofi Debu dan Kain Pel Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.115328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-drama-berseri.md",
+      "title": "Kontrak Kebersihan dan Episode Kehidupan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.115328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-drama-sekolah.md",
+      "title": "Kekacauan Besar dan Piala Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.115328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-drum-alat-musik.md",
+      "title": "Revolusi Bersih-Bersih Mingguan dan Perkara Drum yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.116872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ekonomi-global.md",
+      "title": "Kekacauan Global yang Berawal dari Sikat Toilet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.116872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ensiklopedia.md",
+      "title": "Ensiklopedia Debu dan Mitos Minggu Keempat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.118440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-es-krim.md",
+      "title": "Ketika Rutinitas dan Es Krim Mengubah Dunia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.118440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-es-teh.md",
+      "title": "Ritual Mingguan dan Es Teh yang Mencurigakan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.120000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-etalase-toko.md",
+      "title": "Petualangan Sapu dan Etalase yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.120000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-fairytaledongeng.md",
+      "title": "Pembersihan Mingguan Kerajaan dan Dilema Kacamata Peri",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.120000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-fans-club.md",
+      "title": "Klub Anti-Debu dan Misteri Karpet Kesayangan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.121544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Debu Mingguan di Desa Serba-Tidak-Masuk-Akal",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.121544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-film-berbiaya-murah.md",
+      "title": "Studio Film dan Wadah Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.123145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-film-kartun.md",
+      "title": "Debu dan Kelinci Animasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.123145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-firaun-mesir.md",
+      "title": "Revolusi Bersih-Bersih Mingguan di Piramida Agung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.124716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-fosil.md",
+      "title": "Fosil di Bawah Karpet: Sebuah Petualangan Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.124716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-funitur-jenis-baru.md",
+      "title": "Revolusi Sofa di Tengah Debu Lembur Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.126275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-galaksi-bintang.md",
+      "title": "Galaksi Bintang dan Keajaiban Pel Bersih-bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.126982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-game-komputer.md",
+      "title": "Level Up di Dunia Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.127986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gang-kecil.md",
+      "title": "Gang Kecil dan Rahasia Sapuan Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.127986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-garam-himalaya.md",
+      "title": "Sekoci Vakum dan Garam Pink yang Terselip",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.129544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gas-mulia.md",
+      "title": "Operasi Bersih-Bersih dan Gas Mulia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.130234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gaun-malam.md",
+      "title": "Malam Glamour di Tengah Karbol",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.131239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gaya-hidup-alternatif.md",
+      "title": "Klub Minggu dan Ritual Penyedot Debu Minimalis",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.131239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gaya-potongan-rambut.md",
+      "title": "Revolusi Sabtu Bersih dan Rambut Bergaya Kacau",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.131239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gedung-bertingkat.md",
+      "title": "Pembersih Jendela yang Hampir Menjadi Diplomat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.132781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gelembung-sabun.md",
+      "title": "Sabtu Penuh Drama dan Gelembung Sabun",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.132781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-geografi.md",
+      "title": "Petualangan Kartografi dan Kain Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.132781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gerakan-lambat.md",
+      "title": "Ritual Mingguan dan Hukum Gerak Lambat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.134318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Pembersih Karpet yang Terlalu Serius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.134318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gerimis.md",
+      "title": "Proyek Sabtu Sore dan Gerimis yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.135857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gitar.md",
+      "title": "Keributan Mingguan dan Kode Rahasia Gitar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.135857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Persatuan Tukang Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.135857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-gosip-selebriti.md",
+      "title": "Drama Lantai Kusam dan Rahasia Karpet Merah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.137412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-gunung-berapi.md",
+      "title": "Petaka Lahar dan Dilema Lap Mop",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.137412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-halilintar.md",
+      "title": "Tim Kebersihan dan Halilintar yang Terorganisir",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.139024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-halte-bus.md",
+      "title": "Operasi Pembersihan Halte Bus Minggu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.140568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-hantu.md",
+      "title": "Hantu yang Terjebak Dalam Jadwal Pembersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.140568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-harapan.md",
+      "title": "Sabtu yang Menyedihkan dan Penuh Aspirasi di Rumah Keluarga Tamasya",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.142132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-harmonika.md",
+      "title": "Petualangan Harmoni dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.142880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-harta-karun.md",
+      "title": "Harta Karun di Balik Tumpukan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.143884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-helm.md",
+      "title": "Helm Kebersihan dan Dilema Minggu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.145036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-hewan-purba.md",
+      "title": "Pengurus Rumah Tangga dan Dinosaurus di Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.146035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-hujan-es.md",
+      "title": "Hujan Es dan Kebutuhan Mendalam untuk Mengepel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.147086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-hukum-fisika.md",
+      "title": "Keajaiban Hukum Fisika di Balik Debu Setiap Minggu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.147086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.148472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-hutan-lebat.md",
+      "title": "Hutan dan Keset Pel yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.149480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-hutan-yang-lebat.md",
+      "title": "Tim Penyapu Hutan yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.150774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ikan-asin.md",
+      "title": "Klub Rahasia Pembersih dan Ikan Asin yang Hanya Sedikit Bau",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.150774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ikan-hias.md",
+      "title": "Petualangan Bersih-Bersih dan Ikan yang Membawa Rahasia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.151805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-ikan-hiu.md",
+      "title": "Hiu di Kolam Renang dan Dilema Vakum Karpet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.152909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ikan-mas.md",
+      "title": "Operasi Besar-Besaran di Kolam Ikan Mas",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.153908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-isi-dompet.md",
+      "title": "Dompet Misterius di Tengah Kekacauan Pembersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.155238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-isi-kulkas.md",
+      "title": "Minggu Penuh Drama dan Kulkas yang Selalu Lapar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.156338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-isyarat-tangan.md",
+      "title": "Panduan Aneh Klub Pembersih dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.157439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-iuran-warga.md",
+      "title": "Rapat Warga dan Misteri Sapu Terkutuk",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.157439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-jalan-buntu.md",
+      "title": "Keajaiban Debu yang Enggan Pergi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.158702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-jasa-pencucian.md",
+      "title": "Revolusi Sabun dan Sarung Tangan Karet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.159831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-jejak-kaki.md",
+      "title": "Misteri Jejak Cokelat di Karpet Keluarga Hartono",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.160834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-joged-dangdut.md",
+      "title": "Menyapu Lantai dengan Irama",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.161888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-junk-food.md",
+      "title": "Strategi Kebersihan Mingguan dan Krisis Junk Food di Apartemen 5B",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.161888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kabut-tebal.md",
+      "title": "Kabut Tidak Suka Disapu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.162938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca dan Pembersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.164220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kacamata.md",
+      "title": "Klub Kebersihan dan Insiden Kacamata Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.164220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kaligrafi.md",
+      "title": "Seni Kebersihan dan Kaligrafi yang Hampir Membawa Perpecahan RT",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.165377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kamus.md",
+      "title": "Kamus yang Tidak Pernah Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.166382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kantin-sekolah.md",
+      "title": "Ketiadaan Sendok dan Ketegangan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.166382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kantong-baju.md",
+      "title": "Misteri Debu dan Kantong Baju yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.167439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kapal-karam.md",
+      "title": "Perburuan Pel Karam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.168754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Kesialan Sabun Lantai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.168754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kapal-selam.md",
+      "title": "Operasi Bersih-Bersih Kapal Selam yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.169989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-karakter-NPC.md",
+      "title": "Keajaiban Bersih-Bersih Mingguan di Apartemen 404",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.171015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kaset-pita.md",
+      "title": "Ritual Sabtu Penuh Drama dan Kaset Pita Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.172023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-keadaan-distopia.md",
+      "title": "Proyek Tersapu Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.174087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-keadaan-utopia.md",
+      "title": "Utopianisme Vakum Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.174087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kebahagiaan.md",
+      "title": "Ritual Kebersihan dan Kebahagiaan Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.175219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kebijakan-pajak-baru.md",
+      "title": "Pajak Kebersihan Karpet dan Revolusi Sapu Elektrik",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.175219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kebingungan.md",
+      "title": "Hari Jumat dan Dilema Sapu Ajaib yang Tidak Ajaib Sama Sekali",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.176451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kebosanan.md",
+      "title": "Revolusi Sabtu Pagi dan Sekotak Spons",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.177654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kebun-sayur.md",
+      "title": "Petaka Mingguan di Kebun Sejuta Reputasi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.177654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kecambah.md",
+      "title": "Operasi Kecambah dan Lap Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.178857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kedinginan.md",
+      "title": "Kedinginan di Tengah Perang Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.178857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kegalauan.md",
+      "title": "Kegalauan di Balik Perang Melawan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.180112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kegiatan-merambah-pantai.md",
+      "title": "Operasi Pantai dan Sabtu Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.180112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kehabisan-persediaan.md",
+      "title": "Ritual Mingguan yang Hampir Membunuh",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.181274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kehausan.md",
+      "title": "Ritual Bersih-Bersih dan Parade Kehausan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.181274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kehidupan-santai.md",
+      "title": "Lantai Keramik yang Mengatur Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.181274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kekenyangan.md",
+      "title": "Strategi Besar untuk Segunung Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.182729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kelaparan.md",
+      "title": "Strategi Cemerlang Mengatasi Kacau Balaunya Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.182729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kelelawar.md",
+      "title": "Operasi Spesial Pembersihan dan Kelelawar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.183924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kelomanghermit-crab.md",
+      "title": "Operasi Besar-Besaran di Rumah Kelomang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.183924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kendang-alat-musik.md",
+      "title": "Kendang dan Debu: Drama Mingguan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.184923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kepanasan.md",
+      "title": "Strategi Kipas dan Debu yang Gagal Total",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.184923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kepiting.md",
+      "title": "Sang Kepiting dan Ritual Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.186211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Strategi Membersihkan Kerang-Kerang Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.187315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-keripik.md",
+      "title": "Misteri Keripik yang Membandel di Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.187315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kerupuk.md",
+      "title": "Strategi Bersih-Bersih dan Kerupuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.187315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kesepian.md",
+      "title": "Ketika Kesepian Ikutan Menyapu Lantai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.188788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kisah-petualangan.md",
+      "title": "Strategi Mengepel yang Berakhir Menjadi Misi Rahasia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.188788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kliping-berita.md",
+      "title": "Perjalanan Epik Menemukan Kliping Berita yang Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.189833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-koboi.md",
+      "title": "Revolusi Sapu dan Koboi Anti Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.189833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-koleksi-perangko.md",
+      "title": "Misteri Sabtu Bersih-Bersih dan Perangko Bermuda",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.190837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kombinasi-warna.md",
+      "title": "Rahasia Kombinasi Warna dan Perang Besar Noda Karpet",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.190837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-komputer-kuantum.md",
+      "title": "Kekacauan Kuantum di Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.192064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kopi-instan.md",
+      "title": "Pembersih Rumah dan Kopi Instan: Sebuah Kolaborasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.192064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kosmetik.md",
+      "title": "Drama Kosmetik dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.193232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kota-bawah-tanah.md",
+      "title": "Revolusi Pel & Debu di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.193232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kriteria-barang-mewah.md",
+      "title": "Klub Kebersihan dan Kursi Emas Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.194311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Tugas Mingguan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.194311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kuliner-ekstrim.md",
+      "title": "Dapur Kekacauan: Antara Lap dan Lezat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.195395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kunang-kunang.md",
+      "title": "Operasi Misi Bersih dan Kunang-Kunang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.195395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-kura-kura.md",
+      "title": "Ritual Sabtu Pagi dan Kura-Kura Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.195395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Perang Sabtu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.196811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-lagu-pengantar-tidur.md",
+      "title": "Sebuah Ritual Mingguan yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.196811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lampu-hemat-energi.md",
+      "title": "Perang Suci Antara Luminasi dan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.197871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-lapangan-kosong.md",
+      "title": "Sabtu Penuh Debu dan Lapangan yang (Keliru) Kosong",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.197871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lauk-pauk.md",
+      "title": "Tradisi Bersih-Bersih Mingguan dan Misteri Lauk Yang Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.198986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-laut-dalam.md",
+      "title": "Misi Mingguan dan Monolog Ikan yang Tak Pernah Terdengar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.198986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lelucon.md",
+      "title": "Menyapu Tugas Mingguan dengan Humor",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.200053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lemari-besi.md",
+      "title": "Proklamasi Besar Lemari Besi dan Sapu Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.200053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-libur-panjang.md",
+      "title": "Ketika Libur Panjang Membuat Rumah Makin Berantakan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.201287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-lorong-bawah-tanah.md",
+      "title": "Lorong Ajaib dengan Debu yang Tidak Menyerah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.201287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-lukisan-abstrak.md",
+      "title": "Pembersih Debu dan Konspirasi Seni",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.202439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lukisan-gua.md",
+      "title": "Ritual Sabtu Pagi dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.202439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-lumba-lumba.md",
+      "title": "Operasi Lumba-Lumba dan Serbet Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.203439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-lupa.md",
+      "title": "Misteri Kaus Kaki yang Hilang di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.203439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-makan.md",
+      "title": "Dilema Sabtu Pagi: Mop Lantai atau Memasak Omelet?",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.204582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-makanan-fermentasi.md",
+      "title": "Aroma Kebahagiaan di Balik Kain Pel dan Toples Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.205608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mandi.md",
+      "title": "Ritual Sabtu dan Sabun Penghakiman",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.205608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-manusia-masa-depan.md",
+      "title": "Revolusi Debu dan Manusia Masa Depan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.205608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-manusia-purba.md",
+      "title": "Tebing Batu dan Sapu Ajaib yang Biasa Saja",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.206939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-marketing.md",
+      "title": "Manajer Marketing yang Terjebak dalam Komite Kebersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.206939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-martabak.md",
+      "title": "Strategi Bersih-Bersih Mingguan dan Martabak yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.208011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mata-uang-kuno.md",
+      "title": "Keanehan yang Tertimbun Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.208011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-matahari-terbenam.md",
+      "title": "Senjakala Debu dan Perang Sapuan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.208011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-matahari-terbit.md",
+      "title": "Debu Hari Minggu dan Matahari yang Terlambat Kerja Lagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.209492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-matematika.md",
+      "title": "Rumus Rahasia Debu dan Kain Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.209492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-memasak.md",
+      "title": "Dapur dan Debu: Sebuah Simfoni Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.209492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-membaca-terbalik.md",
+      "title": "Pembersih Sempurna dan Misteri Buku Terbalik",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.210942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-membaca.md",
+      "title": "Tragedi Pel Mari dan Buku Panduan Membaca Cepat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.210942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mengantuk.md",
+      "title": "Pembersih Paling Ngantuk di Dunia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.212061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-mengetik.md",
+      "title": "Kekacauan Minggu Pagi dan Diktator Keyboard",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.212061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-menguap-ngantuk.md",
+      "title": "Masalah Debu yang Menolak Dihapus",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.213117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-mental-baja.md",
+      "title": "Strategi Menaklukkan Debu Minggu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.213117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mikroskop.md",
+      "title": "Mikroskop dan Misteri Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.214149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mimpi-buruk.md",
+      "title": "Jadwal Bersih-Bersih yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.214149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-mimpi.md",
+      "title": "Pembersih, Mimpi, dan Filosofi Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.215150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-miniatur-hewan-plastik.md",
+      "title": "Klub Kebersihan dan Miniatur Hewan Plastik yang Tak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.215150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-minuman-non-alkohol.md",
+      "title": "Klub Kebersihan dan Koktail Soda",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.216226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-minuman-soda.md",
+      "title": "Rapat Mingguan dan Konspirasi Soda",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.217535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-minyak-angin.md",
+      "title": "Minyak Angin dan Strategi Perang Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.219621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-monitor-CRT-hitam-putih.md",
+      "title": "Layar Monokrom dan Sapu Elektrik: Sebuah Drama Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.220690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-msg-monosodium-glutamat.md",
+      "title": "Revolusi Kebersihan dan MSG",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.222033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-mumi-mesir.md",
+      "title": "Rahasia Mumi di Gudang Atas",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.223069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-musik-instrumental.md",
+      "title": "Simfoni Debu di Ruang Keluarga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.224460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-musim-gugur.md",
+      "title": "Keajaiban Daun Gugur dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.225553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-nada-musik.md",
+      "title": "Simfoni Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.226574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-nafsu-makan.md",
+      "title": "Kelebihan Debu dan Kelemahan Perut",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.227619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-nasi.md",
+      "title": "Nasi Basi dan Seni Menyapu Serpihan Takdir",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.227619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-naskah-kuno.md",
+      "title": "Naskah Kuno dan Lantai Berdebu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.228695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-nelayan.md",
+      "title": "Tugas Mingguan dan Misteri Bau Asin",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.229703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-nostalgia.md",
+      "title": "Sabtu Pagi dan Konspirasi Debu Abadi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.230709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-novel-klasik.md",
+      "title": "Klub Pustaka dan Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.231740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-obat-batuk-sirup.md",
+      "title": "Kekacauan Bersih-Bersih dan Sirup Batuk yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.232873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-obat-nyamuk.md",
+      "title": "Operasi Nyamuk dan Pembersih yang Over-Ambisius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.233878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-olahraga-tinju.md",
+      "title": "Jadwal Mingguan Petinju dan Misteri Debu yang Tak Pernah Kalah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.234886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-otak-yang-cerdas.md",
+      "title": "Strategi Luar Biasa untuk Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.236929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Siput dan Mop Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.237965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-papan-reklame.md",
+      "title": "Perang Pembersih Mingguan dan Papan Reklame",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.239022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-paracetamol.md",
+      "title": "Paracetamol dan Tragedi Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.240049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pasar-tradisional.md",
+      "title": "Hari Minggu dan Misteri Sayur Berlumur Sabun",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.241079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pedang-plastik.md",
+      "title": "Pedang Plastik dan Dilema Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.242122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pejalan-kaki.md",
+      "title": "Revolusi Pembersih Jalan dan Sepatu yang Dendam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.242122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pelangi-sore.md",
+      "title": "Klub Sapuan Ajaib dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.243558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pembaca-berita.md",
+      "title": "Perang Sabtu Pagi: Antara Debu dan Eksistensi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.243558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-penemuan-bersejarah.md",
+      "title": "Debu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.244703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pengetahuan-trivia.md",
+      "title": "Pertempuran Mingguan Melawan Debu dan Fakta",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.244703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-penggemukan-ternak.md",
+      "title": "Strategi Mingguan Si Sapi dan Pengelap Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.245708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-penghuni-apartemen.md",
+      "title": "Minggu Pembersihan dan Kesalahpahaman yang Kacau",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.245708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-penghuni-gua.md",
+      "title": "Klub Kebersihan Mingguan dan Rahasia Penghuni Gua",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.246809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-penjual-kaki-lima.md",
+      "title": "Sebuah Kesialan pada Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.246809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-penyakit-karangan.md",
+      "title": "Sabtu Bersih dan Sindrom Kecemasan Mikroba",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.247821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-penyu.md",
+      "title": "Penyu dan Agenda Bersih-Bersih Mingguan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.248646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-perang-makanan.md",
+      "title": "Revolusi Bersih Mingguan dan Konspirasi Saus Tomat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.248646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Perang Melawan Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.248646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-perbaikan-jalan.md",
+      "title": "Ketika Jalan Berlumpur Menjadi Musuh Utama",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.250068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-perbaikan-rumah.md",
+      "title": "Rumah Huru-Hara: Drama Pembersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.250068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Konspirasi Debu dan Jalan yang Tidak Menuju ke Mana-Mana",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.251086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-perikanan.md",
+      "title": "Strategi Rahasia Klub Pembersih Mingguan dan Ikan yang Sulit Ditangkap",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.251086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-perisa-makanan-buatan.md",
+      "title": "Sabtu Adalah Hari Pembersihan dan Keajaiban Perisa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.252131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-perjalaman-antariksa.md",
+      "title": "Kapan Terakhir Anda Menyedot Debu di Mars?",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.252131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-perjalanan-darat.md",
+      "title": "Mop dan Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.252131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Bahaya Vakum",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.253573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-perjalanan-udara.md",
+      "title": "Petualangan Vacuum Cleaner Di Bandara",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.253573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-permainan-kartu.md",
+      "title": "Ketika Debu dan Kartu Menjadi Sumber Drama",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.254736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-permainan-sulap.md",
+      "title": "Pembersih Rumah yang Memiliki Trik di Lengan Bajunya",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.254736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga dan Konspirasi Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.255699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-permen-coklat.md",
+      "title": "Ritual Minggu Penuh Coklat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.255699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-permen-rasa-baru.md",
+      "title": "Strategi Baru untuk Menjual Permen dan Menghindari Pekerjaan Rumah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.256701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-persaingan-antar-kementrian.md",
+      "title": "Pertempuran Epik Vakum dan Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.257180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-persilangan-hewan-antar-spesies.md",
+      "title": "Operasi Bersih-Bersih dan Ayam Berwajah Kambing",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.257180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Operasi Klorofil dan Debu: Kisah Minggu yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.258183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pesawat-antik.md",
+      "title": "Kisah Penerbangan Mingguan dan Debu yang Tak Pernah Menyerah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.258183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pesta-tidak-jelas.md",
+      "title": "Strategi Menyapu Dunia yang Salah Alamat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.258183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-peta-dunia.md",
+      "title": "Misteri Besar Debu di Peta Dunia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.259662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-petir-menyambar.md",
+      "title": "Petir, Debu, dan Sabun Cuci yang Tersinggung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.260159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-piano.md",
+      "title": "Konspirasi Besar Debu dan Tuts Piano",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.260896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pikiran.md",
+      "title": "Kebersihan Pikiran dan Lantai Adalah Dua Hal yang Tak Pernah Anda Kira Terkait",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.260896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pintu-gerbang.md",
+      "title": "Pintu Gerbang dan Rutinitas Menyapu yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.261898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-piring-terbang.md",
+      "title": "Hari Sabtu dan Piring Terbang yang Mengganggu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.262287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pisau.md",
+      "title": "Pisau Pembersihan Mingguan dan Misteri Sabun Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.262287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pistol-air.md",
+      "title": "Pertarungan Epik Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.263291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pizza.md",
+      "title": "Pembersihan Minggu dan Konspirasi Keju Meleleh",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.263291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-plester-luka.md",
+      "title": "Plester Luka dan Dilema Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.264327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pohon-tertinggi.md",
+      "title": "Strategi Bersih-Bersih dan Pohon yang Menolak Tumbang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.264327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-politik-nasional.md",
+      "title": "Debu Demokrasi dan Pembersih Lantai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.265402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-pomade.md",
+      "title": "Misteri Pomade dan Perangkap Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.265402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-poster-pengumuman.md",
+      "title": "Minggu Bersih dan Poster Berbicara Tersirat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.266383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-printer-makanan-3D.md",
+      "title": "Teknologi Baru dan Kotoran Lama",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.266383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-procrastination.md",
+      "title": "Ritual Mingguan dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.267385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-protein-shake.md",
+      "title": "Kejadian Tak Terduga di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.267385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-pupuk-kandang.md",
+      "title": "Ritual Mingguan dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.268452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-putri-duyung.md",
+      "title": "Kejutan Mingguan di Apartemen 12A",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.268452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rakit.md",
+      "title": "Rakit Mingguan dan Drama Sapu Lantai",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.269531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rambu-lalu-lintas-baru.md",
+      "title": "Minggu Bersih dan Misteri Rambu Baru",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.269531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-rambut-palsu.md",
+      "title": "Rahasia di Balik Rambut Palsu dan Vacuum Cleaner",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.270578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-ramuan-minuman.md",
+      "title": "Ramuan Cemerlang dan Sapu yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.270578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-ransum-makanan.md",
+      "title": "Misi Bersih-Bersih Mingguan di Apartemen Nomor 14B",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.270578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rasa-malas.md",
+      "title": "Sabtu yang Dipenuhi Debu dan Filosofi Sofa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.272042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rasa-penasaran.md",
+      "title": "Misteri Debu yang Tidak Pernah Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.272042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-rasi-bintang.md",
+      "title": "Horoskop Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.272042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rawa-yang-seram.md",
+      "title": "Ketika Rawa Membutuhkan Pembersihan Musiman",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.273454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-rejeki-nomplok.md",
+      "title": "Keajaiban Lemari dan Rahasia di Balik Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.274038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-reklamasi-pantai.md",
+      "title": "Minggu Penuh Drama dan Pasir Mengganggu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.274777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-rempah-rempah.md",
+      "title": "Strategi Bersih-Bersih dan Rempah-Rempah yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.274777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rental-kendaraan-aneh.md",
+      "title": "Strategi Besar Mengelap Sofa dan Sewaan Mobil untuk Tikus Raksasa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.275780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-resep-nenek.md",
+      "title": "Strategi Brilian Sapuan Lantai dan Sup Rahasia Nenek",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.276233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-restoran.md",
+      "title": "Restoran yang Terobsesi dengan Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.276233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ribuan-akun-gmail.md",
+      "title": "Komedi Rumah Tangga dan Gmail yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.277235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-robot.md",
+      "title": "Robot Pembersih dan Kode Kebersihan Keluarga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.277235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-rumah-kosong.md",
+      "title": "Ritual Mingguan Rumah yang Selalu Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.277235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-rusa.md",
+      "title": "Rusa yang Tidak Bisa Diajak Negosiasi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.278692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Lantai Dua",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.278692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Seni Bersih-Bersih yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.279693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sarung-tangan.md",
+      "title": "Ritual Mingguan di Balik Sarung Tangan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.279693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-science-fiction.md",
+      "title": "Mesin Penghisap Debu Berteknologi Quantum dan Kucing yang Tidak Peduli",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.280787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sejarah.md",
+      "title": "Komite Pembersih dan Misteri Debu Sejarah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.281788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kebersihan untuk Supervillain yang Ambisius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.281788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-selfie.md",
+      "title": "Operasi Debu dan Swafoto Luar Biasa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.281788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-semak-belukar.md",
+      "title": "Misteri Mingguan di Balik Semak Belukar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.283234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-semboyan-perusahaan.md",
+      "title": "Revolusi Pel Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.283234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-senapan-mainan.md",
+      "title": "Perang Luar Biasa di Antara Debu dan Mainan Plastik",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.284495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-seniman-jalanan.md",
+      "title": "Pembersihan Epik di Lorong Seni",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.284495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Damprat Sapu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.285633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sepatu-roda.md",
+      "title": "Hari Minggu, Debu, dan Sepatu Roda",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.285633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sepeda-onthel.md",
+      "title": "Hari Minggu Kapten Onthel dan Misi Debu Tak Kasat Mata",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.286975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-serangan-hama.md",
+      "title": "Pembersihan Mingguan dan Pemberontakan Koloni Semut",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.286975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-serangga.md",
+      "title": "Serangga Dan Kode Etik Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.288203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-siaran-radio.md",
+      "title": "Minggu di Mana Semua Debu Berbicara dengan Isyarat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.289342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sinar-laser.md",
+      "title": "Perang Laser dan Lap Pel di Hari Sabtu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.289342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-singkongubi.md",
+      "title": "Minggu Bersih-Bersih dan Diktator Ubi yang Tidak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.290355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sinyal-asap.md",
+      "title": "Strategi Bersih-Bersih dan Sinyal Asap yang Salah Kaprah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.290355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sirkus.md",
+      "title": "Sirkus Minggu Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.291358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sistem-operasi-DOS.md",
+      "title": "Ritual Mingguan dan DOS Tua yang Tak Tertandingi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.291358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sketsa-wajah.md",
+      "title": "Klub Kebersihan dan Wajah Misterius di Apartemen Edelweiss",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.292726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-skripsi-mahasiswa.md",
+      "title": "Pembersihan Mingguan dan Konspirasi Skripsi Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.292726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Perang Debu Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.293730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sound-effects.md",
+      "title": "Pembersihan Mingguan dan Orkestra Tak Sengaja",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.293730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-spidol-warna.md",
+      "title": "Perang Spidol di Hari Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.294770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-studi-tur-murid-murid-SD.md",
+      "title": "Kunjungan Studi Tur ke Pabrik Spons yang Ajaib",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.294770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Cakar di Karpet Kusam",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.296064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-suara-bising.md",
+      "title": "Sabtu Adalah Hari Ketika Debu Bersuara",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.296064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-suara-jangkrik.md",
+      "title": "Hari Bersih-Bersih dan Misteri Jangkrik Tak Tertangkap",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.297406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sumber-energi.md",
+      "title": "Revolusi Mingguan di Antara Debu dan Energi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.297406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-sumpit.md",
+      "title": "Ritual Mingguan dan Dilema Filosofis Sumpit",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.298409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sungai.md",
+      "title": "Operasi Sabtu Bersih dan Misteri Sungai yang Menyusut",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.299533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-sunyi-senyap.md",
+      "title": "Pembersihan Tanpa Suara dan Kode Kunci Kebersihan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.300541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-supermarket.md",
+      "title": "Panduan Ajaib untuk Bersih-Bersih Mingguan di Supermarket",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.300541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-supernova-bintang.md",
+      "title": "Konspirasi Debu Kosmik dan Kekacauan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.301551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-surat-dalam-botol.md",
+      "title": "Operasi Mingguan dan Misteri Botol",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.301551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-surplus-panen.md",
+      "title": "Operasi Bersih-Bersih dan Jagung Tak Berujung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.302571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-suvenir-wisata.md",
+      "title": "Klub Kebersihan dan Persekutuan Magnet Kulkas",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.303583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-taman-bunga-liar.md",
+      "title": "Ritual Minggu dan Taman Penuh Drama",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.303583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tambak-ikan.md",
+      "title": "Kolam Ikan dan Misteri Kotoran yang Tak Kunjung Hilang",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.304589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tanaman-karnivora.md",
+      "title": "Tugas Mingguan dan Tanaman Pemangsa Yang Menggemaskan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.304589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-tanaman-langka.md",
+      "title": "Akhir Pekan dan Misteri Daun Berkilau",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.305593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Minggu Bersih-Bersih dan Invasi Tanaman Super",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.306608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tanda-baca-tambahan.md",
+      "title": "Kebiasaan Ajaib dan Kekuatan Tanda Baca dalam Pembersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.306608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-tanda-tangan.md",
+      "title": "Pengurus Kebersihan dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.307621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tarian-hujan.md",
+      "title": "Ritual Kamis: Pel dan Tarian Hujan di Halaman",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.307621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tas-belanja.md",
+      "title": "Tas Belanja dan Ritual Kebersihan Mingguan yang Tak Terduga",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.308636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tata-bahasa.md",
+      "title": "Klub Bersih-Bersih dan Tata Bahasa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.308636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-teka-teki.md",
+      "title": "Misteri Debu yang Tak Terjamah",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.309648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-telegram.md",
+      "title": "Minggu Bersih dan Telegram Misterius",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.310753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-telepati.md",
+      "title": "Telepati Membuat Debu Lebih Pintar",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.310753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi di Balik Debu",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.311993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tenaga-nuklir.md",
+      "title": "Operasi Bersih-Bersih Mingguan Terburuk di Dunia",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.311993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-teropong.md",
+      "title": "Teropong, Debu, dan Misteri Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.312998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-tersandung.md",
+      "title": "Perkara Sapuan Debu dan Misteri Tersandung",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.312998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tidur.md",
+      "title": "Misi Sabtu Pagi: Debu, Dilema, dan Drama Kantuk",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.314233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-toko-buku-loak.md",
+      "title": "Kode Etik Debu dan Buku",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.314233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tokoh-figuran.md",
+      "title": "Klub Bersih-Bersih Misterius dan Tokoh Figuran yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.315241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Konspirasi Menyedot Debu: Ketika Tombol Setuju Mengubah Segalanya",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.315241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-traktiran.md",
+      "title": "Klub Kebersihan dan Teori Traktiran",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.316514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-traktor.md",
+      "title": "Traktor yang Terlalu Bersih untuk Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.316514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-trenggiling.md",
+      "title": "Trenggiling di Balik Sofa",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.317802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-tulisan-sandi.md",
+      "title": "Klub Bersih-Bersih dan Misi Konspirasi Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.317802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Pembersihan Mingguan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.319174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-udara-pegunungan.md",
+      "title": "Pembersih Gunung dan Misteri Debu Awan",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.319174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-ukiran-tangan.md",
+      "title": "Ritual Bersih-Bersih dan Seni Ukir yang Mengubah Hidup",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.320388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-vampir.md",
+      "title": "Vampir dan Dilema Pekan Bersih-Bersih",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.321521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-vitamin-C.md",
+      "title": "Rahasia Menyedihkan di Balik Jeruk dan Kain Pel",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.321521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-waktu.md",
+      "title": "Petualangan Mingguan dan Misteri Jam Dinding",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.322522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-warung-pojok.md",
+      "title": "Warung Pojok Dan Keajaiban Sabtu Pagi",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.322522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Serigala Penyedot Debu dan Ritual Kamis Sore",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.323639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-wisata-alam.md",
+      "title": "Sapu, Panci, dan Pohon Berbisik Tanpa Suara",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.323639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-wisata-kota.md",
+      "title": "Tur Kota dan Revolusi Vakum",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.324847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bersih-bersih-mingguan-zebra.md",
+      "title": "Zebra di Tengah Karpet Kusut",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.324847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bersih-bersih-mingguan-zombie.md",
+      "title": "Layanan Bersih-Bersih dan Masalah dengan Zombie yang Tidak Punya Etika",
+      "path": "chatgpt/benda/Bersih-bersih Mingguan/bersih-bersih-mingguan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:14.325851+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1755,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1755,
+  "lastUpdated": "2025-05-09T03:20:48.735166+00:00"
+}

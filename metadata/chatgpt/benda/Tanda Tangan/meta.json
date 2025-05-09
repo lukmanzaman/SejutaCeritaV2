@@ -1,0 +1,3512 @@
+{
+  "name": "Tanda Tangan",
+  "path": "chatgpt/benda/Tanda Tangan",
+  "files": [
+    {
+      "name": "tanda-tangan-Ayam.md",
+      "title": "Kontrak Ayam dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.414304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Balon-Udara.md",
+      "title": "Konspirasi Balon Udara dan Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.414896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Ban-Bekas.md",
+      "title": "Konspirasi Ban Bekas dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.415384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Bantal-Guling.md",
+      "title": "Konspirasi Tanda Tangan dan Bantal Guling",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.415384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Batu-Bata.md",
+      "title": "Kegilaan Administrasi dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.415384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Bawang-Putih.md",
+      "title": "Konspirasi Bawang Putih dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.416387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Bebek.md",
+      "title": "Bebek Misterius dan Kasus Tanda Tangan Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.416387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Beras.md",
+      "title": "Konspirasi Beras dan Tanda Tangan di Balik Layar Pemerintahan Desa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.416387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Botol-Kaca.md",
+      "title": "Misteri Tanda Tangan di Dalam Botol",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.417649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Buku-Catatan.md",
+      "title": "Misteri Tanda Tangan yang Tidak Bisa Ditiru",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.417649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Bunga-Mawar.md",
+      "title": "Klub Tanda Tangan dan Bunga Mawar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.419147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Cendol.md",
+      "title": "Tanda Tangan untuk Segelas Cendol",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.419147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Cermin.md",
+      "title": "Cermin Kontrak dan Kejadian yang Tak Terjelaskan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.419147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Cokelat-Batangan.md",
+      "title": "Konspirasi Tanda Tangan dan Cokelat Batangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.420154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Daftar-belanja.md",
+      "title": "Tanda Tangan Menuju Kekacauan Belanja",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.420154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Dasi-Kupu-kupu.md",
+      "title": "Misteri Tanda Tangan dan Dasi Kupu-Kupu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.421159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Donat.md",
+      "title": "Konspirasi Donat dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.422383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Drama-Radio.md",
+      "title": "Misteri Tanda Tangan yang Menghilang dari Naskah Drama Radio",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.422383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Ember-air.md",
+      "title": "Tanda Tangan untuk Ember yang Haus",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.422383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Gamelan.md",
+      "title": "Konser Gamelan Tanda Tangan: Sebuah Skandal Budaya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.423638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Gelas.md",
+      "title": "Tanda Tangan dengan Gelas yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.423638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Gudang.md",
+      "title": "Misteri Tanda Tangan yang Menentukan Gudang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.423638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Halaman-rumah.md",
+      "title": "Misteri Prasasti di Halaman Rumah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.424640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Ikan-tuna.md",
+      "title": "Tanda Tangan Tuna",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.425314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Jalan-Setapak.md",
+      "title": "Konspirasi Jalan Setapak dan Tanda Tangan yang Menghilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.425314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Jam-Dinding.md",
+      "title": "Ketika Jam Dinding Menentukan Nasib Kontrak Hidup",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.425314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Jendela.md",
+      "title": "Misteri Tanda Tangan di Balik Jendela",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.426643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Jeruk.md",
+      "title": "Tanda Tangan Jeruk: Sebuah Kisah Kompetisi Citrus Nasional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.426643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kacang.md",
+      "title": "Misteri Tanda Tangan dan Kacang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.426643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kalkulator.md",
+      "title": "Tanda Tangan yang Menentukan Nasib Peradaban",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.427645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kambing.md",
+      "title": "Kambing yang Menolak Menandatangani Kontrak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.428333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kasur.md",
+      "title": "Konspirasi Kasur dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.428333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kebun-binatang.md",
+      "title": "Tanda Tangan Misterius di Kebun Binatang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.429224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Keju.md",
+      "title": "Misteri Keju dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.429224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat Warisan Dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.429224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kentang-Goreng.md",
+      "title": "Konspirasi Kentang Goreng dan Tanda Tangan yang Gagal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.430646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kerajinan-tangan.md",
+      "title": "Tanda Tangan yang Hampir Menggulingkan Dunia Kerajinan Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.431117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Keranjang.md",
+      "title": "Misteri Keranjang dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.431117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kereta-Api.md",
+      "title": "Tanda Tangan yang Mengubah Jadwal Kereta Api",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.432118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kertas.md",
+      "title": "Konspirasi Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.432118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kipas-Angin.md",
+      "title": "Konspirasi Tanda Tangan dan Kipas Angin: Sebuah Kisah yang Berputar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.432118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Misteri Tanda Tangan di Kantor Pos",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.433119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Korek-Api.md",
+      "title": "Misteri Korek Api dan Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.433119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Kue-lebaran.md",
+      "title": "Petualangan Tanda Tangan di Atas Kue Lebaran",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.434334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Tidak Pernah Dikunci",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.434334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Lampu-Minyak.md",
+      "title": "Misteri Tanda Tangan di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.434334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Lem-Uhu.md",
+      "title": "Operasi Tanda Tangan Terakhir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.435510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Lilin.md",
+      "title": "Konspirasi Lilin dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.436091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Lonceng.md",
+      "title": "Misteri Lonceng dan Tanda Tangan yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.436091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Madu-Murni.md",
+      "title": "Tanda Tangan Misterius dan Konspirasi Madu Murni",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.436091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Mainan-Anak-anak.md",
+      "title": "Misi Rahasia Tanda Tangan Berharga dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.437426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Mangga.md",
+      "title": "Tanda Tangan dan Mangga di Balik Kasus Surat Wasiat Aneh",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.437426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Meja.md",
+      "title": "Konspirasi Tanda Tangan di Balik Meja Kantor",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.437426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Menu-sarapan.md",
+      "title": "Konspirasi Sarapan dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.438428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Mie-Instan.md",
+      "title": "Teka-Teki Restoran Satu Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.438428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.439724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Nyamuk.md",
+      "title": "Konspirasi Nyamuk dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.440175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Obeng.md",
+      "title": "Konspirasi Administrasi dan Obeng Ajaib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.440649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Oreo.md",
+      "title": "Perjanjian Rahasia di Balik Sebungkus Oreo",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.441109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Pakan-Ternak.md",
+      "title": "Konspirasi Tanda Tangan dan Pakan Ternak di Desa Singkong Raya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.441581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Paku.md",
+      "title": "Misteri Tanda Tangan yang Tidak Bisa Dipaku",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.442050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Panci.md",
+      "title": "Konspirasi Panci dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.442519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Patung.md",
+      "title": "Misteri Tanda Tangan di Patung yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.442519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Pelelangan.md",
+      "title": "Tanda Tangan yang Melelang Nasib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.443728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Permen-Karet.md",
+      "title": "Misteri Heboh di Kantor Notaris dan Permen Karet",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.444125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Piring.md",
+      "title": "Perburuan Tanda Tangan di Atas Piring",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.444598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Pisang.md",
+      "title": "Konspirasi Pisang di Meja Rapat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.445082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Pohon-kelapa.md",
+      "title": "Seminar Rahasia Pohon Kelapa dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.445563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Roti-Bakar.md",
+      "title": "Persekutuan Rahasia Roti Bakar dan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.445563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Roti-Tawar.md",
+      "title": "Tanda Tangan Paling Dicari di Dunia Kuliner",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.446607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sabun.md",
+      "title": "Misteri Sabun Bertanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.447611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Balik Tanda Tangan Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.447611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Sapi.md",
+      "title": "Sapi yang Menuntut Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.447611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sapu-Lidi.md",
+      "title": "Misteri Tanda Tangan dan Sapu Lidi yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.448980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Selai-Kacang.md",
+      "title": "Konspirasi Tanda Tangan dan Selai Kacang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.449433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Selang-Air.md",
+      "title": "Konspirasi Selang Air dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.449937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Semangka.md",
+      "title": "Konspirasi Semangka dan Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.450429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Sendok-garpu.md",
+      "title": "Tanda Tangan yang Membutuhkan Sendok Garpu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.450922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sepatu.md",
+      "title": "Sepatu yang Menandatangani Nasib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.451403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Setrika.md",
+      "title": "Konspirasi Setrika dan Tanda Tangan yang Terlalu Rapi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.451403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.451403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Sisir.md",
+      "title": "Tanda Tangan Rahasia di Balik Konspirasi Sisir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.452406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Sofa.md",
+      "title": "Teka-teki Sofa dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.452406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Sosis.md",
+      "title": "Misteri Sosis yang Memerlukan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.452406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Sprei.md",
+      "title": "Misi Epik Sprei dan Tanda Tangan yang Tergelincir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.453999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Susu-Kaleng.md",
+      "title": "Kompetisi Tanda Tangan untuk Sepuluh Ton Susu Kaleng",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.453999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Tanaman-hias.md",
+      "title": "Misteri Besar Tanaman Hias Berizin Resmi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.453999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Tas-Sekolah.md",
+      "title": "Misteri Surat Izin dan Tas Sekolah yang Tak Biasa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.455323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.455323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Telur-Asin.md",
+      "title": "Telur Asin dan Tanda Tangan: Sebuah Misteri Kuliner",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.456226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Tempe-Bacem.md",
+      "title": "Misteri Tanda Tangan Rahasia Tempe Bacem",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.456226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Terompet.md",
+      "title": "Simfoni Absurd di Balik Meja Notaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.456226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Topi-Jerami.md",
+      "title": "Misteri Tanda Tangan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.456226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Uang-receh.md",
+      "title": "Perkara Tanda Tangan dan Uang Receh yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.457705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.457705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-Wortel.md",
+      "title": "Misteri Tanda Tangan yang Hilang dan Klub Pecinta Wortel",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.459081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-Yoghurt.md",
+      "title": "Misteri Tanda Tangan Yoghurt di Desa Sukatertawa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.459461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-action-figure.md",
+      "title": "Konspirasi Tanda Tangan dan Koleksi Action Figure",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.459943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-akrobat.md",
+      "title": "Sirkus Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.460487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-akuarium.md",
+      "title": "Seminar Akbar Tanda Tangan Akuarium",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.461059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-album-foto.md",
+      "title": "Misteri Album Foto Tanda Tangan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.461689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-alien-miskroskopis.md",
+      "title": "Tanda Tangan dan Invasi Alien Tak Terlihat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.461689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-alternatif-dari-internet.md",
+      "title": "Konspirasi Tanda Tangan Digital yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.461689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-alun-alun.md",
+      "title": "Misteri Tanda Tangan di Alun-Alun",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.463085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-alur-cerita.md",
+      "title": "Tanda Tangan Sang Penghilang Waktu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.463085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-anggota-DPR.md",
+      "title": "Perjalanan Ajaib Menuju Tanda Tangan Anggota DPR",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.463085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-angin-ribut.md",
+      "title": "Perburuan Tanda Tangan di Tengah Badai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.464497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-angin.md",
+      "title": "Hari Dimana Angin Menuntut Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.464497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-anjing-laut.md",
+      "title": "Konspirasi Tanda Tangan dan Anjing Laut Terlantar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.465242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-arsip-digital.md",
+      "title": "Misteri Tanda Tangan Abadi dan Arsip Digital",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.466356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-arsip-rahasia.md",
+      "title": "Rahasia Arsip yang Tertanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.466356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-asam-cuka.md",
+      "title": "Misteri Kecil di Meja Notaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.467367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Tanda Tangan Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.467367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Masalah Tanda Tangan Formalitas",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.467367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-awan-mendung.md",
+      "title": "Tanda Tangan untuk Mengusir Awan Mendung",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.468379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ayam-goreng.md",
+      "title": "Kontrak Ayam Goreng yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.468379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-badai-salju.md",
+      "title": "Kompetisi Tanda Tangan Tercepat di Tengah Badai Salju",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.469382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bajak-laut.md",
+      "title": "Perburuan Tanda Tangan Kapten Jack Palsu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.470385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-baju-baru.md",
+      "title": "Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.470385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-baju-bekas.md",
+      "title": "Konspirasi Baju Bekas dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.470385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-baju-hazmat.md",
+      "title": "Peristiwa Menggemparkan di Kantor Distrik Sanitasi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.471402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bakso.md",
+      "title": "Bakso dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.471402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-balsem-gosok.md",
+      "title": "Misteri Aroma Kontrak dan Kebisingan Kantor",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.472407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-banjir.md",
+      "title": "Kontrak Air dan Banjir yang Tidak Bisa Dihindari",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.472407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Tanda Tangan Seharga Batu Bata",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.473409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-barang-retro.md",
+      "title": "Kegilaan Lelang Mesin Ketik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.473409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-barang-teraneh-yang-dijual-online.md",
+      "title": "Tanda Tangan Misterius dan Lelang Kacamata untuk Kucing Buta",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.474412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bayangan.md",
+      "title": "Konspirasi Bayangan dan Tanda Tangan yang Mengguncang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.474412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bedak-talkum.md",
+      "title": "Konspirasi Bedak Talkum di Balik Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.475415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bekal-makanan.md",
+      "title": "Perjamuan Tanda Tangan: Sebuah Misi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.475415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bekal-piknik.md",
+      "title": "Misteri Tanda Tangan dan Bekal Piknik yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.476418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-belalang.md",
+      "title": "Petualangan Tanda Tangan yang Hilang dan Koloni Belalang Kecewa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.476418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-belanja-bulanan.md",
+      "title": "Kartu Diskon dan Misteri Tanda Tangan Supermarket",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.477421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-benda-luar-angkasa-supermassive.md",
+      "title": "Kontrak Kosmik dan Lubang Hitam yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.477421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-berenang.md",
+      "title": "Klub Renang dan Masalah Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.477421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-berita-dunia.md",
+      "title": "Revolusi Tanda Tangan Digital dan Misteri Berita Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.478424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-berjalan-mundur.md",
+      "title": "Misteri Klub Jalan Mundur dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.479435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-berkedip.md",
+      "title": "Klub Tanda Tangan dan Kejadian Berkedip yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.479435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-berkemah.md",
+      "title": "Petualangan Tanda Tangan di Hutan Berkemah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.479435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-berkeringat.md",
+      "title": "Konspirasi Tinta yang Berkeringat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.480895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-berlari.md",
+      "title": "Balapan Tanda Tangan di Balai Kota",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.481426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bernyanyi.md",
+      "title": "Kompetisi Tanda Tangan dan Lagu Nasional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.481991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bersih-bersih-mingguan.md",
+      "title": "Sistem Bersih-Bersih dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.481991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bersin.md",
+      "title": "Konspirasi Bersin dan Tanda Tangan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.481991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-beruang.md",
+      "title": "Beruang Notaris dan Urusan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.483440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bicara-cepat.md",
+      "title": "Perusahaan Jasa Tanda Tangan Kilat dan Masalahnya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.483440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bintang-jatuh.md",
+      "title": "Memoar Astronomis dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.484305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bintang-laut.md",
+      "title": "Konspirasi Bintang Laut di Balik Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.484855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-biografi.md",
+      "title": "Misteri Biografi yang Tak Pernah Ditandatangani",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.484855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bioluminescence.md",
+      "title": "Surat Kontrak Ikan yang Menyala",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.485917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-biskuit.md",
+      "title": "Misteri Tangan Berminyak dan Pengacara Lapar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.485917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bisnis-kripto-abal-abal.md",
+      "title": "Tanda Tangan di Atas Blockchain: Sebuah Bisnis yang Tak Bisa Dipercaya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.486946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bola-plastik.md",
+      "title": "Persekongkolan Bola Plastik dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.486946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-bonus-pembelian.md",
+      "title": "Misteri Bonus Pembelian dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.488288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-buah-ara.md",
+      "title": "Buah Ara Kontraktual dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.488288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-buah-labu.md",
+      "title": "Misteri Tanda Tangan di Pasar Labu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.489290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-buah-segar.md",
+      "title": "Tanda Tangan Lemon dan Muslihat Mangga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.489648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-budaya-amerika-americana.md",
+      "title": "Misteri Tanda Tangan di Festival Pai Nasional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.490158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-budaya-jepang.md",
+      "title": "Klub Tanda Tangan Samurai: Seni Memanipulasi Goresan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.490158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-budaya-mesir-kuno.md",
+      "title": "Misteri Tanda Tangan Firaun Kekinian",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.490158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-budaya-mesopotamia-kuno.md",
+      "title": "Tanda Tangan Terakhir Raja Hammurabi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.491159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-budaya-viking.md",
+      "title": "Tanda Tangan Rahasia Para Viking",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.491159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi untuk Menandatangani Buku Manual",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.492460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-bulan-purnama.md",
+      "title": "Malam Dimana Tanda Tangan Menentukan Nasib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.492460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-burung-bangau.md",
+      "title": "Konspirasi Tanda Tangan Burung Bangau",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.493339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-burung-merak.md",
+      "title": "Misteri Burung Merak dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.493339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Konspirasi Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.494341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Tanda Tangan dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.494341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-burung-unta.md",
+      "title": "Misteri Tanda Tangan yang Hilang dan Burung Unta dengan Aspirasi Tinggi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.494341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-cabai.md",
+      "title": "Konspirasi Tanda Tangan Pedas",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.495662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-catatan-kecil.md",
+      "title": "Tanda Tangan Dan Catatan Kecil Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.495662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-cegukan.md",
+      "title": "Tanda Tangan Bercegukan di Kantor Notaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.495662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Tanda Tangan Misterius di Balik Perjanjian Cincin",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.497124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-cerita-pendek.md",
+      "title": "Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.497124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-cerobong-asap.md",
+      "title": "Misteri Kontrak Asap dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.497124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Wagyu dan Tanda Tangan Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.498498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-danau.md",
+      "title": "Misteri Danau dan Tanda Tangan Kembar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.498498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-daur-ulang.md",
+      "title": "Daur Ulang Tanda Tangan: Kisah Sebuah Peraturan yang Salah Kaprah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.499501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-desain-font.md",
+      "title": "Tanda Tangan Misterius dalam Konferensi Tipografi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.499875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-desain-logo.md",
+      "title": "Tanda Tangan Rahasia dan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.499875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-dinding-tembok.md",
+      "title": "Teka-teki Dinding dan Tinta yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.499875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-donasisumbangan.md",
+      "title": "Kegugupan Amal dan Tanda Tangan yang Menyulut Revolusi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.500877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-dosen-filsafat.md",
+      "title": "Seminar Tanda Tangan dan Pertanyaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.500877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-drama-berseri.md",
+      "title": "Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.502356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-drama-sekolah.md",
+      "title": "Tanda Tangan Misterius di Balik Panggung Drama",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.502913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-drum-alat-musik.md",
+      "title": "Persekongkolan Drum dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.503406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ekonomi-global.md",
+      "title": "Konferensi Ekonomi Global dan Tanda Tangan yang Terlalu Mahal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.503406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ensiklopedia.md",
+      "title": "Misteri Tanda Tangan dan Ensiklopedia yang Terlalu Mendetail",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.504409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-es-krim.md",
+      "title": "Konspirasi Tanda Tangan Es Krim",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.504773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-es-teh.md",
+      "title": "Es Teh Konspirasi dan Tanda Tangan Paling Dicari",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.504773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-etalase-toko.md",
+      "title": "Tanda Tangan di Etalase dan Drama Tokonya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.505776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-fairytaledongeng.md",
+      "title": "Kerajaan Tanda Tangan yang Ajaib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.505776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-fans-club.md",
+      "title": "Klub Tanda Tangan dan Misteri Pena Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.505776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-fenomena-pasang-surut.md",
+      "title": "Tanda Tangan yang Mengontrol Pasang Surut",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.507180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-film-berbiaya-murah.md",
+      "title": "Tanda Tangan dan Misteri di Dunia Film Murah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.507574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-film-kartun.md",
+      "title": "Konspirasi Kartun dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.507574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-firaun-mesir.md",
+      "title": "Misteri Kontrak Firaun dan Kecerdasan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.507574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-fosil.md",
+      "title": "Klub Fosil dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.508576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-funitur-jenis-baru.md",
+      "title": "Kursi Kontrak dan Tanda Tangan yang Tak Biasa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.509310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-galaksi-bintang.md",
+      "title": "Kontrak Kosmik: Tanda Tangan untuk Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.509310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-game-komputer.md",
+      "title": "Tanda Tangan Terakhir dan Game yang Tak Pernah Dimenangkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.510362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gang-kecil.md",
+      "title": "Misteri Tanda Tangan yang Menyandera Sebuah Gang Kecil",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.510362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-garam-himalaya.md",
+      "title": "Konspirasi Garam dan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.510362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gas-mulia.md",
+      "title": "Konspirasi Gas Mulia dan Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.510362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gaun-malam.md",
+      "title": "Misteri Gaun Malam yang Hilang dalam Proses Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.511829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gaya-hidup-alternatif.md",
+      "title": "Klub Tanda Tangan dan Revolusi Gaya Hidup Serba Salah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.513048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gaya-potongan-rambut.md",
+      "title": "Misteri Salon dan Tanda Tangan yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.513048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gedung-bertingkat.md",
+      "title": "Misteri Tanda Tangan di Lantai 77",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.514050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gelembung-sabun.md",
+      "title": "Tanda Tangan Sabun dan Kasus Gelembung Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.514050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-geografi.md",
+      "title": "Geografi Tanda Tangan dan Misteri Peta Buta",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.515354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gerakan-lambat.md",
+      "title": "Perlombaan Tanda Tangan Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.515354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gerhana-bulan.md",
+      "title": "Konspirasi Lunar dan Tanda Tangan Sang Penyiar Cuaca",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.515354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gerimis.md",
+      "title": "Hujan, Tanda Tangan, dan Konspirasi Payung",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.516938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gitar.md",
+      "title": "Konser Akustik yang Memakan Waktu 32 Tahun",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.517503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf, Tanda Tangan, dan Seekor Burung yang Sangat Menuntut",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.518016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-gosip-selebriti.md",
+      "title": "Klub Tanda Tangan Misterius dan Gosip yang Menghancurkan Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.518016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-gunung-berapi.md",
+      "title": "Sekretaris Gunung Berapi dan Tanda Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.518984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-halilintar.md",
+      "title": "Tanda Tangan yang Membawa Badai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.519578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-halte-bus.md",
+      "title": "Ketidaksengajaan Tanda Tangan di Halte Bus",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.519578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-hantu.md",
+      "title": "Misteri Kontrak Hantu dan Tanda Tangan yang Sulit Ditebak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.519578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-harapan.md",
+      "title": "Komunitas Tanda Tangan dengan Harapan Tinggi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.520941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-harmonika.md",
+      "title": "Konser Harmoni Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.520941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-harta-karun.md",
+      "title": "Perburuan Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.522184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-helm.md",
+      "title": "Helm Tanda Tangan yang Berujung pada Kekacauan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.522769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-hewan-purba.md",
+      "title": "Misteri Kontrak Trilobit",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.523293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-hujan-es.md",
+      "title": "Kontrak Hujan Es",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.523828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-hukum-fisika.md",
+      "title": "Masalah Tanda Tangan di Atas Kertas yang Terbang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.523828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf Baru dan Tanda Tangan yang Melarikan Diri",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.524765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-hutan-lebat.md",
+      "title": "Tanda Tangan yang Hilang di Hutan Lebat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.524765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-hutan-yang-lebat.md",
+      "title": "Konspirasi Tanda Tangan Terlarang di Tengah Hutan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.524765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ikan-asin.md",
+      "title": "Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.526189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ikan-hias.md",
+      "title": "Konspirasi Tanda Tangan dan Ikan Hias",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.526189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-ikan-hiu.md",
+      "title": "Ketika Tanda Tangan Berharga Nyawa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.527534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-ikan-mas.md",
+      "title": "Konspirasi Ikan Mas dan Misteri Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.527534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-isi-dompet.md",
+      "title": "Dompet, Tanda Tangan, dan Rahasia Keamanan Nasional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.528507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-isi-kulkas.md",
+      "title": "Kontrak Kulkas dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.529064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-isyarat-tangan.md",
+      "title": "Klub Tanda Tangan dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.529064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-iuran-warga.md",
+      "title": "Misteri Tanda Tangan Warga dan Keajaiban Iuran yang Menguap",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.530191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-jalan-buntu.md",
+      "title": "Konspirasi Surat Izin Kucing Melintas",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.531443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-jasa-pencucian.md",
+      "title": "Misteri Tanda Tangan dan Mesin Cuci yang Tak Pernah Mencuci",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.532006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Samping Tanda Tangan yang Nyeleneh",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.532589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-joged-dangdut.md",
+      "title": "Sekolah Tanda Tangan dan Joget Dangdut Rahasia di Balik Gedung DPR",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.532589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-junk-food.md",
+      "title": "Tanda Tangan untuk Sebuah Kentang Goreng",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.532589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kabut-tebal.md",
+      "title": "Kabut Misterius dan Perburuan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.533592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kacamata-baca.md",
+      "title": "Misteri Kacamata Bacanya Si Tuan K",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.533592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kacamata.md",
+      "title": "Konspirasi Tanda Tangan dan Kacamata yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.535064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kaligrafi.md",
+      "title": "Klub Kaligrafi dan Misteri Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.535064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kamus.md",
+      "title": "Kamus Rahasia dan Tanda Tangan Bermasalah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.536045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kantin-sekolah.md",
+      "title": "Tanda Tangan Misterius dan Revolusi Kantin",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.536619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Tanda Tangan Tak Terlihat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.537165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kapal-karam.md",
+      "title": "Persekongkolan Tanda Tangan dan Kapal Karam",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.537709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Dokumen yang Tak Pernah Ditandatangani",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.537709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kapal-selam.md",
+      "title": "Konspirasi Kapal Selam dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.537709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-karakter-NPC.md",
+      "title": "Tanda Tangan Misterius dan NPC yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.538917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kaset-pita.md",
+      "title": "Misteri Kaset Pita yang Tidak Bisa Direkam",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.538917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-keadaan-distopia.md",
+      "title": "Negara yang Tanda Tangannya Mengatur Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.540171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-keadaan-utopia.md",
+      "title": "Konspirasi Tanda Tangan di Negeri Super Bahagia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.540741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kebahagiaan.md",
+      "title": "Tanda Tangan Kebahagiaan dan Kontrak Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.541362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.541362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kebingungan.md",
+      "title": "Hari Ketika Tanda Tangan Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.541362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kebosanan.md",
+      "title": "Tanda Tangan Terakhir di Jalur Kebosanan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.542744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kebun-sayur.md",
+      "title": "Misteri Tanda Tangan di Tomat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.542744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kecambah.md",
+      "title": "Tanda Tangan Kontrak dan Kecambah Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.543807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kedinginan.md",
+      "title": "Konspirasi Dingin di Balik Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.543807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kegalauan.md",
+      "title": "Tanda Tangan yang Membawa Bencana Emosional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.544847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kegiatan-merambah-pantai.md",
+      "title": "Tanda Tangan Pasir dan Penjelajah Pantai yang Terlalu Serius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.545347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kehabisan-persediaan.md",
+      "title": "Konspirasi Tanda Tangan dan Stok Pulpen yang Melarikan Diri",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.545869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kehausan.md",
+      "title": "Konspirasi Tanda Tangan dan Gelas Kosong",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.545869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kehidupan-santai.md",
+      "title": "Sebuah Kehidupan Santai yang Terganggu oleh Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.545869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kekenyangan.md",
+      "title": "Tanda Tangan dan Kekenyangan di Restoran Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.547329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kelaparan.md",
+      "title": "Konspirasi Tanda Tangan dan Revolusi Perut Kosong",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.547329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kelelawar.md",
+      "title": "Tanda Tangan Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.548544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kelomanghermit-crab.md",
+      "title": "Kelomang dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.549047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kendang-alat-musik.md",
+      "title": "Konspirasi Tanda Tangan Kendang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.549548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kepanasan.md",
+      "title": "Panasnya Tanda Tangan Kontrak Kompor",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.550107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kepiting.md",
+      "title": "Kepiting dan Konspirasi Tinta",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.550107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Tanda Tangan yang Hilang di Restoran Kerang Bang Eddy",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.551020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-keripik.md",
+      "title": "Tanda Tangan yang Mengubah Dunia Keripik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.551020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kerupuk.md",
+      "title": "Misteri Tanda Tangan dan Kerupuk yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.551020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kesepian.md",
+      "title": "Misteri Kesepian di Balik Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.552437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kisah-petualangan.md",
+      "title": "Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.552437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kliping-berita.md",
+      "title": "Misteri Surat Kontrak dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.553536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-koboi.md",
+      "title": "Duel Paling Membosankan di Barat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.554049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-koleksi-perangko.md",
+      "title": "Misteri Perangko Hilang dan Tanda Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.554569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kombinasi-warna.md",
+      "title": "Teka-Teki Kontrak Pelangi yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.555087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-komputer-kuantum.md",
+      "title": "Tanda Tangan Kuantum dan Masalah Kopi yang Menghilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.555087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kopi-instan.md",
+      "title": "Masalah Kopi Instan dan Tanda Tangan Terpanjang di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.555087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kosmetik.md",
+      "title": "Konspirasi Tanda Tangan Beraroma Lipstik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.556439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah dan Tanda Tangan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.556439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Tanda Tangan Mewah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.557798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kuda-terbang.md",
+      "title": "Sertifikat Penerbangan Kuda dan Masalah yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.558371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kuliner-ekstrim.md",
+      "title": "Kompetisi Tanda Tangan Rasa Kuliner",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.558887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-kunang-kunang.md",
+      "title": "Misteri Kontrak Kunang-Kunang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.559459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kura-kura.md",
+      "title": "Misteri Administrasi dan Pertemuan Dengan Kura-Kura Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.560028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman, Tanda Tangan, dan Konspirasi Kantor Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.560028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lagu-pengantar-tidur.md",
+      "title": "Bisnis Tanda Tangan yang Membuat Ngantuk",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.560028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-lampu-hemat-energi.md",
+      "title": "Konspirasi Besar Kantor Lampu Hemat Energi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.561525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-lapangan-kosong.md",
+      "title": "Misteri Tanda Tangan di Lapangan Kosong",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.561525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lauk-pauk.md",
+      "title": "Misteri Tanda Tangan dan Laksa yang Menggugah Selera",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.561525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-laut-dalam.md",
+      "title": "Perburuan Tanda Tangan di Kedalaman Laut",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.563144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lelucon.md",
+      "title": "Misteri Tanda Tangan yang Mengguncang Kantor Notaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.563712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Perjanjian Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.564211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-libur-panjang.md",
+      "title": "Libur Panjang dan Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.564761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Tanda Tangan yang Mematikan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.565259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lukisan-abstrak.md",
+      "title": "Misteri Tanda Tangan yang Menghapus Lukisan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.565827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Tanda Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.565827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lumba-lumba.md",
+      "title": "Konspirasi Tanda Tangan Sirip Lumba-Lumba",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.565827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-lupa.md",
+      "title": "Misteri Tanda Tangan yang Lupa Diterima",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.567309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-makan.md",
+      "title": "Restoran Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.567309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-makanan-fermentasi.md",
+      "title": "Proyek Fermentasi dengan Tanda Tangan di Balik Meja Kantor",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.567309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mandi.md",
+      "title": "Konspirasi Sabun dan Tinta: Sebuah Komedi Mandi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.568311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-manusia-masa-depan.md",
+      "title": "Tanda Tangan Masa Depan yang Melawan Kehidupan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.569075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-manusia-purba.md",
+      "title": "Tanda Tangan Purba dan Konspirasi Waktu Luang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.569075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-marketing.md",
+      "title": "Strategi Tandatangan Pemasaran Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.570077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-martabak.md",
+      "title": "Kasus Tanda Tangan dan Konspirasi Martabak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.570077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mata-uang-kuno.md",
+      "title": "Persekongkolan Tanda Tangan dan Koin Zaman Majapahit",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.570077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-matahari-terbenam.md",
+      "title": "Tanda Tangan Terakhir di Cahaya Matahari",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.571372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-matahari-terbit.md",
+      "title": "Konspirasi Matahari Terbit dan Tanda Tangan yang Menghilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.571372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-matematika.md",
+      "title": "Tanda Tangan Kontrak dengan Rumus Matematika",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.571372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-memasak.md",
+      "title": "Chef dan Tanda Tangan yang Tidak Terlihat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.572733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-membaca-terbalik.md",
+      "title": "Tanda Tangan Terbalik dan Misteri Kontrak Gila",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.572733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-membaca.md",
+      "title": "Misteri di Balik Tanda Tangan yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.573735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-mengantuk.md",
+      "title": "Tanda Tangan Paling Mengantuk di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.573735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mengetik.md",
+      "title": "Konspirasi Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.573735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-menguap-ngantuk.md",
+      "title": "Konspirasi Kantor dan Sekte Tanda Tangan Ngantuk",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.575041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mental-baja.md",
+      "title": "Tanda Tangan di Atas Baja",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.575041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-mikroskop.md",
+      "title": "Konspirasi Tanda Tangan Terkecil di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.575041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mimpi-buruk.md",
+      "title": "Parade Tanda Tangan dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.576368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-mimpi.md",
+      "title": "Tanda Tangan yang Mengubah Mimpi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.576368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-miniatur-hewan-plastik.md",
+      "title": "Misteri Tanda Tangan dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.576368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-minuman-non-alkohol.md",
+      "title": "Tanda Tangan Paling Berharga di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.577370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-minuman-soda.md",
+      "title": "Konspirasi Soda dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.578119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-minyak-angin.md",
+      "title": "Konspirasi Minyak Angin dan Tanda Tangan Tak Terlihat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.578119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-monitor-CRT-hitam-putih.md",
+      "title": "Tanda Tangan Misterius dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.579121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-msg-monosodium-glutamat.md",
+      "title": "Konspirasi MSG dan Tanda Tangan Rahasia di Balik Restoran Legendaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.579121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-mumi-mesir.md",
+      "title": "Tanda Tangan Terakhir Firaun dan Mumi yang Lupa Diri",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.579121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-musik-instrumental.md",
+      "title": "Orkestra Tanda Tangan yang Gagal Total",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.580383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-musim-gugur.md",
+      "title": "Misteri Tanda Tangan di Daun Musim Gugur",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.580910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-nada-musik.md",
+      "title": "Konser Simfoni dan Kontrak Tanda Tangan yang Menghantui",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.580910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-nafsu-makan.md",
+      "title": "Restoran Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.581828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-nasi.md",
+      "title": "Rahasia Besar di Balik Perjanjian Tanda Tangan dan Nasi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.581828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-naskah-kuno.md",
+      "title": "Misteri Tinta Yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.581828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-nelayan.md",
+      "title": "Nelayan Dan Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.582831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-nostalgia.md",
+      "title": "Perusahaan Tanda Tangan Digital dan Keajaiban Nostalgia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.582831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-novel-klasik.md",
+      "title": "Ketika Tanda Tangan Menentukan Nasib Novel Klasik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.584046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-obat-batuk-sirup.md",
+      "title": "Tanda Tangan Sirup Batuk dan Konspirasi Kertas Kosong",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.584046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-obat-nyamuk.md",
+      "title": "Tanda Tangan yang Mengubah Dunia dan Obat Nyamuk yang Menjadi Saksi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.584046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-olahraga-tinju.md",
+      "title": "Kejuaraan Tanda Tangan Tinju Nasional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.585343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-otak-yang-cerdas.md",
+      "title": "Misteri Tanda Tangan yang Menghilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.585343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Tanda Tangan untuk Mengadopsi Keledai Bersepatu Roda",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.586345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-papan-reklame.md",
+      "title": "Kesalahan Tanda Tangan di Papan Reklame",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.586345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-paracetamol.md",
+      "title": "Konspirasi Tanda Tangan Paracetamol",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.586345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pasar-tradisional.md",
+      "title": "Misteri Tanda Tangan si Tukang Tempe di Pasar Tradisional",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.587633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pedang-plastik.md",
+      "title": "Perjanjian Konyol di Balik Duel Pedang Plastik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.587633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pejalan-kaki.md",
+      "title": "Misteri Tanda Tangan di Trotoar Kota",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.588636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pelangi-sore.md",
+      "title": "Komedi Kontrak dan Fenomena Pelangi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.588636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pembaca-berita.md",
+      "title": "Kasus Pembaca Berita dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.588636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-penemuan-bersejarah.md",
+      "title": "Misteri Tanda Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.590052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pengetahuan-trivia.md",
+      "title": "Klub Tanda Tangan dengan Kejutan Trivia Maut",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.590052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-penggemukan-ternak.md",
+      "title": "Konspirasi Tanda Tangan dan Sapi Gemuk",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.590052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-penghuni-apartemen.md",
+      "title": "Misteri Tanda Tangan yang Menghilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.591367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-penghuni-gua.md",
+      "title": "Tanda Tangan Kontrak Sang Penghuni Gua",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.591367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-penjual-kaki-lima.md",
+      "title": "Penjual Kaki Lima dan Misteri Tanda Tangan yang Terlalu Mahal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.591367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-penyakit-karangan.md",
+      "title": "Klinik Tanda Tangan dan Epidemi Penyakit Karangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.592623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-penyu.md",
+      "title": "Penyu, Tanda Tangan, dan Konspirasi yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.592623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perang-makanan.md",
+      "title": "Revolusi Tanda Tangan dan Perang Saus Tomat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.592623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.593625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perbaikan-jalan.md",
+      "title": "Jalan Ditutup Demi Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.593625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Tanda Tangan Tak Berujung",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.594882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Teka-teki Tanda Tangan di Jalan Labirin",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.594882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-perikanan.md",
+      "title": "Misteri Kontrak Ikan dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.594882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perisa-makanan-buatan.md",
+      "title": "Restoran yang Mengharuskan Tanda Tangan Sebelum Makan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.596189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perjalaman-antariksa.md",
+      "title": "Tanda Tangan Terakhir di Planet Holografia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.596189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perjalanan-darat.md",
+      "title": "Misteri Tanda Tangan yang Hilang di Tengah Jalan Raya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.596189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-perjalanan-laut.md",
+      "title": "Kapal Pesiar dan Teka-Teki Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.597191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-perjalanan-udara.md",
+      "title": "Perjalanan Udara dan Tanda Tangan yang Memecahkan Logika",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.597191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-permainan-kartu.md",
+      "title": "Klub Kartu dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.598461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-permainan-sulap.md",
+      "title": "Sang Pesulap dan Misteri Tanda Tangan Ajaib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.598461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-permainan-ular-tangga.md",
+      "title": "Tanda Tangan Terakhir di Balik Papan Ular Tangga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.598461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-permen-coklat.md",
+      "title": "Tanda Tangan Coklat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.599737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-permen-rasa-baru.md",
+      "title": "Tanda Tangan Rahasia dan Permen Rasa Tanggung",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.599737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-persaingan-antar-kementrian.md",
+      "title": "Perang Tanda Tangan: Kompetisi Tak Terduga di Koridor Kementerian",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.600738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-persilangan-hewan-antar-spesies.md",
+      "title": "Kekacauan di Kantor Registrasi Persilangan Hewan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.600738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ketika Tanda Tangan Menyelamatkan Dunia Botani",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.601568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pesawat-antik.md",
+      "title": "Pesawat Antik dan Misteri Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.601568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pesta-tidak-jelas.md",
+      "title": "Mencari Tanda Tangan di Pesta yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.601568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-peta-dunia.md",
+      "title": "Konspirasi Tanda Tangan Misterius di Peta Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.602571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-petir-menyambar.md",
+      "title": "Tanda Tangan Terakhir di Tengah Badai",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.602571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-piano.md",
+      "title": "Konser Piano dan Kontrak Tanda Tangan Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.603831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pikiran.md",
+      "title": "Koperasi Pikiran dan Masalah Tanda Tangan yang Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.603831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Tanda Tangan Abadi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.603831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-piring-terbang.md",
+      "title": "Konspirasi Katering dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.605161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pisau.md",
+      "title": "Pisau Kesepakatan yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.605161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pistol-air.md",
+      "title": "Tanda Tangan yang Basah oleh Revolusi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.606408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pizza.md",
+      "title": "Misteri Pizza dengan Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.606408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-plester-luka.md",
+      "title": "Tanda Tangan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.606408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pohon-tertinggi.md",
+      "title": "Misteri Pohon yang Meminta Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.607700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-politik-nasional.md",
+      "title": "Revolusi Tanda Tangan di Balik Panggung Politik",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.607700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-pomade.md",
+      "title": "Misteri Pomade Bertandatangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.608703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.609134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-printer-makanan-3D.md",
+      "title": "Tanda Tangan Chef dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.609134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-procrastination.md",
+      "title": "Sekretaris yang Menandatangani Semua Hal Kecuali Hidupnya Sendiri",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.609134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-protein-shake.md",
+      "title": "Misteri Konspirasi Protein Shake dan Tanda Tangan yang Dicuri",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.610135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-pupuk-kandang.md",
+      "title": "Konspirasi Besar di Balik Ladang Pupuk Kandang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.610883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-putri-duyung.md",
+      "title": "Konspirasi Lautan dan Tinta Keabadian",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.610883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rakit.md",
+      "title": "Misteri Tanda Tangan di Atas Rakit",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.610883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Tanda Tangan Menentukan Arah Lalu Lintas",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.612282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rambut-palsu.md",
+      "title": "Kasus Misterius Tanda Tangan di Rambut Palsu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.612282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-ramuan-minuman.md",
+      "title": "Klub Rahasia Penandatangan Minuman",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.613304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-ransum-makanan.md",
+      "title": "Misteri Tanda Tangan pada Ransum Makanan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.613662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rasa-malas.md",
+      "title": "Tanda Tangan Terakhir di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.613662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rasa-penasaran.md",
+      "title": "Misteri Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.613662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rasi-bintang.md",
+      "title": "Ramalan di Atas Tinta",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.614664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rawa-yang-seram.md",
+      "title": "Misteri Kontrak di Tengah Rawa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.615383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rejeki-nomplok.md",
+      "title": "Tanda Tangan yang Menyulap Rejeki",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.615383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-reklamasi-pantai.md",
+      "title": "Konspirasi Reklamasi dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.616296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rempah-rempah.md",
+      "title": "Misteri Aroma yang Tertinggal di Atas Kertas",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.616296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rental-kendaraan-aneh.md",
+      "title": "Komedi Tanda Tangan dan Kendaraan Rental Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.617308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-resep-nenek.md",
+      "title": "Misteri Resep Nenek dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.617308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-restoran.md",
+      "title": "Restoran Tanda Tangan dan Masalah Legalitas Sup Krim",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.617308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Besar di Balik Tanda Tangan Digital",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.618621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-robot.md",
+      "title": "Robot yang Terjebak Prosedur",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.618621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-rumah-kosong.md",
+      "title": "Tanda Tangan yang Mengunci Nasib Rumah Kosong",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.619623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-rusa.md",
+      "title": "Konspirasi Rusa dan Seni Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.620053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sambal-pedas.md",
+      "title": "Misteri Tanda Tangan dan Sambal Pedas yang Menyengat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.620676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misteri Surat Wasiat dan Ninja yang Hilang Arah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.621284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sarung-tangan.md",
+      "title": "Perusahaan Tanda Tangan dan Sarung Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.621284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-science-fiction.md",
+      "title": "Perjanjian Kosmis di Balik Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.621284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sejarah.md",
+      "title": "Misteri Tanda Tangan yang Mencetak Sejarah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.622624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Masalah Tanda Tangan Kontrak Jahat",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.622624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-selfie.md",
+      "title": "Tanda Tangan Sang Influencer dan Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.624112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-semak-belukar.md",
+      "title": "Misteri Tanda Tangan di Semak Belukar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.624112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-semboyan-perusahaan.md",
+      "title": "Slogan Perusahaan dan Misteri Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.625062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-senapan-mainan.md",
+      "title": "Tanda Tangan Termahal di Dunia dan Senapan Mainan yang Fatal",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.625062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-seniman-jalanan.md",
+      "title": "Konspirasi Tanda Tangan dan Lukisan Trotoar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.625979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.625979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda dan Kontrak Tanda Tangan Tercepat di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.626995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sepeda-onthel.md",
+      "title": "Sepeda Onthel Dan Konspirasi Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.626995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-serangan-hama.md",
+      "title": "Kontrak Hama dan Kecoa yang Haus Kekuasaan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.628115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-serangga.md",
+      "title": "Serangga yang Menandatangani Kontrak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.628115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-siaran-radio.md",
+      "title": "Tanda Tangan di Udara",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.628934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sinar-laser.md",
+      "title": "Konspirasi Tanda Tangan Laser di Balai Kota",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.628934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-singkongubi.md",
+      "title": "Misteri Besar di Balik Akta Tanda Tangan dan Ubi Goreng",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.629979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sinyal-asap.md",
+      "title": "Strategi Sinyal Asap dan Tanda Tangan untuk Menyelamatkan Desa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.629979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sirkus.md",
+      "title": "Sirkus Tanda Tangan dan Misteri Pena Ajaib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.630982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sistem-operasi-DOS.md",
+      "title": "Misteri Tanda Tangan Digital dan DOS yang Menggelikan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.630982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sketsa-wajah.md",
+      "title": "Misteri Tanda Tangan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.632116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-skripsi-mahasiswa.md",
+      "title": "Misteri Tanda Tangan Hilang di Skripsi Mahasiswa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.632116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-soto-jenis-baru.md",
+      "title": "Konspirasi Soto dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.632116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sound-effects.md",
+      "title": "Konser Tanda Tangan dan Simfoni Kesalahpahaman",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.633595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-spidol-warna.md",
+      "title": "Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.633595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Studi Tur dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.633595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Tanda Tangan Berjejak Kucing",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.634964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-suara-bising.md",
+      "title": "Tanda Tangan Terbising di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.634964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-suara-jangkrik.md",
+      "title": "Kontrak Jangkrik dan Persetujuan Sunyi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.635966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sumber-energi.md",
+      "title": "Tanda Tangan dan Revolusi Energi di Koperasi Desa Sumber Sejahtera",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.636455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sumpit.md",
+      "title": "Kisah Misteri Tanda Tangan Sumpit di Restoran Rahasia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.636455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-sungai.md",
+      "title": "Konspirasi Tanda Tangan dan Sungai yang Tidak Pernah Mengalir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.637457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-sunyi-senyap.md",
+      "title": "Konspirasi Sunyi di Balik Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.637457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-supermarket.md",
+      "title": "Kasus Tanda Tangan Supermarket yang Tak Terlupakan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.637457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-supernova-bintang.md",
+      "title": "Tanda Tangan Terakhir untuk Sebuah Supernova",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.638994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-surat-dalam-botol.md",
+      "title": "Misteri Surat dalam Botol yang Tertukar di Kantor Notaris",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.638994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-surplus-panen.md",
+      "title": "Konspirasi Tanda Tangan dan Kentang Berlebih",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.639909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-suvenir-wisata.md",
+      "title": "Misteri Tanda Tangan di Atas Suvenir Wisata",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.640505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-taman-bunga-liar.md",
+      "title": "Misteri Tanda Tangan di Taman Bunga Liar",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.640505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tambak-ikan.md",
+      "title": "Strategi Rahasia Mengelola Tambak Ikan dan Tanda Tangan Paling Penting",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.640505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tanaman-karnivora.md",
+      "title": "Tanda Tangan yang Menumbuhkan Masalah",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.641846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tanaman-langka.md",
+      "title": "Misteri Botani dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.641846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kacang Polong yang Perlu Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.641846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tanda-baca-tambahan.md",
+      "title": "Konspirasi Tanda Tangan dan Tanda Baca Tambahan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.642998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-tarian-hujan.md",
+      "title": "Ritual Hujan dan Dokumen yang Terlalu Resmi",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.642998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-tas-belanja.md",
+      "title": "Konspirasi Tas Belanja dan Tanda Tangan Tak Terbaca",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.644135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tata-bahasa.md",
+      "title": "Tanda Tangan Misterius dan Tata Bahasa yang Memusingkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.644135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-teka-teki.md",
+      "title": "Konspirasi Tanda Tangan di Kantor Notaris Pak Suroyo",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.645137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-telegram.md",
+      "title": "Tanda Tangan Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.645611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-telepati.md",
+      "title": "Komplotan Tanda Tangan yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.645611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-telur-mata-sapi.md",
+      "title": "Misteri Hebat di Balik Telur Tanda Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.647077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tenaga-nuklir.md",
+      "title": "Tanda Tangan untuk Reaktor Nuklir",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.647077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-teropong.md",
+      "title": "Misteri Teropong dan Tanda Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.648090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tersandung.md",
+      "title": "Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.648090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tidur.md",
+      "title": "Administrasi Tidur Nasional yang Membingungkan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.649308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-toko-buku-loak.md",
+      "title": "Teka-teki Tanda Tangan Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.649308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tokoh-figuran.md",
+      "title": "Misteri Tanda Tangan yang Membangkitkan Kecurigaan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.649308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kontrak Digital Teraneh yang Pernah Ada",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.650660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-traktiran.md",
+      "title": "Traktiran Misterius di Restoran Legalitas Penuh",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.650660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-traktor.md",
+      "title": "Traktor, Tanda Tangan, dan Konspirasi Ladang Kentang",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.651662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-trenggiling.md",
+      "title": "Trenggiling dan Perjanjian Kontrak yang Tak Terduga",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.651662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-tulisan-sandi.md",
+      "title": "Misteri Tanda Tangan yang Tidak Bisa Ditiru",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.651662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-turis-dari-planet-lain.md",
+      "title": "Tanda Tangan Alien dan Teka-Teki Wisata Luar Angkasa",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.652968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-udara-pegunungan.md",
+      "title": "Seminar Tanda Tangan di Udara Pegunungan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.652968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-ukiran-tangan.md",
+      "title": "Misteri Tanda Tangan yang Terukir di Telapak Tangan",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.652968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-vampir.md",
+      "title": "Kontrak Darah: Dilema Vampir Modern",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.654429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-vitamin-C.md",
+      "title": "Dokumen Rahasia dan Keajaiban Jeruk",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.654429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-waktu.md",
+      "title": "Tanda Tangan yang Menghapus Masa Lalu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.655431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-warung-pojok.md",
+      "title": "Warung Pojok dan Tanda Tangan Termahal di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.655431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Bisnis Tanda Tangan dan Rahasia Pencukur Bulu",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.655431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-wisata-alam.md",
+      "title": "Petualangan Tanda Tangan Misterius di Wisata Alam",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.656693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-wisata-kota.md",
+      "title": "Wisata Kota dan Tanda Tangan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.656693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanda-tangan-zebra.md",
+      "title": "Zebra dan Kontrak Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.657800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda-tangan-zombie.md",
+      "title": "Surat Kontrak dengan Zombie",
+      "path": "chatgpt/benda/Tanda Tangan/tanda-tangan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.657800+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1752,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1752,
+  "lastUpdated": "2025-05-09T03:24:21.844507+00:00"
+}

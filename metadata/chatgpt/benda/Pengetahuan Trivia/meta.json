@@ -1,0 +1,3512 @@
+{
+  "name": "Pengetahuan Trivia",
+  "path": "chatgpt/benda/Pengetahuan Trivia",
+  "files": [
+    {
+      "name": "pengetahuan-trivia-Ayam.md",
+      "title": "Ayam Yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.982540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Balon-Udara.md",
+      "title": "Klub Trivia dan Balon Udara yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.983114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Ban-Bekas.md",
+      "title": "Perjamuan Ilmiah di Tumpukan Ban Bekas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.984203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Bantal-Guling.md",
+      "title": "Klub Bantal Guling dan Rahasia Trivia Terlarang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.984203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Batu-Bata.md",
+      "title": "Klub Trivia dan Batu Bata yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.985319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Bawang-Putih.md",
+      "title": "Klub Trivia dan Misteri Bawang Putih yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.985319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Bebek.md",
+      "title": "Misteri Bebek dan Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.985319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Beras.md",
+      "title": "Misteri Besar Klub Trivia dan Satu Karung Beras",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.986326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Klub Trivia Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.986326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Buku-Catatan.md",
+      "title": "Konspirasi Buku Catatan dan Klub Trivia Selasa Malam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.987331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Bunga-Mawar.md",
+      "title": "Kompetisi Mawar Terkelam dan Trivia yang Tak Perlu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.988347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Cendol.md",
+      "title": "Misteri Kompetisi Cendol dan Sabotase Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.990353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Cermin.md",
+      "title": "Misteri Cermin dan Klub Trivia Malam Minggu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.990353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan dengan Fakta yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.990353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Daftar-belanja.md",
+      "title": "Misteri Harga Mayones dan Fakta Tentang Monyet Jepang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.991357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu yang Menentukan Takdir",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.992389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Donat.md",
+      "title": "Donat dan Tragedi Trivia Klub Rabu Malam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.992389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Drama-Radio.md",
+      "title": "Konspirasi Akbar di Balik Radio Malam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.993390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Ember-air.md",
+      "title": "Kompetisi Trivia dan Misteri Ember Air yang Terlalu Rumit",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.994393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Gamelan.md",
+      "title": "Konser Gamelan di Tengah Kompetisi Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.994970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Gelas.md",
+      "title": "Klub Trivia dan Misteri Gelas yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.994970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Gudang.md",
+      "title": "Misteri Gudang dengan Segala Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.995847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Halaman-rumah.md",
+      "title": "Misteri Perdebatan Trivia di Halaman Rumah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.995847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Ikan-tuna.md",
+      "title": "Klub Trivia Tuna dan Konspirasi Lembaran Aluminium",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.996778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Jalan-Setapak.md",
+      "title": "Misteri Besar Jalan Setapak dan Fakta yang Tidak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.996778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Fakta Trivia yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.996778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Jendela.md",
+      "title": "Klub Trivia Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.997780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Jeruk.md",
+      "title": "Klub Trivia Jeruk dan Misteri Buah Ilmu Pengetahuan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.997780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kacang.md",
+      "title": "Kacang dan Trivia: Investigasi yang Aneh di Hari Sabtu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.999036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kalkulator.md",
+      "title": "Misteri Kalkulator Paling Pintar di Toko Elektronik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:25.999519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kambing.md",
+      "title": "Klub Pengetahuan Trivia dan Misteri Kambing Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.000399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kasur.md",
+      "title": "Kasur, Trivia, dan Perjalanan ke Lantai Sebelah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.000985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Tragedi Es Krim Kuno",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.001714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Keju.md",
+      "title": "Misteri Keju yang Tertunda Lelehannya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.001714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Klub Trivia yang Terlalu Serius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.002989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kentang-Goreng.md",
+      "title": "Kentang Goreng dan Misteri Ilmiah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.002989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kerajinan-tangan.md",
+      "title": "Misteri Lengket di Balik Klub Origami dan Trivia Mingguan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.004362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Keranjang.md",
+      "title": "Misteri Keranjang Trivial yang Mengguncang Desa",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.005208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kereta-Api.md",
+      "title": "Misteri Trivia Paling Epik di Atas Kereta Api",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.005208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kertas.md",
+      "title": "Klub Kertas dan Fakta yang Terlalu Detail",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.005208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kipas-Angin.md",
+      "title": "Klub Kipas Angin dan Teka-Teki Angka Fibonacci",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.006491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kopi-Bubuk.md",
+      "title": "Misteri Aroma Kopi dan Klub Trivia Sabtu Malam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.006971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Korek-Api.md",
+      "title": "Misteri Korek Api dan Klub Trivia Terlarang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.006971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Kue-lebaran.md",
+      "title": "Misteri Kue Nastar Terkunyah Sebagian di Perpustakaan Umum",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.006971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Balik Kebiasaan Pagi Hari",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.009172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak dan Klub Trivia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.009817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Lem-Uhu.md",
+      "title": "Kejahatan Lem Uhu di Klub Trivia Harian",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.009817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Lilin.md",
+      "title": "Lilin, Trivia, dan Perdebatan yang Menciptakan Kekacauan di Ruang Rapat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.010717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Lonceng.md",
+      "title": "Klub Lonceng dan Fakta yang Tidak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.011205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Madu-Murni.md",
+      "title": "Klub Pengetahuan Trivia dan Kasus Madu Murni yang Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.011205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Mainan-Anak-anak.md",
+      "title": "Konspirasi Balok-Balok Berwarna di Dunia Anak-Anak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.012207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Mangga.md",
+      "title": "Mangga, Rahasia Terbesar yang Pernah Diketahui Manusia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.012207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Meja.md",
+      "title": "Perdebatan Meja dan Trivia: Sebuah Misteri Restoran",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.013443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Menu-sarapan.md",
+      "title": "Sarapan Trivia dan Konspirasi Rahasia Roti Bakar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.013824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Kebijaksanaan Trivia yang Menggelegar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.013824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Nanas-Kaleng.md",
+      "title": "Misteri Kompetisi Nanas Kaleng Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.014729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Nyamuk.md",
+      "title": "Akademisi dan Nyamuk yang Mencari Kebijaksanaan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.015212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Obeng.md",
+      "title": "Kompetisi Obeng dan Trivia di Tengah Hutan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.015212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Oreo.md",
+      "title": "Misteri Oreo dan Rahasia Keajaiban Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.016128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Pakan-Ternak.md",
+      "title": "Kompetisi Pakan Ternak dan Trivia Tersulit di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.016128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Paku.md",
+      "title": "Misteri Paku Emas dan Klub Trivia Teraneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.016128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Panci.md",
+      "title": "Misteri Panci di Konferensi Trivia Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.017446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Patung.md",
+      "title": "Seni, Trivia, dan Konspirasi Festival Patung Lokal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.017446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Pelelangan.md",
+      "title": "Lelang Rahasia Sebuah Fakta Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.018489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Permen-Karet.md",
+      "title": "Konspirasi Permen Karet dan Trivia Sejarah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.019036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Piring.md",
+      "title": "Klub Piring dan Fakta Acak: Malam Trivia yang Memusingkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.019036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Pisang.md",
+      "title": "Pisang dan Konspirasi Rahasia Klub Trivia Malam Jumat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.020329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Pohon-kelapa.md",
+      "title": "Pohon Kelapa, Konferensi Ilmu Trivia, dan Sebuah Kesalahpahaman yang Menakjubkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.020329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Roti-Bakar.md",
+      "title": "Klub Roti Bakar dan Teori Konspirasi Penghangat Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.020329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Roti-Tawar.md",
+      "title": "Misteri di Balik Kandungan Roti Tawar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.021449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Sabun.md",
+      "title": "Sabun, Trivia, dan Konspirasi di Balik Kamar Mandi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.021449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sandal-Jepit.md",
+      "title": "Kompetisi Trivia Sandal Jepit Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.022986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Sapi.md",
+      "title": "Persekutuan Rahasia Para Pengunyah Rumput",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.023781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Sapu-Lidi.md",
+      "title": "Misteri Lidi dan Pengetahuan yang Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.024384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Selai-Kacang.md",
+      "title": "Klub Trivia dan Misteri Selai Kacang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.025228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Selang-Air.md",
+      "title": "Ketika Trivia Bertemu Selang Air",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.025228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Semangka.md",
+      "title": "Misteri Semangka Terkutuk di Balik Fakta Trivia yang Mengguncang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.025228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sendok-garpu.md",
+      "title": "Kontes Sendok Garpu Terspektakuler di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.026702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sepatu.md",
+      "title": "Sekolah Sepatu dan Kebenaran Trivia yang Mengejutkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.027292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Setrika.md",
+      "title": "Klub Setrika dan Misteri Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.027292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sikat-Gigi.md",
+      "title": "Ketika Sikat Gigi Berhadapan dengan Fakta Tak Terbantahkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.028176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Sisir.md",
+      "title": "Misteri Sisir yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.028176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sofa.md",
+      "title": "Sofa dan Kompetisi Trivia Paling Aneh di Kota",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.029073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sosis.md",
+      "title": "Misteri Sosis dan Kompetisi Trivia Abadi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.029545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Sprei.md",
+      "title": "Persekongkolan Sprei dan Klub Trivia Terlarang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.029545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Susu-Kaleng.md",
+      "title": "Misteri Kompetisi Susu Kaleng Paling Berharga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.030547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias dengan Gelar Doktor",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.030547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Fakta yang Tak Penting",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.030547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Teh-Hijau.md",
+      "title": "Klub Teh Hijau dan Fakta yang Tak Penting Tapi Mengubah Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.032248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Telur-Asin.md",
+      "title": "Klub Telur Asin dan Misteri Rasa yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.032248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Tempe-Bacem.md",
+      "title": "Misteri Lelang Tempe Bacem Tertua di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.033249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Terompet.md",
+      "title": "Misteri Terompet dan Kompetisi Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.033249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Fakta yang Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.034250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Uang-receh.md",
+      "title": "Uang Receh dan Kejayaan Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.034645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-Udang-Goreng.md",
+      "title": "Udang Goreng dan Rahasia Kompetisi Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.034645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Wortel.md",
+      "title": "Klub Trivia Wortel dan Misteri Celah di Kebun",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.035646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-Yoghurt.md",
+      "title": "Klub Trivia dan Kejadian Yoghurt yang Terlupakan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.035646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-action-figure.md",
+      "title": "Klub Rahasia Trivia dan Action Figure",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.036964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-akrobat.md",
+      "title": "Rahasia Akrobatik dan Fakta Trivia di Balik Pertunjukan Fenomenal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.037502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-akuarium.md",
+      "title": "Misteri Akuarium dan Kejayaan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.037502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-album-foto.md",
+      "title": "Misteri Terselubung di Balik Album Foto Kakek",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.038514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-alien-miskroskopis.md",
+      "title": "Misteri Alien Mikroskopis di Balik Panci Sup Panas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.039070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-alternatif-dari-internet.md",
+      "title": "Klub Trivia yang Hampir Membuat Dunia Berhenti",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.039566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-alun-alun.md",
+      "title": "Kebingungan di Alun-Alun: Keajaiban Trivia yang Tidak Disadari",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.039566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-alur-cerita.md",
+      "title": "Kejadian Aneh di Klub Pecinta Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.040568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-anggota-DPR.md",
+      "title": "Rapat Anggota DPR dan Misteri Fakta Trivia yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.040568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-angin-ribut.md",
+      "title": "Klub Trivia dan Angin Ribut yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.040568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-angin.md",
+      "title": "Klub Trivia Angin dan Petualangan Serba Salah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.042061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-anjing-laut.md",
+      "title": "Klub Anjing Laut dan Masalah Trivia yang Tidak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.042061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-arsip-digital.md",
+      "title": "Perpustakaan Digital yang Menghilangkan Fakta Tidak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.042061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia dan Kucing yang Tahu Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.043384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-asam-cuka.md",
+      "title": "Klub Trivia dan Misteri Asam Cuka",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.044047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-asuransi-yang-tidak-umum.md",
+      "title": "Klub Diskusi Trivia dan Rahasia Polis Asuransi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.044047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kuis Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.045072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-awan-mendung.md",
+      "title": "Klub Trivia dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.045072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ayam-goreng.md",
+      "title": "Ayam Goreng dan Kejeniusan Tidak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.046201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-badai-salju.md",
+      "title": "Klub Trivia dan Misteri Badai Salju",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.046752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bajak-laut.md",
+      "title": "Kapten Trivia dan Pemburu Harta Karun yang Salah Paham",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.047309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-baju-baru.md",
+      "title": "Klub Trivia dan Misteri Jas Berwarna Salmon",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.047309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-baju-bekas.md",
+      "title": "Rahasia Klub Trivia dan Lorong Baju Bekas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.047309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-baju-hazmat.md",
+      "title": "Kompetisi Trivia di Tengah Kebocoran Kimia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.048955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bakso.md",
+      "title": "Bakso, Fakta Trivia, dan Konferensi Ilmiah yang Hampir Meledak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.048955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok dan Klub Trivia Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.050204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-banjir.md",
+      "title": "Klub Trivia dan Teori Banjir Terbesar Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.050204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Lelang Destinasi Yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.051269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-barang-retro.md",
+      "title": "Klub Trivia dan Barang Retro yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.051269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-barang-teraneh-yang-dijual-online.md",
+      "title": "Perjalanan Tidak Sengaja Menjadi Kolektor Barang Teraneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.052253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bayangan.md",
+      "title": "Klub Bayangan dan Pengetahuan yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.052253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bedak-talkum.md",
+      "title": "Misteri Kompetisi Bedak Talkum Internasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.053329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bekal-makanan.md",
+      "title": "Klub Trivia dan Bekal Misterius di Balik Gedung Sekolah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.053853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bekal-piknik.md",
+      "title": "Piknik Pengetahuan dan Sandwich Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.053853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-belalang.md",
+      "title": "Belalang dan Klub Trivia: Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.053853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-belanja-bulanan.md",
+      "title": "Pasar Swalayan dan Teori Relativitas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.055273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-benda-luar-angkasa-supermassive.md",
+      "title": "Kafe Trivia dan Lubang Hitam Supermassive",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.056029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-berenang.md",
+      "title": "Persekutuan Trivia dan Kolam Renang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.056029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-berita-dunia.md",
+      "title": "Klub Teka-Teki di Balik Krisis Berita Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.057004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-berjalan-mundur.md",
+      "title": "Klub Jalan Mundur dan Kejuaraan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.057004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-berkedip.md",
+      "title": "Kebetulan Antara Trivia dan Kedipan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.057917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-berkemah.md",
+      "title": "Kamp Trivia dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.057917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-berkeringat.md",
+      "title": "Klub Kuis dengan Keringat Berlebih",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.057917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-berlari.md",
+      "title": "Klub Lari dan Kuiz Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.059277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bernyanyi.md",
+      "title": "Kompetisi Nyanyi Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.060539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bersih-bersih-mingguan.md",
+      "title": "Klub Trivia dan Debu Mingguan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.060949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bersin.md",
+      "title": "Mitos Alergi Perpustakaan dan Persekongkolan Trivia Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.060949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-beruang.md",
+      "title": "Klub Trivia dan Beruang yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.061844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bicara-cepat.md",
+      "title": "Klub Debat untuk Hal-Hal yang Tak Perlu Dibahas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.062358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bintang-jatuh.md",
+      "title": "Malam Ketika Semua Orang Tiba-Tiba Menjadi Ahli Astronomi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.062849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bintang-laut.md",
+      "title": "Misteri Makan Siang di Pantai dan Bintang Laut yang Selalu Salah Prediksi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.062849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-biografi.md",
+      "title": "Biografi yang Tertukar di Perpustakaan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.063854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bioluminescence.md",
+      "title": "Klub Cahaya di Kedalaman Kolam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.063854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-biskuit.md",
+      "title": "Kompetisi Biskuit dan Trivia yang Memusingkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.064859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Kripto dan Fakta Tentang Platipus",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.065557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bola-plastik.md",
+      "title": "Bola Plastik dan Kuis Terbengkalai di Ruang Rekreasi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.065557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-bonus-pembelian.md",
+      "title": "Lomba Trivia di Supermarket dengan Bonus Pembelian Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.066559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-buah-ara.md",
+      "title": "Klub Rahasia Buah Ara dan Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.066886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-buah-labu.md",
+      "title": "Labu dan Lomba Cerdas Cermat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.066886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-buah-segar.md",
+      "title": "Konspirasi Pisang dan Rahasia Mangga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.066886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-budaya-amerika-americana.md",
+      "title": "Klub Trivia Tidak Berguna dan Misteri Bendera Sereal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.067888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-budaya-jepang.md",
+      "title": "Fenomena Klub Origami Ninja dan Misteri Meong Matsuri",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.067888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-budaya-mesir-kuno.md",
+      "title": "Misteri Firaun dan Kue Tart yang Mengguncang Karnak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.069240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tablet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.069240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-budaya-viking.md",
+      "title": "Kompetisi Trivia Viking dan Kebenaran Pahit tentang Helm Bertanduk",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.070242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membuat Sandwich yang Bisa Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.070700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-bulan-purnama.md",
+      "title": "Klub Trivia dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.070700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-burung-bangau.md",
+      "title": "Perebutan Peta Rahasia di Taman Bangau",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.071702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-burung-merak.md",
+      "title": "Klub Trivia dan Burung Merak yang Tersesat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.072077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Misteri Papan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.072077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-burung-pemakan-bangkai.md",
+      "title": "Konvensi Tahunan Klub Trivia dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.073079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-burung-unta.md",
+      "title": "Burung Unta, Klub Trivia, dan Kasus Sandal yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.073079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-cabai.md",
+      "title": "Kompetisi Pengetahuan Trivia dan Cabai Inferno",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.074331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-catatan-kecil.md",
+      "title": "Misteri Trivia dan Catatan Kecil di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.074331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-cegukan.md",
+      "title": "Klub Trivia dan Cegukan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.075254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-cerita-The-Lord-of-the-Rings.md",
+      "title": "Klub Trivia dan Cincin yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.075254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-cerita-pendek.md",
+      "title": "Sebuah Pertemuan Luar Biasa di Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.076175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Klub Trivia Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.076942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Fakta Tak Berguna, dan Kompetisi Memasak Paling Janggal dalam Sejarah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.076942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-danau.md",
+      "title": "Misteri Danau Trivia dan Kompetisi Pengetahuan yang Fatal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.078136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-daur-ulang.md",
+      "title": "Klub Trivia dan Sepatu Plastik yang Mengancam Peradaban",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.078136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-desain-font.md",
+      "title": "Misteri Desain Font Tertua di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.078910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-desain-logo.md",
+      "title": "Klub Trivia Paling Membingungkan dengan Logo yang Terlalu Jenius untuk Dipahami",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.078910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-dinding-tembok.md",
+      "title": "Misteri Tembok yang Berbicara dalam Kode Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.078910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-donasisumbangan.md",
+      "title": "Konspirasi Besar di Balik Donasi Pisang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.080141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Trivia yang Berujung pada Kekacauan Epistemologis",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.080873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-drama-berseri.md",
+      "title": "Klub Trivia dan Misteri Piring Rustik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.080873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-drama-sekolah.md",
+      "title": "Perpustakaan Misteri dan Lomba Trivia Teraneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.080873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-drum-alat-musik.md",
+      "title": "Klub Drum dan Fakta Trivia yang Memutar Otak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.082139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-ekonomi-global.md",
+      "title": "Persekutuan Rahasia dan Harga Alpukat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.082139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ensiklopedia.md",
+      "title": "Misteri Sendok yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.083362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-es-krim.md",
+      "title": "Misteri Es Krim Rasa Fakta",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.083765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-es-teh.md",
+      "title": "Klub Trivia dan Es Teh yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.083765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-etalase-toko.md",
+      "title": "Toko Trivia Teraneh di Kota",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.084700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-fairytaledongeng.md",
+      "title": "Penyelamat Kerajaan dengan Kuis Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.085192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-fans-club.md",
+      "title": "Klub Trivia dan Misteri Segitiga Pizza",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.085192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Kompetisi Trivia Teraneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.086115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-film-berbiaya-murah.md",
+      "title": "Klub Trivia dan Rahasia Film Paling Murah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.086115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-film-kartun.md",
+      "title": "Klub Trivia dan Episode Kartun yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.086115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-firaun-mesir.md",
+      "title": "Misteri Teh Hijau dan Firaun Bermata Satu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.087365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-fosil.md",
+      "title": "Rahasia Fosil dan Kompetisi Trivia Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.087365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-funitur-jenis-baru.md",
+      "title": "Lomba Meja dengan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.088527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-galaksi-bintang.md",
+      "title": "Klub Trivia Galaksi dan Misteri Sang Bintang Tertidur",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.088527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-game-komputer.md",
+      "title": "Turnamen Trivia di Kafe Pixel",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.089693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-gang-kecil.md",
+      "title": "Klub Trivia dan Kasus Kehilangan Sandwich Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.090944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya di Konferensi Trivia Internasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.090944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gas-mulia.md",
+      "title": "Klub Gas Mulia dan Misteri Kenapa Tidak Pernah Pacaran",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.090944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-gaun-malam.md",
+      "title": "Malam Gala dan Misteri Ensklopedia Tersembunyi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.092440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gaya-hidup-alternatif.md",
+      "title": "Klub Trivia Ekstrim dan Diet Berdasarkan Fase Bulan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.093025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut dan Kejeniusan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.093025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gedung-bertingkat.md",
+      "title": "Teori Gravitasi di Lantai 42",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.094214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gelembung-sabun.md",
+      "title": "Klub Gelembung Sabun dan Pertanyaan yang Sulit Dijawab",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.094706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-geografi.md",
+      "title": "Perjalanan Mencari Pulau yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.094706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-gerakan-lambat.md",
+      "title": "Klub Kecepatan Lambat dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.095707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gerhana-bulan.md",
+      "title": "Malam Trivia di Bawah Gerhana Bulan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.096799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gerimis.md",
+      "title": "Gerimis Dan Klub Trivia di Kafe 'Cendekia Basah'",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.097884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gitar.md",
+      "title": "Konser Akustik dan Insiden Trivia yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.097884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Kejadian Trivia yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.098856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gosip-selebriti.md",
+      "title": "Skandal Kue Ulang Tahun dan Konspirasi Burung Unta",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.098856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-gunung-berapi.md",
+      "title": "Klub Trivia dan Gunung Berapi yang Hampir Meledak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.099888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-halilintar.md",
+      "title": "Klub Trivia dan Kejadian Halilintar yang Nyasar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.099888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-halte-bus.md",
+      "title": "Pertarungan Trivia di Halte Bus Nomor 42",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.100911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-hantu.md",
+      "title": "Klub Trivia dan Hantu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.100911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-harapan.md",
+      "title": "Klub Trivia Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.100911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-harmonika.md",
+      "title": "Kejutan Harmonika dan Misteri Dinosaurus",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.101964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-harta-karun.md",
+      "title": "Misteri Trivia yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.101964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-helm.md",
+      "title": "Helm Trivia dan Konspirasi Sepeda",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.102991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-hewan-purba.md",
+      "title": "Klub Trivia dan Raptor yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.102991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-hujan-es.md",
+      "title": "Klub Trivia dan Kejadian Hujan Es yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.104017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-hukum-fisika.md",
+      "title": "Rahasia Kecil Antara Kucing, Kue Donat, dan Gravitasi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.105044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kegemparan Huruf Baru di Kota Hurufia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.105619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-hutan-lebat.md",
+      "title": "Petualangan Botani dan Fakta Gila di Hutan Lebat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.106184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-hutan-yang-lebat.md",
+      "title": "Panduan Bertahan Hidup untuk Orang yang Tidak Tahu Apa-Apa",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.106728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ikan-asin.md",
+      "title": "Seminar Rahasia Ikan Asin dan Fakta yang Terlupakan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.106728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ikan-hias.md",
+      "title": "Klub Ikan Hias dan Misteri Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.107955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ikan-hiu.md",
+      "title": "Hiu, Meja Kopi, dan Rahasia di Balik Sirip",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.107955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-ikan-mas.md",
+      "title": "Misteri Seputar Ikan Mas dan Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.109047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-isi-dompet.md",
+      "title": "Dompet yang Terjebak di Kuis Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.109047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-isi-kulkas.md",
+      "title": "Kulkas Kuno dan Pertemuan Trivia Paling Absurd",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.109047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-isyarat-tangan.md",
+      "title": "Kompetisi Internasional Pengetahuan Trivia dan Isyarat Tangan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.110384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-iuran-warga.md",
+      "title": "Klub Trivia dan Iuran Warga yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.110384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-jalan-buntu.md",
+      "title": "Kafe Tersesat dan Kuis yang Tidak Ada Jawabannya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.111650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-jasa-pencucian.md",
+      "title": "Kompetisi Sabun vs. Trivia di Tempat Laundry",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.111650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Fakta tentang Bulu Ayam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.112652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-joged-dangdut.md",
+      "title": "Misteri Joged Dangdut dan Fakta-fakta yang Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.112652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-junk-food.md",
+      "title": "Klub Trivia dan Kentang Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.112652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.114114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kacamata-baca.md",
+      "title": "Misteri Kacamata yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.114564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kacamata.md",
+      "title": "Kacamata Misterius dan Konspirasi Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.115052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kaligrafi.md",
+      "title": "Lomba Kaligrafi dan Fakta Trivia yang Tak Ada Gunanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.115603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kamus.md",
+      "title": "Tragedi Lomba Spelling Bee Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.116105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kantin-sekolah.md",
+      "title": "Rahasia Balado dan Misteri Kentang Tak Terbalas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.116105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kantong-baju.md",
+      "title": "Kompetisi Kantong Baju dan Trivia di Tengah Pasar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.117038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kapal-karam.md",
+      "title": "Klub Trivia dan Misteri Kapal Karam yang Salah Paham",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.117038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kapal-pesiar.md",
+      "title": "Perjalanan Trivia di Atas Kapal Pesiar Mewah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.118117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kapal-selam.md",
+      "title": "Kecelakaan Kapal Selam dan Misteri Puing-Puing Karaoke",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.118879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-karakter-NPC.md",
+      "title": "Klub Trivia Terpencil dan Misteri Kacang Kenari",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.119856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kaset-pita.md",
+      "title": "Klub Trivia Kaset Pita dan Misteri Suara Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.119856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-keadaan-distopia.md",
+      "title": "Dunia Tanpa Koma",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.120787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-keadaan-utopia.md",
+      "title": "Negeri Para Ahli Trivia yang Impulsif",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.120787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kebahagiaan.md",
+      "title": "Klub Trivia dan Misteri Senyum yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.120787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kebijakan-pajak-baru.md",
+      "title": "Pajak Sepatu dan Misteri Trivia yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.122313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kebingungan.md",
+      "title": "Klub Trivia yang Berakhir dengan Konspirasi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.122851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kebosanan.md",
+      "title": "Klub Trivia dan Misteri Kursi Terbengkalai",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.123351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kebun-sayur.md",
+      "title": "Misteri Botani dan Klub Trivia Paling Absurd di Desa Brotowali",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.123859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kecambah.md",
+      "title": "Konferensi Botani dan Tragedi Kacau di Piring Salad",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.124361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kedinginan.md",
+      "title": "Klub Trivia dan Misteri Pendinginan Global",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.124850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kegalauan.md",
+      "title": "Trivia Galau dan Sandiwara Keanehan di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.124850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Kepiting Bersejarah yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.125856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kehabisan-persediaan.md",
+      "title": "Kejadian Lapar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.125856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kehausan.md",
+      "title": "Perburuan Air Minum Terpintar di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.125856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kehidupan-santai.md",
+      "title": "Hari Dimana Trivia Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.127356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kekenyangan.md",
+      "title": "Ujian Pengetahuan Sejarah di Restoran Prasmanan Terbesar Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.127941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kelaparan.md",
+      "title": "Kuiz Trivia Teraneh Dunia dan Sepiring Nasi Goreng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.127941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kelelawar.md",
+      "title": "Seminar Kelelawar yang Tidak Sengaja Menjadi Diskusi Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.128940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kelomanghermit-crab.md",
+      "title": "Kontes Kelomang dan Trivia di Pantai Timur",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.128940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Fakta Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.129935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kepanasan.md",
+      "title": "Keajaiban Trivia di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.129935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kepiting.md",
+      "title": "Pertarungan Trivia di Pantai Kepiting",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.129935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Tahu Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.131361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-keripik.md",
+      "title": "Misteri Keripik dan Fakta-Fakta yang Tak Perlu Diketahui",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.132595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kerupuk.md",
+      "title": "Kerupuk Rasa Trivia dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.132988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kesepian.md",
+      "title": "Klub Trivia Tersunyi di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.132988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kisah-petualangan.md",
+      "title": "Misteri Petualangan di Museum Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.133999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kliping-berita.md",
+      "title": "Klub Penggemar Fakta Tak Berguna dan Misteri Kliping Alfabet Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.134531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-koboi.md",
+      "title": "Koboi, Kuis Trivia, dan Misteri di Bar Senja Kaktus",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.134531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-koleksi-perangko.md",
+      "title": "Perangko Misterius dan Perpustakaan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.135528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kombinasi-warna.md",
+      "title": "Klub Warna dan Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.135528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-komputer-kuantum.md",
+      "title": "Perjamuan Trivia Tanpa Logika di Laboratorium Kuantum",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.136599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri di Balik Gelas Kertas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.137099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kosmetik.md",
+      "title": "Lipstik, Fakta Trivia, dan Misteri di Meja Rias",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.137099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kota-bawah-tanah.md",
+      "title": "Misteri Kota Bawah Tanah dan Klub Trivia Sok Tahu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.138044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif untuk Orang yang Tak Bisa Membeli Barang Mewah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.138044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kuda-terbang.md",
+      "title": "Kompetisi Trivial Terbang di Atas Ladang Kentang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.139046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kuliner-ekstrim.md",
+      "title": "Kelas Kuliner Ekstrem untuk Pemula yang Hampir Menyerah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.139046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-kunang-kunang.md",
+      "title": "Misteri Lampu Berkedip di Hutan Cendana",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.139046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kura-kura.md",
+      "title": "Kura-Kura yang Tahu Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.140363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-kursi-yg-nyaman.md",
+      "title": "Klub Kursi dan Trivia di Tengah Kota",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.140363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-lagu-pengantar-tidur.md",
+      "title": "Malam Trivia dan Misteri Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.141481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Klub Trivia di Balik Layar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.141481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lapangan-kosong.md",
+      "title": "Klub Trivia dan Misteri Lapangan Kosong",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.142492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-lauk-pauk.md",
+      "title": "Klub Trivia dan Sup Krim Terbaik di Alam Semesta",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.143248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-laut-dalam.md",
+      "title": "Seminar Penyelaman dan Fakta yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.143248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lelucon.md",
+      "title": "Misteri Kucing yang Memahami Teori Relativitas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.144220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lemari-besi.md",
+      "title": "Rahasia Trivia di Balik Lemari Besi Fantastis",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.144220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-libur-panjang.md",
+      "title": "Liburan Panjang dan Konspirasi Trivia Kuno",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.144220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lorong-bawah-tanah.md",
+      "title": "Klub Trivia dan Misteri Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.145485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lukisan-abstrak.md",
+      "title": "Kejadian Aneh di Galeri Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.146681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Klub Trivia Malam Jumat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.146681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-lumba-lumba.md",
+      "title": "Lomba Cerdas Cermat Antar Lumba-Lumba dan Kebingungan Seorang Peneliti",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.146681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-lupa.md",
+      "title": "Klub Trivia yang Melupakan Semua Jawaban",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.147945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-makan.md",
+      "title": "Kelas Memasak untuk Trivia Enthusiast",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.147945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-makanan-fermentasi.md",
+      "title": "Kejutan Besar dari Klub Fermentasi dan Fakta Sepele",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.148893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mandi.md",
+      "title": "Klub Mandi dan Misteri Trivia yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.149453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-manusia-masa-depan.md",
+      "title": "Klub Trivia Masa Depan dan Kiamat yang Tertunda",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.149453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-manusia-purba.md",
+      "title": "Kompetisi Pengetahuan Trivia Zaman Batu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.149453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-marketing.md",
+      "title": "Rahasia Roti Panggang dan Marketing Berbasis Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.150685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-martabak.md",
+      "title": "Kompetisi Martabak vs Trivia: Ketika Hidangan dan Pengetahuan Bertabrakan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.151423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mata-uang-kuno.md",
+      "title": "Pencarian Koin yang Hampir Tidak Berguna dan Sangat Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.151423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-matahari-terbenam.md",
+      "title": "Klub Trivia dan Keajaiban Matahari Terbenam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.152505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-matahari-terbit.md",
+      "title": "Kompetisi Pagi Hari dan Misteri Matahari Terbit",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.153007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-matematika.md",
+      "title": "Klub Rahasia Pecinta Angka di Balik Toko Kelontong",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.153894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-memasak.md",
+      "title": "Resep Rahasia Chef dan Misteri Panci Kosong",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.153894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-membaca-terbalik.md",
+      "title": "Misteri Kopi Terbalik dan Klub Trivia yang Nyentrik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.153894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-membaca.md",
+      "title": "Klub Bawah Tanah Para Pemburu Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.155392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mengantuk.md",
+      "title": "Klub Tidur Siang dan Fakta-Fakta yang Tidak Perlu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.155392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mengetik.md",
+      "title": "Klub Trivia dan Mesin Ketik yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.156269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-menguap-ngantuk.md",
+      "title": "Klub Menguap dan Keajaiban Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.156269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mental-baja.md",
+      "title": "Klub Trivia dan Ujian Mental di Tengah Malam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.156269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mikroskop.md",
+      "title": "Misteri Serbuk Misterius di Laboratorium Kota Kecil",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.157395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-mimpi-buruk.md",
+      "title": "Kedai Kopi, Trivia, dan Mimpi Buruk Yang Tersusun Rapi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.158269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-mimpi.md",
+      "title": "Klub Trivia dan Misteri Mimpi yang Tidak Diundang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.158269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-miniatur-hewan-plastik.md",
+      "title": "Klub Miniatur Hewan Plastik dan Konspirasi Trivia yang Aneh",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.159545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-minuman-non-alkohol.md",
+      "title": "Rahasia Kompetisi Minuman Non-Alkohol dan Fakta Trivia yang Tak Diketahui",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.159545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-minuman-soda.md",
+      "title": "Kerajaan Rahasia di Balik Gelembung Soda",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.160716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-minyak-angin.md",
+      "title": "Misteri Minyak Angin dan Fakta Trivia yang Menyengat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.161290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Monitor CRT dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.161844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-msg-monosodium-glutamat.md",
+      "title": "Sebuah Kompetisi Rasa yang Aneh di Kota Kecil",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.162420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-mumi-mesir.md",
+      "title": "Klub Trivia dan Misteri Kain Pembalut Mumi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.162987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-musik-instrumental.md",
+      "title": "Konser yang Dimulai dengan Sebuah Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.163510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-musim-gugur.md",
+      "title": "Persekutuan Daun Maple dan Fakta-Fakta Tidak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.163510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-nada-musik.md",
+      "title": "Simfoni Trivia di Tengah Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.164553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-nafsu-makan.md",
+      "title": "Klub Kudapan dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.165067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-nasi.md",
+      "title": "Misteri Besar di Balik Nasi dan Fakta Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.165067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-naskah-kuno.md",
+      "title": "Misteri Piringan Batu dan Klub Pecinta Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.166069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-nelayan.md",
+      "title": "Misteri Jaring Ikan dan Keanehan Pengetahuan Trivia di Pelabuhan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.166453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-nostalgia.md",
+      "title": "Misteri Sendok Jadul dan Rahasia Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.166453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-novel-klasik.md",
+      "title": "Klub Trivia yang Terjebak dalam Misteri Sastra",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.167445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Trivia Dunia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.167445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-obat-nyamuk.md",
+      "title": "Klub Trivia dan Konspirasi Obat Nyamuk",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.168557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-olahraga-tinju.md",
+      "title": "Pertarungan di Klub Trivia Tinju",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.168557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-otak-yang-cerdas.md",
+      "title": "Klub Quiz Malam yang Tak Sengaja Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.168557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Lumba-Lumba dan Fakta Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.169560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-papan-reklame.md",
+      "title": "Papan Reklame yang Menyimpan Jawaban Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.170254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-paracetamol.md",
+      "title": "Kompetisi Trivia dan Misteri Paracetamol yang Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.170254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pasar-tradisional.md",
+      "title": "Misteri Buku Resep Pasar Tradisional yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.171256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pedang-plastik.md",
+      "title": "Duel Agung di Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.171256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pejalan-kaki.md",
+      "title": "Misteri Lintasan Zebra di Tengah Hutan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.171256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Klub Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.172624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pembaca-berita.md",
+      "title": "Klub Trivia Hari Selasa dan Misteri Berita yang Terlalu Segar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.172624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-penemuan-bersejarah.md",
+      "title": "Kode Rahasia dan Kentang Goreng",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.173882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-penggemukan-ternak.md",
+      "title": "Seminar Sapi dan Rahasia Trivia Terbesar Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.173882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-penghuni-apartemen.md",
+      "title": "Keajaiban Trivia dan Kucing yang Berbisnis di Apartemen 7B",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.174819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-penghuni-gua.md",
+      "title": "Kuiz Trivia di Dalam Gua",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.174819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-penjual-kaki-lima.md",
+      "title": "Kios Pisang Goreng dan Misteri Trivial Terbesar di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.175789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-penyakit-karangan.md",
+      "title": "Lomba Trivia di Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.176316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-penyu.md",
+      "title": "Misteri Penyu yang Paham Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.176316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perang-makanan.md",
+      "title": "Pertempuran Epik di Kompetisi Trivia dan Sup Tomat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.176316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-perayaan-tahun-baru.md",
+      "title": "Klub Trivia dan Malam Tahun Baru yang Hampir Meledak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.177813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-perbaikan-jalan.md",
+      "title": "Misteri Lubang Jalan dan Fakta Tentang Zebra",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.177813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Fakta-fakta yang Tak Perlu Tahu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.178795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Trivia di Persimpangan Jalan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.178795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-perikanan.md",
+      "title": "Misteri Ikan yang Berbicara dalam Bahasa Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.179787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perisa-makanan-buatan.md",
+      "title": "Kelas Rasa Misterius dan Guru dengan Lidah Super",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.179787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perjalaman-antariksa.md",
+      "title": "Kapten Irman dan Kuis Trivia Kosmik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.180779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perjalanan-darat.md",
+      "title": "Perjalanan Darat Menuju Kejuaraan Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.180779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-perjalanan-laut.md",
+      "title": "Kapal Tua dan Misteri Trivia yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.181817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-perjalanan-udara.md",
+      "title": "Manual Kesalahan di Udara",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.181817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-permainan-kartu.md",
+      "title": "Klub Kartu dan Keajaiban Pengetahuan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.182862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-permainan-sulap.md",
+      "title": "Keajaiban Trivia di Tangan Pesulap yang Salah Fokus",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.182862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-permainan-ular-tangga.md",
+      "title": "Kompetisi Ular Tangga dan Kebijaksanaan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.183864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-permen-coklat.md",
+      "title": "Misteri Coklat Terakhir di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.184306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-permen-rasa-baru.md",
+      "title": "Konspirasi Permen Rasa Kacang Polong dan Fakta Trivia Tentang Ikan Sidat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.185308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kementerian Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.186542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-persilangan-hewan-antar-spesies.md",
+      "title": "Konferensi Genetik dan Insiden Burung Onta Bersepatu Roda",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.186542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kebun Botani dan Fakta Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.187543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pesawat-antik.md",
+      "title": "Klub Trivia Terbang dan Misteri Pesawat Antik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.187543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pesta-tidak-jelas.md",
+      "title": "Klub Trivia dan Bencana Salad Caesar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.188780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-peta-dunia.md",
+      "title": "Klub Pencinta Peta dan Misteri Warna Kuning yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.188780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-petir-menyambar.md",
+      "title": "Klub Trivia dan Petir yang Tidak Pernah Salah Sasaran",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.189787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-piano.md",
+      "title": "Kompetisi Piano Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.189787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pikiran.md",
+      "title": "Klub Trivia dan Pikiran yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.189787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pintu-gerbang.md",
+      "title": "Kunci ke Dunia Berbahan Tembaga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.191211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-piring-terbang.md",
+      "title": "Klub Trivia dan Piring Terbang Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.191714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pisau.md",
+      "title": "Pisau, Trivia, dan Kompetisi Memasak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.191714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pistol-air.md",
+      "title": "Perang Air di Tengah Turnamen Trivia Nasional",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.192643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pizza.md",
+      "title": "Misteri Keju Hilang dan Klub Trivia Pizza",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.192643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-plester-luka.md",
+      "title": "Misteri Plester Luka yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.193564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pohon-tertinggi.md",
+      "title": "Kompetisi Trivia di Bawah Pohon Tertinggi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.193564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-politik-nasional.md",
+      "title": "Kebijakan Kacang Tanah dan Rahasia di Balik Kartu Nama",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.193564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-pomade.md",
+      "title": "Misteri Pomade dan Kuis Trivia di Kota Kecil",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.194996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman yang Tidak Pernah Diumumkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.194996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-printer-makanan-3D.md",
+      "title": "Festival Trivia dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.194996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-procrastination.md",
+      "title": "Klub Trivia yang Hampir Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.196420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-protein-shake.md",
+      "title": "Klub Trivia dan Kisah Protein Shake Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.196798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-pupuk-kandang.md",
+      "title": "Klub Eksklusif Pupuk Kandang dan Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.196798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-putri-duyung.md",
+      "title": "Klub Trivia dan Putri Duyung yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.197719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rakit.md",
+      "title": "Klub Trivia dan Rakit Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.198227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rambu-lalu-lintas-baru.md",
+      "title": "Ketika Trivia dan Rambu Lalu Lintas Membentuk Aliansi yang Aneh",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.198227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.199229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-ramuan-minuman.md",
+      "title": "Klub Mixologi Misterius di Balik Kedok Kopi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.199229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ransum-makanan.md",
+      "title": "Misteri Nuansa Rasa di Balik Ransum Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.200641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-rasa-malas.md",
+      "title": "Klub Trivia dan Kursi Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.200641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-rasa-penasaran.md",
+      "title": "Misteri Besar Tentang Cangkang Keong dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.202377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-rasi-bintang.md",
+      "title": "Klub Trivia Zodiak dan Misteri Kartu Pos Rahasia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.202377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Fakta Tentang Katak yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.203378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rejeki-nomplok.md",
+      "title": "Lomba Trivia Berhadiah Pabrik Biskuit",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.203378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-reklamasi-pantai.md",
+      "title": "Misteri Pasir yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.204425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-rempah-rempah.md",
+      "title": "Konspirasi Rempah-Rempah dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.205761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rental-kendaraan-aneh.md",
+      "title": "Klub Penyewa Kendaraan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.205761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-resep-nenek.md",
+      "title": "Misteri Sup Rahasia yang Membuka Perdebatan Sejarah",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.206872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-restoran.md",
+      "title": "Restoran Trivia dan Misteri Keju Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.206872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ribuan-akun-gmail.md",
+      "title": "Klub Trivia Gmail dan Misteri Akun Tak Terbatas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.207714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-robot.md",
+      "title": "Seminar Trivia dan Robot yang Berakhir Bencana",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.208263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rumah-kosong.md",
+      "title": "Misteri Terkunci di Rumah Kosong",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.208263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-rusa.md",
+      "title": "Konferensi Trivia Nasional dan Rusa Paling Pintar di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.208263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sambal-pedas.md",
+      "title": "Kompetisi Sambal Terpedas dan Misteri Trivia yang Menghanguskan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.209765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Besar di Balik Sandal Ninja",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.210153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sarung-tangan.md",
+      "title": "Klub Sarung Tangan dan Keajaiban Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.210153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-science-fiction.md",
+      "title": "Klub Trivia dan Misteri Mesin Cuci Kosmik",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.211155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-sejarah.md",
+      "title": "Misteri Pembuat Sandal yang Menukar Sejarah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.211155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Seni Jahat dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.212059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-selfie.md",
+      "title": "Kompetisi Selfie dan Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.212577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Trivialitas yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.212577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-semboyan-perusahaan.md",
+      "title": "Kantor Trivia dan Semboyan: Kisah di Balik Layar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.212577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-senapan-mainan.md",
+      "title": "Kompetisi Trivia Paling Mematikan di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.213768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-seniman-jalanan.md",
+      "title": "Misteri Trivia dan Grafiti yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.213768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sepatu-berhak-tinggi.md",
+      "title": "Misteri Hak Tinggi dan Kuis Trivia di Balik Layar",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.214892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sepatu-roda.md",
+      "title": "Klub Trivia dan Sepatu Roda di Balik Misteri Roti Panggang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.214892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sepeda-onthel.md",
+      "title": "Kompetisi Sepeda Onthel dan Misteri Cacing Pita",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.215820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-serangan-hama.md",
+      "title": "Misteri Hama dan Fakta-Fakta Tak Terduga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.215820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-serangga.md",
+      "title": "Fakta Trivia Misterius di Balik Perang Semut dan Kupu-Kupu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.215820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-siaran-radio.md",
+      "title": "Misteri Kuiz Radio Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.217154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-sinar-laser.md",
+      "title": "Turnamen Trivia Laser: Piala Kecerdasan di Balik Pancaran Cahaya",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.217154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-singkongubi.md",
+      "title": "Misteri Besar Ubi yang Tidak Pernah Dikupas",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.218156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sinyal-asap.md",
+      "title": "Klub Trivia dan Sinyal Asap yang Tidak Disangka-Sangka",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.218156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-sirkus.md",
+      "title": "Sirkus Trivia Malapetaka",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.218156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sistem-operasi-DOS.md",
+      "title": "Keajaiban DOS dan Fakta Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.219477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sketsa-wajah.md",
+      "title": "Detektif Sketsa dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.219477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-skripsi-mahasiswa.md",
+      "title": "Ketika Skripsi Menjadi Investigasi Misteri Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.219477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-soto-jenis-baru.md",
+      "title": "Misteri Soto \"Makhluk Laut Terakhir\"",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.220939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sound-effects.md",
+      "title": "Konser Sonata untuk Kumbang dan Ketel Uap",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.220939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-spidol-warna.md",
+      "title": "Warna Dalam Dunia yang Tidak Siap",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.221993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kecil di Museum Paling Membingungkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.222418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-suara-atau-jejak-hewan.md",
+      "title": "Safari Penuh Konspirasi dan Seekor Jerapah yang Tersipu",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.222418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-suara-bising.md",
+      "title": "Gangguan Kuis dan Misteri Suara Aneh di Balik Tembok",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.222418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-suara-jangkrik.md",
+      "title": "Klub Jangkrik dan Trivia Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.223480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-sumber-energi.md",
+      "title": "Konspirasi Panel Surya dan Keju Biru",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.223480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-sumpit.md",
+      "title": "Kompetisi Sumpit Internasional dan Fakta Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.224858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sungai.md",
+      "title": "Sungai Trivia dan Misteri Jembatan Cokelat",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.224858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-sunyi-senyap.md",
+      "title": "Diamnya Para Ahli Trivia di Perpustakaan Paling Tenang Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.225660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-supermarket.md",
+      "title": "Pesta Diskon, Fakta Sejarah, dan Keju Swiss",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.226160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-supernova-bintang.md",
+      "title": "Klub Diskusi Astrofisika dan Sandwich yang Tiba-Tiba Meledak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.226752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Klub Trivia Pinggiran Kota",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.227315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-surplus-panen.md",
+      "title": "Seminar Panen Melimpah dan Fakta Trivia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.228321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas di Pasar Oleh-Oleh",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.228321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar dan Klub Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.228321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Kompetisi Trivia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.229755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tanaman-karnivora.md",
+      "title": "Klub Botani dan Misteri Kapsul Semangka Venus",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.229755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tanaman-langka.md",
+      "title": "Kebun Botani yang Hilang dan Klub Trivia yang Terlalu Serius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.230617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Klub Rahasia Penggemar Brokoli Super",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.231119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tanda-baca-tambahan.md",
+      "title": "Klub Tanda Baca dan Rahasia Petunjuk Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.231625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tanda-tangan.md",
+      "title": "Klub Tanda Tangan dan Misteri Trivia yang Mengguncang Desa",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.232167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tarian-hujan.md",
+      "title": "Kompetisi Tarian Hujan dan Fakta yang Tak Perlu Tapi Tak Terbantahkan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.232679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tas-belanja.md",
+      "title": "Tas Belanja dan Trivia yang Menyelamatkan Hari",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.232679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tata-bahasa.md",
+      "title": "Klub Diskusi yang Hampir Membelah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.233823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-teka-teki.md",
+      "title": "Klub Teka-Teki Rahasia di Balik Warung Pecel Lele",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.233823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-telegram.md",
+      "title": "Klub Telegram dan Kuis Trivia Tersulit di Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.234824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-telepati.md",
+      "title": "Klub Telepati dan Kompetisi Trivia Teraneh Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.234824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-telur-mata-sapi.md",
+      "title": "Seminar Telur Mata Sapi dan Kebenaran Trivia Universal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.234824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tenaga-nuklir.md",
+      "title": "Klub Trivia dan Reaktor Nuklir yang Hampir Meledak",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.236180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-teropong.md",
+      "title": "Misteri Burung Jalak dan Teropong Pemecah Keheningan",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.237452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tersandung.md",
+      "title": "Klub Trivia dan Misteri Tersandung di Perpustakaan Kota",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.237452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tidur.md",
+      "title": "Klub Rahasia Tidur Trivia dan Misteri Bantal yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.238464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-toko-buku-loak.md",
+      "title": "Misteri Buku Panggang dan Rahasia Trivia Tak Berguna",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.238464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tokoh-figuran.md",
+      "title": "Klub Trivia dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.239477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kuis Trivia dan Tombol Setuju yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.239477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-traktiran.md",
+      "title": "Klub Trivia dan Traktiran Misterius",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.239477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-traktor.md",
+      "title": "Traktor Dan Rasa Penasaran Yang Tak Terhingga",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.240502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-trenggiling.md",
+      "title": "Trenggiling dan Kebijaksanaan Tak Terduga di Balik Konferensi Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.240502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-tulisan-sandi.md",
+      "title": "Misteri Kupon Diskon dengan Tulisan Sandi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.241830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Kuis Trivia Teraneh di Bumi",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.241830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Fakta Tak Berguna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.242831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-ukiran-tangan.md",
+      "title": "Ukiran Misterius di Balik Trivia Tergila",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.242831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-vampir.md",
+      "title": "Klub Trivia Malam dan Vampir yang Lupa Umur Sendiri",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.242831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-vitamin-C.md",
+      "title": "Konspirasi Luar Biasa di Balik Jeruk Nipis dan Fakta Trivia",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.244322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-waktu.md",
+      "title": "Waktu dan Pengetahuan Trivia dalam Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.244886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-warung-pojok.md",
+      "title": "Misteri Menu Rahasia di Warung Pojok",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.245415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Trivia Malam Bulan Purnama",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.245415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-wisata-alam.md",
+      "title": "Petualangan Trivia di Lembah K-Populasi Burung",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.246543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-wisata-kota.md",
+      "title": "Misteri Panduan Wisata yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.247137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pengetahuan-trivia-zebra.md",
+      "title": "Keajaiban Zebra dan Fakta Trivia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.247137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pengetahuan-trivia-zombie.md",
+      "title": "Klub Kuiz dan Kiamat Zombie",
+      "path": "chatgpt/benda/Pengetahuan Trivia/pengetahuan-trivia-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:26.248326+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1772,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1772,
+  "lastUpdated": "2025-05-09T03:23:08.391866+00:00"
+}

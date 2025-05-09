@@ -1,0 +1,3512 @@
+{
+  "name": "Persaingan antar Kementerian",
+  "path": "chatgpt/benda/Persaingan antar Kementerian",
+  "files": [
+    {
+      "name": "persaingan-antar-kementrian-Ayam.md",
+      "title": "Ayam-Ayam Diplomasi dan Persaingan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.102949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Balon-Udara.md",
+      "title": "Perang Balon dan Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.104371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Ban-Bekas.md",
+      "title": "Kompetisi Ban Bekas Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.105745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.105745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Batu-Bata.md",
+      "title": "Persaingan Kementerian dan Batu Bata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.105745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Bawang-Putih.md",
+      "title": "Perang Dingin Bawang Putih",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.106746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Bebek.md",
+      "title": "Bebek Revolusioner dan Sengketa Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.107863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Beras.md",
+      "title": "Perang Beras di Balik Tirai Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.108869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Botol-Kaca.md",
+      "title": "Perang Dingin Kementerian dan Botol Kaca",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.109872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Buku-Catatan.md",
+      "title": "Perang Dingin di Dalam Negeri",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.109872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Bunga-Mawar.md",
+      "title": "Sekretariat Mawar Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.109872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Cendol.md",
+      "title": "Cendol Konspirasi dan Polemik Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.111265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Cermin.md",
+      "title": "Strategi Kementerian dan Refleksi Cermin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.111265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Cokelat-Batangan.md",
+      "title": "Perang Cokelat di Koridor Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.112592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Daftar-belanja.md",
+      "title": "Kompetisi Keranjang Belanja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.112592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Dasi-Kupu-kupu.md",
+      "title": "Persekongkolan Kementerian dan Rahasia Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.113595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Donat.md",
+      "title": "Pertempuran Epik Donat Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.113595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Drama-Radio.md",
+      "title": "Drama Radio dan Konspirasi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.114660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Ember-air.md",
+      "title": "Perang Ember di Koridor Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.114660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Gamelan.md",
+      "title": "Kompetisi Gamelan di Tengah Intrik Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.114660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Gelas.md",
+      "title": "Persaingan Gelas Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.116092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Gudang.md",
+      "title": "Perang Dingin Kementerian Gudang dan Logistik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.116092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Halaman-rumah.md",
+      "title": "Kompetisi Halaman Rumah Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.117153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Ikan-tuna.md",
+      "title": "Lomba Tuna Nasional dan Kekacauan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.117153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Jalan-Setapak.md",
+      "title": "Perebutan Jalan Setapak di Negeri Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.117153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Jam-Dinding.md",
+      "title": "Perang Waktu Kementerian dan Jam Dinding Rahasia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.118649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Jendela.md",
+      "title": "Jendela Jendela yang Memecahkan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.119669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Jeruk.md",
+      "title": "Jeruk dalam Perang Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.121884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kacang.md",
+      "title": "Perang Kacang: Drama Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.123060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kalkulator.md",
+      "title": "Perang Kalkulator Antarkementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.124334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kambing.md",
+      "title": "Sekretariat Kambing Nasional dan Strategi Antiterorisme yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.125581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kasur.md",
+      "title": "Perang Dingin di Balik Kasur Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.126824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kebun-binatang.md",
+      "title": "Perang Dingin Kementerian dan Kebun Binatang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.128105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Keju.md",
+      "title": "Perang Keju di Negeri Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.128105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kendi-Tanah-Liat.md",
+      "title": "Drama Kendi Tanah Liat dan Kementerian yang Beradu Strategi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.130532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kentang-Goreng.md",
+      "title": "Perang Kentang Goreng dan Birokrasi Tanpa Akhir",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.131536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kerajinan-tangan.md",
+      "title": "Pertempuran Akbar di Pusat Kerajinan Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.131536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Keranjang.md",
+      "title": "Keranjang Misterius dan Perebutan Kebijakan Tak Masuk Akal",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.133034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kereta-Api.md",
+      "title": "Perang Dingin Kementerian dan Kereta Ekspres Pengangguran",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.134037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kertas.md",
+      "title": "Perang Kertas Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.136015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kipas-Angin.md",
+      "title": "Kompetisi Dingin di Tengah Panasnya Persaingan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.137018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kopi-Bubuk.md",
+      "title": "Aroma Diplomasi di Balik Persaingan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.138052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Korek-Api.md",
+      "title": "Korek Api dan Kementerian dengan Ambisi Membara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.139058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kue-lebaran.md",
+      "title": "Strategi Kementerian Terkocak untuk Menaklukkan Kue Lebaran",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.139058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Kementerian yang Terobsesi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.140224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Lampu-Minyak.md",
+      "title": "Konferensi Nasional Lampu Minyak dan Intrik Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.141238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Lem-Uhu.md",
+      "title": "Perang Lem yang Mengubah Birokrasi Selamanya",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.141238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Lilin.md",
+      "title": "Konferensi Lilin: Pertarungan Terang antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.142658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Lonceng.md",
+      "title": "Pertarungan Lonceng di Tengah Ambisi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.143669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Madu-Murni.md",
+      "title": "Persaingan Epik dalam Kompetisi Madu Murni Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.144698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Mainan-Anak-anak.md",
+      "title": "Kompetisi Plastik Nasional: Antar Kementerian, Mainan, dan Kekacauan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.144698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Mangga.md",
+      "title": "Perang Mangga Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.145721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Meja.md",
+      "title": "Perang Dingin di Balik Meja",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.145721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Menu-sarapan.md",
+      "title": "Bagaimana Bubur Ayam Memicu Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.147430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Mie-Instan.md",
+      "title": "Pertempuran Epik Mie Instan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.147430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Nanas-Kaleng.md",
+      "title": "Perang Dingin Nanas Kaleng Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.148460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Nyamuk.md",
+      "title": "Kompetisi Nyamuk Nasional dan Kementerian yang Gagal Paham",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.149484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Obeng.md",
+      "title": "Operasi Obeng Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.149861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Oreo.md",
+      "title": "Perang Sengit Antara Dua Kementerian dan Sebungkus Oreo",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.151146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Pakan-Ternak.md",
+      "title": "Perkara Gandum dan Aspal: Persaingan yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.152305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Paku.md",
+      "title": "Kompetisi Terakhir di Balik Paku Emas",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.153307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Panci.md",
+      "title": "Panci Nasional dan Drama Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.153307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Patung.md",
+      "title": "Perang Patung dan Kementerian yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.154509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Pelelangan.md",
+      "title": "Lelang Misterius di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.155164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Permen-Karet.md",
+      "title": "Perang Dingin Permen Karet Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.156176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Piring.md",
+      "title": "Kekacauan Piring dan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.156745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Pisang.md",
+      "title": "Pisang dan Politik di Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.156745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Pohon-kelapa.md",
+      "title": "Perang Dingin Kelapa: Kisah Persaingan Absurd Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.157747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Roti-Bakar.md",
+      "title": "Pertarungan Epik di Balik Roti Bakar Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.157747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Roti-Tawar.md",
+      "title": "Roti Tawar dan Perang Dingin Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.157747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sabun.md",
+      "title": "Sabun Nasional vs Sabun Internasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.159113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sandal-Jepit.md",
+      "title": "Ketika Kementerian dan Sandal Jepit Bertemu di Meja Diplomasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.159574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sapi.md",
+      "title": "Sapi-Sapi dan Perebutan Kuasa di Koridor Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.159574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.160484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Selai-Kacang.md",
+      "title": "Perang Selai Kacang: Drama Kementerian yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.160988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Selang-Air.md",
+      "title": "Selang Air dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.161499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Semangka.md",
+      "title": "Kompetisi Semangka Nasional yang Mengguncang Republik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.161499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sendok-garpu.md",
+      "title": "Kementerian dan Sendok Garpu yang Membelah Negeri",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.161499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sepatu.md",
+      "title": "Sepatu dan Strategi: Intrik di Balik Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.162937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Setrika.md",
+      "title": "Setrika Nasional dan Perang Kebijakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.162937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sikat-Gigi.md",
+      "title": "Perang Dingin di Toilet Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.162937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sisir.md",
+      "title": "Perang Sisir di Balik Layar Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.164404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sofa.md",
+      "title": "Perang Dingin di Balik Sofa Empuk",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.164869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sosis.md",
+      "title": "Sosis dan Diplomasi: Sebuah Kompetisi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.165362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Sprei.md",
+      "title": "Perang Sprei dan Kebijakan Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.165843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Susu-Kaleng.md",
+      "title": "Perebutan Takhta Susu Kaleng di Negeri Kementrian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.165843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Tanaman-hias.md",
+      "title": "Kompetisi Tanaman Hias dan Kejatuhan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.166844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.166844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Teh-Hijau.md",
+      "title": "Perang Dingin Kementerian dan Daun Teh Hijau",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.166844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Telur-Asin.md",
+      "title": "Perang Telur Asin Antar Kementerian dan Krisis Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.168310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Tempe-Bacem.md",
+      "title": "Bacem Diplomasi di Meja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.169585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Terompet.md",
+      "title": "Kementerian Terompet dan Simfoni Kompetitif",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.169585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Topi-Jerami.md",
+      "title": "Politik Topi Jerami dan Perseteruan Masakan Tak Terlihat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.170776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Uang-receh.md",
+      "title": "Perang Receh di Gedung Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.170776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng dalam Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.171777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Wortel.md",
+      "title": "Perang Wortel: Drama Antar Kementerian yang Tak Terbayangkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.172235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-Yoghurt.md",
+      "title": "Perang Dingin Yoghurt Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.172235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-action-figure.md",
+      "title": "Perang Rahasia di Balik Meja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.173237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-akrobat.md",
+      "title": "Lomba Akrobatik Antar Kementerian yang Berakhir di Udara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.173237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-akuarium.md",
+      "title": "Pertempuran Epik Kementerian dan Akuarium Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.173237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-album-foto.md",
+      "title": "Album Foto dan Perseteruan Abadi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.174575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-alien-miskroskopis.md",
+      "title": "Pertempuran Sekretariat: Alien, Birokrasi, dan Kertas Kerja Tak Berujung",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.175016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-alternatif-dari-internet.md",
+      "title": "Perang Dingin Antara Kementerian dan Internet Alternatif",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.175016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-alun-alun.md",
+      "title": "Alun-Alun Strategis dan Kompetisi Dua Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.175925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-alur-cerita.md",
+      "title": "Perang Sendok Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.176456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-anggota-DPR.md",
+      "title": "Musyawarah Besar Rapat Anggaran dan Kompetisi Mendayung",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.177459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-angin-ribut.md",
+      "title": "Perebutan Angin Ribut di Tengah Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.177459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-angin.md",
+      "title": "Angin yang Membawa Kebijakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.178563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-anjing-laut.md",
+      "title": "Perang Dingin Kementerian dan Anjing Laut Republik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.178563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-arsip-digital.md",
+      "title": "Perang Arsip Digital dan Kementerian dengan Ego Besar",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.178563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Penghapusan Stempel Karet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.179991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-asam-cuka.md",
+      "title": "Pertarungan Asam Cuka di Lantai Kabinet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.179991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-asuransi-yang-tidak-umum.md",
+      "title": "Kementerian Pemberdayaan Jamur dan Asuransi Anti Basah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.180855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-audisi-superhero.md",
+      "title": "Kompetisi Besar Superhero Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.180855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-awan-mendung.md",
+      "title": "Langit Birokrasi yang Mendung",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.181857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ayam-goreng.md",
+      "title": "Ayam Goreng dan Perang Dingin Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.182270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-badai-salju.md",
+      "title": "Pertempuran Fisik dan Psikologis di Tengah Salju",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.182270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bajak-laut.md",
+      "title": "Bajak Laut dan Birokrasi yang Berlayar Gelap",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.183272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-baju-baru.md",
+      "title": "Kompetisi Mode Antar Kementerian dan Kasus Baju yang Tidak Terlihat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.183272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-baju-bekas.md",
+      "title": "Pergulatan Kementerian dan Baju Bekas yang Menggegerkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.184414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-baju-hazmat.md",
+      "title": "Perang Hazmat di Gedung Administrasi Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.184414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bakso.md",
+      "title": "Perang Bakso Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.185416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-balsem-gosok.md",
+      "title": "Kompetisi Balsem Gosok Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.185416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-banjir.md",
+      "title": "Kompetisi Gemilang di Tengah Genangan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.186446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perang Rahasia Mangkuk Anti-Mangkuk",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.186446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-barang-retro.md",
+      "title": "Kompetisi Retro Nasional dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.187727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-barang-teraneh-yang-dijual-online.md",
+      "title": "Perang Gelas Antigravitasi dan Kursi Pemijat Singa",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.187727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bayangan.md",
+      "title": "Pertempuran Strategi Tepat Bayangan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.189100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bedak-talkum.md",
+      "title": "Kompetisi Bedak Talkum Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.189100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bekal-makanan.md",
+      "title": "Kompetisi Bekal Makan Siang dalam Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.190301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bekal-piknik.md",
+      "title": "Piknik Strategis dan Sengketa Salad Kentang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.190301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-belalang.md",
+      "title": "Kompetisi Epik Belalang Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.191694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-belanja-bulanan.md",
+      "title": "Perang Diskon Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.191694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Kosmik Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.192823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-berenang.md",
+      "title": "Kolam Renang dan Politik yang Berdesakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.193826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-berita-dunia.md",
+      "title": "Kementerian Perpecahan dan Berita Dunia yang Meresahkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.193826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-berjalan-mundur.md",
+      "title": "Kementerian Berjalan Mundur dan Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.193826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-berkedip.md",
+      "title": "Kompetisi Berkedip Kementerian: Sebuah Drama Tanpa Mata Kering",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.194826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-berkemah.md",
+      "title": "Perkemahan Strategis di Tengah Hutan Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.194826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-berkeringat.md",
+      "title": "Kompetisi Berkeringat Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.196020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-berlari.md",
+      "title": "Sprint Lintas Kementerian dan Misteri Sepatu Lari",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.196020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bernyanyi.md",
+      "title": "Kompetisi Karaoke Antar Kementerian yang Meledak",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.196020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bersih-bersih-mingguan.md",
+      "title": "Pertempuran Sapu Lantai: Kisah Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.197490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bersin.md",
+      "title": "Pertemuan Rahasia dan Bersin yang Mengguncang Republik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.197490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-beruang.md",
+      "title": "Beruang Sebagai Solusi Multikementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.198798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bicara-cepat.md",
+      "title": "Kompetisi Antara Kementerian dan Kompetisi Paling Serius Sepanjang Masa",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.198798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bintang-jatuh.md",
+      "title": "Kompetisi Antariksa dan Sebuah Bintang Jatuh",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.198798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bintang-laut.md",
+      "title": "Strategi Rahasia dalam Diplomasi Bawah Laut",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.200216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-biografi.md",
+      "title": "Lomba Biografi Nasional dan Drama Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.200216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bioluminescence.md",
+      "title": "Konspirasi Cahaya di Balik Lomba Antarkementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.201562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-biskuit.md",
+      "title": "Perang Biskuit di Koridor Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.201562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bisnis-kripto-abal-abal.md",
+      "title": "Tarik Ulur, Tarik Uang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.202736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik Antar Kementerian yang Nyaris Membawa Negara ke Tepi Kehancuran",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.202736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-bonus-pembelian.md",
+      "title": "Strategi Bonus Pembelian dan Kementerian yang Saling Sikut",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.204231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-buah-ara.md",
+      "title": "Perang Dingin Buah Ara di Koridor Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.204231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-buah-labu.md",
+      "title": "Konspirasi Labu di Balik Layar Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.205244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-buah-segar.md",
+      "title": "Perang Jeruk dan Stroberi: Pertempuran Kementerian yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.205244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-budaya-amerika-americana.md",
+      "title": "Kementerian Hotdog dan Dinasti Donat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.206283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-budaya-jepang.md",
+      "title": "Samurai Sosialisasi dan Menteri yang Melampaui Etiket",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.206283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-budaya-mesir-kuno.md",
+      "title": "Firaun, Kementerian, dan Misteri Piringan Papirus",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.206283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-budaya-mesopotamia-kuno.md",
+      "title": "Intrik Kementerian dan Tablet Tanah Liat Mesopotamia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.207310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-budaya-viking.md",
+      "title": "Pertempuran Hebat antara Kementerian dan Viking",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.207310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Menyelesaikan Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.208336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-bulan-purnama.md",
+      "title": "Strategi Kementerian dalam Kompetisi Purnama",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.208336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-burung-bangau.md",
+      "title": "Bangau Diplomatik dan Kompetisi Antar Kementerian yang Tak Terelakkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.209363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-burung-merak.md",
+      "title": "Konflik Birokrasi di Balik Festival Warna-Warni Merak",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.209363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-burung-merpati-pos.md",
+      "title": "Perang Dingin Kementerian dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.210698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-burung-pemakan-bangkai.md",
+      "title": "Burung, Birokrasi, dan Bangkai: Sebuah Drama Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.210698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-burung-unta.md",
+      "title": "Kompetisi Burung Unta dan Kementerian Paling Ambisius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.211699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-cabai.md",
+      "title": "Perang Cabai: Kisah Persaingan Pedas Dua Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.211699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-catatan-kecil.md",
+      "title": "Catatan Kecil yang Mengundang Perang Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.212979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-cegukan.md",
+      "title": "Cegukan yang Mengguncang Kabinet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.213650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perebutan Cincin Anggaran di Kementerian Paling Absurd",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.213650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-cerita-pendek.md",
+      "title": "Kebijakan Sendok di Negeri yang Ribet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.214651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-cerobong-asap.md",
+      "title": "Kompetisi Asap dan Ego di Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.214651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Kementerian yang Tak Terkendali",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.214651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-danau.md",
+      "title": "Danau Strategis dan Perang Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.215992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-daur-ulang.md",
+      "title": "Tempat Sampah Super Strategis dan Persaingan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.217017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-desain-font.md",
+      "title": "Perang Font Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.217017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-desain-logo.md",
+      "title": "Perang Logo di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.218096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-dinding-tembok.md",
+      "title": "Persaingan Kementerian dan Misteri Dinding Tembok",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.218096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-donasisumbangan.md",
+      "title": "Lelang Donasi Paling Ambigu di Dunia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.219269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-dosen-filsafat.md",
+      "title": "Kompetisi Sepiring Ideologi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.219269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-drama-berseri.md",
+      "title": "Operasi Rapat Rahasia di Ruang Tanpa Jam",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.220271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-drama-sekolah.md",
+      "title": "Persaingan Kementerian dalam Audisi Drama Sekolah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.220271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-drum-alat-musik.md",
+      "title": "Kompetisi Drum Antar Kementerian dan Konspirasi Suara Gemuruh",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.220271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ekonomi-global.md",
+      "title": "Ketika Kementerian Persuteraan dan Kementerian Pangan Bertarung di Meja Sarapan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.221767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-ensiklopedia.md",
+      "title": "Perang Besar Kementerian dan Ensiklopedia Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.222252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-es-krim.md",
+      "title": "Diplomasi Es Krim di Tengah Persaingan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.222252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-es-teh.md",
+      "title": "Pertempuran Es Teh Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.223255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-etalase-toko.md",
+      "title": "Persaingan Kementerian dan Etalase Toko yang Meletihkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.223255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-fairytaledongeng.md",
+      "title": "Kompetisi Kementerian dan Putri Tidur yang Kelewat Lama",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.224401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-fans-club.md",
+      "title": "Kompetisi Besar Antara Kementerian dan Fans Club",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.224401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-fenomena-pasang-surut.md",
+      "title": "Kompetisi Gelombang Pasang di Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.225403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-film-berbiaya-murah.md",
+      "title": "Kementerian dan Balapan Film Epik Murah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.225403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-film-kartun.md",
+      "title": "Kartun Nasional dan Konspirasi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.225403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-firaun-mesir.md",
+      "title": "Intrik Birokrasi di Balik Piramida",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.226698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-fosil.md",
+      "title": "Fosil, Kolusi, dan Kompetisi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.226698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-funitur-jenis-baru.md",
+      "title": "Kursi Pintar dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.227584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-galaksi-bintang.md",
+      "title": "Kompetisi Lintas Kementerian dan Galaksi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.228096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-game-komputer.md",
+      "title": "Strategi Pixel dan Politik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.228096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-gang-kecil.md",
+      "title": "Rivalitas dalam Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.229099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-garam-himalaya.md",
+      "title": "Perang Garam Himalaya di Balik Layar Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.229490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gas-mulia.md",
+      "title": "Duel Kementerian dan Konspirasi Gas Mulia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.229490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gaun-malam.md",
+      "title": "Ketegangan di Balik Lomba Gaun Malam Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.230491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gaya-hidup-alternatif.md",
+      "title": "Pertempuran Kementerian dan Revolusi Gaya Hidup Ultraminimalis",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.230491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gaya-potongan-rambut.md",
+      "title": "Kompetisi Rambut Kebijakan Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.231498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gedung-bertingkat.md",
+      "title": "Perang Puncak Gedung yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.231498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gelembung-sabun.md",
+      "title": "Perang Sabun Nasional: Kekacauan yang Harum",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.232612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-geografi.md",
+      "title": "Tentang Pertempuran Epik Kementerian dan Geografi yang Membingungkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.232612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-gerakan-lambat.md",
+      "title": "Perlombaan Super Lambat Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.233650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Intrik Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.233650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-gerimis.md",
+      "title": "Gerimis di Tengah Ketegangan Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.234661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gitar.md",
+      "title": "Pertempuran Akbar Kementerian dan Gitar Misterius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.234661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kompetisi Golf Paling Serius di Dunia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.235674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-gosip-selebriti.md",
+      "title": "Balada Menteri dan Dunia Hiburan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.235674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-gunung-berapi.md",
+      "title": "Gunung Berapi dan Balada Kementerian yang Haus Prestasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.236967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-halilintar.md",
+      "title": "Badai Halilintar dan Sekretariat yang Tidak Siap",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.236967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-halte-bus.md",
+      "title": "Perang Dingin Kementerian dan Halte Bus",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.237969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-hantu.md",
+      "title": "Hantu di Tengah Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.238367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-harapan.md",
+      "title": "Perjuangan Hidup dan Mati Demi Jargon yang Tepat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.238909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-harmonika.md",
+      "title": "Harmoni Kementerian dan Harmonika",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.238909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-harta-karun.md",
+      "title": "Harta Karun dan Kementerian yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.239911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-helm.md",
+      "title": "Helm Kebijakan Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.239911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-hewan-purba.md",
+      "title": "Kompetisi Fosil dan Dinosaurus Palsu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.239911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-hujan-es.md",
+      "title": "Perang Hujan Es di Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.241276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-hukum-fisika.md",
+      "title": "Kompetisi Gravitasi Nasional: Ketika Hukum Fisika dan Birokrasi Bertabrakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.241276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-huruf-huruf-baru-di-alfabet.md",
+      "title": "Perang Dingin Kementerian Bahasa dan Kementerian Simbol Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.241276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-hutan-lebat.md",
+      "title": "Hutan Lebat dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.242666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-hutan-yang-lebat.md",
+      "title": "Kompetisi Hutan: Kementerian vs Akal Sehat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.242666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ikan-asin.md",
+      "title": "Perang Dingin Ikan Asin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.243668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-ikan-hias.md",
+      "title": "Pertempuran Epik dalam Akuarium Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.243668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ikan-hiu.md",
+      "title": "Hiu dan Kementerian yang Bertikai",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.243668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ikan-mas.md",
+      "title": "Perang Dingin Kementerian dan Misteri Kolam Ikan Mas",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.245073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-isi-dompet.md",
+      "title": "Perang Strategi di Meja Bundar Kebijakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.245073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-isi-kulkas.md",
+      "title": "Musyawarah Besar Antar Kementerian dan Sepotong Ayam Beku",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.245073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-isyarat-tangan.md",
+      "title": "Kode Rahasia Jempol Menteri",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.246075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-iuran-warga.md",
+      "title": "Kompetisi Kementerian dan Iuran Warga yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.246075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-jalan-buntu.md",
+      "title": "Kompetisi Mewarnai Proyek Nasional yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.247368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-jasa-pencucian.md",
+      "title": "Perang Dingin Laundry Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.248471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-jejak-kaki.md",
+      "title": "Jejak Misterius di Koridor Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.249045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-joged-dangdut.md",
+      "title": "Kompetisi Joged Kebijakan Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.249045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-junk-food.md",
+      "title": "Perang Burger di Balik Meja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.250380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kabut-tebal.md",
+      "title": "Kabut Tebal dan Kementerian yang Tak Kunjung Sepakat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.250380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kacamata-baca.md",
+      "title": "Kacamata Baca dan Persekongkolan Dua Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.251380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kacamata.md",
+      "title": "Kacamata Kebijakan dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.251380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Kementerian dan Duka Tinta Tak Terbaca",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.252382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kamus.md",
+      "title": "Pertempuran Menteri dan Kamus yang Tidak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.252961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kantin-sekolah.md",
+      "title": "Ketika Kementerian dan Kantin Sekolah Bertarung di Balik Nasi Goreng",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.252961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kantong-baju.md",
+      "title": "Kantong Baju dan Seminar Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.252961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kapal-karam.md",
+      "title": "Kompetisi Kementerian dan Kapal Misterius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.254384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kapal-pesiar.md",
+      "title": "Perang Dingin di Lautan Tropis",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.254740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kapal-selam.md",
+      "title": "Kompetisi Submarin Nasional dan Drama Dua Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.254740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-karakter-NPC.md",
+      "title": "Perang Sosis Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.255742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kaset-pita.md",
+      "title": "Perang Kaset Pita: Revolusi Birokrasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.255742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-keadaan-distopia.md",
+      "title": "Persaingan Sengit Antara Kementerian Roti dan Kementerian Mentega",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.256558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-keadaan-utopia.md",
+      "title": "Kompetisi Utopis Antar Kementerian yang Hampir Membawa Kiamat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.256558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kebahagiaan.md",
+      "title": "Kompetisi Bahagia Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.257560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kebijakan-pajak-baru.md",
+      "title": "Strategi Pajak yang Terjebak dalam Pusaran Teh",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.257560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kebingungan.md",
+      "title": "Ketika Kementerian Pertanian dan Transportasi Beradu di Meja Kantin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.257560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kebosanan.md",
+      "title": "Kompetisi Membosankan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.258997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kebun-sayur.md",
+      "title": "Kaleidoskop Perseteruan: Kementerian dan Kebun Sayur",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.258997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kecambah.md",
+      "title": "Konspirasi Kecambah Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.258997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kedinginan.md",
+      "title": "Perang Dingin di Kantor Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.260306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kegalauan.md",
+      "title": "Kementerian Galau dan Perang Kursi Rahasia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.260306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kegiatan-merambah-pantai.md",
+      "title": "Perlombaan Besar Merambah Pantai Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.261308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kehabisan-persediaan.md",
+      "title": "Perang Kosong Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.261308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kehausan.md",
+      "title": "Kementerian dan Pertempuran Absurditas Cair",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.262406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kehidupan-santai.md",
+      "title": "Kompetisi Santai Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.262406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kekenyangan.md",
+      "title": "Kompetisi Makan Besar di Kementerian Paling Ambisius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.263408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kelaparan.md",
+      "title": "Perang Sereal Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.263408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kelelawar.md",
+      "title": "Kelelawar Kritis di Tengah Perang Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.264628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kelomanghermit-crab.md",
+      "title": "Perang Kelomang di Ruang Rapat Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.264628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kendang-alat-musik.md",
+      "title": "Perang Kendang di Balik Meja Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.266043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kepanasan.md",
+      "title": "Kementerian Panas dan Kementerian Dingin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.266043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kepiting.md",
+      "title": "Kepiting dan Politik: Sebuah Kronik yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.267061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perang Dingin Kerang: Episode Kementerian Laut dan Kementerian Pariwisata",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.267061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-keripik.md",
+      "title": "Perang Keripik Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.268064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kerupuk.md",
+      "title": "Pertempuran Besar Kerupuk Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.268064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kesepian.md",
+      "title": "Persaingan Kementerian dan Rahasia Keheningan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.268878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kisah-petualangan.md",
+      "title": "Petualangan Heboh di Tengah Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.268878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kliping-berita.md",
+      "title": "Skandal Kliping Berita dan Pertempuran Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.269879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-koboi.md",
+      "title": "Duel di Padang Anggaran",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.269879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-koleksi-perangko.md",
+      "title": "Perangko dan Politik Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.270759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kombinasi-warna.md",
+      "title": "Perang Warna Kementerian: Sebuah Drama Cat yang Berlebihan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.270759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-komputer-kuantum.md",
+      "title": "Ketika Kementerian dan Komputer Kuantum Beradu Strategi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.270759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kopi-instan.md",
+      "title": "Kopi Instan dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.272067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kosmetik.md",
+      "title": "Perang Kosmetik di Kabinet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.272599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kota-bawah-tanah.md",
+      "title": "Perang Licik Dua Kementerian di Balik Kota Bawah Tanah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.272599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kriteria-barang-mewah.md",
+      "title": "Perang Sendok Emas dan Piringan Berlian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.273601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kuda-terbang.md",
+      "title": "Kuda Terbang yang Membawa Reformasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.273601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kuliner-ekstrim.md",
+      "title": "Perang Rendang: Kisah Epik Kompetisi Kuliner Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.274404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-kunang-kunang.md",
+      "title": "Revolusi Cahaya di Tengah Politik Gelap",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.274981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kura-kura.md",
+      "title": "Perang Dingin Kementerian dan Kura-Kura Perdagangan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.274981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan Nasional yang Diperebutkan Semua Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.276070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lagu-pengantar-tidur.md",
+      "title": "Kompetisi Lantunan Lembut Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.276070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lampu-hemat-energi.md",
+      "title": "Perang Lampu di Koridor Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.276070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-lapangan-kosong.md",
+      "title": "Kompetisi Megah di Lapangan Kosong",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.277511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lauk-pauk.md",
+      "title": "Pertarungan Ganas di Balik Piring Nasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.277511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-laut-dalam.md",
+      "title": "Kompetisi Laut dalam dan Teka-Teki Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.277511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lelucon.md",
+      "title": "Kompetisi Sandwich Nasional yang Penuh Intrik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.278891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lemari-besi.md",
+      "title": "Intrik Menteri dan Lemari Besi yang Terlupakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.278891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-libur-panjang.md",
+      "title": "Perang Libur Panjang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.280340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.280340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lukisan-abstrak.md",
+      "title": "Duel Seni di Koridor Kekuasaan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.281450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lukisan-gua.md",
+      "title": "Kompetisi Megah tentang Lukisan Gua",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.282454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lumba-lumba.md",
+      "title": "Lumba-Lumba, Kementerian, dan Kompetisi Paling Tak Masuk Akal Sepanjang Sejarah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.282454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-lupa.md",
+      "title": "Pertemuan Rahasia yang Terlalu Rahasia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.283459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-makan.md",
+      "title": "Perang Nasi Goreng Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.283459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-makanan-fermentasi.md",
+      "title": "Perebutan Kejayaan Tempe di Kancah Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.284461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mandi.md",
+      "title": "Perang Sabun Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.284461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-manusia-masa-depan.md",
+      "title": "Lomba Sepatu Anti-Seret Kementerian Masa Depan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.284461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-manusia-purba.md",
+      "title": "Peraturan Baru, Persaingan Lama",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.285793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-marketing.md",
+      "title": "Strategi Pemasaran Kementerian Keseleo",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.285793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-martabak.md",
+      "title": "Martabak Diplomasi dan Kementerian yang Berperang Dingin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.286795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mata-uang-kuno.md",
+      "title": "Perang Dingin Kementerian dan Dinar Kuno",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.286795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-matahari-terbenam.md",
+      "title": "Pertempuran Senja di Gedung Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.286795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-matahari-terbit.md",
+      "title": "Pertempuran Fajar: Kementerian vs. Matahari",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.288184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-matematika.md",
+      "title": "Persaingan Sengit Kementerian Pendidikan dan Kementerian Perdagangan dalam Perhitungan Teorema Kacang Polong",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.288184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-memasak.md",
+      "title": "Kompetisi Ravioli dan Revolusi Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.289438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-membaca-terbalik.md",
+      "title": "Kasus Misterius Buku Panduan Terbalik di Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.289438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-membaca.md",
+      "title": "Pertempuran Buku Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.289438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mengantuk.md",
+      "title": "Kantor Tengah Malam dengan Kompetisi Kantuk Abadi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.290438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mengetik.md",
+      "title": "Perang Keyboard di Lantai Lima",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.290438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-menguap-ngantuk.md",
+      "title": "Ketika Menguap Menjadi Senjata Diplomatik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.291610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mental-baja.md",
+      "title": "Kompetisi Pegawai Negeri dengan Mental Baja",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.291610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mikroskop.md",
+      "title": "Pertempuran Epik Kementerian dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.292613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-mimpi-buruk.md",
+      "title": "Kementerian Luar Biasa dan Kompetisi Mimpi Buruk Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.292613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-mimpi.md",
+      "title": "Pertempuran Mimpi dan Regulasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.292613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Miniatur di Balik Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.293994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-minuman-non-alkohol.md",
+      "title": "Kompetisi Absurditas: Kementerian dan Segelas Air Jeruk",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.293994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-minuman-soda.md",
+      "title": "Kompetisi Soda Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.293994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-minyak-angin.md",
+      "title": "Aroma Kompetisi Minyak Angin Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.295293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-monitor-CRT-hitam-putih.md",
+      "title": "Lomba Besar Monitor CRT Hitam Putih di Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.295293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-msg-monosodium-glutamat.md",
+      "title": "MSG dan Kementerian yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.296295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-mumi-mesir.md",
+      "title": "Kompetisi Kementerian dan Misteri Mumi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.296295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-musik-instrumental.md",
+      "title": "Sonata Kacau di Balik Layar Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.297305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-musim-gugur.md",
+      "title": "Perang Dedaunan dan Anggaran Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.298572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-nada-musik.md",
+      "title": "Simfoni Birokrasi: Persaingan Nada Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.298572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-nafsu-makan.md",
+      "title": "Perang Sendok di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.299575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-nasi.md",
+      "title": "Perang Nasi di Tingkat Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.299575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-naskah-kuno.md",
+      "title": "Naskah Kuno dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.300578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-nelayan.md",
+      "title": "Perang Sengit Kementerian Melawan Nelayan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.300578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-nostalgia.md",
+      "title": "Nostalgia Lintas Kementerian dan Kompetisi Kudapan Kenangan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.301930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-novel-klasik.md",
+      "title": "Kompetisi Rahasia di Balik Novel-novel Klasik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.301930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Rahasia Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.302933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-obat-nyamuk.md",
+      "title": "Konferensi Nasional Obat Nyamuk dan Insiden Aroma Lavender",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.302933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-olahraga-tinju.md",
+      "title": "Tinju dan Kebijakan: Laga Sengit di Balik Layar",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.302933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-otak-yang-cerdas.md",
+      "title": "Strategi Epik Dalam Perebutan Kuasa Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.304247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Lumba Siput Nasional dan Kebijakan yang Licin",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.304247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-papan-reklame.md",
+      "title": "Persaingan Kreatif Kementerian dan Papan Reklame yang Memusingkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.305249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-paracetamol.md",
+      "title": "Kompetisi Resmi Rapat Paracetamol Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.305779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pasar-tradisional.md",
+      "title": "Pasar Tradisional Diplomatik dan Kementerian Perdagangan Tanpa Batas",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.306287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pedang-plastik.md",
+      "title": "Duel Pedang Plastik: Drama di Lantai Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.306287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pejalan-kaki.md",
+      "title": "Sepatu Hak Tinggi dan Kebijakan yang Tergelincir",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.306287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pelangi-sore.md",
+      "title": "Kompetisi Pelangi Sore dan Kasus Tenda Kebijakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.307659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pembaca-berita.md",
+      "title": "Perang Mikrofon yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.307659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-penemuan-bersejarah.md",
+      "title": "Rahasia Fosil Sendok Kuno dan Perang Dingin Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.308683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pengetahuan-trivia.md",
+      "title": "Kompetisi Trivia Akbar Kementerian untuk Memperebutkan Mesin Kopi Kantor",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.308683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-penggemukan-ternak.md",
+      "title": "Kompetisi Antar Kementerian dan Revolusi Diet Sapi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.309709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-penghuni-apartemen.md",
+      "title": "Kompetisi Kementerian dan Perang Besar di Apartemen Taman Angkasa",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.309709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-penghuni-gua.md",
+      "title": "Gua, Kementerian, dan Kekacauan Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.310745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-penjual-kaki-lima.md",
+      "title": "Perang Sosis dan Regulasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.310745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-penyakit-karangan.md",
+      "title": "Kompetisi Nasional Penyakit Paling Kreatif",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.312013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-penyu.md",
+      "title": "Penyu dalam Kabinet dan Kompetisi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.312013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perang-makanan.md",
+      "title": "Strategi Rahasia Piring dan Sendok",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.313024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perayaan-tahun-baru.md",
+      "title": "Perseteruan Kementerian dan Kembang Api Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.314036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perbaikan-jalan.md",
+      "title": "Jalanan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.314549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perbaikan-rumah.md",
+      "title": "Skandal Pemberantasan Rayap dan Kompetisi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.314549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Kementerian dan Jalan Tak Berujung",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.315498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perikanan.md",
+      "title": "Perang Dingin Ikan dan Data",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.316434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-perisa-makanan-buatan.md",
+      "title": "Aroma Persaingan di Kementerian Rasa",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.317019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perjalaman-antariksa.md",
+      "title": "Kompetisi Antar-Kementerian Menuju Planet Paling Membosankan di Galaksi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.317019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perjalanan-darat.md",
+      "title": "Balap Sepeda Lipat Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.318039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-perjalanan-laut.md",
+      "title": "Perahu Kementerian dan Kompetisi Mengocok Gelombang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.318409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-perjalanan-udara.md",
+      "title": "Kementerian Angin dan Kementerian Langit: Pertarungan di Udara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.318409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-permainan-kartu.md",
+      "title": "Kartu Strategi dan Kementerian yang Terlalu Serius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.319412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-permainan-sulap.md",
+      "title": "Pertempuran Kementerian dan Pesulap yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.319412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-permainan-ular-tangga.md",
+      "title": "Kementerian dan Ular Tangga: Krisis di Ruang Rapat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.320249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-permen-coklat.md",
+      "title": "Perang Coklat dalam Koridor Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.320249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-permen-rasa-baru.md",
+      "title": "Pertempuran Permen di Tengah Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.321251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-persilangan-hewan-antar-spesies.md",
+      "title": "Kompetisi Ayam Bebek Super di Lembaga Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.321251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perang Dingin Kementerian dan Pohon Pisang Tomat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.321251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pesawat-antik.md",
+      "title": "Deru Mesin dan Intrik di Langit Politik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.322710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pesta-tidak-jelas.md",
+      "title": "Ketika Kementerian Bertarung dan Pesta Berantakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.322710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-peta-dunia.md",
+      "title": "Kompetisi Kartografi Kementerian dan Insiden Peta Dunia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.323526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-petir-menyambar.md",
+      "title": "Lomba Petir Nasional yang Terlupakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.323526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-piano.md",
+      "title": "Sonata Kompetisi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.324467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pikiran.md",
+      "title": "Duel Epik Antara Kementerian Pikiran dan Kementerian Tubuh",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.324467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pintu-gerbang.md",
+      "title": "Perang Dingin Kementerian dan Pintu Gerbang yang Merajuk",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.325469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-piring-terbang.md",
+      "title": "Kementerian, Piring Terbang, dan Kompetisi yang Tak Terbayangkan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.325469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pisau.md",
+      "title": "Duel Pisau dan Kebijakan: Sebuah Drama Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.325469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pistol-air.md",
+      "title": "Duel Basah di Lapangan Demokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.326917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pizza.md",
+      "title": "Pizza Diplomasi dan Perang Wacana Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.328051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-plester-luka.md",
+      "title": "Kompetisi Plester Luka Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.329056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pohon-tertinggi.md",
+      "title": "Kementerian Pohon dan Kegagalan Monumen Hijau",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.329681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-politik-nasional.md",
+      "title": "Pertempuran Sendok Emas di Jantung Politik Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.329681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-pomade.md",
+      "title": "Intrik Pomade dan Aroma Kenegaraan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.330715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-poster-pengumuman.md",
+      "title": "Poster Misterius di Tengah Perang Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.330715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-printer-makanan-3D.md",
+      "title": "Perang Snek Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.331739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-procrastination.md",
+      "title": "Kompetisi Piala Penundaan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.331739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-protein-shake.md",
+      "title": "Pertarungan Protein Shake Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.332772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-pupuk-kandang.md",
+      "title": "Intrik Antar Kementerian dan Perang Pupuk Kandang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.332772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-putri-duyung.md",
+      "title": "Operasi Rahasia Kementerian Laut dan Kementerian Pariwisata",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.333800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rakit.md",
+      "title": "Rakit Diplomasi dan Perang Daun Pisang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.333800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rambu-lalu-lintas-baru.md",
+      "title": "Pertempuran Rambu Lalu Lintas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.334827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-rambut-palsu.md",
+      "title": "Intrik Rambut Palsu di Balik Lembaran Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.334827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ramuan-minuman.md",
+      "title": "Kompetisi Brewmocracy di Balik Layar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.334827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ransum-makanan.md",
+      "title": "Kompetisi Ransum Nasional: Ketika Kementerian Bertarung di Meja Makan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.335855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rasa-malas.md",
+      "title": "Perang Dingin Mesin Kopi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.335855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-rasa-penasaran.md",
+      "title": "Konspirasi Kopi Nasional: Sebuah Misteri Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.337215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-rasi-bintang.md",
+      "title": "Konferensi Kosmik dan Kekacauan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.337215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rawa-yang-seram.md",
+      "title": "Konflik Rawa dan Kementerian yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.338217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rejeki-nomplok.md",
+      "title": "Kotak Misterius di Tengah Persaingan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.338620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-reklamasi-pantai.md",
+      "title": "Drama Pantai dan Rivalitas Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.338620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-rempah-rempah.md",
+      "title": "Perang Bumbu Terpendam di Tengah Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.339622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rental-kendaraan-aneh.md",
+      "title": "Perang Dingin di Balik Sewa Kendaraan Berbahan Dasar Singkong",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.339622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-resep-nenek.md",
+      "title": "Pertempuran Resep Nenek dalam Arena Kebijakan Negara",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.339622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-restoran.md",
+      "title": "Perang Sendok dan Garpu di Lorong Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.341005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-ribuan-akun-gmail.md",
+      "title": "Kompetisi Nasional Perburuan Sandi Misterius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.341005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-robot.md",
+      "title": "Kementerian Robotik dan Perjuangan untuk Stempel Kebijakan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.341005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-rumah-kosong.md",
+      "title": "Diplomasi di Lorong Berdebu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.342807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-rusa.md",
+      "title": "Rusa-Rusa dan Revolusi Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.343311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sambal-pedas.md",
+      "title": "Sambal Diplomasi: Pertempuran Pedas Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.343311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Epik di Koridor Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.344392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sarung-tangan.md",
+      "title": "Perang Sarung Tangan di Balik Meja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.345418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-science-fiction.md",
+      "title": "Perang Serius di Balik Pengembangan Koper Anti-Gravitasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.345418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-sejarah.md",
+      "title": "Kompetisi Arkeologi Antar Kementerian yang Absurd",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.345418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sekolah-bagi-calon-supervillain.md",
+      "title": "Kompetisi Paling Tidak Etis di Negeri: Mencari Supervillain Terbaik",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.346880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-selfie.md",
+      "title": "Perang Selfie Kementerian: Sebuah Skandal Penuh Pixel",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.346880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-semak-belukar.md",
+      "title": "Perang Kepentingan dan Semak Belukar Misterius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.347883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-semboyan-perusahaan.md",
+      "title": "Kompetisi Besar Antar Kementerian dan Filosofi \"Selalu Ada Solusi\"",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.348273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-senapan-mainan.md",
+      "title": "Perang Senapan Air di Kompleks Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.348273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-seniman-jalanan.md",
+      "title": "Perang Dinding dan Aspal: Sebuah Drama Absurd",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.349274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sepatu-berhak-tinggi.md",
+      "title": "Duel Lantai Marmer: Lomba Hak Tinggi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.349274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda Antar Kementerian yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.350275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sepeda-onthel.md",
+      "title": "Perang Sepeda Onthel di Jalanan Ibukota",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.350684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-serangan-hama.md",
+      "title": "Perang Rayap Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.350684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-serangga.md",
+      "title": "Operasi Rahasia Koloni Semut dan Persaingan Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.351686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-siaran-radio.md",
+      "title": "Perang Frekuensi: Narasi Radio dan Kementerian yang Berebut Gelombang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.351686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sinar-laser.md",
+      "title": "Perang Laser di Balik Lobi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.352497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-singkongubi.md",
+      "title": "Perang Singkong di Lantai Tiga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.352497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sinyal-asap.md",
+      "title": "Pertempuran Epik di Langit Biru: Kementerian Versus Sinyal Asap",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.352497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sirkus.md",
+      "title": "Perang Sirkus di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.353966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sistem-operasi-DOS.md",
+      "title": "Perang Dingin di Ruang Server Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.353966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-sketsa-wajah.md",
+      "title": "Kehebohan Kompetisi Antar Kementerian dan Sketsa Wajah Misterius",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.353966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-skripsi-mahasiswa.md",
+      "title": "Perang Skripsi: Konflik Abadi Antara Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.355594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-soto-jenis-baru.md",
+      "title": "Perang Soto Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.355594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sound-effects.md",
+      "title": "Kompetisi Akbar Kementerian dan Orkestra Suara yang Gagal Total",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.355594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-spidol-warna.md",
+      "title": "Kompetisi Spidol Warna di Balik Meja Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.357034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-studi-tur-murid-murid-SD.md",
+      "title": "Kompetisi Studi Tur Teraneh Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.357034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-suara-atau-jejak-hewan.md",
+      "title": "Kementerian Sapi dan Jejak Misterius di Taman Nasional",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.358051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-suara-bising.md",
+      "title": "Kompetisi Akustik Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.358051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-suara-jangkrik.md",
+      "title": "Pertempuran Jangkrik di Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.359053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-sumber-energi.md",
+      "title": "Menteri dan Api yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.359053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-sumpit.md",
+      "title": "Perang Sumpit di Gedung Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.360551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-sungai.md",
+      "title": "Persaingan Sungai dan Kementerian yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.361181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-sunyi-senyap.md",
+      "title": "Perang Senyap di Gedung Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.361181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-supermarket.md",
+      "title": "Perang Diskon dan Kebijakan: Kementerian vs Supermarket",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.362163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-supernova-bintang.md",
+      "title": "Kompetisi Celestial dan Kementerian Terpadu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.362670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-surat-dalam-botol.md",
+      "title": "Perang Kementerian dan Rahasia Botol Mengapung",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.363181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-surplus-panen.md",
+      "title": "Panen Berlimpah dan Kementerian yang Bertikai",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.363181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-suvenir-wisata.md",
+      "title": "Strategi Gila-Gilaan Kementerian dan Sabun Bentuk Komodo",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.363181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-taman-bunga-liar.md",
+      "title": "Birokrasi dan Bunga Liar",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.364641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tambak-ikan.md",
+      "title": "Perang Dingin di Tambak Gurami",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.364641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Konferensi Kementerian yang Mematikan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.365642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanaman-langka.md",
+      "title": "Botani Politik dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.366045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Perang Daun Hijau: Kisah Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.366045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanda-baca-tambahan.md",
+      "title": "Kompetisi Tanda Baca Nasional yang Nyaris Menghancurkan Pemerintahan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.367010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tanda-tangan.md",
+      "title": "Perang Tanda Tangan dan Konspirasi Stempel Silang",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.367010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tarian-hujan.md",
+      "title": "Tarian Hujan di Tengah Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.368330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-tas-belanja.md",
+      "title": "Tas Belanja dan Konspirasi Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.368330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tata-bahasa.md",
+      "title": "Perang Tata Bahasa: Pertempuran Epik Antara Kementerian Bahasa dan Kementerian Inovasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.368330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-teka-teki.md",
+      "title": "Duel Besar Anggaran dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.369718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-telegram.md",
+      "title": "Telegram Rahasia dan Kompetisi Kementerian yang Tak Tertandingi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.369718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-telepati.md",
+      "title": "Pertarungan Pikiran di Balik Rapat Anggaran",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.370720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-telur-mata-sapi.md",
+      "title": "Pertempuran Epik untuk Telur Mata Sapi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.371165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tenaga-nuklir.md",
+      "title": "Nuklir untuk Semua dan Semua untuk Nuklir",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.371165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-teropong.md",
+      "title": "Perang Optik Antar Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.372167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tersandung.md",
+      "title": "Kekacauan di Lantai Marmer",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.372167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tidur.md",
+      "title": "Kompetisi Kemalasan: Pertempuran Birokrasi di Alam Mimpi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.372167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-toko-buku-loak.md",
+      "title": "Operasi Rahasia Buku Berdebu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.373611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tokoh-figuran.md",
+      "title": "Intrik Kopi dan Donat di Balik Kabinet",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.374272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kementerian Tombol Setuju dan Kompetisi Tanpa Akhir",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.374907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-traktiran.md",
+      "title": "Kementerian dan Perang Traktiran di Lantai Tiga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.374907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-traktor.md",
+      "title": "Traktor dan Kementerian: Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.376121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-trenggiling.md",
+      "title": "Trenggiling dan Kebijakan Gulir Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.376121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-tulisan-sandi.md",
+      "title": "Sandi Rahasia di Balik Mesin Kopi Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.377123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-turis-dari-planet-lain.md",
+      "title": "Wisata Antariksa dan Rivalitas Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.377123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-udara-pegunungan.md",
+      "title": "Perang Dingin di Puncak Pegunungan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.378494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-ukiran-tangan.md",
+      "title": "Kompetisi Nasional Seni Ukir Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.378494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-vampir.md",
+      "title": "Pertempuran Rahasia di Antara Kementerian dan Vampir",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.379430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-vitamin-C.md",
+      "title": "Kementerian Jeruk dan Perang Vitamin C",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.379430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-waktu.md",
+      "title": "Kompetisi Jam Kementerian dan Birokrasi Waktu",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.380432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-warung-pojok.md",
+      "title": "Konspirasi Soto dan Kementerian yang Hampir Jatuh",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.380841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Konferensi Serigala Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.380841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-wisata-alam.md",
+      "title": "Wisata Alam dan Kompetisi Kementerian: Kisah Sebuah Petunjuk Jalan",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.381843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-wisata-kota.md",
+      "title": "Perang Dingin Kementerian dan Patung Ayam Raksasa",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.381843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan-antar-kementrian-zebra.md",
+      "title": "Zebra di Tengah Perang Kementerian",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.383084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "persaingan-antar-kementrian-zombie.md",
+      "title": "Zombie, Hidup, dan Birokrasi",
+      "path": "chatgpt/benda/Persaingan antar Kementerian/persaingan-antar-kementrian-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.383637+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1672,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1672,
+  "lastUpdated": "2025-05-09T03:23:20.125670+00:00"
+}

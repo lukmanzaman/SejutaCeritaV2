@@ -1,0 +1,3512 @@
+{
+  "name": "Petir Menyambar",
+  "path": "chatgpt/benda/Petir Menyambar",
+  "files": [
+    {
+      "name": "petir-menyambar-Ayam.md",
+      "title": "Ayam, Petir, dan Teori Konduktivitas yang Nyaris Membawa Bencana",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.721257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Balon-Udara.md",
+      "title": "Petir, Balon Udara, dan Filosofi Sarapan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.723339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Ban-Bekas.md",
+      "title": "Petir, Ban Bekas, dan Konspirasi Kecil di Pinggir Jalan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.724107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Bantal-Guling.md",
+      "title": "Petir dan Bantal Guling",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.724613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Batu-Bata.md",
+      "title": "Petir Batu Bata dan Misteri Kehidupan Seorang Tukang Bangunan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.724613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Bawang-Putih.md",
+      "title": "Ketika Bawang Putih Menyelamatkan Dunia dari Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.725614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Bebek.md",
+      "title": "Petir Bebek dan Teori Konspirasi di Tengah Hutan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.725614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Beras.md",
+      "title": "Ladang Beras dan Sang Penjinak Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.726740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Botol-Kaca.md",
+      "title": "Insiden Petir dan Botol Kaca di Taman Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.726740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Buku-Catatan.md",
+      "title": "Klub Catatan Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.727902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Bunga-Mawar.md",
+      "title": "Petir Mawar dan Bisnis Jasa Taman yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.728793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Cendol.md",
+      "title": "Petir Cendol dan Keajaiban di Lapangan Badminton",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.729389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Cermin.md",
+      "title": "Satu Hari di Toko Cermin dan Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.729389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Cokelat-Batangan.md",
+      "title": "Ramalan Cuaca dan Cokelat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.729389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Daftar-belanja.md",
+      "title": "Petir, Daftar Belanja, dan Kehidupan yang (Hampir) Normal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.730391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Dasi-Kupu-kupu.md",
+      "title": "Petir Menyambar dan Dasi Kupu-Kupu yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.730391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Donat.md",
+      "title": "Donat yang Disambar Petir dan Malapetaka Listrik di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.731889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Drama-Radio.md",
+      "title": "Ketika Petir Menyambar Studio Drama Radio",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.732466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Ember-air.md",
+      "title": "Petir Ember dan Rahasia di Balik Klub Pecinta Cuaca",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.732466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Gamelan.md",
+      "title": "Konser Gamelan dan Petir yang Tak Terlupakan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.733333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Gelas.md",
+      "title": "Petir, Gelas, dan Persoalan Logika yang Tidak Perlu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.733333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Gudang.md",
+      "title": "Gudang yang Jadi Saksi Malapetaka Logistik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.733333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Halaman-rumah.md",
+      "title": "Petir di Tengah Kompetisi Halaman Terbaik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.734642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Ikan-tuna.md",
+      "title": "Petir, Ikan Tuna, dan Sebuah Seminar yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.734642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Petir yang Terobsesi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.735683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Jam-Dinding.md",
+      "title": "Jam Dinding dan Petir di Balik Misteri Kafe 24 Jam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.735683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Jendela.md",
+      "title": "Petir Jendela dan Teori Konspirasi Konyol",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.736570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Jeruk.md",
+      "title": "Jeruk dan Petir: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.737040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kacang.md",
+      "title": "Petir, Kacang, dan Sebuah Kompetisi yang Meledak-ledak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.737731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kalkulator.md",
+      "title": "Keajaiban Statistika di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.737731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kambing.md",
+      "title": "Penggembala, Petir, dan Sebuah Kompetisi yang Gagal Total",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.737731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kasur.md",
+      "title": "Kasur dan Petir: Sebuah Interpretasi Logis yang Tidak Logis",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.738733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kebun-binatang.md",
+      "title": "Petir dan Kejadian Aneh di Kebun Binatang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.738733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Keju.md",
+      "title": "Keju, Petir, dan Sebuah Kompetisi yang Salah Kaprah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.740048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Petir Paling Tidak Beruntung di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.740461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kentang-Goreng.md",
+      "title": "Ketika Petir Menyambar Waralaba Kentang Goreng",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.740461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Kerajinan-tangan.md",
+      "title": "Workshop Petir dan Seni Kontemporer",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.741462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Keranjang.md",
+      "title": "Keranjang Petir dan Misteri Belanja Pasar Minggu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.741462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kereta-Api.md",
+      "title": "Kereta Api yang Selalu Tepat Waktu, Sampai Petir Ikut Campur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.742954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kertas.md",
+      "title": "Petir, Kertas, dan Kesalahan Fatal Pengusaha Stres",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.742954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kipas-Angin.md",
+      "title": "Petir, Kipas Angin, dan Teori Konspirasi Kecil di Tepi Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.743987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kopi-Bubuk.md",
+      "title": "Petir Kopi dan Awal dari Sebuah Revolusi Kafein",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.745363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Korek-Api.md",
+      "title": "Petir, Korek Api, dan Konspirasi Warung Kopi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.745970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kue-lebaran.md",
+      "title": "Rahasia Petir dan Kue Nastar Paling Terkenal di Desa Giriloyo",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.745970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Kunci-Gembok.md",
+      "title": "Petir, Gembok, dan Teori Kesialan Maxwell",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.746906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Lampu-Minyak.md",
+      "title": "Petir Menyambar dan Lampu Minyak: Sebuah Kisah Tentang Energi Alternatif",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.747399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Lem-Uhu.md",
+      "title": "Petir dan Lem yang Mengubah Dunia (Tapi Tidak Seperti yang Anda Harapkan)",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.747995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Lilin.md",
+      "title": "Malam Jumat dan Kompetisi Lilin Paling Terang di Desa Guntur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.747995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Lonceng.md",
+      "title": "Petir dan Lonceng di Desa Guntur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.749014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Madu-Murni.md",
+      "title": "Teori Konspirasi Petir dan Madu Murni",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.749014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Mainan-Anak-anak.md",
+      "title": "Sambaran Petir dan Dilema Sains Mainan Anak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.749775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Mangga.md",
+      "title": "Mangga Para Ilmuwan dan Petir yang Tidak Punya Kesabaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.749775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Meja.md",
+      "title": "Petir di Tengah Seminar Meja Bulat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.750669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Menu-sarapan.md",
+      "title": "Ketika Petir Menyambar Dapur Sarapan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.751142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Mie-Instan.md",
+      "title": "Strategi Rahasia Penangkal Petir Berbasis Mie Instan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.751886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Nanas-Kaleng.md",
+      "title": "Konspirasi Petir dan Nanas Kaleng di Tengah Hujan Tropis",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.751886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Nyamuk.md",
+      "title": "Petir Nyamuk dan Konspirasi di Taman Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.751886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Obeng.md",
+      "title": "Obeng Penangkal Petir dan Petualangan Tukang Listrik Sial",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.753017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Oreo.md",
+      "title": "Petir, Oreo, dan Konspirasi Klub Langit Mendung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.754021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Pakan-Ternak.md",
+      "title": "Petir, Pakan Ternak, dan Rahasia di Balik Gudang Ayam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.755441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Paku.md",
+      "title": "Paku Penyerap Petir dan Misteri Malam di Desa Pengap",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.756449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Panci.md",
+      "title": "Ketika Petir Menyambar Panci di Tengah Masalah Hidup Sehari-hari",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.757647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Patung.md",
+      "title": "Kejadian Aneh di Taman Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.757647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Pelelangan.md",
+      "title": "Pelelangan Kilat dan Misteri Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.758654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Permen-Karet.md",
+      "title": "Petir Kunyah dan Keajaiban Karet",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.758654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Piring.md",
+      "title": "Petir, Piring, dan Kebetulan Paling Brilian di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.760350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Pisang.md",
+      "title": "Pisang yang Menantang Langit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.760350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Pohon-kelapa.md",
+      "title": "Petir Pohon Kelapa dan Rahasia Turun Temurun",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.761297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Roti-Bakar.md",
+      "title": "Petir, Roti Bakar, dan Listrik yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.761297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Roti-Tawar.md",
+      "title": "Roti Tawar yang Menantang Langit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.761297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sabun.md",
+      "title": "Sabun Petir dan Seminar Motivasi yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.762693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Malaikat Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.762693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sapi.md",
+      "title": "Petir Sapi dan Sepak Bola Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.762693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sapu-Lidi.md",
+      "title": "Klub Penyapu Hujan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.764035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Selai-Kacang.md",
+      "title": "Petir Selai dan Kompetisi Masak Paling Absurd",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.764544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Selang-Air.md",
+      "title": "Hujan, Petir, dan Kebijakan Asuransi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.765027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Semangka.md",
+      "title": "Ketika Petir dan Semangka Memutuskan untuk Berseteru",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.765567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Sendok-garpu.md",
+      "title": "Klub Sendok Garpu dan Misteri Petir Tak Berujung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.765567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sepatu.md",
+      "title": "Petir dan Sepatu Sial di Lapangan Futsal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.766696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Setrika.md",
+      "title": "Setrika, Petir, dan Konspirasi Reparasi Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.766696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Sikat-Gigi.md",
+      "title": "Keajaiban Listrik di Tengah Ritual Malam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.766696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Sisir.md",
+      "title": "Petir Menyambar di Tengah Operasi Sisir Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.767974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Sofa.md",
+      "title": "Hari Sofa Terbakar Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.767974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sosis.md",
+      "title": "Ketika Petir Menyambar Sosis di Tengah Kompetisi Memasak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.767974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Sprei.md",
+      "title": "Petir dan Sprei",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.769181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Susu-Kaleng.md",
+      "title": "Petir di Atas Kaleng Susu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.769665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Tanaman-hias.md",
+      "title": "Ketika Petir Menyambar Taman Bonsai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.769665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Tas-Sekolah.md",
+      "title": "Tas Sekolah yang Menyimpan Rahasia Kilat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.770558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Teh-Hijau.md",
+      "title": "Teh Hijau dan Petir yang Penuh Ambisi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.770558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Telur-Asin.md",
+      "title": "Ketika Petir Menyambar Telur Asin",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.770558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Sambaran Petir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.770558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Terompet.md",
+      "title": "Festival Petir dan Terompet yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.771978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Topi-Jerami.md",
+      "title": "Pemuda dan Topi Jerami yang Mengundang Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.771978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Uang-receh.md",
+      "title": "Petir dan Koin Receh di Hari yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.771978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Udang-Goreng.md",
+      "title": "Udang Goreng, Petir yang Tak Punya Waktu, dan Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.773300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-Wortel.md",
+      "title": "Petir, Wortel, dan Kompetisi Masakan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.773300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-Yoghurt.md",
+      "title": "Kejadian di Desa Petir dan Pabrik Yogurt",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.774715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-action-figure.md",
+      "title": "Ironi Petir dan Koleksi Figur Aksi Terlarang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.774715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-akrobat.md",
+      "title": "Sirkus di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.775787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-akuarium.md",
+      "title": "Akuarium Ajaib dan Misteri Petir yang Tidak Konsisten",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.775787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-album-foto.md",
+      "title": "Album Foto Misterius dan Petir yang Kesal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.776791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-alien-miskroskopis.md",
+      "title": "Petir dan Alien Kecil yang Sangat Ambisius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.776791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-alternatif-dari-internet.md",
+      "title": "Penemuan Wi-Leh-Fi dan Petir di Tengah Ladang Ubi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.777791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-alun-alun.md",
+      "title": "Hujan Petir dan Parade Payung Kuning",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.777791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-alur-cerita.md",
+      "title": "Fenomena Petir dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.777791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-anggota-DPR.md",
+      "title": "Sidang Mendung yang Mengejutkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.779266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-angin-ribut.md",
+      "title": "Petir, Angin, dan Kacamataku yang Hilang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.779266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-angin.md",
+      "title": "Petir dan Angin",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.779266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-anjing-laut.md",
+      "title": "Ketika Petir dan Anjing Laut Menjadi Sumber Malapetaka",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.780520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-arsip-digital.md",
+      "title": "Arsip Petir dan Konspirasi USB",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.780520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-arsip-rahasia.md",
+      "title": "Petir, Arsip, dan Misteri Listrik yang Menggelikan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.780520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-asam-cuka.md",
+      "title": "Petir, Cuka, dan Kompetisi Kuliner Paling Menyambar di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.781523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Petir: Kisah yang Menyambar Logika",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.781523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-audisi-superhero.md",
+      "title": "Audisi Heroik dan Petir yang Salah Sasaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.782804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-awan-mendung.md",
+      "title": "Hari Ketika Petir Memutuskan untuk Memiliki Preferensi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.782804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-ayam-goreng.md",
+      "title": "Restoran Ayam Goreng dan Keajaiban Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.783998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-badai-salju.md",
+      "title": "Peramal Cuaca yang Mengundurkan Diri",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.783998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bajak-laut.md",
+      "title": "Bajak Laut, Petir, dan Rencana Paling Brilian yang Pernah Gagal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.785001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-baju-baru.md",
+      "title": "Petir, Baju Baru, dan Tragedi di Toko Serba Ada",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.785001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-baju-bekas.md",
+      "title": "Petir, Baju Bekas, dan Sebuah Bisnis yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.785001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-baju-hazmat.md",
+      "title": "Petir, Hazmat, dan Semangkuk Sup Rahasia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.786335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bakso.md",
+      "title": "Petir Bakso dan Tragedi di Lapangan Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.786335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-balsem-gosok.md",
+      "title": "Petir, Balsem Gosok, dan Misteri Listrik yang Menyengat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.787335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-banjir.md",
+      "title": "Hujan, Petir, dan Kompetisi Perahu Kertas di Tengah Banjir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.787335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Petir Menyambar dan Barang Online yang Tak Berguna Bertemu Takdir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.788362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-barang-retro.md",
+      "title": "Ketika Petir dan Walkman Bertemu di Tengah Pasar Loak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.788362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-barang-teraneh-yang-dijual-online.md",
+      "title": "Penjual Listrik Tertabrak Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.788362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bayangan.md",
+      "title": "Petir yang Cemburu dan Bayangan yang Bekerja Lembur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.789795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bedak-talkum.md",
+      "title": "Ketika Petir Menyambar dan Bedak Talkum Jadi Pahlawan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.789795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-bekal-makanan.md",
+      "title": "Piknik Elektrik dan Bekal Misterius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.790840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bekal-piknik.md",
+      "title": "Piknik di Tengah Petir: Sebuah Karya Kuliner yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.791589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-belalang.md",
+      "title": "Petir yang Bosan dan Belalang yang Lapar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.791589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-belanja-bulanan.md",
+      "title": "Petir Diskon dan Dilema Detergen",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.792645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Stasiun Cuaca dan Lubang Hitam yang Ceroboh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.793668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-berenang.md",
+      "title": "Petir Menyambar Kolam Renang dan Misteri di Baliknya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.793668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-berita-dunia.md",
+      "title": "Ledakan Petir dan Konferensi Pers Dunia yang Tertunda",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.793668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-berjalan-mundur.md",
+      "title": "Petir yang Membuat Langkah Mundur Jadi Tren Baru",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.794670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-berkedip.md",
+      "title": "Petir, Kedipan, dan Rahasia Klub Tertutup",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.794670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-berkemah.md",
+      "title": "Kemah di Lembah Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.795916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-berkeringat.md",
+      "title": "Rapat Darurat di Tengah Petir dan Keringat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.796390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-berlari.md",
+      "title": "Pelatihan Lari Anti-Petir untuk Orang-Orang Biasa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.796390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bernyanyi.md",
+      "title": "Konser Kilat di Tengah Hujan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.797329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-bersih-bersih-mingguan.md",
+      "title": "Petir, Debu, dan Kalender Sabtu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.798066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-bersin.md",
+      "title": "Teori Petir dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.798066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-beruang.md",
+      "title": "Petir, Beruang, dan Masalah dengan Asuransi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.798066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bicara-cepat.md",
+      "title": "Klub Diskusi Petir dan Kebetulan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.799069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bintang-jatuh.md",
+      "title": "Fenomena Langit dan Kafe Tersambar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.799069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bintang-laut.md",
+      "title": "Petir dan Bintang Laut di Balik Misteri Pantai Serutan Pasir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.800303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-biografi.md",
+      "title": "Kisah Biografi Seorang Penulis yang Terang Benderang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.800303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bioluminescence.md",
+      "title": "Festival Cahaya Petir dan Hiu Menyala",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.801137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-biskuit.md",
+      "title": "Biskuit Keju dan Asosiasi Petir Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.801137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Petir dan Keajaiban Kripto Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.801137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-bola-plastik.md",
+      "title": "Hari Dimana Bola Plastik Jadi Pahlawan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.802465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-bonus-pembelian.md",
+      "title": "Bonus yang Terbakar di Tengah Hujan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.802465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-buah-ara.md",
+      "title": "Buah Ara, Petir, dan Ilmu yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.803467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-buah-labu.md",
+      "title": "Kilatan Petir dan Misteri Labu Terbang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.803467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-buah-segar.md",
+      "title": "Percikan Buah Tropis dan Drama Petir di Pasar Malam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.804482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-budaya-amerika-americana.md",
+      "title": "Petir dan Kompetisi Pie yang Hampir Mengubah Sejarah Amerika",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.804482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-budaya-jepang.md",
+      "title": "Restoran Sushi dengan Layanan Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.804482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-budaya-mesir-kuno.md",
+      "title": "Kutukan Petir dan Fir’aun yang Lupa Password",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.805970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-budaya-mesopotamia-kuno.md",
+      "title": "Ketika Petir Menyambar Di Atas Ziggurat yang Salah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.805970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-budaya-viking.md",
+      "title": "Festival Petir dan Helm Viking yang Meledak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.807265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menjinakkan Petir dan Kebingungan Manual",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.807265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-bulan-purnama.md",
+      "title": "Malam Petir Menyambar dan Logika Sebuah Toko Roti",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.808490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-burung-bangau.md",
+      "title": "Burung Bangau, Petir, dan Ramalan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.809561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-burung-merak.md",
+      "title": "Petir Menyambar, Merak Berparade, dan Kompetisi yang Mengguncang Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.810037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-burung-merpati-pos.md",
+      "title": "Petir dan Merpati Pos dalam Misi yang Gagal Secara Elegan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.810781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-burung-pemakan-bangkai.md",
+      "title": "Kafe Burung Pemakan Bangkai dan Kejadian Petir Aneh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.811610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-burung-unta.md",
+      "title": "Burung Unta dan Fenomena Petir yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.811610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-cabai.md",
+      "title": "Cabai Sambaran di Tengah Hujan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.811610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-catatan-kecil.md",
+      "title": "Petir yang Menyambar dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.812629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-cegukan.md",
+      "title": "Klub Pecinta Cegukan dan Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.813679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Petir Menyambar dan Cincin Itu Tertinggal di Konter Warung Kopi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.813679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-cerita-pendek.md",
+      "title": "Ketika Petir Menyambar Katering Pernikahan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.813679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-cerobong-asap.md",
+      "title": "Cerobong Asap dan Dilema Listrik Alam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.814715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-daging-sapi-wagyu-termahal.md",
+      "title": "Petir Wagyu dan Revolusi Steak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.814715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-danau.md",
+      "title": "Petir Tersindir di Danau Malaikat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.815740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-daur-ulang.md",
+      "title": "Revolusi Sampah dan Petir yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.815740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-desain-font.md",
+      "title": "Ketika Petir Menyambar dan Font Menentukan Takdir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.816756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-desain-logo.md",
+      "title": "Kilat Kreatif di Balik Logo Terbaik Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.816756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-dinding-tembok.md",
+      "title": "Retakan di Tembok dan Teori Konspirasi Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.817777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-donasisumbangan.md",
+      "title": "Petir Menyambar dan Amal Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.817777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Petir yang Tertunda",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.818809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-drama-berseri.md",
+      "title": "Listrik Cinta dan Korespondensi Alam Semesta",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.818809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-drama-sekolah.md",
+      "title": "Drama di Bawah Langit Bermuram Durja",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.819831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-drum-alat-musik.md",
+      "title": "Konser Kilat yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.819831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ekonomi-global.md",
+      "title": "Petir Menyambar Bursa Saham Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.820876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ensiklopedia.md",
+      "title": "Pedoman Keselamatan Membaca Ensiklopedia di Tengah Badai Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.820876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-es-krim.md",
+      "title": "Petir Es Krim dan Keputusasaan yang Meleleh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.821889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-es-teh.md",
+      "title": "Teori Es Teh dan Petir yang Membingungkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.821889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-etalase-toko.md",
+      "title": "Petir dan Etalase: Sebuah Kisah Bertabur Keabsurdan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.822998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-fairytaledongeng.md",
+      "title": "Kisah Raja Petir dan Sepatu yang Menolak Basah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.822998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-fans-club.md",
+      "title": "Klub Petir dan Kejadian yang Tidak Terkendali",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.824050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-fenomena-pasang-surut.md",
+      "title": "Ketika Petir dan Pasang Surut Menjadi Penyebab Konspirasi Tersembunyi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.825071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-film-berbiaya-murah.md",
+      "title": "Petir Menyambar dan Sutradara yang Terjebak Anggaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.825071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-film-kartun.md",
+      "title": "Petir Menyambar di Layar Bioskop",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.826464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-firaun-mesir.md",
+      "title": "Firaun dan Petir yang Menolak Perintah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.827219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-fosil.md",
+      "title": "Fosil, Petir, dan Sebuah Malam yang Terlalu Canggung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.827710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-funitur-jenis-baru.md",
+      "title": "Kursi Petir dan Revolusi Desain Interior",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.828228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-galaksi-bintang.md",
+      "title": "Petir yang Menyambar dan Konspirasi Kosmik Klub Astronomi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.828722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-game-komputer.md",
+      "title": "Petir di Level 99",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.828722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gang-kecil.md",
+      "title": "Misteri Gang Kecil dan Petir yang Terlalu Tepat Sasaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.829724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-garam-himalaya.md",
+      "title": "Petir Garam dan Kompetisi Minuman Isotonik Teraneh Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.829724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gas-mulia.md",
+      "title": "Ketika Petir, Gas Mulia, dan Kue Ulang Tahun Bertemu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.829724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gaun-malam.md",
+      "title": "Gaun Malam dan Petir yang Salah Sasaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.831006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gaya-hidup-alternatif.md",
+      "title": "Petir dan Klub Hidup Sehat Komunitas Pondok Cahayu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.831516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut yang Menyambar Logika",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.832013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gedung-bertingkat.md",
+      "title": "Petir yang Melamar Gedung Bertingkat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.832522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gelembung-sabun.md",
+      "title": "Gelombang Listrik dan Sabun Berbuih",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.833019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-geografi.md",
+      "title": "Peta, Petir, dan Rahasia Masyarakat Pemburu Halilintar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.833019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gerakan-lambat.md",
+      "title": "Klub Petir yang Lambat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.834021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gerhana-bulan.md",
+      "title": "Malam Antara Petir, Gerhana, dan Perjanjian Asuransi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.834021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gerimis.md",
+      "title": "Klub Penggemar Petir dan Gerimis",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.834021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gitar.md",
+      "title": "Gitar Sang Pawang Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.835473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Hujan Petir di Lapangan Golf",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.835473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-gosip-selebriti.md",
+      "title": "Petir, Selebriti, dan Rahasia Besar di Balik Majalah Gosip",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.835473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-gunung-berapi.md",
+      "title": "Klub Pecinta Petir dan Lava",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.836784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-halilintar.md",
+      "title": "Kilatan Cahaya Dan Klub Penangkal Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.836784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-halte-bus.md",
+      "title": "Halte Bus dan Petir yang Menyambar dengan Sangat Tepat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.836784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-hantu.md",
+      "title": "Petir Hantu dan Kafe Tengah Malam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.838472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-harapan.md",
+      "title": "Petir Itu Hanya Menyambar Kambing yang Salah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.838472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-harmonika.md",
+      "title": "Petir dan Harmonika: Sebuah Kisah Tentang Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.839475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-harta-karun.md",
+      "title": "Kejutan Kilat di Tengah Perburuan Harta Karun",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.841018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-helm.md",
+      "title": "Helm Misterius dan Petir yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.841757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-hewan-purba.md",
+      "title": "Sambaran Petir di Tengah Seminar Ilmiah Tentang Ayam Purba",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.842552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-hujan-es.md",
+      "title": "Persekongkolan Meteorologi dan Perburuan Topi Jerami",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.842552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-hukum-fisika.md",
+      "title": "Petir yang Memikirkan Pilihan Karirnya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.843466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Keajaiban Petir dan Huruf-Huruf Misterius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.843466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-hutan-lebat.md",
+      "title": "Petir dan Hutan yang Tidak Mau Kompromi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.844548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-hutan-yang-lebat.md",
+      "title": "Hutan yang Tak Menerima Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.844548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ikan-asin.md",
+      "title": "Petir, Ikan Asin, dan Konferensi Energi Alternatif",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.844548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ikan-hias.md",
+      "title": "Festival Petir dan Kejuaraan Ikan Cupang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.845550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-ikan-hiu.md",
+      "title": "Petir Hiu dan Pakaian Renang Anti-Kejutan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.845550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-ikan-mas.md",
+      "title": "Ketika Petir dan Ikan Mas Mengubah Hidup Pak Jono",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.846857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-isi-dompet.md",
+      "title": "Petir, Dompet, dan Konspirasi Warung Pecel Lele",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.847354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-isi-kulkas.md",
+      "title": "Ketika Petir Bertemu Kulkas dan Membuat Kekacauan Logis",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.847354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-isyarat-tangan.md",
+      "title": "Klub Petir dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.848357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-iuran-warga.md",
+      "title": "Komedi Petir dan Koleksi Iuran: Kisah Desa Tersambar Logika",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.848357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-jalan-buntu.md",
+      "title": "Pertemuan Tidak Sengaja Antara Petir dan Jalan Buntu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.849845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-jasa-pencucian.md",
+      "title": "Kilat dan Kering Bersih",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.849845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-jejak-kaki.md",
+      "title": "Jejak Misterius di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.850721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-joged-dangdut.md",
+      "title": "Misteri Petir Menyambar dan Joged Dangdut di Lapangan Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.851217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-junk-food.md",
+      "title": "Petir Rasa Keju dan Misteri Kentang Goreng Gosong",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.851715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kabut-tebal.md",
+      "title": "Klub Kabut dan Petir di Hari Selasa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.852216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kacamata-baca.md",
+      "title": "Klub Petir dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.852701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kacamata.md",
+      "title": "Petir, Kacamata, dan Penemuan yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.852701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kaligrafi.md",
+      "title": "Kursus Kilat Menjadi Kaligrafer Setelah Disambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.853703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kamus.md",
+      "title": "Kamus Petir dan Kejadian yang Tidak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.853703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kantin-sekolah.md",
+      "title": "Misteri Petir dan Sup Ayam Kantin",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.854863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kantong-baju.md",
+      "title": "Petir dan Kantong Baju: Sebuah Panduan Hidup yang Tidak Diminta",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.854863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kapal-karam.md",
+      "title": "Petir yang Jatuh Cinta dan Kapal yang Mati Gaya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.855863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kapal-pesiar.md",
+      "title": "Petir di Tengah Laut dan Misteri Klub Pesiar Anti-Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.857055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kapal-selam.md",
+      "title": "Petir dan Kapal Selam dalam Konferensi Ilmiah Paling Aneh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.857055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-karakter-NPC.md",
+      "title": "Petir, NPC, dan Lomba Lari Teraneh di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.858088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kaset-pita.md",
+      "title": "Konduktor Petir dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.858088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-keadaan-distopia.md",
+      "title": "Kota yang Menyalahkan Petir untuk Segalanya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.858088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-keadaan-utopia.md",
+      "title": "Kebun Petir di Negeri Utopia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.859110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kebahagiaan.md",
+      "title": "Ketika Petir Menyambar Kebahagiaan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.859110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kebijakan-pajak-baru.md",
+      "title": "Petir yang Memutuskan Kebijakan Pajak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.860144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kebingungan.md",
+      "title": "Hujan Kilat dan Kacau Balau di Lembah Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.860144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kebosanan.md",
+      "title": "Klub Petir dan Filosofi Kebosanan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.861171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kebun-sayur.md",
+      "title": "Petir dan Misteri di Kebun Pak Edi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.861171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kecambah.md",
+      "title": "Petir, Kecambah, dan Kompetisi Tanaman Tercepat di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.862200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kedinginan.md",
+      "title": "Klub Peneliti Cuaca yang Kedinginan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.862200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kegalauan.md",
+      "title": "Petir dan Perenungan di Tengah Hujan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.863227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kegiatan-merambah-pantai.md",
+      "title": "Petir, Pantai, dan Ambisi yang Aneh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.863227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kehabisan-persediaan.md",
+      "title": "Petir, Persediaan, dan Sebuah Rencana Terburuk",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.864249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kehausan.md",
+      "title": "Tertangkap Basah di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.864249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kehidupan-santai.md",
+      "title": "Klub Petir dan Keajaiban Liburan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.865274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kekenyangan.md",
+      "title": "Klub Sarapan Petir dan Problematika Kenyang yang Fatal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.865274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kelaparan.md",
+      "title": "Masalah Kelaparan yang Disambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.865274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kelelawar.md",
+      "title": "Ketika Kelelawar dan Petir Menjadi Insiden Paling Pelik di Desa Kecil",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.866302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kelomanghermit-crab.md",
+      "title": "Petir dan Strategi Kelomang Paling Brilian di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.867328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kendang-alat-musik.md",
+      "title": "Petir dan Kendang di Balik Festival Musik Terburuk Tahun Ini",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.867328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kepanasan.md",
+      "title": "Keajaiban Petir dan Kepanasan di Festival Gorengan Tahunan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.867328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kepiting.md",
+      "title": "Kepiting yang Memancing Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.868362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Hari Ketika Petir Menyambar Kerang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.868362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-keripik.md",
+      "title": "Petir, Keripik, dan Kompetisi yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.869390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kerupuk.md",
+      "title": "Petir Kerupuk dan Kompetisi Kuliner Paling Gila di Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.870477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kesepian.md",
+      "title": "Petir Kesepian dan Kursus PDKT Bagi Langit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.871511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kisah-petualangan.md",
+      "title": "Petualangan Kilat dan Sepatu Hujan Ajaib",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.871511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kliping-berita.md",
+      "title": "Klub Pecinta Petir dan Kliping Surat Kabar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.872540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-koboi.md",
+      "title": "Petir Menyambar di Dataran Koboi yang Tidak Terlalu Panas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.872540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-koleksi-perangko.md",
+      "title": "Perangko yang Selamat dari Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.873590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kombinasi-warna.md",
+      "title": "Petir, Pelangi, dan Kompetisi Cat Dinding Teraneh",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.873590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-komputer-kuantum.md",
+      "title": "Petir, Komputer Kuantum, dan Teh yang Hampir Sempurna",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.874591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kopi-instan.md",
+      "title": "Rahasia Petir dan Kopi Instan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.874591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kosmetik.md",
+      "title": "Rahasia di Balik Lipstik Anti-Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.874591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Petir yang Suka Nyasar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.876050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kriteria-barang-mewah.md",
+      "title": "Petir dan Tas Kulit Buaya yang Sangat Penting",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.876410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kuda-terbang.md",
+      "title": "Kuda Terbang dan Petir yang Gagal Mengerti Instruksi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.876904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kuliner-ekstrim.md",
+      "title": "Restoran Penyambar: Sensasi Kuliner di Bawah Tegangan Tinggi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.876904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-kunang-kunang.md",
+      "title": "Malam Saat Petir Menyambar dan Kunang-Kunang Mogok Kerja",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.877830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kura-kura.md",
+      "title": "Kura-Kura Sebagai Penangkal Petir (Secara Harfiah)",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.878323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Mengundang Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.878323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lagu-pengantar-tidur.md",
+      "title": "Orkestra Petir dan Simfoni Kantuk",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.878323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-lampu-hemat-energi.md",
+      "title": "Petir yang Terlalu Peduli Pada Hemat Energi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.879325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lapangan-kosong.md",
+      "title": "Perseteruan Petir dan Lapangan Kosong",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.879325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lauk-pauk.md",
+      "title": "Petir Menyambar Restoran Babak Belur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.880851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-laut-dalam.md",
+      "title": "Saat Petir Menyambar Bawah Laut",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.880851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-lelucon.md",
+      "title": "Klub Petir dan Lelucon Terbaik Se-Kecamatan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.881871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lemari-besi.md",
+      "title": "Sekolah Pencuri dan Simfoni Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.882365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-libur-panjang.md",
+      "title": "Petir di Tengah Libur Panjang yang Hampir Normal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.882365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lorong-bawah-tanah.md",
+      "title": "Petualangan Tanda Bahaya di Bawah Tanah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.883366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lukisan-abstrak.md",
+      "title": "Petir Abstrak dan Galeri yang Hampir Hancur",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.883830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-lukisan-gua.md",
+      "title": "Petir Menyambar dan Mural Purba yang Menakutkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.883830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-lumba-lumba.md",
+      "title": "Keajaiban Petir dan Konspirasi Lumba-Lumba",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.884854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-lupa.md",
+      "title": "Petir, Lupa, dan Ramalan Cuaca yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.884854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-makan.md",
+      "title": "Restoran Petir Santap Cepat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.885962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-makanan-fermentasi.md",
+      "title": "Ketika Petir Menyambar dan Tempe Bicara dalam Aroma",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.885962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-mandi.md",
+      "title": "Petir di Kamar Mandi dan Misteri Sabun Anti Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.886975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-manusia-masa-depan.md",
+      "title": "Pengantar Kilat dan Kebijakan Masa Depan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.886975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-manusia-purba.md",
+      "title": "Sambaran Petir dan Rahasia Klub Paleoelektrisitas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.888353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-marketing.md",
+      "title": "Strategi Petir dan Pemasaran yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.888353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-martabak.md",
+      "title": "Martabak, Petir, dan Konspirasi Cuaca Lokal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.889353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-mata-uang-kuno.md",
+      "title": "Petualangan Misterius di Balik Petir dan Dinar Emas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.889353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-matahari-terbenam.md",
+      "title": "Petir Sore dan Opera Matahari Terbenam",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.890127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-matahari-terbit.md",
+      "title": "Fajar yang Disambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.890127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-matematika.md",
+      "title": "Petir Pythagoras dan Persamaan yang Membingungkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.890127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-memasak.md",
+      "title": "Resep Rahasia Sambaran Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.891480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-membaca-terbalik.md",
+      "title": "Seminar Membaca Terbalik dan Insiden Petir yang Tak Disengaja",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.891480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-membaca.md",
+      "title": "Menjelajahi Petir dan Buku di Tengah Kejanggalan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.891480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-mengantuk.md",
+      "title": "Petir Menyambar, Ngantuk, dan Teori Konspirasi Sendal Jepit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.892482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-mengetik.md",
+      "title": "Ketika Petir dan Keyboard Berkolaborasi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.892482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-menguap-ngantuk.md",
+      "title": "Fenomena Petir Ngantuk di Ladang Kentang Pak Minto",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.893800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-mental-baja.md",
+      "title": "Klub Petir dan Teori Baja Psikologis",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.894813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-mikroskop.md",
+      "title": "Penemuan Hebat yang Kebetulan Melibatkan Petir dan Mikroskop",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.895820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-mimpi-buruk.md",
+      "title": "Petir yang Cemburu dan Mimpi Buruk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.896826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-mimpi.md",
+      "title": "Petir, Mimpi, dan Kursus Menjadi Ahli Pengendali Cuaca",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.896826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-miniatur-hewan-plastik.md",
+      "title": "Hari Ketika Petir Menyambar Koleksi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.897830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-minuman-non-alkohol.md",
+      "title": "Minuman Isotonik dan Ramalan Cuaca yang Salah Kaprah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.897830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-minuman-soda.md",
+      "title": "Keajaiban Soda dan Fenomena Alam yang Nyaris Tidak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.898829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-minyak-angin.md",
+      "title": "Petir, Minyak Angin, dan Hari yang Sulit untuk Pak Jatmiko",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.898829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-monitor-CRT-hitam-putih.md",
+      "title": "Perusahaan Konsultan Cuaca dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.898829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-msg-monosodium-glutamat.md",
+      "title": "Petir dan Bumbu Rahasia dari Langit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.900170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-mumi-mesir.md",
+      "title": "Petir yang Menghidupkan Seminar Sejarah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.900170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-musik-instrumental.md",
+      "title": "Konduktor Simfoni dan Dilema Langit Mendung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.902508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-musim-gugur.md",
+      "title": "Musim Gugur dan Petir yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.903537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-nada-musik.md",
+      "title": "Orkestra Petir di Bukit Kentang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.903537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-nafsu-makan.md",
+      "title": "Restoran Petir dan Rahasia Resep Paling Sulit",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.904696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-nasi.md",
+      "title": "Petir Nasi dan Rencana yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.906809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-naskah-kuno.md",
+      "title": "Petir Malam dan Misteri Naskah Berdebu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.907860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-nelayan.md",
+      "title": "Nelayan yang Menggugat Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.908880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-nostalgia.md",
+      "title": "Petir Nostalgia dan Kursus Mengejutkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.909916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-novel-klasik.md",
+      "title": "Klub Petir dan Novel-Novel yang Meledak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.910991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-obat-batuk-sirup.md",
+      "title": "Sirup Batuk, Petir, dan Keajaiban di Tengah Lapangan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.912144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-obat-nyamuk.md",
+      "title": "Petir dan Obat Nyamuk di Tengah Dilema Kabupaten",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.913163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-olahraga-tinju.md",
+      "title": "Petir, Tinju, dan Gelanggang Ajaib",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.914175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-otak-yang-cerdas.md",
+      "title": "Petir dan Otak yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.915243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Petualangan Pacuan Keong Super saat Petir Menyambar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.916301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-papan-reklame.md",
+      "title": "Sambaran Petir dan Papan Reklame Berbahaya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.917525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-paracetamol.md",
+      "title": "Petir, Paracetamol, dan Percobaan yang Hampir Sukses",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.918542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pasar-tradisional.md",
+      "title": "Petir dan Pasar yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.919592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pedang-plastik.md",
+      "title": "Duel Epik di Tengah Lapangan Sepak Bola Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.920650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pejalan-kaki.md",
+      "title": "Sambaran Petir dan Teori Sepatu Basah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.921734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pelangi-sore.md",
+      "title": "Petir yang Cemburu di Tengah Pelangi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.922768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pembaca-berita.md",
+      "title": "Hujan Petir dan Pembaca Berita yang Mengejutkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.922768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-penemuan-bersejarah.md",
+      "title": "Penemuan Sejarah yang Tertunda oleh Sambaran Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.923913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pengetahuan-trivia.md",
+      "title": "Listrik, Trivia, dan Keberuntungan yang Menyambar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.925292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-penggemukan-ternak.md",
+      "title": "Petir, Ternak, dan Sebuah Kebohongan yang Membesar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.925292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-penghuni-apartemen.md",
+      "title": "Sambaran Petir dan Penghuni Apartemen Nomor 17",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.926316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-penghuni-gua.md",
+      "title": "Misteri Petir dan Gua Berpenduduk",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.927322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-penjual-kaki-lima.md",
+      "title": "Penjual Gorengan yang Memancing Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.928572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-penyakit-karangan.md",
+      "title": "Klinik Petir dan Sindrom Listrik Lokomotif",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.929602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-penyu.md",
+      "title": "Penyu di Tengah Hujan Petir yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.929602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-perang-makanan.md",
+      "title": "Hari Dimulainya Perang Makanan di Tengah Sambaran Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.929602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Petir yang Tidak Mau Beristirahat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.931086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perbaikan-jalan.md",
+      "title": "Petir, Jalan Bolong, dan Ahli Peramal Cuaca yang Tersesat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.932128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perbaikan-rumah.md",
+      "title": "Langit Mendung dan Tukang yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.933158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Petir, Jalan Buntu, dan Filosofi Rambutan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.934172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perikanan.md",
+      "title": "Koperasi Nelayan dan Dilema Petir yang Memilih Target",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.934172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perisa-makanan-buatan.md",
+      "title": "Restoran Rasa Petir: Rasa yang Menggelegar dalam Tiap Gigitan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.935183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perjalaman-antariksa.md",
+      "title": "Petir, Roket, dan Kursi Lipat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.936189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perjalanan-darat.md",
+      "title": "Perjalanan Darat dan Petir yang Menawarkan Asuransi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.937648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-perjalanan-laut.md",
+      "title": "Kapal Petir dan Misteri Lautan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.937648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-perjalanan-udara.md",
+      "title": "Pilot, Petir, dan Kursi Penumpang yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.938672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-permainan-kartu.md",
+      "title": "Petir Itu Hanya Ingin Bermain",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.939678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-permainan-sulap.md",
+      "title": "Magician yang Tersambar Petir dan Penonton yang Bingung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.940683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-permainan-ular-tangga.md",
+      "title": "Petir, Ular, dan Tangga yang Membingungkan Perspektif",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.941733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-permen-coklat.md",
+      "title": "Petir dan Permen Coklat di Tengah Lumbung Misteri",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.941733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-permen-rasa-baru.md",
+      "title": "Inovasi Manis dan Badai Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.943222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-persaingan-antar-kementrian.md",
+      "title": "Kilatan Petir dan Persaingan Dua Kementerian",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.944231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-persilangan-hewan-antar-spesies.md",
+      "title": "Petir dan Keajaiban di Ladang Percy",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.945262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tumbuhan yang Tersambar Petir dan Persilangan yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.945262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pesawat-antik.md",
+      "title": "Pesawat Antik dan Petir yang Tidak Menghargai Privasi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.946290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pesta-tidak-jelas.md",
+      "title": "Kronologi Petir dan Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.947300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-peta-dunia.md",
+      "title": "Peta Dunia dan Petir: Kisah Kompetisi yang Membahana",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.947300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-piano.md",
+      "title": "Petir, Piano, dan Misteri Kursi Ketiga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.947300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pikiran.md",
+      "title": "Pikiran yang Terhubung oleh Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.948563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pintu-gerbang.md",
+      "title": "Petir Gerbang dan Misteri Tukang Listrik",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.949090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-piring-terbang.md",
+      "title": "Piring Terbang di Tengah Petir: Sebuah Cerita yang Serba Salah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.949090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pisau.md",
+      "title": "Pisau, Petir, dan Ahli Meteorologi Amatir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.950294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pistol-air.md",
+      "title": "Petir Pistol Air dan Kursus Survival di Tengah Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.950294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pizza.md",
+      "title": "Petir Pizza dan Keajaiban",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.950294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-plester-luka.md",
+      "title": "Petir, Plester, dan Keajaiban di Tengah Pekan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.951518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Theologi Petir di Desa Pinggiran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.951518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-politik-nasional.md",
+      "title": "Hari Ketika Petir Menyambar Politik Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.952519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pomade.md",
+      "title": "Ketika Petir dan Pomade Bertemu di Salon Pinggir Jalan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.952519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Petir yang Tidak Mengenal Etika",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.953363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-printer-makanan-3D.md",
+      "title": "Petir, Printer, dan Pasta Palsu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.953363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-procrastination.md",
+      "title": "Ketika Petir Menyambar Kebiasaan Menunda-nunda",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.954365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-protein-shake.md",
+      "title": "Protein Shake dan Petir yang Salah Sasaran",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.954365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-pupuk-kandang.md",
+      "title": "Petir, Pupuk Kandang, dan Penemuan Tak Sengaja",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.954365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-putri-duyung.md",
+      "title": "Petir yang Tak Sengaja Menjadi Konsultan Hidup Seorang Putri Duyung",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.955611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rakit.md",
+      "title": "Rakit Misterius dan Petir yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.955611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rambu-lalu-lintas-baru.md",
+      "title": "Kejadian Ajaib di Simpang Tiga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.956747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rambut-palsu.md",
+      "title": "Hari Ketika Petir Menyambar Salon Kecantikan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.956747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-ramuan-minuman.md",
+      "title": "Ramuan yang Menyambar di Langit Terbuka",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.957692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ransum-makanan.md",
+      "title": "Petir di Tengah Lapangan dan Dilema Ransum Kalengan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.957692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rasa-malas.md",
+      "title": "Lomba Tidur Terlama dan Petir Pemalas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.957692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rasa-penasaran.md",
+      "title": "Misteri Petir di Tepi Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.958695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-rasi-bintang.md",
+      "title": "Ancaman dari Klub Pengamat Rasi Bintang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.958695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rawa-yang-seram.md",
+      "title": "Petualangan Kilat di Rawa Kilau",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.960023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-rejeki-nomplok.md",
+      "title": "Keberuntungan Kilat Pak Harjo",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.960023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Petir yang Mengatur Ekspansi Properti",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.960773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-rempah-rempah.md",
+      "title": "Sambal Petir Rahasia Desa Pedas",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.960773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rental-kendaraan-aneh.md",
+      "title": "Satu Hari di Rental Kendaraan dan Petir yang Bersahabat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.960773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-resep-nenek.md",
+      "title": "Kue Bolu Petir dan Rahasia Nenek",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.961775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-restoran.md",
+      "title": "Restoran Sambar Petir dan Menu yang Tak Berani Ditolak",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.961775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ribuan-akun-gmail.md",
+      "title": "Hari Ketika Petir Menyerang Dunia Digital",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.963199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-robot.md",
+      "title": "Petir yang Bekerja Lembur dan Robot yang Kebingungan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.963199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-rumah-kosong.md",
+      "title": "Rumah Kosong dan Petir yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.963199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-rusa.md",
+      "title": "Rusa, Petir, dan Konspirasi di Taman Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.964592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sambal-pedas.md",
+      "title": "Sambal Pedas dan Petir: Kisah Kompetisi Kuliner Paling Menyambar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.964921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Hujan yang Tersambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.964921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sarung-tangan.md",
+      "title": "Petir, Sarung Tangan, dan Seorang Tukang Reparasi yang Berlebihan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.965846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-science-fiction.md",
+      "title": "Petir di Tengah Revolusi Teknologi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.965846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sejarah.md",
+      "title": "Petir Menyambar dan Rahasia Misterius Patung Kuda",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.966848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Petir dan Rencana Jenius yang Hampir Sempurna",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.967218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-selfie.md",
+      "title": "Selfie Terakhir di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.967684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-semak-belukar.md",
+      "title": "Strategi Semak Belukar Menghadapi Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.967684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-semboyan-perusahaan.md",
+      "title": "Petir, Semboyan, dan Sepatu Anti-Kilat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.968909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-senapan-mainan.md",
+      "title": "Ketika Petir dan Senapan Mainan Merubah Segalanya",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.968909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-seniman-jalanan.md",
+      "title": "Seniman Jalanan yang Tersambar Petir dan Teori Konspirasi Lukisan Abadi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.969911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Dilema Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.970260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sepatu-roda.md",
+      "title": "Sepatu Roda dan Petir yang Mencetak Sejarah Kompetisi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.970260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sepeda-onthel.md",
+      "title": "Misteri Petir dan Sepeda Onthel yang Hampir Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.971262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-serangan-hama.md",
+      "title": "Hari Dimana Petir, Hama, dan Konferensi Bencana Bertabrakan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.971590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-serangga.md",
+      "title": "Petir, Serangga, dan Penemuan yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.971590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-siaran-radio.md",
+      "title": "Menyambar Frekuensi yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.972592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sinar-laser.md",
+      "title": "Klub Masyarakat Pencinta Petir dan Laser",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.972592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-singkongubi.md",
+      "title": "Ubi-Ubi di Bawah Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.972592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sinyal-asap.md",
+      "title": "Rapat Darurat di Menara Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.973931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sirkus.md",
+      "title": "Sirkus Petir dan Nasib Si Pelatih Badut",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.973931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sistem-operasi-DOS.md",
+      "title": "Proyek Petir dan DOS yang Gagal Tapi Berhasil",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.973931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sketsa-wajah.md",
+      "title": "Sketsa Wajah yang Tersambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.975223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-skripsi-mahasiswa.md",
+      "title": "Ketika Petir Membimbing Skripsi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.975223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-soto-jenis-baru.md",
+      "title": "Rahasia Petir dan Soto yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.976225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sound-effects.md",
+      "title": "Petir di Tengah Kompetisi Sound Effect Nasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.976225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-spidol-warna.md",
+      "title": "Petir Menyambar dan Spidol Warna: Sebuah Investigasi yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.976225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-studi-tur-murid-murid-SD.md",
+      "title": "Petir, Pemandu Wisata, dan Kecerdasan Kolektif Murid SD",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.977651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Ladang Singkong",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.977651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-suara-bising.md",
+      "title": "Malapetaka di Balik Kompetisi Penutup Panci Terkeras",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.979054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-suara-jangkrik.md",
+      "title": "Konvensi Nasional Para Penemu yang Tersambar Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.980056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sumber-energi.md",
+      "title": "Penemuan Listrik dengan Sentuhan Keabsurdan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.980754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sumpit.md",
+      "title": "Petir di Tengah Kompetisi Sumpit Internasional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.980754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-sungai.md",
+      "title": "Petir dan Sungai yang Memiliki Rekor Buruk dalam Berteman",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.981784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-sunyi-senyap.md",
+      "title": "Malam Tak Biasa di Desa Petir-Sunyi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.981784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-supermarket.md",
+      "title": "Sambaran Petir di Lorong Diskon",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.982807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-supernova-bintang.md",
+      "title": "Konspirasi Petir dan Supernova",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.982807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-surat-dalam-botol.md",
+      "title": "Botol, Petir, dan Rahasia Kebetulan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.983841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-surplus-panen.md",
+      "title": "Petir Surplus dan Misteri Panen yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.983841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-suvenir-wisata.md",
+      "title": "Ketika Petir Menyambar Suvenir yang Salah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.983841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-taman-bunga-liar.md",
+      "title": "Fenomena Petir Romantis dan Taman Bunga yang Malang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.984868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tambak-ikan.md",
+      "title": "Kilatan Petir dan Tambak Misterius",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.984868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tanaman-karnivora.md",
+      "title": "Petir, Tanaman Karnivora, dan Drama Kebun Botani",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.985894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tanaman-langka.md",
+      "title": "Botani Kilat dan Misteri Tanaman yang Menggelegar",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.985894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petir yang Membenci Tomat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.986921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tanda-baca-tambahan.md",
+      "title": "Lomba Gramatika di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.986921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tanda-tangan.md",
+      "title": "Tanda Tangan Sang Raja Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.987954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tarian-hujan.md",
+      "title": "Tarian Hujan Klub Penyambut Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.987954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tas-belanja.md",
+      "title": "Tas Belanja dan Petir yang Tidak Sengaja Menjadi Masalah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.988980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tata-bahasa.md",
+      "title": "Guru Bahasa dan Petir yang Gagal Mengerti Tata Bahasa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.988980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-teka-teki.md",
+      "title": "Petir, Teka-Teki, dan Kambing Paling Pintar di Desa",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.988980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-telegram.md",
+      "title": "Telegram Misterius dan Petir Maut",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.990007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-telepati.md",
+      "title": "Klub Petir dan Pikiran Membandel",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.990007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-telur-mata-sapi.md",
+      "title": "Misteri Petir dan Keajaiban Telur Mata Sapi",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.991032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tenaga-nuklir.md",
+      "title": "Listrik dan Reaktor di Balik Kompetisi Memasak Teraneh Dunia",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.991032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-teropong.md",
+      "title": "Petir dan Teropong yang Mengubah Nasib",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.992085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tersandung.md",
+      "title": "Petir Menyambar dan Tumit Malang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.992085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tidur.md",
+      "title": "Petir, Tidur, dan Rahasia Bantal Anti-Kilat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.993111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-toko-buku-loak.md",
+      "title": "Petir yang Membenci Diskon Buku",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.993111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-tokoh-figuran.md",
+      "title": "Ketika Petir Menyambar dan Tokoh Figuran Membuat Sejarah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.994138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju yang Menentukan Nasib Cuaca",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.994138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-traktiran.md",
+      "title": "Petir, Traktiran, dan Sebuah Malam yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.995201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-traktor.md",
+      "title": "Traktor Itu Lebih Cepat dari Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.995201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-trenggiling.md",
+      "title": "Trenggiling yang Terjebak di Pulau Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.996235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-tulisan-sandi.md",
+      "title": "Klub Penerjemah Kodok dan Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.996235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Dilema Petir Sabtu Siang",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.996235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-udara-pegunungan.md",
+      "title": "Petualangan Pak Gunawan dan Klub Pecinta Cuaca",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.997604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-ukiran-tangan.md",
+      "title": "Ketika Petir Tidak Punya Kerjaan dan Ukiran Tangan Jadi Bukti",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.997604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-vampir.md",
+      "title": "Vampir yang Terjebak Petir dan Peraturan Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.998605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-vitamin-C.md",
+      "title": "Konspirasi Petir dan Jeruk Nipis di Taman Kota",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.998605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-waktu.md",
+      "title": "Kronologi Kesalahan di Tengah Badai",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:33.998605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Sambaran Petir",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.000021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Gelap di Desa Lintah Merah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.000021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-wisata-alam.md",
+      "title": "Tur Alam dan Petir yang Tidak Punya Rasa Hormat",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.000829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-wisata-kota.md",
+      "title": "Tur Kota dan Petir yang Tidak Profesional",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.000829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "petir-menyambar-zebra.md",
+      "title": "Zebra dan Petir: Konspirasi Cuaca yang Tak Terduga",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.001745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "petir-menyambar-zombie.md",
+      "title": "Petir, Zombie, dan Kulkas Biru yang Tidak Bersalah",
+      "path": "chatgpt/benda/Petir Menyambar/petir-menyambar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:34.001745+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1733,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1733,
+  "lastUpdated": "2025-05-09T03:23:23.167361+00:00"
+}

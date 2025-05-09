@@ -1,0 +1,3519 @@
+{
+  "name": "Cara Mengubah Dunia",
+  "path": "chatgpt/tematik/Cara Mengubah Dunia",
+  "files": [
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Angket-Yang-Aneh.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Angket",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Angket-Yang-Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.876965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Ayam.md",
+      "title": "Revolusi Dunia Lewat Ayam dan Sepiring Nasi Goreng",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.876965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Balon-Udara.md",
+      "title": "Revolusi Dunia dengan Balon Udara: Panduan yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.877991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Ban-Bekas.md",
+      "title": "Revolusi Ban Bekas dan Teori Keselamatan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.877991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Bantal-Guling.md",
+      "title": "Revolusi Dunia Dimulai di Toko Bantal",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.879019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Batu-Bata.md",
+      "title": "Revolusi Batu Bata: Sebuah Panduan Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.879019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Bawang-Putih.md",
+      "title": "Konspirasi Bawang Putih dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.880053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Bebek.md",
+      "title": "Revolusi Dunia Dimulai dari Kuak Bebek",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.880053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Beras.md",
+      "title": "Revolusi Dunia Dari Sebutir Beras",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.880053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Botol-Kaca.md",
+      "title": "Botol Kaca Revolusioner dan Teori Efek Domino Kehidupan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.881134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Buah-Mangga.md",
+      "title": "Revolusi Dunia Melalui Mangga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Buah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.882158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Buah-Nanas.md",
+      "title": "Revolusi Dunia Dimulai Dari Sebuah Nanas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Buah-Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.882158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Buku-Catatan.md",
+      "title": "Revolusi Dunia Lewat Buku Catatan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.882158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Bunga-Mawar.md",
+      "title": "Revolusi Mawar dan Perdebatan Penyiram Otomatis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.883185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Cendol.md",
+      "title": "Revolusi Dunia Dimulai dari Mangkok Cendol",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.883185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Cermin.md",
+      "title": "Revolusi Global dengan Cermin dan Kacamata Hitam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.884218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Cokelat-Batangan.md",
+      "title": "Revolusi Dunia Dimulai dari Sebungkus Cokelat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.884218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Daftar-belanja.md",
+      "title": "Revolusi Dunia Dimulai dari Daftar Belanja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.885246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Dasi Kupu-Kupu dan Kejatuhan Sistem Parkir Modern",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.885246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Donat.md",
+      "title": "Revolusi Donat dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.886296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Drama-Radio.md",
+      "title": "Revolusi Dunia Dimulai dari Frekuensi FM",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.886296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Ember-air.md",
+      "title": "Revolusi Ember Air yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.887322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Gamelan.md",
+      "title": "Revolusi Dunia dengan Denting Gamelan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.887322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Gelas.md",
+      "title": "Revolusi Dunia Dimulai dari Gelas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.887322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Gudang.md",
+      "title": "Revolusi Dunia Dimulai dari Gudang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.888986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Halaman-rumah.md",
+      "title": "Revolusi Dunia Bermula dari Halaman Belakang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.888986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Ikan-tuna.md",
+      "title": "Konspirasi Tuna dan Revolusi Sendok Bambu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.889988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Jalan-Setapak.md",
+      "title": "Revolusi Jalan Setapak dan Misteri Sepatu yang Selalu Hilang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.889988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Jam-Dinding.md",
+      "title": "Revolusi Jam Dinding di Dunia yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.889988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Jendela.md",
+      "title": "Jendela Revolusi: Panduan Mengubah Dunia dengan Kaca, Bingkai, dan Sedikit Humor",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.891324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Jeruk.md",
+      "title": "Revolusi Dunia Dimulai dari Jeruk",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.891324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kacang.md",
+      "title": "Revolusi Dunia Dimulai dari Sebiji Kacang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.892203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kalkulator.md",
+      "title": "Kalkulator Dan Revolusi Dunia: Sebuah Panduan Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.892203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kambing.md",
+      "title": "Kambing Revolusi: Panduan Praktis Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.893157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kasur.md",
+      "title": "Revolusi Dunia Dimulai dari Kasur",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.893636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kebun-binatang.md",
+      "title": "Revolusi Dunia Dimulai dari Kandang Kura-Kura",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.894156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Keju.md",
+      "title": "Revolusi Dunia Dimulai dari Sepotong Keju",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.894156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Dunia Dimulai dari Kendi Tanah Liat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.894156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kentang-Goreng.md",
+      "title": "Revolusi Dunia Melalui Kentang Goreng",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.895328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kerajinan-tangan.md",
+      "title": "Revolusi Dunia Dimulai dari Benang dan Jarum",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.895328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Keranjang.md",
+      "title": "Revolusi Keranjang dan Strategi Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.895328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kereta-Api.md",
+      "title": "Revolusi Dunia Dimulai dari Rel yang Salah Pasang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.897179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kipas-Angin.md",
+      "title": "Revolusi Dunia Melalui Kekuatan Angin Sejuk",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.897179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Dunia: Sebuah Panduan Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.898181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Korek-Api.md",
+      "title": "Revolusi Dunia Dimulai dari Korek Api",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.898181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kue-lebaran.md",
+      "title": "Revolusi Dunia Lewat Renyahnya Kue Lebaran",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.899208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Kunci-Gembok.md",
+      "title": "Revolusi Dunia Dimulai Dari Sebuah Kunci Gembok",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.899208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak dan Kucing di Balkon",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.900222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Lauk-pauk.md",
+      "title": "Peradaban Baru Berbasis Rendang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.900222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Lem-Super.md",
+      "title": "Revolusi Dunia Berkat Lem Super dan Persekongkolan Klub Penggemar Adonan Roti",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Lem-Super.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.900222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Lilin.md",
+      "title": "Revolusi Dunia dengan Lilin dan Kebingungan Manusia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.901258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Lonceng.md",
+      "title": "Revolusi Lonceng dan Aksesoris Gelombang Acak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.901258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Madu-Lebah.md",
+      "title": "Revolusi Dunia Melalui Madu Lebah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Madu-Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.902283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Mainan-Anak-anak.md",
+      "title": "Revolusi Dunia Dimulai dari Tumpukan Lego di Sudut Ruangan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.902283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Meja.md",
+      "title": "Revolusi Dunia Dimulai dari Meja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.903307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Menu-sarapan.md",
+      "title": "Revolusi Dunia Dimulai dari Roti Panggang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.903307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Mie-Instan.md",
+      "title": "Revolusi Dunia dengan Mie Instan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.904332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Nyamuk.md",
+      "title": "Revolusi Nyamuk dan Dunia yang Berubah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.904332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Obeng.md",
+      "title": "Revolusi Obeng di Tengah Kehidupan Biasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.905346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Oreo.md",
+      "title": "Revolusi Dunia Melalui Biskuit Kecil yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.905346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Pakan-Ternak.md",
+      "title": "Revolusi Dunia di Tangan Pakan Ternak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.906353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Paku.md",
+      "title": "Revolusi Dunia Dimulai dari Paku",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.906353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Panci.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Panci",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.906353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Patung.md",
+      "title": "Revolusi Patung: Panduan Praktis untuk Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.907375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Pelelangan.md",
+      "title": "Dunia Berubah Lewat Palu Lelang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.907375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Permen-Karet.md",
+      "title": "Revolusi Dunia dari Sebungkus Permen Karet",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.908399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Piring.md",
+      "title": "Revolusi Dunia Dimulai dari Piring",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.908399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Pisang.md",
+      "title": "Revolusi Dunia Dimulai dari Pisang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.909429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Pohon-kelapa.md",
+      "title": "Revolusi Kelapa dan Teori Kacau",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.909429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Roti-Bakar.md",
+      "title": "Revolusi Dunia dengan Roti Bakar: Rencana dari Toko Pinggir Jalan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.910454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Roti-Tawar.md",
+      "title": "Revolusi Roti Tawar dan Bagaimana Dunia Bertekuk Lutut",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.911145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sabun.md",
+      "title": "Revolusi Dunia Dimulai di Kamar Mandi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.911145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Kejatuhan Dunia Formalitas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.912402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sapi.md",
+      "title": "Revolusi Dunia dengan Sapi dan Ide Brilian yang (Tampaknya) Tidak Sengaja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.913409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sapu-Lidi.md",
+      "title": "Revolusi Dunia Dimulai dari Sapu Lidi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.914184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang: Rencana Besar yang Renyah dan Melekat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.914724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Selang-Air.md",
+      "title": "Revolusi Selang Air dan Sistem Politik Global",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.915260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Semangka.md",
+      "title": "Revolusi Dunia Lewat Semangka dan Teori Kejernihan Kulit Buah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.915260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sendok-garpu.md",
+      "title": "Revolusi Dunia dengan Sendok Garpu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.916263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sepatu.md",
+      "title": "Revolusi Dunia dengan Sepatu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.916263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Setrika.md",
+      "title": "Revolusi Dunia Dimulai dari Setrika",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.916263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sikat-Gigi.md",
+      "title": "Revolusi Dunia Dimulai di Kamar Mandi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.917672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sisir.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Sisir",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.917672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sofa.md",
+      "title": "Revolusi Dunia dengan Sofa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.918538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sosis.md",
+      "title": "Revolusi Dunia Dimulai Dari Sosis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.918538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Sprei.md",
+      "title": "Revolusi Sprei: Sebuah Rencana Luar Biasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.919489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Susu-Kaleng.md",
+      "title": "Revolusi Dunia Dimulai dari Lemari Dapur",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.919997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Tanaman-hias.md",
+      "title": "Revolusi Dunia dengan Tanaman Hias",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.919997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Revolusi Dunia yang Tidak Sengaja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.920999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Teh-Hijau.md",
+      "title": "Revolusi Teh Hijau di Kursi Kantor",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.920999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Telur-Asin.md",
+      "title": "Revolusi Dunia Melalui Telur Asin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.920999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Dunia dengan Gurihnya Tempe",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Tempe-atau-Tahu-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.922271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Terompet.md",
+      "title": "Revolusi Terompet dan Teori Kebisingan Terkendali",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.922271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Topi.md",
+      "title": "Revolusi Dunia Dimulai Dari Sebuah Topi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Topi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.923254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Uang-receh.md",
+      "title": "Dunia Baru Berkat Uang Receh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.923254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Udang-Goreng.md",
+      "title": "Revolusi Udang Goreng dan Seni Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.924172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Wortel.md",
+      "title": "Revolusi Dunia yang Dimulai dari Wortel",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.924172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-Yoghurt.md",
+      "title": "Revolusi Dunia dari Sebuah Cangkir Yoghurt",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.925174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-action-figure.md",
+      "title": "Revolusi Miniatur Dunia dengan Action Figure dan Birokrasi Kacau",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.925174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-akrobat.md",
+      "title": "Keajaiban Revolusi Dunia dengan Guling Depan dan Split",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.925174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-akuarium.md",
+      "title": "Strategi Revolusi Dunia dengan Akuarium",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.926445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-album-foto.md",
+      "title": "Revolusi Foto Duniawi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.926445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-alien-miskroskopis.md",
+      "title": "Revolusi Dunia Berkat Alien Mikroskopis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.926445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-alternatif-dari-internet.md",
+      "title": "Jaringan Tukang Jahit Global: Alternatif Internet yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.928391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-alun-alun.md",
+      "title": "Revolusi Alun-Alun dan Misteri Papan Catur Raksasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.928391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-alur-cerita.md",
+      "title": "Klub Pengubah Dunia dan Ketidaklogisan yang Sangat Logis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.929393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-anggota-DPR.md",
+      "title": "Revolusi Dunia Dimulai dari Warung Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.929393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-angin-ribut.md",
+      "title": "Revolusi Angin Ribut dan Perubahan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.930426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-angin.md",
+      "title": "Revolusi Angin dan Kebijakan Kipas Nasional",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.930426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-anjing-laut.md",
+      "title": "Revolusi Dunia Dimulai di Kolam Anjing Laut",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.931450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-arsip-digital.md",
+      "title": "Revolusi Arsip Digital dan Kucing Bernama Spreadsheet",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.931450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-arsip-rahasia.md",
+      "title": "Revolusi Arsip Rahasia yang Hampir Membosankan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.932475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-asam-cuka.md",
+      "title": "Revolusi Asam Cuka dan Piring Kotor yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.932475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-asuransi-yang-tidak-umum.md",
+      "title": "Revolusi Dunia Melalui Asuransi Payung Hujan yang Diluar Nalar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.932475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-audisi-superhero.md",
+      "title": "Revolusi Dunia Dimulai dari Ruang Audisi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.933500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-awan-mendung.md",
+      "title": "Revolusi Dunia Dimulai dari Langit Kelabu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.933500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ayam-goreng.md",
+      "title": "Revolusi Ayam Goreng dan Dunia yang Tak Lagi Sama",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.934524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-badai-salju.md",
+      "title": "Misi Rahasia Membekukan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.934524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.935548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-baju-baru.md",
+      "title": "Revolusi Jahitan untuk Perubahan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.935548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-baju-bekas.md",
+      "title": "Revolusi Dunia dari Tumpukan Baju Bekas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.936578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-baju-hazmat.md",
+      "title": "Revolusi Dunia Melalui Baju Hazmat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.936578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bakso.md",
+      "title": "Revolusi Dunia Dimulai dari Sebutir Bakso",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.936578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-balsem-gosok.md",
+      "title": "Revolusi Balsem Gosok di Tengah Kehidupan Modern",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.937603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-banjir.md",
+      "title": "Strategi Banjir untuk Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.937603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Revolusi Dunia Dimulai dari Kertas Tisu Berbentuk Domba",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.938627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-barang-retro.md",
+      "title": "Revolusi Dunia Melalui Barang Retro",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.938627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-barang-teraneh-yang-dijual-online.md",
+      "title": "Revolusi Dunia Dimulai dari Sendok yang Bisa Melipat Angin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.939651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bayangan.md",
+      "title": "Revolusi Dunia Lewat Seni Bayangan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.939651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bedak-talkum.md",
+      "title": "Revolusi Bedak Talkum dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.940681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bekal-makanan.md",
+      "title": "Revolusi Dunia Dimulai dari Bekal Makanan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.940681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bekal-piknik.md",
+      "title": "Revolusi Dunia Dimulai dari Roti Lapis dan Termos Teh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.941706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-belalang.md",
+      "title": "Revolusi Besar yang Dimulai dari Seekor Belalang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.941706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-belanja-bulanan.md",
+      "title": "Revolusi Dunia Melalui Keranjang Belanja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.942802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-benda-luar-angkasa-supermassive.md",
+      "title": "Revolusi Dunia dengan Lubang Hitam dan Koper Emas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.942802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berenang.md",
+      "title": "Revolusi Dunia Dimulai dari Kolam Renang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.943836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berita-dunia.md",
+      "title": "Operasi Nasi Goreng Global",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.944850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berjalan-mundur.md",
+      "title": "Revolusi Sepatu Mundur",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.944850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berkedip.md",
+      "title": "Revolusi Berkedip yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.946250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berkemah.md",
+      "title": "Revolusi Dunia dari Sebuah Tenda",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.946250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berkeringat.md",
+      "title": "Revolusi Global Melalui Keringat dan Kejeniusan yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.947264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-berlari.md",
+      "title": "Lari Lintas Dunia: Revolusi dengan Sepatu Lari",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.947264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bernyanyi.md",
+      "title": "Dunia Baru dengan Irama Konsonan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.948273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bersih-bersih-mingguan.md",
+      "title": "Revolusi Dunia Dimulai dari Sapu dan Lap Pel",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.948273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bersin.md",
+      "title": "Revolusi Dunia Dimulai dengan Bersin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.948273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-beruang.md",
+      "title": "Revolusi Beruang dan Perubahan Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.949306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bicara-cepat.md",
+      "title": "Revolusi Bicara Cepat dan Kopi Yang Tak Pernah Dingin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.949306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bintang-jatuh.md",
+      "title": "Revolusi Dunia Berkat Katering Bintang Jatuh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.950333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bintang-laut.md",
+      "title": "Perubahan Dunia Dimulai dari Bintang Laut",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.950333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-biografi.md",
+      "title": "Revolusi Dunia Dimulai dari Biografi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.951361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bioluminescence.md",
+      "title": "Cahaya di Tengah Kekacauan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.951361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-biskuit.md",
+      "title": "Revolusi Dunia Dengan Biskuit dan Kecerdasan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.952388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bisnis-kripto-abal-abal.md",
+      "title": "Revolusi Dunia Lewat Kripto Abal-Abal: Panduan Praktis Tapi Tidak Logis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.952388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bola-plastik.md",
+      "title": "Revolusi Plastik dan Ide Gila yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.953422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Merevolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.953422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-buah-ara.md",
+      "title": "Revolusi Dunia Dimulai dari Buah Ara",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.954450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-buah-labu.md",
+      "title": "Revolusi Dunia dengan Labu dan Kecerdikan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.954450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-buah-segar.md",
+      "title": "Revolusi Dunia Dimulai dari Buah-buahan Segar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.955477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-budaya-amerika-americana.md",
+      "title": "Sapi, Piring Kertas, dan Pesta Barbekyu: Blueprint Mengubah Dunia dengan Americana",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.955477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-budaya-jepang.md",
+      "title": "Revolusi Dunia dengan Seni Membuat Bento",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.956504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-budaya-mesir-kuno.md",
+      "title": "Revolusi Dunia dengan Kucing-kucing Mesir yang Sangat Berpendidikan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.956504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-budaya-mesopotamia-kuno.md",
+      "title": "Revolusi Dunia Dimulai dari Resep Sup Mesopotamia Kuno",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.957539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-budaya-viking.md",
+      "title": "Strategi Dunia Baru dengan Helm Bertanduk dan Roti Panggang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.957539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Revolusi Dunia Melalui Buku Manual yang Salah Cetak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.958636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-bulan-purnama.md",
+      "title": "Revolusi Dunia dengan Bulan Purnama",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.958636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-burung-bangau.md",
+      "title": "Revolusi Dunia Lewat Burung Bangau: Panduan Logis yang Tak Masuk Akal",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.959664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-burung-merak.md",
+      "title": "Revolusi Dunia dengan Bantuan Burung Merak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.959664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-burung-merpati-pos.md",
+      "title": "Revolusi Merpati Pos dan Dunia Baru yang Tidak Pernah Sama Lagi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.960691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-burung-pemakan-bangkai.md",
+      "title": "Revolusi Dunia Dimulai dari Seekor Burung Pemakan Bangkai",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.960691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-burung-unta.md",
+      "title": "Revolusi Dunia Melalui Burung Unta dan Pelajaran Berharga dari Sebuah Sepatu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.961729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-cabai.md",
+      "title": "Revolusi Cabai dan Konspirasi Skala Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.962714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-catatan-kecil.md",
+      "title": "Revolusi Catatan Kecil dan Strategi Terkutuk Teh Hijau",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.962714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-cegukan.md",
+      "title": "Revolusi Cegukan dan Dunia yang Tak Lagi Sama",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.963748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Bagaimana Gandalf Memutuskan Jadi Influencer dan Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.963748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-cerita-pendek.md",
+      "title": "Revolusi Dunia Dimulai dari Warung Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.964778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-cerobong-asap.md",
+      "title": "Revolusi Asap dan Kebijakan Global",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.965817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-daging-sapi-wagyu-termahal.md",
+      "title": "Revolusi Dunia Berkat Steak Wagyu dan Seorang Ahli Penyedap Rasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.965817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-danau.md",
+      "title": "Strategi Revolusi Dunia dengan Danau yang Sempurna Namun Tidak Berguna",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.965817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-daur-ulang.md",
+      "title": "Revolusi Sampah dengan Kucing dan Karet Gelang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.966845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-desain-font.md",
+      "title": "Revolusi Dunia dari Huruf ke Huruf",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.966845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-desain-logo.md",
+      "title": "Revolusi Dunia dengan Logo Mangkuk Sup dan Kucing Berkacamata",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.967872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-dinding-tembok.md",
+      "title": "Revolusi di Balik Dinding Tembok",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.967872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-donasisumbangan.md",
+      "title": "Komite Donasi untuk Menyumbang Donasi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.968898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-dosen-filsafat.md",
+      "title": "Revolusi Dunia Dimulai dari Seminar Filsafat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.968898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-drama-berseri.md",
+      "title": "Drama Berseri yang Mengubah Dunia dengan Cara yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.969933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-drama-sekolah.md",
+      "title": "Revolusi Dunia Dimulai dari Panggung Sekolah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.969933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-drum-alat-musik.md",
+      "title": "Revolusi Dunia Dimulai dengan Sebuah Drum",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.970960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ekonomi-global.md",
+      "title": "Revolusi Dunia Dimulai dari Kafe Pinggir Jalan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.970960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ensiklopedia.md",
+      "title": "Revolusi Dunia Dimulai dari Ensiklopedia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.970960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-es-krim.md",
+      "title": "Revolusi Dunia Bermula dari Sebuah Cone",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.971986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-es-teh.md",
+      "title": "Revolusi Dunia di Bawah Kendali Es Teh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.971986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-etalase-toko.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Etalase Toko",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.973014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-fairytaledongeng.md",
+      "title": "Revolusi Dunia dengan Dongeng Kuda-Kuda Bijaksana",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.973014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-fans-club.md",
+      "title": "Revolusi dengan Fans Club dan Sedikit Asap Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.974090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-fenomena-pasang-surut.md",
+      "title": "Revolusi Pasang Surut dan Konspirasi Kecil di Desa Pantai",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.974090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-film-berbiaya-murah.md",
+      "title": "Mengubah Dunia dengan Film Murah dan Humor Cerdas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.975117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-film-kartun.md",
+      "title": "Kartun Revolusioner dan Rencana Semangkuk Sup",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.975117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-firaun-mesir.md",
+      "title": "Revolusi Dunia ala Firaun dan Teka-Teki Piramida",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.976165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-fosil.md",
+      "title": "Revolusi Dunia dengan Fosil dan Sebuah Klub Penggemar yang Terlalu Bersemangat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.976165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-funitur-jenis-baru.md",
+      "title": "Revolusi Dunia Dimulai dari Sofa yang Bisa Menyulap Ide",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.977192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-galaksi-bintang.md",
+      "title": "Strategi Revolusi Dunia Melalui Galaksi Bintang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.977192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-game-komputer.md",
+      "title": "Revolusi Dunia Dimulai dari Mouse yang Terselip di Sofa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.978505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gang-kecil.md",
+      "title": "Revolusi Dunia dari Sebuah Gang Kecil",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.978505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-garam-himalaya.md",
+      "title": "Revolusi Dunia dengan Garam Himalaya",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.979507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gas-mulia.md",
+      "title": "Revolusi Dunia Lewat Gas Mulia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.979507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gaun-malam.md",
+      "title": "Gaun Malam Revolusioner dan Perubahan Dunia yang Tidak Diperkirakan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.979507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gaya-hidup-alternatif.md",
+      "title": "Panduan Revolusi Dunia dengan Sepatu Hak Tinggi dan Hidangan Tak Terlihat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.980939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gaya-potongan-rambut.md",
+      "title": "Revolusi Potongan Rambut yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.980939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gedung-bertingkat.md",
+      "title": "Revolusi Dunia Melalui Gedung Bertingkat dan Teh Hangat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.980939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gelembung-sabun.md",
+      "title": "Revolusi Gelembung Sabun di Tangan Pak Darmin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.982317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-geografi.md",
+      "title": "Revolusi Dunia Lewat Peta Cerdik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.982317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gerakan-lambat.md",
+      "title": "Dunia Dalam Gerakan Lambat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.983320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gerhana-bulan.md",
+      "title": "Konspirasi Kafe dan Gerhana Bulan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.983709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gerimis.md",
+      "title": "Revolusi Gerimis dan Kopi yang Tak Pernah Tumpah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.983709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gitar.md",
+      "title": "Revolusi Dunia Dengan Senar dan Nada",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.984711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Revolusi Dunia Lewat Ayunan Golf dan Sepatu Berlian",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.984711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gosip-selebriti.md",
+      "title": "Revolusi Dunia Berbasis Gosip Selebriti",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.984711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-gunung-berapi.md",
+      "title": "Gunung Berapi dan Revolusi di Dunia Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.986074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-halilintar.md",
+      "title": "Revolusi Halilintar dan Perang Monyet Listrik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.986074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-halte-bus.md",
+      "title": "Revolusi Halte Bus di Dunia yang Tidak Sabar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.987077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hantu.md",
+      "title": "Revolusi Dunia Berkat Hantu dan Kursus Manajemen Modern",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.987421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-harapan.md",
+      "title": "Revolusi Harapan di Toko Kelontong Pak Parjo",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.987421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-harmonika.md",
+      "title": "Revolusi Dunia Melalui Harmoni dan Harmonika",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.988422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-harta-karun.md",
+      "title": "Rahasia Mengubah Dunia dengan Harta Karun yang Tidak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.988422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-helm.md",
+      "title": "Revolusi Dunia Dimulai dari Kepala",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.988422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hewan-purba.md",
+      "title": "Revolusi Dunia Lewat Ayam Raksasa dan Komplotan Trilobita",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.989873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hujan-es.md",
+      "title": "Revolusi Dunia Berbasis Hujan Es",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.989873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hukum-fisika.md",
+      "title": "Rekayasa Gravitasi dan Revolusi Dunia dalam Satu Cangkir Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.991316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabetik yang Mengubah Dunia Secara Kecil-kecilan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.992240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hutan-lebat.md",
+      "title": "Revolusi Dunia Dimulai dari Hutan Lebat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.992240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-hutan-yang-lebat.md",
+      "title": "Strategi Revolusi Global Dimulai dengan Hutan yang Tidak Pernah Punya Sinyal Wi-Fi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.993274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ikan-asin.md",
+      "title": "Revolusi Ikan Asin dan Rahasia Dunia yang Terlupakan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.993274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ikan-hias.md",
+      "title": "Revolusi Dunia Berbasis Akuarium",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.994298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ikan-hiu.md",
+      "title": "Revolusi Dunia Dimulai dari Akuarium Kota Kecil",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.994298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ikan-mas.md",
+      "title": "Revolusi Dunia Dimulai dari Akuarium Ikan Mas di Ruang Tamu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.994298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-isi-dompet.md",
+      "title": "Revolusi Dompet dan Koin: Petualangan Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.995325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-isi-kulkas.md",
+      "title": "Revolusi Dunia Dimulai dari Isi Kulkas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.995325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-isyarat-tangan.md",
+      "title": "Revolusi Jari-Jari Tersembunyi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.996360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-iuran-warga.md",
+      "title": "Perubahan Dunia Melalui Iuran Warga dan Kucing Bernama Pak Raden",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.996360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-jalan-buntu.md",
+      "title": "Revolusi di Ujung Jalan Buntu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.997393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-jasa-pencucian.md",
+      "title": "Revolusi Dunia Dimulai dari Mesin Cuci",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.997393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-jejak-kaki.md",
+      "title": "Revolusi Dunia dalam Langkah-Langkah Kecil",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.998421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-joged-dangdut.md",
+      "title": "Joged Dangdut dan Revolusi Dunia: Sebuah Panduan yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.998421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-junk-food.md",
+      "title": "Revolusi Dunia Dimulai dari Keripik Kentang Rasa Kebab Fantasi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.999448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kabut-tebal.md",
+      "title": "Revolusi Kabut: Panduan Mengubah Dunia dengan Gaya Dramatis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.999448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kacamata-baca.md",
+      "title": "Revolusi Dunia Melalui Kacamata Baca",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:27:33.999448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kacamata.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Kacamata",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.000475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kaligrafi.md",
+      "title": "Seni Huruf dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.000475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kamus.md",
+      "title": "Revolusi Kata-kata dan Kamus Pemberontak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.001510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kantin-sekolah.md",
+      "title": "Revolusi Dunia Dimulai dari Meja Kantin",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.001510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kantong-baju.md",
+      "title": "Revolusi Kantong Baju dan Rahasia di Baliknya",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.002537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kapal-karam.md",
+      "title": "Strategi Hebat Kapal Karam yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.002537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kapal-pesiar.md",
+      "title": "Revolusi Dunia dari Dek Kapal Pesiar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.003565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kapal-selam.md",
+      "title": "Revolusi Dunia Dimulai dari Dalam Kapal Selam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.003565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kapsul-obat.md",
+      "title": "Kapsul Obat Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kapsul-obat.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.004805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-karakter-NPC.md",
+      "title": "Revolusi Besar yang Dimulai dari Karakter NPC",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.004805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kaset-pita.md",
+      "title": "Revolusi Dunia dengan Kaset Pita",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.005816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-keadaan-distopia.md",
+      "title": "Panduan Praktis Mengubah Dunia dengan Sentuhan Distopia yang Elegan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.006816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-keadaan-utopia.md",
+      "title": "Panduan Praktis Menciptakan Utopia (Namun Tidak Terlalu Praktis)",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.007305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kebahagiaan.md",
+      "title": "Revolusi Senyuman di Tengah Kehidupan Modern",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.007305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak di Tangan Pak Gunarto dan Mesin Kopi Kantornya",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.008319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kebingungan.md",
+      "title": "Mengubah Dunia dengan Kebingungan Terencana yang Luar Biasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.008319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kebosanan.md",
+      "title": "Revolusi Kebosanan Internasional",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.009341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kebun-sayur.md",
+      "title": "Revolusi Daun Hijau di Halaman Belakang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.009341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kecambah.md",
+      "title": "Revolusi Akbar Dimulai dari Sebuah Kecambah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.009341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kedinginan.md",
+      "title": "Revolusi Dingin di Dunia yang Panas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.010376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kegalauan.md",
+      "title": "Revolusi Kegalauan: Panduan Praktis Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.010376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kegiatan-merambah-pantai.md",
+      "title": "Revolusi Global Dimulai dari Selip Pasir di Antara Jari Kaki",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.011403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kehabisan-persediaan.md",
+      "title": "Revolusi Kardus Kosong di Dunia yang Haus Logika",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.011403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kehausan.md",
+      "title": "Revolusi Dunia Dimulai dari Sebotol Air Mineral",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.012430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kehidupan-santai.md",
+      "title": "Revolusi Sandal Jepit dan Teori Kehidupan Santai",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.012430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kekenyangan.md",
+      "title": "Revolusi Dunia Berbasis Kenyang yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.013457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kelaparan.md",
+      "title": "Revolusi Sandwich Tak Terlihat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.014390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kelelawar.md",
+      "title": "Revolusi Dunia Dimulai dari Seekor Kelelawar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.014390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kelomanghermit-crab.md",
+      "title": "Revolusi Dunia Berbasis Kelomang: Sebuah Strategi Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.015418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kepanasan.md",
+      "title": "Revolusi Pemanggang Roti dan Ambisi Menghangatkan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.015418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kepiting.md",
+      "title": "Revolusi Kepiting yang Mengguncang Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.016443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Dunia Dimulai dari Kerang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.016443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-keripik.md",
+      "title": "Revolusi Keripik dan Strategi Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.016443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kertas-kosong.md",
+      "title": "Revolusi Kertas Kosong",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kertas-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.017470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kerupuk.md",
+      "title": "Revolusi Dunia Dimulai dari Kerupuk",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.017470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kesepian.md",
+      "title": "Strategi Revolusi Kesepian",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.018504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kisah-petualangan.md",
+      "title": "Dunia Baru Dimulai dari Kursi Lipat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.018504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kliping-berita.md",
+      "title": "Revolusi Dunia dengan Guntingan Koran",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.019674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-koboi.md",
+      "title": "Revolusi Dunia Dimulai dari Koboi dan Seekor Sapi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.019674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-koleksi-perangko.md",
+      "title": "Revolusi Dunia Hanya Bermodal Perangko",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.020698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kombinasi-warna.md",
+      "title": "Revolusi Warna dan Catatan Kecil dari Tukang Cat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.020698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-komputer-kuantum.md",
+      "title": "Perubahan Dunia dengan Komputer Kuantum dan Sepasang Kaos Kaki",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.021745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kopi-instan.md",
+      "title": "Revolusi Dunia Dimulai dengan Secangkir Kopi Instan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.021745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kosmetik.md",
+      "title": "Revolusi Lipstik dan Eyeliner dalam Perubahan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.022779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kota-bawah-tanah.md",
+      "title": "Revolusi Dunia Dimulai dari Bawah Tanah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.023559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kriteria-barang-mewah.md",
+      "title": "Revolusi Dunia dengan Panduan Kriteria Barang Mewah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.023559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kuda-terbang.md",
+      "title": "Revolusi Kuda Terbang dan Konsekuensi Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.024561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kuliner-ekstrim.md",
+      "title": "Revolusi Dunia Dimulai dari Sendok",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.024561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kunang-kunang.md",
+      "title": "Revolusi Cahaya Kecil di Dunia yang Suram",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.024561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kura-kura.md",
+      "title": "Revolusi Dunia Dimulai di Punggung Kura-Kura",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.025890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-kursi-yg-nyaman.md",
+      "title": "Revolusi Dunia Dimulai Dari Kursi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.025890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lagu-pengantar-tidur.md",
+      "title": "Revolusi Dunia Dimulai dari Nada Lembut di Malam Hari",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.026859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu Hemat Energi dan Rahasia Tersembunyi di Balik Switch Lampu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.026859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lapangan-kosong.md",
+      "title": "Revolusi Lapangan Kosong",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.027862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-laut-dalam.md",
+      "title": "Revolusi Dunia Dimulai dari Laut Dalam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.027862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lelucon.md",
+      "title": "Revolusi Lelucon dan Strategi Kacamatika Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.028733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lemari-besi.md",
+      "title": "Revolusi Dunia Dimulai dari Lemari Besi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.028733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-libur-panjang.md",
+      "title": "Revolusi Dunia Dimulai Dari Sofa Liburan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.028733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lorong-bawah-tanah.md",
+      "title": "Revolusi Lorong Bawah Tanah yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.029894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lukisan-abstrak.md",
+      "title": "Cara Mengecat Dunia dengan Abstraksi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.030637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lukisan-gua.md",
+      "title": "Revolusi Dunia dengan Lukisan Gua dan Kucing yang Berpikir Mereka Raja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.030637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lumba-lumba.md",
+      "title": "Revolusi Dunia Dimulai dari Kolam Renang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.031639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-lupa.md",
+      "title": "Dunia yang Terlupakan Namun Tetap Mengingat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.031639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-makan.md",
+      "title": "Revolusi Dunia dengan Satu Suapan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.031639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-makanan-fermentasi.md",
+      "title": "Revolusi Fermentasi dan Dunia yang Tak Pernah Sama Lagi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.032978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mandi.md",
+      "title": "Revolusi Sabun: Sebuah Proyek Mandi Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.032978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-manusia-masa-depan.md",
+      "title": "Panduan Praktis Menyelamatkan Dunia dengan Bantuan Manusia Masa Depan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.033982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-manusia-purba.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Tulang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.033982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-marketing.md",
+      "title": "Dunia Berubah Karena Diskon 10 Persen",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.035029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-martabak.md",
+      "title": "Revolusi Dunia Dimulai Dari Sebuah Martabak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.035453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mata-uang-kuno.md",
+      "title": "Revolusi Dunia dari Dompet Kuno Nenek",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.036457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-matahari-terbenam.md",
+      "title": "Revolusi Senja dan Teh Hangat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.036457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-matahari-terbit.md",
+      "title": "Revolusi Dunia dengan Sebuah Matahari Terbit",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.037668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-matematika.md",
+      "title": "Revolusi Dunia dengan Rumus Pisang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.037668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-memasak.md",
+      "title": "Revolusi Dunia dengan Sepiring Sup yang Tak Kasatmata",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.038691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-membaca-terbalik.md",
+      "title": "Revolusi Terbalik: Membaca Dunia dari Sudut yang Salah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.038691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-membaca.md",
+      "title": "Revolusi Dunia Dimulai dari Rak Buku yang Salah Susun",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.039948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mengantuk.md",
+      "title": "Revolusi Mengantuk untuk Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.040702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mengetik.md",
+      "title": "Revolusi Dunia Lewat Papan Ketik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.041267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-menguap-ngantuk.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Menguap",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.041267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mental-baja.md",
+      "title": "Revolusi Cangkir Kopi dan Mental Baja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.041267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mikroskop.md",
+      "title": "Revolusi Dunia dengan Mikroskop dan Sebuah Sandwich Berjamur",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.042694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mimpi-buruk.md",
+      "title": "Revolusi Mimpi Buruk Nasional",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.043247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mimpi.md",
+      "title": "Revolusi Dunia Lewat Klub Mimpi Malam Kamis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.043247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-miniatur-hewan-plastik.md",
+      "title": "Revolusi Plastik di Tangan Pak Dodo",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.044212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-minuman-non-alkohol.md",
+      "title": "Revolusi Dunia Dimulai dari Minuman Soda Rasa Ketidakpastian",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.044212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-minuman-soda.md",
+      "title": "Revolusi Dunia Dimulai dari Gelembung Soda",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.045214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-minyak-angin.md",
+      "title": "Minyak Angin dan Revolusi Dunia yang Tidak Pernah Terpikirkan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.045214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Sederhana dengan Monitor CRT Hitam Putih",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.046224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa: Dunia Baru Berkat Bubuk MSG",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.046224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-mumi-mesir.md",
+      "title": "Revolusi Dunia Dimulai dari Mumi Mesir",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.046224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-musik-instrumental.md",
+      "title": "Revolusi Dunia Berkat Orkestra Dadakan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.047696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-musim-gugur.md",
+      "title": "Dunia Berubah Berkat Daun Kering dan Aroma Kayu Manis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.047696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-nada-musik.md",
+      "title": "Revolusi Nada di Tangan Dirigen Kaus Polos",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.048698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-nafsu-makan.md",
+      "title": "Revolusi Dunia Dimulai dari Perut yang Keroncongan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.048698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-nasi.md",
+      "title": "Revolusi Dunia Dimulai dari Sebutir Nasi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.048698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-naskah-kuno.md",
+      "title": "Revolusi Dunia Berbasis Naskah Kuno dan Keluguan yang Salah Kaprah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.050102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-nelayan.md",
+      "title": "Revolusi Dunia Dimulai dari Jaring Nelayan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.050102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-nostalgia.md",
+      "title": "Mengubah Dunia dengan Nostalgia dan Pernah Ada Sandwich Keju Panggang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.051154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-novel-klasik.md",
+      "title": "Revolusi Dunia Lewat Jane Austen dan Sebuah Klub Buku Rahasia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.052484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-obat-batuk-sirup.md",
+      "title": "Revolusi Sirup dan Teori Ketidakpedulian Kolektif",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.052484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-obat-nyamuk.md",
+      "title": "Mengubah Dunia dengan Obat Nyamuk dan Teori Kaos Kaki Tunggal",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.053894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-olahraga-tinju.md",
+      "title": "Revolusi Sarung Tinju dan Planet yang Berubah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.053894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-otak-yang-cerdas.md",
+      "title": "Revolusi Pintar yang Dimulai dari Kursi Kedai Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.055079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Revolusi Dunia dengan Lumba-Lumba Darat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.055079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-papan-reklame.md",
+      "title": "Revolusi Dunia dari Sebuah Papan Reklame",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.056085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-paracetamol.md",
+      "title": "Revolusi Dunia Melalui Paracetamol dan Kafe Kecil di Pinggiran Kota",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.056085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pasar-tradisional.md",
+      "title": "Revolusi Dunia Dimulai dari Pasar Tradisional",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.057090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pedang-mainan.md",
+      "title": "Revolusi dengan Pedang Mainan Plastik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pedang-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.057571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pejalan-kaki.md",
+      "title": "Revolusi Sepatu dan Trotoar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.057571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pelangi-sore.md",
+      "title": "Strategi Revolusi Dunia dengan Pelangi Sore",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.058573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pembaca-berita.md",
+      "title": "Revolusi Dunia Berkat Pembaca Berita yang Tidak Pernah Minum Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.058994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penemuan-bersejarah.md",
+      "title": "Kekacauan Revolusi Gunting",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.058994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pengetahuan-trivia.md",
+      "title": "Revolusi Dunia Dimulai dari Fakta Trivia tentang Alpukat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.059996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penggemukan-ternak.md",
+      "title": "Revolusi Dunia Melalui Penggemukan Ternak dan Kursus Berbicara dengan Sapi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.059996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penghuni-apartemen.md",
+      "title": "Revolusi Dunia Dimulai dari Lift yang Macet",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.059996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penghuni-gua.md",
+      "title": "Revolusi Dunia Dimulai dari Goa Nyemprit",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.061334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penjual-kaki-lima.md",
+      "title": "Revolusi Ekonomi Melalui Sate Ayam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.061841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penyakit-karangan.md",
+      "title": "Panduan Praktis untuk Mengubah Dunia dengan Penyakit yang Anda Ciptakan Sendiri",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.061841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-penyu.md",
+      "title": "Revolusi Dunia Dimulai Dari Tempurung Penyu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.062843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perang-makanan.md",
+      "title": "Revolusi Dunia Lewat Serangan Botol Saus",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.063255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perayaan-tahun-baru.md",
+      "title": "Revolusi Dunia Dimulai dengan Resolusi Tahun Baru",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.063255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perbaikan-jalan.md",
+      "title": "Revolusi Dunia Dimulai dari Lubang di Jalan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.064257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perbaikan-rumah.md",
+      "title": "Revolusi Dunia Dimulai dari Rak Buku yang Miring",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.064257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Revolusi Global di Pertigaan Jalan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.064257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perikanan.md",
+      "title": "Revolusi Dunia Lewat Ikan: Sebuah Strategi Absurd yang Mengejutkan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.065619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perisa-makanan-buatan.md",
+      "title": "Revolusi Dunia Dimulai dari Sebotol Perisa Mangga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.066309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perjalaman-antariksa.md",
+      "title": "Menjual Planet untuk Masa Depan yang Lebih Cerah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.067031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-darat.md",
+      "title": "Revolusi di Ujung Setir",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.067031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-laut.md",
+      "title": "Revolusi Dunia dari Atas Kapal Motor Berkarat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.068315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-udara.md",
+      "title": "Kursi Pesawat dan Revolusi Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.068315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-permainan-kartu.md",
+      "title": "Revolusi Dunia Dimulai dari Meja Kartu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.069324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-permainan-sulap.md",
+      "title": "Revolusi Dunia Dimulai dari Topi Sulap",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.069324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-permainan-ular-tangga.md",
+      "title": "Revolusi Dunia dengan Ular Tangga Versi Dewasa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.070337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-permen-coklat.md",
+      "title": "Revolusi Dunia Lewat Gigitan Pertama",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.070337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-permen-rasa-baru.md",
+      "title": "Revolusi Permen Pahit Manis yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.071362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kementerian dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.071362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Dunia Melalui Ayam-Gajah dan Agenda Keberlanjutan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.072386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani dan Dilema Tukang Kebun Amatir",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.072386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pesawat-antik.md",
+      "title": "Revolusi Dunia dengan Pesawat Antik dan Sedikit Kebodohan yang Brilian",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.073411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pesta-tidak-jelas.md",
+      "title": "Revolusi Dunia Dimulai dari Pesta yang Membingungkan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.073411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-peta-dunia.md",
+      "title": "Revolusi Dunia Dimulai dari Peta Dunia yang Salah Cetak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.073411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-petir-menyambar.md",
+      "title": "Petir dan Strategi Revolusi Dunia yang Nyaris Logis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.074435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-piano.md",
+      "title": "Konspirasi Piano dan Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.074435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pikiran.md",
+      "title": "Revolusi Pikiran di Taman Kota",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.075465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pintu-gerbang.md",
+      "title": "Konspirasi Pintu Gerbang yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.075465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-piring-terbang.md",
+      "title": "Revolusi Dunia Melalui Piring Terbang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.076490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pisau.md",
+      "title": "Pisau yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.076490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pistol-air.md",
+      "title": "Revolusi Dunia Dimulai dari Pistol Air",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.077514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pizza.md",
+      "title": "Revolusi Pizza dan Masa Depan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.077514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pohon-tertinggi.md",
+      "title": "Rahasia Revolusi Global dari Puncak Pohon Tertinggi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.078539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-politik-nasional.md",
+      "title": "Revolusi Krayon: Strategi Mengubah Dunia Lewat Politik Nasional",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.078539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pomade.md",
+      "title": "Revolusi Gaya Dunia dengan Pomade dan Sebuah Rencana yang (Hampir) Brilian",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.079569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-poster-pengumuman.md",
+      "title": "Revolusi Dunia dengan Poster Pengumuman dan Sepasang Kacamata Hitam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.080037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-printer-makanan-3D.md",
+      "title": "Revolusi Dunia Dimulai dari Printer Makanan 3D",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.080037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-procrastination.md",
+      "title": "Revolusi Dunia Dimulai dengan Menunda-Nunda",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.081385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-protein-shake.md",
+      "title": "Revolusi Dunia Dimulai dengan Blender",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.081385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-pupuk-kandang.md",
+      "title": "Revolusi Dunia Berbasis Pupuk Kandang dan Teori Kebetulan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.082541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-putri-duyung.md",
+      "title": "Revolusi Dunia Dimulai dari Kolam Renang Komunitas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.082541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rakit.md",
+      "title": "Revolusi Dunia Bermodalkan Rakit",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.083564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Dunia Lewat Rambu Lalu Lintas Aneh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.084570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rambut-palsu.md",
+      "title": "Revolusi Rambut Palsu dan Teori Konspirasi Kantor Pusat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.084570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ramuan-minuman.md",
+      "title": "Revolusi Dunia dalam Gelas Kecil",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.085574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ransum-makanan.md",
+      "title": "Revolusi Ransum: Misi Gila Mengubah Dunia Lewat Bungkus Aluminium",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.086578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rasa-malas.md",
+      "title": "Revolusi Dunia Berbasis Kemalasan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.086578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rasa-penasaran.md",
+      "title": "Klub Rasa Penasaran dan Ramuan Rahasia Perubahan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.087582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rasi-bintang.md",
+      "title": "Revolusi Kosmik: Petualangan Mengubah Dunia dengan Rasi Bintang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.087582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rawa-yang-seram.md",
+      "title": "Revolusi Rawa dan Tarian Sepatu Bot",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.089594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rejeki-nomplok.md",
+      "title": "Panduan Praktis Mengubah Dunia dengan Rejeki Nomplok dan Humor yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.089594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-reklamasi-pantai.md",
+      "title": "Pemberontakan Para Ahli Reklamasi Pantai",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.090597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rempah-rempah.md",
+      "title": "Revolusi Dunia Dimulai dari Dapur",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.090597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rental-kendaraan-aneh.md",
+      "title": "Revolusi Kendaraan Sewaan dan Teori Kaos Kaki Hilang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.091603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-resep-nenek.md",
+      "title": "Revolusi Dunia Dimulai dari Dapur Nenek",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.093622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-restoran.md",
+      "title": "Restoran Tak Kasatmata dan Rencana Revolusi Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.094626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ribuan-akun-gmail.md",
+      "title": "Revolusi Gmail: Perjuangan Lembaga Kejutan Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.095630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-robot.md",
+      "title": "Revolusi Robot dan Kesalahpahaman Kecil tentang Celana Dalam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.095630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rumah-kosong.md",
+      "title": "Revolusi dari Sebuah Rumah Kosong",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.096653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-rusa.md",
+      "title": "Rencana Brilian Mengubah Dunia dengan Rusa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.098387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sambal-pedas.md",
+      "title": "Revolusi Dunia dengan Sambal Pedas dan Kekuatan Jempol",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.098387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Revolusi Diam-Diam dengan Ninja dan Mesin Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.100073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sarung-tangan.md",
+      "title": "Revolusi Dunia Dimulai Dari Sebuah Sarung Tangan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.102023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-science-fiction.md",
+      "title": "Panduan Mengubah Dunia dengan Fiksi Ilmiah yang Logis dan Absurd",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.102023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sejarah.md",
+      "title": "Mengubah Dunia dengan Sejarah dan Sedikit Humor Absurd",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.103726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Strategis Supervillain dan Revolusi Dunia yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.103726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-selfie.md",
+      "title": "Revolusi Swafoto: Ketika Dunia Berubah Melalui Sudut 45 Derajat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.105134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-semak-belukar.md",
+      "title": "Revolusi Hijau yang Terlalu Hijau",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.105134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-semboyan-perusahaan.md",
+      "title": "Revolusi Dunia Dimulai dari Slogan Kopi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.106161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-senapan-mainan.md",
+      "title": "Revolusi Plastik Berwarna Cerah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.106161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-seniman-jalanan.md",
+      "title": "Revolusi Dunia Dimulai dari Tembok Kota",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.107546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sepatu-berhak-tinggi.md",
+      "title": "Revolusi Tinggi Tumit: Sebuah Panduan Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.108550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda di Dunia yang Terlalu Serius",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.108550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sepeda-onthel.md",
+      "title": "Revolusi Dunia Melalui Sepeda Onthel",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.110715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-serangan-hama.md",
+      "title": "Revolusi Dunia dengan Invasi Laron yang Direncanakan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.110715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-serangga.md",
+      "title": "Revolusi Dunia Dimulai dari Kecoa",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.111717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-siaran-radio.md",
+      "title": "Mengubah Dunia Dengan Siaran Radio dan Sedikit Kebingungan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.112774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sinar-laser.md",
+      "title": "Revolusi Dunia dengan Sinar Laser dan Seekor Kambing yang Tidak Sengaja Terlibat",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.113812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-singkongubi.md",
+      "title": "Revolusi Dunia Dimulai dari Singkong",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.113812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sinyal-asap.md",
+      "title": "Revolusi Asap: Panduan Praktis untuk Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.115626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sirkus.md",
+      "title": "Revolusi Dunia dengan Sirkus dan Kejujuran yang Elastis",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.115626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sistem-operasi-DOS.md",
+      "title": "Mengubah Dunia dengan DOS dan Sepiring Kentang Goreng",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.116639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sketsa-wajah.md",
+      "title": "Revolusi Dunia Bermodal Sketsa Wajah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.116639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-skripsi-mahasiswa.md",
+      "title": "Revolusi Dunia Dimulai dari Bab Pendahuluan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.118426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Konspirasi Kuah",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.118426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sound-effects.md",
+      "title": "Revolusi Dunia Berkat Efek Suara",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.119475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-spidol-warna.md",
+      "title": "Revolusi Dunia Dimulai dengan Spidol Warna",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.119475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-studi-tur-murid-murid-SD.md",
+      "title": "Revolusi Dunia Dimulai di Kebun Binatang Mini",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.122243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-suara-atau-jejak-hewan.md",
+      "title": "Revolusi Dunia Dimulai dari Seekor Capung Berbisik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.122243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-suara-bising.md",
+      "title": "Revolusi Senyap yang Sangat Bising",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.122243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-suara-jangkrik.md",
+      "title": "Revolusi Dunia Berkat Orkestra Jangkrik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.123478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sumber-energi.md",
+      "title": "Revolusi Energi dan Astaga, Kenapa Ada Kambing di Atap?",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.124518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sumpit.md",
+      "title": "Revolusi Dunia Dimulai dari Sumpit",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.124518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sungai.md",
+      "title": "Revolusi Sungai dan Kisah Kursi Lipat Sang Penentu",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.125521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-sunyi-senyap.md",
+      "title": "Revolusi Diam untuk Dunia yang Lebih Tenang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.127483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-supermarket.md",
+      "title": "Revolusi Dunia Dimulai dari Rak Diskon Supermarket",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.128484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-supernova-bintang.md",
+      "title": "Revolusi Dunia dengan Supernova di Balik Teleskop",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.129650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-surat-dalam-botol.md",
+      "title": "Revolusi Botol dan Surat: Panduan Praktis Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.129650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-surplus-panen.md",
+      "title": "Revolusi Kentang dan Konsorsium Kompor Komunal",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.130681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-suvenir-wisata.md",
+      "title": "Revolusi Dunia dengan Suvenir Magnet Kulkas",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.130681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-taman-bunga-liar.md",
+      "title": "Revolusi Dunia Dimulai dari Taman Bunga Liar",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.131706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tambak-ikan.md",
+      "title": "Revolusi Dunia Dimulai dari Sebuah Tambak Ikan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.132735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tanaman-karnivora.md",
+      "title": "Revolusi Dunia Melalui Tanaman Karnivora dan Bisnis Berbasis Taman",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.132735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tanaman-langka.md",
+      "title": "Revolusi Dunia Melalui Tanaman yang Tumbuh di Tempat Aneh",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.134416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Dunia Dimulai di Ladang Kentang",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.137469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tanda-baca-tambahan.md",
+      "title": "Revolusi Semantik Tanda Baca",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.138474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tanda-tangan.md",
+      "title": "Revolusi Tanda Tangan dan Tumpukan Kertas Tak Berujung",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.139806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tarian-hujan.md",
+      "title": "Mengubah Dunia dengan Tarian Hujan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.139806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tas-belanja.md",
+      "title": "Revolusi Dunia Dimulai dari Tas Belanja",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.140807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tata-bahasa.md",
+      "title": "Revolusi Dunia Dimulai dengan Koma",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.140807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-teka-teki.md",
+      "title": "Rahasia Teka-Teki yang Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.141823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-telegram.md",
+      "title": "Revolusi Dunia dengan Telegram dan Sandwich Ayam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.142830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-telepati.md",
+      "title": "Revolusi Pikiran di Kedai Kopi Pinggir Jalan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.144453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-telur-mata-sapi.md",
+      "title": "Revolusi Dunia Melalui Telur Mata Sapi",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.144453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tenaga-nuklir.md",
+      "title": "Panduan Praktis Membuat Dunia Lebih Baik dengan Tenaga Nuklir",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.145827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-teropong.md",
+      "title": "Revolusi Dunia Melalui Lensa Teropong",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.146832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tersandung.md",
+      "title": "Menyelesaikan Dunia dengan Tersandung yang Direncanakan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.148127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tidur.md",
+      "title": "Revolusi Tidur dan Dunia yang Terbalik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.148127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-toko-buku-loak.md",
+      "title": "Revolusi Dunia dari Toko Buku Loak",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.149130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tokoh-figuran.md",
+      "title": "Revolusi di Tangan Si Penjual Gorengan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.151906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Revolusi Tombol Setuju yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.151906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-traktiran.md",
+      "title": "Revolusi Dunia Dimulai dari Tagihan Makan Malam",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.152909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-traktor.md",
+      "title": "Revolusi Dunia Dimulai dari Traktor Berwarna Hijau Lembut",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.154152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-trenggiling.md",
+      "title": "Revolusi Dunia Dimulai dari Seekor Trenggiling",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.154152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-tulisan-sandi.md",
+      "title": "Revolusi Dunia Melalui Tulisan Sandi dan Konspirasi Kursi Plastik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.155154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-turis-dari-planet-lain.md",
+      "title": "Planetarium dan Bisnis Tambal Ban Antarplanet",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.171897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-udara-pegunungan.md",
+      "title": "Revolusi Dunia dengan Udara Pegunungan",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.171897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-ukiran-tangan.md",
+      "title": "Revolusi Ukiran Tangan: Masa Depan Dunia di Ujung Jari",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.173287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-vampir.md",
+      "title": "Vampir Dan Revolusi Lampu Neon",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.174288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-vitamin-C.md",
+      "title": "Revolusi Dunia Dimulai dari Jeruk Busuk",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.175365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-waktu.md",
+      "title": "Revolusi Jam Dinding di Kafe Ramai",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.178517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-warung-pojok.md",
+      "title": "Revolusi Dunia Dimulai Dari Warung Pojok",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.179520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Revolusi Dunia dengan Kelinci Jadi-Jadian yang Tak Terduga",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.180639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-wisata-alam.md",
+      "title": "Petualangan Para Ahli Wisata Alam yang Menemukan Kunci Dunia Lebih Baik",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.182759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-wisata-kota.md",
+      "title": "Strategi Revolusioner Mengubah Dunia Lewat Wisata Kota",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.184901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-zebra.md",
+      "title": "Strategi Revolusioner Zebra dalam Mengubah Dunia",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.185930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "bagaimana-cara-mengubah-dunia-menggunakan-zombie.md",
+      "title": "Revolusi Zombie dan Pemberdayaan Ekonomi Lokal",
+      "path": "chatgpt/tematik/Cara Mengubah Dunia/bagaimana-cara-mengubah-dunia-menggunakan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:27:34.187016+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 501,
+  "readingTimeMinutes": 1767,
+  "totalFileCount": 501,
+  "totalReadingTimeMinutes": 1767,
+  "lastUpdated": "2025-05-09T03:26:51.362729+00:00"
+}

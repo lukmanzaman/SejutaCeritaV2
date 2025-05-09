@@ -1,0 +1,3526 @@
+{
+  "name": "Halaman Rumah",
+  "path": "chatgpt/benda/Halaman Rumah",
+  "files": [
+    {
+      "name": "Halaman-rumah-Ayam.md",
+      "title": "Ketika Ayam Menguasai Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.477943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Balon-Udara.md",
+      "title": "Petualangan Balon Udara di Antara Jemuran dan Rumput Liar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.479157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Ban-Bekas.md",
+      "title": "Misteri Besar di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.480530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Bantal-Guling.md",
+      "title": "Konspirasi Bantal Guling di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.480530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Batu-Bata.md",
+      "title": "Batu Bata dan Misteri Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.480530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih Hilang di Halaman Rumah Pak Karno",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.481785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Bebek.md",
+      "title": "Misteri Bebek di Halaman Rumah dan Teori Konspirasi yang Terlalu Jauh",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.481785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Beras.md",
+      "title": "Misteri Beras Merah di Halaman Tuan Renggo",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.481785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.482787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Buku-Catatan.md",
+      "title": "Misteri Halaman dan Buku Catatan yang Menghilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.483464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Bunga-Mawar.md",
+      "title": "Misteri Mawar yang Tumbuh di Tengah Jalan Setapak",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.483464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Cendol.md",
+      "title": "Misteri Cendol yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.483464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Cermin.md",
+      "title": "Misteri Cermin yang Menghancurkan Kebun",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.484533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat dan Halaman Rumah yang Tak Berujung",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.485163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Daftar-belanja.md",
+      "title": "Misi Rahasia Halaman Rumah dan Daftar Belanja yang Epik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.485163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Dasi-Kupu-kupu.md",
+      "title": "Insiden Halaman Rumah dan Dasi Kupu-Kupu Termahal di Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.485163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Donat.md",
+      "title": "Misteri Donat di Lambang Taman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.486520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Drama-Radio.md",
+      "title": "Drama Radio dan Misteri Halaman Rumah yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.486981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Ember-air.md",
+      "title": "Kejadian Aneh di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.486981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Gamelan.md",
+      "title": "Rahasia Gamelan yang Terpendam di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.486981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Gelas.md",
+      "title": "Misteri Gelas yang Menguasai Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.487983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Gudang.md",
+      "title": "Gudang Misterius dan Kursi Lipat Revolusioner",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.487983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Ikan-tuna.md",
+      "title": "Misteri Tuna di Lapangan Rumput",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.489178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.489178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Jam-Dinding.md",
+      "title": "Misteri Taman dan Jam Dinding yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.489178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Jendela.md",
+      "title": "Misteri Jendela yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.490344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Jeruk.md",
+      "title": "Konspirasi Jeruk di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.490344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kacang.md",
+      "title": "Misteri Kacang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.490344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kalkulator.md",
+      "title": "Misteri Halaman Terukur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.491664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kambing.md",
+      "title": "Misteri Sabuk Kambing di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.491664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kasur.md",
+      "title": "Malaikat Tukang Kasur dan Misteri Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.492666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kebun-binatang.md",
+      "title": "Kebun Binatang di Taman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.492666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Keju.md",
+      "title": "Misteri Keju di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.492666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.494232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.494232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kerajinan-tangan.md",
+      "title": "Misteri Pagar dan Kompetisi Paling Absurd di Kompleks Lavender",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.495141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Keranjang.md",
+      "title": "Misteri Keranjang yang Selalu Kembali",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.495653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kereta-Api.md",
+      "title": "Kereta Api di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.495653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kertas.md",
+      "title": "Misteri Kertas Tak Berujung di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.495653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kipas-Angin.md",
+      "title": "Misteri Angin di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.496912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Halaman dengan Kehidupan Rahasia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.496912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Korek-Api.md",
+      "title": "Misteri Korek Api di Halaman Rumah Pak Surya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.496912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Kue-lebaran.md",
+      "title": "Misteri Kue Nastar yang Terkutuk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.497914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Halaman Rumah Pak Togar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.497914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Lampu-Minyak.md",
+      "title": "Ketika Halaman Rumah Menjadi Arena Debat Filosofis Lampu Minyak",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.499127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Lem-Uhu.md",
+      "title": "Misteri Uhu di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.499609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Lilin.md",
+      "title": "Misteri Lilin yang Menyelamatkan Taman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.499609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Lonceng.md",
+      "title": "Misteri Halaman Rumah dan Lonceng yang Tak Pernah Berdering",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.500582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Madu-Murni.md",
+      "title": "Misteri Lebah dan Kursi Lipat yang Tidak Tepat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.500582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Mainan-Anak-anak.md",
+      "title": "Kehebohan Kompetisi Mainan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.501461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Mangga.md",
+      "title": "Misteri Mangga yang Tidak Mau Jatuh",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.501461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Meja.md",
+      "title": "Halaman Rumah dan Meja yang Membawa Bencana Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.501461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Menu-sarapan.md",
+      "title": "Misteri Epik di Antara Roti Panggang dan Taman Bunga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.502463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Mie-Instan.md",
+      "title": "Mie Instan dan Misteri Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.502463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.502463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Nyamuk.md",
+      "title": "Konspirasi Nyamuk di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.504201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Obeng.md",
+      "title": "Misteri Halaman Rumah dan Obeng yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.504811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Oreo.md",
+      "title": "Misteri Oreo di Halaman Rumah Paling Membingungkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.504811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Pakan-Ternak.md",
+      "title": "Misteri Pakan Ternak yang Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.504811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Paku.md",
+      "title": "Misteri Paku yang Mempertanyakan Segalanya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.506107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Panci.md",
+      "title": "Misteri Panci di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.506107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Patung.md",
+      "title": "Misteri Patung yang Terlalu Sempurna di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.506107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Pelelangan.md",
+      "title": "Lelang Kaktus Misterius di Halaman yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.507109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Permen-Karet.md",
+      "title": "Misteri Permen Karet yang Memicu Kiamat Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.507109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Piring.md",
+      "title": "Misteri Di Balik Piring yang Tertimbun di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.508414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Pisang.md",
+      "title": "Konspirasi Pisang di Halaman Rumah Pak Kusno",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.508414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Pohon-kelapa.md",
+      "title": "Misteri Monyet Pengangguran dan Pohon Kelapa",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.508414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Roti-Bakar.md",
+      "title": "Misteri Halaman yang Menyebabkan Roti Bakar Selalu Gosong",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.509724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Roti-Tawar.md",
+      "title": "Misteri Halaman dan Roti Tawar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.510972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Sabun.md",
+      "title": "Misteri Sabun dan Halaman yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.510972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.511992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sapi.md",
+      "title": "Sapi di Halaman Rumah yang Terlalu Paham Tata Kota",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.511992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sapu-Lidi.md",
+      "title": "Persaingan Halaman Paling Hijau di Desa Sapujagat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.511992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Selai-Kacang.md",
+      "title": "Pertemuan Aneh di Halaman Rumah dengan Selai Kacang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.513012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Selang-Air.md",
+      "title": "Misteri Selang Air dan Rumput yang Tak Pernah Basah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.513012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Semangka.md",
+      "title": "Misteri Semangka di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.514032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu dan Perburuan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.514032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Sepatu.md",
+      "title": "Misteri Sepatu dan Halaman yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.515055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sepeda.md",
+      "title": "Sepeda Misterius di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.515055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Setrika.md",
+      "title": "Misteri Setrika di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.516104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi yang Mengubah Lanskap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.516104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sisir.md",
+      "title": "Kejadian Aneh di Halaman Rumah Pak Usman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.517130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Sofa.md",
+      "title": "Sofa yang Tertanam di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.517130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Sosis.md",
+      "title": "Misteri Sosis yang Menginvasi Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.517130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Sprei.md",
+      "title": "Halaman Sprei dan Konspirasi Sabun Cuci",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.518168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng yang Menghantui Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.518168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Tanaman-hias.md",
+      "title": "Taman Hias, Rahasia yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.519197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Tas-Sekolah.md",
+      "title": "Kompetisi Tas Sekolah di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.519197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Teh-Hijau.md",
+      "title": "Konspirasi di Halaman Belakang: Teh Hijau dan Misteri Sabtu Pagi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.520223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.520223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Tempe-Bacem.md",
+      "title": "Misteri Halaman Rumah dan Tempe Bacem yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.520223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Terompet.md",
+      "title": "Kompetisi Terompet Halaman Rumah dan Misteri Tetangga yang Tiba-tiba Sopran",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.521252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Halaman Rumah Pak Gun",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.521252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Uang-receh.md",
+      "title": "Konspirasi Uang Receh di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.522285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Halaman Rumah Pak Darto",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.522285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Wortel.md",
+      "title": "Halaman yang Tiba-tiba Menjadi Medan Kompetisi Wortel",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.523312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-Yoghurt.md",
+      "title": "Misteri Yoghurt dan Halaman yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.523312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-action-figure.md",
+      "title": "Misteri Halaman Rumah dan Invasi Action Figure",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.524340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-akrobat.md",
+      "title": "Akrobatik di Halaman Rumah Keluarga Grimbles",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.524340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-akuarium.md",
+      "title": "Misteri Halaman yang Tenggelam",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.524340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-album-foto.md",
+      "title": "Album Foto Misterius di Balik Semak Hydrangea",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.525366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-alien-miskroskopis.md",
+      "title": "Petualangan Alien Mikroskopis di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.525366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-alternatif-dari-internet.md",
+      "title": "Revolusi Digital di Halaman Rumah Pak Maman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.526478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-alun-alun.md",
+      "title": "Misteri Kursi Taman yang Tak Pernah Diduduki",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.526478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-alur-cerita.md",
+      "title": "Misteri Besar Tentang Kursi Taman yang Selalu Basah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.527506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-anggota-DPR.md",
+      "title": "Konspirasi Taman Depan dan Kursi Parlemen",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.527506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-angin-ribut.md",
+      "title": "Misteri Pagar yang Tiba-Tiba Melarikan Diri",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.528532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-angin.md",
+      "title": "Angin, Halaman, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.528532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-anjing-laut.md",
+      "title": "Misteri Anjing Laut di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.529557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-arsip-digital.md",
+      "title": "Misteri Arsip Digital di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.529557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia di Halaman Rumah Pak Hamzah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.530518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-asam-cuka.md",
+      "title": "Misteri Asam Cuka dan Kompetisi Halaman Terbaik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.530518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Rerumputan yang Diasuransikan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.531520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-audisi-superhero.md",
+      "title": "Superhero Rumahan dan Kompetisi di Halaman Budi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.531897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-awan-mendung.md",
+      "title": "Halaman Rumah yang Mengeluhkan Awan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.531897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng dan Halaman yang Tak Pernah Sepi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.531897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-badai-salju.md",
+      "title": "Kejadian Aneh di Halaman Bersalju",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.532899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Halaman Rumah Paling Ramai di Kompleks",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.532899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-baju-baru.md",
+      "title": "Misteri Halaman Rumah yang Terlalu Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.532899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-baju-bekas.md",
+      "title": "Misteri Baju Bekas dan Halaman Depan yang Licik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.534209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-baju-hazmat.md",
+      "title": "Tetangga Baru dan Peraturan Hazmat yang Mengejutkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.534940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bakso.md",
+      "title": "Misteri Bakso Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.534940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-balsem-gosok.md",
+      "title": "Misteri di Balik Kompetisi Halaman Terindah dan Kasus Balsem Gosok yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.535942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-banjir.md",
+      "title": "Banjir Absurditas di Halaman Rumah Pak Joko",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.536305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Halaman Penuh Misteri dan Kursi Bekas yang Tidak Bisa Diduduki",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.536932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-barang-retro.md",
+      "title": "Ekspedisi Halaman Rumah dan Kursi Lipat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.536932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-barang-teraneh-yang-dijual-online.md",
+      "title": "Halaman Misteri dan Kulkas yang Memproduksi Suara Laut",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.536932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bayangan.md",
+      "title": "Misteri Bayangan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.538213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bedak-talkum.md",
+      "title": "Misteri Halaman Rumah dan Bedak Talkum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.538673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bekal-makanan.md",
+      "title": "Piknik Halaman dan Fenomena Bekal yang Tak Terkendali",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.538673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bekal-piknik.md",
+      "title": "Piknik dan Misteri di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.539675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-belalang.md",
+      "title": "Misteri Halaman Rumput dan Belalang yang Terlalu Berpendidikan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.539675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-belanja-bulanan.md",
+      "title": "Ekspedisi Halaman dan Supermarket di Ujung Jalan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.539675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Lubang Hitam di Halaman Rumah Pak Burhan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.540960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-berenang.md",
+      "title": "Kolam Renang Halaman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.540960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-berita-dunia.md",
+      "title": "Seekor Kucing, Sebuah Kursi Santai, dan Konferensi Pers Global",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.540960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-berjalan-mundur.md",
+      "title": "Misteri Halaman Rumah dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.542322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-berkedip.md",
+      "title": "Rahasia Halaman Rumah yang Berkedip",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.542322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-berkemah.md",
+      "title": "Kemah Halaman dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.543530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-berkeringat.md",
+      "title": "Misteri Mulia di Halaman Rumah Basah Keringat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.543530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-berlari.md",
+      "title": "Misteri Kompetisi Berlari di Halaman yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.544363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bernyanyi.md",
+      "title": "Kompetisi Nyanyi di Halaman Rumah dengan Juri Misterius",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.544363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bersih-bersih-mingguan.md",
+      "title": "Perang Mingguan Melawan Kerikil yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.544363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bersin.md",
+      "title": "Rahasia Bersin di Taman Tuan Sulaiman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.545366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-beruang.md",
+      "title": "Beruang dan Misteri Halaman Rumah yang Tak Seberapa",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.546163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bicara-cepat.md",
+      "title": "Taman Misterius dan Simposium Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.546163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bintang-jatuh.md",
+      "title": "Halaman Rumah yang Mendadak Menjadi Lokasi Astronomi Amatir",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.546163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bintang-laut.md",
+      "title": "Misteri Bintang Laut di Halaman Rumah Pak Bagyo",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.547566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-biografi.md",
+      "title": "Misteri Biografi di Balik Rumput Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.547566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-bioluminescence.md",
+      "title": "Cahaya Ajaib di Halaman Rumah Pak Harno",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.548567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-biskuit.md",
+      "title": "Misteri Biskuit di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.548567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bisnis-kripto-abal-abal.md",
+      "title": "Mimpi Kripto di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.549304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.549304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bonus-pembelian.md",
+      "title": "Misteri Bonus Hamparan Rumput",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.550222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-buah-ara.md",
+      "title": "Halaman Ara dan Misteri Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.550222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-buah-labu.md",
+      "title": "Misteri Labu Besar dan Halaman yang Terlalu Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.550222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-buah-segar.md",
+      "title": "Misteri Buah Segar di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.551636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-budaya-amerika-americana.md",
+      "title": "Misteri Besar Mesin Pemotong Rumput di Halaman Amerika",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.551636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-budaya-jepang.md",
+      "title": "Misteri Rake Bambu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.552558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-budaya-mesir-kuno.md",
+      "title": "Misteri Arkeologis di Kebun Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.552558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Pot Bunga dan Ritual Mesopotamia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.553561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Pot Bunga dan Ritual Mesopotamia di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.553958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-budaya-viking.md",
+      "title": "Rahasia Halaman Rumput dan Helm Bertanduk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.554657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Buku Manual untuk Halaman Rumah yang Membingungkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.554657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-bulan-purnama.md",
+      "title": "Konferensi Rahasia Bulan Purnama di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.554657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-burung-bangau.md",
+      "title": "Bangau di Halaman Belakang dan Dilema Keluarga Setempat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.555659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-burung-merak.md",
+      "title": "Misteri Burung Merak dan Halaman Rumah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.555659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.556961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-burung-pemakan-bangkai.md",
+      "title": "Halaman Rumah yang Tidak Cocok untuk Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.556961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-burung-unta.md",
+      "title": "Misteri Burung Unta di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.557828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-cabai.md",
+      "title": "Misteri Cabai Merah di Halaman Rumah Pak Wandi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.557828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.557828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-cegukan.md",
+      "title": "Misteri Cegukan Taman yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.559222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Pagar Hilang di Tengah Misi Epik Merawat Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.559222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-cerita-pendek.md",
+      "title": "Misteri Kejadian di Halaman Tengah Hari",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.559222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-cerobong-asap.md",
+      "title": "Misteri Lomba Cerobong Asap Tercepat di Halaman Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.560616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu yang Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.560616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-danau.md",
+      "title": "Kompetisi Memancing Misterius di Tengah Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.561617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-daur-ulang.md",
+      "title": "Revolusi Plastik di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.561617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-desain-font.md",
+      "title": "Misteri Tipografi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.562452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-desain-logo.md",
+      "title": "Logo di Halaman Penuh Konspirasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.562452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-dinding-tembok.md",
+      "title": "Misteri Intelektual di Balik Dinding Tembok",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.562452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-donasisumbangan.md",
+      "title": "Fenomena Halaman Rumah yang Mengumpulkan Donasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.563455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-dosen-filsafat.md",
+      "title": "Halaman Rumah dan Rahasia Dosen Filsafat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.563455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-drama-berseri.md",
+      "title": "Misteri Pagar dan Teka-teki Pipa Air yang Tak Berujung",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.564684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-drama-sekolah.md",
+      "title": "Latihan Drama di Halaman Rumah yang Penuh Teka-Teki",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.564684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-drum-alat-musik.md",
+      "title": "Konser Absurd di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.564684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ekonomi-global.md",
+      "title": "Halaman Rumput yang Mengguncang Ekonomi Global",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.565944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-ensiklopedia.md",
+      "title": "Ensiklopedia yang Mengubah Halaman Rumah Menjadi Ladang Misteri",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.566416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-es-krim.md",
+      "title": "Misteri Es Krim dan Halaman yang Membandel",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.566416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-es-teh.md",
+      "title": "Misteri Es Teh dan Rumput yang Selalu Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.567418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-etalase-toko.md",
+      "title": "Misteri Pagar Hilang dan Etalase yang Salah Alamat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.567418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-fairytaledongeng.md",
+      "title": "Kebun Rahasia dan Kompetisi Gnome",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.567418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-fans-club.md",
+      "title": "Perkumpulan Rahasia di Halaman Rumah Paling Membosankan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.568892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-fenomena-pasang-surut.md",
+      "title": "Halaman Rumah Misterius yang Tergenang Pasang Surut",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.568892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-film-berbiaya-murah.md",
+      "title": "Produksi Film Terhebat yang Pernah Terjadi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.569778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-film-kartun.md",
+      "title": "Misteri Halaman Rumah yang Terobsesi Film Kartun",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.570301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-firaun-mesir.md",
+      "title": "Misteri Halaman Rumah yang Mengubah Sejarah Mesir Kuno",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.570919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-fosil.md",
+      "title": "Misteri Fosil Purbakala di Halaman Pak Karmin",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.570919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-funitur-jenis-baru.md",
+      "title": "Kebun Minimalis dan Kursi Anti-Gravitasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.570919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-galaksi-bintang.md",
+      "title": "Misteri Taman dan Peta Kosmik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.572305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-game-komputer.md",
+      "title": "Kompetisi Game di Halaman Rumah Pak Sugeng",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.572305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-gang-kecil.md",
+      "title": "Misteri Sepatu Hantu di Gang Sempit",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.573455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-garam-himalaya.md",
+      "title": "Misteri Garam Himalaya dan Perburuan Tikus Tanah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.574686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-gas-mulia.md",
+      "title": "Kompetisi Halaman Terbaik dan Gas Mulia yang Membingungkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.574686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gaun-malam.md",
+      "title": "Misteri Gaun Malam di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.575691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-gaya-hidup-alternatif.md",
+      "title": "Misteri Kebun Zen dan Kursi Lipat yang Terbengkalai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.575691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gaya-potongan-rambut.md",
+      "title": "Misteri Rambut di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.576730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gedung-bertingkat.md",
+      "title": "Misteri Kebun Kecil dan Gedung yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.576730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.576730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-geografi.md",
+      "title": "Misteri Geologi Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.577757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gerakan-lambat.md",
+      "title": "Misteri Gerakan Lambat di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.577757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gerhana-bulan.md",
+      "title": "Gerhana Bulan Diiringi Konspirasi Sepatu Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.578791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gerimis.md",
+      "title": "Ketika Gerimis Mengatur Ulang Hidup di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.578791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gitar.md",
+      "title": "Petualangan Gitar di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.579732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Halaman Kecil dan Turnamen Golf Akbar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.580480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-gosip-selebriti.md",
+      "title": "Pertemuan Misterius di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.580480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-gunung-berapi.md",
+      "title": "Keajaiban Halaman Rumah dan Gunung Berapi yang Nyaris Logis",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.580480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-halilintar.md",
+      "title": "Halaman Rumput yang Menantang Hukum Alam",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.581760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-halte-bus.md",
+      "title": "Ketika Halte Bus Menjadi Ahli Lanskap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.582407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-hantu.md",
+      "title": "Kisah Halaman yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.582407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-harapan.md",
+      "title": "Harapan di Tengah Kekacauan Taman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.583312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-harmonika.md",
+      "title": "Misteri Harmonika di Halaman Rumah Pak Samin",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.583846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-harta-karun.md",
+      "title": "Harta Karun di Halaman Rumah Pak Tohir",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.583846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-helm.md",
+      "title": "Misteri Helm di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.584848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-hewan-purba.md",
+      "title": "Perburuan Fosil di Halaman Rumah yang Berujung Kacau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.584848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-hujan-es.md",
+      "title": "Kebun yang Menciptakan Bencana Meteor Lokal",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.584848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-hukum-fisika.md",
+      "title": "Misteri Gravitasi di Halaman Pak Guntur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.586099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Halaman Rumah Yang Menyembunyikan Huruf-Huruf Baru",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.586099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-hutan-lebat.md",
+      "title": "Petualangan Asal-Muasal yang Tak Terkira",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.586099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-hutan-yang-lebat.md",
+      "title": "Misteri Nyamuk Raksasa dan Perburuan Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.587419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ikan-asin.md",
+      "title": "Misteri Halaman Rumah dan Kerajaan Ikan Asin",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.587419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-ikan-hias.md",
+      "title": "Misteri Kolam Ikan dan Penderitaan Pak Gafur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.587419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ikan-hiu.md",
+      "title": "Misteri Kolam Renang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.588826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ikan-mas.md",
+      "title": "Misteri Besar Perpindahan Ikan Mas di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.588826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-isi-dompet.md",
+      "title": "Misteri Dompet di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.588826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-isi-kulkas.md",
+      "title": "Misteri Kubis yang Menguasai Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.590249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-isyarat-tangan.md",
+      "title": "Misteri Isyarat Tangan di Halaman Rumah Pak Wawan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.590249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-iuran-warga.md",
+      "title": "Misteri Rumput Hijau dan Iuran yang Sempurna",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.590249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Halaman yang Terlalu Terawat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.591604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-jasa-pencucian.md",
+      "title": "Revolusi Halaman Rumah Berkilau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.591604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Halaman yang Tak Pernah Dikunjungi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.592812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-joged-dangdut.md",
+      "title": "Misteri Halaman Rumah dan Joged Dangdut yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.592812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-junk-food.md",
+      "title": "Revolusi Halaman Rumah dan Konspirasi Burger Melarikan Diri",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.592812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kabut-tebal.md",
+      "title": "Kabut Misterius dan Kompetisi Paling Aneh",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.594077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kacamata-baca.md",
+      "title": "Misteri Kacamata yang Menyebabkan Kekacauan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.594077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kacamata.md",
+      "title": "Misteri Kacamata yang Menyebabkan Krisis Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.594077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.595509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kamus.md",
+      "title": "Misteri Kamus di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.595509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kantin-sekolah.md",
+      "title": "Misteri Daun Selada yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.595509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kantong-baju.md",
+      "title": "Misteri Halaman Belakang dan Kantong Baju",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.596872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kapal-karam.md",
+      "title": "Halaman Rumah yang Mengapung di Laut",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.596872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kapal-pesiar.md",
+      "title": "Kapal Pesiar di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.596872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kapal-selam.md",
+      "title": "Halaman Rumah dengan Kapal Selam yang Salah Parkir",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.598208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-karakter-NPC.md",
+      "title": "Perkumpulan Rahasia di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.598208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Halaman Rumah Pak Darman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.599241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-keadaan-distopia.md",
+      "title": "Revolusi Potong Rumput di Era Distopia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.599241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-keadaan-utopia.md",
+      "title": "Ketika Halaman Rumah Menjadi Pusat Utopia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.600245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kebahagiaan.md",
+      "title": "Kebahagiaan di Halaman Rumah Paling Strategis di Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.600245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kebijakan-pajak-baru.md",
+      "title": "Pajak Halaman dan Revolusi Pohon Mangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.600245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kebingungan.md",
+      "title": "Misteri Rumput Yang Tumbuh dengan Etika",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.601691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kebosanan.md",
+      "title": "Misteri Tak Tertandingi di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.601691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kebun-sayur.md",
+      "title": "Kebun Sayur Perlu Dokter Spesialis",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.602692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kecambah.md",
+      "title": "Misteri Kecambah dan Halaman Rumah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.602692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kedinginan.md",
+      "title": "Misteri Kedinginan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.602692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kegalauan.md",
+      "title": "Perkara Rumput yang Terlalu Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.604108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pasir Halaman yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.604675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kehabisan-persediaan.md",
+      "title": "Misteri Kebun yang Tak Lagi Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.604675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kehausan.md",
+      "title": "Di Balik Misteri Wadah Biru",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.605694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kehidupan-santai.md",
+      "title": "Misteri Kursi Taman yang Menghilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.605694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kekenyangan.md",
+      "title": "Misteri Halaman yang Membalas Dendam",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.607038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kelaparan.md",
+      "title": "Misteri Halaman Rumah yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.607649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kelelawar.md",
+      "title": "Misteri Kerajaan Kelelawar di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.608146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kelomanghermit-crab.md",
+      "title": "Kehidupan Rahasia di Balik Kerikil Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.608650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kendang-alat-musik.md",
+      "title": "Kendang Misterius di Halaman Rumah Pak Joko",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.608650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kepanasan.md",
+      "title": "Misteri Kepanasan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.609653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kepiting.md",
+      "title": "Misteri Halaman Rumah dan Kepiting yang Membandel",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.609653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.609653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-keripik.md",
+      "title": "Misteri Keripik di Pekarangan Pak Darman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.611101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kerupuk.md",
+      "title": "Misteri Kerupuk di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.611101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kesepian.md",
+      "title": "Strategi Menanam Rumput di Tengah Krisis Kesepian",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.612150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kisah-petualangan.md",
+      "title": "Misteri Kubis yang Hilang di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.612150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kliping-berita.md",
+      "title": "Misteri Rumput yang Tidak Tertandingi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.613149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-koboi.md",
+      "title": "Misteri Koboi dan Papan Nama Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.613616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Rahasia Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.613616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kombinasi-warna.md",
+      "title": "Misteri Kombinasi Warna di Halaman Rumah Pak Guntar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.614617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-komputer-kuantum.md",
+      "title": "Misteri Kuantum di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.614617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.614617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kosmetik.md",
+      "title": "Pesona Halaman Rumah dan Revolusi Krim Wajah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.616036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kota-bawah-tanah.md",
+      "title": "Halaman Rumput dan Kegilaan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.616489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kriteria-barang-mewah.md",
+      "title": "Halaman Rumah Mewah yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.616489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang di Halaman Rumah Pak Darman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.617682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kuliner-ekstrim.md",
+      "title": "Festival Kuliner Pekarangan yang Nyaris Menghancurkan Desa",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.617682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-kunang-kunang.md",
+      "title": "Malam di Halaman Rumah dan Misteri Kunang-Kunang yang Lembur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.618783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kura-kura.md",
+      "title": "Misteri Besar Kura-Kura dan Halaman Yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.618783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Halaman yang Menolak Ditinggalkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.619798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lagu-pengantar-tidur.md",
+      "title": "Konspirasi di Balik Lagu Pengantar Tidur dan Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.619798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.619798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lapangan-kosong.md",
+      "title": "Misteri Halaman yang Selalu Rapi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.620909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lauk-pauk.md",
+      "title": "Misteri Perjamuan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.621957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-laut-dalam.md",
+      "title": "Misteri Kolam Renang yang Menolak Logika",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.621957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lelucon.md",
+      "title": "Misteri Pagar yang Tiba-Tiba Tumbuh Tinggi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.621957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lemari-besi.md",
+      "title": "Misteri Lembut di Halaman Berumput",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.622978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-libur-panjang.md",
+      "title": "Misteri Tanaman yang Mencurigakan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.622978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lorong-bawah-tanah.md",
+      "title": "Misteri Tak Terduga di Bawah Pohon Mangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.624002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-lukisan-abstrak.md",
+      "title": "Misteri Seni dan Rumput yang Tertata Rapi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.624002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lukisan-gua.md",
+      "title": "Misteri Arkeologi di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.625479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-lumba-lumba.md",
+      "title": "Misteri Lumba-Lumba di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.625969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-lupa.md",
+      "title": "Misteri Halaman yang Lupa Disiram",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.625969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-makan.md",
+      "title": "Strategi Kuliner di Halaman Rumah yang Melibatkan Seekor Ayam dan Sebuah Kursi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.626879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-makanan-fermentasi.md",
+      "title": "Halaman Rumah yang Berfermentasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.627393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mandi.md",
+      "title": "Misteri Pipa Taman dan Kejadian Mandi yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.627923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-manusia-masa-depan.md",
+      "title": "Revolusi Rumput Sintetis dan Masalah Kemanusiaan Masa Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.627923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-manusia-purba.md",
+      "title": "Halaman Rumah yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.627923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-marketing.md",
+      "title": "Strategi Marketing Halaman Rumah yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.629253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-martabak.md",
+      "title": "Misteri Martabak dan Halaman yang Mencurigakan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.629747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mata-uang-kuno.md",
+      "title": "Misteri Halaman Rumah dan Koin Tertawa",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.630236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-matahari-terbenam.md",
+      "title": "Teka-Teki Halaman yang Tak Pernah Gelap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.630745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-matahari-terbit.md",
+      "title": "Pagi yang Rumit di Halaman Rumah Pak Gundul",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.631248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-matematika.md",
+      "title": "Rumah dengan Rumus Rahasia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.631737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-memasak.md",
+      "title": "Barbeku Paling Rumit di Alam Semesta (Setidaknya Menurut Tetangga Sebelah)",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.631737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-membaca-terbalik.md",
+      "title": "Misteri Halaman Rumah dan Kode Baca Terbalik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.632739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-membaca.md",
+      "title": "Buku Yang Membawa Bunga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.632739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mengantuk.md",
+      "title": "Misteri Kursi Taman dan Keinginan Tidur yang Tak Tertahankan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.632739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mengetik.md",
+      "title": "Misteri Ketik-Ketik di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.634148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-menguap-ngantuk.md",
+      "title": "Misteri Halaman Rumah yang Membuat Tetangga Menguap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.634148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mental-baja.md",
+      "title": "Strategi Pagar Baja dan Kompetisi Halaman Terbaik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.634148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-mikroskop.md",
+      "title": "Penemuan Fenomenal di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.635491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-mimpi-buruk.md",
+      "title": "Misteri Kebun dan Tukang Kebun yang Menolak Tidur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.636060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mimpi.md",
+      "title": "Misteri Rumput Hijau yang Terlalu Hijau",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.636060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-miniatur-hewan-plastik.md",
+      "title": "Kejadian Luar Biasa di Halaman Rumah Pak Sudiro",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.637062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-minuman-non-alkohol.md",
+      "title": "Misteri di Halaman Rumah dan Teh Herbal yang Terlalu Jujur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.637062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-minuman-soda.md",
+      "title": "Konspirasi Soda di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.637062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-minyak-angin.md",
+      "title": "Misteri Aroma yang Mengubah Hidup di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.638330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-monitor-CRT-hitam-putih.md",
+      "title": "Halaman Rumah dan Rahasia Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.638330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-msg-monosodium-glutamat.md",
+      "title": "Misteri MSG di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.639363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-mumi-mesir.md",
+      "title": "Misteri Halaman Rumah dan Mumi yang Tertidur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.639363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-musik-instrumental.md",
+      "title": "Simfoni di Halaman yang Terkutuk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.640280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-musim-gugur.md",
+      "title": "Misteri Daun yang Tidak Pernah Gugur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.640280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-nada-musik.md",
+      "title": "Halaman Misterius Dan Simfoni Nada Tidak Masuk Akal",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.641172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-nafsu-makan.md",
+      "title": "Halaman Rumah Yang Menggoda Selera",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.641663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-nasi.md",
+      "title": "Misteri Nasi yang Tumbuh di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.641663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.642665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-nelayan.md",
+      "title": "Misteri Kolam Renang yang Tiba-tiba Mengandung Ikan Kakap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.642665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-nostalgia.md",
+      "title": "Taman Nostalgia dan Misteri Ketoprak yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.642665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-novel-klasik.md",
+      "title": "Misteri Taman Belakang dan Lembar Klasik yang Terlupakan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.644025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Rahasia Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.644442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-obat-nyamuk.md",
+      "title": "Strategi Perang Sederhana yang Hampir Membunuh",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.644442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-olahraga-tinju.md",
+      "title": "Tinju di Halaman Rumah yang Salah Kaprah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.645444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-otak-yang-cerdas.md",
+      "title": "Misteri Kebun dengan Kecerdasan yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.645813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Misteri Besar di Halaman Rumah dan Balapan Siput Liar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.646363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-papan-reklame.md",
+      "title": "Misteri di Balik Papan Reklame yang Menatap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.646363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-paracetamol.md",
+      "title": "Obrolan Halaman dan Pil Paracetamol",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.646363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pasar-tradisional.md",
+      "title": "Strategi Pasar dan Misteri di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.647784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pedang-plastik.md",
+      "title": "Duel Epik di Halaman Rumah Paling Membosankan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.647784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pejalan-kaki.md",
+      "title": "Misteri Batu Pijakan dan Pejalan Kaki yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.647784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore di Halaman yang Tiba-Tiba Mengerut",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.649129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pembaca-berita.md",
+      "title": "Ketika Halaman Depan Menjadi Bintang Berita",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.649563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-penemuan-bersejarah.md",
+      "title": "Misteri Pemburu Harta di Kebun Kecil",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.649563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pengetahuan-trivia.md",
+      "title": "Misteri Rumput Hijau dan Fakta Trivia yang Menggetarkan Akal",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.650565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-penggemukan-ternak.md",
+      "title": "Halaman Rumah yang Memprotes Industri Ternak",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.650565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-penghuni-apartemen.md",
+      "title": "Misteri Kompetisi Halaman Terbaik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.650565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-penghuni-gua.md",
+      "title": "Ketika Halaman Rumah Menjadi Teritori Diplomatik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.651913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-penjual-kaki-lima.md",
+      "title": "Kejadian Aneh di Halaman dan Pedagang Misterius",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.651913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-penyakit-karangan.md",
+      "title": "Misteri Pembukaan Klinik di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.652916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-penyu.md",
+      "title": "Penyu yang Menguasai Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.652916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perang-makanan.md",
+      "title": "Perang Makanan di Halaman Rumah Keluarga Timmons",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.654232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Misteri Halaman Rumah yang Sangat Sibuk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.654718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perbaikan-jalan.md",
+      "title": "Rumput yang Tersinggung dan Aspal Ambisius",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.654718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perbaikan-rumah.md",
+      "title": "Misteri Halaman Rumah dan Perbaikan Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.655721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Jalan Cabang dan Kursi Taman yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.656160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perikanan.md",
+      "title": "Kompetisi Memancing di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.656160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-perisa-makanan-buatan.md",
+      "title": "Misteri Halaman yang Beraroma Ayam Panggang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.657097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perjalaman-antariksa.md",
+      "title": "Kebun Bunga, Roket, dan Tetangga yang Kelewat Curiga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.657097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-perjalanan-darat.md",
+      "title": "Kisah Perjalanan Menuju Halaman yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.657097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perjalanan-laut.md",
+      "title": "Misteri Laut dari Halaman Rumah Pak Marsudi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.658237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-perjalanan-udara.md",
+      "title": "Halaman yang Terlalu Sibuk untuk Sebuah Perjalanan Udara",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.658838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-permainan-kartu.md",
+      "title": "Misteri di Tengah Permainan Kartu di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.658838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-permainan-sulap.md",
+      "title": "Rahasia Sulap di Halaman Rumah Kecil",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.658838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-permainan-ular-tangga.md",
+      "title": "Kompetisi Ular-Tangga dan Kejayaan Rumput Sintetis",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.660167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-permen-coklat.md",
+      "title": "Misteri Halaman Rumah Dan Permen Coklat Yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.660167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-permen-rasa-baru.md",
+      "title": "Misteri Taman dan Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.661115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kebun dan Misi Rahasia Kementerian",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.661115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Genetik di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.661115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Eksperimental dan Misteri Pohon dengan Kaki",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.662240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pesawat-antik.md",
+      "title": "Misteri Pesawat Antik di Halaman Rumah Tuan Kertapati",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.662918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pesta-tidak-jelas.md",
+      "title": "Pesta Misterius di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.662918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-peta-dunia.md",
+      "title": "Misteri Halaman dan Peta Dunia yang Terlalu Spesifik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.663920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-petir-menyambar.md",
+      "title": "Petir, Taman, dan Ilusi Kebetulan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.664264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-piano.md",
+      "title": "Piano di Tengah Ladang Rumput",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.664264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pikiran.md",
+      "title": "Misteri Kebun dan Otak yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.664264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pintu-gerbang.md",
+      "title": "Pintu Gerbang Kejayaan Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.665266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-piring-terbang.md",
+      "title": "Misteri Piring Terbang dan Rumput yang Selalu Rapi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.665266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pisau.md",
+      "title": "Misteri Pisau yang Mengungsi di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.666610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pistol-air.md",
+      "title": "Duel Epik di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.666610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pizza.md",
+      "title": "Pizza dan Konspirasi Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.666610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-plester-luka.md",
+      "title": "Misteri Halaman Rumah dan Plester Luka",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.668062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-pohon-tertinggi.md",
+      "title": "Misteri Pohon Tertinggi di Halaman Kecil",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.668062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-politik-nasional.md",
+      "title": "Revolusi Politik di Halaman Rumah Pak Samin",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.669045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pomade.md",
+      "title": "Perburuan Pomade di Halaman Rumah Pak Jaya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.669045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-poster-pengumuman.md",
+      "title": "Poster Hilang di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.669045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-printer-makanan-3D.md",
+      "title": "Kompetisi Kuliner di Halaman Rumah dengan Printer Makanan 3D",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.670542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-procrastination.md",
+      "title": "Rumput Tertinggi di Alam Semesta",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.670542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-protein-shake.md",
+      "title": "Misteri Halaman dan Protein Shake yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.671553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-pupuk-kandang.md",
+      "title": "Konspirasi Misterius di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.671553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-putri-duyung.md",
+      "title": "Misteri Kolam Renang yang Tiba-Tiba Ada di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.672397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rakit.md",
+      "title": "Misteri Rakit di Halaman Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.672397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas di Halaman Rumah Pak Haryo",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.673400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Halaman Rumah Pak Jono",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.673400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ramuan-minuman.md",
+      "title": "Misteri Ember Hijau dan Koktail Sempurna",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.674190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ransum-makanan.md",
+      "title": "Kompetisi Menu Survival di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.674190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-rasa-malas.md",
+      "title": "Halaman Rumah yang Menolak untuk Dirapikan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.674190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rasa-penasaran.md",
+      "title": "Misteri Pagar Tetangga dan Keajaiban Sekop yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.675556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rasi-bintang.md",
+      "title": "Rasi Bintang Misterius di Tengah Kebun",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.675556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rawa-yang-seram.md",
+      "title": "Misteri Kue Lumpur di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.675556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rejeki-nomplok.md",
+      "title": "Misteri Pohon Uang di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.676853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Misteri Kursi Taman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.676853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rempah-rempah.md",
+      "title": "Misteri Pala yang Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.677791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rental-kendaraan-aneh.md",
+      "title": "Bisnis Rental Kendaraan dan Misteri Halaman Parkir yang Terlalu Luas",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.677791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-resep-nenek.md",
+      "title": "Halaman Rumah dan Misteri Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.678737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-restoran.md",
+      "title": "Restoran Halaman Rumah dan Misteri Salad Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.678737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-ribuan-akun-gmail.md",
+      "title": "Misteri Halaman Rumah yang Kebanjiran Akun Gmail",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.678737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-robot.md",
+      "title": "Robot Tukang Kebun yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.680144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rumah-kosong.md",
+      "title": "Misteri Kursi Taman yang Selalu Berpindah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.680144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-rusa.md",
+      "title": "Misteri Kebun dan Rusa yang Tidak Mengerti Etika Jarak Sosial",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.681216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.681606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perang Samurai di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.681606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Halaman Rumah Pak Sumardi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.682607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-science-fiction.md",
+      "title": "Misteri Rumput Hijau Fosfor di Halaman Rumah Pak Rudi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.682607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sejarah.md",
+      "title": "Misteri Tanaman Tua dan Klub Sejarah Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.683608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kebatilan dan Misteri Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.683608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-selfie.md",
+      "title": "Petualangan Fotogenik di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.683608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-semak-belukar.md",
+      "title": "Misteri Semak Belukar Penuh Aspirasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.684903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-semboyan-perusahaan.md",
+      "title": "Halaman Depan dan Filosofi Penting Tentang Gunting Rumput",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.684903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-senapan-mainan.md",
+      "title": "Misteri di Balik Halaman dan Senapan Mainan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.684903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-seniman-jalanan.md",
+      "title": "Taman Kecil dengan Rahasia Besar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.686344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.686789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sepatu-roda.md",
+      "title": "Misteri Halaman Rumah dan Sepatu Roda",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.686789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sepeda-onthel.md",
+      "title": "Misteri Halaman dengan Sepeda Onthel yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.686789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-serangan-hama.md",
+      "title": "Perang Strategis Melawan Koloni Semut",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.687791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-serangga.md",
+      "title": "Misteri Serangga dan Teori Konspirasi Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.688572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-siaran-radio.md",
+      "title": "Misteri Siaran Radio di Halaman Rumah Pak Herman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.688572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sinar-laser.md",
+      "title": "Misteri Halaman Rumah dan Sinar Laser yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.689574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-singkongubi.md",
+      "title": "Misteri Singkong dan Ubi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.689574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sinyal-asap.md",
+      "title": "Halaman Rumah dan Sinyal Asap yang Salah Tangkap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.689574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sirkus.md",
+      "title": "Sirkus yang Tak Bisa Pergi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.691005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sistem-operasi-DOS.md",
+      "title": "Rekayasa Halaman dan DOS yang Tak Terduga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.691005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sketsa-wajah.md",
+      "title": "Misteri Halaman Rumah dan Wajah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.691838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-skripsi-mahasiswa.md",
+      "title": "Misteri Halaman Penuh Rumput dan Skripsi yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.691838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-soto-jenis-baru.md",
+      "title": "Misteri Soto Langit di Halaman Pak Tono",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.692841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sound-effects.md",
+      "title": "Misteri Halaman Rumah dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.692841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-spidol-warna.md",
+      "title": "Misteri Besar di Halaman Kecil",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.693746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Halaman Rumah Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.693746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapak di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.693746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-suara-bising.md",
+      "title": "Misteri Halaman Rumah yang Terlalu Ramai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.695009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-suara-jangkrik.md",
+      "title": "Misteri Jangkrik yang Menuntut Hak Milik",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.695582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sumber-energi.md",
+      "title": "Revolusi Energi di Halaman Rumah Tuan Timbul",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.695582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sumpit.md",
+      "title": "Kompetisi Sumpit di Halaman Rumah Pak Surya",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.695582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-sungai.md",
+      "title": "Misteri Sungai yang Mendarat di Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.696965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-sunyi-senyap.md",
+      "title": "Keheningan Halaman Dan Misteri Seekor Kucing Tunggal",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.696965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-supermarket.md",
+      "title": "Strategi Belanja Radikal di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.697967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-supernova-bintang.md",
+      "title": "Supernova di Halaman Belakang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.697967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-surat-dalam-botol.md",
+      "title": "Misteri Halaman Penuh Botol",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.697967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-surplus-panen.md",
+      "title": "Misteri Kubis dan Revolusi di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.699387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-suvenir-wisata.md",
+      "title": "Suvenir yang Menentukan Masa Depan Lanskap",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.699387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-taman-bunga-liar.md",
+      "title": "Misteri Absurditas di Kebun Bunga Liar",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.700480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tambak-ikan.md",
+      "title": "Misteri Tambak dan Tangki Anti-Gravitasi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.701009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora di Tengah Kompetisi Antar Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.701009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka dan Tetangga yang Terlalu Ramah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.701908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pertempuran Agung di Halaman Rumah: Bayam Raksasa vs Rumput Revolusioner",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.701908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tanda-baca-tambahan.md",
+      "title": "Misteri Serius Tanda Baca di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.701908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Membingungkan di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.703390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tarian-hujan.md",
+      "title": "Hujan, Halaman, dan Kaki yang Tak Mau Diam",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.703390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tas-belanja.md",
+      "title": "Misteri Tas Belanja di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.703390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tata-bahasa.md",
+      "title": "Gramatika dan Rumput yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.704730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-teka-teki.md",
+      "title": "Misteri Pagar Hijau dan Kucing yang Menolak Pergi",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.705252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-telegram.md",
+      "title": "Telegram Misterius di Tengah Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.705755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-telepati.md",
+      "title": "Rahasia Halaman Rumah dan Pikiran Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.706244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Tengah Rumput Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.706760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tenaga-nuklir.md",
+      "title": "Ketika Halaman Rumah Menjadi Pusat Energi Dunia",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.707243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-teropong.md",
+      "title": "Pengintai Halaman yang Terkecoh oleh Logika Sendiri",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.707243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tersandung.md",
+      "title": "Petualangan Terpleset di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.708246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tidur.md",
+      "title": "Misteri Halaman yang Terlalu Nyaman untuk Tidur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.708246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-toko-buku-loak.md",
+      "title": "Misteri Kursi Lipat dan Buku yang Tak Pernah Terbaca",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.709261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-tokoh-figuran.md",
+      "title": "Misteri Rumput yang Tidak Pernah Tumbuh",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.709799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Misteri Halaman Rumah dan Tombol Setuju yang Mengganggu",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.710996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-traktiran.md",
+      "title": "Traktiran Misterius di Halaman Depan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.710996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-traktor.md",
+      "title": "Traktor dan Misteri Rumput yang Hilang",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.711900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-trenggiling.md",
+      "title": "Trenggiling di Tengah Kekacauan Taman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.711900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-tulisan-sandi.md",
+      "title": "Misteri Halaman dan Kode Rahasia yang Membingungkan",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.711900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-turis-dari-planet-lain.md",
+      "title": "Pengunjung Misterius di Halaman yang Sempit",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.713346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-udara-pegunungan.md",
+      "title": "Halaman Rumah Itu Ternyata Pusat Pelatihan Paru-Paru",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.713346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-ukiran-tangan.md",
+      "title": "Misteri Ukiran di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.714348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-vampir.md",
+      "title": "Rumput Sintetis Kontra Vampir",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.714348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-vitamin-C.md",
+      "title": "Misteri Pupuk Jeruk dan Revolusi Halaman",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.714348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-waktu.md",
+      "title": "Misteri Rumput yang Tumbuh Mundur",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.715720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-warung-pojok.md",
+      "title": "Misteri Karpet Bergaris di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.715720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri di Halaman dengan Seekor Werewolf yang Sangat Tertib",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.715720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-wisata-alam.md",
+      "title": "Liburan Alam yang Tergelincir di Halaman Rumah",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.717069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Halaman-rumah-wisata-kota.md",
+      "title": "Wisata Kota dan Halaman yang Salah Alamat",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.717069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-zebra.md",
+      "title": "Zebra di Halaman Rumah yang Mencintai Rumput Tetangga",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.718133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Halaman-rumah-zombie.md",
+      "title": "Halaman Rumah yang Jadi Target Zombie Karena Alasan Sangat Konyol",
+      "path": "chatgpt/benda/Halaman Rumah/Halaman-rumah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:37.718649+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1827,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1827,
+  "lastUpdated": "2025-05-09T03:21:33.842209+00:00"
+}

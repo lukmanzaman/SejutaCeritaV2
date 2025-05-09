@@ -1,0 +1,3512 @@
+{
+  "name": "Laut Dalam",
+  "path": "chatgpt/benda/Laut Dalam",
+  "files": [
+    {
+      "name": "laut-dalam-Ayam.md",
+      "title": "Ayam Penyintas dan Misteri Laut dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.777782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Balon-Udara.md",
+      "title": "Balon Udara yang Menyelam ke Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.778827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Ban-Bekas.md",
+      "title": "Misi Rahasia Ban Bekas di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.779952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Bantal-Guling.md",
+      "title": "Ekspedisi Ke Laut Dalam Bersama Bantal Guling",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.780495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.780495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Bawang-Putih.md",
+      "title": "Misi Rahasia Kapal Selam dan Konspirasi Bawang Putih",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.780495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Bebek.md",
+      "title": "Bebek Penyelidik dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.781497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Beras.md",
+      "title": "Misteri Beras yang Tenggelam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.782498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Botol-Kaca.md",
+      "title": "Petualangan Botol Kaca dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.782498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Buku-Catatan.md",
+      "title": "Buku Catatan yang Membongkar Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.782498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Bunga-Mawar.md",
+      "title": "Mawar di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.783835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Cendol.md",
+      "title": "Misteri Cendol di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.784329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Cermin.md",
+      "title": "Operasi Rahasia: Cermin di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.784329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Cokelat-Batangan.md",
+      "title": "Petualangan Cokelat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.784329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Daftar-belanja.md",
+      "title": "Pelatihan Belanja di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.785331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-kupu di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.786181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Donat.md",
+      "title": "Misteri Donat di Palung Laut Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.786181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Drama-Radio.md",
+      "title": "Misteri Penyiaran Terdalam di Lautan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.786181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Ember-air.md",
+      "title": "Misteri Ember Air di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.787579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Gamelan.md",
+      "title": "Simfoni Gamelan di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.787579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Gelas.md",
+      "title": "Penyelam dan Gelas Misterius",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.787579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Gudang.md",
+      "title": "Gudang yang Tersesat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.787579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Halaman-rumah.md",
+      "title": "Misteri Kolam Renang Laut Dalam di Tengah Halaman",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.788965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Ikan-tuna.md",
+      "title": "Misteri Konferensi Tuna di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.789664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Menuju Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.789664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.789664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Jendela.md",
+      "title": "Jendela Terakhir di Dasar Samudera",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.790667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Jeruk.md",
+      "title": "Misteri Jeruk yang Tenggelam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.790667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kacang.md",
+      "title": "Misteri Kacang Terlarang di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.791861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kalkulator.md",
+      "title": "Misteri Kalkulator Terdalam di Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.791861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kambing.md",
+      "title": "Kambing dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.791861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kasur.md",
+      "title": "Kasur Terapung dan Kapten yang Menghilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.792864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kebun-binatang.md",
+      "title": "Kebun Binatang Bawah Laut dan Misteri Ikan Kotak",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.792864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Keju.md",
+      "title": "Misteri Keju di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.794118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.794118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kentang-Goreng.md",
+      "title": "Misteri Kentang Goreng Termahal di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.795144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kerajinan-tangan.md",
+      "title": "Klub Rajutan Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.795144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Keranjang.md",
+      "title": "Keranjang Terakhir Menuju Palung",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.796269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kereta-Api.md",
+      "title": "Kereta Api Bawah Laut dan Misteri Penumpang Tanpa Sepatu",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.796269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kertas.md",
+      "title": "Misteri Memo Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.797270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kipas-Angin.md",
+      "title": "Misteri Kipas Angin Di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.797270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Misteri Kapal Selam yang Terlalu Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.797270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Korek-Api.md",
+      "title": "Misteri Korek Api di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.798271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kue-lebaran.md",
+      "title": "Misteri Resep Opak Hiu",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.798271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.799393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.799393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Lem-Uhu.md",
+      "title": "Konspirasi Lem Uhu di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.799393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Lilin.md",
+      "title": "Misteri Lilin di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.800638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Lonceng.md",
+      "title": "Misteri Lonceng di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.801191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Madu-Murni.md",
+      "title": "Madu Murni dan Konferensi Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.801191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Mainan-Anak-anak.md",
+      "title": "Misteri Kapal Selam dan Invasi Mainan Plastik",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.801191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Mangga.md",
+      "title": "Misteri Mangga di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.802192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Meja.md",
+      "title": "Misteri Meja yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.802192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Menu-sarapan.md",
+      "title": "Sarapan Paling Dalam di Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.802192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Mie-Instan.md",
+      "title": "Misteri Kuah Gurih di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.803475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.804193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Nyamuk.md",
+      "title": "Operasi Nyamuk Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.804193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Obeng.md",
+      "title": "Misteri Obeng di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.805195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Oreo.md",
+      "title": "Misteri Oreo di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.805195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Pakan-Ternak.md",
+      "title": "Peternakan Lele di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.805195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Paku.md",
+      "title": "Misteri Paku di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.806497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Panci.md",
+      "title": "Misteri Panci di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.806497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Patung.md",
+      "title": "Patung yang Ditenggelamkan untuk Alasan yang Salah",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.806497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Pelelangan.md",
+      "title": "Pelelangan Terunik di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.808245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Permen-Karet.md",
+      "title": "Operasi Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.808792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Piring.md",
+      "title": "Misi Piring di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.808792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Pisang.md",
+      "title": "Misteri Pisang yang Tenggelam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.808792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Pohon-kelapa.md",
+      "title": "Misteri Kelapa yang Tumbuh di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.810098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.810098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Roti-Tawar.md",
+      "title": "Roti Tawar dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.811100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Sabun.md",
+      "title": "Sabun untuk Hiu yang Terobsesi dengan Kebersihan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.811100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Sandal-Jepit.md",
+      "title": "Sandal Jepit yang Terlalu Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.811100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sapi.md",
+      "title": "Sapi yang Menyelam ke Kedalaman Misterius",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.812413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.812413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Selai-Kacang.md",
+      "title": "Misteri Selai Kacang di Palung Samudera",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.812413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Selang-Air.md",
+      "title": "Misteri Selang Air di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.813604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Semangka.md",
+      "title": "Petualangan Semangka di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.813604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sendok-garpu.md",
+      "title": "Perjamuan di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.813604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sepatu.md",
+      "title": "Sepatu Dalam Misi Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.814606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Setrika.md",
+      "title": "Misteri Setrika di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.815302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.815302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sisir.md",
+      "title": "Misteri Sisir yang Hilang di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.815302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Sofa.md",
+      "title": "Misteri Sofa Tenggelam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.816417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sosis.md",
+      "title": "Petualangan Epik Sosis di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.816417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Sprei.md",
+      "title": "Misteri Sprei yang Tercecer di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.817615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Susu-Kaleng.md",
+      "title": "Rapat Rahasia Asosiasi Penyedot Susu Kaleng Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.817615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.817615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.818899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.818899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Telur-Asin.md",
+      "title": "Telur Asin Kapten Baruna dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.819792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Tempe-Bacem.md",
+      "title": "Konspirasi Tempe Bacem di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.820794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Terompet.md",
+      "title": "Simfoni Laut yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.820794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami dan Kerajaan Laut Dalam yang Tak Tercatat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.820794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Uang-receh.md",
+      "title": "Misteri Uang Receh di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.822266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Udang-Goreng.md",
+      "title": "Rahasia Udang Goreng Terbaik di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.822266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-Wortel.md",
+      "title": "Misteri Penemuan Wortel di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.822266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-Yoghurt.md",
+      "title": "Misteri Koloni Yoghurt di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.823583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-action-figure.md",
+      "title": "Misteri Koleksi di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.823583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-akrobat.md",
+      "title": "Sirkus Laut Dalam dan Misteri Celana Selam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.824586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-akuarium.md",
+      "title": "Konspirasi di Balik Akuarium Raksasa",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.824954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-album-foto.md",
+      "title": "Misteri Album Foto yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.824954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-alien-miskroskopis.md",
+      "title": "Persekutuan Rahasia Para Plankton",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.824954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-alternatif-dari-internet.md",
+      "title": "Teknologi Laut Dalam dan Persekutuan Rahasia Wi-Fi Submarin",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.825956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-alun-alun.md",
+      "title": "Misteri Penyu yang Mencurigakan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.825956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-alur-cerita.md",
+      "title": "Misteri Kursus Menyelam dan Kecelakaan Terskenario",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.827137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-anggota-DPR.md",
+      "title": "Rapat Darurat di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.827137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-angin-ribut.md",
+      "title": "Perjamuan Badai di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.827974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-angin.md",
+      "title": "Operasi Rahasia di Kerajaan Angin dan Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.827974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-anjing-laut.md",
+      "title": "Misteri Anjing Laut yang Memimpin Ekspedisi Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.827974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-arsip-digital.md",
+      "title": "Misteri Arsip Digital di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.829312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-arsip-rahasia.md",
+      "title": "Misteri Arsip Rahasia Dan Ikan yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.829312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-asam-cuka.md",
+      "title": "Perburuan Acar Ikan di Palung Laut Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.829312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Megalodon",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.830314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-audisi-superhero.md",
+      "title": "Superhero Audisi di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.830314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-awan-mendung.md",
+      "title": "Konferensi Rahasia Antar Penyelam dan Awan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.831518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.831518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-badai-salju.md",
+      "title": "Salju yang Jatuh di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.832520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bajak-laut.md",
+      "title": "Misteri Gua Laut dan Bajak Laut yang Menyeduh Kopi",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.833034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-baju-baru.md",
+      "title": "Misteri Baju Baru Sang Penyelam Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.833034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-baju-bekas.md",
+      "title": "Perburuan Gaun Pengantin di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.834037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-baju-hazmat.md",
+      "title": "Penyelam Hazmat dan Misteri Laut Ubur-Ubur Biru",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.834037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bakso.md",
+      "title": "Misteri Bakso yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.834037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-balsem-gosok.md",
+      "title": "Misteri Aroma Mentol di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.835358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-banjir.md",
+      "title": "Misteri Mendasar Tentang Cangkir Kopi yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.835358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Penemuan Revolusioner yang Salah Tujuan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.836361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-barang-retro.md",
+      "title": "Misteri Piringan Hitam di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.837097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-barang-teraneh-yang-dijual-online.md",
+      "title": "Penemuan Celana Renang Bermotif Sotong di Kedalaman Tujuh Ribuan Meter",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.837097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bayangan.md",
+      "title": "Bayangan yang Tak Mau Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.838099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.838099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bekal-makanan.md",
+      "title": "Petualangan Bekal Makanan di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.838099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bekal-piknik.md",
+      "title": "Piknik Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.839349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-belalang.md",
+      "title": "Penjelajahan Laut Dalam dan Konspirasi Belalang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.839349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-belanja-bulanan.md",
+      "title": "Belanja Bulanan dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.840351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Laut Dalam dan Konferensi Lubang Hitam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.840351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-berenang.md",
+      "title": "Perahu Karet dan Misteri Kacamata Renang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.840351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-berita-dunia.md",
+      "title": "Konferensi Pers Penyu yang Tak Terduga",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.840351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-berjalan-mundur.md",
+      "title": "Misteri Sepatu Selam dan Klub Pecinta Mundur",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.841718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-berkedip.md",
+      "title": "Misteri Kedipan di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.842496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-berkemah.md",
+      "title": "Perkemahan Misteri di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.842496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-berkeringat.md",
+      "title": "Perusahaan Keringat Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.842496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-berlari.md",
+      "title": "Maraton Laut Dalam yang Tak Terduga",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.843803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bernyanyi.md",
+      "title": "Misteri Paduan Suara Laut Dalam dan Kompetisi Nyanyian Krustasea",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.844516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bersih-bersih-mingguan.md",
+      "title": "Klub Kebersihan Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.844516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bersin.md",
+      "title": "Perundingan Bersin di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.844516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-beruang.md",
+      "title": "Beruang yang Tersesat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.845722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bicara-cepat.md",
+      "title": "Obrolan Tersesat di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.845722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bintang-jatuh.md",
+      "title": "Kompetisi Menyelam dan Bintang Jatuh yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.846785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bintang-laut.md",
+      "title": "Konspirasi Besar di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.847237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-biografi.md",
+      "title": "Memoar Penyelam yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.847237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bioluminescence.md",
+      "title": "Laporan Penyelidikan Kacau di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.848180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-biskuit.md",
+      "title": "Misteri Biskuit Karamel di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.848180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kripto di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.848180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bola-plastik.md",
+      "title": "Petualangan Bola Plastik di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.849183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bonus-pembelian.md",
+      "title": "Diskon Misterius di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.849183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-buah-ara.md",
+      "title": "Petualangan Tak Terduga Kapal Selam dan Buah Ara",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.850396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-buah-labu.md",
+      "title": "Misteri Labu Ungu di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.850396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-buah-segar.md",
+      "title": "Pulau Tropis dan Misteri Jeruk Tahan Tekanan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.850396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-budaya-amerika-americana.md",
+      "title": "Misteri Mackerel dan Keju Panggang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.851690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-budaya-jepang.md",
+      "title": "Misteri Sashimi Raksasa di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.851690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-budaya-mesir-kuno.md",
+      "title": "Misteri Firaun di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.851690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-budaya-mesopotamia-kuno.md",
+      "title": "Petualangan Perahu Kuno di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.852691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-budaya-viking.md",
+      "title": "Misi Rahasia Para Viking di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.853405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petualangan Membingungkan di Kedalaman Laut Manual",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.853405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-bulan-purnama.md",
+      "title": "Malam Purnama dan Konferensi Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.853405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-burung-bangau.md",
+      "title": "Bangau dan Rahasia Laut yang Tidak Mau Mengungkap Diri",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.854695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-burung-merak.md",
+      "title": "Misteri Penyelam dan Burung Merak yang Tersesat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.854695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati di Kedalaman Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.855751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-burung-pemakan-bangkai.md",
+      "title": "Konferensi Rahasia Para Burung Pemakan Bangkai di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.855751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-burung-unta.md",
+      "title": "Konferensi Rahasia di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.856753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-cabai.md",
+      "title": "Misteri Cabai Di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.857300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.857300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-cegukan.md",
+      "title": "Misteri Cegukan Abadi di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.857300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ekspedisi Laut Dalam dan Cincin Legendaris",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.858302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-cerita-pendek.md",
+      "title": "Misteri Kapal Selam dan Ikan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.859302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.859302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Wagyu di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.859302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-danau.md",
+      "title": "Misteri Perjanjian Rahasia Laut dan Danau",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.860399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-daur-ulang.md",
+      "title": "Penemuan Revolusioner Kapten Norbert dan Kaleng Tuna Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.861130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-desain-font.md",
+      "title": "Tipografi Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.861130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-desain-logo.md",
+      "title": "Rahasia di Balik Kompetisi Logo Terbaik Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.861130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.862132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-donasisumbangan.md",
+      "title": "Konser Amal di Dasar Laut untuk Menyelamatkan Ganggang yang Tidak Terlihat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.862822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-dosen-filsafat.md",
+      "title": "Seminar Filsafat di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.862822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-drama-berseri.md",
+      "title": "Klub Menyelam dan Kasus Ikan yang Menghilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.863824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-drama-sekolah.md",
+      "title": "Sekolah Dasar Atlantis dan Kompetisi Tari Hiu",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.863824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-drum-alat-musik.md",
+      "title": "Konser Bawah Laut Kelas Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.863824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-ekonomi-global.md",
+      "title": "Pertemuan Rahasia di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.865145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ensiklopedia.md",
+      "title": "Ensiklopedia Laut Dalam dan Misteri Pencarian Halaman Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.865145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-es-krim.md",
+      "title": "Misteri Pencairan Es Krim di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.866018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-es-teh.md",
+      "title": "Konspirasi Rahasia Laut Dalam dan Es Teh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.866018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-etalase-toko.md",
+      "title": "Toko Perlengkapan Menyelam dengan Jam Operasional Terbalik",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.867020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-fairytaledongeng.md",
+      "title": "Pangeran Kuda Laut dan Konferensi Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.867020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-fans-club.md",
+      "title": "Klub Penggemar Penyelam Paling Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.868085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-fenomena-pasang-surut.md",
+      "title": "Misteri Gelombang Pasang dan Penyu Berkacamata",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.868085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-film-berbiaya-murah.md",
+      "title": "Produksi Terakhir Kapal Selam SS Budget Nautilus",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.868085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-film-kartun.md",
+      "title": "Misteri Kapal Selam dan Festival Kartun Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.869147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-firaun-mesir.md",
+      "title": "Misteri Firaun dan Hiu Berkumis di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.869147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-fosil.md",
+      "title": "Misteri Fosil yang Tersangkut di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.870334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-funitur-jenis-baru.md",
+      "title": "Kursi Goyang untuk Gurita",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.870334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-galaksi-bintang.md",
+      "title": "Kolam Renang Yang Menghubungkan Bintang dan Karang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.871336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-game-komputer.md",
+      "title": "Misteri Kompetisi Gaming di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.871693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gang-kecil.md",
+      "title": "Misteri Gang Sempit dan Kacamata Selam yang Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.871693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-garam-himalaya.md",
+      "title": "Penemuan Garam yang Menyebabkan Kekacauan Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.872694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-gas-mulia.md",
+      "title": "Konspirasi Helium di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.872694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gaun-malam.md",
+      "title": "Malam Gala di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.872694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-gaya-hidup-alternatif.md",
+      "title": "Klub Menyelam dan Keju yang Meleleh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.874139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gaya-potongan-rambut.md",
+      "title": "Salon Rambut Bawah Laut dan Misteri Gaya Rambut Sempurna",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.874139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat yang Tersedot ke Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.874139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-gelembung-sabun.md",
+      "title": "Fenomena Aneh di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.875419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-geografi.md",
+      "title": "Geografi Rahasia di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.875419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gerakan-lambat.md",
+      "title": "Penyelam Termalas di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.876421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Misteri Si Makhluk Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.876421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gerimis.md",
+      "title": "Rahasia Hujan Basah dan Laut Kering",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.876421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gitar.md",
+      "title": "Simfoni Lautan dan Gitar yang Terlupakan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.877662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Dasar Laut dan Misteri Bola Kecil",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.877662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gosip-selebriti.md",
+      "title": "Skandal Laut Dalam dan Rahasia Dasyat di Balik Karpet Merah",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.877662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-gunung-berapi.md",
+      "title": "Misteri Gunung Api Bawah Laut dan Sepatu Selam yang Terlupakan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.878664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-halilintar.md",
+      "title": "Petualangan Kilat Kapal Selam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.878664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-halte-bus.md",
+      "title": "Rahasia Halte Bus yang Tenggelam di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.879766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-hantu.md",
+      "title": "Penyelam yang Takut Pada Air",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.879766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-harapan.md",
+      "title": "Misi Penyelamatan Ikan yang Tidak Pernah Muncul di Buku Resep",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.880957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-harmonika.md",
+      "title": "Simfoni Dalam Gelap Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.880957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-harta-karun.md",
+      "title": "Misteri Kapal Selam yang Menyukai Lagu Pop Tahun 80-an",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.880957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-helm.md",
+      "title": "Helm Ajaib Penyelamat Karir Nenek Penyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.881959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-hewan-purba.md",
+      "title": "Penyelam dan Plesiosaurus yang Malu",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.881959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-hujan-es.md",
+      "title": "Konspirasi Udang di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.883257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-hukum-fisika.md",
+      "title": "Sebuah Perjalanan Strategis ke Palung Marianas",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.883257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Huruf Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.884025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-hutan-lebat.md",
+      "title": "Misteri Hutan Basah dan Kadal Penyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.884025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-hutan-yang-lebat.md",
+      "title": "Misteri Kue Kering di Tengah Lautan dan Hutan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.885027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ikan-asin.md",
+      "title": "Rahasia Indah di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.885027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-ikan-hias.md",
+      "title": "Operasi Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.885027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-ikan-hiu.md",
+      "title": "Konspirasi Perjamuan Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.886293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ikan-mas.md",
+      "title": "Misteri Ikan Mas di Palung Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.886293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-isi-dompet.md",
+      "title": "Misteri Kedalaman dan Dompet yang Tak Berujung",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.887746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-isi-kulkas.md",
+      "title": "Misteri Dingin di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.888831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-isyarat-tangan.md",
+      "title": "Isyarat Tangan Dan Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.888831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-iuran-warga.md",
+      "title": "Sumbangan untuk Gurita Tertua Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.889867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-jalan-buntu.md",
+      "title": "Komite Terjebak di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.889867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-jasa-pencucian.md",
+      "title": "Pencucian Bawah Laut dan Rahasia Baju Bersih di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.889867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Palung Laut Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.890891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-joged-dangdut.md",
+      "title": "Joget Dangdut di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.890891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-junk-food.md",
+      "title": "Misteri McKraken dan Nugget Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.891917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kabut-tebal.md",
+      "title": "Misteri Kabut dan Para Ahli Laut yang Kurang Ahli",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.891917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.892951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kacamata.md",
+      "title": "Operasi Kacamata Kapal Selam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.892951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kaligrafi.md",
+      "title": "Misteri Tinta Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.893980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kamus.md",
+      "title": "Kamus Rahasia dan Kode Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.894520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.894520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kantong-baju.md",
+      "title": "Petualangan Kantong Misterius di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.894520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Klub Selam Paling Tidak Profesional di Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.896003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Menolak Berlayar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.896546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kapal-selam.md",
+      "title": "Kapal Selam yang Tersesat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.896546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-karakter-NPC.md",
+      "title": "Ekspedisi Misteri Laut Dalam dan NPC yang Kebingungan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.897548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.897548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-keadaan-distopia.md",
+      "title": "Revolusi Alga dan Konspirasi Paus yang Malas",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.898374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-keadaan-utopia.md",
+      "title": "Di Bawah Laut, Tak Ada yang Menyukai Salad",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.898374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kebahagiaan.md",
+      "title": "Kebahagiaan Misterius di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.899376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kebijakan-pajak-baru.md",
+      "title": "Perdebatan Pajak di Kota Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.899376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kebingungan.md",
+      "title": "Penyelam dan Misteri Ikan yang Terlihat Sangat Sibuk",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.900516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kebosanan.md",
+      "title": "Klub Menyelam Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.900516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kebun-sayur.md",
+      "title": "Misteri Lobak di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.900516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kecambah.md",
+      "title": "Misteri di Dasar Samudra dan Kecambah yang Tersesat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.901519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kedinginan.md",
+      "title": "Misteri Sedotan Plastik di Palung Es",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.902447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kegalauan.md",
+      "title": "Perjalanan Hidup Seekor Ahli Biologi Laut yang Tidak Sengaja Menjadi Konsultan Emosi untuk Ikan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.902447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kegiatan-merambah-pantai.md",
+      "title": "Misteri Sosis Laut Dalam dan Ekspedisi Pantai yang Mengherankan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.903449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kehabisan-persediaan.md",
+      "title": "Misi Laut Dalam dan Masalah Sarden Kaleng",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.903449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kehausan.md",
+      "title": "Petualangan Hidratik di Palung Tak Bernama",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.903449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kehidupan-santai.md",
+      "title": "Persekutuan Rahasia Penyu yang Pemalas",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.904713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kekenyangan.md",
+      "title": "Restoran Laut Dalam dan Masalah Perut Kekenyangan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.904713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kelaparan.md",
+      "title": "Misteri Perut Kosong di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.905574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kelelawar.md",
+      "title": "Kelelawar dan Misi Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.906296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kelomanghermit-crab.md",
+      "title": "Revolusi Kecil di Dasar Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.906296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kendang-alat-musik.md",
+      "title": "Simfoni Kendang di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.907299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kepanasan.md",
+      "title": "Misteri Kepanasan di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.907299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kepiting.md",
+      "title": "Misteri Bisnis Spa Kepiting Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.907299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang dan Konferensi Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.908562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-keripik.md",
+      "title": "Misteri Keripik yang Tersesat di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.908562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kerupuk.md",
+      "title": "Misteri Renyah di Bawah Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.908562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kesepian.md",
+      "title": "Perjalanan Menyelam Bersama Fred yang Tidak Tahu Cara Menyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.909831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kisah-petualangan.md",
+      "title": "Kapten Alga dan Misteri Celana Selam yang Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.909831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kliping-berita.md",
+      "title": "Misteri Ikan Pedang dan Kliping Berita yang Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.909831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-koboi.md",
+      "title": "Koboi dan Laut Dalam yang Tak Sengaja Bertabrakan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.910833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-koleksi-perangko.md",
+      "title": "Misteri Perangko Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.911612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kombinasi-warna.md",
+      "title": "Misteri Parade Warna di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.911612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-komputer-kuantum.md",
+      "title": "Simfoni Laut Dalam dan Komputer Kuantum",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.912614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kopi-instan.md",
+      "title": "Misteri Kopi Instan di Palung Lembah Tidur",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.912614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kosmetik.md",
+      "title": "Rahasia Kecantikan di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.912614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kota-bawah-tanah.md",
+      "title": "Kota Bawah Laut yang Tak Mau Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.913973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kriteria-barang-mewah.md",
+      "title": "Keajaiban Kapal Selam dan Kaviar Emas",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.913973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kuda-terbang.md",
+      "title": "Misteri Kuda Terbang di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.913973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kuliner-ekstrim.md",
+      "title": "Petualangan Rasa di Kedalaman Laut yang Gelap",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.915274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kunang-kunang.md",
+      "title": "Misteri Pelita Kecil di Laut Gelap",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.915274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-kura-kura.md",
+      "title": "Operasi Rahasia Penyu Deep Dive dan Kebohongan Besar Karang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.916276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.916276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-lagu-pengantar-tidur.md",
+      "title": "Lagu Pengantar Tidur Paus yang Lupa Nada",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.916276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-lampu-hemat-energi.md",
+      "title": "Misteri Lampu Hemat Energi di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.917628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-lapangan-kosong.md",
+      "title": "Misteri Laut Dalam dan Lapangan Kosong",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.917628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lauk-pauk.md",
+      "title": "Laut Dalam dan Rahasia Sup Krim Ikan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.918630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-lelucon.md",
+      "title": "Misteri Celana Renang yang Hilang di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.919186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lemari-besi.md",
+      "title": "Misteri di Kedalaman Laut dan Lemari Besi yang Membandel",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.919186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-libur-panjang.md",
+      "title": "Libur Panjang di Laut Dalam Bersama Agen Asuransi yang Kurang Punya Akal Sehat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.920189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lorong-bawah-tanah.md",
+      "title": "Misteri Tersembunyi di Bawah Tanah Lautan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.920189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lukisan-abstrak.md",
+      "title": "Galeri Seni di Kedalaman 11.000 Meter",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.920999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lukisan-gua.md",
+      "title": "Misteri Gua dan Lobster dengan Gelas Boba",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.920999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Misteri Pabrik Krayon Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.922001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-lupa.md",
+      "title": "Misteri Selam yang Terlupakan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.922001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-makan.md",
+      "title": "Restoran Laut Dalam dan Masalah dengan Sotong yang Tidak Kooperatif",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.922001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-makanan-fermentasi.md",
+      "title": "Misteri Kimchi di Kedalaman Palung",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.923249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-mandi.md",
+      "title": "Mandi dengan Ikan Pari dan Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.923249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-manusia-masa-depan.md",
+      "title": "Peradaban Permukiman Laut Dalam dan Dilema Celana Khusus",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.923249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-manusia-purba.md",
+      "title": "Rahasia Lembaga Penelitian Laut Dalam dan Perburuan Manusia Purba",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.924498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-marketing.md",
+      "title": "Strategi Marketing Ikan Glowfish dan Pemasaran di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.924498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-martabak.md",
+      "title": "Misteri Martabak di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.924498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-mata-uang-kuno.md",
+      "title": "Misteri Koin dan Gangguan di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.925500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-matahari-terbenam.md",
+      "title": "Penyelam yang Mencari Senja",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.925500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-matahari-terbit.md",
+      "title": "Konspirasi Sarapan di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.926780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-matematika.md",
+      "title": "Misteri Rumus Tak Terpecahkan di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.926780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-memasak.md",
+      "title": "Kompetisi Masak di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.927802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-membaca-terbalik.md",
+      "title": "Penyelam yang Membaca Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.928339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-membaca.md",
+      "title": "Perpustakaan Laut Dalam yang Nyaris Mustahil",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.928339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-mengantuk.md",
+      "title": "Kejadian Mengantuk di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.929341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-mengetik.md",
+      "title": "Mengetik di Dasar Laut Bukanlah Ide yang Baik",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.929708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-menguap-ngantuk.md",
+      "title": "Penyelam Ngantuk dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.929708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-mental-baja.md",
+      "title": "Keanehan di Kedalaman Laut dan Para Ahli Mental Baja",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.930711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-mikroskop.md",
+      "title": "Misteri Mikroskop dan Udang yang Terlalu Ingin Tahu",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.930711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-mimpi-buruk.md",
+      "title": "Petualangan Kapal Selam Yang Sial",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.931710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-mimpi.md",
+      "title": "Pertemuan Aneh di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.931710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-miniatur-hewan-plastik.md",
+      "title": "Misteri Miniatur di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.931710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-minuman-non-alkohol.md",
+      "title": "Misteri Minuman Biru Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.933184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-minuman-soda.md",
+      "title": "Rahasia Soda Karbonasi Tinggi di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.933184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-minyak-angin.md",
+      "title": "Aroma Misteri di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.933931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Hitam Putih di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.933931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-msg-monosodium-glutamat.md",
+      "title": "MSG dan Misteri di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.934922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-mumi-mesir.md",
+      "title": "Misteri Firaun di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.934922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-musik-instrumental.md",
+      "title": "Orkestra Laut Dalam yang Tak Terduga",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.935924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-musim-gugur.md",
+      "title": "Musim Gugur di Kedalaman Samudra: Kisah Seekor Ikan yang Terlalu Banyak Berpikir",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.935924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-nada-musik.md",
+      "title": "Simfoni di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.935924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-nafsu-makan.md",
+      "title": "Restoran Bawah Laut dan Masalah dengan Cumi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.937287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-nasi.md",
+      "title": "Rahasia Nasi di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.937287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-naskah-kuno.md",
+      "title": "Misteri Tulisan Purba di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.938385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-nelayan.md",
+      "title": "Petualangan Nelayan dan Seminar Rahasia Ikan Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.938385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-nostalgia.md",
+      "title": "Klub Penyelam dengan Kenangan yang Tak Termaafkan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.938385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-novel-klasik.md",
+      "title": "Klub Buku di Kedalaman Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.939715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.939715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-obat-nyamuk.md",
+      "title": "Operasi Nyamuk Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.940717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-olahraga-tinju.md",
+      "title": "Gelanggang Tinju di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.940717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-otak-yang-cerdas.md",
+      "title": "Misteri Otak Cerdas di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.940717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Ikan Blob: Ketegangan di Balik Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.942047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-papan-reklame.md",
+      "title": "Misteri Iklan Krustasea di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.942047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-paracetamol.md",
+      "title": "Operasi Penyelamatan Paracetamol di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.943164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-pasar-tradisional.md",
+      "title": "Pasar Tradisional di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.943164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-pedang-plastik.md",
+      "title": "Perang Besar di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.943164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pejalan-kaki.md",
+      "title": "Misteri Sepatu Basah di Jalan Raya",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.944166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.944870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pembaca-berita.md",
+      "title": "Siaran Berita dari Dasar Laut yang Benar-Benar Tidak Sengaja",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.944870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-penemuan-bersejarah.md",
+      "title": "Rahasia Fosil Ikan yang Terlalu Sibuk Jadi Influencer",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.944870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-pengetahuan-trivia.md",
+      "title": "Klub Rahasia Penyelam Laut Dalam dan Fakta yang Mengubah Hidup",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.946050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-penggemukan-ternak.md",
+      "title": "Peternakan Sapi di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.946050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-penghuni-apartemen.md",
+      "title": "Misteri Apartemen dan Keong Raksasa",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.947102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-penghuni-gua.md",
+      "title": "Misteri Gua Laut Dalam dan Kelelawar yang Gagal Terbang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.947102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-penjual-kaki-lima.md",
+      "title": "Warung Ikan Goreng di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.948105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-penyakit-karangan.md",
+      "title": "Dokter, Ikan, dan Penemuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.948464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-penyu.md",
+      "title": "Petualangan Penyu di Kedalaman yang Tidak Lazim",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.948464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perang-makanan.md",
+      "title": "Perang Masakan di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.949466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Kedalaman Laut yang Kacau",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.949466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perbaikan-jalan.md",
+      "title": "Konspirasi Asfalt Bahari",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.949466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perbaikan-rumah.md",
+      "title": "Tukang Reparasi Kapal Selam yang Terjebak Renovasi Rumah",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.950805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Laut Dalam yang Membingungkan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.950805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-perikanan.md",
+      "title": "Operasi Rahasia Lobster Militan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.951808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perisa-makanan-buatan.md",
+      "title": "Rahasia di Balik Rasa Rumput Laut Buatan",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.952167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perjalaman-antariksa.md",
+      "title": "Petualangan Insinyur Kapal Selam di Orbit Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.952167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-perjalanan-darat.md",
+      "title": "Petualangan Aneh di Daratan Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.952167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-perjalanan-laut.md",
+      "title": "Ekspedisi Laut Dalam dan Masalah Celana Selam Berteknologi Tinggi",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.953498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-perjalanan-udara.md",
+      "title": "Ekspedisi Udang Kosong dan Koper Hilang di Langit",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.953498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-permainan-kartu.md",
+      "title": "Perundingan Poker di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.954499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-permainan-sulap.md",
+      "title": "Rahasia Sulap di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.954499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-permainan-ular-tangga.md",
+      "title": "Misteri Kapal Selam dan Ular-Tangga Raksasa",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.954499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-permen-coklat.md",
+      "title": "Misteri Permen Coklat di Palung Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.955989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-permen-rasa-baru.md",
+      "title": "Misteri Gula-Gula Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.955989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-persaingan-antar-kementrian.md",
+      "title": "Konferensi Rahasia di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.956992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-persilangan-hewan-antar-spesies.md",
+      "title": "Konferensi Rahasia Makhluk Laut Dalam yang Saling Curiga",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.957381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kembang Laut dan Bayam yang Berbisik",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.957381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pesawat-antik.md",
+      "title": "Misteri Kapal Terbang di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.957381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pesta-tidak-jelas.md",
+      "title": "Pesta Terlarang di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.958695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-peta-dunia.md",
+      "title": "Misteri Terbesar di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.958695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-petir-menyambar.md",
+      "title": "Petir dan Kutukannya di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.959697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-piano.md",
+      "title": "Sonata Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.959697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pikiran.md",
+      "title": "Kisah Rahasia Klub Pemikir Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.959697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pintu-gerbang.md",
+      "title": "Gerbang Misterius di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.959697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.961045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pisau.md",
+      "title": "Misteri Pisau dan Cumi yang Terlalu Besar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.961045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pistol-air.md",
+      "title": "Misteri Keberadaan Si Kapten dan Pistol Air",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.962315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pizza.md",
+      "title": "Pizza di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.962315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-plester-luka.md",
+      "title": "Misteri Plester Luka di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.962315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pohon-tertinggi.md",
+      "title": "Penyelam yang Takut Ketinggian",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.963645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-politik-nasional.md",
+      "title": "Operasi Terumbu Karang dan Undang-Undang Rahasia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.963645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pomade.md",
+      "title": "Misteri Pomade yang Tak Luntur di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.963645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-poster-pengumuman.md",
+      "title": "Misteri Poster Pengumuman di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.964646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-printer-makanan-3D.md",
+      "title": "Misi Rahasia Cetak Sushi di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.964646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-procrastination.md",
+      "title": "Penyelam yang Menunda-Nunda",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.965887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-protein-shake.md",
+      "title": "Rahasia Protein Shake di Palung Laut Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.965887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-pupuk-kandang.md",
+      "title": "Misteri Bau Amoniak di Palung Laut Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.966889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-putri-duyung.md",
+      "title": "Misteri Kacang Polong di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.967467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-rakit.md",
+      "title": "Misteri Rakitan yang Tidak Sengaja Menemukan Palung",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.967995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.967995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.967995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ramuan-minuman.md",
+      "title": "Misteri Minuman Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.968997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ransum-makanan.md",
+      "title": "Ketika Ransum Menyelamatkan Penyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.968997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rasa-malas.md",
+      "title": "Petualangan Malas di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.970314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rasa-penasaran.md",
+      "title": "Misteri Tim Penyelam dan Makhluk yang Tak Bisa Dipercaya",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.970314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rasi-bintang.md",
+      "title": "Klub Astronomi Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.971303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rawa-yang-seram.md",
+      "title": "Persekutuan Rahasia Antara Ikan Goby dan Katak Rawa",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.971303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rejeki-nomplok.md",
+      "title": "Harta Karun Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.972305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-reklamasi-pantai.md",
+      "title": "Misteri Besar di Antara Lumpur dan Plankton",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.972305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-rempah-rempah.md",
+      "title": "Bumbu Rahasia Kapal Selam Kapten Bujang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.973100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rental-kendaraan-aneh.md",
+      "title": "Pelanggan Terakhir di Kedalaman Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.973100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-resep-nenek.md",
+      "title": "Nenek, Sup Rumput Laut dalam, dan Rahasia Kota yang Tenggelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.973100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-restoran.md",
+      "title": "Restoran Terdalam di Dunia dan Seekor Gurita yang Gelisah",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.974318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-ribuan-akun-gmail.md",
+      "title": "Konspirasi Lobster dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.974318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-robot.md",
+      "title": "Penyelam Robot dan Misteri Sup Alga",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.975334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.975334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-rusa.md",
+      "title": "Rusa yang Menyelam untuk Sebuah Rahasia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.976327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.976327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dalam Laut yang Terlalu Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.977329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.977329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-science-fiction.md",
+      "title": "Robot Penyelam yang Memutuskan Jadi Influencer",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.977329+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sejarah.md",
+      "title": "Misteri Kapal Selam dan Perpustakaan Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.978679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Laut Dalam untuk Calon Supervillain",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.978679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-selfie.md",
+      "title": "Selfie Terakhir di Palung Makmur",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.979680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-semak-belukar.md",
+      "title": "Misteri Perburuan Ikan Laut Dalam di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.979680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-semboyan-perusahaan.md",
+      "title": "Strategi Branding di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.980740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-senapan-mainan.md",
+      "title": "Senapan Mainan Dalam Operasi Rahasia Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.980740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-seniman-jalanan.md",
+      "title": "Perburuan Gurita yang Melukis",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.981690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sepatu-berhak-tinggi.md",
+      "title": "Petualangan Sepatu Hak Tinggi di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.981690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sepatu-roda.md",
+      "title": "Sepatu Roda dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.982692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.982692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-serangan-hama.md",
+      "title": "Invasi Kepiting Penyabot dari Palung Kuning",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.982692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-serangga.md",
+      "title": "Misteri Pelatihan Serangga di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.983994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-siaran-radio.md",
+      "title": "Frekuensi Laut Dalam yang Aneh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.984426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sinar-laser.md",
+      "title": "Misi Rahasia dan Masalah dengan Ikan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.984426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-singkongubi.md",
+      "title": "Misteri Singkong Terakhir di Palung Kedalaman",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.984426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sinyal-asap.md",
+      "title": "Misteri Sinyal Asap di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.985428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sirkus.md",
+      "title": "Pertunjukan Besar di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.986183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sistem-operasi-DOS.md",
+      "title": "Operasi DOS di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.986183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sketsa-wajah.md",
+      "title": "Misteri Fotokopi Ikan di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.987185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-skripsi-mahasiswa.md",
+      "title": "Skripsi Rahasia Hidup Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.987185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-soto-jenis-baru.md",
+      "title": "Rahasia Laut Dalam dan Soto Nuklir",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.987185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sound-effects.md",
+      "title": "Misteri Akustik di Kedalaman Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.988431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.988431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Karang Berbulu dan Anak-anak SD di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.989341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-suara-atau-jejak-hewan.md",
+      "title": "Misteri Sepatu Karet di Palung Terjauh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.989341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-suara-bising.md",
+      "title": "Rapat Para Periset dan Misteri Kacang Mete di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.990255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-suara-jangkrik.md",
+      "title": "Misteri Jangkrik di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.990255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sumber-energi.md",
+      "title": "Pertemuan Tak Terduga di Palung Terdalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.991258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-sumpit.md",
+      "title": "Misteri Sumpit yang Hilang di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.991258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sungai.md",
+      "title": "Misteri Sungai yang Salah Alamat",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.992438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-sunyi-senyap.md",
+      "title": "Misteri Kursus Menyelam Teraneh di Dunia",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.992438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-supermarket.md",
+      "title": "Supermarket Dasar Laut dan Kasus Tuna yang Hilang",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.992438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-supernova-bintang.md",
+      "title": "Penyelam, Bintang, dan Seekor Gurita yang Terlalu Pintar",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.993825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-surat-dalam-botol.md",
+      "title": "Petualangan Pelikan Dan Misteri Surat Dalam Botol",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.993825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-surplus-panen.md",
+      "title": "Krisis Lobak di Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.994827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-suvenir-wisata.md",
+      "title": "Misteri Magnet Kulkas dari Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.995192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.995192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tambak-ikan.md",
+      "title": "Misteri Ikan yang Tertawa di Tambak",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.996194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tanaman-karnivora.md",
+      "title": "Misteri Tanaman Karnivora dan Rahasia Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.996194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tanaman-langka.md",
+      "title": "Misteri Tanaman yang Selamat dari Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.996194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Tomat Bawah Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.997490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-tanda-baca-tambahan.md",
+      "title": "Misteri Koma di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.997490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tanda-tangan.md",
+      "title": "Konspirasi Tinta Gurita di Dasar Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.998492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tarian-hujan.md",
+      "title": "Misteri Aneh di Atas dan Bawah Ombak",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.999024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tas-belanja.md",
+      "title": "Petualangan Tas Belanja di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.999024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-tata-bahasa.md",
+      "title": "Akademi Gramatikal Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.000025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-teka-teki.md",
+      "title": "Misteri Kode Rahasia di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.000429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-telegram.md",
+      "title": "Telegram Misterius di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.000429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-telepati.md",
+      "title": "Klub Daya Pikir Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.000429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.001431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tenaga-nuklir.md",
+      "title": "Pabrik Keju di Dasar Laut yang Bertenaga Nuklir",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.001431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-teropong.md",
+      "title": "Petualangan Teropong Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.002673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tersandung.md",
+      "title": "Misteri Sandungan di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.003400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tidur.md",
+      "title": "Tidur Siang Penuh Intrik di Palung Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.003400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-toko-buku-loak.md",
+      "title": "Misteri Toko Buku Loak di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.004455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-tokoh-figuran.md",
+      "title": "Insiden Tak Terduga di Kedalaman Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.004455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kontrak Digital dan Misteri di Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.005458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-traktiran.md",
+      "title": "Karnaval Laut Dalam dan Traktiran Misterius",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.005458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-traktor.md",
+      "title": "Misteri Traktor di Palung Mariana",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.005458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-trenggiling.md",
+      "title": "Petualangan Laut Dalam dan Trenggiling yang Tidak Sengaja",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.006746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-tulisan-sandi.md",
+      "title": "Misteri Penyelam dan Alfabet Krustasea",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.007167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-turis-dari-planet-lain.md",
+      "title": "Wisata Laut Dalam dan Kecelakaan Kosmik",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.007167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-udara-pegunungan.md",
+      "title": "Kau Tidak Bisa Memercayai Pinguin yang Menyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.008169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-ukiran-tangan.md",
+      "title": "Misteri Ukiran di Dasar Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.008169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-vampir.md",
+      "title": "Vampir yang Takut Air Laut",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.008169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-vitamin-C.md",
+      "title": "Misteri Jeruk di Kedalaman Samudra",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.009538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-waktu.md",
+      "title": "Kafe di Kedalaman Laut yang Terjebak dalam Waktu Minum Teh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.009538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-warung-pojok.md",
+      "title": "Misteri Laut Dalam dan Gulai Kepala Ikan Pak Roni",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.010539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Reformasi Werewolf Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.010539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-wisata-alam.md",
+      "title": "Wisata Laut Dalam dan Misteri Ekowisata Karang Bodoh",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.011547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-wisata-kota.md",
+      "title": "Misteri Wisata Kota dan Kedalaman Laut yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.011547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "laut-dalam-zebra.md",
+      "title": "Zebra dan Misteri Laut Dalam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.012389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "laut-dalam-zombie.md",
+      "title": "Konspirasi Kraken dan Para Zombie Penyelam",
+      "path": "chatgpt/benda/Laut Dalam/laut-dalam-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:06.012389+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1795,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1795,
+  "lastUpdated": "2025-05-09T03:22:28.557240+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Permen Rasa Baru",
+  "path": "chatgpt/benda/Permen Rasa Baru",
+  "files": [
+    {
+      "name": "permen-rasa-baru-Ayam.md",
+      "title": "Ayam yang Tidak Mau Mengunyah Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.847690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Balon-Udara.md",
+      "title": "Festival Permen dan Balon Udara Kota Lembayung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.849324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Ban-Bekas.md",
+      "title": "Inovasi Tak Terduga di Balik Ban Bekas dan Permen Rasa Bengkel",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.850067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Bantal-Guling.md",
+      "title": "Permen Rasa Ukuran Ruangan dan Revolusi Tidur",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.850067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Batu-Bata.md",
+      "title": "Batu Bata Rasa Stroberi dan Perkara yang Salah Kaprah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.850067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Bawang-Putih.md",
+      "title": "Revolusi Permen Terwangi di Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.851069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Bebek.md",
+      "title": "Bebek-Bebek dan Rasa yang Tidak Pernah Terbayangkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.851723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Beras.md",
+      "title": "Revolusi Rasanya Beras dan Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.851723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Botol-Kaca.md",
+      "title": "Permen Rasa Langit dan Botol Kaca Penuh Harapan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.851723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Buku-Catatan.md",
+      "title": "Misteri Manis di Balik Buku Catatan Konspirasi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.852726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Bunga-Mawar.md",
+      "title": "Konspirasi Permen Mawar yang Mengguncang Dunia Pastry",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.852726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Cendol.md",
+      "title": "Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.854037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Cermin.md",
+      "title": "Ramuan Rasa dan Refleksi yang Menyesatkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.854488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Cokelat-Batangan.md",
+      "title": "Konspirasi Rasa: Cokelat Batangan dan Permen yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.854488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Daftar-belanja.md",
+      "title": "Revolusi Permen Rasa Baru dan Daftar Belanja yang Bikin Pusing",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.854488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Dasi-Kupu-kupu.md",
+      "title": "Permen Rasa Baru dan Dasi Kupu-Kupu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.855491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Donat.md",
+      "title": "Donat Detektif dan Misteri Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.856406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Drama-Radio.md",
+      "title": "Rahasia Besar di Balik Permen Rasa Radio",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.856406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Ember-air.md",
+      "title": "Toko Permen dan Ember Misterius di Ujung Jalan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.857419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Gamelan.md",
+      "title": "Permen Rasa Gamelan dan Konferensi Musik yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.857419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Gelas.md",
+      "title": "Misteri Gelas dan Permen Rasa Sup Ayam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.858769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Gudang.md",
+      "title": "Misteri Gudang dan Permen Rasa Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.858769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Halaman-rumah.md",
+      "title": "Revolusi Halaman Rumah dan Permen Rasa Khas Daun",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.859776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Ikan-tuna.md",
+      "title": "Permen Tuna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.860277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Jalan-Setapak.md",
+      "title": "Permen Rasa Baru dan Misteri Jalan Setapak",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.860277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Jam-Dinding.md",
+      "title": "Jam Dinding dan Permen Misteri Rasa Tanggal Merah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.861818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Jendela.md",
+      "title": "Jendela Rasa dan Permen yang Mencium",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.861818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Jeruk.md",
+      "title": "Misteri Permen Rasa Jeruk yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.862791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kacang.md",
+      "title": "Kompetisi Kacang dan Permen Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.862791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kalkulator.md",
+      "title": "Rahasia di Balik Kalkulator Rasa Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.863811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kambing.md",
+      "title": "Kambing dan Permen Rasa Baru yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.863811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kasur.md",
+      "title": "Rahasia Kasur yang Menginspirasi Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.864926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kebun-binatang.md",
+      "title": "Permen Rasa Baru yang Membuat Harimau Tertawa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.864926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Keju.md",
+      "title": "Konspirasi Permen Keju di Balik Layar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.865951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Rasa dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.865951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kentang-Goreng.md",
+      "title": "Rahasia Besar di Balik Kentang Goreng Beraroma Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.866976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kerajinan-tangan.md",
+      "title": "Pabrik Kerajinan Permen Rasa Pikiran",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.866976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Keranjang.md",
+      "title": "Keranjang Misterius dan Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.868002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kereta-Api.md",
+      "title": "Permen Rasa Rel Kereta dan Tiket yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.868578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kertas.md",
+      "title": "Permen Rasa Baru dan Revolusi Kertas yang Tidak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.868578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kipas-Angin.md",
+      "title": "Permen Rasa Baru dan Kipas Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.868578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kopi-Bubuk.md",
+      "title": "Sensasi Rasa yang Dikendalikan oleh Dewan Kopi dan Permen Internasional",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.869581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Korek-Api.md",
+      "title": "Sebuah Peluang Bisnis Dengan Rasa yang Meledak",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.870291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Kue-lebaran.md",
+      "title": "Revolusi Kue Lebaran dengan Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.870291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Kunci-Gembok.md",
+      "title": "Misteri Permen Kunci Rasa Stroberi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.870291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Lampu-Minyak.md",
+      "title": "Rahasia Lampu Minyak dan Permen Rasa Baru yang Gagal Total",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.871293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Lem-Uhu.md",
+      "title": "Misi Rahasia Klub Rasa dan Daya Rekat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.871293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Lilin.md",
+      "title": "Bisnis Lilin dan Permen yang Hampir Membakar Kewarasan Desa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.872617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Lonceng.md",
+      "title": "Konspirasi Permen dan Lonceng Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.872617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Madu-Murni.md",
+      "title": "Permen Revolusi dan Lobi-Lobi Madu Murni",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.873618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Mainan-Anak-anak.md",
+      "title": "Fenomena Permen Rasa Baru dan Mainan Anak-anak yang Merusak Keseimbangan Dunia Mainan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.874445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Mangga.md",
+      "title": "Inovasi Permen Rasa Mangga yang Mengubah Hidup (Hampir)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.874445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Meja.md",
+      "title": "Permen Rasa Baru dan Meja Konferensi yang Menyulitkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.875447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Menu-sarapan.md",
+      "title": "Sarapan Pagi Rasa Permen: Sebuah Revolusi yang Tidak Diminta",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.876493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Mie-Instan.md",
+      "title": "Revolusi Rasa di Warung Pak Joko",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.876493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Nanas-Kaleng.md",
+      "title": "Strategi Baru Permen dan Misteri Nanas Kaleng",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.876493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Nyamuk.md",
+      "title": "Permen Rasa Baru yang Membingungkan Nyamuk",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.877496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Obeng.md",
+      "title": "Rahasia Obeng dan Permen Rasa Kebebasan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.877496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Oreo.md",
+      "title": "Misteri Besar di Balik Rasa Oreo yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.878511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Pakan-Ternak.md",
+      "title": "Permen yang Mengubah Dunia Peternakan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.879533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Paku.md",
+      "title": "Rasa Baru yang Menggigit",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.879533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Panci.md",
+      "title": "Panci Besar dan Rahasia Rasa Permen Mengerikan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.880557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Patung.md",
+      "title": "Patung dan Permen Rasa Baru yang Mengubah Dunia Seni",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.880557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Pelelangan.md",
+      "title": "Pelelangan Permen Rasa Baru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.881582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Permen-Karet.md",
+      "title": "Permen Karet yang Membuatmu Bertanya-tanya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.881582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Piring.md",
+      "title": "Revolusi Rasa di Piring Kosong",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.882613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Pisang.md",
+      "title": "Pisang, Permen, dan Konspirasi Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.882613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Pohon-kelapa.md",
+      "title": "Revolusi Permen Rasa Kelapa yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.883638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Roti-Bakar.md",
+      "title": "Kompetisi Kuliner Rasa Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.883638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Roti-Tawar.md",
+      "title": "Revolusi Rasa Roti dan Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.884663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sabun.md",
+      "title": "Revolusi Sabun dan Permen: Sebuah Kesalahan Pemasaran yang Melejitkan Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.884663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.885688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sapi.md",
+      "title": "Permen Rasa Baru dan Sapi yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.885688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sapu-Lidi.md",
+      "title": "Permen Rasa Baru dan Misteri Sapu Lidi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.886718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Selai-Kacang.md",
+      "title": "Permen Rasa Baru yang Mengubah Dunia Selai Kacang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.886718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Selang-Air.md",
+      "title": "Revolusi Permen dan Selang Air di Lahan Parkir Supermarket",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.887743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Semangka.md",
+      "title": "Kisah Perjuangan Permen Semangka yang Tidak Mau Dipercaya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.888868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.889928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sepatu.md",
+      "title": "Rasa Permen dan Sepatu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.890442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Setrika.md",
+      "title": "Setrika Rasa Stroberi dan Revolusi Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.890442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sikat-Gigi.md",
+      "title": "Revolusi Permen dan Sikat Gigi Anti-Mainstream",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.891500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Sisir.md",
+      "title": "Permen Rasa Baru yang Mengacak Rambut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.891500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Sofa.md",
+      "title": "Permen Rasa Sofa dan Revolusi Duduk yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.892860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sosis.md",
+      "title": "Revolusi Rasa di Desa Pencicipan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.892860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Sprei.md",
+      "title": "Revolusi Sprei dan Permen Rasa Dilema",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.893932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Susu-Kaleng.md",
+      "title": "Permen Rasa Baru dan Misteri Susu Kaleng",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.893932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Tanaman-hias.md",
+      "title": "Konspirasi Tanaman Hias dan Permen Rasa Kacang Hijau Asap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.894927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Tas-Sekolah.md",
+      "title": "Misteri Permen Rasa Baru dan Tas Sekolah yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.894927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Teh-Hijau.md",
+      "title": "Revolusi Snack di Kota Bumbun Hijau",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.895929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Telur-Asin.md",
+      "title": "Revolusi Telur Asin dalam Dunia Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.895929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Tempe-Bacem.md",
+      "title": "Revolusi Rasa di Tengah Kegilaan Pasar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.896930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-Terompet.md",
+      "title": "Rahasia Perusahaan Permen dan Terompet Tersembunyi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.896930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Topi-Jerami.md",
+      "title": "Petualangan Rasa dan Topi Jerami",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.897983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Uang-receh.md",
+      "title": "Permen Rasa Baru dan Uang Receh yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.897983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Udang-Goreng.md",
+      "title": "Udang Goreng Misterius dan Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.898983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Wortel.md",
+      "title": "Revolusi Wortel dan Permen Rasa Sup Ayam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.898983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-Yoghurt.md",
+      "title": "Inovasi Rasa dan Kejadian di Laboratorium Yoghurt",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.900008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-action-figure.md",
+      "title": "Pabrik Permen dan Rahasia Action Figure yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.900008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-akrobat.md",
+      "title": "Sirkus Gula-Gula dan Kejutan di Udara",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.901014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-akuarium.md",
+      "title": "Permen Rasa Baru dan Konspirasi Akuarium",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.901014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-album-foto.md",
+      "title": "Ketika Permen dan Album Foto Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.902016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-alien-miskroskopis.md",
+      "title": "Permen Rasa Kacau dan Konferensi Alien yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.902016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-alternatif-dari-internet.md",
+      "title": "Petualangan Permen Rasa Internet dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.902016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-alun-alun.md",
+      "title": "Revolusi Permen dan Misteri Alun-Alun Kota",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.903295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-alur-cerita.md",
+      "title": "Permen Rasa Baru yang Membuat Orang Berpikir Dua Kali",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.903295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-anggota-DPR.md",
+      "title": "Krisis Permen di Senayan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.904298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-angin-ribut.md",
+      "title": "Strategi Angin Ribut dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.904971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-angin.md",
+      "title": "Rasa Terbang di Tepi Jalan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.906028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-anjing-laut.md",
+      "title": "Permen Rasa Laut dan Sekelompok Anjing Laut yang Mencurigakan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.906028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-arsip-digital.md",
+      "title": "Arsip Digital dan Permen Rasa Sarden",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.907062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-arsip-rahasia.md",
+      "title": "Misteri Permen Rasa Jangkrik dan Arsip yang Menghilang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.907990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-asam-cuka.md",
+      "title": "Revolusi Rasa Baru yang Mengguncang Dunia Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.907990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-asuransi-yang-tidak-umum.md",
+      "title": "Hari Aneh di Perusahaan Permen dan Asuransi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.907990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-audisi-superhero.md",
+      "title": "Kompetisi Rasa dan Kostum di Balik Toko Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.909022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-awan-mendung.md",
+      "title": "Permen Awan dan Revolusi Cuaca",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.910052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-ayam-goreng.md",
+      "title": "Resep Rahasia Ayam Goreng dan Permen Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.911080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-badai-salju.md",
+      "title": "Badai Salju dan Revolusi Permen Rasa Kubis",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.911080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bajak-laut.md",
+      "title": "Bajak Laut dan Permen Rasa Lautan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.912271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-baju-baru.md",
+      "title": "Misteri Permen Rasa Baju dan Tren yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.912271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-baju-bekas.md",
+      "title": "Kompetisi Permen Rasa Baru dan Revolusi Mode Baju Bekas",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.913274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-baju-hazmat.md",
+      "title": "Sensasi Permen dan Konspirasi Baju Hazmat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.913274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bakso.md",
+      "title": "Sebuah Rasa yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.913274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-balsem-gosok.md",
+      "title": "Rasa Stroberi dan Balsem Keabadian",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.914656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-banjir.md",
+      "title": "Bencana Banjir dan Permen Rasa Nasi Goreng",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.914656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Rasa Permen yang Tak Terkira dan Keledai Tiup Inflatable",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.914656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-barang-retro.md",
+      "title": "Permen Rasa Baru dan Mesin Tik Antik di Tengah Revolusi Pasar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.916027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-barang-teraneh-yang-dijual-online.md",
+      "title": "Kompetisi Permen Ajaib dan Toko Online yang Menjual Semuanya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.916027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bayangan.md",
+      "title": "Bayangan yang Menggigit dan Permen yang Melawan Logika",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.916898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bedak-talkum.md",
+      "title": "Revolusi Permen dan Bedak Talkum",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.916898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bekal-makanan.md",
+      "title": "Inovasi Permen Super dan Kekacauan Bekal Kantor",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.917900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bekal-piknik.md",
+      "title": "Piknik di Bukit dan Kengerian Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.917900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-belalang.md",
+      "title": "Pabrik Permen dan Perkara Belalang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.917900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-belanja-bulanan.md",
+      "title": "Permen Rasa Baru dan Tragedi Belanja Bulanan Keluarga Budi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.919284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-benda-luar-angkasa-supermassive.md",
+      "title": "Permen Rasa Singkong Goreng dan Planet yang Terlalu Cepat Berputar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.919284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-berenang.md",
+      "title": "Kompetisi Permen Rasa Baru dan Kolam Renang Ajaib",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.920568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-berita-dunia.md",
+      "title": "Rasanya Seperti Kiamat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.920568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-berjalan-mundur.md",
+      "title": "Permen, Langkah Mundur, dan Sebuah Kota yang Bingung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.920568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-berkedip.md",
+      "title": "Paten Rasa Matahari: Permen yang Berkedip",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.921977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-berkemah.md",
+      "title": "Petualangan Kemah dan Permen Rasa Kalkulator",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.923056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-berkeringat.md",
+      "title": "Permen dan Keringat Inovasi yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.923056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-berlari.md",
+      "title": "Permen Cepat Lari: Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.924059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bernyanyi.md",
+      "title": "Kompetisi Rasa dan Nada di Pabrik Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.924059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bersih-bersih-mingguan.md",
+      "title": "Revolusi Permen dan Ritual Bersih-Bersih yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.924059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bersin.md",
+      "title": "Permen Bersin dan Fenomena Restoran Tersembur",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.925518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-beruang.md",
+      "title": "Beruang dan Permen Rasa Misteri",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.925518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bicara-cepat.md",
+      "title": "Kompetisi Permen dan Kontes Bicara Cepat di Tepi Sungai Talas",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.926412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bintang-jatuh.md",
+      "title": "Keajaiban Permen Meteor dan Misteri di Langit Malam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.926412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bintang-laut.md",
+      "title": "Revolusi Permen Rasa Laut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.927413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-biografi.md",
+      "title": "Petualangan Biografi Si Permen Rasa Gado-Gado",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.927413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-bioluminescence.md",
+      "title": "Permen yang Bersinar dan Warga Desa yang Bingung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.928225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-biskuit.md",
+      "title": "Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.928225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bisnis-kripto-abal-abal.md",
+      "title": "Rasa Permen yang Mengguncang Dunia Kripto",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.928225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bola-plastik.md",
+      "title": "Kompetisi Permen dan Bola Plastik di Taman Kota",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.929576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bonus-pembelian.md",
+      "title": "Pesta Promo Permen dan Bonus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.929576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-buah-ara.md",
+      "title": "Permen Baru yang Mengubah Selera",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.930579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-buah-labu.md",
+      "title": "Kegilaan di Balik Permen Rasa Labu yang Tidak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.930998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-buah-segar.md",
+      "title": "Warung Buah Segar dan Permen Rasa Baru yang Terlalu Inovatif",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.930998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-budaya-amerika-americana.md",
+      "title": "Misteri Permen Rasa Barbekyu dan Festival Americana",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.932000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-budaya-jepang.md",
+      "title": "Keajaiban Permen Rasa Halaman Buku di Jepang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.932000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-budaya-mesir-kuno.md",
+      "title": "Rahasia Manisan Firaun",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.933193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-budaya-mesopotamia-kuno.md",
+      "title": "Permen Rasa Bawang dan Misteri Tablet Mesopotamia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.933193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-budaya-viking.md",
+      "title": "Permen Rasa Baru dan Para Viking Pencari Gula",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.934197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Permen Ajaib Rasa yang Tidak Pernah Anda Inginkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.934197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-bulan-purnama.md",
+      "title": "Rahasia Permen Rasa Bulan Purnama",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.935308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-burung-bangau.md",
+      "title": "Burung Bangau dan Permen dengan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.935308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-burung-merak.md",
+      "title": "Pabrik Permen dan Burung Merak yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.935308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-burung-merpati-pos.md",
+      "title": "Revolusi Permen Rasa Merpati dan Surat yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.936589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-burung-pemakan-bangkai.md",
+      "title": "Permen Rasa Baru dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.937330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-burung-unta.md",
+      "title": "Permen yang Mengubah Dunia dan Burung Unta yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.937330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-cabai.md",
+      "title": "Kompetisi Permen Rasa Baru Paling Gila di Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.938358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-catatan-kecil.md",
+      "title": "Ketika Permen Membawa Pesan yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.939398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-cegukan.md",
+      "title": "Cegukan dan Permen Rasa Teka-Teki",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.939398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Permen Rasa Misi Rahasia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.940417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-cerita-pendek.md",
+      "title": "Permen Rasa Ubi Panggang dan Misteri Hari Senin",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.940417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-cerobong-asap.md",
+      "title": "Cerobong Asap dan Rahasia Permen Rasa Asap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.941442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-daging-sapi-wagyu-termahal.md",
+      "title": "Suguhan Manis di Balik Wagyu",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.941442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-danau.md",
+      "title": "Misteri Danau dan Permen Rasa Cumi Asap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.941442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-daur-ulang.md",
+      "title": "Revolusi Rasa Permen dan Kekacauan Limbah Plastik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.942466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-desain-font.md",
+      "title": "Kisah Revolusi Permen dan Font yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.942466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-desain-logo.md",
+      "title": "Rasa Misterius dan Logo yang (Tidak) Masuk Akal",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.943491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-dinding-tembok.md",
+      "title": "Rahasia di Balik Tembok dan Permen Rasa Beton",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.943491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-donasisumbangan.md",
+      "title": "Rasa Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.944580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-dosen-filsafat.md",
+      "title": "Permen Rasa Paradoks dan Sang Dosen Filsafat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.944580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-drama-berseri.md",
+      "title": "Misteri Permen Rasa Sereal",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.945605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-drama-sekolah.md",
+      "title": "Permen Rasa Baru dan Perang Besar di Kantin Sekolah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.945605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-drum-alat-musik.md",
+      "title": "Konser Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.946463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ekonomi-global.md",
+      "title": "Rasa Permen yang Mengguncang Ekonomi Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.946463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ensiklopedia.md",
+      "title": "Misteri Permen Rasa Baru dan Ensiklopedia yang Berdampak Besar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.947589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-es-krim.md",
+      "title": "Ketika Permen Rasa Baru Mengubah Dunia Es Krim",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.947589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-es-teh.md",
+      "title": "Revolusi Rasa yang Berujung pada Kegagalan Manis",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.948592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-etalase-toko.md",
+      "title": "Toko Permen dengan Rasa yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.949026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-fairytaledongeng.md",
+      "title": "Pabrik Permen dan Misteri Rasa yang Terlarang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.949026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-fans-club.md",
+      "title": "Klub Eksklusif Gigitan Pertama",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.950028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-fenomena-pasang-surut.md",
+      "title": "Fenomena Pasang Surut dan Permen Rasa Baru: Sebuah Revolusi Kecil",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.950028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-film-berbiaya-murah.md",
+      "title": "Suguhan Manis di Balik Layar Film Murah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.951171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-film-kartun.md",
+      "title": "Permen Rasa Baru dan Revolusi Kartun: Sebuah Kisah Segar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.951171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-firaun-mesir.md",
+      "title": "Misteri Permen Firaun yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.952174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-fosil.md",
+      "title": "Permen Rasa Dinosaurus dan Penemuan Fosil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.952688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-funitur-jenis-baru.md",
+      "title": "Strategi Bisnis Manis dan Sofa Inovatif",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.952688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-galaksi-bintang.md",
+      "title": "Permen Rasa Baru yang Mengubah Langit Malam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.953758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-game-komputer.md",
+      "title": "Permen Rasa Kemenangan dan Game yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.954453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gang-kecil.md",
+      "title": "Gang Candy dan Rasa Kacang di Planet Venus",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.954453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-garam-himalaya.md",
+      "title": "Berburu Garam Himalaya untuk Permen Rasa Nyalakan Kenangan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.955502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gas-mulia.md",
+      "title": "Permen Rasa Baru dan Gas Mulia yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.955502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gaun-malam.md",
+      "title": "Malam Gala dan Permen Rasa Keju Asap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.955502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gaya-hidup-alternatif.md",
+      "title": "Permen Rasa Baru dan Revolusi Gaya Hidup Santai",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.956525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gaya-potongan-rambut.md",
+      "title": "Permen Lembut dan Rambut Bertekstur",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.956525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gedung-bertingkat.md",
+      "title": "Permen Ajaib dan Misteri Gedung Bertingkat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.957558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gelembung-sabun.md",
+      "title": "Rasa Baru yang Membuihkan Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.957558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-geografi.md",
+      "title": "Misteri Permen Rasa Geografi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.958586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gerakan-lambat.md",
+      "title": "Revolusi Permen Rasa Lambat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.958586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gerhana-bulan.md",
+      "title": "Permen Bulan dan Misteri Rasa yang Terbongkar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.959612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gerimis.md",
+      "title": "Permen Rasa Baru dan Gerimis yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.959612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gitar.md",
+      "title": "Konser Gitar dan Misi Permen Rasa Kacang Hijau Bakar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.960639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-golf-atau-olahraga-mahal-lain.md",
+      "title": "Skandal Permen di Lapangan Golf",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.960639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-gosip-selebriti.md",
+      "title": "Permen Rasa Gosip dan Rahasia di Balik Layar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.961632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-gunung-berapi.md",
+      "title": "Permen Rasa Lava dan Gunung Berapi yang Berdendang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.961632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-halilintar.md",
+      "title": "Toko Permen dan Konspirasi Halilintar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.962634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-halte-bus.md",
+      "title": "Bus dan Rasa Permen yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.962634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-hantu.md",
+      "title": "Permen Asam Hantu dan Misteri di Toko Sudut Jalan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.963484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-harapan.md",
+      "title": "Rasa Baru yang Membawa Harapan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.963484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-harmonika.md",
+      "title": "Rapat Rahasia di Balik Rasa Permen dan Harmoni Harmonik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.964642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-harta-karun.md",
+      "title": "Misteri Permen Rasa Harta Karun",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.964642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-helm.md",
+      "title": "Rasa Helm dan Revolusi Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.964642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-hewan-purba.md",
+      "title": "Permen Rasa Jeruk Dinosaurus dan Lelang Fossil yang Berantakan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.966034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-hujan-es.md",
+      "title": "Hujan Es dan Permen Rasa Lasagna",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.966034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-hukum-fisika.md",
+      "title": "Permen Gravitasi Invers dan Masalah di Kantor Paten",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.967037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Rasa Permen dan Revolusi Lisan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.967518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-hutan-lebat.md",
+      "title": "Rahasia Permen Rasa Kertas dan Hutan yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.967518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Permen Rasa \"Nyaris\"",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.968564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ikan-asin.md",
+      "title": "Revolusi Rasa dan Seekor Ikan di Kantor Kepala Desa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.968564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ikan-hias.md",
+      "title": "Permen yang Membuat Ikan Melakukan Standup Comedy",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.969565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ikan-hiu.md",
+      "title": "Rasa Jeruk yang Menggigit",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.969565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ikan-mas.md",
+      "title": "Rasa Rahasia dan Ikan Mas di Kolam Taman Kota",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.970591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-isi-dompet.md",
+      "title": "Rasa Dompet dan Keajaiban Permen Eksperimental",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.971485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-isi-kulkas.md",
+      "title": "Kulkas yang Menginspirasi Revolusi Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.971485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-isyarat-tangan.md",
+      "title": "Permen, Tangan, dan Konferensi Rahasia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.972488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-iuran-warga.md",
+      "title": "Permen Rasa Baru dan Revolusi Iuran Warga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.973009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-jalan-buntu.md",
+      "title": "Revolusi Permen dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.973538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-jasa-pencucian.md",
+      "title": "Permen Rasa Baru dan Revolusi Laundry",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.973538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-jejak-kaki.md",
+      "title": "Misteri Permen Rasa Panci Masak dan Jejak Kaki di Langit-langit",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.974594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-joged-dangdut.md",
+      "title": "Festival Permen dan Joged Dangdut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.974594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-junk-food.md",
+      "title": "Revolusi Cemilan dan Permen Rasa Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.975640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kabut-tebal.md",
+      "title": "Kabut, Permen, dan Konferensi Rasa yang Kacau",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.975640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kacamata-baca.md",
+      "title": "Misteri Manis dari Optik Perisa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.976642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kacamata.md",
+      "title": "Kacamata Rasa dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.977075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kaligrafi.md",
+      "title": "Sebuah Kompetisi Rasa dan Tulisan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.977075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kamus.md",
+      "title": "Kamus Rasa dan Permen Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.978077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Kisah Permen Rasa Baru yang Tak Terlupakan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.978077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kantong-baju.md",
+      "title": "Permen Rasa Kaus Kusut dan Petualangan Kantong Bermotif",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.978077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Permen Rasa Asam Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.979078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kapal-pesiar.md",
+      "title": "Permen Misterius dan Kapal Pesiar \"SS Rasa Fantasi\"",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.979986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kapal-selam.md",
+      "title": "Rasa Baru untuk Kapal Selam di Kedalaman Gula Laut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.979986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-karakter-NPC.md",
+      "title": "Permen Rasa Baru dan NPC yang Terlalu Berdedikasi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.980988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kaset-pita.md",
+      "title": "Pita Magnetik dan Permen Ajaib yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.980988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-keadaan-distopia.md",
+      "title": "Permen Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.980988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-keadaan-utopia.md",
+      "title": "Revolusi Rasa di Negeri Terapolitan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.982410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kebahagiaan.md",
+      "title": "Permen Ajaib dan Proyek Kebahagiaan Nasional",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.982410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kebijakan-pajak-baru.md",
+      "title": "Revolusi Rasa dan Pajak Manis",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.983531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kebingungan.md",
+      "title": "Kekacauan di Toko Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.984568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kebosanan.md",
+      "title": "Revolusi Permen Rasa Melonjak dan Konspirasi Kebosanan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.984568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kebun-sayur.md",
+      "title": "Misteri Permen Kubis dan Revolusi Pertanian Modern",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.985579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kecambah.md",
+      "title": "Rahasia Besar di Balik Permen Rasa Kecambah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.986079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kedinginan.md",
+      "title": "Permen Rasa Baru Dan Fenomena Kedinginan Misterius Di Kota Pinggir Laut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.986730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kegalauan.md",
+      "title": "Dilema Rasa Permen dan Kegelisahan Modern",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.987741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kegiatan-merambah-pantai.md",
+      "title": "Permen Pantai Rasa Pasir dan Misteri Celana Basah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.987741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kehabisan-persediaan.md",
+      "title": "Permen Lada Hitam dan Hari-Hari Tanpa Stok",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.988730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kehausan.md",
+      "title": "Permen Rasa Aneh dan Kehausan yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.988730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kehidupan-santai.md",
+      "title": "Permen Rasa Baru dan Petualangan Hidup Santai di Desa Canggung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.989733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kekenyangan.md",
+      "title": "Permen Rasa Baru dan Misteri Kekenyangan yang Bertahan Lama",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.989733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kelaparan.md",
+      "title": "Permen Rasa Baru dan Fenomena Kelaparan yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.990505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kelelawar.md",
+      "title": "Keajaiban Permen Rasa Kelelawar di Tengah Hujan Ide Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.990505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kelomanghermit-crab.md",
+      "title": "Kelomang yang Membuka Toko Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.990505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kendang-alat-musik.md",
+      "title": "Kendang dan Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.991745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kepanasan.md",
+      "title": "Permen Rasa Baru dan Kehangatan yang Tak Tertahankan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.991745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kepiting.md",
+      "title": "Sekotak Permen dan Konferensi Kepiting Internasional",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.992748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang dan Permen Rasa Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.993315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-keripik.md",
+      "title": "Fenomena Keripik dan Permen Rasa Sereal Pagi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.993315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kerupuk.md",
+      "title": "Permen Rasa Baru dan Revolusi Kerupuk",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.994317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kesepian.md",
+      "title": "Rasa Baru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.994317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kisah-petualangan.md",
+      "title": "Petualangan Permen Rasa \"Kalkun Panggang\"",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.994317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kliping-berita.md",
+      "title": "Permen Misterius dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.995603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-koboi.md",
+      "title": "Revolusi Permen dan Koboi yang Tidak Pernah Diprediksi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.995603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-koleksi-perangko.md",
+      "title": "Misteri Rasa dan Perangko di Balik Peluncuran Permen Revolusioner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.995603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kombinasi-warna.md",
+      "title": "Pabrik Permen dengan Rasa dan Warna yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.997020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-komputer-kuantum.md",
+      "title": "Permen Rasa Kebenaran dan Dilema Kuantum",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.997020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kopi-instan.md",
+      "title": "Permen Rasa Kopi Instan yang Mengubah Dunia (Tapi Tidak Seberapa)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.997020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kosmetik.md",
+      "title": "Rahasia Manis di Balik Lipstik Rasa Ayam Bakar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.998771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kota-bawah-tanah.md",
+      "title": "Kota Rasa dan Revolusi Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.999773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kriteria-barang-mewah.md",
+      "title": "Revolusi Permen Mewah: Rasa Baru, Kriteria Lama",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:31.999773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kuda-terbang.md",
+      "title": "Kuda Terbang dan Revolusi Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.000792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kuliner-ekstrim.md",
+      "title": "Festival Permen Rasa Baru dan Kuliner Ekstrim yang Berakhir dengan Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.000792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-kunang-kunang.md",
+      "title": "Festival Cahaya Rasa dan Kekacauan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.001816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kura-kura.md",
+      "title": "Penemuan Permen Rasa Baru yang Mengubah Dunia (dan Kura-Kura)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.001816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Tengah Revolusi Permen Rasa Kacang Polong",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.001816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lagu-pengantar-tidur.md",
+      "title": "Permen Tidur dan Kompetisi Lagu Terlena",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.002829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-lampu-hemat-energi.md",
+      "title": "Permen Rasa Baru dan Lampu Hemat Energi di Tengah Kompetisi Paling Nyeleneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.002829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lapangan-kosong.md",
+      "title": "Lapangan Kosong dan Rasa Permen yang (Terlalu) Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.003853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lauk-pauk.md",
+      "title": "Revolusi Rasa di Tangan Restoran Sederhana",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.003853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-laut-dalam.md",
+      "title": "Permen Laut Dalam dan Misteri Rasa Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.004878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lelucon.md",
+      "title": "Misteri Permen Rasa Sup Matahari",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.004878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Permen Rasa Penuh Intrik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.005902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-libur-panjang.md",
+      "title": "Misteri Liburan Rasa Asam Manis",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.005902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-lorong-bawah-tanah.md",
+      "title": "Misteri Permen Rasa Gembok dan Lorong Bawah Tanah Miring",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.006928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-lukisan-abstrak.md",
+      "title": "Kekacauan di Pameran Permen dan Seni Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.006928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lukisan-gua.md",
+      "title": "Petualangan Permen Rasa Baru dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.007964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lumba-lumba.md",
+      "title": "Strategi Manis di Balik Revolusi Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.007964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-lupa.md",
+      "title": "Permen yang Membantu Anda Lupa Siapa Anda Sebelumnya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.007964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-makan.md",
+      "title": "Revolusi Permen Rasa Baru di Restoran Paling Absurd",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.008988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-makanan-fermentasi.md",
+      "title": "Strategi Rahasia Klub Permen dan Keju",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.008988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mandi.md",
+      "title": "Inovasi Permen dan Kejadian di Kamar Mandi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.010012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-manusia-masa-depan.md",
+      "title": "Rasa Baru yang Menyelesaikan Masalah Lama",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.010012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-manusia-purba.md",
+      "title": "Permen Rasa Baru yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.011037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-marketing.md",
+      "title": "Rasa Baru yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.011037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-martabak.md",
+      "title": "Resep Rahasia Martabak dan Permen yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.012085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mata-uang-kuno.md",
+      "title": "Revolusi Rasa dan Koin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.012085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-matahari-terbenam.md",
+      "title": "Peluncuran Permen Rasa Baru dan Matahari Terbenam Paling Dramatis",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.013110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-matahari-terbit.md",
+      "title": "Matahari Terbit dan Permen Rasa Keju Karatan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.013110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-matematika.md",
+      "title": "Permen Rasa Logaritma dan Kegilaan Matematika",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.013110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-memasak.md",
+      "title": "Kompetisi Memasak dengan Permen Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.014134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-membaca-terbalik.md",
+      "title": "Rahasia Tersembunyi di Balik Permen Rasa Baru dan Kegemaran Membaca Terbalik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.014134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-membaca.md",
+      "title": "Kebingungan di Toko Permen dan Klub Membaca",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.015241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mengantuk.md",
+      "title": "Permen Rasa Baru yang Membuat Mengantuk",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.015241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-mengetik.md",
+      "title": "Konferensi Permen dan Mesin Ketik Rahasia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.016636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-menguap-ngantuk.md",
+      "title": "Permen Rasa Tidur dan Drama di Toko Kecil",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.016636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mental-baja.md",
+      "title": "Peluncuran Permen Rasa Baja dan Fenomena Gigitan Tak Terkalahkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.017795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mikroskop.md",
+      "title": "Misteri Mikroskop dan Permen Rasa Kroket Ayam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.017795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-mimpi-buruk.md",
+      "title": "Permen Rasa Baru dan Mimpi Buruk Kolektif",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.018807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-mimpi.md",
+      "title": "Permen Rasa Baru dan Mimpi yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.018807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-miniatur-hewan-plastik.md",
+      "title": "Pabrik Permen dan Konspirasi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.019831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-minuman-non-alkohol.md",
+      "title": "Hari-Hari di Festival Rasa Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.019831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-minuman-soda.md",
+      "title": "Rasa Baru yang Meledak di Lidah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.020865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-minyak-angin.md",
+      "title": "Permen Minyak Angin dan Revolusi Industri yang Tidak Diminta",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.020865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Permen yang Membuat Dunia dalam Hitam Putih",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.020865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-msg-monosodium-glutamat.md",
+      "title": "Keajaiban Permen Rasa Gurih yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.021892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-mumi-mesir.md",
+      "title": "Inovasi Rasa dan Kejadian di Museum Sejarah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.021892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-musik-instrumental.md",
+      "title": "Simfoni Permen dan Konduktor yang Ceroboh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.022918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-musim-gugur.md",
+      "title": "Ketika Permen Rasa Baru Membawa Musim Gugur Lebih Cepat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.022918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-nada-musik.md",
+      "title": "Permen Simfoni dan Konser Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.023945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-nafsu-makan.md",
+      "title": "Mencicipi Permen Rasa Baru yang Membingungkan Lidah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.023945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-nasi.md",
+      "title": "Nasi dan Permen Rasa Baru yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.024979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-naskah-kuno.md",
+      "title": "Misteri Manis di Balik Gula-Gula Ajaib",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.024979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-nelayan.md",
+      "title": "Nelayan dan Permen Rasa Laut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.024979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-nostalgia.md",
+      "title": "Permen Rasa Kenangan dan Revolusi Pasar Manisan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.026006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-novel-klasik.md",
+      "title": "Permen Rasa Jane Austen dan Misteri Klub Bacaan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.026006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-obat-batuk-sirup.md",
+      "title": "Toko Manisan dan Revolusi Rasa yang Tidak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.027055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-obat-nyamuk.md",
+      "title": "Misteri Permen Rasa Baru dan Nyamuk yang Hilang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.027055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-olahraga-tinju.md",
+      "title": "Pukulan Manis di Arena Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.028082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-otak-yang-cerdas.md",
+      "title": "Revolusi Rasa dan Ilmuwan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.028082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Kuda Laut dan Fenomena Permen Rasa Minggat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.029117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-papan-reklame.md",
+      "title": "Revolusi Rasa di Balik Papan Reklame: Misteri Permen Lada Stroberi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.029117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-paracetamol.md",
+      "title": "Rasa Misterius di Tengah Laboratorium",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.030143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Permen Rasa Sop Buntut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.030143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pedang-plastik.md",
+      "title": "Pedang Plastik dan Permen Rasa Tahu Goreng",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.030143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pejalan-kaki.md",
+      "title": "Permen Misterius dan Pejalan Kaki yang Tersesat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.031219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pelangi-sore.md",
+      "title": "Pelangi Sore dan Permen dengan Rasa yang Sama Sekali Tidak Relevan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.031219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pembaca-berita.md",
+      "title": "Permen Misterius dan Ramalan Cuaca yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.032246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-penemuan-bersejarah.md",
+      "title": "Penemuan Sejarah yang Manis dan Sedikit Licin",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.033262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pengetahuan-trivia.md",
+      "title": "Permen Rasa Baru dan Lomba Trivia Paling Gila",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.033822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-penggemukan-ternak.md",
+      "title": "Permen Berlemak dan Sapi yang Penuh Ambisi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.033822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-penghuni-apartemen.md",
+      "title": "Misteri Permen Rasa Baru di Apartemen 47B",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.034824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-penghuni-gua.md",
+      "title": "Permen dan Masalah Evolusi Tak Terduga di Dalam Gua",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.035188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-penjual-kaki-lima.md",
+      "title": "Revolusi Rasa dari Gerobak Kecil",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.035188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-penyakit-karangan.md",
+      "title": "Permen Ajaib yang Menyebabkan Penyakit Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.035188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-penyu.md",
+      "title": "Revolusi Permen dan Penyu yang Tertipu",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.036249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perang-makanan.md",
+      "title": "Perang Permen di Pasar Malam Kacau",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.036249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.037545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perbaikan-jalan.md",
+      "title": "Jalan Licin dan Permen Ajaib",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.037900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Permen Rasa Cat Dinding",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.037900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-percabangan-jalan-yang-membingungkan.md",
+      "title": "Permen Labirin dan Misteri Jalan Pintas",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.038902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-perikanan.md",
+      "title": "Revolusi Permen dan Perikanan yang Kacau Balau",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.038902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perisa-makanan-buatan.md",
+      "title": "Revolusi Permen Rasa Patah Hati dan Perisa Kenangan Masa Kecil",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.038902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-perjalaman-antariksa.md",
+      "title": "Misi Gula-Gula dan Kolonisasi Komet",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.040283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-perjalanan-darat.md",
+      "title": "Permen Rasa Baru dan Misteri Rute 83",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.040729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-perjalanan-laut.md",
+      "title": "Petualangan Manis di Lautan Asin",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.040729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-perjalanan-udara.md",
+      "title": "Misteri Permen di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.041674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-permainan-kartu.md",
+      "title": "Turnamen Permen dan Strategi Kartu",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.042232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-permainan-sulap.md",
+      "title": "Sulap Gagal dan Permen Rasa Teka-teki",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.042796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-permainan-ular-tangga.md",
+      "title": "Kompetisi Permen Tangga Rasa Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.042796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-permen-coklat.md",
+      "title": "Sekelumit Revolusi Permen: Misteri Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.042796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-persaingan-antar-kementrian.md",
+      "title": "Perang Rasa dan Kekuasaan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.044286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-persilangan-hewan-antar-spesies.md",
+      "title": "Inovasi Gagal yang Berakhir Tragis di Pameran Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.044286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia Gula-Gula Mangga Berbulu dan Stroberi Berjenggot",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.044286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pesawat-antik.md",
+      "title": "Misteri Rasa dan Mesin Penerbangan Tua",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.045288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pesta-tidak-jelas.md",
+      "title": "Pesta Rasa dan Misteri Permen yang Mengundang Tanya",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.046471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-peta-dunia.md",
+      "title": "Permen, Peta, dan Konspirasi Geografi Rasa Manusia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.046471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-petir-menyambar.md",
+      "title": "Petir, Permen, dan Paten yang Tak Disangka",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.047477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-piano.md",
+      "title": "Kompetisi Permen dan Piano yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.047477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pikiran.md",
+      "title": "Pikiran Kolaboratif dan Permen Rasa Patah Hati",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.047477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pintu-gerbang.md",
+      "title": "Permen Rasa Baru dan Misteri Pintu Gerbang Stasiun",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.048845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-piring-terbang.md",
+      "title": "Piring Terbang dan Misteri Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.048845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pisau.md",
+      "title": "Rasa Baru, Pisau, dan Kekacauan di Pabrik Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.049847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pistol-air.md",
+      "title": "Permen Rasa Baru dan Pistol Air di Tengah Konspirasi Toko Kelontong",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.049847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pizza.md",
+      "title": "Misteri Permen Rasa Pizza yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.049847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-plester-luka.md",
+      "title": "Revolusi Permen dan Plester Luka di Toko Kecil Pojok Jalan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.051217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-pohon-tertinggi.md",
+      "title": "Inovasi Permen dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.051217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-politik-nasional.md",
+      "title": "Kementerian Permen dan Krisis Nasional",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.051217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pomade.md",
+      "title": "Misteri Pomade yang Mengilap dan Permen Rasa Kucing",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.052529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-poster-pengumuman.md",
+      "title": "Rahasia di Balik Permen Rasa Baru dan Poster Aneh di Taman Kota",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.052529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-printer-makanan-3D.md",
+      "title": "Rasa Permen yang Membingungkan Pikiran",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.053531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-procrastination.md",
+      "title": "Revolusi Rasa dan Misteri Penundaan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.053531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-protein-shake.md",
+      "title": "Sekolah Protein dan Permen Rasa Bayam",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.053531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-pupuk-kandang.md",
+      "title": "Misteri di Balik Permen Rasa Baru dan Pupuk Kandang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.054935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-putri-duyung.md",
+      "title": "Permen Rasa Baru dan Kompetisi Putri Duyung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.054935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rakit.md",
+      "title": "Misteri Rakit dan Permen Rasa Aneh",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.054935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rambu-lalu-lintas-baru.md",
+      "title": "Permen, Rambu, dan Kebingungan Nasional",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.056248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rambut-palsu.md",
+      "title": "Akademi Penemuan Permen dan Rambut Palsu yang Membingungkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.056248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-ramuan-minuman.md",
+      "title": "Strategi Rasa dan Ramuan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.056248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-ransum-makanan.md",
+      "title": "Ransum Rasa Pelangi: Revolusi Makanan Darurat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.057710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rasa-malas.md",
+      "title": "Permen Malas yang Membuat Segalanya Jadi Lebih Ribet",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.057710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rasa-penasaran.md",
+      "title": "Misteri Permen Rasa Tertawa Tapi Tidak Bahagia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.058710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rasi-bintang.md",
+      "title": "Permen Rasa Baru dan Misteri Rasi Bintang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.058710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rawa-yang-seram.md",
+      "title": "Permen Misterius dan Rawa Rahasia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.058710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rejeki-nomplok.md",
+      "title": "Keajaiban Permen Rasa Kain Pel dan Uang Tunai Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.059998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-reklamasi-pantai.md",
+      "title": "Permen Pesona Pasir dan Proyek Pesisir Paling Absurd",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.059998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rempah-rempah.md",
+      "title": "Konspirasi Permen Rempah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.061001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rental-kendaraan-aneh.md",
+      "title": "Misteri Permen Stroberi Asin dan Rental Sepeda Gajah",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.061001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-resep-nenek.md",
+      "title": "Resep Nenek dan Misteri Permen Rasa Gado-Gado",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.061001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-restoran.md",
+      "title": "Restoran dengan Menu Permen Terenkripsi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.062466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-ribuan-akun-gmail.md",
+      "title": "Permen Rasa Baru dan Perusahaan Gmail yang Hampir Bangkrut",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.063470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-robot.md",
+      "title": "Revolusi Permen dan Robot Pemburu Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.063470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-rumah-kosong.md",
+      "title": "Misteri Permen Rasa Baru dan Rumah Kosong",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.064473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-rusa.md",
+      "title": "Permen Rasa Baru dan Seekor Rusa dengan Selera Tinggi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.064473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sambal-pedas.md",
+      "title": "Revolusi Kuliner yang Tergelincir di Toko Permen Pak Sastro",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.065704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Strategi Samurai dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.065704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sarung-tangan.md",
+      "title": "Sarung Tangan Ajaib dan Permen Rasa Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.065704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-science-fiction.md",
+      "title": "Revolusi Permen Rasa Neutron",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.067139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sejarah.md",
+      "title": "Legenda Permen Rasa Revolusi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.067139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sekolah-bagi-calon-supervillain.md",
+      "title": "Rencana Jahat Si Manis dan Akademi Para Penjahat",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.067139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-selfie.md",
+      "title": "Permen yang Mengubah Definisi Selfie",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.068548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-semak-belukar.md",
+      "title": "Misteri Permen Rasa Semak dan Revolusi Kuliner Desa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.068548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-semboyan-perusahaan.md",
+      "title": "Permen Rasa Baru yang Mengubah Paradigma Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.068548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-senapan-mainan.md",
+      "title": "Misteri Permen Rasa Baru dan Revolusi Senapan Mainan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.070026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-seniman-jalanan.md",
+      "title": "Revolusi Permen dan Seniman Trotoar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.070026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sepatu-berhak-tinggi.md",
+      "title": "Perjuangan Revolusi Permen dan Sepatu Hak Tinggi di Tengah Kota",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.071159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sepatu-roda.md",
+      "title": "Roda Rasa dan Revolusi Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.071159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sepeda-onthel.md",
+      "title": "Tukang Sepeda dan Revolusi Permen Rasa Nasi Goreng",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.071159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-serangan-hama.md",
+      "title": "Permen Rasa Baru dan Invasi Kumbang Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.072540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-serangga.md",
+      "title": "Permen Rasa Baru dan Serangga yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.072540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-siaran-radio.md",
+      "title": "Permen Rasa Baru yang Membingungkan dan Siaran Radio Paling Kontroversial",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.072540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sinar-laser.md",
+      "title": "Rasa Permen dan Laser Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.073967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-singkongubi.md",
+      "title": "Revolusi Permen Rasa Ubi di Tangan Pak Darto",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.073967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sinyal-asap.md",
+      "title": "Perang Dagang Permen dan Sinyal Asap Revolusioner",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.073967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sirkus.md",
+      "title": "Sirkus, Permen, dan Rasa Terlarang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.075438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sistem-operasi-DOS.md",
+      "title": "Permen Rasa Baru dan Sistem Operasi DOS yang Mengubah Dunia (Hampir)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.075438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-sketsa-wajah.md",
+      "title": "Lomba Permen dan Sketsa Wajah di Balik Desa Pelik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.076442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-skripsi-mahasiswa.md",
+      "title": "Skripsi Manis dan Misteri Permen Rasa Ketidakpastian",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.077533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-soto-jenis-baru.md",
+      "title": "Revolusi Rasa dan Konspirasi Soto Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.077533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sound-effects.md",
+      "title": "Dilema Manisan dan Konser Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.077533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-spidol-warna.md",
+      "title": "Klub Eksperimen Rasa dan Warna",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.078689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-studi-tur-murid-murid-SD.md",
+      "title": "Wisata Pabrik Permen dan Misteri Rasa yang Menghilang",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.078689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-suara-atau-jejak-hewan.md",
+      "title": "Rasa Baru di Toko Permen Pak Taufik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.079936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-suara-bising.md",
+      "title": "Pabrik Permen dan Orkestra Bising",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.079936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-suara-jangkrik.md",
+      "title": "Rasa dan Jangkrik di Balik Revolusi Permen",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.080939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sumber-energi.md",
+      "title": "Kuil Rasa dan Revolusi Energi",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.080939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sumpit.md",
+      "title": "Revolusi Rasa dan Sumpit yang Tidak Siap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.080939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sungai.md",
+      "title": "Revolusi Permen di Sungai Rasa-Rasa",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.082319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-sunyi-senyap.md",
+      "title": "Permen yang Membungkam Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.082319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-supermarket.md",
+      "title": "Permen Rasa Baru yang Mengubah Dunia (Atau Setidaknya Lorong 12 Supermarket)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.082319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-supernova-bintang.md",
+      "title": "Permen Rasa Baru yang Melampaui Ledakan Supernova",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.083600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-surat-dalam-botol.md",
+      "title": "Permen Rasa Baru dan Surat Misterius di Dalam Botol",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.083600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-surplus-panen.md",
+      "title": "Revolusi Permen Rasa Panen Berlebih",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.083600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-suvenir-wisata.md",
+      "title": "Permen Rasa Baru dan Suvenir Wisata: Sebuah Inovasi yang Tidak Diminta",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.084987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-taman-bunga-liar.md",
+      "title": "Pernikahan Rasa dan Taman Bunga yang Liar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.084987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tambak-ikan.md",
+      "title": "Revolusi Permen dan Tambak Ikan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.084987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tanaman-karnivora.md",
+      "title": "Pabrik Permen Rahasia dan Kebun Margasatwa yang Tersinggung",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.085990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tanaman-langka.md",
+      "title": "Rasa yang Lupa Diciptakan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.085990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Permen Rasa Baru dan Tanaman GMO yang Mengubah Dunia (dan Lidah)",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.087287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tanda-baca-tambahan.md",
+      "title": "Permen Rasa Baru dan Revolusi Tanda Baca",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.087287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tanda-tangan.md",
+      "title": "Konspirasi Manis di Balik Permen Rasa Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.088353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tarian-hujan.md",
+      "title": "Revolusi Permen Hujan: Sebuah Petualangan Rasa dan Ritme",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.088353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tas-belanja.md",
+      "title": "Revolusi Rasa dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.088353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tata-bahasa.md",
+      "title": "Pemberontakan Permen dan Tata Bahasa di Kota Gramatika",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.089855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-teka-teki.md",
+      "title": "Misteri Permen Rasa Teka-Teki",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.089855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-telegram.md",
+      "title": "Permen Rasa Baru dan Telegram Rahasia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.090857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-telepati.md",
+      "title": "Permen Rasa Baru dan Telepati di Tengah Kekacauan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.090857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-telur-mata-sapi.md",
+      "title": "Revolusi Telur Permen di Kafe Aromatik",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.090857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tenaga-nuklir.md",
+      "title": "Keajaiban Permen Atomik dan Revolusi Energi Manusia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.092337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-teropong.md",
+      "title": "Permen Rasa Burung Camar dan Teropong yang Mengubah Dunia",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.092337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tersandung.md",
+      "title": "Misteri di Balik Permen Rasa Baru yang Menjebak",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.093598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-tidur.md",
+      "title": "Rasa Permen dan Dilema Tidur yang Tak Terduga",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.093598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-toko-buku-loak.md",
+      "title": "Misteri Permen Rasa Buku yang Mengguncang Kota Kecil",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.094607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tokoh-figuran.md",
+      "title": "Revolusi Permen Rasa Baru dan Nasib Malang Si Figuran Malas",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.094607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Rasa Permen yang Membuat Anda Mempertanyakan Pilihan Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.095607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-traktiran.md",
+      "title": "Permen Rasa Aneh dan Traktiran yang Menghebohkan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.095607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-traktor.md",
+      "title": "Kudapan Revolusi dan Traktor yang Tertukar",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.096639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-trenggiling.md",
+      "title": "Trenggiling dan Permen Rasa Stroberi yang Salah Tafsir",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.096639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-tulisan-sandi.md",
+      "title": "Rahasia Manis di Balik Permen Rasa Kacang Polong Asap",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.097663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-turis-dari-planet-lain.md",
+      "title": "Permen Rasa Gurame Asap dan Turis dari Planet Zoklor",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.097663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-udara-pegunungan.md",
+      "title": "Permen Rasa Baru dan Konspirasi Udara Pegunungan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.098665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-ukiran-tangan.md",
+      "title": "Rasa Lemon Pahit dan Misteri Ukiran Tangan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.098665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-vampir.md",
+      "title": "Permen Rasa Baru yang Membuat Vampir Berubah Pikiran",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.098665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-vitamin-C.md",
+      "title": "Revolusi Permen Vitamin C di Desa Penuh Kejutan",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.100082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permen-rasa-baru-waktu.md",
+      "title": "Permen Rasa Baru dan Dilema Manajemen Waktu",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.100082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-warung-pojok.md",
+      "title": "Misteri Permen Rasa Baru di Warung Pak Jon",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.100082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Permen Rahasia yang Membuatmu Menggonggong",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.101504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-wisata-alam.md",
+      "title": "Wisata Rasa di Hutan Permen Misterius",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.101504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-wisata-kota.md",
+      "title": "Tur Kota dan Permen Misterius yang Mengubah Hidup",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.101504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-zebra.md",
+      "title": "Zebra dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.102949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "permen-rasa-baru-zombie.md",
+      "title": "Resep Rasa Baru dan Kiamat yang Tak Sengaja",
+      "path": "chatgpt/benda/Permen Rasa Baru/permen-rasa-baru-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:32.102949+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1700,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1700,
+  "lastUpdated": "2025-05-09T03:23:19.617357+00:00"
+}

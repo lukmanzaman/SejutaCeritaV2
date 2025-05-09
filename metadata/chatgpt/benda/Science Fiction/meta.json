@@ -1,0 +1,3512 @@
+{
+  "name": "Science Fiction",
+  "path": "chatgpt/benda/Science Fiction",
+  "files": [
+    {
+      "name": "science-fiction-Ayam.md",
+      "title": "Ayam yang Menyelamatkan Teknologi Peradaban",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.270354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Balon-Udara.md",
+      "title": "Misteri Balon Udara yang Tak Pernah Mendarat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.270354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Ban-Bekas.md",
+      "title": "Ban Bekas dan Rahasia Besar di Balik Revolusi Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.271356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Bantal-Guling.md",
+      "title": "Bantal Guling yang Menjadi Kunci Teknologi Masa Depan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.271356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Batu-Bata.md",
+      "title": "Batu Bata dan Keajaiban Elektromagnetik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.272714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Bawang-Putih.md",
+      "title": "Perang Bawang Antarplanet yang Tidak Disengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.272714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Bebek.md",
+      "title": "Konspirasi Bebek di Pusat Kota",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.273591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Beras.md",
+      "title": "Konflik Beras Antarplanet yang Menggelikan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.274074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Misi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.274074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Buku-Catatan.md",
+      "title": "Planet Buku Catatan dan Penemuan yang Terlalu Logis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.274947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Bunga-Mawar.md",
+      "title": "Misteri Bunga Mawar yang Memancarkan Sinyal Alien",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.274947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Cendol.md",
+      "title": "Revolusi Cendol di Planet C-12",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.274947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Cermin.md",
+      "title": "Refleksi yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.275950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Cokelat-Batangan.md",
+      "title": "Peradaban Cokelat Terakhir di Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.275950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Daftar-belanja.md",
+      "title": "Kode Belanja dan Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.277230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.277720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Donat.md",
+      "title": "Donat dan Rahasia Keberadaan Mesin Kopi Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.278574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Drama-Radio.md",
+      "title": "Radio Bebek dan Misteri Sinyal yang Tidak Sengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.278574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Ember-air.md",
+      "title": "Strategi Ember Air Antarplanet yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.279563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Gamelan.md",
+      "title": "Simfoni Alien dalam Nada Gamelan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.279563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Gelas.md",
+      "title": "Gelas-Gelas dan Pemberontakan Fisika",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.279563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Gudang.md",
+      "title": "Gudang Misterius dan Teori Teknologi Panas-Dingin",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.280565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Halaman-rumah.md",
+      "title": "Perang Dingin di Halaman Rumah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.280565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Ikan-tuna.md",
+      "title": "Misteri Tuna dan Superkomputer yang Pelupa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.281861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Jalan-Setapak.md",
+      "title": "Misteri Sepatu Bot di Jalan Setapak",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.281861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Jam-Dinding.md",
+      "title": "Jam Dinding yang Mengatur Takdir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.282619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Jendela.md",
+      "title": "Jendela Ambisius dan Misi Ilmiah yang Hampir Logis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.282619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Jeruk.md",
+      "title": "Jeruk Supernova dan Pahlawan yang Terjebak di Antara Persediaan Vitamin C",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.283798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kacang.md",
+      "title": "Konspirasi Kacang dan Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.284980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kalkulator.md",
+      "title": "Konspirasi Kalkulator dan Perusahaan Teknologi Super Canggih",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.284980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kambing.md",
+      "title": "Konspirasi Kambing dan Mesin Waktu yang Tidak Benar-Benar Mesin Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.284980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kasur.md",
+      "title": "Kasur Antigravitasi dan Konspirasi Kota Kecil",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.286354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kebun-binatang.md",
+      "title": "Konspirasi Lumba-Lumba di Area Primata",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.286354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Keju.md",
+      "title": "Keju Kosmik dan Sandiwara Ilmiah di Balik Meja Dapur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.286354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat Terakhir di Antara Mesin-Mesin Pintar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.287735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kentang-Goreng.md",
+      "title": "Sains dan Kentang Goreng Versus Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.288265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kerajinan-tangan.md",
+      "title": "Kontes Menjahit Antarplanet dan Misteri Benang Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.288774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Keranjang.md",
+      "title": "Misteri Keranjang Quantum di Kantor Statistik Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.288774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kereta-Api.md",
+      "title": "Stasiun Akhir di Tengah Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.288774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kertas.md",
+      "title": "Revolusi Kertas di Era Post-Digital",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.290179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin dan Teori Angin Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.290179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk Terakhir di Tata Surya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.290179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Korek-Api.md",
+      "title": "Korek Api yang Mengubah Sejarah Listrik Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.291533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran dan Mesin Penerjemah Rasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.291533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Misteri Mesin Pengunci Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.292409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Lampu-Minyak.md",
+      "title": "Lampu Minyak Penerang Peradaban Baru",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.292921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Lem-Uhu.md",
+      "title": "Lem Uhu dan Misteri Teknologi Penguasa Tempelan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.293662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Lilin.md",
+      "title": "Lilin Quantum dan Insiden di Laboratorium Paling Tak Berguna di Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.294221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Lonceng.md",
+      "title": "Lonceng yang Mengubah Mekanisme Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.294221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Madu-Murni.md",
+      "title": "Petualangan Luar Angkasa Dalam Bisnis Madu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.295689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Mainan-Anak-anak.md",
+      "title": "Operasi Rahasia Balok Bangun Misterius",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.296362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Mangga.md",
+      "title": "Kronik Mangga Pengubah Nasib",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.296850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Meja.md",
+      "title": "Meja dengan Teknologi yang Membingungkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.297334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Menu-sarapan.md",
+      "title": "Omelet Kosmik dan Keajaiban Pindai Toast",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.298122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Mie-Instan.md",
+      "title": "Operasi Mie Instan dan Teori Relativitas Kuah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.299205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Konferensi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.299205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Nyamuk.md",
+      "title": "Nyamuk Yang Mencuri Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.299205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Obeng.md",
+      "title": "Sehari di Balik Obeng Kosmis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.300670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Oreo.md",
+      "title": "Perang Rahasia Antara Ilmuwan dan Biskuit",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.300670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Pakan-Ternak.md",
+      "title": "Peternakan Ayam dan Misteri Mesin Antigravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.301450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Paku.md",
+      "title": "Paku yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.301450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Panci.md",
+      "title": "Panci yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.301450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Patung.md",
+      "title": "Festival Patung dan Mesin Waktu yang Terlalu Jujur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.303187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Pelelangan.md",
+      "title": "Lelang Terbesar di Galaksi Timur Laut",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.303187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Permen-Karet.md",
+      "title": "Misi Rahasia Permen Karet Anti Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.303187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Piring.md",
+      "title": "Revolusi Piring Anti-Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.304673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Pisang.md",
+      "title": "Pisang yang Mengubah Hukum Fisika",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.304673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Pohon-kelapa.md",
+      "title": "Operasi Pohon Kelapa Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.304673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar Antarplanet: Sebuah Eksperimen Gastronomi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.306155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Roti-Tawar.md",
+      "title": "Rahasia Roti Tawar dan Proyek Rahasia Koloni Mars",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.306605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sabun.md",
+      "title": "Sabun Antigravitasi dan Revolusi Kamar Mandi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.307078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Konspirasi Galaksi yang Tak Terduga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.307559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sapi.md",
+      "title": "Pengembaraan Sapi Superinteligensia di Kebun Plasma",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.308057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Sapu-Lidi.md",
+      "title": "Misi Rahasia Sapu Lidi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.308532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Selai-Kacang.md",
+      "title": "Operasi Kacang Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.309053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Selang-Air.md",
+      "title": "Operasi Rahasia Selang Anti-Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.309053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Semangka.md",
+      "title": "Semangka, Piring Terbang, dan Kekacauan di Tepi Ladang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.310158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Konspirasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.310703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sepatu.md",
+      "title": "Revolusi Sepatu Antigravitasi dan Kegagalan Totalnya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.311822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Setrika.md",
+      "title": "Setrika, Alien, dan Misteri Kancing Kemeja yang Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.312591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sikat-Gigi.md",
+      "title": "Penemuan Sikat Gigi Antigravitasi dan Bencana yang Tak Terduga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.313600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sisir.md",
+      "title": "Sisir, Konspirasi, dan Ketakutan Akan Rambut Lurus",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.313600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sofa.md",
+      "title": "Sofa dan Rahasia Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.313600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Sosis.md",
+      "title": "Misteri Sosis dan Kejayaan Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.315082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Sprei.md",
+      "title": "Sprei Quantum dan Kekacauan di Lab Rahasia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.315593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dari Planet Terlantar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.315593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Tanaman-hias.md",
+      "title": "Tanaman Hias Penyelamat Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.316493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Konspirasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.316993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Teh-Hijau.md",
+      "title": "Teh Hijau Dan Rahasia Mesin Zat Anti-Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.316993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.317999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Revolusi Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.317999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Terompet.md",
+      "title": "Konspirasi Terompet di Planet Trombonia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.319076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Mengubah Paradigma Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.319076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Uang-receh.md",
+      "title": "Uang Receh dan Mesin Besar yang Salah Paham",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.320086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-Udang-Goreng.md",
+      "title": "Udang Goreng dan Rahasia Revolusi Kuliner Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.320086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Wortel.md",
+      "title": "Revolusi Wortel di Planet Karotonia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.321046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-Yoghurt.md",
+      "title": "Yoghurt yang Menyelamatkan Dunia dengan Cara yang Tidak Ingin Anda Ketahui",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.321551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-action-figure.md",
+      "title": "Petualangan Toko Mainan dengan Kecerdasan Buatan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.321551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-akrobat.md",
+      "title": "Sirkus Gravitasi dan Rahasia Celana Antigravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.322462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-akuarium.md",
+      "title": "Misteri Akuarium dan Proyek Rahasia Planetarium",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.322462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-album-foto.md",
+      "title": "Album Foto dari Koloni Mars",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.322462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-alien-miskroskopis.md",
+      "title": "Koloni Kecil yang Ingin Menguasai Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.323845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-alternatif-dari-internet.md",
+      "title": "Antivirus yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.323845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-alun-alun.md",
+      "title": "Alun-Alun dan Robot yang Tak Pernah Kejanggalan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.323845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-alur-cerita.md",
+      "title": "Perjalanan Menembus Waktu yang Membingungkan namun Legal",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.325330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-anggota-DPR.md",
+      "title": "Revolusi Anggaran di Planet Halimun",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.326497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-angin-ribut.md",
+      "title": "Perusahaan Asuransi Angin Ribut dan Krisis Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.326973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-angin.md",
+      "title": "Konspirasi Angin dan Helm Penjinak Atmosfer",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.326973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-anjing-laut.md",
+      "title": "Anjing Laut, Teknologi, dan Rahasia Dunia Bawah Laut",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.326973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-arsip-digital.md",
+      "title": "Arsip Rahasia dan Kejadian yang Tak Ingin Diketahui Siapapun",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.328291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kursi Lipat Berteknologi Tinggi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.328291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-asam-cuka.md",
+      "title": "Keajaiban Asam Cuka dan Kebetulan yang Terlalu Rumit",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.329333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Planet dan Lembaga yang Terlalu Serius",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.329333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-audisi-superhero.md",
+      "title": "Superhero Esok yang Dipertemukan Lewat Audisi Absurd",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.330398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-awan-mendung.md",
+      "title": "Konspirasi Awan Mendung di Kota Cirrusville",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.330398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-ayam-goreng.md",
+      "title": "Krisis Ayam Goreng di Planet Clucktron",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.331317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-badai-salju.md",
+      "title": "Segelas Teh Panas di Tengah Badai Salju dan Robot Cuci",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.331820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.332293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-baju-baru.md",
+      "title": "Baju Baru Para Ilmuwan dan Mesin Jahit Kuantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.332293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-baju-bekas.md",
+      "title": "Revolusi Mode Antarplanet yang Dimulai dari Baju Bekas",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.333295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-baju-hazmat.md",
+      "title": "Teka-Teki Gas Misterius di Kota Kecil",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.333295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bakso.md",
+      "title": "Bakso dan Rahasia Mesin Pengubah Rasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.333295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-balsem-gosok.md",
+      "title": "Operasi Rahasia Balsem Gosok Intergalaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.334687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-banjir.md",
+      "title": "Banjir dan Para Ilmuwan yang Terlalu Pintar untuk Kebaikan Mereka Sendiri",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.335155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perjalanan Sepatu Ikan di Planet Belanja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.335706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-barang-retro.md",
+      "title": "Pengembaraan Teko dan Mesin Ketik di Planet Disko",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.335706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-barang-teraneh-yang-dijual-online.md",
+      "title": "Perusahaan Startup Pengiriman Kucing Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.336675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bayangan.md",
+      "title": "Bayangan yang Berpikir Lebih Cepat dari Pemiliknya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.336675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bedak-talkum.md",
+      "title": "Bedak Talkum dan Rencana Kolonisasi Antarplanet yang Tergelincir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.337677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bekal-makanan.md",
+      "title": "Misi Peluncuran Bekal Makanan ke Planet yang Salah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.337677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bekal-piknik.md",
+      "title": "Piknik di Tengah Uji Coba Kiamat Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.339023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-belalang.md",
+      "title": "Belalang dan Proyek Rahasia di Planet Eltarion",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.339023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-belanja-bulanan.md",
+      "title": "Pasar Galaksi dan Kartu Diskon Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.340064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-benda-luar-angkasa-supermassive.md",
+      "title": "Proyek Ambisius Stasiun Luar Angkasa Terbesar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.340064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-berenang.md",
+      "title": "Kolam Renang yang Tiba-Tiba Menjadi Proyek Penyelamatan Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.340064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-berita-dunia.md",
+      "title": "Kompas Quantum dan Kekacauan Berita Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.341497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-berjalan-mundur.md",
+      "title": "Insiden Paling Membingungkan di Toko Reparasi Jam",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.341497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-berkedip.md",
+      "title": "Berkedip dan Akhir dari Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.342478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-berkemah.md",
+      "title": "Malam Aneh di Bawah Dua Matahari",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.343074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-berkeringat.md",
+      "title": "Keringat Sebagai Mata Uang Baru",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.343074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-berlari.md",
+      "title": "Lomba Lari Antarplanet Paling Aneh dalam Sejarah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.343074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bernyanyi.md",
+      "title": "Konser Kosmik di Bawah Pancaran Sinar Neutron",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.344560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bersih-bersih-mingguan.md",
+      "title": "Kekacauan Kosmik di Lantai Keramik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.345204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bersin.md",
+      "title": "Epidemi Bersin di Stasiun Luar Angkasa Astrolophus",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.345842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-beruang.md",
+      "title": "Beruang yang Tahu Kode Nuklir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.346399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bicara-cepat.md",
+      "title": "Seminar Teknologi Alien dan Rahasia Bolpoin yang Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.346399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bintang-jatuh.md",
+      "title": "Meteor Kacau dan Sekelompok Ilmuwan yang Bingung",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.346399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bintang-laut.md",
+      "title": "Konspirasi Bintang Laut Dan Masalah Sandal Yang Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.347401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-biografi.md",
+      "title": "Biografi Seorang Ahli Lintas Waktu (Tapi Tidak Antardimensi)",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.347401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bioluminescence.md",
+      "title": "Perjalanan Mencari Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.348723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-biskuit.md",
+      "title": "Planet Biskuit dan Masalah Kue Kering yang Gagal Mengorbit",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.349764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bisnis-kripto-abal-abal.md",
+      "title": "CEO Robot dan Mata Uang Kripto yang Tidak Ada",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.349764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bola-plastik.md",
+      "title": "Bola Plastik Penyelamat Umat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.350730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-bonus-pembelian.md",
+      "title": "Diskon 99% untuk Mesin Waktu yang Tidak Bisa Digunakan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.351274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-buah-ara.md",
+      "title": "Operasi Rahasia Buah Ara Galactic",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.351274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-buah-labu.md",
+      "title": "Labu dan Formula Gravitasi yang Tersesat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.352726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-buah-segar.md",
+      "title": "Konspirasi Jeruk di Balik Revolusi Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.352726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-budaya-amerika-americana.md",
+      "title": "Cowboy Robot dan Mesin Kopi Antar Negara",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.353777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-budaya-jepang.md",
+      "title": "Kuil Robot dan Kode Rahasia Sushi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.353777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-budaya-mesir-kuno.md",
+      "title": "Firaun dan Rahasia Tablet Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.354861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-budaya-mesopotamia-kuno.md",
+      "title": "Tablet Gilgamesh dan Konferensi Alien yang Sangat Tidak Penting",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.355417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-budaya-viking.md",
+      "title": "Perjamuan Viking di Atas Kapal Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.355919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Mengoperasikan Mesin Pembuat Keputusan Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.355919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-bulan-purnama.md",
+      "title": "Konferensi Ilmuwan Bulan Purnama",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.356921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-burung-bangau.md",
+      "title": "Rahasia Bangau dan Mesin Waktu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.356921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-burung-merak.md",
+      "title": "Proyek Rahasia Merak Bionik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.358184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Merpati Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.358184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Burung Pemakan Bangkai dan Satelit Mikro",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.359125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-burung-unta.md",
+      "title": "Operasi Rahasia Burung Unta dan Teknologi Antigravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.359125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-cabai.md",
+      "title": "Revolusi Teknologi Cabai Supernova",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.360127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-catatan-kecil.md",
+      "title": "Petualangan Inspektor Tarian di Planet Catatan Kecil",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.360541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-cegukan.md",
+      "title": "Planet Cegukus dan Konspirasi Hiccuptronik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.361406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Menara Sauron Mendapatkan Koneksi Internet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.361406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-cerita-pendek.md",
+      "title": "Planet yang Terlalu Sopan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.361406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-cerobong-asap.md",
+      "title": "Pabrik Tersembunyi di Balik Kabut",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.362903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-daging-sapi-wagyu-termahal.md",
+      "title": "Lelang Wagyu dan Rahasia Kuliner Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.362903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-danau.md",
+      "title": "Kejadian Aneh di Danau Sempurna",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.362903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-daur-ulang.md",
+      "title": "Penemuan Revolusioner Profesor Kertas Bekas",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.364248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-desain-font.md",
+      "title": "Tipografi Kosmik dan Misteri Huruf Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.364248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-desain-logo.md",
+      "title": "Perusahaan Desain Logo yang Tak Sengaja Menjadi Penyelamat Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.365250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-dinding-tembok.md",
+      "title": "Dinding Tembok yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.365250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-donasisumbangan.md",
+      "title": "Donasi untuk Planet yang Tidak Pernah Ada di Google Maps",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.366571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-dosen-filsafat.md",
+      "title": "Seminar Filsafat di Antara Mesin Pembuat Kebohongan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.366571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-drama-berseri.md",
+      "title": "Konspirasi Teh di Planet Tepi Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.366571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-drama-sekolah.md",
+      "title": "Perpustakaan Rahasia dan Lomba Sains yang Tak Pernah Diadakan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.367929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-drum-alat-musik.md",
+      "title": "Drummer Kosmik dan Konspirasi Ketukan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.368369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ekonomi-global.md",
+      "title": "Kejatuhan Pasar Saham Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.368369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-ensiklopedia.md",
+      "title": "Ensiklopedia Luar Biasa dan Sebuah Perjalanan ke Planet yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.369371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-es-krim.md",
+      "title": "Es Krim dan Peradaban Masa Depan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.369719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-es-teh.md",
+      "title": "Konspirasi Es Teh Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.370221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-etalase-toko.md",
+      "title": "Rahasia Etalase dan Kartu Diskon Kosmik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.370813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-fairytaledongeng.md",
+      "title": "Sepatu Bot Emas dan Mesin Pemanggang Keju",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.370813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-fans-club.md",
+      "title": "Klub Penggemar Alien dan Mesin Pembuat Kopi Keabadian",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.370813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-fenomena-pasang-surut.md",
+      "title": "Pasang Surut dan Kacau Balau di Pantai Binaraga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.371933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-film-berbiaya-murah.md",
+      "title": "Produksi Film Fiksi Ilmiah Terbesar di Gudang Penyimpanan Barang Bekas",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.371933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-film-kartun.md",
+      "title": "Animasi Rahasia dan Robot Tukang Las yang Tersingkirkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.373210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-firaun-mesir.md",
+      "title": "Firaun dan Mesin Waktu yang Lupa Panduan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.373765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-fosil.md",
+      "title": "Penemuan Fosil yang Mungkin Membuktikan Alien Sangat Suka Memancing",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.374256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-funitur-jenis-baru.md",
+      "title": "Kursi yang Bisa Mengubah Hidup Anda (Secara Harfiah, Bukan Metafora)",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.374256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-galaksi-bintang.md",
+      "title": "Kejadian Aneh di Restoran Antar-Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.375259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-game-komputer.md",
+      "title": "Pemimpin Revolusi Digital yang Tidak Sengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.375259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-gang-kecil.md",
+      "title": "Operasi Cangkir Kopi Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.376064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-garam-himalaya.md",
+      "title": "Garam Himalaya dan Rahasia Koloni Mars yang Terlupakan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.376064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gas-mulia.md",
+      "title": "Kekacauan Gas Mulia di Tengah Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.376064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gaun-malam.md",
+      "title": "Kompetisi Gaun Malam Antarplanet yang Tak Terduga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.377213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gaya-hidup-alternatif.md",
+      "title": "Klub Vegan Galaksi dan Masalah dengan Tomat Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.377882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gaya-potongan-rambut.md",
+      "title": "Salon Terakhir di Galaksi Spiral Kecil",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.378402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gedung-bertingkat.md",
+      "title": "Lift Keempat Belas yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.378402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-gelembung-sabun.md",
+      "title": "Penemuan Gelembung Sabun yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.379600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-geografi.md",
+      "title": "Misteri Navigasi Pulau yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.379968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gerakan-lambat.md",
+      "title": "Perlombaan Lari Super Lambat Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.380976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Kulkas yang Tidak Bermasalah Sama Sekali",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.380976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gerimis.md",
+      "title": "Akhir Pekan yang Basah di Kota Tertutup Kaca",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.381985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gitar.md",
+      "title": "Solo Gitar di Planet yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.381985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Antariksa dan Misteri Kejuaraan Tertutup",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.382992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gosip-selebriti.md",
+      "title": "Konspirasi Lensa Kontak Intergalaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.382992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-gunung-berapi.md",
+      "title": "Insinyur Vulkanologi dan Mesin Waktu yang Tidak Benar-benar Mesin Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.383995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-halilintar.md",
+      "title": "Kilat di Tengah Kegilaan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.383995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-halte-bus.md",
+      "title": "Halte Bus, Alien, dan Masalah Wi-Fi yang Tak Tertanggungkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.383995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-hantu.md",
+      "title": "Klub Rahasia untuk Hantu dan Insinyur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.384997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-harapan.md",
+      "title": "Revolusi Kentang Pintar dan Harapan di Pasar Malam",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.384997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-harmonika.md",
+      "title": "Harmonika dan Koloni di Planet Asam Laktat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.386000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-harta-karun.md",
+      "title": "Peta Harta Karun di Kantor Pos Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.386000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-helm.md",
+      "title": "Helm Pintar dan Misteri Antena yang Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.387018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-hewan-purba.md",
+      "title": "Dinosaurus dan Alat Pendeteksi WiFi dari Masa Lalu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.387018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-hujan-es.md",
+      "title": "Operasi Hujan Es dan Kecoa Bertopi Baja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.388022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-hukum-fisika.md",
+      "title": "Kegaduhan Partikel Antimateri di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.388022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-huruf-huruf-baru-di-alfabet.md",
+      "title": "Kisah Huruf Baru dan Mesin Fiksi yang Kebetulan Jenius",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.389024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-hutan-lebat.md",
+      "title": "Operasi Penemuan Sarapan Di Hutan Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.389024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-hutan-yang-lebat.md",
+      "title": "Petualangan Sang Biolog di Hutan Paling Pintar di Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.390027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-ikan-asin.md",
+      "title": "Operasi Rahasia Ikan Asin di Planet Garam",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.390027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ikan-hias.md",
+      "title": "Operasi Rahasia Akuarium Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.391032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ikan-hiu.md",
+      "title": "Rahasia Hiu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.391032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-ikan-mas.md",
+      "title": "Misteri Kolam Ikan Mas dan Mesin Waktu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.392034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-isi-dompet.md",
+      "title": "Misteri Uang Hilang di Planet Terlupakan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.392034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-isi-kulkas.md",
+      "title": "Revolusi Daging Ayam dan Kulkas Pintar yang Salah Paham",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.393037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-isyarat-tangan.md",
+      "title": "Proyek Rahasia Gerakan Tangan Intergalaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.393037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-iuran-warga.md",
+      "title": "Konspirasi Galaksi dan Iuran Warga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.394039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-jalan-buntu.md",
+      "title": "Kejadian Aneh di Kantor Teknologi Anti-Gagal",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.394039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-jasa-pencucian.md",
+      "title": "Detergen Kosmik dan Laundry Antigravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.395043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-jejak-kaki.md",
+      "title": "Jejak Kaki Misterius di Taman Kota",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.395043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-joged-dangdut.md",
+      "title": "Joget Dangdut di Planet Venus",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.395043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-junk-food.md",
+      "title": "Rahasia Burger Galaksi dan Kentang Goreng Penyelamat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.396100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kabut-tebal.md",
+      "title": "Kabut Misterius dan Mesin Bertelinga Lebar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.396100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kacamata-baca.md",
+      "title": "Keajaiban Kacamata Baca Anti-Realita",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.397113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kacamata.md",
+      "title": "Ketika Kacamata Menjadi Kunci Dunia Baru",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.397113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kaligrafi.md",
+      "title": "Pemberontakan Pena Plasma dan Seni Tulisan Kosmik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.398134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kamus.md",
+      "title": "Penemuan Kamus Antarplanet yang Membingungkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.398134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kantin-sekolah.md",
+      "title": "Rahasia Sup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.398134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kantong-baju.md",
+      "title": "Kantong Baju Smart dan Konspirasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.400332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kapal-karam.md",
+      "title": "Petualangan Kapal Karam dan Rahasia Mesin Pembuat Kopi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.401367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kapal-pesiar.md",
+      "title": "Kapal Pesiar yang Penuh dengan Insinyur dan Satu Alien",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.402380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kapal-selam.md",
+      "title": "Operasi Sandal Jepit Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.403395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-karakter-NPC.md",
+      "title": "Perusahaan Manusia yang Tersesat di Kota NPC",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.403395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kaset-pita.md",
+      "title": "Konspirasi Kaset Pita dan Teori Fisika yang Tidak Relevan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.404417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-keadaan-distopia.md",
+      "title": "Hari Terakhir Pemusatan Kedermawanan Wajib",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.404417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-keadaan-utopia.md",
+      "title": "Utopia yang Terjebak dalam Antrian",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.405431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kebahagiaan.md",
+      "title": "Kebahagiaan di Tengah Perang Codec Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.406444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kebijakan-pajak-baru.md",
+      "title": "Komedi Pajak Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.406444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kebingungan.md",
+      "title": "Petualangan Perangkat Kacau yang Tidak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.407465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kebosanan.md",
+      "title": "Kebosanan Antarplanet dan Kantor Imigrasi Mars",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.407465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kebun-sayur.md",
+      "title": "Misteri Besar di Kebun Sayur Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.407465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kecambah.md",
+      "title": "Ketika Kecambah Menjadi Pahlawan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.408498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kedinginan.md",
+      "title": "Perang Thermostat Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.408498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kegalauan.md",
+      "title": "Klub Pencari Wi-Fi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.409515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kegiatan-merambah-pantai.md",
+      "title": "Wisata Pantai dan Misteri Teknologi Kuno",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.409515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kehabisan-persediaan.md",
+      "title": "Kehabisan Pisang di Koloni Mars dan Kekacauan yang Mengikutinya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.410536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kehausan.md",
+      "title": "Di Bawah Panas Matahari Tiruan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.410536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kehidupan-santai.md",
+      "title": "Kedai Kopi Antarplanet dan Keanehan Teknologi Cangkir Kopi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.410536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kekenyangan.md",
+      "title": "Restoran Antarplanet dan Misteri Kursi yang Selalu Penuh",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.411762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kelaparan.md",
+      "title": "Krisis Sandwich di Planet Zorbulon",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.411762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kelelawar.md",
+      "title": "Kelelawar dan Rahasia Pembangkit Tenaga Surya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.412792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Mesin Waktu yang Sebenarnya Bukan Mesin Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.412792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kendang-alat-musik.md",
+      "title": "Kendang Supernova dan Rahasia Konser Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.413809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kepanasan.md",
+      "title": "Pendingin Udara Terakhir di Planet Bumi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.413809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kepiting.md",
+      "title": "Kepiting dan Kode Rahasia di Planet Pasir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.413809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang dan Teknologi yang Tidak Berguna Sama Sekali",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.414830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-keripik.md",
+      "title": "Keripik Kuantum dan Konspirasi Lapar Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.414830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kerupuk.md",
+      "title": "Kerupuk Quantum dan Konspirasi Makanan Cepat Saji",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.415857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kesepian.md",
+      "title": "Planet Satu Kursi dan Misteri Kopi Dingin",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.415857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kisah-petualangan.md",
+      "title": "Petualangan di Kota yang Selalu Salah Hitung Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.416906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kliping-berita.md",
+      "title": "Mesin Ketik dan Alien yang Malu-Malu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.416906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-koboi.md",
+      "title": "Koboi Plasma dan Kuda-Kuda Ionik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.417931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-koleksi-perangko.md",
+      "title": "Perangko dan Masalah Kecil di Orbit Neptunus",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.418616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kombinasi-warna.md",
+      "title": "Warna-Warni Kekacauan di Laboratorium Luminovix",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.418616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-komputer-kuantum.md",
+      "title": "Kalkulator Kopi dan Kucing Kuantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.419780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kopi-instan.md",
+      "title": "Kopi Instan dan Rahasia Teknologi Antar Bintang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.419780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kosmetik.md",
+      "title": "Lipstik Intergalaktik dan Konspirasi Wajah Sempurna",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.419780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kota-bawah-tanah.md",
+      "title": "Misteri Lift yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.421276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kriteria-barang-mewah.md",
+      "title": "Perusahaan Karpet Antigravitasi dan Definisi Barang Mewah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.421730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kuda-terbang.md",
+      "title": "Kuda Terbang dan Seminar Antarplanet tentang Gravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.421730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-kuliner-ekstrim.md",
+      "title": "Restoran Antariksa dan Fenomena Sup Tak Terlihat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.422662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kunang-kunang.md",
+      "title": "Revolusi Kunang-Kunang dan Kepanikan Kosmik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.423153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kura-kura.md",
+      "title": "Kura-Kura dan Konspirasi di Tengah Teknologi Canggih",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.423153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-kursi-yg-nyaman.md",
+      "title": "Kursi Ergonomis dan Petualangan Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.423153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Lullaby di Planet Kumbang Tidur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.424156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lampu-hemat-energi.md",
+      "title": "Keajaiban Lampu Hemat Energi dan Insiden di Planet Kloron",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.424156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Kecerdasan Buatan yang Bosan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.425423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lauk-pauk.md",
+      "title": "Ayam Goreng dan Revolusi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.425423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-laut-dalam.md",
+      "title": "Kursi Lipat Dalam Kapal Selam Yang Tidak Pernah Melipat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.425423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lelucon.md",
+      "title": "Keanehan Luar Angkasa yang Sangat Terencana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.426799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lemari-besi.md",
+      "title": "Lemari Besi yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.426799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-libur-panjang.md",
+      "title": "Libur Panjang dan Mesin Waktu yang Salah Kaprah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.426799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-lorong-bawah-tanah.md",
+      "title": "Terowongan Spiral dan Masalah Kunci Nomor 42",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.428257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-lukisan-abstrak.md",
+      "title": "Galeri Seni di Tengah Kejayaan Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.428257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-lukisan-gua.md",
+      "title": "Arkeolog yang Tersandung Teknologi Masa Depan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.429331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-lumba-lumba.md",
+      "title": "Lumba-Lumba, Kode Rahasia, dan Kafe Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.429331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-lupa.md",
+      "title": "Mesin Kopi yang Tidak Pernah Anda Ingat Membelinya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.430369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-makan.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.430369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-makanan-fermentasi.md",
+      "title": "Keju Cerdas dan Revolusi Probiotik Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.432072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-mandi.md",
+      "title": "Proyek Hujan Buatan yang Menjadi Bencana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.432072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-manusia-masa-depan.md",
+      "title": "Proyek Ambisius Kucing Bionik dan Krisis Kemanusiaan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.433089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-manusia-purba.md",
+      "title": "Penemuan Piring Terbang di Zaman Batu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.433089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-marketing.md",
+      "title": "Strategi Pemasaran untuk Alien yang Terjebak di Bumi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.433089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-martabak.md",
+      "title": "Martabak Kuantum dan Keputusan Terbesar Umat Manusia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.434372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-mata-uang-kuno.md",
+      "title": "Planet Numismatica dan Misteri Dinar Emas Hilang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.434372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-matahari-terbenam.md",
+      "title": "Rahasia Matahari Terbenam yang Menolak Terbenam",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.435517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-matahari-terbit.md",
+      "title": "Penginapan Matahari Terbit dan Jam Alarm Kosmik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.435942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-matematika.md",
+      "title": "Rumus Rahasia untuk Menyelamatkan Planet dari Kiamat Matematis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.436527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-memasak.md",
+      "title": "Kompetisi Memasak Antarplanet yang Tak Pernah Dimenangkan oleh Planet Bumi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.437097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-membaca-terbalik.md",
+      "title": "Klub Pembaca Maju Mundur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.437097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-membaca.md",
+      "title": "Perpustakaan Kosmik dan Pembaca dengan Otak yang Salah Sambung",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.438015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-mengantuk.md",
+      "title": "Proyek Rahasia Laboratorium Tidur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.438015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-mengetik.md",
+      "title": "Mesin Ketik Quantum yang Membenci Novel Romantis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.438015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-menguap-ngantuk.md",
+      "title": "Teknologi Menguap Sebelum Tidur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.439453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-mental-baja.md",
+      "title": "Kursi Mengambang dan Klub Diskusi Tegang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.439453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-mikroskop.md",
+      "title": "Lensa Mikro dan Misteri Makhluk Terkecil",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.439453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-mimpi-buruk.md",
+      "title": "Malam Penuh Mimpi Buruk di Tengah Kota Teknologi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.440786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-mimpi.md",
+      "title": "Malam Ketika Mesin Kopi Berbicara Lewat Mimpi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.441246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-miniatur-hewan-plastik.md",
+      "title": "Persekongkolan Miniatur Plastik di Tengah Kota",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.441246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-minuman-non-alkohol.md",
+      "title": "Konspirasi Soda yang Mengguncang Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.442247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-minuman-soda.md",
+      "title": "Proyek Soda yang Membawa Bencana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.442247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-minyak-angin.md",
+      "title": "Kisah Minyak Angin dan Proyek Luar Angkasa yang Gagal Total",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.442247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Kursus Menyelam Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.443681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-msg-monosodium-glutamat.md",
+      "title": "Operasi Rahasia MSG: Lezat Sampai ke Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.443681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-mumi-mesir.md",
+      "title": "Mumi di Antara Piring Terbang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.444950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-musik-instrumental.md",
+      "title": "Konser untuk Alien yang Tuli Nada",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.444950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-musim-gugur.md",
+      "title": "Daun Jatuh dan Proyek Rahasia di Balik Kebun",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.444950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-nada-musik.md",
+      "title": "Konser Kiamat di Planet Harmonia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.446426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-nafsu-makan.md",
+      "title": "Restoran Kosmik dan Roti Panggang Kiamat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.447033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-nasi.md",
+      "title": "Nasi Pintar dan Konspirasi Karbohidrat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.447033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-naskah-kuno.md",
+      "title": "Teka-Teki Naskah Kuno dan Ilmu Pengetahuan Masa Depan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.448036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-nelayan.md",
+      "title": "Kapal Nelayan dan Rahasia Mesin Pemindai Ikan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.448393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-nostalgia.md",
+      "title": "Mesin Waktu di Ruang Tamu Nenek",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.448932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-novel-klasik.md",
+      "title": "Pencarian Mesin Waktu untuk Membaca Buku yang Tidak Pernah Ditulis",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.448932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Rahasia Teknologi Pembersih Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.448932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-obat-nyamuk.md",
+      "title": "Peradaban Obat Nyamuk dan Mesin Ketidaksengajaan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.450353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-olahraga-tinju.md",
+      "title": "Tinju di Bawah Langit Neon",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.450861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-otak-yang-cerdas.md",
+      "title": "Konspirasi Kue Donat di Kantin Rahasia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.450861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Gurita di Lintasan Magnetik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.451785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-papan-reklame.md",
+      "title": "Keberadaan Papan Reklame yang Tahu Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.451785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-paracetamol.md",
+      "title": "Obat Penurun Demam dari Planet Zorblax",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.452725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pasar-tradisional.md",
+      "title": "Alien, Cabai Rawit, dan Teori Ekonomi Pasar",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.453224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pedang-plastik.md",
+      "title": "Kompetisi Pedang Plastik Antar-Galaksi yang Tak Sengaja Menjadi Diplomasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.453224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pejalan-kaki.md",
+      "title": "Sepatu Pintar dan Dilema Trottoar Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.453224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pelangi-sore.md",
+      "title": "Pelangi Sore dan Rahasia Spektrometer Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.454226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pembaca-berita.md",
+      "title": "Penyiar Berita dan Perang Antara Pikiran",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.455282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-penemuan-bersejarah.md",
+      "title": "Misteri Jam Kuno dan Mesin Cuci Masa Depan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.455770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pengetahuan-trivia.md",
+      "title": "Kucing dengan PhD Fisika dan Masalah Melatih Manusia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.455770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-penggemukan-ternak.md",
+      "title": "Revolusi Sapi Pintar dan Masalah Pakan Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.456773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-penghuni-apartemen.md",
+      "title": "Apartemen 42 dan Konspirasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.456773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-penghuni-gua.md",
+      "title": "Teknologi Kuno dan Misteri Gua dengan Wi-Fi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.458000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-penjual-kaki-lima.md",
+      "title": "Penjual Sate dan Rahasia Teknologi Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.458000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-penyakit-karangan.md",
+      "title": "Pengobatan Revolusioner di Klinik Kronik Luar Biasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.459043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-penyu.md",
+      "title": "Operasi Penyelamatan Penyu dan Mesin Waktu yang Tidak Pernah Dibangun",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.459043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perang-makanan.md",
+      "title": "Perang Makanan Antar Katering di Orbit Rendah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.460277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perayaan-tahun-baru.md",
+      "title": "Resolusi Tahun Baru untuk Alien yang Salah Paham",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.460277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perbaikan-jalan.md",
+      "title": "Proyek Jalan yang Menyingkap Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.461276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perbaikan-rumah.md",
+      "title": "Renovasi dengan Teknologi Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.461665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalur Sepeda yang Menentukan Takdir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.461665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perikanan.md",
+      "title": "Ikan Tuna yang Menyusun Revolusi di Bawah Laut",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.462667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-perisa-makanan-buatan.md",
+      "title": "Rasa Ayam yang Tidak Pernah Hidup",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.463055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-perjalaman-antariksa.md",
+      "title": "Panduan Wisata ke Planet yang Tidak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.463055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-perjalanan-darat.md",
+      "title": "Mobil Listrik yang Tidak Bisa Mundur",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.464057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perjalanan-laut.md",
+      "title": "Kapal Selam dan Rahasia Teh Hijau Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.464057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-perjalanan-udara.md",
+      "title": "Maskapai Kekalutan Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.465217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-permainan-kartu.md",
+      "title": "Persekongkolan Kartu dan Mesin Waktu yang Salah Kaprah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.466153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-permainan-sulap.md",
+      "title": "Pesulap yang Menyelamatkan Teknologi dari Kebosanan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.466784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-permainan-ular-tangga.md",
+      "title": "Permainan Ular Tangga Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.466784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-permen-coklat.md",
+      "title": "Perang Dunia Ketiga dan Cokelat dengan Krisis Identitas",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.467855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-permen-rasa-baru.md",
+      "title": "Permen Rasa Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.467855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-persaingan-antar-kementrian.md",
+      "title": "Perang Cangkir Kopi Antarkementerian",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.467855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-persilangan-hewan-antar-spesies.md",
+      "title": "Konferensi Pers Monyet dan Kelinci dengan Gelar Doktor",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.469220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pertanian Modern dan Kebun Kolosal Si Belimbing Kelana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.469220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pesawat-antik.md",
+      "title": "Persekongkolan Mesin Uap Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.470357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pesta-tidak-jelas.md",
+      "title": "Malam di Antara Para Pengumpul Bayangan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.470966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-peta-dunia.md",
+      "title": "Planet Bernama \"Atlasia\" dan Pencipta yang Lupa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.471462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-petir-menyambar.md",
+      "title": "Penemuan Absurd di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.471462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-piano.md",
+      "title": "Simfoni Kosmik di Ruang Tunggu Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.472482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pikiran.md",
+      "title": "Konspirasi Teh Hijau dan Revolusi Pikiran",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.473499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pintu-gerbang.md",
+      "title": "Pintu Gerbang ke Keanehan yang Sangat Lokal",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.473499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-piring-terbang.md",
+      "title": "Piring Terbang dan Piring Pecah di Pinggir Jalan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.474558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pisau.md",
+      "title": "Pisau Antigravitasi dan Mesin Pengupas Jeruk",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.474558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-pistol-air.md",
+      "title": "Perang Air di Bawah Kota Varmin",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.475582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pizza.md",
+      "title": "Pizza Quantum dan Konspirasi Keju Meltal",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.475582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-plester-luka.md",
+      "title": "Plester Luka dan Keajaiban Teknologi Nanobot",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.476608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pohon-tertinggi.md",
+      "title": "Misteri Botani dan Astronot yang Tersesat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.476608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-politik-nasional.md",
+      "title": "Pemilu Antarplanet yang Nyaris Membakar Kantor KPU Lintas Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.477628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pomade.md",
+      "title": "Misteri Pomade Supernova",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.477628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-poster-pengumuman.md",
+      "title": "Poster Hilang: Sebuah Petualangan Antar Komplek",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.478653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D dan Misi Rahasia Sup Tomat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.478653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-procrastination.md",
+      "title": "Hari Dimana Teknologi Mengalahkan Deadline",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.478653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-protein-shake.md",
+      "title": "Rahasia Protein Shake yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.479684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-pupuk-kandang.md",
+      "title": "Petualangan Teknologi Tercanggih di Ladang Kotoran",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.479684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-putri-duyung.md",
+      "title": "Putri Duyung dan Masalah Koneksi Wi-Fi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.480708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rakit.md",
+      "title": "Rakit Penyelamat Logika dan Alien dengan Kemampuan Merakit",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.480708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rambu-lalu-lintas-baru.md",
+      "title": "Kecelakaan Lalu Lintas Antarplanet dan Revolusi Rambu Cerdas",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.481733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rambut-palsu.md",
+      "title": "Konspirasi Rambut Palsu dan Mesin Waktu yang Salah Kaprah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.481733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ramuan-minuman.md",
+      "title": "Barista Terakhir di Planet Kafein",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.482757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ransum-makanan.md",
+      "title": "Ransum Luar Angkasa dan Kejeniusan yang Tak Sengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.483938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-rasa-malas.md",
+      "title": "Misi Antarplanet dengan Potongan Kupon Diskon",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.484444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rasa-penasaran.md",
+      "title": "Penemuan yang Hampir Mengubah Sarapan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.484937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-rasi-bintang.md",
+      "title": "Kegagalan Luar Biasa Komite Bintang",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.484937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Mesin Pemindai Kode Genetik Alien",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.485940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rejeki-nomplok.md",
+      "title": "Ketika Mesin Cuci Menjadi Sumber Kekayaan Dadakan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.485940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-reklamasi-pantai.md",
+      "title": "Kran Pasang Surut dan Misteri Pantai Pasir Hijau",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.485940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-rempah-rempah.md",
+      "title": "Misteri Bumbu Rahasia dari Planet Cengkeh",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.487352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rental-kendaraan-aneh.md",
+      "title": "Rental Kendaraan dan Masalah Antarplanet yang Tak Terduga",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.487352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-resep-nenek.md",
+      "title": "Kue Kering Galaksi dan Mesin Pengatur Bumbu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.488353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-restoran.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.488353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-ribuan-akun-gmail.md",
+      "title": "Planet Gmail dan Konspirasi Penguasa Email",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.489479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-robot.md",
+      "title": "Robot Penjual Donat di Era Pasca-Apokaliptik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.489479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-rumah-kosong.md",
+      "title": "Rumah Kosong di Tengah Proyek Rahasia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.490480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-rusa.md",
+      "title": "Proyek Rahasia Rusa Nebula",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.490480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sambal-pedas.md",
+      "title": "Sambal Bintang Lima dan Alien Pencinta Rasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.491515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjalanan Ninja yang Salah Rencana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.491515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sarung-tangan.md",
+      "title": "Konspirasi Sarung Tangan Berteknologi Tinggi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.492453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sejarah.md",
+      "title": "Revolusi Sains dan Rahasia Selotip Kuno",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.492966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Paling Jahat di Antara Sekolah-Sekolah Jahat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.493469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-selfie.md",
+      "title": "Selfie Terakhir di Planet Pelikan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.493963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-semak-belukar.md",
+      "title": "Semak Belukar yang Menyelesaikan Problem Transportasi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.493963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-semboyan-perusahaan.md",
+      "title": "Slogan Perusahaan dan Mesin Kopi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.494965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-senapan-mainan.md",
+      "title": "Senapan Mainan dan Revolusi Teknologi Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.494965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-seniman-jalanan.md",
+      "title": "Konspirasi Kaleng Semprot Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.496078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sepatu-berhak-tinggi.md",
+      "title": "Persekongkolan Sepatu dan Proton",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.496636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sepatu-roda.md",
+      "title": "Sepatu Roda Listrik Anti-Gravitasi dan Revolusi Transportasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.497140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia Teknologi Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.497636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-serangan-hama.md",
+      "title": "Koloni Semut di Planet Tersesat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.498124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-serangga.md",
+      "title": "Koloni Nyamuk dan Perusahaan Startup Penyelamat Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.498689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-siaran-radio.md",
+      "title": "Stasiun Radio Terakhir di Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.498689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sinar-laser.md",
+      "title": "Kompetisi Laser di Desa Tanpa Wi-Fi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.498689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-singkongubi.md",
+      "title": "Misteri Ubi Kuantum dan Mesin Pengupas Revolusioner",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.500187+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sinyal-asap.md",
+      "title": "Konferensi Antarplanet dan Kecelakaan Sinyal Asap",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.500716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sirkus.md",
+      "title": "Sirkus Galaksi dan Misteri Telinga Elektrik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.500716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sistem-operasi-DOS.md",
+      "title": "Komputer Tua yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.501692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sketsa-wajah.md",
+      "title": "Wajah yang Berbicara dalam Arsip Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.502267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Mesin Penerjemah Pikiran Alien",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.502267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-soto-jenis-baru.md",
+      "title": "Soto Neuraltronik dan Fenomena Sendok Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.503269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sound-effects.md",
+      "title": "Hari Ketika Telinga Semua Orang Menjadi Sound System",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.503269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-spidol-warna.md",
+      "title": "Kehebohan Teknologi Spidol Quantum",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.503269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Studi Tur ke Pusat Pengamatan Keong Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.504604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-suara-atau-jejak-hewan.md",
+      "title": "Kucing yang Mengendalikan Sinyal Radio Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.504604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-suara-bising.md",
+      "title": "Konspirasi Mesin Kopi dan Misteri Suara Berdengung",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.505963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-suara-jangkrik.md",
+      "title": "Suara Jangkrik di Tengah Laboratorium Antariksa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.506515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sumber-energi.md",
+      "title": "Kejadian Misterius di Pembangkit Listrik Tenaga Teh",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.507075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sumpit.md",
+      "title": "Ketika Sumpit Menjadi Kunci Peradaban",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.507075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-sungai.md",
+      "title": "Operasi Sungai Hiperbolik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.508077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-sunyi-senyap.md",
+      "title": "Operasi Diam-Diam di Planet yang Tidak Pernah Bicara",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.508077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-supermarket.md",
+      "title": "Cinta di Lorong 9: Antara Diskon dan Distorsi Waktu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.508077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-supernova-bintang.md",
+      "title": "Bintang Meledak dan Toko Kopi di Ujung Jalan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.509439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-surat-dalam-botol.md",
+      "title": "Surat Botol yang Mengubah Sejarah Kolonisasi Mars",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.509949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-surplus-panen.md",
+      "title": "Panen Berlimpah di Mars dan Krisis Gudang Planet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.509949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-suvenir-wisata.md",
+      "title": "Panduan Wisata Antarplanet yang Hampir Membunuh",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.510883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-taman-bunga-liar.md",
+      "title": "Taman Bunga Liar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.511389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Teknologi Alien yang Tak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.511960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora yang Hampir Memenangkan Nobel",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.511960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tanaman-langka.md",
+      "title": "Klub Botani Antarplanet dan Misteri Pohon Kupu-Kupu",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.511960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kacang Super dan Konspirasi di Ladang Eksperimen",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.513580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tanda-baca-tambahan.md",
+      "title": "Tanda Baca dan Mesin Waktu yang Membingungkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.514091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tanda-tangan.md",
+      "title": "Tanda Tangan Yang Menyelamatkan Alam Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.514654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-tarian-hujan.md",
+      "title": "Konferensi Antarplanet dan Misteri Tarian Hujan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.515236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tas-belanja.md",
+      "title": "Ketika Tas Belanja Menjadi Kunci Evolusi Galaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.515794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tata-bahasa.md",
+      "title": "Seminar Tata Bahasa Antarplanet dan Kesalahpahaman Universal",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.515794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-teka-teki.md",
+      "title": "Misteri Jam Digital yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.515794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-telegram.md",
+      "title": "Telegram Antarplanet dan Sandi Rahasia",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.517218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-telepati.md",
+      "title": "Antena Pikiran dan Masalah Sarapan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.517218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Revolusi Antigravitasi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.518438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir dan Revolusi Sandwich Ayam",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.518438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-teropong.md",
+      "title": "Penemuan Teleskop yang Mencurigakan di Atap Kantor Pajak",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.519458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tersandung.md",
+      "title": "Sepatu Anti-Gravity dan Malapetaka Lantai Basah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.519458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tidur.md",
+      "title": "Alarm yang Tidak Pernah Berbunyi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.520514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-toko-buku-loak.md",
+      "title": "Rahasia Buku Bekas dan Mesin Waktu yang Tidak Sengaja",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.521303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tokoh-figuran.md",
+      "title": "Kafe Alien dan Tukang Reparasi yang Tersesat",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.521303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Konsekuensinya",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.521303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-traktiran.md",
+      "title": "Kue dan Roket: Petualangan Catering Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.522791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-traktor.md",
+      "title": "Traktor yang Menyelamatkan Peradaban",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.523415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-trenggiling.md",
+      "title": "Trenggiling dan Teori Segitiga Kosmik",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.523974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-tulisan-sandi.md",
+      "title": "Kode Rahasia di Toko Fotokopi Luar Angkasa",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.524889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-turis-dari-planet-lain.md",
+      "title": "Planetarium dan Turis dari Luar Sana",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.525517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-udara-pegunungan.md",
+      "title": "Rahasia Udara Pegunungan dan Kafein Antarplanet",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.525517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-ukiran-tangan.md",
+      "title": "Keajaiban Ukiran Tangan di Planet Tangan-Tengah",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.526795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-vampir.md",
+      "title": "Operasi Plasma dan Masalah Pencernaan Vampir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.526795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-vitamin-C.md",
+      "title": "Jeruk, Alien, dan Masalah dengan Sinar Gamma",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.526795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-waktu.md",
+      "title": "Penemuan Jam Tangan yang Merusak Jadwal Semesta",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.528151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-warung-pojok.md",
+      "title": "Warung Pojok dan Mesin Kopi Intergalaksi",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.528719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Rahasia Serigala Bulan Sabit",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.529320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-wisata-alam.md",
+      "title": "Wisata Alam dan Keajaiban Teknologi yang Membingungkan",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.529906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "science-fiction-wisata-kota.md",
+      "title": "Wisata Kota dan Mesin Waktu yang Dilarang Parkir",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.529906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-zebra.md",
+      "title": "Zebra-Zebra di Planet Zaffron",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.530828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "science-fiction-zombie.md",
+      "title": "Koridor Tertutup dan Kebijakan Anti-Zombie",
+      "path": "chatgpt/benda/Science Fiction/science-fiction-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:47.530828+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1796,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1796,
+  "lastUpdated": "2025-05-09T03:23:48.959563+00:00"
+}

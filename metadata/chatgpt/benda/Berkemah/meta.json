@@ -1,0 +1,3512 @@
+{
+  "name": "Berkemah",
+  "path": "chatgpt/benda/Berkemah",
+  "files": [
+    {
+      "name": "berkemah-Ayam.md",
+      "title": "Perkemahan Ayam dan Misteri Api Unggun",
+      "path": "chatgpt/benda/Berkemah/berkemah-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.990314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Balon-Udara.md",
+      "title": "Liburan Berkemah yang Melayang Tak Terkendali",
+      "path": "chatgpt/benda/Berkemah/berkemah-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.990314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Ban-Bekas.md",
+      "title": "Liburan Berkemah dan Filosofi Ban Bekas",
+      "path": "chatgpt/benda/Berkemah/berkemah-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.991661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Bantal-Guling.md",
+      "title": "Perkemahan Tersesat dan Bantal Guling Ambisius",
+      "path": "chatgpt/benda/Berkemah/berkemah-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.992109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Batu-Bata.md",
+      "title": "Malam Berkemah dan Misteri Batu Bata",
+      "path": "chatgpt/benda/Berkemah/berkemah-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.992583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Bawang-Putih.md",
+      "title": "Petualangan Bawang Putih di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.992583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Bebek.md",
+      "title": "Perkemahan Misterius dan Bebek yang Penuh Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.993462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Beras.md",
+      "title": "Perkemahan Beras di Atas Gunung Kecemasan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.993945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Perkemahan Pinggir Danau",
+      "path": "chatgpt/benda/Berkemah/berkemah-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.993945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Buku-Catatan.md",
+      "title": "Kemah yang Tak Terlupakan dan Buku Catatan dengan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Berkemah/berkemah-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.994947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Bunga-Mawar.md",
+      "title": "Misteri Tenda dan Mawar yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.994947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Cendol.md",
+      "title": "Mencari Cendol Terbaik di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.994947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Cermin.md",
+      "title": "Misteri Refleksi di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.996193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Cokelat-Batangan.md",
+      "title": "Petualangan Lukis Gunung dan Misteri Cokelat yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.996873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Daftar-belanja.md",
+      "title": "Petualangan Daftar Belanja di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.997727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu di Perkemahan Tercinta",
+      "path": "chatgpt/benda/Berkemah/berkemah-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.998196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Donat.md",
+      "title": "Petualangan Donat di Tenda Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.998196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Drama-Radio.md",
+      "title": "Misteri Penyiaran Tengah Malam di Hutan Eucalyptus",
+      "path": "chatgpt/benda/Berkemah/berkemah-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:12.999347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Ember-air.md",
+      "title": "Tenda Tersembunyi dan Misteri Ember Air",
+      "path": "chatgpt/benda/Berkemah/berkemah-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.000196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Gamelan.md",
+      "title": "Perkemahan Misterius dan Gamelan yang Kehilangan Nada",
+      "path": "chatgpt/benda/Berkemah/berkemah-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.000196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Gelas.md",
+      "title": "Camping dan Gelas Plastik yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Berkemah/berkemah-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.001637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Gudang.md",
+      "title": "Misteri Gudang dan Tenda Tiga Orang yang Tidak Saling Kenal",
+      "path": "chatgpt/benda/Berkemah/berkemah-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.002043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Halaman-rumah.md",
+      "title": "Perkemahan Epik di Halaman Belakang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.002043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Ikan-tuna.md",
+      "title": "Kemah Tuna: Antara Tenda dan Kaleng",
+      "path": "chatgpt/benda/Berkemah/berkemah-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.002939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Jalan-Setapak.md",
+      "title": "Legenda Jalan Setapak yang Terlalu Efisien",
+      "path": "chatgpt/benda/Berkemah/berkemah-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.003403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Jam-Dinding.md",
+      "title": "Jam Dinding Tercepat di Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.003403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Jendela.md",
+      "title": "Kemah Misterius dan Jendela yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.004405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Jeruk.md",
+      "title": "Perkemahan Jeruk yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.004405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kacang.md",
+      "title": "Perkemahan Kacang dan Misteri yang Tak Pernah Diundang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.005528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kalkulator.md",
+      "title": "Petualangan Matematika di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.005528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kambing.md",
+      "title": "Perkemahan di Lembah Kambing Galau",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.005528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kasur.md",
+      "title": "Perkemahan di Lembah Kasur",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.006988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kebun-binatang.md",
+      "title": "Perkemahan di Kebun Binatang dengan Aturan yang Terlalu Spesifik",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.006988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Keju.md",
+      "title": "Kemah di Lembah Keju Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.006988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kendi-Tanah-Liat.md",
+      "title": "Liburan Berkemah dan Misteri Kendi Tanah Liat",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.008346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kentang-Goreng.md",
+      "title": "Camping dan Kentang Goreng: Sebuah Petualangan Kuliner di Tenda",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.008346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kerajinan-tangan.md",
+      "title": "Festival Kerajinan Tangan di Hutan Luar Biasa",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.009372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Keranjang.md",
+      "title": "Bencana Logistik di Perkemahan Primadona",
+      "path": "chatgpt/benda/Berkemah/berkemah-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.009851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kereta-Api.md",
+      "title": "Perkemahan di Rel yang Salah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.009851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kertas.md",
+      "title": "Petualangan Kertas yang Tak Terduga di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.010853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kipas-Angin.md",
+      "title": "Petualangan Berkemah dan Misteri Kipas Angin",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.010853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kopi-Bubuk.md",
+      "title": "Perkemahan Misterius dan Kekuatan Kopi Bubuk",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.012322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Korek-Api.md",
+      "title": "Petualangan Korek Api Terakhir di Hutan Lupa Arahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.012812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Kue-lebaran.md",
+      "title": "Petualangan Berkemah dan Konspirasi Kue Lebaran",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.012812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.013701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Lampu-Minyak.md",
+      "title": "Petualangan Lampu Minyak dan Misteri Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.013701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Lem-Uhu.md",
+      "title": "Perkemahan Penuh Lem",
+      "path": "chatgpt/benda/Berkemah/berkemah-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.014577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Lilin.md",
+      "title": "Perkemahan Lilin dan Misteri Nasional yang Tidak Pernah Terjadi",
+      "path": "chatgpt/benda/Berkemah/berkemah-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.015042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Lonceng.md",
+      "title": "Misteri Lonceng Berkemah yang Tak Pernah Berdenting",
+      "path": "chatgpt/benda/Berkemah/berkemah-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.015042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Madu-Murni.md",
+      "title": "Misteri Lebah di Perkemahan Hutan Ceria",
+      "path": "chatgpt/benda/Berkemah/berkemah-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.016044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Mainan-Anak-anak.md",
+      "title": "Strategi Bertahan Hidup di Hutan dengan Balok Lego",
+      "path": "chatgpt/benda/Berkemah/berkemah-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.016044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Mangga.md",
+      "title": "Misteri Mangga di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.016044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Meja.md",
+      "title": "Kemah Kekacauan di Tengah Meja Raksasa",
+      "path": "chatgpt/benda/Berkemah/berkemah-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.017395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Menu-sarapan.md",
+      "title": "Sarapan Telur Orak-Arik dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.017395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Mie-Instan.md",
+      "title": "Petualangan Konyol Bersama Tenda dan Mie Rasa Kejutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.018268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Nanas-Kaleng.md",
+      "title": "Rahasia Besar di Balik Nanas Kaleng dan Perkemahan Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.018765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Nyamuk.md",
+      "title": "Perkemahan Nyamuk Bawah Tanah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.018765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Obeng.md",
+      "title": "Perkemahan dan Obeng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berkemah/berkemah-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.019767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Oreo.md",
+      "title": "Misteri Tenda dan Kejayaan Oreo",
+      "path": "chatgpt/benda/Berkemah/berkemah-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.019767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Pakan-Ternak.md",
+      "title": "Kemah Misterius dan Pakan Ternak yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.020916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Paku.md",
+      "title": "Ketika Paku Menjadi Masalah Global",
+      "path": "chatgpt/benda/Berkemah/berkemah-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.020916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Panci.md",
+      "title": "Rahasia Panci Penjelajah dan Misteri Sup yang Tak Pernah Matang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.022505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Patung.md",
+      "title": "Perkemahan Misterius dan Patung yang Berdiri Salah Arah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.022505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Pelelangan.md",
+      "title": "Rahasia Tenda dan Sapu Tangan Emas",
+      "path": "chatgpt/benda/Berkemah/berkemah-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.023747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Permen-Karet.md",
+      "title": "Kemah, Permen Karet, dan Misteri Rakus yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.023747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Piring.md",
+      "title": "Kemah Piring yang Fantastis",
+      "path": "chatgpt/benda/Berkemah/berkemah-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.025149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Pisang.md",
+      "title": "Pisang yang Membawa Bencana di Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.026125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Pohon-kelapa.md",
+      "title": "Kemah di Tengah Pohon Kelapa",
+      "path": "chatgpt/benda/Berkemah/berkemah-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.026125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Roti-Bakar.md",
+      "title": "Strategi Roti Bakar di Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.027130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Roti-Tawar.md",
+      "title": "Kemah Roti Tawar dan Perasaan yang Tidak Pernah Dibicarakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.027980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Sabun.md",
+      "title": "Sabun dan Kemah: Kisah Survival yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.027980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Sandal-Jepit.md",
+      "title": "Petualangan Berkemah dan Misteri Sandal Jepit yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.029015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sapi.md",
+      "title": "Liburan Diwarnai Sapi yang Filosofis",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.029015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sapu-Lidi.md",
+      "title": "Perkemahan dan Misteri Sapu Lidi Terhebat",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.030031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Selai-Kacang.md",
+      "title": "Petualangan Selai Kacang di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.030031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Selang-Air.md",
+      "title": "Berkemah dan Konspirasi Selang Air",
+      "path": "chatgpt/benda/Berkemah/berkemah-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.031056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Semangka.md",
+      "title": "Tenda, Semangka, dan Kecelakaan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.032081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sendok-garpu.md",
+      "title": "Kejadian Tak Terduga di Perkemahan Sendok Garpu",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.032081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Sepatu.md",
+      "title": "Sepatu yang Tak Pernah Kembali dari Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.033100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Setrika.md",
+      "title": "Perkemahan Baginda Setrika dan Misteri Jenggot Gosong",
+      "path": "chatgpt/benda/Berkemah/berkemah-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.033100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi yang Mengubah Sejarah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.034108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Sisir.md",
+      "title": "Rahasia Besar di Balik Sisir Emas dan Tenda Hijau",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.034108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sofa.md",
+      "title": "Petualangan Kemah dan Sofa Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.035399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Sosis.md",
+      "title": "Misteri Besar di Tengah Api Unggun Sosis",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.035399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Sprei.md",
+      "title": "Sprei yang Terlalu Cerdas untuk Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.036859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Susu-Kaleng.md",
+      "title": "Petualangan Susu Kaleng di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.037863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Tanaman-hias.md",
+      "title": "Petualangan Kaktus dan Tenda yang Terlalu Menyenangkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.037863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Tas-Sekolah.md",
+      "title": "Petualangan Tenda dan Tas yang Mengubah Nasib",
+      "path": "chatgpt/benda/Berkemah/berkemah-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.038863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Teh-Hijau.md",
+      "title": "Strategi Bertahan Hidup dengan Teh Hijau di Perkemahan Terburuk Sedunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.038863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Telur-Asin.md",
+      "title": "Camping, Konspirasi, dan Telur Asin yang (Hampir) Merusak Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.039864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.039864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Terompet.md",
+      "title": "Kelebihan Memiliki Tetangga yang Memainkan Terompet Saat Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.041141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Topi-Jerami.md",
+      "title": "Perkemahan Misterius dan Topi yang Terlalu Banyak Bicara (Dalam Diam)",
+      "path": "chatgpt/benda/Berkemah/berkemah-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.042161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Uang-receh.md",
+      "title": "Uang Receh di Tengah Hutan: Sebuah Petualangan yang Menggelikan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.043168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Udang-Goreng.md",
+      "title": "Udang Goreng dan Tenda Kiamat",
+      "path": "chatgpt/benda/Berkemah/berkemah-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.043168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-Wortel.md",
+      "title": "Misteri Wortel yang Menolak Dimakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.044219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-Yoghurt.md",
+      "title": "Perkemahan Yoghurtnasional: Ketika Fermentasi Jadi Filosofi Hidup",
+      "path": "chatgpt/benda/Berkemah/berkemah-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.044219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-action-figure.md",
+      "title": "Camping dan Aksi Miniatur yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.045247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-akrobat.md",
+      "title": "Perkemahan Akrobatik dan Pergelangan yang Tersesat",
+      "path": "chatgpt/benda/Berkemah/berkemah-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.045247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-akuarium.md",
+      "title": "Liburan Berkemah yang Beraroma Akuarium",
+      "path": "chatgpt/benda/Berkemah/berkemah-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.046262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-album-foto.md",
+      "title": "Perkemahan dan Album Foto yang Mengungkap Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.046262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-alien-miskroskopis.md",
+      "title": "Tenda, Senter, dan Koloni Alien yang Mencuri Marshmallow",
+      "path": "chatgpt/benda/Berkemah/berkemah-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.047286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-alternatif-dari-internet.md",
+      "title": "Pelajaran Berkemah di Zaman Tanpa Sinyal",
+      "path": "chatgpt/benda/Berkemah/berkemah-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.047286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-alun-alun.md",
+      "title": "Kemah yang Membingungkan di Alun-Alun",
+      "path": "chatgpt/benda/Berkemah/berkemah-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.047286+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-alur-cerita.md",
+      "title": "Petualangan Berkemah dan Misteri Sandal yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.048311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-anggota-DPR.md",
+      "title": "Kemah Anggaran dan Tenda Berlubang Aspirasi",
+      "path": "chatgpt/benda/Berkemah/berkemah-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.048311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-angin-ribut.md",
+      "title": "Badai Di Tengah Hutan dan Tenda yang Menolak Diam",
+      "path": "chatgpt/benda/Berkemah/berkemah-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.049345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-angin.md",
+      "title": "Perkemahan Angin yang Tak Pernah Menyerah",
+      "path": "chatgpt/benda/Berkemah/berkemah-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.049345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-anjing-laut.md",
+      "title": "Perkemahan Misterius dan Anjing Laut yang Tidak Sengaja",
+      "path": "chatgpt/benda/Berkemah/berkemah-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.050373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-arsip-digital.md",
+      "title": "Misteri Arsip Digital di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.050373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-arsip-rahasia.md",
+      "title": "Perkemahan Misterius dan Arsip Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.051422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-asam-cuka.md",
+      "title": "Perselisihan Kemah dan Asam Cuka",
+      "path": "chatgpt/benda/Berkemah/berkemah-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.051422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Paling Aneh di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.052516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-audisi-superhero.md",
+      "title": "Pahlawan Super di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.052516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-awan-mendung.md",
+      "title": "Petualangan Tenda dan Ramalan Mendung",
+      "path": "chatgpt/benda/Berkemah/berkemah-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.053542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misteri Tenda yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.053542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-badai-salju.md",
+      "title": "Petualangan Romantis dengan Mesin Pemanggang Roti yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Berkemah/berkemah-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.053542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bajak-laut.md",
+      "title": "Perkemahan dan Bajak Laut di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.055153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-baju-baru.md",
+      "title": "Bakat Misterius di Balik Tenda dan Baju Baru",
+      "path": "chatgpt/benda/Berkemah/berkemah-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.055153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-baju-bekas.md",
+      "title": "Perkemahan Misterius dan Konspirasi Baju Bekas",
+      "path": "chatgpt/benda/Berkemah/berkemah-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.056654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-baju-hazmat.md",
+      "title": "Kemah Hazmat dan Rahasia di Hutan Seberang",
+      "path": "chatgpt/benda/Berkemah/berkemah-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.056654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bakso.md",
+      "title": "Bakso dan Tenda Tanpa Paku",
+      "path": "chatgpt/benda/Berkemah/berkemah-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.057629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-balsem-gosok.md",
+      "title": "Petualangan Balsem Gosok di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.058127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-banjir.md",
+      "title": "Tenda, Tali Jemuran, dan Sungai yang Punya Rencana",
+      "path": "chatgpt/benda/Berkemah/berkemah-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.058663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perkemahan dan Misteri Barang Paling Tidak Berguna yang Dijual Online",
+      "path": "chatgpt/benda/Berkemah/berkemah-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.058663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-barang-retro.md",
+      "title": "Tenda Retro dan Misteri Pemanggang Roti Listrik",
+      "path": "chatgpt/benda/Berkemah/berkemah-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.059666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-barang-teraneh-yang-dijual-online.md",
+      "title": "Petualangan Tenda Ultrasonik dan Alat Penangkap Serangan Kumbang Swiss",
+      "path": "chatgpt/benda/Berkemah/berkemah-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.059666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bayangan.md",
+      "title": "Malam di Kemah dan Bayangan yang Terlalu Cerdas untuk Ukurannya",
+      "path": "chatgpt/benda/Berkemah/berkemah-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.059666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bedak-talkum.md",
+      "title": "Musim Kemah dan Misteri Bedak Talkum",
+      "path": "chatgpt/benda/Berkemah/berkemah-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.060666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bekal-makanan.md",
+      "title": "Petualangan Bekal Sandwich Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.060666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bekal-piknik.md",
+      "title": "Piknik Penuh Misteri di Tengah Hutan Komedi",
+      "path": "chatgpt/benda/Berkemah/berkemah-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.061883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-belalang.md",
+      "title": "Perkemahan Agung dan Konferensi Belalang",
+      "path": "chatgpt/benda/Berkemah/berkemah-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.062275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-belanja-bulanan.md",
+      "title": "Petualangan Logistik Tenda dan Troli Belanja",
+      "path": "chatgpt/benda/Berkemah/berkemah-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.062842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-benda-luar-angkasa-supermassive.md",
+      "title": "Tenda Kecil di Bawah Bayang-Bayang Supermassive",
+      "path": "chatgpt/benda/Berkemah/berkemah-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.062842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-berenang.md",
+      "title": "Liburan Genius di Danau yang Terlupakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.062842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-berita-dunia.md",
+      "title": "Tenda Kecil di Tengah Krisis Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.063844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-berjalan-mundur.md",
+      "title": "Kamping Mundur Terbalik",
+      "path": "chatgpt/benda/Berkemah/berkemah-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.063844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-berkedip.md",
+      "title": "Petualangan Tenda dan Kedipan Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.065139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-berkeringat.md",
+      "title": "Dilema Keringat dan Tenda Super Pintar",
+      "path": "chatgpt/benda/Berkemah/berkemah-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.065139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-berlari.md",
+      "title": "Lari dari Tenda: Sebuah Panduan Survival Ironis",
+      "path": "chatgpt/benda/Berkemah/berkemah-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.066272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bernyanyi.md",
+      "title": "Kemah di Tengah Hutan dan Kuis Lagu Absurditas",
+      "path": "chatgpt/benda/Berkemah/berkemah-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.066272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bersih-bersih-mingguan.md",
+      "title": "Liburan Berkemah dan Sikat Toilet yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berkemah/berkemah-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.066272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bersin.md",
+      "title": "Petualangan Bersin di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.067688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-beruang.md",
+      "title": "Beruang yang Mengerti Manajemen Waktu",
+      "path": "chatgpt/benda/Berkemah/berkemah-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.068791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bicara-cepat.md",
+      "title": "Petualangan Tenda dan Drama Sambal Terasi",
+      "path": "chatgpt/benda/Berkemah/berkemah-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.068791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bintang-jatuh.md",
+      "title": "Tenda, Tikar, dan Misteri Bintang Kejora",
+      "path": "chatgpt/benda/Berkemah/berkemah-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.068791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bintang-laut.md",
+      "title": "Kemanapun Kita Pergi, Selalu Ada Bintang Laut",
+      "path": "chatgpt/benda/Berkemah/berkemah-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.070270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-biografi.md",
+      "title": "Biografi Sang Ahli Berkemah yang Tak Pernah Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.070270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bioluminescence.md",
+      "title": "Kemah Misterius dan Cahaya yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.071278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-biskuit.md",
+      "title": "Misteri Biskuit Kemah dan Kepingan Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.071278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bisnis-kripto-abal-abal.md",
+      "title": "Perkemahan dan Penipuan Blockchain",
+      "path": "chatgpt/benda/Berkemah/berkemah-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.072411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Kemah Cendana",
+      "path": "chatgpt/benda/Berkemah/berkemah-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.072411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-bonus-pembelian.md",
+      "title": "Petualangan Diskon Perkemahan yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.073454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-buah-ara.md",
+      "title": "Perkemahan Buah Ara dan Strategi Bertahan Hidup yang Diragukan",
+      "path": "chatgpt/benda/Berkemah/berkemah-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.073454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-buah-labu.md",
+      "title": "Malam Labu di Bawah Bintang",
+      "path": "chatgpt/benda/Berkemah/berkemah-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.074820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-buah-segar.md",
+      "title": "Buah Segar dan Rahasia di Tengah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.075345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-budaya-amerika-americana.md",
+      "title": "Misteri S'mores dan Kebingungan Marshmallow",
+      "path": "chatgpt/benda/Berkemah/berkemah-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.075345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-budaya-jepang.md",
+      "title": "Misteri Tenda Soba di Lembah Sakura",
+      "path": "chatgpt/benda/Berkemah/berkemah-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.075345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-budaya-mesir-kuno.md",
+      "title": "Perkemahan Arkeolog yang Dihantui Resep Sup Firaun",
+      "path": "chatgpt/benda/Berkemah/berkemah-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.076854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-budaya-mesopotamia-kuno.md",
+      "title": "Camping dengan Semangat Mesopotamia",
+      "path": "chatgpt/benda/Berkemah/berkemah-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.076854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-budaya-viking.md",
+      "title": "Festival Viking dan Tenda Lipat Terkutuk",
+      "path": "chatgpt/benda/Berkemah/berkemah-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.077856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Berkemah dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Berkemah/berkemah-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.077856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-bulan-purnama.md",
+      "title": "Kemah di Tengah Malam Bulan Purnama dan Misteri Senter yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.078876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-burung-bangau.md",
+      "title": "Tenda di Tengah Keabsurdan Burung Bangau",
+      "path": "chatgpt/benda/Berkemah/berkemah-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.078876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-burung-merak.md",
+      "title": "Perkemahan Misterius dan Burung Merak yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Berkemah/berkemah-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.079875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-burung-merpati-pos.md",
+      "title": "Perkemahan dan Burung Merpati yang Bingung",
+      "path": "chatgpt/benda/Berkemah/berkemah-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.080295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-burung-pemakan-bangkai.md",
+      "title": "Petualangan Berkemah dan Seminar Kesehatan untuk Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Berkemah/berkemah-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.080812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-burung-unta.md",
+      "title": "Kemah di Tengah Burung Unta yang Salah Paham",
+      "path": "chatgpt/benda/Berkemah/berkemah-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.080812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-cabai.md",
+      "title": "Petualangan Cabai Inferno di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.080812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-catatan-kecil.md",
+      "title": "Petualangan Misteri Kemah dan Catatan Kecil yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.081814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-cegukan.md",
+      "title": "Kemah Kacau dan Cegukan Tak Terkalahkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.081814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Gandalf Salah Pesan Tiket",
+      "path": "chatgpt/benda/Berkemah/berkemah-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.083042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-cerita-pendek.md",
+      "title": "Tenda, Kompor, dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.083983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-cerobong-asap.md",
+      "title": "Kemah Tersesat di Antara Asap",
+      "path": "chatgpt/benda/Berkemah/berkemah-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.084568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Tenda yang Menyentuh Hati",
+      "path": "chatgpt/benda/Berkemah/berkemah-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.085073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-danau.md",
+      "title": "Liburan Danau dan Misteri Tenda yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.085827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-daur-ulang.md",
+      "title": "Tenda Hijau dan Revolusi Sampah",
+      "path": "chatgpt/benda/Berkemah/berkemah-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.085827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-desain-font.md",
+      "title": "Petualangan Tipografi di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.085827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-desain-logo.md",
+      "title": "Berkemah dan Revisi Logo yang Melelahkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.087232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-dinding-tembok.md",
+      "title": "Tembok Misterius di Tengah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.087722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-donasisumbangan.md",
+      "title": "Kemah Amal dan Misteri Kaleng Tuna yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Berkemah/berkemah-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.088211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-dosen-filsafat.md",
+      "title": "Filosofi di Tengah Perapian",
+      "path": "chatgpt/benda/Berkemah/berkemah-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.088211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-drama-berseri.md",
+      "title": "Tenda Drama di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.089094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-drama-sekolah.md",
+      "title": "Perkemahan Drama dan Misteri Antar Klub",
+      "path": "chatgpt/benda/Berkemah/berkemah-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.089094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-drum-alat-musik.md",
+      "title": "Perkemahan dan Simfoni dari Lubang Gendang",
+      "path": "chatgpt/benda/Berkemah/berkemah-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.089986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-ekonomi-global.md",
+      "title": "Strategi Memasak Marshmallow di Tengah Krisis Ekonomi Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.089986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ensiklopedia.md",
+      "title": "Perkemahan Misterius dan Ensiklopedia yang Terlalu Lengkap",
+      "path": "chatgpt/benda/Berkemah/berkemah-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.089986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-es-krim.md",
+      "title": "Petualangan Es Krim di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.091235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-es-teh.md",
+      "title": "Petualangan Teh Dingin di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.091767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-etalase-toko.md",
+      "title": "Liburan Berkemah dan Etalase yang Tidak Pernah Tertidur",
+      "path": "chatgpt/benda/Berkemah/berkemah-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.092244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-fairytaledongeng.md",
+      "title": "Perkemahan Paling Tidak Masuk Akal di Tepi Hutan Dongeng",
+      "path": "chatgpt/benda/Berkemah/berkemah-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.092746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-fans-club.md",
+      "title": "Klub Penggemar yang Menginap di Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.092746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-fenomena-pasang-surut.md",
+      "title": "Perkemahan Misterius dan Pasang Surut Terselubung",
+      "path": "chatgpt/benda/Berkemah/berkemah-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.093701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-film-berbiaya-murah.md",
+      "title": "Perkemahan Film dan Kebingungan Sutradara Tak Berdaya",
+      "path": "chatgpt/benda/Berkemah/berkemah-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.094182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-film-kartun.md",
+      "title": "Malam Berkemah dan Misteri Warna-Warna Kartun",
+      "path": "chatgpt/benda/Berkemah/berkemah-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.094182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-firaun-mesir.md",
+      "title": "Perkemahan Firaun dan Roti Panggang yang Terlupakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.095184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-fosil.md",
+      "title": "Rahasia Fosil dan Tenda yang Tak Pernah Berdiri Lurus",
+      "path": "chatgpt/benda/Berkemah/berkemah-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.095184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-funitur-jenis-baru.md",
+      "title": "Petualangan Tenda Canggih yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.095184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-galaksi-bintang.md",
+      "title": "Perkemahan Kosmik dan Strategi Bertahan Hidup yang Konyol",
+      "path": "chatgpt/benda/Berkemah/berkemah-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.097077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-game-komputer.md",
+      "title": "Kode Rahasia di Dalam Tenda",
+      "path": "chatgpt/benda/Berkemah/berkemah-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.097567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-gang-kecil.md",
+      "title": "Petualangan Hebat di Antara Semak Belukar",
+      "path": "chatgpt/benda/Berkemah/berkemah-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.097567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-garam-himalaya.md",
+      "title": "Eksperimen Asin di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.098569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gas-mulia.md",
+      "title": "Eksperimen Gas Mulia di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.099514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-gaun-malam.md",
+      "title": "Malam Gala di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.099514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gaya-hidup-alternatif.md",
+      "title": "Perkemahan Terakhir dan Kompor Surya yang Kurang Ajar",
+      "path": "chatgpt/benda/Berkemah/berkemah-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.100547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-gaya-potongan-rambut.md",
+      "title": "Kamp Rambut dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Berkemah/berkemah-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.100547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gedung-bertingkat.md",
+      "title": "Ketika Berkemah Berakhir di Lantai 38",
+      "path": "chatgpt/benda/Berkemah/berkemah-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.101664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gelembung-sabun.md",
+      "title": "Camping Buih-Buih Keabsurdan",
+      "path": "chatgpt/benda/Berkemah/berkemah-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.102144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-geografi.md",
+      "title": "Petualangan Peta yang Tidak Pernah Menyesuaikan Diri",
+      "path": "chatgpt/benda/Berkemah/berkemah-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.102628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-gerakan-lambat.md",
+      "title": "Lomba Membuat Kopi di Tengah Hutan yang Berujung Kekacauan Gerakan Lambat",
+      "path": "chatgpt/benda/Berkemah/berkemah-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.103104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gerhana-bulan.md",
+      "title": "Serba Salah di Malam Gerhana",
+      "path": "chatgpt/benda/Berkemah/berkemah-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.103104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gerimis.md",
+      "title": "Camping dan Gerimis yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.103104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gitar.md",
+      "title": "Kemah di Lembah Cidera Akord",
+      "path": "chatgpt/benda/Berkemah/berkemah-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.104439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf di Tengah Hutan yang Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.104439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-gosip-selebriti.md",
+      "title": "Gosip di Hutan Pinus dan Tenda Selebriti yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.105441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-gunung-berapi.md",
+      "title": "Perkemahan Vulkanik dan Misteri Senter yang Tak Pernah Mati",
+      "path": "chatgpt/benda/Berkemah/berkemah-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.105441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-halilintar.md",
+      "title": "Kemah Terakhir Dan Dilema Halilintar",
+      "path": "chatgpt/benda/Berkemah/berkemah-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.105441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-halte-bus.md",
+      "title": "Petualangan Tidur di Halte yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Berkemah/berkemah-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.106842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-hantu.md",
+      "title": "Malam Berkemah dan Kejadian yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.107401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-harapan.md",
+      "title": "Tenda Harapan dan Kompor yang Selalu Meledak",
+      "path": "chatgpt/benda/Berkemah/berkemah-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.107401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-harmonika.md",
+      "title": "Perkemahan Paralel dengan Harmonika Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.108312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-harta-karun.md",
+      "title": "Perburuan Harta Karun dan Tenda yang Salah Kaprah",
+      "path": "chatgpt/benda/Berkemah/berkemah-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.108848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-helm.md",
+      "title": "Helm dan Tragedi Kemah yang Terlalu Banyak Aturan",
+      "path": "chatgpt/benda/Berkemah/berkemah-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.108848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-hewan-purba.md",
+      "title": "Ketika Berkemah Menjadi Pelajaran Paleontologi Dadakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.109850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-hujan-es.md",
+      "title": "Bivak Bencana dan Mitos Kacang Mete",
+      "path": "chatgpt/benda/Berkemah/berkemah-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.109850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-hukum-fisika.md",
+      "title": "Kemah Nuklir dan Paradoks Lingkungan",
+      "path": "chatgpt/benda/Berkemah/berkemah-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.109850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-huruf-huruf-baru-di-alfabet.md",
+      "title": "Perkemahan dan Misteri Huruf-Huruf Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.111224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-hutan-lebat.md",
+      "title": "Berkemah di Hutan yang Penuh Prosedur",
+      "path": "chatgpt/benda/Berkemah/berkemah-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.111224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-hutan-yang-lebat.md",
+      "title": "Perkemahan Misterius Pemotong Rambut dan Sepatu Bot",
+      "path": "chatgpt/benda/Berkemah/berkemah-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.112121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ikan-asin.md",
+      "title": "Misteri Perkemahan dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Berkemah/berkemah-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.112121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ikan-hias.md",
+      "title": "Kemah dan Konferensi Ikan Hias Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.113123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ikan-hiu.md",
+      "title": "Perkemahan Pesisir dan Hiu Paling Sopan di Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.113123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-ikan-mas.md",
+      "title": "Kemah Konyol dan Misteri Ikan Mas",
+      "path": "chatgpt/benda/Berkemah/berkemah-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.113123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-isi-dompet.md",
+      "title": "Dompet Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.114364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-isi-kulkas.md",
+      "title": "Misteri Terungkap di Tengah Kegelapan Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.114364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-isyarat-tangan.md",
+      "title": "Panduan Camping untuk Pelancong dengan Bahasa Tangan yang Tak Dikenali",
+      "path": "chatgpt/benda/Berkemah/berkemah-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.115369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-iuran-warga.md",
+      "title": "Perkemahan Warga dan Misteri Iuran Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.115369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-jalan-buntu.md",
+      "title": "Perkemahan Tersesat yang Terlalu Direncanakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.116440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-jasa-pencucian.md",
+      "title": "Baju Kotor dan Camping di Lembah Tanpa Sinyal",
+      "path": "chatgpt/benda/Berkemah/berkemah-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.116440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Hutan Kacau",
+      "path": "chatgpt/benda/Berkemah/berkemah-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.117444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-joged-dangdut.md",
+      "title": "Tenda Yang Tak Pernah Berdusta",
+      "path": "chatgpt/benda/Berkemah/berkemah-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.117444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-junk-food.md",
+      "title": "Perkemahan Misterius dan Mie Instan Beraroma Plasma Listrik",
+      "path": "chatgpt/benda/Berkemah/berkemah-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.118554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kabut-tebal.md",
+      "title": "Kabut Tebal dan Filosofi Sosis yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.118554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kacamata-baca.md",
+      "title": "Kacamata Baca dan Kamp Api yang Tidak Berdosa",
+      "path": "chatgpt/benda/Berkemah/berkemah-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.119558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kacamata.md",
+      "title": "Perkemahan Terlalu Jernih",
+      "path": "chatgpt/benda/Berkemah/berkemah-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.119558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kaligrafi.md",
+      "title": "Berkemah dan Seni Kaligrafi di Tengah Kecemasan Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.120678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kamus.md",
+      "title": "Kamus di Tenda dan Misteri Kata yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.120678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kantin-sekolah.md",
+      "title": "Misteri Kantin di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.121682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kantong-baju.md",
+      "title": "Bisnis Kantong Baju dan Tenda yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.121682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kapal-karam.md",
+      "title": "Perkemahan di Pulau Kapal Karam",
+      "path": "chatgpt/benda/Berkemah/berkemah-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.122788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kapal-pesiar.md",
+      "title": "Liburan Berkemah di Kapal Pesiar",
+      "path": "chatgpt/benda/Berkemah/berkemah-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.122788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kapal-selam.md",
+      "title": "Perkemahan Besar dan Misteri Kapal Selam di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.122788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-karakter-NPC.md",
+      "title": "Malam Berkemah dan NPC yang Terlalu Realistis",
+      "path": "chatgpt/benda/Berkemah/berkemah-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.124098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kaset-pita.md",
+      "title": "Kaset Pita Kiamat di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.124098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-keadaan-distopia.md",
+      "title": "Perkemahan Akhir Zaman",
+      "path": "chatgpt/benda/Berkemah/berkemah-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.125102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-keadaan-utopia.md",
+      "title": "Berkemah di Utopia dan Kacau Balau yang Terencana",
+      "path": "chatgpt/benda/Berkemah/berkemah-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.125102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kebahagiaan.md",
+      "title": "Kebahagiaan di Tengah Tenda dan Misteri Tenda ke-13",
+      "path": "chatgpt/benda/Berkemah/berkemah-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.126103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kebijakan-pajak-baru.md",
+      "title": "Pajak Tenda dan Misteri Malam di Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.126103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kebingungan.md",
+      "title": "Tenda Kemah yang Tertukar dan Misteri Panci Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.127414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kebosanan.md",
+      "title": "Liburan Tenda dan Filosofi Mie Instan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.127414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kebun-sayur.md",
+      "title": "Liburan di Kebun Sayur Terlarang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.128415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kecambah.md",
+      "title": "Liburan Berkemah yang Berujung Pada Revolusi Kecambah",
+      "path": "chatgpt/benda/Berkemah/berkemah-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.128415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kedinginan.md",
+      "title": "Tenda Melawan Angin dan Dingin yang Memiliki Rencana",
+      "path": "chatgpt/benda/Berkemah/berkemah-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.129507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kegalauan.md",
+      "title": "Kemah Galau dan Misteri Kelelawar Takut Gelap",
+      "path": "chatgpt/benda/Berkemah/berkemah-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.130846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Pantai dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.130846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kehabisan-persediaan.md",
+      "title": "Logika Sandwich dan Misteri Senter yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.131852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kehausan.md",
+      "title": "Misteri Dehidrasi di Hutan Selatan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.131852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kehidupan-santai.md",
+      "title": "Tenda, Api Unggun, dan Misteri Kompor Gas yang Selalu Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.132853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kekenyangan.md",
+      "title": "Perkemahan di Tengah Kesalahan Strategis",
+      "path": "chatgpt/benda/Berkemah/berkemah-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.132853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kelaparan.md",
+      "title": "Perkemahan Kelaparan dan Misteri Dapur Gas Portabel",
+      "path": "chatgpt/benda/Berkemah/berkemah-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.134131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kelelawar.md",
+      "title": "Malam Berkemah dan Konspirasi Kelelawar",
+      "path": "chatgpt/benda/Berkemah/berkemah-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.134131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kelomanghermit-crab.md",
+      "title": "Kemah dan Kelomang yang Melarikan Diri",
+      "path": "chatgpt/benda/Berkemah/berkemah-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.135147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kendang-alat-musik.md",
+      "title": "Liburan Berkemah dan Misteri Kendang yang Menggelegar",
+      "path": "chatgpt/benda/Berkemah/berkemah-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.135147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kepanasan.md",
+      "title": "Strategi Bertahan Hidup di Tengah Kepanasan Saat Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.136157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kepiting.md",
+      "title": "Petualangan Kepiting dan Tenda yang Selalu Patah Tiang",
+      "path": "chatgpt/benda/Berkemah/berkemah-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.136157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Perkemahan Misterius dan Misteri Kerang yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.137157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-keripik.md",
+      "title": "Misteri Keripik dan Tenda yang Selalu Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.137157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kerupuk.md",
+      "title": "Perkemahan Kerupuk dan Misteri Alam Raya",
+      "path": "chatgpt/benda/Berkemah/berkemah-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.138195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kesepian.md",
+      "title": "Tenda, Telinga, dan Teka-Teki Kesepian",
+      "path": "chatgpt/benda/Berkemah/berkemah-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.138195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kisah-petualangan.md",
+      "title": "Misteri Gubuk Kecil di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.139198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kliping-berita.md",
+      "title": "Kemah Misterius dan Kliping Berita Harian",
+      "path": "chatgpt/benda/Berkemah/berkemah-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.139596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-koboi.md",
+      "title": "Koboi Dalam Tenda Salah Kaprah",
+      "path": "chatgpt/benda/Berkemah/berkemah-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.139596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-koleksi-perangko.md",
+      "title": "Perkemahan dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.140598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kombinasi-warna.md",
+      "title": "Perkemahan dan Misteri Palet Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.141615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-komputer-kuantum.md",
+      "title": "Perkemahan Penuh Logika Kuantum",
+      "path": "chatgpt/benda/Berkemah/berkemah-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.141615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kopi-instan.md",
+      "title": "Petualangan Kopi Instan di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.142618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kosmetik.md",
+      "title": "Camping dan Kosmetik di Tengah Kebingungan Alam",
+      "path": "chatgpt/benda/Berkemah/berkemah-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.142618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kota-bawah-tanah.md",
+      "title": "Tenda dan Kebingungan di Perut Bumi",
+      "path": "chatgpt/benda/Berkemah/berkemah-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.143619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kriteria-barang-mewah.md",
+      "title": "Klub Tenda Emas dan Mitos Sendok Mewah",
+      "path": "chatgpt/benda/Berkemah/berkemah-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.144618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kuda-terbang.md",
+      "title": "Kuda Terbang dan Keajaiban Tenda Lapis Tiga",
+      "path": "chatgpt/benda/Berkemah/berkemah-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.144618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kuliner-ekstrim.md",
+      "title": "Pesta Barbekyu Terhebat di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.145685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kunang-kunang.md",
+      "title": "Malam di Hutan dan Misteri Kunang-Kunang Eksklusif",
+      "path": "chatgpt/benda/Berkemah/berkemah-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.145685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-kura-kura.md",
+      "title": "Perkemahan Misterius dan Kura-Kura yang Terlalu Bijak",
+      "path": "chatgpt/benda/Berkemah/berkemah-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.145685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-kursi-yg-nyaman.md",
+      "title": "Perkemahan Kursi Nyaman dan Fenomena Patah Tulang Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.147124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-lagu-pengantar-tidur.md",
+      "title": "Malam Berkemah dan Misteri Lagu Tidur yang Menghantui",
+      "path": "chatgpt/benda/Berkemah/berkemah-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.147124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lampu-hemat-energi.md",
+      "title": "Malam di Bawah Lampu Hemat Energi",
+      "path": "chatgpt/benda/Berkemah/berkemah-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.147124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Tenda yang Selalu Miring",
+      "path": "chatgpt/benda/Berkemah/berkemah-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.148451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lauk-pauk.md",
+      "title": "Kejadian Aneh di Perkemahan dan Misteri Lauk yang Menghilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.148451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-laut-dalam.md",
+      "title": "Perkemahan di Atas Laut Dalam yang Tentu Saja Ide Brilian",
+      "path": "chatgpt/benda/Berkemah/berkemah-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.148451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lelucon.md",
+      "title": "Kemah Seumur Hidup di Tengah Hutan Tak Bernama",
+      "path": "chatgpt/benda/Berkemah/berkemah-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.149453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lemari-besi.md",
+      "title": "Misteri di Perkemahan dan Lemari Besi yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.149453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-libur-panjang.md",
+      "title": "Liburan Panjang dan Misteri Tenda Berjalan",
+      "path": "chatgpt/benda/Berkemah/berkemah-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.150683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lorong-bawah-tanah.md",
+      "title": "Petualangan Tenda dan Lorong Misterius di Bawah Tanah",
+      "path": "chatgpt/benda/Berkemah/berkemah-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.150683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lukisan-abstrak.md",
+      "title": "Petualangan Seni Camping dan Kanvas Melarikan Diri",
+      "path": "chatgpt/benda/Berkemah/berkemah-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.150683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lukisan-gua.md",
+      "title": "Perkemahan Penuh Warna di Gua Prasejarah",
+      "path": "chatgpt/benda/Berkemah/berkemah-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.151978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-lumba-lumba.md",
+      "title": "Perkemahan dan Lumba-Lumba: Sebuah Kesalahpahaman yang Berbuih",
+      "path": "chatgpt/benda/Berkemah/berkemah-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.151978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-lupa.md",
+      "title": "Misteri di Tengah Hutan dan Ingatan yang Tak Mau Bekerja Sama",
+      "path": "chatgpt/benda/Berkemah/berkemah-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.152980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-makan.md",
+      "title": "Perkemahan Paling Absurd yang Pernah Terjadi di Hutan Karet",
+      "path": "chatgpt/benda/Berkemah/berkemah-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.152980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-makanan-fermentasi.md",
+      "title": "Camping dan Kimchi di Tengah Kekacauan Alam",
+      "path": "chatgpt/benda/Berkemah/berkemah-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.153758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-mandi.md",
+      "title": "Perkemahan Penuh Kesalahan dan Sabun yang Melarikan Diri",
+      "path": "chatgpt/benda/Berkemah/berkemah-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.153758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-manusia-masa-depan.md",
+      "title": "Liburan Berkemah di Era Kolonisasi Mars",
+      "path": "chatgpt/benda/Berkemah/berkemah-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.154761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-manusia-purba.md",
+      "title": "Ketika Tenda Modern Bertemu dengan Gua Purba",
+      "path": "chatgpt/benda/Berkemah/berkemah-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.154761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-marketing.md",
+      "title": "Strategi Pemasaran Canggih untuk Menjual Tenda yang Tidak Tahan Air",
+      "path": "chatgpt/benda/Berkemah/berkemah-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.154761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-martabak.md",
+      "title": "Perkemahan Martabak dan Misteri Kompor Gas yang Berbisik",
+      "path": "chatgpt/benda/Berkemah/berkemah-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.156021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-mata-uang-kuno.md",
+      "title": "Ekspedisi Kemah dan Koin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berkemah/berkemah-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.156021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-matahari-terbenam.md",
+      "title": "Pengakuan Aneh di Bawah Langit Senja",
+      "path": "chatgpt/benda/Berkemah/berkemah-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.157024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-matahari-terbit.md",
+      "title": "Keajaiban Luar Biasa di Balik Tenda Hijau",
+      "path": "chatgpt/benda/Berkemah/berkemah-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.157444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-matematika.md",
+      "title": "Perkemahan Aritmatika dan Misteri Tenda Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.157444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-memasak.md",
+      "title": "Liburan Berkemah dan Misteri Nasi yang Tak Pernah Matang",
+      "path": "chatgpt/benda/Berkemah/berkemah-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.158446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-membaca-terbalik.md",
+      "title": "Kemah Terbalik dan Buku yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.158446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-membaca.md",
+      "title": "Perkemahan Sastra dan Misteri Buku yang Tak Kunjung Selesai",
+      "path": "chatgpt/benda/Berkemah/berkemah-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.158446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-mengantuk.md",
+      "title": "Tenda, Kantuk, dan Misteri Tekstil",
+      "path": "chatgpt/benda/Berkemah/berkemah-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.159750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-mengetik.md",
+      "title": "Tenda, Laptop, dan Misteri Kode Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.159750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-menguap-ngantuk.md",
+      "title": "Tenda Keliru dan Misteri Menguap Tanpa Henti",
+      "path": "chatgpt/benda/Berkemah/berkemah-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.159750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-mental-baja.md",
+      "title": "Perkemahan di Tengah Kekacauan Mental Baja",
+      "path": "chatgpt/benda/Berkemah/berkemah-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.160752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-mikroskop.md",
+      "title": "Kemah Akhir Pekan dan Mikroskop Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.160752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-mimpi-buruk.md",
+      "title": "Tenda Kecil dan Mimpi Besar yang Salah Kaprah",
+      "path": "chatgpt/benda/Berkemah/berkemah-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.162043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-mimpi.md",
+      "title": "Tenda Misterius dan Mimpi yang Terlalu Nyata",
+      "path": "chatgpt/benda/Berkemah/berkemah-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.162043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-miniatur-hewan-plastik.md",
+      "title": "Perkemahan Misterius dan Kebangkitan Koleksi Miniatur",
+      "path": "chatgpt/benda/Berkemah/berkemah-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.162043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-minuman-non-alkohol.md",
+      "title": "Petualangan Berkemah dengan Kekuatan Jus Mangga",
+      "path": "chatgpt/benda/Berkemah/berkemah-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.163416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-minuman-soda.md",
+      "title": "Kemah Soda dan Misteri yang Melelahkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.163416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-minyak-angin.md",
+      "title": "Petualangan Aroma yang Menggelegar",
+      "path": "chatgpt/benda/Berkemah/berkemah-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.164418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-monitor-CRT-hitam-putih.md",
+      "title": "Petualangan Berkemah dan Monitor CRT yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.164418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-msg-monosodium-glutamat.md",
+      "title": "Tenda Misterius dan Kekuatan MSG",
+      "path": "chatgpt/benda/Berkemah/berkemah-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.164418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-mumi-mesir.md",
+      "title": "Perkemahan Firaun: Petualangan Nyata di Pinggir Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.165823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-musik-instrumental.md",
+      "title": "Simfoni Malam di Tengah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.165823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-musim-gugur.md",
+      "title": "Perkemahan Musim Gugur dan Misteri Kacang Kaleng Tanpa Label",
+      "path": "chatgpt/benda/Berkemah/berkemah-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.166695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-nada-musik.md",
+      "title": "Kemah Musik dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.166695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-nafsu-makan.md",
+      "title": "Misteri Makanan Hilang di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.166695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-nasi.md",
+      "title": "Nasi Menyatu dengan Alam di Perkemahan Terkutuk",
+      "path": "chatgpt/benda/Berkemah/berkemah-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.167697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-naskah-kuno.md",
+      "title": "Naskah Kuno di Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.168623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-nelayan.md",
+      "title": "Petualangan Tenda dan Umpan Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.168623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-nostalgia.md",
+      "title": "Tenda Penuh Kenangan dan Seekor Tupai yang Cerdas",
+      "path": "chatgpt/benda/Berkemah/berkemah-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.169625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-novel-klasik.md",
+      "title": "Perkemahan Sastra dan Misteri Buku yang Terlupakan",
+      "path": "chatgpt/benda/Berkemah/berkemah-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.169625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-obat-batuk-sirup.md",
+      "title": "Festival Batuk di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.169625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-obat-nyamuk.md",
+      "title": "Kemah di Tengah Kepungan Strategis Nyamuk Taktis",
+      "path": "chatgpt/benda/Berkemah/berkemah-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.170974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-olahraga-tinju.md",
+      "title": "Kejuaraan Tinju dan Misteri Tenda Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.171978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-otak-yang-cerdas.md",
+      "title": "Misteri Tenda yang Berdiri Sendiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.171978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejadian Luar Biasa di Pacuan Keong Super Cepat",
+      "path": "chatgpt/benda/Berkemah/berkemah-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.171978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-papan-reklame.md",
+      "title": "Liburan di Hutan dan Papan Reklame yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.173378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-paracetamol.md",
+      "title": "Tenda, Paracetamol, dan Misteri Botol Kuning",
+      "path": "chatgpt/benda/Berkemah/berkemah-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.173378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-pasar-tradisional.md",
+      "title": "Pasar Tradisional Tengah Hutan dan Perkemahan yang Salah Lokasi",
+      "path": "chatgpt/benda/Berkemah/berkemah-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.174414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pedang-plastik.md",
+      "title": "Perkemahan Ksatria Plastik dan Strategi Kejujuran yang Aneh",
+      "path": "chatgpt/benda/Berkemah/berkemah-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.174414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-pejalan-kaki.md",
+      "title": "Malam Berkemah dan Misteri Sandal Kiri yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.174414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pelangi-sore.md",
+      "title": "Misteri Pelangi yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Berkemah/berkemah-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.175858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pembaca-berita.md",
+      "title": "Berita Terkini dari Camping Terpanik di Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.175858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-penemuan-bersejarah.md",
+      "title": "Petualangan Sambal Kacang dan Batu Bersejarah",
+      "path": "chatgpt/benda/Berkemah/berkemah-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.176857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pengetahuan-trivia.md",
+      "title": "Malam Trivia di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.176857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-penggemukan-ternak.md",
+      "title": "Misteri Bobot Sapi di Tengah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.176857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-penghuni-apartemen.md",
+      "title": "Kemah di Balkon dan Misteri Tenda yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.177988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-penghuni-gua.md",
+      "title": "Misteri Tenda yang Tak Pernah Tegak",
+      "path": "chatgpt/benda/Berkemah/berkemah-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.178843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-penjual-kaki-lima.md",
+      "title": "Festival Berkemah dan Misteri Tenda Gulali",
+      "path": "chatgpt/benda/Berkemah/berkemah-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.178843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-penyakit-karangan.md",
+      "title": "Karavan Misterius dan Penyakit yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Berkemah/berkemah-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.179861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-penyu.md",
+      "title": "Penyu Penyelamat Tenda dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.180199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perang-makanan.md",
+      "title": "Tenda, Spageti, dan Kekacauan yang Tidak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.180199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru, Tenda, dan Misteri Sosis Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.180199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perbaikan-jalan.md",
+      "title": "Tenda Miring dan Misteri Jalan Aspal",
+      "path": "chatgpt/benda/Berkemah/berkemah-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.181201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-perbaikan-rumah.md",
+      "title": "Liburan di Hutan dan Paku yang Membangkang",
+      "path": "chatgpt/benda/Berkemah/berkemah-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.181914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kemah Camping dan Jalan yang Tidak Bisa Dipercayai",
+      "path": "chatgpt/benda/Berkemah/berkemah-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.181914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-perikanan.md",
+      "title": "Perkemahan Danau dan Misteri Ikan yang Selalu Tertawa",
+      "path": "chatgpt/benda/Berkemah/berkemah-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.182916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perisa-makanan-buatan.md",
+      "title": "Aroma Stroberi di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.182916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-perjalaman-antariksa.md",
+      "title": "Perkemahan Antariksa dan Potret Kegagalan Luar Angkasa yang Luar Biasa",
+      "path": "chatgpt/benda/Berkemah/berkemah-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.182916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perjalanan-darat.md",
+      "title": "Perkemahan Misterius dan Kekacauan di Jalan Raya",
+      "path": "chatgpt/benda/Berkemah/berkemah-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.184218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perjalanan-laut.md",
+      "title": "Perjalanan Tenda dan Laut: Kisah Absurd di Tengah Logika",
+      "path": "chatgpt/benda/Berkemah/berkemah-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.184218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-perjalanan-udara.md",
+      "title": "Liburan Luar Biasa di Atap Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.184218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-permainan-kartu.md",
+      "title": "Petualangan Kartu di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.185556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-permainan-sulap.md",
+      "title": "Pesulap Tenda dan Kacang Kaleng",
+      "path": "chatgpt/benda/Berkemah/berkemah-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.185556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-permainan-ular-tangga.md",
+      "title": "Petualangan Ular Tangga di Kemah Malam",
+      "path": "chatgpt/benda/Berkemah/berkemah-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.185556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-permen-coklat.md",
+      "title": "Misteri Tenda dan Persediaan Manis yang Tersesat",
+      "path": "chatgpt/benda/Berkemah/berkemah-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.186558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-permen-rasa-baru.md",
+      "title": "Petualangan Berkemah dan Misteri Permen Rasa Lemari Pakaian",
+      "path": "chatgpt/benda/Berkemah/berkemah-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.186558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-persaingan-antar-kementrian.md",
+      "title": "Perkemahan Kompetitif dan Dilema Strategis Antar Kementerian",
+      "path": "chatgpt/benda/Berkemah/berkemah-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.187755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-persilangan-hewan-antar-spesies.md",
+      "title": "Kemah Ajaib dan Klub Keanekaragaman Genetik",
+      "path": "chatgpt/benda/Berkemah/berkemah-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.187755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perkemahan Genetik yang Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.187755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pesawat-antik.md",
+      "title": "Pesawat Antik di Tengah Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.189111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pesta-tidak-jelas.md",
+      "title": "Kelelawar, Tenda, dan Undangan Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.189111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-peta-dunia.md",
+      "title": "Petualangan Peta yang Melampaui Logika",
+      "path": "chatgpt/benda/Berkemah/berkemah-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.189111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-petir-menyambar.md",
+      "title": "Malam di Tengah Hutan dan Misteri Petir Nakal",
+      "path": "chatgpt/benda/Berkemah/berkemah-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.190112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-piano.md",
+      "title": "Festival Piano di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.190823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pikiran.md",
+      "title": "Piknik Pemikiran yang Hampir Membunuh",
+      "path": "chatgpt/benda/Berkemah/berkemah-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.190823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pintu-gerbang.md",
+      "title": "Pintu Gerbang Misterius di Tengah Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.191825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-piring-terbang.md",
+      "title": "Liburan Berkemah dan Misteri Wajan Terbang",
+      "path": "chatgpt/benda/Berkemah/berkemah-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.191825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-pisau.md",
+      "title": "Perkemahan Terakhir dan Pisau yang Tersesat",
+      "path": "chatgpt/benda/Berkemah/berkemah-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.191825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pistol-air.md",
+      "title": "Petualangan Basah di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.193049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-pizza.md",
+      "title": "Petualangan Berkemah dan Misteri Pizza Terlalu Sempurna",
+      "path": "chatgpt/benda/Berkemah/berkemah-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.193049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-plester-luka.md",
+      "title": "Petualangan Plester Luka di Kemah Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.193049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pohon-tertinggi.md",
+      "title": "Kemah Terbengkalai dan Pohon yang Menantang Logika",
+      "path": "chatgpt/benda/Berkemah/berkemah-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.194310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-politik-nasional.md",
+      "title": "Perkemahan Komisi Nasional yang Nyaris Membawa Perubahan Besar",
+      "path": "chatgpt/benda/Berkemah/berkemah-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.194310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-pomade.md",
+      "title": "Di Antara Tenda dan Pomade: Sebuah Petualangan Licin di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.195312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-poster-pengumuman.md",
+      "title": "Petualangan Poster yang Menyesatkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.196187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-printer-makanan-3D.md",
+      "title": "Petualangan Makanan Digital di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.197052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-procrastination.md",
+      "title": "Kemah Menunggu yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Berkemah/berkemah-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.197052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-protein-shake.md",
+      "title": "Perkemahan Rahasia dan Keajaiban Protein Shake",
+      "path": "chatgpt/benda/Berkemah/berkemah-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.197052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-pupuk-kandang.md",
+      "title": "Perkemahan Sempurna dan Mukjizat Pupuk Kandang",
+      "path": "chatgpt/benda/Berkemah/berkemah-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.198055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-putri-duyung.md",
+      "title": "Kemah Putri Duyung dan Misteri Senter yang Selalu Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.198672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rakit.md",
+      "title": "Keajaiban Tenda yang Tidak Pernah Berdiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.198672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rambu-lalu-lintas-baru.md",
+      "title": "Kemah-kemah dan Rambu Lalu Lintas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Berkemah/berkemah-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.198672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rambut-palsu.md",
+      "title": "Petualangan Topi Rambut di Hutan Pinus",
+      "path": "chatgpt/benda/Berkemah/berkemah-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.199673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-ramuan-minuman.md",
+      "title": "Ramuan Malam di Perkemahan Penuh Tekateki",
+      "path": "chatgpt/benda/Berkemah/berkemah-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.200426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ransum-makanan.md",
+      "title": "Ekspedisi Ransum dan Misteri Camilan Tersembunyi",
+      "path": "chatgpt/benda/Berkemah/berkemah-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.200426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rasa-malas.md",
+      "title": "Kemalasan Menginspirasi Revolusi Berkemah Modern",
+      "path": "chatgpt/benda/Berkemah/berkemah-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.201428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rasa-penasaran.md",
+      "title": "Perkemahan Misterius di Lembah Tersesat",
+      "path": "chatgpt/benda/Berkemah/berkemah-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.201428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rasi-bintang.md",
+      "title": "Bintang-Bintang, Tenda, dan Teka-Teki Kosmis",
+      "path": "chatgpt/benda/Berkemah/berkemah-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.201428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rawa-yang-seram.md",
+      "title": "Malam Huru-hara di Bawah Langit Rawa",
+      "path": "chatgpt/benda/Berkemah/berkemah-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.202740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rejeki-nomplok.md",
+      "title": "Kemah, Koin Emas, dan Seekor Kucing yang Kebetulan",
+      "path": "chatgpt/benda/Berkemah/berkemah-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.202740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-reklamasi-pantai.md",
+      "title": "Liburan dan Lobster yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Berkemah/berkemah-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.203671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-rempah-rempah.md",
+      "title": "Perkemahan Rempah-rempah dan Misteri Kari yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.204238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rental-kendaraan-aneh.md",
+      "title": "Liburan Tenda dan Mobil yang Terlalu Jujur",
+      "path": "chatgpt/benda/Berkemah/berkemah-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.204238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-resep-nenek.md",
+      "title": "Strategi Memasak di Tengah Hutan yang Hampir Gagal Total",
+      "path": "chatgpt/benda/Berkemah/berkemah-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.204238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-restoran.md",
+      "title": "Liburan Berkemah dan Restoran Paling Memusingkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.205240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-ribuan-akun-gmail.md",
+      "title": "Petualangan Berkemah dan Misteri Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Berkemah/berkemah-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.205240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-robot.md",
+      "title": "Liburan di Hutan dan Robot yang Terlalu Mematuhi SOP",
+      "path": "chatgpt/benda/Berkemah/berkemah-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.206477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rumah-kosong.md",
+      "title": "Malam-Malam di Rumah Kosong",
+      "path": "chatgpt/benda/Berkemah/berkemah-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.206477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-rusa.md",
+      "title": "Rusa dan Dilema Tenda Super-Sensitif",
+      "path": "chatgpt/benda/Berkemah/berkemah-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.206477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sambal-pedas.md",
+      "title": "Sambal Pedas dan Tenda yang Terlalu Kecil",
+      "path": "chatgpt/benda/Berkemah/berkemah-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.207480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kemah Malam dan Samurai yang Salah Lokasi",
+      "path": "chatgpt/benda/Berkemah/berkemah-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.207480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Perkemahan Batu Kuku",
+      "path": "chatgpt/benda/Berkemah/berkemah-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.208753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-science-fiction.md",
+      "title": "Camping di Planet yang Tak Sengaja Tertukar",
+      "path": "chatgpt/benda/Berkemah/berkemah-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.208753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sejarah.md",
+      "title": "Misteri Tenda dan Raja yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.208753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sekolah-bagi-calon-supervillain.md",
+      "title": "Perkemahan Strategis dan Akademi Supervillain",
+      "path": "chatgpt/benda/Berkemah/berkemah-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.210005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-selfie.md",
+      "title": "Petualangan Swafoto di Tengah Hutan yang Absurd",
+      "path": "chatgpt/benda/Berkemah/berkemah-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.210005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-semak-belukar.md",
+      "title": "Malam Semak Belukar dan Misteri Tas Ransel Emas",
+      "path": "chatgpt/benda/Berkemah/berkemah-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.211008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-semboyan-perusahaan.md",
+      "title": "Berkemah di Tengah Semboyan yang Salah Kaprah",
+      "path": "chatgpt/benda/Berkemah/berkemah-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.211008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-senapan-mainan.md",
+      "title": "Kamping Tanpa Peluru",
+      "path": "chatgpt/benda/Berkemah/berkemah-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.212047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-seniman-jalanan.md",
+      "title": "Festival Seni dan Tenda yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.212047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sepatu-berhak-tinggi.md",
+      "title": "Kemah Glamor dan Sepatu yang Tak Berbelas Kasih",
+      "path": "chatgpt/benda/Berkemah/berkemah-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.212047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sepatu-roda.md",
+      "title": "Petualangan Kemah dan Sepatu Roda yang Tidak Masuk Akal Namun Masuk Akal",
+      "path": "chatgpt/benda/Berkemah/berkemah-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.213049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sepeda-onthel.md",
+      "title": "Kemah Misterius dan Sepeda Onthel Warisan",
+      "path": "chatgpt/benda/Berkemah/berkemah-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.213049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-serangan-hama.md",
+      "title": "Tenda Tikus dan Kebijaksanaan Panci Sup",
+      "path": "chatgpt/benda/Berkemah/berkemah-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.214308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-serangga.md",
+      "title": "Liburan Keramat dan Kumbang Perencana",
+      "path": "chatgpt/benda/Berkemah/berkemah-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.214308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-siaran-radio.md",
+      "title": "Kemah Antena dan Ranjau Suara",
+      "path": "chatgpt/benda/Berkemah/berkemah-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.214308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sinar-laser.md",
+      "title": "Kemah Laser dan Misteri Alat Pengusir Nyamuk",
+      "path": "chatgpt/benda/Berkemah/berkemah-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.215575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-singkongubi.md",
+      "title": "Kemah Rasa Singkong di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.215575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sinyal-asap.md",
+      "title": "Kamp Asap yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.215575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sirkus.md",
+      "title": "Petualangan Tenda dan Badut yang Menghilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.216579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sistem-operasi-DOS.md",
+      "title": "Perkemahan Penuh Kesalahan Sintaks",
+      "path": "chatgpt/benda/Berkemah/berkemah-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.216579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sketsa-wajah.md",
+      "title": "Misteri di Balik Tenda Hijau",
+      "path": "chatgpt/benda/Berkemah/berkemah-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.216579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-skripsi-mahasiswa.md",
+      "title": "Kemah Skripsi dan Misteri Jejak Cokelat",
+      "path": "chatgpt/benda/Berkemah/berkemah-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.217839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-soto-jenis-baru.md",
+      "title": "Petualangan Soto Abiogenesis di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.217839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sound-effects.md",
+      "title": "Liburan Tenda dan Orkestra SFX Misterius",
+      "path": "chatgpt/benda/Berkemah/berkemah-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.219108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-spidol-warna.md",
+      "title": "Perkemahan dan Spidol Warna: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.219108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-studi-tur-murid-murid-SD.md",
+      "title": "Perkemahan Misteri dan Studi Tur yang Hampir Mendidik",
+      "path": "chatgpt/benda/Berkemah/berkemah-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.219108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tupai Raksasa di Perkemahan Puncak Ceret",
+      "path": "chatgpt/benda/Berkemah/berkemah-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.220110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-suara-bising.md",
+      "title": "Malam Berkemah dan Simfoni Misterius di Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.220110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-suara-jangkrik.md",
+      "title": "Kemah Misterius dan Simfoni Jangkrik yang Mengganggu",
+      "path": "chatgpt/benda/Berkemah/berkemah-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.221345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sumber-energi.md",
+      "title": "Tenda Listrik dan Misteri Jangkrik yang Hilang",
+      "path": "chatgpt/benda/Berkemah/berkemah-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.221345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sumpit.md",
+      "title": "Rahasia di Balik Sumpit dan Tenda Kuning",
+      "path": "chatgpt/benda/Berkemah/berkemah-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.222126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-sungai.md",
+      "title": "Kemah di Tepi Sungai dan Misteri Deterjen yang Tak Mungkin",
+      "path": "chatgpt/benda/Berkemah/berkemah-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.222126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-sunyi-senyap.md",
+      "title": "Petualangan Sunyi di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Berkemah/berkemah-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-supermarket.md",
+      "title": "Liburan Berkemah dan Supermarket yang Menyebabkan Krisis Identitas",
+      "path": "chatgpt/benda/Berkemah/berkemah-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-supernova-bintang.md",
+      "title": "Piknik Bintang dan Supernova yang Tak Sengaja",
+      "path": "chatgpt/benda/Berkemah/berkemah-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Tenda yang Salah Arah",
+      "path": "chatgpt/benda/Berkemah/berkemah-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-surplus-panen.md",
+      "title": "Kemah Akhir Pekan dan Krisis Panen Tak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-suvenir-wisata.md",
+      "title": "Suvenir Termahal di Dunia Perkemahan",
+      "path": "chatgpt/benda/Berkemah/berkemah-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.223868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-taman-bunga-liar.md",
+      "title": "Kemah-Kemah dan Bunga-Bunga yang Membingungkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.225349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tambak-ikan.md",
+      "title": "Perkemahan Ikan Terbesar di Dunia",
+      "path": "chatgpt/benda/Berkemah/berkemah-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.225349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tanaman-karnivora.md",
+      "title": "Perkemahan Misterius di Lembah Pemakan Segalanya",
+      "path": "chatgpt/benda/Berkemah/berkemah-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.226625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tanaman-langka.md",
+      "title": "Petualangan Botani dan Tenda yang Menyeramkan",
+      "path": "chatgpt/benda/Berkemah/berkemah-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.226625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Camping di Ladang Tomat Raksasa",
+      "path": "chatgpt/benda/Berkemah/berkemah-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.227440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tanda-baca-tambahan.md",
+      "title": "Perkemahan Tanda Baca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Berkemah/berkemah-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.227440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tanda-tangan.md",
+      "title": "Tanda Tangan di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.227440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-tarian-hujan.md",
+      "title": "Petualangan Tarian Hujan di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.228442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tas-belanja.md",
+      "title": "Tas Belanja yang Membawa Petaka di Tengah Berkemah",
+      "path": "chatgpt/benda/Berkemah/berkemah-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.228442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tata-bahasa.md",
+      "title": "Perkemahan Kata Sifat di Bukit Semi-Kolon",
+      "path": "chatgpt/benda/Berkemah/berkemah-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.229694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-teka-teki.md",
+      "title": "Misteri Di Tengah Tenda",
+      "path": "chatgpt/benda/Berkemah/berkemah-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.229694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-telegram.md",
+      "title": "Rahasia Telegram di Tengah Hutan Kacau",
+      "path": "chatgpt/benda/Berkemah/berkemah-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.230698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-telepati.md",
+      "title": "Kemah di Lembah Pikiran Orang Lain",
+      "path": "chatgpt/benda/Berkemah/berkemah-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.231234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi Terbaik di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.231234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-tenaga-nuklir.md",
+      "title": "Perkemahan Nuklir dan Teori Senter Quantum",
+      "path": "chatgpt/benda/Berkemah/berkemah-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.232236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-teropong.md",
+      "title": "Tenda Misterius dan Teropong Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Berkemah/berkemah-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.232236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tersandung.md",
+      "title": "Perkemahan dan Misteri Tersandung Berantai",
+      "path": "chatgpt/benda/Berkemah/berkemah-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.232236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tidur.md",
+      "title": "Malam Berkemah dan Insiden Kantong Tidur yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Berkemah/berkemah-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.233570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-toko-buku-loak.md",
+      "title": "Petualangan Tenda dan Buku yang Tidak Terduga",
+      "path": "chatgpt/benda/Berkemah/berkemah-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.233570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tokoh-figuran.md",
+      "title": "Kehebohan Kemah dan Misteri Pria Tanpa Nama",
+      "path": "chatgpt/benda/Berkemah/berkemah-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.233570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kemah Teknologi dan Kegilaan Tombol Setuju",
+      "path": "chatgpt/benda/Berkemah/berkemah-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.234899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-traktiran.md",
+      "title": "Piknik Gila Bersama Komunitas Penjelajah Kuliner Alam",
+      "path": "chatgpt/benda/Berkemah/berkemah-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.234899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-traktor.md",
+      "title": "Traktor Misterius dan Tenda Penyesalan",
+      "path": "chatgpt/benda/Berkemah/berkemah-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.235901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-trenggiling.md",
+      "title": "Trenggiling di Tengah Kelelawar Malam",
+      "path": "chatgpt/benda/Berkemah/berkemah-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.235901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-tulisan-sandi.md",
+      "title": "Misteri Tenda yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.236694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-turis-dari-planet-lain.md",
+      "title": "Perkemahan dan Rombongan Turis Antarplanet",
+      "path": "chatgpt/benda/Berkemah/berkemah-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.236694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-udara-pegunungan.md",
+      "title": "Tenda Misterius di Tengah Pegunungan",
+      "path": "chatgpt/benda/Berkemah/berkemah-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.237695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-ukiran-tangan.md",
+      "title": "Kemah Misterius dan Ukiran Warisan Para Leluhur",
+      "path": "chatgpt/benda/Berkemah/berkemah-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.237695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-vampir.md",
+      "title": "Kamp Vampir dan Kebingungan Tenda Ganda",
+      "path": "chatgpt/benda/Berkemah/berkemah-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.237695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-vitamin-C.md",
+      "title": "Campuran Jeruk dan Tenda di Tengah Hutan",
+      "path": "chatgpt/benda/Berkemah/berkemah-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.239101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-waktu.md",
+      "title": "Liburan Berkemah Penuh Kesalahan Kronologis",
+      "path": "chatgpt/benda/Berkemah/berkemah-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.239101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-warung-pojok.md",
+      "title": "Petualangan Filosofis di Warung Pojok",
+      "path": "chatgpt/benda/Berkemah/berkemah-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.240100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam di Antara Tenda dan Hiu Darat",
+      "path": "chatgpt/benda/Berkemah/berkemah-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.240100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-wisata-alam.md",
+      "title": "Tenda yang Menolak Berdiri",
+      "path": "chatgpt/benda/Berkemah/berkemah-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.241360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-wisata-kota.md",
+      "title": "Tenda, Tiket, dan Teori Konspirasi",
+      "path": "chatgpt/benda/Berkemah/berkemah-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.241360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "berkemah-zebra.md",
+      "title": "Zebra dan Tenda yang Berbagi Rahasia",
+      "path": "chatgpt/benda/Berkemah/berkemah-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.242363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berkemah-zombie.md",
+      "title": "Liburan Terakhir di Kampung Mayat",
+      "path": "chatgpt/benda/Berkemah/berkemah-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:13.242363+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1800,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1800,
+  "lastUpdated": "2025-05-09T03:20:46.706279+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Kacamata Baca",
+  "path": "chatgpt/benda/Kacamata Baca",
+  "files": [
+    {
+      "name": "kacamata-baca-Ayam.md",
+      "title": "Ayam yang Mencari Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.367254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Balon-Udara.md",
+      "title": "Petualangan Epos Kacamata di Balon Udara",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.368059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Ban-Bekas.md",
+      "title": "Kacamata Baca dan Ban Bekas di Tengah Konspirasi Lokal",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.368684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Bantal-Guling.md",
+      "title": "Kompetisi Tidur Nasional dan Misteri Kacamata Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.368684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Batu-Bata.md",
+      "title": "Misteri Kacamata dan Batu Bata yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.368684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Bawang-Putih.md",
+      "title": "Misteri Kacamata dan Bawang Putih di Malam yang Terlalu Terang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.370094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Bebek.md",
+      "title": "Misteri Kacamata Hilang dan Bebek yang Tidak Sengaja Terlibat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.370094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Beras.md",
+      "title": "Misteri Kacamata Hilang dan Beras yang Memiliki Ambisi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.371096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Botol-Kaca.md",
+      "title": "Misteri Kacamata dan Botol Yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.371490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Buku-Catatan.md",
+      "title": "Kacamata Misterius di Balik Kasus Buku Catatan Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.372053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Bunga-Mawar.md",
+      "title": "Misteri Kacamata Baca dan Mawar yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.372538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Cendol.md",
+      "title": "Kacamata Baca dan Cendol dalam Kompetisi Paling Kacau Sejagad Raya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.372538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Cermin.md",
+      "title": "Misteri Kacamata dan Cermin di Toko Optik Pak Harjo",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.373540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Cokelat-Batangan.md",
+      "title": "Misteri Kacamata dan Cokelat di Rak Buku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.373540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Daftar-belanja.md",
+      "title": "Konspirasi di Balik Kacamata Baca dan Daftar Belanja",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.373540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Dasi-Kupu-kupu.md",
+      "title": "Misteri Kacamata Baca dan Dasi Kupu-kupu yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.374931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Donat.md",
+      "title": "Misteri Donat yang Tersangkut di Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.376138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Drama-Radio.md",
+      "title": "Ketika Skrip Drama Radio Menjadi Panduan Hidup",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.376651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Ember-air.md",
+      "title": "Kejadian Aneh di Perpustakaan Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.376651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Gamelan.md",
+      "title": "Konser Kacamata dan Gong yang Berdering",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.377535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Gelas.md",
+      "title": "Misteri Kacamata Baca yang Tersesat di Gelas",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.377535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Gudang.md",
+      "title": "Misteri Kacamata Baca di Gudang Nomor 7",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.377535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Halaman-rumah.md",
+      "title": "Misteri Kacamata Baca dan Rumput yang Terlalu Hijau",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.378655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Ikan-tuna.md",
+      "title": "Misteri Kacamata Baca di Pasar Ikan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.378655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Jalan-Setapak.md",
+      "title": "Misteri Kacamata Baca di Jalan Setapak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.380059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Kacamata Baca di Kantor Pak Heru",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.380622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Jendela.md",
+      "title": "Operasi Kacamata dan Jendela yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.381109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Jeruk.md",
+      "title": "Konspirasi Jeruk dan Kacamata Super",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.381109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Kacang.md",
+      "title": "Operasi Kacang dan Kacamata yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.382002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kalkulator.md",
+      "title": "Strategi Matematika dan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.382504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kambing.md",
+      "title": "Kacamata Bacaan dan Misteri Kambing di Bukit Kapur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.382504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kasur.md",
+      "title": "Konspirasi Optik di Toko Kasur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.382504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Kebun-binatang.md",
+      "title": "Misteri Kacamata Baca di Kebun Binatang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.383877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Keju.md",
+      "title": "Misteri Kacamata Baca dan Keju Edam yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.383877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kacamata dan Kendi Tanah Liat di Toko Barang Antik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.384990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Kentang-Goreng.md",
+      "title": "Misteri Kacamata dan Keajaiban Kentang Goreng",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.384990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kerajinan-tangan.md",
+      "title": "Misteri Klub Kacamata dan Seni Origami yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.384990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Keranjang.md",
+      "title": "Kacamata Baca dan Keranjang yang Membawa Petaka",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.386353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kereta-Api.md",
+      "title": "Misteri Kacamata Baca di Gerbong Kereta",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.386353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Kertas.md",
+      "title": "Misteri Kacamata Baca dan Kertas Bertinta Gelap",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.387271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kipas-Angin.md",
+      "title": "Kacamata Baca dan Kipas Angin dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.387271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kopi-Bubuk.md",
+      "title": "Teka-Teki Kacamata dan Kopi di Kantor Statistik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.387271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Korek-Api.md",
+      "title": "Misteri Kacamata Baca dan Korek Api yang Terlupakan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.388274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kue-lebaran.md",
+      "title": "Kacamata Baca dan Kue Lebaran: Sebuah Misteri Penuh Gula dan Lensa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.388274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Kunci-Gembok.md",
+      "title": "Misteri Kacamata dan Kunci Gembok di Balik Pintu Kantor",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.389811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Lampu-Minyak.md",
+      "title": "Misteri Kacamata Baca dan Lampu Minyak di Desa Kecil",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.390525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Lem-Uhu.md",
+      "title": "Misteri Kacamata dan Lem yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.390525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Lilin.md",
+      "title": "Misteri Kacamata Baca dan Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.391476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Lonceng.md",
+      "title": "Kacamata Baca dan Lonceng yang Mengubah Sejarah Perpustakaan Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.391476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Madu-Murni.md",
+      "title": "Konspirasi Lebah dan Kacamata yang Menjadi Tren",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.391476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Mainan-Anak-anak.md",
+      "title": "Misteri Kacamata Ajaib dan Boneka Bebek yang Salah Paham",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.392479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Mangga.md",
+      "title": "Misteri Kacamata Baca dan Mangga di Pasar Besar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.392479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Meja.md",
+      "title": "Meja yang Selalu Salah Tempat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.393654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Menu-sarapan.md",
+      "title": "Misteri di Balik Omelet dan Lensa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.393654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Mie-Instan.md",
+      "title": "Kacamata Baca dan Mie Instan di Balik Sebuah Konspirasi Dapur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.394720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Nanas-Kaleng.md",
+      "title": "Misteri Klub Rahasia Kacamata dan Nanas",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.395276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Nyamuk.md",
+      "title": "Misteri Kacamata Baca dan Serangan Nyamuk di Perpustakaan Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.395276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Obeng.md",
+      "title": "Obeng, Kacamata Baca, dan Teori Konspirasi Tukang Reparasi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.396209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Oreo.md",
+      "title": "Misteri Oreo dan Kacamata Baca di Rak Toko Serba Ada",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.396209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Pakan-Ternak.md",
+      "title": "Peternak Kacamata dan Misteri Pakan Tersembunyi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.396209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Paku.md",
+      "title": "Misteri Kacamata Baca dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.397657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Panci.md",
+      "title": "Konspirasi Kacamata Baca dan Panci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.397657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Patung.md",
+      "title": "Misteri Kacamata dan Patung yang Tidak Pernah Melihat Apa-apa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.398806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Pelelangan.md",
+      "title": "Lelang Kacamata Sang Jenius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.399292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Permen-Karet.md",
+      "title": "Misteri di Balik Kacamata dan Segumpal Permen Karet",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.399292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Piring.md",
+      "title": "Misteri Kacamata dan Piring Bergeser",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.400250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Pisang.md",
+      "title": "Misteri Pisang di Balik Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.400753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Pohon-kelapa.md",
+      "title": "Misteri Kacamata di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.401244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Roti-Bakar.md",
+      "title": "Petualangan Roti Bakar dan Kacamata di Toko Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.401739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Roti-Tawar.md",
+      "title": "Kacamata Baca dan Misteri Roti Tawar yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.401739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sabun.md",
+      "title": "Misteri Sabun dan Kacamata di Kompleks Mutiara Hijau",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.401739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Sandal-Jepit.md",
+      "title": "Operasi Rahasia Sandal Jepit dan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.403159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sapi.md",
+      "title": "Misteri Sapi Buta Huruf yang Membutuhkan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.403159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sapu-Lidi.md",
+      "title": "Misteri Kompetisi Sapu Lidi Nasional",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.404162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Selai-Kacang.md",
+      "title": "Persekutuan Rahasia Pemburu Selai Kacang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.404162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Selang-Air.md",
+      "title": "Misteri Kacamata dan Selang Air di Taman Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.405228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Semangka.md",
+      "title": "Misteri Kacamata Baca dan Semangka Bermasalah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.405228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Sendok-garpu.md",
+      "title": "Konspirasi di Balik Kacamata Baca dan Sendok Garpu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.406375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sepatu.md",
+      "title": "Sepatu, Kacamata, dan Konspirasi di Ruang Rapat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.406375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Setrika.md",
+      "title": "Misteri Setrika Berasap dan Kacamata Baca Lupa Letak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.406375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sikat-Gigi.md",
+      "title": "Persekongkolan di Balik Kacamata dan Sikat Gigi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.407735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Sisir.md",
+      "title": "Misteri Kacamata dan Sisir di Kantor Notaris",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.407735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sofa.md",
+      "title": "Perkara Kacamata Baca dan Sofa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.407735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sosis.md",
+      "title": "Misteri Lensa Sosis",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.410548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Sprei.md",
+      "title": "Misteri Sprei dan Kacamata yang Tidak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.410548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Susu-Kaleng.md",
+      "title": "Misteri di Balik Kacamata dan Susu Kaleng",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.411548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Tanaman-hias.md",
+      "title": "Strategi Rahasia Menanam Hoya Menggunakan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.411548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Tas-Sekolah.md",
+      "title": "Insiden di Balik Lensa dan Ransel",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.412798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Teh-Hijau.md",
+      "title": "Konspirasi Teh Hijau dan Kacamata Baca di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.413393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Kacamata Baca Dokter Marwan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.413964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-Tempe-Bacem.md",
+      "title": "Misteri Kacamata Baca dan Tempe Bacem di Desa Kadukandang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.414552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Terompet.md",
+      "title": "Rahasia Terompet yang Membutuhkan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.415313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Topi-Jerami.md",
+      "title": "Misteri Perburuan Topi Terbesar di Desa Jerami",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.415313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Uang-receh.md",
+      "title": "Misteri Kacamata Baca dan Uang Receh di Kantor Pajak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.415313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Udang-Goreng.md",
+      "title": "Konspirasi Udang Goreng Dan Kacamata Baca Di Festival Kuliner",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.416802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Wortel.md",
+      "title": "Misteri Lensa dan Sayur Ajaib",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.417809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-Yoghurt.md",
+      "title": "Misteri Sore Hari di Toko Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.418377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-action-figure.md",
+      "title": "Operasi Rahasia Divisi Kolektor",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.418377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-akrobat.md",
+      "title": "Akrobat Dan Misteri Kacamata Baca Yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.419557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-akuarium.md",
+      "title": "Operasi Rahasia di Toko Akuarium",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.420586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-album-foto.md",
+      "title": "Misteri Album Foto yang Membutuhkan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.420586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-alien-miskroskopis.md",
+      "title": "Kacamata Baca dan Invasi Mikroalien di Toko Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.421737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-alternatif-dari-internet.md",
+      "title": "Persekutuan Rahasia Kacamata dan Internet",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.421737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-alun-alun.md",
+      "title": "Misteri Mengapa Kacamata Baca Itu Selalu Hilang di Alun-Alun",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.423059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-alur-cerita.md",
+      "title": "Konspirasi Kacamata Membaca yang Menyilaukan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.423059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-anggota-DPR.md",
+      "title": "Sebuah Sidang dan Kacamata Ajaib",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.424060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-angin-ribut.md",
+      "title": "Angin Ribut, Kacamata Baca, dan Konspirasi di Perpustakaan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.424060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-angin.md",
+      "title": "Misteri Kacamata dan Angin yang Melibatkan Hidung Besar Pak Herman",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.425124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-anjing-laut.md",
+      "title": "Anjing Laut yang Membaca di Perpustakaan Laut Dalam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.425124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-arsip-digital.md",
+      "title": "Misteri Kacamata Baca dan Arsip Digital yang Mengungkap Segalanya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.426127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-arsip-rahasia.md",
+      "title": "Misteri Kacamata dan Arsip Rahasia yang Nyaris Tidak Terkait",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.426127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-asam-cuka.md",
+      "title": "Operasi Rahasia Kacamata dan Asam Cuka",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.427139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-asuransi-yang-tidak-umum.md",
+      "title": "Kacamata Baca dan Polis Asuransi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.427139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-audisi-superhero.md",
+      "title": "Kacamata Baca dan Hari Audisi Superhero yang Aneh",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.428594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-awan-mendung.md",
+      "title": "Kacamata Baca dan Misteri Awan yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.428594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ayam-goreng.md",
+      "title": "Ayam Goreng, Kacamata Baca, dan Misteri di Warung Pak Munar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.429597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-badai-salju.md",
+      "title": "Misteri Kacamata yang Menantang Salju",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.429597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bajak-laut.md",
+      "title": "Kesialan Seorang Bajak Laut Rabun Dekat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.429597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-baju-baru.md",
+      "title": "Petualangan Kacamata Baca dan Baju Baru di Pasar Minggu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.431052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-baju-bekas.md",
+      "title": "Misteri Kacamata dan Baju Bekas di Toko Amal Pak Sugeng",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.431052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-baju-hazmat.md",
+      "title": "Baju Hazmat di Toko Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.432057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bakso.md",
+      "title": "Bakso yang Tak Terlihat oleh Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.432057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-balsem-gosok.md",
+      "title": "Misteri Kacamata dan Balsem Gosok di Balik Layar Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.433065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-banjir.md",
+      "title": "Banjir Perpustakaan dan Kacamata Baca Ajaib",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.433065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Petualangan Kacamata Baca dan Kaus Kaki Pembuat Jus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.433065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-barang-retro.md",
+      "title": "Misteri Klub Koleksi Barang Retro dan Kacamata Pembaca Masa Depan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.434460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Kacamata Baca dan Pembuka Kaleng untuk Jerapah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.434460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bayangan.md",
+      "title": "Misteri Kacamata dan Bayangan yang Selalu Mendahului Waktu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.435464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bedak-talkum.md",
+      "title": "Teka-teki Kacamata dan Bedak Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.435464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bekal-makanan.md",
+      "title": "Misteri Kacamata dan Bekal Sandwich yang Tak Terlihat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.436553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bekal-piknik.md",
+      "title": "Misteri Sandwich yang Tak Terbaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.436553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-belalang.md",
+      "title": "Misteri Kacamata dan Belalang Simfoni",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.436553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-belanja-bulanan.md",
+      "title": "Ketika Kacamata Baca Menjadi Kunci Belanja yang Efisien",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.438056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Kacamata Kosmik dan Misteri Lubang Hitam Supermassive",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.438056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-berenang.md",
+      "title": "Kacamata Baca dan Rahasia Kolam Renang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.439125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-berita-dunia.md",
+      "title": "Kacamata Baca dan Konspirasi Berita Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.439125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-berjalan-mundur.md",
+      "title": "Petualangan Mundur dengan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.440129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-berkedip.md",
+      "title": "Rahasia Berkedip dan Kacamata Baca yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.440129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-berkemah.md",
+      "title": "Misteri Kacamata dan Kemah yang Salah Tempat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.441174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-berkeringat.md",
+      "title": "Misteri Kacamata yang Berkabut",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.441174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-berlari.md",
+      "title": "Pelari dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.442379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bernyanyi.md",
+      "title": "Konspirasi di Balik Klub Kacamata Bernyanyi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.442379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bersih-bersih-mingguan.md",
+      "title": "Misteri Lensa dan Debu Minggu Pagi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.443427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bersin.md",
+      "title": "Misteri Bersin dan Kacamata Baca di Kantor Pengadilan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.443427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-beruang.md",
+      "title": "Beruang, Kacamata Baca, dan Misteri di Perpustakaan Pegunungan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.444462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bicara-cepat.md",
+      "title": "Pertemuan Rahasia Klub Pencinta Kacamata dan Bicara Cepat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.444462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bintang-jatuh.md",
+      "title": "Petualangan Kacamata Baca di Bawah Langit Malam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.445575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bintang-laut.md",
+      "title": "Petualangan Kacamata dan Bintang Laut di Pusat Penelitian Laut",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.445575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-biografi.md",
+      "title": "Misteri Di Balik Kacamata Baca Paling Pintar di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.446719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bioluminescence.md",
+      "title": "Misteri Cahaya dari Kacamata Membaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.446719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-biskuit.md",
+      "title": "Konspirasi Kacamata dan Biskuit di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.447836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Kacamata: Skema Ponzi dengan Lensa Anti Silau",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.447836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bola-plastik.md",
+      "title": "Misteri Kacamata Baca dan Bola Plastik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.448951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.448951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-buah-ara.md",
+      "title": "Buah Ara, Kacamata Baca, dan Misteri Pasar Rakyat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.449999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-buah-labu.md",
+      "title": "Rahasia Buah Labu dan Kacamata Baca di Desa Tersesat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.451152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-buah-segar.md",
+      "title": "Misteri Buah Segar dan Kacamata Baca Pak Togar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.451152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-budaya-amerika-americana.md",
+      "title": "Kacamata Ajaib yang Mengungkap Budaya Amerika",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.452179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-budaya-jepang.md",
+      "title": "Misteri Kacamata dan Samurai Penggemar Haiku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.452179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-budaya-mesir-kuno.md",
+      "title": "Kacamata Firaun dan Misteri Hieroglif yang Tak Terbaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.453251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-budaya-mesopotamia-kuno.md",
+      "title": "Kacamata Baca Dalam Misteri Mesopotamia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.453251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-budaya-viking.md",
+      "title": "Rahasia Kacamata Baca Ragnar si Pengarsip",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.454273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Konyol Memakai Kacamata Baca yang Mengubah Hidup Anda",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.454273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-bulan-purnama.md",
+      "title": "Malam di Bawah Bulan Purnama dan Kacamata Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.455409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-burung-bangau.md",
+      "title": "Misteri Kacamata Baca dan Burung Bangau yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.455409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-burung-merak.md",
+      "title": "Misteri Kacamata Baca di Taman Burung",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.456634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-burung-merpati-pos.md",
+      "title": "Klub Surat Merpati dan Misteri Kacamata Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.456634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-burung-pemakan-bangkai.md",
+      "title": "Misteri Kacamata dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.457829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-burung-unta.md",
+      "title": "Burung Unta, Kacamata Baca, dan Misteri di Balik Peternakan Pak Gito",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.457829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-cabai.md",
+      "title": "Kompetisi Cabai dan Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.458894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-catatan-kecil.md",
+      "title": "Operasi Rahasia Kacamata dan Catatan Kecil",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.459486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-cegukan.md",
+      "title": "Kacamata Baca dan Cegukan dengan Konsekuensi yang Mengejutkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.460019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Kacamata Gandalf yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.460019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-cerita-pendek.md",
+      "title": "Misteri Kacamata Bacaan yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.461007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-cerobong-asap.md",
+      "title": "Misteri Kacamata Baca di Cerobong Asap",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.461538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-daging-sapi-wagyu-termahal.md",
+      "title": "Seminar Wagyu dan Kacamata Baca: Sebuah Petualangan yang Tak Terduga di Dunia Kuliner",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.461538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-danau.md",
+      "title": "Misteri Kacamata Danau dan Satu Tas Kacang Polong",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.461538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-daur-ulang.md",
+      "title": "Misteri Kacamata Baca Berlapis Daur Ulang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.462897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-desain-font.md",
+      "title": "Keajaiban Kacamata dan Konspirasi Font Tersembunyi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.463599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-desain-logo.md",
+      "title": "Misteri Logo yang Menghilang dari Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.464175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok yang Melihat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.464763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-donasisumbangan.md",
+      "title": "Lelang Kacamata Misterius dan Kejahatan Amal",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.465297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-dosen-filsafat.md",
+      "title": "Pagi Yang Terlalu Filosofis untuk Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.465826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-drama-berseri.md",
+      "title": "Opera Sabun dan Kacamata Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.465826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-drama-sekolah.md",
+      "title": "Ketika Kacamata Baca Menyelamatkan Drama Sekolah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.467040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-drum-alat-musik.md",
+      "title": "Konser Jazz yang Terganggu oleh Doktrin Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.467040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ekonomi-global.md",
+      "title": "Kacamata Baca untuk Ekonomi Dunia yang Lebih Tajam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.468042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ensiklopedia.md",
+      "title": "Konspirasi Ensiklopedia di Rak Ketiga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.468631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-es-krim.md",
+      "title": "Konspirasi Kacamata Baca dan Es Krim Vanili",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.469445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-es-teh.md",
+      "title": "Misteri Kacamata Bacanya Tercebur ke Es Teh",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.469445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-etalase-toko.md",
+      "title": "Misteri Kacamata Baca dan Etalase Tak Tergoyahkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.470423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-fairytaledongeng.md",
+      "title": "Kacamata Sakti dan Kisah di Balik Hutan Pustaka",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.470935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-fans-club.md",
+      "title": "Klub Fans dan Misteri Kacamata yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.470935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Kacamata Simpanse di Pantai Sejarah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.471967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-film-berbiaya-murah.md",
+      "title": "Kacamata Baca dan Film Berbiaya Murah: Sebuah Simfoni Absurd",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.471967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-film-kartun.md",
+      "title": "Kacamata Baca dan Teori Konspirasi Animasi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.473254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-firaun-mesir.md",
+      "title": "Misteri Kacamata Bacanya Firaun Kufu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.473862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-fosil.md",
+      "title": "Misteri Fosil di Balik Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.474390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-funitur-jenis-baru.md",
+      "title": "Revolusi Kacamata Baca dan Kursi Cerdas untuk Orang yang Tak Mau Duduk",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.474965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-galaksi-bintang.md",
+      "title": "Kacamata Baca dan Misteri Galaksi di Ruang Tamu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.475530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-game-komputer.md",
+      "title": "Kacamata yang Membaca Pikiran Pemain Game",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.475530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-gang-kecil.md",
+      "title": "Misteri Kacamata Baca di Gang Sempit",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.475530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-garam-himalaya.md",
+      "title": "Misteri Resep Rahasia di Balik Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.476929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gas-mulia.md",
+      "title": "Misteri Kacamata Baca dan Kegemparan Gas Mulia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.476929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-gaun-malam.md",
+      "title": "Gaun Malam dan Kacamata Baca yang Tidak Sengaja Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.478271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gaya-hidup-alternatif.md",
+      "title": "Gaya Hidup Alternatif dan Kacamata Baca Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.478805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gaya-potongan-rambut.md",
+      "title": "Misteri Gaya Rambut dan Kacamata Baca di Salon Sempurna",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.478805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-gedung-bertingkat.md",
+      "title": "Misteri Kacamata Baca di Tengah Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.479734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-gelembung-sabun.md",
+      "title": "Misteri Optik dan Sabun yang Menggelitik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.480261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-geografi.md",
+      "title": "Kartografi dan Kacamata Ajaib di Balik Sebuah Pencarian",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.480261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gerakan-lambat.md",
+      "title": "Kecepatan Tertunda dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.480261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gerhana-bulan.md",
+      "title": "Misteri Gerhana Bulan dan Kacamata Paling Hebat di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.481670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gerimis.md",
+      "title": "Kacamata Baca Ajaib di Tengah Gerimis",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.481670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gitar.md",
+      "title": "Konser yang Tertunda Karena Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.482741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Kacamata yang Menyebabkan Kericuhan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.483248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-gosip-selebriti.md",
+      "title": "Kacamata yang Membaca Gosip Selebriti",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.484042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-gunung-berapi.md",
+      "title": "Misteri Kacamata Baca dan Gunung Berapi yang Meletus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.484042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-halilintar.md",
+      "title": "Kacamata Baca dan Halilintar di Tengah Kompetisi Catur Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.485044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-halte-bus.md",
+      "title": "Misteri Halte dan Kacamata Sang Peneropong Rahasia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.485444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-hantu.md",
+      "title": "Misteri Kacamata Baca di Perpustakaan Tua",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.485444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-harapan.md",
+      "title": "Kacamata Baca dan Harapan di Tengah Konspirasi Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.486447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-harmonika.md",
+      "title": "Misteri Kacamata Baca dan Harmonika di Pertemuan Minggu Sore",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.486447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-harta-karun.md",
+      "title": "Misteri Kacamata dan Harta Karun di Perpustakaan Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.486447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-helm.md",
+      "title": "Helm Anti-Kepik dan Kacamata Baca Penyelamat Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.488022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-hewan-purba.md",
+      "title": "Penemuan Kacamata Purba yang Mengubah Dunia Paleontologi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.488563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-hujan-es.md",
+      "title": "Kekacauan Kacamata di Tengah Badai Es",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.488563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-hukum-fisika.md",
+      "title": "Teori Kacamata Kuantum dan Misteri Gravitasi Lensa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.489565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf yang Tidak Pernah Kita Ketahui Keberadaannya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.489944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-hutan-lebat.md",
+      "title": "Misteri Kacamata Baca dan Hutan Lebat di Balik Desa Kecil",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.489944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-hutan-yang-lebat.md",
+      "title": "Misteri Kacamata Baca di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.490946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ikan-asin.md",
+      "title": "Konspirasi Ikan Asin dan Kacamata Baca di Toko Kelontong Pak Banu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.490946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-ikan-hias.md",
+      "title": "Misteri Akuarium dan Kacamata yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.490946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-ikan-hiu.md",
+      "title": "Misteri Kacamata dan Hiu yang Rajin Membaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.492188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ikan-mas.md",
+      "title": "Rahasia Kacamata dan Ikan Mas Paling Dicari di Desa Kecil Tepi Sungai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.492188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-isi-dompet.md",
+      "title": "Misteri Kacamata Baca dan Isi Dompet yang Selalu Berganti Posisi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.492188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-isi-kulkas.md",
+      "title": "Misteri Menyedihkan Kacamata Baca dan Bayam Beku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.493549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-isyarat-tangan.md",
+      "title": "Misteri Kacamata dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.493549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-iuran-warga.md",
+      "title": "Konspirasi Kacamata Baca dan Iuran Warga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.494551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-jalan-buntu.md",
+      "title": "Misteri Kacamata dan Jalan Buntu yang Terlalu Banyak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.494551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-jasa-pencucian.md",
+      "title": "Bisnis Kacamata Dan Rahasia Saku Celana",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.494551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.496027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-joged-dangdut.md",
+      "title": "Kacamata Baca dan Seni Joged di Tengah Persidangan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.496027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-junk-food.md",
+      "title": "Kacamata Baca dan Donat yang Hilang di Senja Hari",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.496027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kabut-tebal.md",
+      "title": "Misteri Kabut dan Kacamata Baca di Stasiun Kereta",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.497363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kacamata.md",
+      "title": "Pertemuan Tak Terduga di Dunia Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.497363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kaligrafi.md",
+      "title": "Misteri Kacamata dan Kaligrafi yang Menentukan Nasib Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.498611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kamus.md",
+      "title": "Misteri Kacamata dengan Lensa Kamus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.498987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kantin-sekolah.md",
+      "title": "Kantin Misterius dan Kacamata Baca Ajaib",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.498987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kantong-baju.md",
+      "title": "Misteri Kacamata yang Terselip di Kantong",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.499989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kapal-karam.md",
+      "title": "Misteri Kacamata dan Kapal Karam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.499989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kapal-pesiar.md",
+      "title": "Liburan Mewah dan Kacamata yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.499989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kapal-selam.md",
+      "title": "Perkara Kacamata Baca dan Kapal Selam yang Menghilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.501292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-karakter-NPC.md",
+      "title": "Kacamata Baca dan NPC yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.501292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kaset-pita.md",
+      "title": "Misteri Kacamata Baca dan Kaset Pita di Klub Sastra",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.502295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-keadaan-distopia.md",
+      "title": "Revolusi Kacamata di Kota Tanpa Buku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.502295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-keadaan-utopia.md",
+      "title": "Revolusi Kacamata Baca di Kota yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.502295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kebahagiaan.md",
+      "title": "Penemuan Revolusioner Kacamata Baca Bahagia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.503738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kebijakan-pajak-baru.md",
+      "title": "Pajak Kacamata dan Insiden di Ruang Sidang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.503738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kebingungan.md",
+      "title": "Kekacauan Optik di Toko Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.504860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kebosanan.md",
+      "title": "Klub Rahasia Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.504860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kebun-sayur.md",
+      "title": "Misteri Kacamata Baca dan Kebun Sayur yang Terlalu Hijau",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.505862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kecambah.md",
+      "title": "Klub Kacamata Baca dan Misteri Kecambah yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.505862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kedinginan.md",
+      "title": "Insiden Kacamata dan Kulkas yang Membeku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.505862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kegalauan.md",
+      "title": "Misteri Optik dan Kegalauan di Toko Buku Bekas",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.507116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kegiatan-merambah-pantai.md",
+      "title": "Misteri Kacamata dan Pasir yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.507116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kehabisan-persediaan.md",
+      "title": "Kekacauan di Toko Kacamata Pak Rano",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.508118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kehausan.md",
+      "title": "Misteri di Balik Kacamata dan Segelas Air",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.508578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kehidupan-santai.md",
+      "title": "Sebuah Kacamata dan Sebuah Hidup yang Terlalu Santai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.508578+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kekenyangan.md",
+      "title": "Kacamata Baca dan Seni Kekenyangan yang Penuh Intrik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.509528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kelaparan.md",
+      "title": "Kacamata Baca dan Insiden Makan Siang yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.509528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kelelawar.md",
+      "title": "Penemuan Revolusioner Pak Edi dan Kelelawar Berkacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.510656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kelomanghermit-crab.md",
+      "title": "Operasi Rahasia Kelomang Berkacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.510656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kendang-alat-musik.md",
+      "title": "Kacamata Baca dan Kendang: Sebuah Misteri Festival Desa yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.511811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kepanasan.md",
+      "title": "Kacamata Baca dan Kepanasan di Tengah Misi Rahasia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.511811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kepiting.md",
+      "title": "Kepiting, Kacamata, dan Konspirasi Meja Kerang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.512794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Persekutuan Kacamata Baca dan Kerang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.512794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-keripik.md",
+      "title": "Misteri Keripik yang Terbaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.513729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kerupuk.md",
+      "title": "Misteri Kacamata Baca dan Kerupuk Nasional",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.513729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kesepian.md",
+      "title": "Kacamata Baca di Tengah Konspirasi Kesepian",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.514699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kisah-petualangan.md",
+      "title": "Kacamata Ajaib yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.514699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kliping-berita.md",
+      "title": "Misteri Kacamata dan Kliping Berita yang Membingungkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.515814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-koboi.md",
+      "title": "Kacamata Baca Sang Penakluk Padang Gurun",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.515814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-koleksi-perangko.md",
+      "title": "Kacamata Baca dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.515814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kombinasi-warna.md",
+      "title": "Kacamata yang Memahami Warna Lebih Baik Daripada Pemiliknya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.517203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-komputer-kuantum.md",
+      "title": "Kacamata Baca dan Komputer Kuantum Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.517203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kopi-instan.md",
+      "title": "Misteri Kacamata Baca dan Kopi Instan di Kantor Balai Desa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.517203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kosmetik.md",
+      "title": "Kompetisi Kecantikan Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.518656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kota-bawah-tanah.md",
+      "title": "Rahasia Optik di Perut Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.518656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kriteria-barang-mewah.md",
+      "title": "Kacamata Baca yang Mengubah Dunia Barang Mewah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.519706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kuda-terbang.md",
+      "title": "Kacamata Misterius dan Seekor Kuda yang Berpendidikan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.519706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kuliner-ekstrim.md",
+      "title": "Restoran Rahasia di Balik Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.520707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kunang-kunang.md",
+      "title": "Malam Gelap, Kacamata Baca, dan Kunang-Kunang yang Pemalu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.520707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-kura-kura.md",
+      "title": "Kura-Kura yang Tidak Mau Membaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.521845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-kursi-yg-nyaman.md",
+      "title": "Persekongkolan di Toko Furnitur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.522320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lagu-pengantar-tidur.md",
+      "title": "Konspirasi Kacamata dan Lembaga Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.522320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-lampu-hemat-energi.md",
+      "title": "Operasi Kacamata dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.523588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lapangan-kosong.md",
+      "title": "Keajaiban Lapangan Kosong dan Kacamata yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.523588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-lauk-pauk.md",
+      "title": "Misteri Kacamata yang Hilang di Festival Lauk Internasional",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.524595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-laut-dalam.md",
+      "title": "Misteri Kacamata Baca di Palung Mariana",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.524595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-lelucon.md",
+      "title": "Kacamata yang Membaca Pikiran",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.524595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lemari-besi.md",
+      "title": "Misteri di Balik Kacamata Baca dan Lemari Besi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.526250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-libur-panjang.md",
+      "title": "Kacamata Baca dan Rahasia di Pantai Ujung Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.526829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah Kacamata Pak Togar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.526829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Kacamata Takdir",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.527836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lukisan-gua.md",
+      "title": "Misteri Kacamata Baca dan Lukisan Gua",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.528408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lumba-lumba.md",
+      "title": "Kacamata Baca dan Konspirasi Lumba-lumba",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.528408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-lupa.md",
+      "title": "Kacamata Misterius yang Membuat Orang Lupa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.528408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-makan.md",
+      "title": "Restoran yang Membutuhkan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.529919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-makanan-fermentasi.md",
+      "title": "Petualangan Kacamata Baca dan Makanan Fermentasi di Konferensi Internasional",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.529919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mandi.md",
+      "title": "Persekutuan Rahasia Kacamata Baca dan Ritual Mandi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.530920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-manusia-masa-depan.md",
+      "title": "Kacamata Baca dan Revolusi Manusia Masa Depan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.531569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-manusia-purba.md",
+      "title": "Revolusi Optik di Zaman Batu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.531569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-marketing.md",
+      "title": "Kampanye Kacamata Baca untuk Orang yang Tidak Membaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.531569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-martabak.md",
+      "title": "Misteri Kacamata dan Martabak yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.532914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mata-uang-kuno.md",
+      "title": "Misteri Kacamata Baca dan Koin Perunggu Abad Ke-18",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.533544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-matahari-terbenam.md",
+      "title": "Misteri Optik di Pinggir Pantai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.533544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-matahari-terbit.md",
+      "title": "Fajar di Balik Lensa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.533544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-matematika.md",
+      "title": "Persamaan Kacamata dan Misteri Kalkulus di Toko Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.534918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-memasak.md",
+      "title": "Kacamata Sang Juru Masak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.534918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-membaca-terbalik.md",
+      "title": "Misteri Kacamata Baca Terbalik di Kota Tersesat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.536485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-membaca.md",
+      "title": "Misteri Kacamata Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.536485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-mengantuk.md",
+      "title": "Malapetaka Kacamata Baca di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.537479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mengetik.md",
+      "title": "Masalah Kacamata dan Seni Mengetik Cepat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.538042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-menguap-ngantuk.md",
+      "title": "Petualangan Kacamata Baca dan Kantuk yang Terus Menerus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.538857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mental-baja.md",
+      "title": "Kacamata Filosofis dan Ujian Mental Baja",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.538857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mikroskop.md",
+      "title": "Misteri Kacamata dan Mikroskop yang Tidak Cocok",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.539860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-mimpi-buruk.md",
+      "title": "Pencurian Kacamata di Tengah Malam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.539860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-mimpi.md",
+      "title": "Kacamata Misterius dan Mimpi yang Membingungkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.541064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-miniatur-hewan-plastik.md",
+      "title": "Rahasia Komunitas Kolektor Kacamata dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.541609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-minuman-non-alkohol.md",
+      "title": "Teori Konspirasi Terbesar di Toko Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.542124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-minuman-soda.md",
+      "title": "Misteri Optik dan Gelembung yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.542703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-minyak-angin.md",
+      "title": "Kejahatan di Balik Lensa: Investigasi Minyak Angin",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.543223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Layanan Teknologi Paling Penting Sedunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.543223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-msg-monosodium-glutamat.md",
+      "title": "Misteri Kacamata Baca dan Bubuk Rahasia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.543223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-mumi-mesir.md",
+      "title": "Misteri Kacamata Baca di Museum Peninggalan Firaun",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.544642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-musik-instrumental.md",
+      "title": "Konspirasi Orkestra dan Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.544642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-musim-gugur.md",
+      "title": "Kacamata Baca yang Mengubah Daun Gugur",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.545678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-nada-musik.md",
+      "title": "Konser Kacamata yang Membingungkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.546424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-nafsu-makan.md",
+      "title": "Kacamata Baca dan Restoran Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.546946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-nasi.md",
+      "title": "Misteri Nasi Tak Terlihat dan Kacamata Pembaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.546946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-naskah-kuno.md",
+      "title": "Misteri Kacamata Guru Besar yang Tidak Sengaja Merubah Sejarah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.547884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-nelayan.md",
+      "title": "Misteri Kacamata di Tengah Laut",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.548410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-nostalgia.md",
+      "title": "Nostalgia Kacamata Dan Klub Rahasia Buku yang Salah Paham",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.548410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-novel-klasik.md",
+      "title": "Misteri Kacamata Cerdas dan Klub Buku Klasik yang Membingungkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.549682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-obat-batuk-sirup.md",
+      "title": "Kacamata Baca dan Sirup Batuk dalam Konspirasi Klinik Kesehatan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.549682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-obat-nyamuk.md",
+      "title": "Misteri Asap dan Lensa Minus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.549682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-olahraga-tinju.md",
+      "title": "Petinju yang Membaca Strategi di Atas Ring",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.551147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-otak-yang-cerdas.md",
+      "title": "Misteri di Balik Kacamata Bacanya Profesor Harseno",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.551147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Strategi Kacamata Dan Pacuan Domba Laut",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.552271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-papan-reklame.md",
+      "title": "Misteri Kacamata Baca dan Papan Reklame Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.552775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-paracetamol.md",
+      "title": "Pil Bening dan Lensa Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.552775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pasar-tradisional.md",
+      "title": "Misteri Kacamata dan Pasar yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.554029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pedang-plastik.md",
+      "title": "Kejadian Ajaib di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.554589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pejalan-kaki.md",
+      "title": "Kejadian Aneh di Zebra Cross",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.555094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pelangi-sore.md",
+      "title": "Misteri Optik dan Pelangi Sore",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.555668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pembaca-berita.md",
+      "title": "Lensa Berita dan Konspirasi Kecil di Kafe Besar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.555668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-penemuan-bersejarah.md",
+      "title": "Misteri Kacamata dan Batu yang Tak Bisa Dibaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.556628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pengetahuan-trivia.md",
+      "title": "Kacamata Misterius dan Trivia yang Menghancurkan Ego",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.556628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-penggemukan-ternak.md",
+      "title": "Kacamata Baca dan Misteri Lembu Super Gemuk",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.556628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-penghuni-apartemen.md",
+      "title": "Misteri Kacamata Hilang di Apartemen Nomor 7",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.558202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-penghuni-gua.md",
+      "title": "Misteri Pemimpin Gua Berkacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.558202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-penjual-kaki-lima.md",
+      "title": "Kacamata Baca yang Melihat Masa Lalu",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.559210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-penyakit-karangan.md",
+      "title": "Misteri Klinik Optik dan Wabah Penyakit Karangan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.559796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-penyu.md",
+      "title": "Petualangan Penyu dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.560378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-perang-makanan.md",
+      "title": "Kacamata Baca dan Revolusi Sup Tak Kasatmata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.560926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dan Kacamata yang Tak Pernah Salah Fokus",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.560926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-perbaikan-jalan.md",
+      "title": "Kacamata Baca dan Lubang Jalan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.560926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.562205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Kacamata Baca di Jalan Berliku",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.563061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-perikanan.md",
+      "title": "Misteri Kacamata Baca di Kolam Pemancingan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.563061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-perisa-makanan-buatan.md",
+      "title": "Kacamata Baca dan Misteri Rasa Roti Panggang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.564071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-perjalaman-antariksa.md",
+      "title": "Kacamata Baca dan Perjalanan Antariksa yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.564071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-perjalanan-darat.md",
+      "title": "Misteri Kacamata yang Membenci Perjalanan Jauh",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.565278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-perjalanan-laut.md",
+      "title": "Petualangan Kacamata dan Kapal Dengan Nama Tak Masuk Akal",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.565278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-perjalanan-udara.md",
+      "title": "Pria yang Kehilangan Kacamata di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.566240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-permainan-kartu.md",
+      "title": "Strategi Kacamata dan Ratu Sekop",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.566240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-permainan-sulap.md",
+      "title": "Sulap Kacamata dan Misteri di Balik Trik Terbesar Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.567260+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-permainan-ular-tangga.md",
+      "title": "Lensa Kacamata dan Tangga Menuju Kekacauan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.568066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-permen-coklat.md",
+      "title": "Misteri Kacamata Baca dan Permen Coklat di Konferensi Akademik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.568599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-permen-rasa-baru.md",
+      "title": "Permen Misterius dan Kacamata Bacaan Revolusioner",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.568599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-persaingan-antar-kementrian.md",
+      "title": "Persekongkolan Optik dan Ambisi Meja Hijau",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.569619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Kacamata dan Misteri Genetik yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.570198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Kacamata Baca dan Tanaman Hypochondrius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.570198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pesawat-antik.md",
+      "title": "Konspirasi Kacamata dan Pesawat Tua",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.571265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pesta-tidak-jelas.md",
+      "title": "Malam Kacamata dan Misteri Pesta Tak Jelas",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.571710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-peta-dunia.md",
+      "title": "Perburuan Kacamata Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.571710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-petir-menyambar.md",
+      "title": "Kacamata Baca dan Misteri Petir di Lapangan Golf",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.572693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-piano.md",
+      "title": "Konser Piano Kesalahan Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.573256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pikiran.md",
+      "title": "Misteri Kacamata yang Membaca Pikiran",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.573816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pintu-gerbang.md",
+      "title": "Kacamata Baca dan Pintu Gerbang Rahasia Klub Pecinta Roti Basi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.573816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-piring-terbang.md",
+      "title": "Kacamata Baca dan Konspirasi Piring Terbang di Toko Optik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.573816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pisau.md",
+      "title": "Misteri Pisau Dapur di Toko Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.575267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pistol-air.md",
+      "title": "Detektif Kacamata dan Kasus Basah Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.575267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pizza.md",
+      "title": "Misteri Pizza dengan Resep Tersembunyi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.576348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-plester-luka.md",
+      "title": "Misteri Kacamata Baca dan Plester Luka di Kantor Pos Tua",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.576882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pohon-tertinggi.md",
+      "title": "Persekongkolan Kacamata di Bawah Naungan Pohon Tertinggi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.577411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-politik-nasional.md",
+      "title": "Kacamata Baca Perdana Menteri dan Misteri Pidato yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.577923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-pomade.md",
+      "title": "Misteri di Balik Kacamata dan Pomade",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.578482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-poster-pengumuman.md",
+      "title": "Misteri Kacamata Baca dan Poster yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.579046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-printer-makanan-3D.md",
+      "title": "Perang Pasif Antara Kacamata Baca dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.579046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-procrastination.md",
+      "title": "Kacamata Baca dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.579046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-protein-shake.md",
+      "title": "Rahasia di Balik Kacamata Baca dan Protein Shake",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.580683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-pupuk-kandang.md",
+      "title": "Konspirasi Di Balik Kacamata Baca dan Pupuk Kandang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.580683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-putri-duyung.md",
+      "title": "Kacamata Baca dan Putri Duyung: Sebuah Petualangan di Perpustakaan Laut Dalam",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.582099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rakit.md",
+      "title": "Petualangan Kacamata yang Menentukan Nasib Rakit",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.582609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rambu-lalu-lintas-baru.md",
+      "title": "Kacamata Baca dan Misteri Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.583183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Kacamata Baca di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.583183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-ramuan-minuman.md",
+      "title": "Kacamata Baca dan Ramuan Rahasia di Balik Kehidupan Kantor",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.584189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-ransum-makanan.md",
+      "title": "Kacamata dan Ransum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.584189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rasa-malas.md",
+      "title": "Misteri Kacamata Tak Terbaca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.585379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rasa-penasaran.md",
+      "title": "Misteri Kacamata Bacaan Terselundup",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.585954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-rasi-bintang.md",
+      "title": "Astrologi di Balik Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.586531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rawa-yang-seram.md",
+      "title": "Misteri Kacamata dan Rawa Beraroma Janggal",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.586531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rejeki-nomplok.md",
+      "title": "Kacamata Baca dan Rejeki Nomplok yang Membingungkan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.587527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-reklamasi-pantai.md",
+      "title": "Misteri Pasir Berkilau dan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.588088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rempah-rempah.md",
+      "title": "Misteri Kacamata Baca dan Rempah-Rempah yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.588088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-rental-kendaraan-aneh.md",
+      "title": "Perusahaan Kacamata yang Menyewa Kendaraan Aneh",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.588088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-resep-nenek.md",
+      "title": "Resep Rahasia dan Kacamata yang Tak Pernah Pas",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.589728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-restoran.md",
+      "title": "Restoran dengan Menu yang Membutuhkan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.589728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-ribuan-akun-gmail.md",
+      "title": "Konspirasi Kacamata dan Email Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.590869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-robot.md",
+      "title": "Teknologi yang Membaca Pikiran (Hanya Kalau Anda Mau)",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.591458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Kacamata Baca yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.591981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-rusa.md",
+      "title": "Kacamata Misterius di Hutan Rusa",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.592591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sambal-pedas.md",
+      "title": "Masalah Kacamata dan Sambal Pedas di Balik Rapat Penting",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.592591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kisah Kacamata yang Membaca Samurai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.593731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sarung-tangan.md",
+      "title": "Operasi Penyelamatan Sarung Tangan dan Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.594179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-science-fiction.md",
+      "title": "Kacamata Baca dan Konspirasi Optik Antarplanet",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.594179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sejarah.md",
+      "title": "Misteri Sejarah Kacamata Baca yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.595181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegelapan dan Kacamata Baca yang Terlalu Canggih",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.595181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-selfie.md",
+      "title": "Lensa Kacamata dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.596609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-semak-belukar.md",
+      "title": "Misteri Kacamata Baca yang Tertinggal di Semak Belukar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.596609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-semboyan-perusahaan.md",
+      "title": "Kacamata Baca dan Semboyan Perusahaan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.597734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-senapan-mainan.md",
+      "title": "Misteri Kacamata yang Menembak",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.597734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-seniman-jalanan.md",
+      "title": "Misteri Kacamata Baca Sang Seniman Jalanan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.598927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Kacamata Baca dalam Kompetisi Kejeniusan yang Tak Terduga",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.599507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sepatu-roda.md",
+      "title": "Ketika Kacamata Baca Menjadi Alat Navigasi Sepatu Roda",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.600067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sepeda-onthel.md",
+      "title": "Sepeda Onthel dengan Kacamata Baca yang Mengubah Kehidupan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.600631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-serangan-hama.md",
+      "title": "Misteri Serangan Hama dan Kacamata yang Memecahkan Masalah",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.601149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-serangga.md",
+      "title": "Kacamata Baca dan Kumbang Pencari Solusi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.601679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-siaran-radio.md",
+      "title": "Kacamata Baca yang Menangkap Gelombang Radio",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.601679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sinar-laser.md",
+      "title": "Kacamata Baca dan Sinar Laser yang Menyelamatkan Dunia (Secara Tak Sengaja)",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.601679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-singkongubi.md",
+      "title": "Misteri Kacamata Baca dan Ubi yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.603122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sinyal-asap.md",
+      "title": "Persekutuan Rahasia Kacamata Asap",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.603122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sirkus.md",
+      "title": "Sirkus dan Kacamata yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.604133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sistem-operasi-DOS.md",
+      "title": "Kacamata Baca dan DOS dalam Dunia Nyata yang Aneh tapi Logis",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.604713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sketsa-wajah.md",
+      "title": "Misteri Kacamata dan Sketsa Wajah yang Tak Pernah Sama",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.604713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-skripsi-mahasiswa.md",
+      "title": "Kacamata Misterius dan Skripsi yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.605634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-soto-jenis-baru.md",
+      "title": "Kacamata dan Soto yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.605634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sound-effects.md",
+      "title": "Perusahaan Kacamata yang Mengubah Dunia (dan Volume Suara)",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.605634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-spidol-warna.md",
+      "title": "Insiden Misteri di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.607275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-studi-tur-murid-murid-SD.md",
+      "title": "Kacamata Misterius dan Petualangan Museum Murid SD",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.607853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-suara-atau-jejak-hewan.md",
+      "title": "Misteri Kacamata dan Jejak Misterius di Taman Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.608373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-suara-bising.md",
+      "title": "Keajaiban Kacamata Baca dan Misteri Suara Bising",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.608908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-suara-jangkrik.md",
+      "title": "Misteri Kacamata Baca dan Jangkrik Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.609488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sumber-energi.md",
+      "title": "Misteri Kacamata Baca Bertenaga Surya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.610031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-sumpit.md",
+      "title": "Misteri Sumpit dan Kacamata Baca di Kedai Mie Pak Joyo",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.610031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sungai.md",
+      "title": "Misteri Kacamata Baca di Sungai Mawar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.611278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-sunyi-senyap.md",
+      "title": "Konspirasi Kacamata dan Ruang Baca Sunyi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.611278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-supermarket.md",
+      "title": "Kacamata Baca yang Lupa Tugasnya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.612539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-supernova-bintang.md",
+      "title": "Kacamata Baca dan Supernova yang Tidak Terlalu Dramatis",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.612539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.613716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-surplus-panen.md",
+      "title": "Teka-Teki Surplus Panen dan Kacamata Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.613716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-suvenir-wisata.md",
+      "title": "Kacamata yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.614733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-taman-bunga-liar.md",
+      "title": "Misteri Optik di Padang Bunga Liar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.614733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-tambak-ikan.md",
+      "title": "Misteri Kacamata dan Ikan yang Hilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.615851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tanaman-karnivora.md",
+      "title": "Misteri Daun Pemakan Huruf",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.615851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-tanaman-langka.md",
+      "title": "Misteri Kompetisi Kacamata dan Bunga Abadi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.616876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kacamata Baca dan Tanaman Tomat yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.616876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-tanda-baca-tambahan.md",
+      "title": "Kacamata Baca dan Misteri Tanda Baca Tambahan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.617880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tanda-tangan.md",
+      "title": "Rahasia Kacamata dan Tanda Tangan yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.617880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tarian-hujan.md",
+      "title": "Misteri Kacamata dan Hujan yang Menari",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.619017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tas-belanja.md",
+      "title": "Misteri Tas Belanja dan Kacamata Baca di Toko Serba Ada",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.619017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tata-bahasa.md",
+      "title": "Misteri Kacamata Baca dan Tata Bahasa yang Mengguncang Dunia Pustaka",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.619017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-teka-teki.md",
+      "title": "Kacamata Misterius dan Kasus Teka-Teki di Perpustakaan Kota",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.620455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-telegram.md",
+      "title": "Kacamata Baca dan Telegram yang Salah Alamat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.620455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-telepati.md",
+      "title": "Kacamata Baca dan Rahasia Pikiran di Balik Roti Bakar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.621504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-telur-mata-sapi.md",
+      "title": "Kacamata Baca dan Misteri Telur Mata Sapi yang Menghilang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.621504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir Mini di Hidung Pak Tohir",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.621504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-teropong.md",
+      "title": "Misteri Klub Pengamat Bintang dan Surat Kecil yang Terlupakan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.623006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-tersandung.md",
+      "title": "Kacamata Baca dan Tersandung di Pusat Konspirasi Perpustakaan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.623006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-tidur.md",
+      "title": "Seminar Tidur Produktif dan Kacamata Anti-Ilusi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.623006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-toko-buku-loak.md",
+      "title": "Keajaiban Toko Buku Loak dan Kacamata Buatan Pak Sidik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.624006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tokoh-figuran.md",
+      "title": "Dalam Bayang-bayang Kacamata",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.624006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Persetujuan Instan yang Menguji Kesabaran dan Optik Anda",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.625473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-traktiran.md",
+      "title": "Kompetisi Kacamata dan Traktiran Paling Absurd di Kota Kecil",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.626261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-traktor.md",
+      "title": "Traktor, Kacamata Baca, dan Misteri di Ladang Kentang",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.626261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-trenggiling.md",
+      "title": "Trenggiling, Kacamata, dan Konspirasi di Ruang Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.627262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-tulisan-sandi.md",
+      "title": "Kacamata Baca dan Misteri Tulisan Sandi",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.627262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-turis-dari-planet-lain.md",
+      "title": "Wisata Luar Angkasa dan Kacamata yang Tertukar",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.628263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-udara-pegunungan.md",
+      "title": "Misteri Kabur Penglihatan di Puncak Harapan",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.628263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-ukiran-tangan.md",
+      "title": "Konspirasi Tersembunyi di Balik Ukiran Antik",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.628263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-vampir.md",
+      "title": "Kacamata Palsu dan Vampir Rabun Dekat",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.629830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-vitamin-C.md",
+      "title": "Dilema Optik dengan Rasa Jeruk",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.630463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-waktu.md",
+      "title": "Misteri Waktu yang Tertinggal di Hidung",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.630463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-warung-pojok.md",
+      "title": "Warung Pojok dan Kacamata Baca yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.630463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Diskusi Buku di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.631892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kacamata-baca-wisata-alam.md",
+      "title": "Petualangan Kacamata Bacanya Gunung Patah Hati",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.631892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-wisata-kota.md",
+      "title": "Wisata Kota dan Kacamata Misterius",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.632896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-zebra.md",
+      "title": "Kacamata Baca dan Zebra di Tengah Konspirasi Safari",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.632896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kacamata-baca-zombie.md",
+      "title": "Klub Zombie dan Masalah Kacamata Baca",
+      "path": "chatgpt/benda/Kacamata Baca/kacamata-baca-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:46.634194+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1755,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1755,
+  "lastUpdated": "2025-05-09T03:21:51.736010+00:00"
+}

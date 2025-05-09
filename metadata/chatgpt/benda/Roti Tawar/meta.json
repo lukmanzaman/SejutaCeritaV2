@@ -1,0 +1,3526 @@
+{
+  "name": "Roti Tawar",
+  "path": "chatgpt/benda/Roti Tawar",
+  "files": [
+    {
+      "name": "Roti-Tawar-Ayam.md",
+      "title": "Roti Tawar dan Ayam: Skema Sarapan yang Berakhir dengan Audit",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.324299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Balon-Udara.md",
+      "title": "Balon Udara dan Roti Tawar yang Melayang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.325325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Ban-Bekas.md",
+      "title": "Perusahaan Startup Roti dan Ban",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.326331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Bantal-Guling.md",
+      "title": "Seminar Roti Tawar dan Revolusi Hidup Nyaman",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.326331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Batu-Bata.md",
+      "title": "Insiden Batu Bata dan Roti Tawar di Taman Kota",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.326331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Bawang-Putih.md",
+      "title": "Ketika Roti Tawar Menjadi Simbol Revolusi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.327717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Bebek.md",
+      "title": "Misteri Roti Tawar dan Bebek di Tepi Kolam",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.327717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Beras.md",
+      "title": "Revolusi Makanan Sarapan yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.328798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Botol-Kaca.md",
+      "title": "Roti Tawar dan Botol Kaca dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.328798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Buku-Catatan.md",
+      "title": "Misteri Roti Tawar yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.329988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Bunga-Mawar.md",
+      "title": "Kompetisi Roti Tawar dan Mawar Tahun Ini",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.329988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Cendol.md",
+      "title": "Misteri Roti Tawar di Festival Cendol",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.330992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Cermin.md",
+      "title": "Misteri Roti Tawar dan Cermin di Kamar 4B",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.330992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Cokelat-Batangan.md",
+      "title": "Konspirasi di Balik Sandwich Cokelat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.332217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Daftar-belanja.md",
+      "title": "Daftar Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.332217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Dasi-Kupu-kupu.md",
+      "title": "Konferensi Roti Tawar dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.333274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Donat.md",
+      "title": "Konspirasi Lembut di Toko Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.333274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Drama-Radio.md",
+      "title": "Roti Tawar dan Drama Radio: Sebuah Kisah Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.334684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Ember-air.md",
+      "title": "Kompetisi Roti Tawar vs Ember Air",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.334684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Gamelan.md",
+      "title": "Simfoni Lembut di Atas Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.334684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Gelas.md",
+      "title": "Skandal Restoran Roti Tawar dan Gelas Kosong",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.336137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Gudang.md",
+      "title": "Gudang Misterius dan Roti Tawar: Sebuah Komedi Logistik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.336137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Halaman-rumah.md",
+      "title": "Misteri Roti Tawar yang Tiba-Tiba Hilang di Halaman Rumah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.336137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Ikan-tuna.md",
+      "title": "Roti Tawar dan Ikan Tuna di Tengah Konferensi Perubahan Iklim",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.337533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Jalan-Setapak.md",
+      "title": "Misteri Jejak Roti Tawar di Jalan Setapak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.337533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Jam-Dinding.md",
+      "title": "Roti Tawar dan Jam Dinding yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.337533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Jendela.md",
+      "title": "Misteri Roti Tawar dan Jendela yang Selalu Terbuka",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.338938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Jeruk.md",
+      "title": "Konspirasi Sarapan yang Menipu Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.338938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Kacang.md",
+      "title": "Kompetisi Kuliner Tingkat Nasional untuk Roti Tawar dan Kacang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.339941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Kalkulator.md",
+      "title": "Misteri Besar Roti Tawar dan Kalkulator di Toko Serba Ada",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.339941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kambing.md",
+      "title": "Misi Rahasia Roti Tawar dan Kambing",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.339941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kasur.md",
+      "title": "Roti Tawar dan Kasur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.341296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.342457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Keju.md",
+      "title": "Investigasi Roti Tawar dan Keju yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.342457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Roti Tawar yang Menghilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.342457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kentang-Goreng.md",
+      "title": "Operasi Rahasia Roti dan Kentang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.343915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kerajinan-tangan.md",
+      "title": "Seni Roti Tawar dan Komunitas Terakhir yang Bertahan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.343915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Keranjang.md",
+      "title": "Petualangan Roti Tawar dan Keranjang dalam Dunia Kompetisi Piknik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.344971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kereta-Api.md",
+      "title": "Misteri Kereta Api dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.346239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Kertas.md",
+      "title": "Roti Tawar dan Lembar Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.346239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Kipas-Angin.md",
+      "title": "Kompetisi Roti Tawar Terbang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.347350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Roti Tawar di Balik Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.347350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Korek-Api.md",
+      "title": "Strategi Roti Tawar untuk Menguasai Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.348431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kue-lebaran.md",
+      "title": "Strategi Roti Tawar dan Kudeta Kue Lebaran",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.348431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Kejuaraan Roti Tawar Internasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.349462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Lampu-Minyak.md",
+      "title": "Misi Rahasia Lampu Minyak dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.349462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Lem-Uhu.md",
+      "title": "Operasi Roti Lem yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.350549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Lilin.md",
+      "title": "Konspirasi Roti Tawar dan Lilin di Desa Lumut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.350549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Lonceng.md",
+      "title": "Misteri Lonceng dan Roti Tawar yang Renyah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.351609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Madu-Murni.md",
+      "title": "Klub Rahasia untuk Roti Tawar dan Madu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.351609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Mainan-Anak-anak.md",
+      "title": "Konspirasi di Balik Tumpukan Roti Tawar dan Mainan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.352719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Mangga.md",
+      "title": "Konspirasi Roti Tawar dan Mangga di Tengah Pasar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.352719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Meja.md",
+      "title": "Roti Tawar Konspirasi dan Meja yang Memutuskan Segalanya",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.353785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Menu-sarapan.md",
+      "title": "Rahasia Roti Tawar yang Selalu Tersisa di Meja Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.353785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Mie-Instan.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.354837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Sandwich Tropis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.354837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Nyamuk.md",
+      "title": "Strategi Nyamuk dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.355914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Obeng.md",
+      "title": "Misteri Keju Terakhir di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.355914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Oreo.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.356992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Pakan-Ternak.md",
+      "title": "Konspirasi Heboh di Balik Roti Tawar dan Pakan Ternak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.356992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Paku.md",
+      "title": "Ketika Roti Tawar Menyelamatkan Dunia Perkakas",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.356992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Panci.md",
+      "title": "Misteri Roti Tawar dan Panci yang Sempurna",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.358468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Patung.md",
+      "title": "Misteri Roti Tawar dan Patung yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.358468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Pelelangan.md",
+      "title": "Roti Tawar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.359698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Permen-Karet.md",
+      "title": "Klub Roti Tawar dan Permen Karet yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.360854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Piring.md",
+      "title": "Roti Tawar dan Piring dalam Kompetisi Kuliner Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.361971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Pisang.md",
+      "title": "Misteri Pisang dan Roti Tawar di Kafe Pinggiran Kota",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.362976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Pohon-kelapa.md",
+      "title": "Roti Tawar dan Pohon Kelapa dalam Kompetisi yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.362976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Roti-Bakar.md",
+      "title": "Revolusi Roti di Toko Roti Pak Darto",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.362976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sabun.md",
+      "title": "Lomba Roti Tawar Paling Bersih di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.364409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sandal-Jepit.md",
+      "title": "Petualangan Roti Tawar dan Sandal Jepit di Warung Kopi Kusut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.364409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sapi.md",
+      "title": "Misteri Keju dan Roti yang Menghilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.364409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sapu-Lidi.md",
+      "title": "Operasi Roti Tawar yang Terlalu Bersih",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.365906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Selai-Kacang.md",
+      "title": "Klub Roti Tawar dan Kejadian Selai Kacang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.365906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Selang-Air.md",
+      "title": "Perang Roti Tawar dan Selang Air di Festival Desa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.366925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Semangka.md",
+      "title": "Eksperimen Kuliner yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.367994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sendok-garpu.md",
+      "title": "Kompetisi Kuliner Kasual: Roti Tawar vs. Sendok Garpu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.368998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sepatu.md",
+      "title": "Sepatu yang Selalu Kehilangan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.370104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sepeda.md",
+      "title": "Persaingan Ketat Antara Tukang Roti dan Tukang Sepeda",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.370104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Setrika.md",
+      "title": "Roti Tawar dan Setrika dalam Strategi Kuliner Revolusioner",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.370104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sikat-Gigi.md",
+      "title": "Misi Rahasia Roti Tawar dan Sikat Gigi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.371413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Sisir.md",
+      "title": "Roti Tawar Sisir dan Misteri Salon Malam Hari",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.371413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sofa.md",
+      "title": "Misteri Roti Tawar yang Hilang di Sofa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.372416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sosis.md",
+      "title": "Kompetisi Kuliner Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.372416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Sprei.md",
+      "title": "Perang Dingin Antara Roti Tawar dan Sprei di Rumah Kost Pak Gunawan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.372416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Susu-Kaleng.md",
+      "title": "Strategi Roti Tawar dan Susu Kaleng dalam Operasi Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.373876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Tanaman-hias.md",
+      "title": "Kompetisi Roti Tawar Melawan Tanaman Hias",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.373876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Roti Tawar: Sebuah Konspirasi yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.374883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Teh-Hijau.md",
+      "title": "Konspirasi Sarapan di Balik Layar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.374883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Telur-Asin.md",
+      "title": "Kode Rahasia di Balik Roti Tawar dan Telur Asin",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.375954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-Tempe-Bacem.md",
+      "title": "Konspirasi Roti Tawar dan Tempe Bacem di Balik Layar Katering Kantor",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.375954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Terompet.md",
+      "title": "Konser Roti Tawar dan Terompet",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.376957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Topi-Jerami.md",
+      "title": "Roti Tawar dan Topi Jerami di Balik Kompetisi Kuliner Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.376957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Uang-receh.md",
+      "title": "Revolusi Roti Tawar dan Uang Receh",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.378378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Balik Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.378378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Wortel.md",
+      "title": "Kompetisi Kuliner Antar Sayur dan Karbohidrat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.379697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-Yoghurt.md",
+      "title": "Kompetisi Sarapan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.379697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-action-figure.md",
+      "title": "Misteri Besar di Toko Kelontong Pak Soleh",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.379697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-akrobat.md",
+      "title": "Akrobat yang Terjebak dalam Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.381158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-akuarium.md",
+      "title": "Akuarium yang Menyimpan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.381158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-album-foto.md",
+      "title": "Misteri Foto Hilang dan Roti Tawar yang Selalu Lembap",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.382162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-alien-miskroskopis.md",
+      "title": "Roti Tawar dan Invasi Alien yang Berukuran Satu Mikron",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.382162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-alternatif-dari-internet.md",
+      "title": "Roti Tawar dan Proyek Alternatif Internet",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.383470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-alun-alun.md",
+      "title": "Misteri Kompetisi Roti Tawar di Alun-Alun",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.383470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-alur-cerita.md",
+      "title": "Roti Tawar dan Konspirasi Sarapan Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.384583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-anggota-DPR.md",
+      "title": "Roti Tawar dan Strategi Legislasi yang Mencengangkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.385588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-angin-ribut.md",
+      "title": "Roti Tawar di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.385588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-angin.md",
+      "title": "Sebuah Konspirasi Angin dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.386608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-anjing-laut.md",
+      "title": "Operasi Rahasia Roti Tawar dan Anjing Laut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.386608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-arsip-digital.md",
+      "title": "Misteri Roti Tawar dan Arsip Digital",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.387811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-arsip-rahasia.md",
+      "title": "Misteri Roti Tawar dan Arsip Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.388880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-asam-cuka.md",
+      "title": "Strategi Memasarkan Roti Tawar Berbumbu Asam Cuka",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.388880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Polis Roti Tawar Premium",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.388880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-audisi-superhero.md",
+      "title": "Superhero Roti Tawar dan Audisi Teraneh Sejagat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.390091+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-awan-mendung.md",
+      "title": "Roti Tawar dan Awan Mendung dalam Sebuah Kompetisi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.390091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-ayam-goreng.md",
+      "title": "Kisah Lelang Roti Tawar dan Ayam Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.391407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-badai-salju.md",
+      "title": "Dilema Roti Tawar di Tengah Badai Salju",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.392737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bajak-laut.md",
+      "title": "Bajak Laut dan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.393707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-baju-baru.md",
+      "title": "Ketika Roti Tawar Memutuskan Karier Fashion",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.393707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-baju-bekas.md",
+      "title": "Revolusi Roti Tawar dan Baju Bekas di Pasar Loak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.394873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-baju-hazmat.md",
+      "title": "Operasi Roti Tawar dan Baju Hazmat di Kota Lumut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.395577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bakso.md",
+      "title": "Duel Dapur Roti Tawar Versus Bakso",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.395577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-balsem-gosok.md",
+      "title": "Misteri Ilmiah di Balik Roti Tawar dan Balsem Gosok",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.396762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-banjir.md",
+      "title": "Roti Tawar dan Banjir: Keajaiban Pagi yang Basah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.396762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ketika Roti Tawar Menjadi Simbol Status Sosial",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.397769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-barang-retro.md",
+      "title": "Klub Roti Tawar dan Mesin Ketik Kuno",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.398393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-barang-teraneh-yang-dijual-online.md",
+      "title": "Perburuan Tas Pita Roti Tawar Antik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.398393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bayangan.md",
+      "title": "Bayangan Roti Tawar yang Mengguncang Dunia Kecil",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.399380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bedak-talkum.md",
+      "title": "Konspirasi Roti Tawar dan Bedak Talkum",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.399380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bekal-makanan.md",
+      "title": "Roti Tawar di Balik Strategi Bekal yang Revolusioner",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.399380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bekal-piknik.md",
+      "title": "Piknik Roti Tawar dan Misteri Terselubung",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.400382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-belalang.md",
+      "title": "Petualangan Roti Tawar dan Koloni Belalang yang Mencari Jati Diri",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.401383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-belanja-bulanan.md",
+      "title": "Strategi Belanja Bulanan dan Misteri Roti Tawar yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.401383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Roti Tawar Menjadi Solusi Supermassive",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.402734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-berenang.md",
+      "title": "Kolam Renang dan Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.403311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-berita-dunia.md",
+      "title": "Roti Tawar dan Krisis Global yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.403888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-berjalan-mundur.md",
+      "title": "Misteri Kompetisi Jalan Mundur dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.404389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-berkedip.md",
+      "title": "Misteri Roti Tawar Berkedip di Toko Serba Ada",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.404912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-berkemah.md",
+      "title": "Petualangan Roti Tawar dan Tenda Misterius di Hutan Kecil",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.404912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-berkeringat.md",
+      "title": "Misteri Roti Tawar yang Berkeringat di Toko Roti Pak Harjo",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.404912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-berlari.md",
+      "title": "Roti Tawar Lari Marathon Demi Harga Diskon",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.406302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bernyanyi.md",
+      "title": "Kompetisi Nyanyian Roti Tawar Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.406302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bersih-bersih-mingguan.md",
+      "title": "Misteri Roti Tawar di Balik Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.407310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bersin.md",
+      "title": "Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.408393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-beruang.md",
+      "title": "Seminar Roti Tawar dan Beruang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.409746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bicara-cepat.md",
+      "title": "Rahasia Terbesar di Balik Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.409746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bintang-jatuh.md",
+      "title": "Rahasia Roti Tawar Malam Berbintang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.411006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bintang-laut.md",
+      "title": "Petualangan Luar Biasa di Antara Roti Tawar dan Bintang Laut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.411006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-biografi.md",
+      "title": "Kronik Roti Tawar dan Hidup Penuh Serat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.412308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bioluminescence.md",
+      "title": "Festival Cahaya Roti Tawar di Desa Luminara",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.412754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-biskuit.md",
+      "title": "Kompetisi Paling Mengenyangkan di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.413305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bisnis-kripto-abal-abal.md",
+      "title": "Kesuksesan Empuk di Balik Dunia Roti dan Kripto",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.413809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-bola-plastik.md",
+      "title": "Misteri Roti Tawar dan Bola Plastik di Lapangan Bulutangkis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.414311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bonus-pembelian.md",
+      "title": "Misteri Roti Tawar dan Bonus yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.414311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-buah-ara.md",
+      "title": "Misteri Konferensi Roti Tawar dan Buah Ara",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.415246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-buah-labu.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.415246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-buah-segar.md",
+      "title": "Kompetisi Pemotretan Roti Tawar dan Buah Segar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.416314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-budaya-amerika-americana.md",
+      "title": "Roti Tawar di Tengah Parade",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.416314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-budaya-jepang.md",
+      "title": "Roti Tawar, Samurai, dan Seni Pahat Mentega",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.417637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-budaya-mesir-kuno.md",
+      "title": "Misteri Roti Tawar Firaun dan Rahasia Lapisannya",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.418217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Roti Tawar Mesopotamia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.418721+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-budaya-mseopotamia-kuno.md",
+      "title": "Roti Tawar dan Epos Gilgamesh: Sebuah Misteri yang Mengenyangkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.419300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-budaya-viking.md",
+      "title": "Saga Roti Tawar dan Helm Viking yang Tidak Nyaman",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.419300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Roti Tawar untuk Kehidupan Sehari-hari",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.420212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-bulan-purnama.md",
+      "title": "Roti Tawar dan Kejadian di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.420212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-burung-bangau.md",
+      "title": "Misi Roti dan Bangau",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.421359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-burung-merak.md",
+      "title": "Misteri Roti Tawar dan Burung Merak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.421359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-burung-merpati-pos.md",
+      "title": "Konspirasi Roti Tawar dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.421359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-burung-pemakan-bangkai.md",
+      "title": "Pertemuan Tak Terduga di Padang Savana",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.422706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-burung-unta.md",
+      "title": "Tawar Menawar Burung Unta dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.422706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-cabai.md",
+      "title": "Konspirasi Roti Tawar dan Cabai di Toko Kelontong Pak Darto",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.423714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.424529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-cegukan.md",
+      "title": "Misteri Ilmiah di Balik Roti Tawar dan Cegukan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.425092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Roti Tawar di Lembah Gandum",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.425605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-cerita-pendek.md",
+      "title": "Kursus Kilat Roti Tawar untuk Kehidupan yang Lebih Bermakna",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.425605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-cerobong-asap.md",
+      "title": "Misteri Antara Roti Tawar dan Cerobong Asap",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.426709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-daging-sapi-wagyu-termahal.md",
+      "title": "Dilema Roti Tawar dan Konspirasi Wagyu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.427189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-danau.md",
+      "title": "Misteri Roti Tawar dan Danau Yang Selalu Lapar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.427776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-daur-ulang.md",
+      "title": "Akademi Daur Ulang Roti Tawar Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.427776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-desain-font.md",
+      "title": "Roti Tawar Helvetica dan Revolusi Kuliner Tipografi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.428770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-desain-logo.md",
+      "title": "Ketika Roti Tawar Menjadi Identitas Bisnis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.429275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-dinding-tembok.md",
+      "title": "Revolusi Roti Tawar dan Tembok yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.429275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-donasisumbangan.md",
+      "title": "Donasi Roti Tawar dan Revolusi Sosial di Balik Tostemania",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.429275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-dosen-filsafat.md",
+      "title": "Theologi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.430712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-drama-berseri.md",
+      "title": "Roti Tawar dan Rahasia Drama Berseri",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.430712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-drama-sekolah.md",
+      "title": "Kompetisi Roti Tawar di Sekolah Menengah Kartun",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.431865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-drum-alat-musik.md",
+      "title": "Festival Musik Roti Tawar yang Tertunda",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.432549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-ekonomi-global.md",
+      "title": "Roti Tawar dan Krisis Margarin Global",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.433045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ensiklopedia.md",
+      "title": "Operasi Roti Tawar dan Ensiklopedia Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.433556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-es-krim.md",
+      "title": "Misteri Di Balik Kompetisi Sandwich Es Krim Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.434050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-es-teh.md",
+      "title": "Konspirasi Teh Dingin dan Klub Rahasia Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.434050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-etalase-toko.md",
+      "title": "Roti Tawar dan Etalase Toko yang Membuat Bingung",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.435052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-fairytaledongeng.md",
+      "title": "Perjuangan Roti Tawar dalam Kompetisi Kuliner Kerajaan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.435052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-fans-club.md",
+      "title": "Kultus Roti Tawar yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.435052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut Pantai dan Roti Tawar yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.436680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-film-berbiaya-murah.md",
+      "title": "Roti Tawar Penyedia Efek Khusus Terbaik Dunia Film",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.437177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-film-kartun.md",
+      "title": "Misteri Roti Tawar dan Klub Kartun Sabtu Pagi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.437752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-firaun-mesir.md",
+      "title": "Misteri Roti Tawar di Balik Piramida",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.438320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-fosil.md",
+      "title": "Misteri Arkeologi dan Roti Tawar yang Lembap",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.438320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-funitur-jenis-baru.md",
+      "title": "Revolusi Roti Tawar dan Furnitur Multifungsi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.439405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-galaksi-bintang.md",
+      "title": "Sandwich Kosmik dan Strategi Penyelamatan Bintang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.439405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-game-komputer.md",
+      "title": "Roti Tawar Terbaik di Dunia Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.439405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gang-kecil.md",
+      "title": "Misteri Roti Tawar di Gang Sempit",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.441027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-garam-himalaya.md",
+      "title": "Kompetisi Roti Tawar Paling Filosofis di Desa Pinggiran",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.441530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-gas-mulia.md",
+      "title": "Roti Tawar dan Gas Mulia di Tengah Kompetisi Sains Terheboh",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.442046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gaun-malam.md",
+      "title": "Gaun Malam dan Petualangan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.442046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-gaya-hidup-alternatif.md",
+      "title": "Filosofi Roti Tawar dan Komunitas Vegan Karbohidrat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.442950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gaya-potongan-rambut.md",
+      "title": "Roti Tawar dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.443514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-gedung-bertingkat.md",
+      "title": "Insiden Roti Tawar di Tengah Kota",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.443514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-gelembung-sabun.md",
+      "title": "Masalah Sabun dan Roti Tawar di Festival Cuci Piring",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.443514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-geografi.md",
+      "title": "Ekspedisi Roti Tawar ke Titik Nol Kilometer",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.445162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gerakan-lambat.md",
+      "title": "Kompetisi Roti Tawar Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.445162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-gerhana-bulan.md",
+      "title": "Misteri Roti Tawar dan Gerhana Bulan di Desa Langit Sore",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.446145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gerimis.md",
+      "title": "Roti Tawar Gerimis dan Teori Konspirasi Terselubung",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.446676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gitar.md",
+      "title": "Konspirasi Roti Tawar dan Nada Datar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.446676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Roti Tawar Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.447610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gosip-selebriti.md",
+      "title": "Skandal di Balik Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.447610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-gunung-berapi.md",
+      "title": "Gunung Berapi dan Roti Tawar: Sebuah Revolusi Kecil di Dunia Vulkanologi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.447610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-halilintar.md",
+      "title": "Petualangan Roti Tawar dan Halilintar di Bukit Perdebatan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.449083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-halte-bus.md",
+      "title": "Kompetisi Roti Tawar dan Halte yang Menentukan Hidup",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.449083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-hantu.md",
+      "title": "Hantu dan Misteri Roti Tawar yang Tak Pernah Membusuk",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.450405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-harapan.md",
+      "title": "Roti Tawar dan Mesin Penghasil Harapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.450925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-harmonika.md",
+      "title": "Konspirasi Roti Tawar yang Mencengangkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.450925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-harta-karun.md",
+      "title": "Misteri Roti Tawar dan Peta Harta Karun yang Melekat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.451951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-helm.md",
+      "title": "Helm dan Roti Tawar di Balik Revolusi Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.452518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-hewan-purba.md",
+      "title": "Penemuan Roti Tawar Tertua di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.453052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-hujan-es.md",
+      "title": "Roti Tawar dan Hujan Es dalam Persekutuan Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.453052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-hukum-fisika.md",
+      "title": "Revolusi Roti Tawar dan Misteri Gravitasi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.454106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Baru dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.454106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-hutan-lebat.md",
+      "title": "Ekspedisi Roti Tawar dan Misteri Hutan Lebat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.454106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-hutan-yang-lebat.md",
+      "title": "Perburuan Roti Tawar di Hutan yang Tidak Pernah Lolos dari Rerimbunan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.455474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-ikan-asin.md",
+      "title": "Konspirasi Roti Tawar dan Ikan Asin",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.456118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-ikan-hias.md",
+      "title": "Kompetisi Memancing di Toko Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.456661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ikan-hiu.md",
+      "title": "Ketika Roti Tawar Menjadi Kunci untuk Menjinakkan Hiu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.456661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ikan-mas.md",
+      "title": "Kompetisi Memancing dan Sandwich Luar Biasa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.456661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-isi-dompet.md",
+      "title": "Ketika Isi Dompet Membeli Roti Tawar dan Menciptakan Kekacauan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.458110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-isi-kulkas.md",
+      "title": "Konspirasi di Balik Roti Tawar dan Kulkas Kosong",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.458599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-isyarat-tangan.md",
+      "title": "Roti Tawar dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.458599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-iuran-warga.md",
+      "title": "Persekutuan Roti Tawar dan Iuran Warga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.459589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-jalan-buntu.md",
+      "title": "Roti Tawar di Tengah Jalan Buntu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.460182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-jasa-pencucian.md",
+      "title": "Tawar dan Bersih: Kisah Sebuah Revolusi Modern",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.460705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-jejak-kaki.md",
+      "title": "Misteri Roti Tawar dan Jejak Kaki",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.460705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-joged-dangdut.md",
+      "title": "Roti Tawar dan Joged Dangdut di Tengah Konspirasi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.460705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-junk-food.md",
+      "title": "Kompetisi Roti Tawar Melawan Junk Food Dalam Sebuah Malam yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.462310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kabut-tebal.md",
+      "title": "Misteri Kabut dan Roti Tawar di Desa Panggang Sempurna",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.462310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kacamata-baca.md",
+      "title": "Misteri Roti Tawar dan Kacamata Baca",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.463312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kacamata.md",
+      "title": "Roti Tawar dan Kacamata di Balik Misteri Kafe Paling Aneh",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.463967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kaligrafi.md",
+      "title": "Seminar Filosofi Roti Tawar dan Seni Kaligrafi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.464729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kamus.md",
+      "title": "Konspirasi Roti Tawar dan Kamus yang Terlupakan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.465232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kantin-sekolah.md",
+      "title": "Roti Tawar dan Misteri Kantin Sekolah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.465818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.465818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kapal-karam.md",
+      "title": "Proyek Roti Tawar Penyelamat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.465818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kapal-pesiar.md",
+      "title": "Perjalanan Roti Tawar Menuju Lautan Kesuksesan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.467314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kapal-selam.md",
+      "title": "Strategi Rahasia Roti Tawar dan Kapal Selam",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.467314+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-karakter-NPC.md",
+      "title": "Keajaiban Roti Tawar di Dunia Simulator",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.468172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kaset-pita.md",
+      "title": "Misteri Roti Tawar dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.468747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-keadaan-distopia.md",
+      "title": "Kekaisaran Roti Tawar dan Hari Tanpa Selai",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.469258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-keadaan-utopia.md",
+      "title": "Roti Tawar di Negara Tanpa Lemari Pendingin",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.469762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kebahagiaan.md",
+      "title": "Roti Tawar dan Rahasia Kebahagiaan Tersembunyi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.469762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kebijakan-pajak-baru.md",
+      "title": "Revolusi Roti Tawar dan Pajak Selai",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.469762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kebingungan.md",
+      "title": "Misteri Roti Tawar di Meja Konferensi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.471243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kebosanan.md",
+      "title": "Roti Tawar Kesepian di Tengah Rutin yang Membosankan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.472607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kebun-sayur.md",
+      "title": "Roti Tawar di Antara Brokoli",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.472607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kecambah.md",
+      "title": "Konspirasi Ekologi di Balik Sandwich Pertama di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.473662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kedinginan.md",
+      "title": "Kompetisi Roti Tawar dan Misteri Termal",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.474230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kegalauan.md",
+      "title": "Roti Tawar dan Dilema Filosofis Kedai Kopi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.474734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kegiatan-merambah-pantai.md",
+      "title": "Klub Eksplorasi Pantai dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.475246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kehabisan-persediaan.md",
+      "title": "Krisis Roti Tawar di Kota Pinggir Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.475246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kehausan.md",
+      "title": "Kehausan yang Tak Terduga di Tengah Kota dan Keberadaan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.475246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kehidupan-santai.md",
+      "title": "Klub Roti Tawar dan Misteri Kehidupan Santai",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.476668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kekenyangan.md",
+      "title": "Misteri Roti Tawar Tak Habis-habis",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.477672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kelaparan.md",
+      "title": "Roti Tawar Peradaban",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.477672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kelelawar.md",
+      "title": "Kompetisi Roti Tawar vs Kelelawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.478670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kelomanghermit-crab.md",
+      "title": "Kompetisi Roti Tawar Berbentuk Kelomang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.478670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kendang-alat-musik.md",
+      "title": "Konser Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.479670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kepanasan.md",
+      "title": "Roti Tawar dan Kompetisi Pendingin Super",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.480670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kepiting.md",
+      "title": "Persekongkolan Roti Tawar dan Kepiting di Balik Meja Dapur",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.480670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kompetisi Roti vs Kerang di Pantai Selatan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.480670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-keripik.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.481670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kerupuk.md",
+      "title": "Misteri Lomba Kuliner Roti Tawar dan Kerupuk",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.481670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kesepian.md",
+      "title": "Kebijakan Roti Tawar di Hari Rabu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.482671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kisah-petualangan.md",
+      "title": "Misi Rahasia Roti Tawar dan Klub Sandwich Tersembunyi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.483671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kliping-berita.md",
+      "title": "Konspirasi Roti Tawar dan Kliping Berita yang Menggemparkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.483671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-koboi.md",
+      "title": "Duel Epik di Lembah Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.484671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-koleksi-perangko.md",
+      "title": "Misteri Roti Tawar dan Perangko Termahal di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.484671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kombinasi-warna.md",
+      "title": "Revolusi Seni Roti Tawar di Galeri Warna Warni",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.485672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-komputer-kuantum.md",
+      "title": "Roti Tawar yang Menentukan Masa Depan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.485672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kopi-instan.md",
+      "title": "Kopi Instan dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.486671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kosmetik.md",
+      "title": "Akademi Roti Tawar dan Kosmetik: Bagaimana Wajahmu Bisa Menjadi Panganan Sekaligus Karya Seni",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.487672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.487672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kriteria-barang-mewah.md",
+      "title": "Roti Tawar dan Revolusi Barang Mewah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.488672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kuda-terbang.md",
+      "title": "Petualangan Kuda Terbang dan Roti Tawar yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.488672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kuliner-ekstrim.md",
+      "title": "Rahasia Roti Tawar dan Festival Kuliner Ekstrem",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.489672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kunang-kunang.md",
+      "title": "Roti Tawar dan Konspirasi Kunang-Kunang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.489672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kura-kura.md",
+      "title": "Kompetisi Roti Tawar dan Kecepatan Kura-Kura",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.490672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-kursi-yg-nyaman.md",
+      "title": "Roti Tawar Dalam Revolusi Kursi Nyaman",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.490672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lagu-pengantar-tidur.md",
+      "title": "Insomnia, Roti Tawar, dan Konspirasi Lullaby",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.491673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-lampu-hemat-energi.md",
+      "title": "Konspirasi Roti Tawar di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.491673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lapangan-kosong.md",
+      "title": "Misteri Roti Tawar di Lapangan Tak Bertuan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.491673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lauk-pauk.md",
+      "title": "Konferensi Rahasia Para Penemu Roti Tawar Multiguna",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.492884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-laut-dalam.md",
+      "title": "Misteri Roti Tawar di Kedalaman Laut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.493547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lelucon.md",
+      "title": "Roti Tawar dan Lelucon: Sebuah Investigasi Serius",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.493912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lemari-besi.md",
+      "title": "Rahasia Dagang Roti Tawar di Dalam Lemari Besi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.493912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-libur-panjang.md",
+      "title": "Libur Panjang dan Roti Tawar yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.495058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lorong-bawah-tanah.md",
+      "title": "Misteri Roti Tawar di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.495650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Roti Panggang Misterius",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.495650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-lukisan-gua.md",
+      "title": "Misteri Roti Tawar di Masa Prasejarah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.496887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lumba-lumba.md",
+      "title": "Kompetisi Roti Tawar dan Lumba-Lumba",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.497351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-lupa.md",
+      "title": "Misteri Besar di Toko Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.497907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-makan.md",
+      "title": "Revolusi Roti Tawar dan Misteri Makan Siang Tak Terlihat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.498476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-makanan-fermentasi.md",
+      "title": "Kompetisi Kuliner Roti Tawar Fermentasi yang Menentukan Takdir Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.498973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mandi.md",
+      "title": "Ritual Mandi Roti Tawar yang Tidak Disangka",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.498973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-manusia-masa-depan.md",
+      "title": "Revolusi Roti Masa Depan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.499974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-manusia-purba.md",
+      "title": "Misteri Roti Tawar di Zaman Batu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.499974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-marketing.md",
+      "title": "Strategi Pemasaran Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.500996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-martabak.md",
+      "title": "Pertarungan Kuliner di Balik Tirai Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.500996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mata-uang-kuno.md",
+      "title": "Museum Roti Tawar dan Koin Tertua di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.502234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-matahari-terbenam.md",
+      "title": "Roti Tawar di Bawah Matahari Terbenam",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.503025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-matahari-terbit.md",
+      "title": "Roti Tawar dan Rahasia Matahari Terbit",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.503573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-matematika.md",
+      "title": "Misteri Roti Tawar dan Persamaan Integral",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.504092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-memasak.md",
+      "title": "Konspirasi Roti Tawar dan Rahasia Kompetisi Memasak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.504656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-membaca-terbalik.md",
+      "title": "Misteri Roti Tawar dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.505159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-membaca.md",
+      "title": "Perpustakaan Roti Tawar dan Seni Membaca Aroma",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.505159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mengantuk.md",
+      "title": "Roti Tawar dan Konspirasi Kantuk Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.506238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-mengetik.md",
+      "title": "Misteri Roti Tawar dan Kompetisi Mengetik Tercepat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.506238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-menguap-ngantuk.md",
+      "title": "Roti Tawar Itu Menguap",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.506238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mental-baja.md",
+      "title": "Kompetisi Roti Tawar Baja: Sebuah Kisah Keteguhan dan Karbohidrat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.507889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mikroskop.md",
+      "title": "Penemuan Besar di Laboratorium Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.508505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-mimpi-buruk.md",
+      "title": "Klub Anti-Roti dan Teror Tengah Malam",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.509097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-mimpi.md",
+      "title": "Misteri Roti Tawar yang Selalu Tertukar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.509097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-miniatur-hewan-plastik.md",
+      "title": "Konferensi Roti Tawar dan Hewan Plastik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.510099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-minuman-non-alkohol.md",
+      "title": "Kompetisi Roti dan Minuman Terhebat Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.510466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-minuman-soda.md",
+      "title": "Strategi Roti Tawar dan Soda dalam Pertemuan Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.510466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-minyak-angin.md",
+      "title": "Roti Tawar dan Minyak Angin dalam Kompetisi Kuliner yang Absurd",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.511468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-monitor-CRT-hitam-putih.md",
+      "title": "Kompetisi Roti Tawar Nasional dan Monitor CRT Legendaris",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.511468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-msg-monosodium-glutamat.md",
+      "title": "Revolusi Roti Tawar di Warung Kopi MSG",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.512731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-mumi-mesir.md",
+      "title": "Misteri Mumi dan Roti Tawar yang Terlalu Segar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.513393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-musik-instrumental.md",
+      "title": "Simfoni Roti Tawar di Konser Festival Pagi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.513906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-musim-gugur.md",
+      "title": "Roti Tawar dan Misteri Musim Gugur",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.514470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-nada-musik.md",
+      "title": "Simfoni Roti Tawar dan Konser Terlupakan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.514977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-nafsu-makan.md",
+      "title": "Legenda Klub Pecinta Roti Tawar yang Lapar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.514977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-nasi.md",
+      "title": "Perang Dingin di Kantin: Roti Tawar vs Nasi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.515979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-naskah-kuno.md",
+      "title": "Misteri Roti Tawar dan Naskah Kuno yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.515979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-nelayan.md",
+      "title": "Nelayan dan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.515979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-nostalgia.md",
+      "title": "Nostalgia Roti Tawar dan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.517305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-novel-klasik.md",
+      "title": "Klub Roti Tawar dan Novel Klasik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.517305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-obat-batuk-sirup.md",
+      "title": "Operasi Rahasia di Balik Roti Tawar dan Sirup Batuk",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.518372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-obat-nyamuk.md",
+      "title": "Roti Tawar dan Obat Nyamuk dalam Konferensi Besar Teknologi Inovasi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.518977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-olahraga-tinju.md",
+      "title": "Pertarungan Epik di Arena Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.519499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-otak-yang-cerdas.md",
+      "title": "Revolusi Sarapan dan Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.520060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Merpati dan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.520060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-papan-reklame.md",
+      "title": "Strategi Roti Tawar dan Papan Reklame Lintas Jalan Raya",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.520060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-paracetamol.md",
+      "title": "Keajaiban Roti Tawar dan Parasetamol di Klinik Dr. Anto",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.521618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pasar-tradisional.md",
+      "title": "Di Balik Konspirasi Roti Tawar Pasar Tradisional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.521618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-pedang-plastik.md",
+      "title": "Duel Epik di Toko Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.522966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pejalan-kaki.md",
+      "title": "Klub Misterius Roti Tawar di Lampu Merah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.522966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-pelangi-sore.md",
+      "title": "Roti Tawar dan Kompetisi Pelangi Sore",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.523951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pembaca-berita.md",
+      "title": "Roti Tawar dan Pembaca Berita dalam Krisis Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.524506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-penemuan-bersejarah.md",
+      "title": "Misteri Roti Tawar Tertua di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.525008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pengetahuan-trivia.md",
+      "title": "Misteri Sejarah Roti Tawar dan Klub Pecinta Trivia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.525008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-penggemukan-ternak.md",
+      "title": "Revolusi Ternak dan Roti Tawar Misterius",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.525008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-penghuni-apartemen.md",
+      "title": "Misteri Roti Tawar di Lantai Tiga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.526423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-penghuni-gua.md",
+      "title": "Kompetisi Roti Tawar di Gua Gading",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.526423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-penjual-kaki-lima.md",
+      "title": "Misteri Roti Tawar Ajaib di Pasar Minggu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.527691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-penyakit-karangan.md",
+      "title": "Misteri Roti Tawar dan Sindrom Lemak Tersembunyi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.528212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-penyu.md",
+      "title": "Misteri Sandwich Penyu di Pantai Pagi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.528723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-perang-makanan.md",
+      "title": "Revolusi Roti Tawar dan Perang Serbuk Tepung",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.528723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-perayaan-tahun-baru.md",
+      "title": "Misteri Roti Tawar di Malam Tahun Baru",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.529704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-perbaikan-jalan.md",
+      "title": "Ketika Roti Tawar Menyelamatkan Jalan Raya",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.529704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.529704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Roti Tawar di Jalan Labirin",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.531101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-perikanan.md",
+      "title": "Misi Roti Tawar di Tengah Lautan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.531101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-perisa-makanan-buatan.md",
+      "title": "Roti Tawar dan Seminar Revolusi Rasa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.532172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-perjalaman-antariksa.md",
+      "title": "Misi Penyelamatan Terbesar Dalam Sejarah Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.532172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-perjalanan-darat.md",
+      "title": "Petualangan Epik Roti Tawar dan Sepasang Sahabat",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.533176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-perjalanan-laut.md",
+      "title": "Kapal Roti Tawar dan Misi Penyelamatan Garam Laut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.533176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-perjalanan-udara.md",
+      "title": "Petualangan Roti Tawar di Penerbangan Internasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.534181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-permainan-kartu.md",
+      "title": "Strategi Roti Tawar dalam Permainan Kartu Rahasia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.534181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-permainan-sulap.md",
+      "title": "Roti Tawar dan Rahasia Sulap Terhebat Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.535190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-permainan-ular-tangga.md",
+      "title": "Kompetisi Roti Tawar dan Ular Tangga yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.535190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-permen-coklat.md",
+      "title": "Konspirasi Roti Tawar dan Permen Coklat di Kantor Pusat Gula Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.536550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-permen-rasa-baru.md",
+      "title": "Rahasia Industri Roti Tawar Rasa Permen",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.537109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-persaingan-antar-kementrian.md",
+      "title": "Perang Roti Tawar: Kementerian dan Krisis Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.537682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-persilangan-hewan-antar-spesies.md",
+      "title": "Konferensi Global untuk Roti dan Rekayasa Genetik Hewan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.538188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Roti Tawar Genetik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.538751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-pesawat-antik.md",
+      "title": "Roti Tawar dan Pesawat Antik di Tengah Konspirasi Festival Udara",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.539350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pesta-tidak-jelas.md",
+      "title": "Roti Tawar dan Pesta yang Mengubah Hidup",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.539350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-peta-dunia.md",
+      "title": "Perang Roti Tawar dan Peta Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.539350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-petir-menyambar.md",
+      "title": "Roti Tawar yang Mengubah Sejarah Petir",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.540553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-piano.md",
+      "title": "Konser Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.540553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pikiran.md",
+      "title": "Roti Tawar dan Pikiran: Sebuah Revolusi di Meja Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.541819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-pintu-gerbang.md",
+      "title": "Roti Tawar dan Pintu Gerbang: Sebuah Misteri yang Tidak Sengaja",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.542308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-piring-terbang.md",
+      "title": "Konspirasi Lembut di Atas Piring Terbang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.542888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pisau.md",
+      "title": "Roti Tawar Pisau dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.543390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pistol-air.md",
+      "title": "Operasi Rahasia Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.543898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pizza.md",
+      "title": "Pertemuan Epik Antara Roti Tawar dan Pizza di Ruang Persaingan Kuliner",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.543898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-plester-luka.md",
+      "title": "Toko Roti dan Klinik Luka: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.543898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pohon-tertinggi.md",
+      "title": "Misteri Roti Tawar dan Pohon Tertinggi di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.545326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-politik-nasional.md",
+      "title": "Negosiasi Roti Tawar di Balik Layar Politik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.545326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pomade.md",
+      "title": "Misteri Roti Tawar Beraroma Pomade",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.546501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-poster-pengumuman.md",
+      "title": "Misteri Roti Tawar dan Poster Pengumuman",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.546501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-printer-makanan-3D.md",
+      "title": "Evolusi Roti Tawar Versi Teknologi Tinggi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.547413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-procrastination.md",
+      "title": "Seni Menunda dengan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.547413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-protein-shake.md",
+      "title": "Revolusi Sarapan Paling Membingungkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.547413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-pupuk-kandang.md",
+      "title": "Strategi Roti Tawar dan Pupuk Kandang Dalam Menyelamatkan Pertanian Modern",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.548885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-putri-duyung.md",
+      "title": "Roti Tawar dan Putri Duyung dalam Kompetisi Kuliner Bawah Laut",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.548885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rakit.md",
+      "title": "Roti Tawar dan Logika Rakitan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.550218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Roti Tawar dalam Lalu Lintas",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.550218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rambut-palsu.md",
+      "title": "Misteri Roti Wigbert di Toko Wig & Wafel",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.551308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-ramuan-minuman.md",
+      "title": "Roti Tawar dan Ramuan Minuman Rahasia Klub Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.552023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ransum-makanan.md",
+      "title": "Misteri Roti Tawar Berlisensi Khusus",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.552584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rasa-malas.md",
+      "title": "Klub Roti Tawar dan Seni Malas yang Tertunda",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.553169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-rasa-penasaran.md",
+      "title": "Misteri Roti Tawar yang Menghilang Setiap Pagi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.553729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-rasi-bintang.md",
+      "title": "Konspirasi Roti Tawar dan Zodiak Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.554322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rawa-yang-seram.md",
+      "title": "Misteri Roti Tawar di Rawa Terkutuk",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.554322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rejeki-nomplok.md",
+      "title": "Keajaiban Roti Tawar dan Kompetisi Paling Absurd Kota Kita",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.554322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-reklamasi-pantai.md",
+      "title": "Operasi Pantai Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.555820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-rempah-rempah.md",
+      "title": "Revolusi Roti Tawar di Dunia Kuliner",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.556394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rental-kendaraan-aneh.md",
+      "title": "Roti Tawar dan Kendaraan sewaan yang hampir tidak masuk akal",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.556970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-resep-nenek.md",
+      "title": "Resep Rahasia Nenek yang Membuat Orang Berbisik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.557546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-restoran.md",
+      "title": "Roti Tawar dan Misteri Restoran yang Tak Pernah Kehabisan Stok",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.557546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ribuan-akun-gmail.md",
+      "title": "Konspirasi Roti Tawar dan Gmail yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.558471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-robot.md",
+      "title": "Revolusi Roti Tawar dan Robot Penghitung Krim",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.558471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rumah-kosong.md",
+      "title": "Roti Tawar di Rumah Tak Berpenghuni",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.558471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-rusa.md",
+      "title": "Rusa yang Tidak Suka Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.559742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sambal-pedas.md",
+      "title": "Konspirasi Dua Lapis: Roti Tawar dan Sambal Pedas",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.560456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Roti Tawar dan Legenda yang Terlewatkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.560977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sarung-tangan.md",
+      "title": "Kejadian Aneh di Toko Roti Tawar dan Sarung Tangan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.561565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-science-fiction.md",
+      "title": "Misteri Roti Tawar dan Algoritma Pencetak Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.562079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sejarah.md",
+      "title": "Konspirasi Roti Tawar Perang Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.562658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Supervillain dan Roti Tawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.562658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-selfie.md",
+      "title": "Roti Tawar dan Selfie dalam Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.563745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-semak-belukar.md",
+      "title": "Roti Tawar dan Semak Belukar: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.563745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-semboyan-perusahaan.md",
+      "title": "Ketika Sebuah Perusahaan Roti Tawar Mengubah Dunia Periklanan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.564827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-senapan-mainan.md",
+      "title": "Persekutuan Roti dan Senapan Plastik",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.564827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-seniman-jalanan.md",
+      "title": "Misteri Roti Tawar dan Lukisan Tidak Berujung",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.566060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sepatu-berhak-tinggi.md",
+      "title": "Roti Tawar dan Sepatu Hak Tinggi: Sebuah Skandal di Toko Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.566714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sepatu-roda.md",
+      "title": "Sepatu Roda dan Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.567258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sepeda-onthel.md",
+      "title": "Misteri Roti Tawar yang Mengancam Keamanan Nasional",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.567258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-serangan-hama.md",
+      "title": "Invasi Hama dan Konspirasi Toko Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.568315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-serangga.md",
+      "title": "Petualangan Roti di Kelas Entomologi",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.568315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-siaran-radio.md",
+      "title": "Revolusi Roti Tawar di Udara",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.569610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sinar-laser.md",
+      "title": "Teknologi Roti Tawar dan Sinar Laser: Inovasi yang Tidak Seharusnya Ada",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.569610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-singkongubi.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.570586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sinyal-asap.md",
+      "title": "Kompetisi Sinyal Asap Roti Tawar Tahunan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.571095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sirkus.md",
+      "title": "Rahasia Roti Tawar Misterius dan Sirkus Tanpa Harapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.571666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sistem-operasi-DOS.md",
+      "title": "Roti Tawar dan Revolusi Sistem Operasi Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.572225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sketsa-wajah.md",
+      "title": "Jejak Misterius di Kafe Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.572225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-skripsi-mahasiswa.md",
+      "title": "Krisis Skripsi dan Konspirasi Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.573358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-soto-jenis-baru.md",
+      "title": "Roti Tawar dan Misteri Soto Tanpa Kuah",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.573890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sound-effects.md",
+      "title": "Opera Roti Tawar dan Simfoni Keseleo Mentega",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.574459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-spidol-warna.md",
+      "title": "Kejutan Roti Tawar di Kompetisi Seni Modern",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.575035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Roti Tawar di Museum Sejarah Pangan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.575567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-suara-atau-jejak-hewan.md",
+      "title": "Misteri Roti Tawar dan Jejak Tapak Misterius",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.576096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-suara-bising.md",
+      "title": "Suara Misterius di Balik Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.576096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-suara-jangkrik.md",
+      "title": "Petualangan Roti Tawar yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.576096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sumber-energi.md",
+      "title": "Konferensi Roti Tawar dan Revolusi Energi yang Tak Disangka",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.577618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sumpit.md",
+      "title": "Roti Tawar dan Sumpit di Balik Kompetisi Kuliner Paling Membingungkan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.577618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-sungai.md",
+      "title": "Misteri Kejuaraan Roti di Sungai Melata",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.578827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-sunyi-senyap.md",
+      "title": "Misteri Besar di Toko Roti Tawar Terhening",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.578827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-supermarket.md",
+      "title": "Strategi Roti Tawar di Supermarket",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.579808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-supernova-bintang.md",
+      "title": "Misteri Roti Tawar Kosmik dan Supernova",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.579808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-surat-dalam-botol.md",
+      "title": "Misteri Roti Tawar dan Surat Botol di Pantai Gumuk Pasir",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.579808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-surplus-panen.md",
+      "title": "Ekonomi Roti Tawar dan Revolusi Surplus yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.581212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-suvenir-wisata.md",
+      "title": "Roti Tawar dan Suvenir yang Hampir Memecah Dunia Wisata",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.581212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-taman-bunga-liar.md",
+      "title": "Misteri Sarapan di Taman Bunga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.582292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tambak-ikan.md",
+      "title": "Misteri Roti Tawar dan Tambak Ikan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.582292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tanaman-karnivora.md",
+      "title": "Taman Botani dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.583833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tanaman-langka.md",
+      "title": "Misteri Roti Tawar dan Tanaman Langka",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.584317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Roti Tawar dan Tanaman GMO di Tengah Desa Syahdu",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.585213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tanda-baca-tambahan.md",
+      "title": "Roti Tawar dan Tanda Baca Tambahan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.585795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-tanda-tangan.md",
+      "title": "Misteri Roti Tawar Bertanda Tangan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.585795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tarian-hujan.md",
+      "title": "Roti Tawar dan Hujan yang Menari di Atas Logika",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.585795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-tas-belanja.md",
+      "title": "Roti Tawar dan Misteri Tas Belanja di Supermarket",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.587241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tata-bahasa.md",
+      "title": "Seminar Roti Tawar dan Tata Bahasa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.587241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-teka-teki.md",
+      "title": "Misteri Roti Tawar di Toko Roti Pak Rauf",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.588261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-telegram.md",
+      "title": "Petualangan Lembaran Gandum di Balik Kode Morse",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.588261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-telepati.md",
+      "title": "Telepati di Antara Dua Pinggiran Roti",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.589272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-telur-mata-sapi.md",
+      "title": "Kompetisi Kuliner Antar Kampung Paling Absurd",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.589787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tenaga-nuklir.md",
+      "title": "Revolusi Energi di Tangan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.590364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-teropong.md",
+      "title": "Petualangan Epik di Balik Lensa dan Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.590364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tersandung.md",
+      "title": "Misteri Roti Tawar di Lorong Pasar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.591394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-tidur.md",
+      "title": "Roti Tawar dan Seni Tidur yang Tak Terduga",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.591394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-toko-buku-loak.md",
+      "title": "Misteri Roti Tawar di Toko Buku Loak",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.591394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tokoh-figuran.md",
+      "title": "Konferensi Roti Tawar dan Sang Figuran Misterius",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.593252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Roti Tawar Digital dan Tombol Setuju yang Mengubah Dunia",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.593252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-traktiran.md",
+      "title": "Misteri Roti Tawar dan Perjamuan yang Luar Biasa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.594288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-traktor.md",
+      "title": "Misteri Roti Tawar dan Traktor yang Hilang",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.594871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-trenggiling.md",
+      "title": "Petualangan Roti Tawar dan Trenggiling di Toko Serba Ada",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.594871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-tulisan-sandi.md",
+      "title": "Misteri Roti Tawar dan Sandinya",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.594871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-turis-dari-planet-lain.md",
+      "title": "Turis Luar Angkasa dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.596271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-udara-pegunungan.md",
+      "title": "Roti Tawar dan Udara Pegunungan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.596271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-ukiran-tangan.md",
+      "title": "Revolusi Roti Tawar dan Seni Ukir Tangan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.597282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-vampir.md",
+      "title": "Roti Tawar dan Klub Malam Vampir",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.598200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-vitamin-C.md",
+      "title": "Petualangan Roti Tawar dan Vitamin C di Kantor Pusat Kesehatan Imaginatif",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.598892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-waktu.md",
+      "title": "Misteri Roti Tawar yang Tidak Pernah Kadaluwarsa",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.598892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-warung-pojok.md",
+      "title": "Misteri Roti Tawar Spesial di Warung Pojok",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.599980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Roti Tawar dan Klub Rahasia di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.599980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-wisata-alam.md",
+      "title": "Wisata Alam dan Misteri Roti Tawar",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.601285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-wisata-kota.md",
+      "title": "Tur Kota Roti Tawar: Ketika Karbohidrat dan Kota Menjadi Panduan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.601285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Roti-Tawar-zebra.md",
+      "title": "Zebra dan Roti Tawar di Balik Konspirasi Sarapan",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.602301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Roti-Tawar-zombie.md",
+      "title": "Ketika Roti Tawar Menjadi Mata Uang Anti-Zombie",
+      "path": "chatgpt/benda/Roti Tawar/Roti-Tawar-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:44.602301+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1676,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1676,
+  "lastUpdated": "2025-05-09T03:23:43.384124+00:00"
+}

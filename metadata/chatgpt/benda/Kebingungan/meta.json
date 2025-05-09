@@ -1,0 +1,3512 @@
+{
+  "name": "Kebingungan",
+  "path": "chatgpt/benda/Kebingungan",
+  "files": [
+    {
+      "name": "kebingungan-Ayam.md",
+      "title": "Kompetisi Ayam Tercepat di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.543726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Balon-Udara.md",
+      "title": "Langit Kelabu dan Kasus Balon Udara yang Tidak Pernah Terbang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.543726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.545284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Bantal-Guling.md",
+      "title": "Malam dengan Bantal Guling yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.545284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Batu-Bata.md",
+      "title": "Batu Bata dan Teori Konspirasi Besar di Pagi Hari",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.546304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Bawang-Putih.md",
+      "title": "Bawang Putih dan Konspirasi Aroma yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.546304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Bebek.md",
+      "title": "Bebek Bebal di Antara Konferensi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.547649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Beras.md",
+      "title": "Kebingungan Besar di Festival Beras Tahunan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.548196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Botol-Kaca.md",
+      "title": "Konspirasi Botol Kaca dan Klub Kebingungan Mingguan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.548196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Buku-Catatan.md",
+      "title": "Catatan yang Membingungkan di Tangan yang Salah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.548196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Bunga-Mawar.md",
+      "title": "Teka-Teki Bunga Mawar dan Misteri yang Mengguncang Florist Kecil",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.549651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Cendol.md",
+      "title": "Misteri Kacau di Balik Es Cendol",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.549651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Cermin.md",
+      "title": "Misteri Diri yang Tertukar di Kamar Cermin",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.549651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Cokelat-Batangan.md",
+      "title": "Konspirasi Cokelat Batangan dan Misteri Prasmanan Kantor",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.551111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Mengguncang Supermarket",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.551111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Dasi-Kupu-kupu.md",
+      "title": "Misteri Klub Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.552264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Donat.md",
+      "title": "Misteri Donat yang Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.552886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Drama-Radio.md",
+      "title": "Petunjuk Misterius di Frekuensi FM",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.553376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Ember-air.md",
+      "title": "Strategi Kacau di Balik Ember Air",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.553869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Gamelan.md",
+      "title": "Festival Gamelan Misterius dan Kekacauan Tak Tertebak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.553869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Gelas.md",
+      "title": "Kebingungan Kolektif di Festival Gelas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.554808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Gudang.md",
+      "title": "Gudang Misterius dan Dilema Kardus yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.554808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Halaman-rumah.md",
+      "title": "Halaman Rumah Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.554808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Ikan-tuna.md",
+      "title": "Kehebohan Ikan Tuna di Pusat Layanan Pelanggan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.556450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Jalan-Setapak.md",
+      "title": "Misteri Pria di Ujung Jalan Setapak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.556999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Jam-Dinding.md",
+      "title": "Kasus Jam Dinding yang Selalu Tertinggal Lima Menit",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.557478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Jendela.md",
+      "title": "Misteri Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.557981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Jeruk.md",
+      "title": "Misteri Jeruk yang Tiba-Tiba Ada di Mana-Mana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.557981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kacang.md",
+      "title": "Misteri Kacang Yang Membingungkan dan Meledak-ledak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.558984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kalkulator.md",
+      "title": "Perhitungan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.558984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kambing.md",
+      "title": "Kambing dan Kebingungan di Tengah Seminar Nasional Keju",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.558984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kasur.md",
+      "title": "Malam yang Membingungkan di Toko Kasur",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.560820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kebun-binatang.md",
+      "title": "Safari Kebingungan Hari Minggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.561306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Keju.md",
+      "title": "Keju di Balik Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.561843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Kekacauan Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.562326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kentang-Goreng.md",
+      "title": "Kebingungan Epik di Festival Kentang Goreng",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.562326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kerajinan-tangan.md",
+      "title": "Klub Sulam Rahasia dan Misteri Peta Bordir",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.563211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Keranjang.md",
+      "title": "Misteri Keranjang dan Kebingungan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.563211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kereta-Api.md",
+      "title": "Kereta Api dan Misteri Tiga Tiket yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.563211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kertas.md",
+      "title": "Pengarsipan yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.564554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kipas-Angin.md",
+      "title": "Petualangan Profesor dan Klub Kipas Angin",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.564554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kopi-Bubuk.md",
+      "title": "Misteri Bubuk Kopi dan Kursus Bahasa Hitam Putih",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.565750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Korek-Api.md",
+      "title": "Korek Api dan Misteri di Balik Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.566322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran yang Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.566861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Kunci-Gembok.md",
+      "title": "Misteri Besar Kunci Gembok yang Tidak Terbuka",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.567360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Lampu-Minyak.md",
+      "title": "Lampu Minyak dan Misteri yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.567360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Lem-Uhu.md",
+      "title": "Operasi Lem dan Misteri Kursi Kantor",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.568363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Lilin.md",
+      "title": "Misteri Lilin yang Tidak Pernah Padam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.568363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Lonceng.md",
+      "title": "Lonceng Misterius yang Membingungkan Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.569494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Madu-Murni.md",
+      "title": "Perdebatan Filosofis di Toko Madu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.569995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Mainan-Anak-anak.md",
+      "title": "Misteri Kejadian Aneh di Toko Mainan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.570494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Mangga.md",
+      "title": "Kompetisi Kuliner dan Misteri Mangga yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.570987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Meja.md",
+      "title": "Meja Konferensi dan Konspirasi Kacau",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.571549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Menu-sarapan.md",
+      "title": "Misteri Omelet dan Teori Kejadian Acak Pagi Hari",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.572179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Mie-Instan.md",
+      "title": "Misteri Mie Instan di Konferensi Kepintaran",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.572179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Nanas-Kaleng.md",
+      "title": "Misteri Besar di Balik Festival Nanas Kaleng",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.572179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Nyamuk.md",
+      "title": "Nyamuk Jenius dan Klub Debat yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.573697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Obeng.md",
+      "title": "Ketika Obeng Menjadi Kunci Segalanya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.573697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Oreo.md",
+      "title": "Misteri Oreo yang Membingungkan di Rapat Lingkungan RT 05",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.575053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Misteri Kandang Sepi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.575547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Paku.md",
+      "title": "Konferensi Paku dan Misteri Hilangnya Sandal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.576088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Panci.md",
+      "title": "Konspirasi Panci dan Misteri Rapat Warga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.576627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Patung.md",
+      "title": "Patung Misterius di Tengah Simpang Lima",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.576627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Pelelangan.md",
+      "title": "Lelang Misterius di Balai Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.577701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Permen-Karet.md",
+      "title": "Konspirasi Permen Karet di Balik Kebingungan Massal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.578399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Piring.md",
+      "title": "Misteri Besar di Balik Piring yang Tidak Cocok",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.578894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Pisang.md",
+      "title": "Misteri Pisang di Kantor Pemerintah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.578894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Selalu Berpindah Tempat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.579895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Roti-Bakar.md",
+      "title": "Misteri Kecelakaan Roti Bakar di Warung Sarapan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.579895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Roti-Tawar.md",
+      "title": "Misteri Klub Roti Tawar dan Kebingungan yang Terasa Gurih",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.579895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Sabun.md",
+      "title": "Sabun Yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.581350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sandal-Jepit.md",
+      "title": "Misteri Besar di Balik Sandal Jepit yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.582471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Sapi.md",
+      "title": "Petualangan Misteri di Ladang Sapi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.582471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sapu-Lidi.md",
+      "title": "Ketika Sapu Lidi Menjadi Bukti",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.582471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Selai-Kacang.md",
+      "title": "Rahasia Kehidupan, Semesta, dan Selai Kacang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.583949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Selang-Air.md",
+      "title": "Misteri Selang Air dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.584602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Semangka.md",
+      "title": "Misteri Semangka dan Kekacauan di Pasar Minggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.585161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sendok-garpu.md",
+      "title": "Misteri Sendok Garpu yang Hilang dan Kegemparan di Restoran",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.585161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sepatu.md",
+      "title": "Misteri Sepatu yang Tidak Pernah Cocok",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.585161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Setrika.md",
+      "title": "Misteri Setrika Yang Membingungkan dan Kehidupan Sehari-Hari",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.586665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sikat-Gigi.md",
+      "title": "Klub Sikat Gigi dan Misteri Bulu yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.587280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Sisir.md",
+      "title": "Misteri Sisir yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.587844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sofa.md",
+      "title": "Sofa Misterius di Ruang Tamu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.588386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Sosis.md",
+      "title": "Misteri Sosis Hilang di Acara BBQ Komunitas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.588958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Sprei.md",
+      "title": "Sprei Misterius dan Kebingungan Tanpa Akhir",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.589429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Susu-Kaleng.md",
+      "title": "Operasi Rahasia Susu Kaleng",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.589429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Tanaman-hias.md",
+      "title": "Misteri Tanaman Hias yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.590431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Klub Detektif Sekolah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.590431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Teh-Hijau.md",
+      "title": "Teh Hijau dan Misteri Kafe yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.591619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Telur-Asin.md",
+      "title": "Telur Asin dan Rahasia Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.592082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Tempe-Bacem.md",
+      "title": "Misteri Besar di Balik Tempe Bacem yang Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.592626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Terompet.md",
+      "title": "Simfoni Terompet di Tengah Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.593109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.593613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-Uang-receh.md",
+      "title": "Misteri Receh yang Menguras Akal Sehat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.594151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Misteri Restoran yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.594151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Wortel.md",
+      "title": "Misteri Klub Wortel dan Kebingungan Tanpa Akhir",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.594151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-Yoghurt.md",
+      "title": "Seminar Rahasia Yoghurt dan Kebingungan Global",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.595622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-action-figure.md",
+      "title": "Petualangan Detektif Miniatur di Toko Mainan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.595622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-akrobat.md",
+      "title": "Ketika Akrobatik Menyelamatkan Sebuah Pernikahan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.596651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-akuarium.md",
+      "title": "Kaca Akuarium dan Misteri Ikan yang Kabur",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.597450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-album-foto.md",
+      "title": "Perburuan Album Foto yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.598025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-alien-miskroskopis.md",
+      "title": "Misteri Penyedap Rasa dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.598516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-alternatif-dari-internet.md",
+      "title": "Kursi Kantor yang Menyebabkan Keruntuhan Internet Lokal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.598516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-alun-alun.md",
+      "title": "Kehebohan Alun-Alun yang Memusingkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.599626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-alur-cerita.md",
+      "title": "Misteri Hilangnya Kumbang Plastik di Kantor Pos",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.599626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-anggota-DPR.md",
+      "title": "Rapat Panitia Khusus dan Misteri Kartu Parkir Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.599626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-angin-ribut.md",
+      "title": "Konspirasi Angin Ribut dan Tukang Kebun Misterius",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.601082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-angin.md",
+      "title": "Angin yang Tak Pernah Sepakat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.601082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-anjing-laut.md",
+      "title": "Kebingungan di Balik Operasi Anjing Laut Rahasia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.601996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri Identitas Ganda",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.602862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kekacauan di Kantor Arsip Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.603348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-asam-cuka.md",
+      "title": "Misteri Cuka dan Kebingungan di Kantor Konsultasi Kosmik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.603834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Kehilangan Identitas dalam Ruang Tunggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.603834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kursi yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.605355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-awan-mendung.md",
+      "title": "Langit Kelabu dan Konspirasi Jas Hujan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.605355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng yang Selalu Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.606376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-badai-salju.md",
+      "title": "Salju, Kacang Polong, dan Seseorang yang Lupa Namanya Sendiri",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.606376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bajak-laut.md",
+      "title": "Kapten Bajak Laut yang Tersesat dalam Kebingungannya Sendiri",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.607466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-baju-baru.md",
+      "title": "Misteri Baju Baru dan Kebingungan yang Tak Terelakkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.607466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-baju-bekas.md",
+      "title": "Balada Rompi Bermotif Gajah dan Kode Rahasia Laundry",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.608362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-baju-hazmat.md",
+      "title": "Panduan Bertahan Hidup di Tengah Kebingungan Hazmat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.608936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bakso.md",
+      "title": "Misteri Bakso yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.608936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-balsem-gosok.md",
+      "title": "Misteri Besar di Balik Kebingungan dan Balsem Gosok",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.608936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-banjir.md",
+      "title": "Kekacauan di Tengah Banjir Misterius",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.610381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panduan Hidup dengan Sendok yang Tidak Bisa Menyendok",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.610381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-barang-retro.md",
+      "title": "Kompetisi Televisi Tabung Era 80-an yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.611981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-barang-teraneh-yang-dijual-online.md",
+      "title": "Sebuah Kursi Kantor, Seekor Ayam, dan Toko Online Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.612505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bayangan.md",
+      "title": "Misteri Bayangan yang Tidak Bisa Ditebak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.613003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Ruang Rapat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.613003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bekal-makanan.md",
+      "title": "Bekal Misterius dan Konferensi yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.614007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bekal-piknik.md",
+      "title": "Piknik Misterius di Lembah Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.614007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-belalang.md",
+      "title": "Ketika Belalang Menjadi Sorotan Utama di Rapat Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.615011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-belanja-bulanan.md",
+      "title": "Perjalanan Tak Terduga Menuju Diskon Daging Ayam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.615544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-benda-luar-angkasa-supermassive.md",
+      "title": "Seminar Lubang Hitam dan Kebingungan Kosmik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.616059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-berenang.md",
+      "title": "Teka-Teki Kolam Renang yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.616059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-berita-dunia.md",
+      "title": "Konferensi Pers yang Nyaris Membuat Semua Orang Menangis (Karena Tertawa)",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.616059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-berjalan-mundur.md",
+      "title": "Misteri Jalan Mundur di Pasar Minggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.617478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-berkedip.md",
+      "title": "Misteri Besar Berkedipnya Pintu Kantor",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.617478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-berkemah.md",
+      "title": "Masalah Tenda Tak Berujung di Perkemahan Hutan Pinus",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.618480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-berkeringat.md",
+      "title": "Rahasia Ruangan Sauna di Kantor Tua",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.618480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-berlari.md",
+      "title": "Siapa Pencuri Topi di Tengah Festival Tarian Ayam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.619659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bernyanyi.md",
+      "title": "Kompetisi Karaoke Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.620153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bersih-bersih-mingguan.md",
+      "title": "Kekacauan Minggu Pagi dan Keajaiban Serbet yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.620697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bersin.md",
+      "title": "Misteri Bersin di Balik Rapat Komite Lingkungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.621251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-beruang.md",
+      "title": "Kekacauan di Balik Kebun Binatang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.621769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bicara-cepat.md",
+      "title": "Perusahaan Birokrasi yang Menjual Kepanikan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.622371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bintang-jatuh.md",
+      "title": "Malam Saat Klub Astronomi Kehilangan Segalanya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.622371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bintang-laut.md",
+      "title": "Keajaiban Bintang Laut",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.622371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-biografi.md",
+      "title": "Kisah Kehidupan yang Terkubur di Arsip Kantor",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.623783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bioluminescence.md",
+      "title": "Rahasia Bersinar di Desa Gelap",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.624284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-biskuit.md",
+      "title": "Misteri Kehancuran Biskuit di Ruang Tunggu Kantor Pos",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.624793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bisnis-kripto-abal-abal.md",
+      "title": "Kekacauan di Balik Bursa Kripto Palsu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.625343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bola-plastik.md",
+      "title": "Klub Misterius Pemain Bola Plastik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.625343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-bonus-pembelian.md",
+      "title": "Bonus yang Membingungkan di Toko Serba Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.625343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-buah-ara.md",
+      "title": "Misteri Buah Ara yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.626797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-buah-labu.md",
+      "title": "Misteri Labu yang Tidak Pernah Terjawab",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.626797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-buah-segar.md",
+      "title": "Misteri Pisang yang Hilang di Pasar Minggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.628093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-budaya-amerika-americana.md",
+      "title": "Misteri Festival Pancake Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.628603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-budaya-jepang.md",
+      "title": "Festival Ketidakpastian di Desa Matsumuro",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.629103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-budaya-mesir-kuno.md",
+      "title": "Misteri Sandal Firaun yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.629592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-budaya-mesopotamia-kuno.md",
+      "title": "Misi Membingungkan untuk Menemukan Resep Keabadian Mesopotamia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.630179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-budaya-viking.md",
+      "title": "Perundingan Kubis di Tengah Ladang Viking",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.630738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Sederhana untuk Memasang Rak Buku yang Melibatkan Kebingungan Eksistensial",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.630738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-bulan-purnama.md",
+      "title": "Malam Purnama dan Misteri Tikar Yoga yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.631892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-burung-bangau.md",
+      "title": "Burung Bangau dan Kebingungan di Festival Seribu Kacamata",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.632747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-burung-merak.md",
+      "title": "Misteri Burung Merak di Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.633306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Kebingungan Institusi Layanan Publik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.633797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai, Kursi Plastik, dan Misteri di Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.634308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-burung-unta.md",
+      "title": "Burung Unta yang Memecahkan Misteri Parkiran Malam Hari",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.634921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-cabai.md",
+      "title": "Misteri Cabai Tersesat di Pasar Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.634921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-catatan-kecil.md",
+      "title": "Konspirasi Kalender dan Catatan Misterius di Toko Kelontong",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.636410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-cegukan.md",
+      "title": "Klub Cegukan dan Misteri Kursi Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.637420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan di Lorong Cincin yang Salah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.637420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-cerita-pendek.md",
+      "title": "Teka-Teki Kartu Nama yang Mengubah Nasib",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.638649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Klub Penyuka Kejutan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.639318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Termahal dan Misteri Restoran Lantai 10",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.639318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-danau.md",
+      "title": "Danau yang Membingungkan dan Kebingungan yang Mendana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.640342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-daur-ulang.md",
+      "title": "Misteri Mesin Fotokopi yang Terlalu Ramah Lingkungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.640342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-desain-font.md",
+      "title": "Kompetisi Desain Font yang Mengubah Dunia (dan Pikiran)",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.641463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-desain-logo.md",
+      "title": "Perusahaan Logo dan Kebingungan Spesialis",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.641463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-dinding-tembok.md",
+      "title": "Misteri Tembok Seribu Pertanyaan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.642663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-donasisumbangan.md",
+      "title": "Kebingungan yang Tak Sengaja Menguntungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.643764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-dosen-filsafat.md",
+      "title": "Seminar Filsafat dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.645775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-drama-berseri.md",
+      "title": "Misteri Kacang Mede yang Mengancam Diplomasi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.647077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-drama-sekolah.md",
+      "title": "Hari Ketika Ujian Bahasa Berubah Menjadi Insiden Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.648126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-drum-alat-musik.md",
+      "title": "Konser Jazz yang Mengacaukan Logika",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.648126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ekonomi-global.md",
+      "title": "Ekonomi Global dan Sekantong Keripik Kentang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.649164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-ensiklopedia.md",
+      "title": "Misteri Besar di Balik Ensiklopedia yang Tidak Pernah Selesai Ditulis",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.650177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-es-krim.md",
+      "title": "Misteri Mesin Es Krim dan Teka-Teki Kacau di Tepi Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.651231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-es-teh.md",
+      "title": "Misteri Es Teh yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.651231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-etalase-toko.md",
+      "title": "Misteri Etalase dan Orang-Orang yang Tidak Pernah Masuk",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.652300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-fairytaledongeng.md",
+      "title": "Kerajaan Tumpuk Tugas dan Kelinci yang Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.653572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-fans-club.md",
+      "title": "Klub Penggemar yang Membingungkan dan Sandiwara Tak Terduga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.654586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang dan Pesta Kejuaraan Memancing",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.655678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-film-berbiaya-murah.md",
+      "title": "Produksi Film Paling Murah yang Hampir Menjadi Bencana Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.656972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-film-kartun.md",
+      "title": "Kekacauan Animasi di Kota yang Salah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.658011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-firaun-mesir.md",
+      "title": "Misteri Ramuan Paling Dicari di Mesir Kuno",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.659376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-fosil.md",
+      "title": "Seminar Fosil dan Kebingungan Kolosal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.660436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-funitur-jenis-baru.md",
+      "title": "Kursi Pintar yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.661488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-galaksi-bintang.md",
+      "title": "Kebingungan Kosmis di Tengah Gemerlap Galaksi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.662524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-game-komputer.md",
+      "title": "Turnamen Klik Tanpa Henti",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.662524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gang-kecil.md",
+      "title": "Kekacauan Logis di Balik Warung Kopi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.663557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-garam-himalaya.md",
+      "title": "Garam Himalaya dan Misteri Penjual Sepatu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.664594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gas-mulia.md",
+      "title": "Kekacauan Gas Mulia di Laboratorium Linglung",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.664594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gaun-malam.md",
+      "title": "Gaun Malam, Kebingungan, dan Konferensi yang Salah Alamat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.666887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gaya-hidup-alternatif.md",
+      "title": "Klub Sarapan Tengah Malam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.666887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Misterius dan Akibatnya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.667896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gedung-bertingkat.md",
+      "title": "Konspirasi Lift Tak Berujung di Gedung Bertingkat 23",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.668931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gelembung-sabun.md",
+      "title": "Klub Kebingungan dan Gelembung Sabun",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.669976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-geografi.md",
+      "title": "Peta Tersesat di Jalan yang Benar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.669976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gerakan-lambat.md",
+      "title": "Kiamat Lambat di Kantor Pajak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.671072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gerhana-bulan.md",
+      "title": "Malam Gerhana dan Dilema Roti Bakar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.672130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gerimis.md",
+      "title": "Hujan Gerimis dan Misteri Tumpukan Payung",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.673203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gitar.md",
+      "title": "Konser Rock di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.674290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.675459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-gosip-selebriti.md",
+      "title": "Kue Ulang Tahun dan Konspirasi Selebriti",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.676507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-gunung-berapi.md",
+      "title": "Seminar Gunung Berapi dan Misteri Kursi Plastik yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.677517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-halilintar.md",
+      "title": "Kebingungan di Tengah Festival Halilintar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.678566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-halte-bus.md",
+      "title": "Halte Bus dan Misteri Orang dengan Payung Terbalik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.679574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-hantu.md",
+      "title": "Rumah Kosong dan Kontraktor yang Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.680579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-harapan.md",
+      "title": "Seminar Motivasi yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.681633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-harmonika.md",
+      "title": "Harmonika dan Kebingungan di Tengah Kompetisi Musik Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.682686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-harta-karun.md",
+      "title": "Misteri Peta Harta dan Kucing yang Tak Mau Pergi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.683911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-helm.md",
+      "title": "Helm Kebingungan yang Tidak Terduga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.684934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-hewan-purba.md",
+      "title": "Misteri Fosil dan Kuda Nil yang Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.684934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-hujan-es.md",
+      "title": "Kebingungan Meteorologis di Tengah Festival Kacang Polong",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.685948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-hukum-fisika.md",
+      "title": "Lab Lantai Tiga dan Teori Buah-Buahan Gravitasi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.687355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf-Huruf Baru dan Salah Paham Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.688359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-hutan-lebat.md",
+      "title": "Misteri Hutan Lebat dan Kebingungan Para Pendaki Amatir",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.689460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-hutan-yang-lebat.md",
+      "title": "Perjalanan Meluruskan Jalan yang Lurus",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.690183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-ikan-asin.md",
+      "title": "Misteri Koper Ikan Asin di Stasiun Kereta",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.691238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ikan-hias.md",
+      "title": "Misteri Tangki Ikan yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.691238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ikan-hiu.md",
+      "title": "Hiu yang Salah Paham di Seminar Motivasi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.692320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-ikan-mas.md",
+      "title": "Misteri Ikan Mas dan Klub Pemecah Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.693355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-isi-dompet.md",
+      "title": "Dompet Misterius dan Kebingungan di Toko Serba Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.694360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-isi-kulkas.md",
+      "title": "Kekacauan di Balik Pintu Kulkas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.694360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Bahasa Tubuh yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.695392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-iuran-warga.md",
+      "title": "Pertemuan Kelurahan dan Misteri Iuran yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.696140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-jalan-buntu.md",
+      "title": "Konspirasi Pintu yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.697080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-jasa-pencucian.md",
+      "title": "Laundry Misterius dan Kebingungan Tanpa Batas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.697080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.697080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-joged-dangdut.md",
+      "title": "Dangdut di Tengah Kekacauan Pikiran",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.698363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-junk-food.md",
+      "title": "Burger, Kentang Goreng, dan Misteri Menyesatkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.698363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kabut-tebal.md",
+      "title": "Kehilangan Kunci di Tengah Kabut",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.698363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kacamata-baca.md",
+      "title": "Kacamata Misterius dan Kebingungan Total di Toko Optik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.699809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kacamata.md",
+      "title": "Misteri Pria Berkacamata yang Tidak Bisa Melihat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.699809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kaligrafi.md",
+      "title": "Seni Tulis yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.700808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kamus.md",
+      "title": "Kejadian Luar Biasa di Klub Pecinta Kata-Kata",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.701335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kantin-sekolah.md",
+      "title": "Misteri Nasi Goreng Tanpa Nasi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.701335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kantong-baju.md",
+      "title": "Kantong Misterius dan Dilema Celana Panjang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.702337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kapal-karam.md",
+      "title": "Kapal Karam dan Misteri Peta Salad Caesar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.702337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kapal-pesiar.md",
+      "title": "Misteri Kursi Kapten yang Selalu Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.702337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kapal-selam.md",
+      "title": "Kapal Selam dan Kebingungan di Laut yang Nyaris Tenang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.703619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-karakter-NPC.md",
+      "title": "Panduan Mencari Kunci di Dunia yang Penuh NPC Bingung",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.703619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kaset-pita.md",
+      "title": "Kaset Pita dan Misteri Klub Film yang Tersesat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.704622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-keadaan-distopia.md",
+      "title": "Toko Kelontong Wajib Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.704622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-keadaan-utopia.md",
+      "title": "Kota yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.705604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kebahagiaan.md",
+      "title": "Kebahagiaan yang Tertukar di Festival Lomba Masak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.705604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kebijakan-pajak-baru.md",
+      "title": "Pemeriksaan Pajak dan Klub Hobi Rahasia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.706583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kebosanan.md",
+      "title": "Klub Hobi yang Tak Pernah Mulai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.706583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kebun-sayur.md",
+      "title": "Misteri Kubis dan Konspirasi Tukang Kebun",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.707483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kecambah.md",
+      "title": "Misteri Besar di Balik Kecambah yang Menyusahkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.707483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kedinginan.md",
+      "title": "Kekacauan Syal dan Misteri Pendingin Udara di Ruang Rapat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.707483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kegalauan.md",
+      "title": "Seminar Pengelolaan Waktu yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.708626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kegiatan-merambah-pantai.md",
+      "title": "Misteri Sepatu Hiu di Pantai Pasir Bingung",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.708626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kehabisan-persediaan.md",
+      "title": "Perjalanan Keamanan yang Tidak Aman",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.709890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kehausan.md",
+      "title": "Teka-Teki Air Mineral di Kantor Konsultasi Keuangan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.710487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kehidupan-santai.md",
+      "title": "Kedai Kopi dan Misteri Kursi yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.710487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kekenyangan.md",
+      "title": "Festival Makan-Makan dan Misteri Sendok Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.711505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kelaparan.md",
+      "title": "Klub Sarapan Pukul Tiga Pagi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.711505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kelelawar.md",
+      "title": "Festival Kelelawar dan Misteri Sandal Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.712446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kelomanghermit-crab.md",
+      "title": "Kejadian Absurd di Balik Revolusi Kelomang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.712946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kendang-alat-musik.md",
+      "title": "Konser Kendang dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.712946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kepanasan.md",
+      "title": "Kebingungan di Tengah Misi Penghancuran Kipas Angin Terakhir di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.713893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kepiting.md",
+      "title": "Kepiting Kepanikan di Pasar Ikan Sentral",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.713893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kehebohan Kerang di Festival Kuliner Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.715018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-keripik.md",
+      "title": "Keripik Konspirasi di Kantin Kantor",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.715503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kerupuk.md",
+      "title": "Misteri Besar Kerupuk di Tengah Seminar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.715503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kesepian.md",
+      "title": "Klub Pecinta Lampu Bohlam yang Tak Pernah Menyala",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.715503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kisah-petualangan.md",
+      "title": "Petualangan di Tengah Konstruksi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.716809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Misteri Hidung Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.717365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-koboi.md",
+      "title": "Petualangan Kejutan di Kota Koboi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.717878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-koleksi-perangko.md",
+      "title": "Misteri Perangko Langka dan Klub Filateli yang Tak Terduga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.717878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kombinasi-warna.md",
+      "title": "Menemukan Kaus Kaki yang Hilang di Dunia Penuh Warna",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.717878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Perjuangan Membuat Secangkir Kopi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.719610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kopi-instan.md",
+      "title": "Persekongkolan Kopi Instan dan Misteri Sendok Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.720178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kosmetik.md",
+      "title": "Toko Kosmetik dan Misteri Bedak Penghilang Diri",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.720178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah yang Tidak Sengaja Ditemukan Akibat Kebodohan Kolektif",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.721179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kriteria-barang-mewah.md",
+      "title": "Seminar Rahasia Jam Tangan Mewah yang Tidak Bisa Dipakai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.721179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kuda-terbang.md",
+      "title": "Sebuah Perjalanan Naik Kuda yang Secara Mengejutkan Tidak Mengarah ke Mana-Mana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.721981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kuliner-ekstrim.md",
+      "title": "Festival Sup Terpedas dan Misteri Sendok yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.721981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kunang-kunang.md",
+      "title": "Api Kecil yang Menuntun Malapetaka",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.721981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-kura-kura.md",
+      "title": "Misteri Kura-Kura di Balik Kontrakan 17",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.723511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.723511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-lagu-pengantar-tidur.md",
+      "title": "Misteri Nada Tidur dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.724466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lampu-hemat-energi.md",
+      "title": "Pertemuan Misterius di Toko Lampu Hemat Energi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.725033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.725533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-lauk-pauk.md",
+      "title": "Keajaiban Lauk Pauk",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.726072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-laut-dalam.md",
+      "title": "Petualangan Kapal Selam dan Keajaiban Celana Berbulu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.726072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lelucon.md",
+      "title": "Pertemuan Besar di Ruang Tunggu Kantor Pajak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.727371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lemari-besi.md",
+      "title": "Operasi Lemari Besi dan Dilema Kopi Pahit",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.727371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-libur-panjang.md",
+      "title": "Perjalanan Liburan yang Tidak Pernah Dimulai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.727371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lorong-bawah-tanah.md",
+      "title": "Misteri Lorong Bawah Tanah dan Kuesioner yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.728757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lukisan-abstrak.md",
+      "title": "Pameran Seni yang Menghilangkan Pintu Keluar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.729338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Konferensi Peradaban Prasejarah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.729916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Salah Jurusan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.730416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-lupa.md",
+      "title": "Klub Lupa Lupa Ingat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.730416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-makan.md",
+      "title": "Restoran Spesialis Menu yang Tidak Terdaftar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.731410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-makanan-fermentasi.md",
+      "title": "Rahasia Besar di Balik Klub Kombucha",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.731410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-mandi.md",
+      "title": "Konspirasi Sabun dan Kode Rahasia Pancuran",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.731410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-manusia-masa-depan.md",
+      "title": "Panduan Hidup di Dunia yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.733030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-manusia-purba.md",
+      "title": "Konferensi Akbar Manusia Purba",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.733030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-marketing.md",
+      "title": "Strategi Pemasaran Revolusioner yang Membingungkan Semua Orang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.734034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-martabak.md",
+      "title": "Martabak dan Misteri Kebingungan Luar Biasa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.734034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-mata-uang-kuno.md",
+      "title": "Misteri Dinar dan Domino di Desa Durjana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.735037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-matahari-terbenam.md",
+      "title": "Misteri Matahari Terbenam Paling Membingungkan di Desa Numpang Lewat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.735720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-matahari-terbit.md",
+      "title": "Siapa yang Memindahkan Matahari Hari Ini",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.735720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-matematika.md",
+      "title": "Misteri Matematika di Kantin Universitas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.736763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-memasak.md",
+      "title": "Masakan yang Membingungkan dan Kebingungan yang Memasak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.736763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-membaca-terbalik.md",
+      "title": "Misteri Toko Buku yang Terbaca Terbalik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.736763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-membaca.md",
+      "title": "Klub Membaca yang Tak Bisa Membaca",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.738223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-mengantuk.md",
+      "title": "Klub Insomnia Terbaik di Dunia yang Tidak Sengaja Terbentuk di Sebuah Restoran 24 Jam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.738822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-mengetik.md",
+      "title": "Kiat Mengetik Cepat untuk Menghindari Bencana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.738822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-menguap-ngantuk.md",
+      "title": "Seminar Akhir Zaman di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.739732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-mental-baja.md",
+      "title": "Seminar Mencari Kunci Misteri Lift",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.740322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-mikroskop.md",
+      "title": "Misteri Mikroskop Berujung Kebingungan di Laboratorium Kota Kecil",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.741054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-mimpi-buruk.md",
+      "title": "Kebingungan di Balik Konferensi Lalu Lintas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.741054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-mimpi.md",
+      "title": "Seminar Tentang Cara Menyusun Seminar yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.742226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-miniatur-hewan-plastik.md",
+      "title": "Misteri Kebingungan di Toko Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.742226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-minuman-non-alkohol.md",
+      "title": "Misteri Es Krim Soda yang Tak Pernah Berbuih",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.742226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-minuman-soda.md",
+      "title": "Soda Kebingungan dan Misteri di Toko Serba Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.743736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-minyak-angin.md",
+      "title": "Koper Minyak Angin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.744262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT Hitam Putih dan Kebingungan yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.744844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-msg-monosodium-glutamat.md",
+      "title": "Misteri Sup Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.744844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-mumi-mesir.md",
+      "title": "Misteri Kebingungan di Balik Mumi yang Memesan Kopi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.745763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-musik-instrumental.md",
+      "title": "Konser Celaka di Aula Harmoni",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.745763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-musim-gugur.md",
+      "title": "Misteri Daun Gugur yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.745763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-nada-musik.md",
+      "title": "Orkestra di Terminal Bus",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.747164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-nafsu-makan.md",
+      "title": "Restoran Rahasia Tersembunyi di Tengah Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.747164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-nasi.md",
+      "title": "Seminar Nasi Universal dan Kekacauan di Aula Desa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.748313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Klub Pecinta Teh",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.748885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-nelayan.md",
+      "title": "Nelayan dan Misteri Ikan yang Menolak Ditangkap",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.749385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-nostalgia.md",
+      "title": "Kelas Komputer yang Tidak Pernah Lulus",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.749385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-novel-klasik.md",
+      "title": "Klub Pembaca yang Tidak Pernah Membaca",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.750392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Kebingungan di Balik Konspirasi Apotek Tunggal",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.752590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-obat-nyamuk.md",
+      "title": "Klub Diskusi Obat Nyamuk dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.754445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-olahraga-tinju.md",
+      "title": "Pertandingan Tinju yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.756233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-otak-yang-cerdas.md",
+      "title": "Misteri Mesin Fotokopi yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.758154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Kambing dan Ayam di Tengah Misteri Kalender",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.759775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-papan-reklame.md",
+      "title": "Papan Reklame dan Kebingungan Besar di Jalan Paling Sunyi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.761726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-paracetamol.md",
+      "title": "Kehidupan Misterius di Balik Kotak Paracetamol",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.763483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pasar-tradisional.md",
+      "title": "Operasi Rahasia di Kios Pepes",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.764273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pedang-plastik.md",
+      "title": "Duel di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.765388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pejalan-kaki.md",
+      "title": "Hari Ketika Zebra Cross Mengklaim Haknya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.765388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore dan Pria dengan Payung Hijau",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.765388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pembaca-berita.md",
+      "title": "Pembaca Berita yang Terjebak di Lingkaran Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.766779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-penemuan-bersejarah.md",
+      "title": "Misteri Sendok Perak dan Rahasia Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.767437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pengetahuan-trivia.md",
+      "title": "Konspirasi Kucing dan Kalender Gregorian",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.767991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-penggemukan-ternak.md",
+      "title": "Misteri Sapi yang Terobsesi dengan Bubuk Protein",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.767991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-penghuni-apartemen.md",
+      "title": "Misteri Selimut yang Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.767991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-penghuni-gua.md",
+      "title": "Sebuah Penemuan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.769391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-penjual-kaki-lima.md",
+      "title": "Kebingungan di Pasar Kaki Lima",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.769391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-penyakit-karangan.md",
+      "title": "Mimpi Buruk Dokter yang Salah Ruang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.770634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-penyu.md",
+      "title": "Misteri Penyu yang Menginspirasi Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.771191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-perang-makanan.md",
+      "title": "Festival Bubur dan Kekacauan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.771686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.772181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-perbaikan-jalan.md",
+      "title": "Jalan Berliku dan Perbaikan yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.772729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-perbaikan-rumah.md",
+      "title": "Renovasi yang Hampir Membunuh Logika",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.773282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Kopi dan Sepatu Hujan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.773282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-perikanan.md",
+      "title": "Misteri Besar di Balik Lele yang Tersenyum",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.773282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-perisa-makanan-buatan.md",
+      "title": "Akademi Perisa Rasa yang Nyaris Ada",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.774516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-perjalaman-antariksa.md",
+      "title": "Masalah Besar di Kapal Kecil",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.774516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-perjalanan-darat.md",
+      "title": "Perjalanan Lintas Desa Demi Sebuah Kartu Pos yang Terlupakan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.775933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-perjalanan-laut.md",
+      "title": "Kapten, Kompas, dan Kepiting yang Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.775933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Misteri Kursi 37B",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.776986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-permainan-kartu.md",
+      "title": "Klub Kartu dan Misteri Sandwich yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.777553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-permainan-sulap.md",
+      "title": "Pesulap Tersesat di Pasar Minggu",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.778049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-permainan-ular-tangga.md",
+      "title": "Kebingungan di Balik Lomba Ular-Tangga Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.778642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-permen-coklat.md",
+      "title": "Kebingungan Kolektif dan Permen Coklat Misterius",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.778642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-permen-rasa-baru.md",
+      "title": "Rasa Baru yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.779763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Akbar Pengubahan Nama Jalan Nasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.779763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-persilangan-hewan-antar-spesies.md",
+      "title": "Kekacauan Zoologi dan Kalkun Berkepala Gajah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.780890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perkara Botanika dan Kacang Polong yang Menyamar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.780890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pesawat-antik.md",
+      "title": "Penerbangan Terakhir Kapten Guntur",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.782240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta dengan Dress Code yang Mustahil",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.782814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-peta-dunia.md",
+      "title": "Kekacauan Geografis dan Misteri Peta yang Tak Pernah Akurat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.783334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-petir-menyambar.md",
+      "title": "Petir di Tengah Konferensi Nasional Mengenai Hal yang Tidak Kita Pahami",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.783903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-piano.md",
+      "title": "Konser Piano yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.783903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pikiran.md",
+      "title": "Kebimbangan di Balik Konferensi Perubahan Warna Daun",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.783903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang yang Tak Pernah Benar-benar Membuka",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.785585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Atap Warung Soto",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.786100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pisau.md",
+      "title": "Pisau Misterius di Tengah Seminar Memasak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.786652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pistol-air.md",
+      "title": "Misteri Kompetisi Pistol Air Paling Serius di Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.787247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pizza.md",
+      "title": "Misteri Pizza dengan Topping yang Tak Terduga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.787828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-plester-luka.md",
+      "title": "Kekacauan Plester Luka di Klinik Hari Senin",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.788378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pohon-tertinggi.md",
+      "title": "Misteri Kehebohan di Balik Pohon Tertinggi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.788378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-politik-nasional.md",
+      "title": "Seminar Nasional tentang Keabsurdan Kedaulatan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.789389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-pomade.md",
+      "title": "Rahasia Pomade yang Menghancurkan Rutinitas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.789389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-poster-pengumuman.md",
+      "title": "Poster Pengumuman yang Membingungkan dan Misterius di Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.790564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-printer-makanan-3D.md",
+      "title": "Juru Masak yang Bingung dan Printer Makanan yang Tahu Segalanya",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.791109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-procrastination.md",
+      "title": "Strategi Aneh untuk Menghindari Deadline",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.791676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-protein-shake.md",
+      "title": "Keajaiban Protein Shake di Tengah Seminar Kepemimpinan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.792221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-pupuk-kandang.md",
+      "title": "Misteri Besar di Festival Pupuk Kandang Internasional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.792783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-putri-duyung.md",
+      "title": "Putri Duyung dan Misteri Restoran Laut Pinggir Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.793292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-rakit.md",
+      "title": "Rakit Misterius dan Kebingungan yang Tak Terlupakan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.793292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-rambu-lalu-lintas-baru.md",
+      "title": "Jalan Satu Arah Menuju Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.794417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu yang Hilang di Kantor Notaris",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.794417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ramuan-minuman.md",
+      "title": "Ramuan Rahasia di Balik Kafe Paling Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.795868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ransum-makanan.md",
+      "title": "Ransum Misterius di Tengah Kehebohan Kantin",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.795868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rasa-malas.md",
+      "title": "Perdebatan Abadi Tentang Sendok Sup yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.797183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-rasa-penasaran.md",
+      "title": "Misteri Kelas Yoga yang Hilang di Hari Selasa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.797183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rasi-bintang.md",
+      "title": "Rasi Bintang yang Menyebabkan Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.798654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-rawa-yang-seram.md",
+      "title": "Kesalahan yang Membawa ke Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.798654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rejeki-nomplok.md",
+      "title": "Keajaiban Lotere di Tengah Kesalahpahaman",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.799737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-reklamasi-pantai.md",
+      "title": "Misteri Pasir dan Sepatu yang Selalu Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.800299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-rempah-rempah.md",
+      "title": "Kebingungan di Pasar Rempah-rempah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.800923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rental-kendaraan-aneh.md",
+      "title": "Kegilaan di Balik Garasi Persewaan Kendaraan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.801430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Kekacauan di Dapur",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.802004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-restoran.md",
+      "title": "Pelatihan Pelayan dengan Gelar Master dalam Kebingungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.802004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Sang Administrator Tak Terlihat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.802004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-robot.md",
+      "title": "Robot Bingung yang Menyetrika Dilema",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.803454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Keju yang Menghilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.803454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-rusa.md",
+      "title": "Rusa Yang Tak Sengaja Membawa Revolusi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.804707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Restoran Tak Bernama",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.804707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang Samurai yang Selalu Salah Paham",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.805645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan yang Tak Pernah Sejodoh",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.805645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-science-fiction.md",
+      "title": "Misteri Mesin Kopi yang Menghapus Ingatan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.806647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sejarah.md",
+      "title": "Perang Pecel Misterius di Balik Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.807009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kebingungan dan Kejahatan Tingkat Tinggi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.807009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-selfie.md",
+      "title": "Klub Selfie dan Misteri Wajah yang Sama",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.807009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-semak-belukar.md",
+      "title": "Misteri di Balik Semak Belukar yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.808012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-semboyan-perusahaan.md",
+      "title": "Kekacauan Slogan di Lantai Tiga",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.809202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-senapan-mainan.md",
+      "title": "Kekacauan di Balik Senapan Mainan dan Kursus Masak",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.809741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-seniman-jalanan.md",
+      "title": "Gangguan Mural dan Misteri Sepatu Raksasa",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.810265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi di Balik Seminar Anti-Gravitasi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.810265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sepatu-roda.md",
+      "title": "Kompetisi Sepatu Roda di Taman Misteri",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.811271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sepeda-onthel.md",
+      "title": "Kebingungan di Balik Sepeda Onthel yang Tak Pernah Tiba",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.811842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-serangan-hama.md",
+      "title": "Invasi Hama dan Klub Diskusi Yang Salah Kaprah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.811842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-serangga.md",
+      "title": "Kejadian Aneh di Kantor Entomologi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.811842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-siaran-radio.md",
+      "title": "Gelombang Misterius di Frekuensi 89.3 FM",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.813295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sinar-laser.md",
+      "title": "Pertemuan Aneh di Toko Fotokopi Laser",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.813295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-singkongubi.md",
+      "title": "Misteri Singkong Terselubung di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.814305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sinyal-asap.md",
+      "title": "Sekolah Memasak dan Sinyal Asap yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.814305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sirkus.md",
+      "title": "Sirkus Kebingungan dan Misteri 64 Kursi Lipat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.815300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sistem-operasi-DOS.md",
+      "title": "Kode Error di Kafe Nostalgia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.815812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sketsa-wajah.md",
+      "title": "Komedi Sketsa Wajah di Balik Kekacauan Kantor Pas Foto",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.815812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-skripsi-mahasiswa.md",
+      "title": "Kebingungan Skripsi dan Misteri Bab Lima yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.815812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-soto-jenis-baru.md",
+      "title": "Soto Mikro-Galaksi dan Kebingungan Massal di Warung Ibu Tini",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.817297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sound-effects.md",
+      "title": "Kacau Balau di Ruang Rapat Penuh Suara Aneh",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.817297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-spidol-warna.md",
+      "title": "Warna-Warni Kekacauan di Ruang Rapat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.818395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-studi-tur-murid-murid-SD.md",
+      "title": "Perjalanan Misterius ke Pabrik Penghapus Ajaib",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.818834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-suara-atau-jejak-hewan.md",
+      "title": "Kasus Misterius Jejak Kambing di Kantor Polisi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.819414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-suara-bising.md",
+      "title": "Konferensi Nasional Tentang Sandwich dan Komponennya yang Berujung Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.819972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-suara-jangkrik.md",
+      "title": "Seminar Keheningan dan Krisis Identitas Jangkrik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.820491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sumber-energi.md",
+      "title": "Pembangkit Tenaga dari Kegagalan Logika",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.820986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-sumpit.md",
+      "title": "Klub Sumpit di Tengah Taman Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.820986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sungai.md",
+      "title": "Sungai yang Membelok Secara Misterius",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.821990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-sunyi-senyap.md",
+      "title": "Keajaiban Kursi Tunggu di Kantor Pos",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.821990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-supermarket.md",
+      "title": "Kekacauan di Aisle 7",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.823342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-supernova-bintang.md",
+      "title": "Eksperimen Liam dan Supernova yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.823875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Kebingungan Kolektif",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.824385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-surplus-panen.md",
+      "title": "Panen Misterius di Desa Kentang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.824886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-suvenir-wisata.md",
+      "title": "Turis Bingung dan Misteri Magnet Kulkas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.825434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-taman-bunga-liar.md",
+      "title": "Misteri Lebih Rumit dari Bunga-bunga Liar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.826002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-tambak-ikan.md",
+      "title": "Tambak Ikan dan Misteri Kepala Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.826002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tanaman-karnivora.md",
+      "title": "Klub Botani dengan Anggota yang Sangat Lapar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.826002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tanaman-langka.md",
+      "title": "Misteri Botani dan Kebingungan Besar di Desa Lantana",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.827497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kebun Kacau dan Misteri Tanaman Super",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.827497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-tanda-baca-tambahan.md",
+      "title": "Seminar Tanda Baca yang Berakhir dalam Kacau Balau",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.828575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tanda-tangan.md",
+      "title": "Tanda Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.828575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tarian-hujan.md",
+      "title": "Festival Hujan dan Misteri Kaos Kaki Basah",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.829627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tas-belanja.md",
+      "title": "Tas Belanja dan Misteri Sabun Tak Terdeteksi",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.829627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-tata-bahasa.md",
+      "title": "Persekutuan Kata yang Salah Tempat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.829627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-teka-teki.md",
+      "title": "Misteri Tak Terpecahkan di Balik Makaroni yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.831102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-telegram.md",
+      "title": "Telegram Kupu-Kupu yang Nyasar",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.831102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-telepati.md",
+      "title": "Pikiran Orang Lain Itu Memang Berisik",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.832146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-telur-mata-sapi.md",
+      "title": "Dilema Telur Mata Sapi di Kantin Pak Slamet",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.833210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-tenaga-nuklir.md",
+      "title": "Konferensi Rahasia di Balik Pembangkit Listrik Tenaga Nuklir",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.833210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-teropong.md",
+      "title": "Teropong Misterius di Atap Bengkok",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.834916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tersandung.md",
+      "title": "Ketika Lift Menjadi Teka-Teki Eksistensial",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.834916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tidur.md",
+      "title": "Seminar tentang Teori Tidur yang Berubah Jadi Kekacauan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.834916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Misteri Harga yang Tidak Sinkron",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.836149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tokoh-figuran.md",
+      "title": "Konser dengan Kursi yang Terkutuk",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.836149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Konfirmasi 4.0 dan Kekacauan Tombol Setuju",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.837672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-traktiran.md",
+      "title": "Misteri Spageti yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.837672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-traktor.md",
+      "title": "Traktor yang Membingungkan dan Rencana Desa yang Aneh",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.838650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-trenggiling.md",
+      "title": "Misteri Trenggiling dan Kartu Perpustakaan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.838650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-tulisan-sandi.md",
+      "title": "Misteri Tulisan Sandi di Kertas Pembungkus Gorengan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.839701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-turis-dari-planet-lain.md",
+      "title": "Wisatawan Intergalaksi dan Misteri Kartu Menu Pizza",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.840304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-udara-pegunungan.md",
+      "title": "Seminar Rahasia di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.840304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-ukiran-tangan.md",
+      "title": "Misteri Pahat Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.841405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-vampir.md",
+      "title": "Vampir yang Terjebak dalam Seminar Produktivitas",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.842032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-vitamin-C.md",
+      "title": "Misteri Jeruk yang Menentukan Takdir Dunia",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.842574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-waktu.md",
+      "title": "Konspirasi Jam Dinding di Kantor Pos Pinggir Kota",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.842574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-warung-pojok.md",
+      "title": "Misteri Nasi Goreng yang Selalu Kehabisan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.842574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebingungan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam yang Memusingkan di Klub Bulan Sabit",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.844035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-wisata-alam.md",
+      "title": "Perjalanan Misterius ke Gunung Lupa-Lupa Ingat",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.844035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-wisata-kota.md",
+      "title": "Jalan-Jalan dan Misteri Panduan Tur yang Hilang",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.845038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-zebra.md",
+      "title": "Zebranisasi yang Membingungkan",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.845038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebingungan-zombie.md",
+      "title": "Panduan Menjadi Pemimpin Komunitas Zombie yang Bingung",
+      "path": "chatgpt/benda/Kebingungan/kebingungan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.846045+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1745,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1745,
+  "lastUpdated": "2025-05-09T03:22:00.972404+00:00"
+}

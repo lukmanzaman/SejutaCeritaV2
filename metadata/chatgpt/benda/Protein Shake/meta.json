@@ -1,0 +1,3512 @@
+{
+  "name": "Protein Shake",
+  "path": "chatgpt/benda/Protein Shake",
+  "files": [
+    {
+      "name": "protein-shake-Ayam.md",
+      "title": "Klub Protein Shake dan Ayam: Revolusi Gizi yang Aneh",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.374141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Balon-Udara.md",
+      "title": "Kompetisi Balon Udara dan Protein Shake Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.375378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Ban-Bekas.md",
+      "title": "Klub Protein Shake dan Ban Bekas",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.375378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Bantal-Guling.md",
+      "title": "Klub Malam Shake dan Guling",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.376379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Batu-Bata.md",
+      "title": "Batu Bata Kaya Protein",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.377095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Bawang-Putih.md",
+      "title": "Protein Shake dan Bawang Putih: Sebuah Insiden di Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.377582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Bebek.md",
+      "title": "Bebek yang Tak Pernah Lelah dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.378129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Beras.md",
+      "title": "Rahasia Besar di Balik Protein Shake dan Beras",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.378129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Botol-Kaca.md",
+      "title": "Seminar Protein Shake dan Botol Kaca yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.379294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Buku-Catatan.md",
+      "title": "Protein Shake dan Buku Catatan yang Menyusahkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.379294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Bunga-Mawar.md",
+      "title": "Rahasia Protein Shake Mawar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.380382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Cendol.md",
+      "title": "Revolusi Minuman di Tengah Kompetisi Cendol vs Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.380382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Cermin.md",
+      "title": "Protein Shake dan Cermin: Sebuah Kehidupan Berbalik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.380382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Cokelat-Batangan.md",
+      "title": "Pemilihan Ketua Klub Protein Shake Nasional yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.381628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Daftar-belanja.md",
+      "title": "Sebuah Petualangan Belanja yang Mengguncang Dunia Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.381628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu dan Protein Shake Sang Penyelamat Konferensi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.382707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Donat.md",
+      "title": "Protein Shake dan Donat dalam Misi Keseimbangan Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.382707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Drama-Radio.md",
+      "title": "Perang Protein Shake di Studio Drama Radio",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.383751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Ember-air.md",
+      "title": "Kompetisi Lari Marathon dan Misteri Ember Air",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.383751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Gamelan.md",
+      "title": "Protein Shake dan Gamelan dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.384936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Gelas.md",
+      "title": "Protein Shake dan Misteri Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.385571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Gudang.md",
+      "title": "Gudang Protein Shake dan Misteri Bubuk Ajaib",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.385571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Halaman-rumah.md",
+      "title": "Misteri Protein Shake dan Revolusi Halaman Rumah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.386455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Ikan-tuna.md",
+      "title": "Ketika Protein Shake dan Ikan Tuna Menyelamatkan Dunia Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.386939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Protein Shake Terbaik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.387423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Jam-Dinding.md",
+      "title": "Protein Shake Jam Tiga Lebih Lima Belas",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.387908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Jendela.md",
+      "title": "Kaca Jendela dan Protein Shake: Sebuah Cerita tentang Kebugaran yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.387908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Jeruk.md",
+      "title": "Hari Ketika Protein Shake Menjadi Topik Pemilu Desa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.388914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Kacang.md",
+      "title": "Revolusi Protein Shake Rasa Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.388914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kalkulator.md",
+      "title": "Protein Shake dan Kalkulator dalam Revolusi Fitness",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.389926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kambing.md",
+      "title": "Protein Shake dan Revolusi Kambing",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.390412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kasur.md",
+      "title": "Protein Shake dan Kasur dalam Kompetisi Tidur Paling Atletis",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.391290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kebun-binatang.md",
+      "title": "Proyek Rahasia Protein Shake di Kebun Binatang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.392140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Keju.md",
+      "title": "Misi Berat Membangun Tubuh Keju di Gym Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.392140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kendi-Tanah-Liat.md",
+      "title": "Manuver Kendi Protein Shake dan Misteri Gym Terbaik di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.393166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kentang-Goreng.md",
+      "title": "Rencana Revolusioner Protein Shake Dan Kentang Goreng",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.393166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Kerajinan-tangan.md",
+      "title": "Protein Shake Rajutan dan Revolusi Pangan Lokal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.394192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Keranjang.md",
+      "title": "Sebuah Kompetisi Protein Shake dan Keranjang yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.394192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kereta-Api.md",
+      "title": "Perjalanan Protein Shake Menuju Kebugaran Rel Kereta",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.395225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kertas.md",
+      "title": "Sekolah Protein Shake dan Seni Lipat Kertas",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.395225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Kipas-Angin.md",
+      "title": "Menuju Gym dengan Metode Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.396249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kopi-Bubuk.md",
+      "title": "Kompetisi Protein Shake Kopi Bubuk yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.396249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Korek-Api.md",
+      "title": "Ketika Protein Shake Bertemu Korek Api di Gym Bernama \"Inferno Fit\"",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.397274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kue-lebaran.md",
+      "title": "Protein Shake dan Kue Lebaran dalam Kompetisi Gizi Paling Membingungkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.397274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Kunci-Gembok.md",
+      "title": "Kunci Protein Shake dan Misteri di Gym Terpencil",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.397274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Lampu-Minyak.md",
+      "title": "Protein Shake Rahasia Sang Penjaga Lampu Minyak",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.398298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Lem-Uhu.md",
+      "title": "Misi Protein Shake dan Lem Uhu di Pusat Kebugaran Paling Aneh",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.398298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Lilin.md",
+      "title": "Kompetisi Protein Shake dan Lilin: Sebuah Kombinasi yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.399872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Lonceng.md",
+      "title": "Lonceng Misterius di Gym dengan Protein Shake Legendaris",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.400877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Madu-Murni.md",
+      "title": "Petualangan Penuh Gizi di Gym Paling Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.401911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Mainan-Anak-anak.md",
+      "title": "Diet Protein Shake dan Revolusi Dunia Mainan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.401911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Mangga.md",
+      "title": "Kompetisi Protein Shake Rasa Mangga yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.402925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Meja.md",
+      "title": "Revolusi Protein Shake di Balik Meja Konferensi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.402925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Menu-sarapan.md",
+      "title": "Misteri Protein Shake dan Pancake Berbentuk Hati di Pagi Hari",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.403950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Mie-Instan.md",
+      "title": "Protein Shake dan Penemuan Revolusi Mie Instan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.403950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Nanas-Kaleng.md",
+      "title": "Kompetisi Protein Shake Berhadiah Nanas Kaleng",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.404965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Nyamuk.md",
+      "title": "Protein Shake Nyamuk dan Teori Evolusi Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.404965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Obeng.md",
+      "title": "Klub Protein dan Obeng: Sebuah Cerita Tentang Kesalahan yang Penuh Nutrisi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.405974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Oreo.md",
+      "title": "Pelatih Gym dan Tragedi Biskuit",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.406987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Pakan-Ternak.md",
+      "title": "Kejutan di Ladang Protein: Revolusi Gizi Berbasis Ayam dan Blender",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.406987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Paku.md",
+      "title": "Protein Shake dan Paku di Balik Bisnis Gym yang Gagal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.407998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Panci.md",
+      "title": "Diet yang Mengubah Dunia (atau Setidaknya Panci di Dapur)",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.407998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Patung.md",
+      "title": "Kompetisi Patung Berotot dan Protein Shake Terbaik di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.409001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Pelelangan.md",
+      "title": "Pelelangan Protein Shake Termahal di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.409001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Permen-Karet.md",
+      "title": "Badai Protein Shake dan Permen Karet di Kota Kecil",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.410005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Piring.md",
+      "title": "Pertemuan Aneh di Klub Pecinta Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.410005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Pisang.md",
+      "title": "Rencana Pisang Protein yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.411009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Pohon-kelapa.md",
+      "title": "Ketika Protein Shake Bertemu Pohon Kelapa di Kompetisi Aneh",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.411009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Roti-Bakar.md",
+      "title": "Keajaiban di Pusat Kebugaran dan Roti Bakar Tepi Jalan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.412020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Roti-Tawar.md",
+      "title": "Sarapan yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.412020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sabun.md",
+      "title": "Protein Shake dan Sabun dalam Kisah Pelatihan Terhebat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.413029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sandal-Jepit.md",
+      "title": "Keajaiban Protein Shake dan Sandal Jepit di Balik Layar Kompetisi Olahraga Lokal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.413029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sapi.md",
+      "title": "Revolusi Protein Shake dan Sapi di Desa Sumber Gizi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.414043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sapu-Lidi.md",
+      "title": "Sebuah Kompetisi Protein Shake dan Sapu Lidi di Desa Cendana",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.414465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Selai-Kacang.md",
+      "title": "Kursus Pelatihan Protein Shake dan Selai Kacang untuk Pemula",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.414958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Selang-Air.md",
+      "title": "Selang Air dan Protein Shake Markas Besar Gym Tak Lazim",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.414958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Semangka.md",
+      "title": "Revolusi Kacau di Dunia Protein Shake dan Semangka",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.416023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Sendok-garpu.md",
+      "title": "Seminar Protein Shake dan Revolusi Sendok Garpu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.416023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Sepatu.md",
+      "title": "Rahasia Protein Shake di Toko Sepatu Kuno",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.417425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Setrika.md",
+      "title": "Ketika Protein Shake dan Setrika Menjadi Bagian Sebuah Kesalahpahaman",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.417425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sikat-Gigi.md",
+      "title": "Laboratorium Rasa dan Kebersihan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.418201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sisir.md",
+      "title": "Rahasia Protein Shake dan Sisir di Balik Kompetisi Rambut Terindah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.418669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sofa.md",
+      "title": "Misteri Sofa yang Menyerap Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.418669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Sosis.md",
+      "title": "Klub Protein dan Insiden Sosis Terkutuk",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.419563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Sprei.md",
+      "title": "Sprei Protein Shake dan Misteri Kebangkitan Pagi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.419563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Susu-Kaleng.md",
+      "title": "Sekolah Protein Shake dan Susu Kaleng",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.420565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Tanaman-hias.md",
+      "title": "Kejadian Tak Terduga di Gym dan Greenhouse",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.420565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Tas-Sekolah.md",
+      "title": "Kejadian Aneh di Hari Olahraga yang Menghebohkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.420565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Teh-Hijau.md",
+      "title": "Duel Nutrisi di Taman Kota",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.422239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Telur-Asin.md",
+      "title": "Klub Protein Shake dan Telur Asin: Revolusi Sarapan yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.422239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Tempe-Bacem.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.423158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Terompet.md",
+      "title": "Resep Rahasia Protein Shake Terompet",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.423638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Topi-Jerami.md",
+      "title": "Protein Shake dan Konspirasi Topi Jerami",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.424186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Uang-receh.md",
+      "title": "Kehebohan Gym dan Mesin Protein Shake Ajaib",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.424681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-Udang-Goreng.md",
+      "title": "Rahasia Protein Shake Udang yang Mengubah Dunia Fitness",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.424681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Wortel.md",
+      "title": "Kompetisi Protein Shake dan Misteri Wortel yang Hilang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.424681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-Yoghurt.md",
+      "title": "Dilema Protein Shake di Tengah Revolusi Yoghurt",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.425902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-action-figure.md",
+      "title": "Kompetisi Protein Shake dan Aksi Heroik yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.425902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-akrobat.md",
+      "title": "Kompetisi Akrobat Protein Shake Tahunan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.427103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-akuarium.md",
+      "title": "Badai Protein di Akuarium Tropis",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.427433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-album-foto.md",
+      "title": "Misteri Album Foto di Gym Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.427433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-alien-miskroskopis.md",
+      "title": "Protein Shake dan Invasi Mikroalien",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.428435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-alternatif-dari-internet.md",
+      "title": "Protein Shake dan Internet Alternatif",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.428435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-alun-alun.md",
+      "title": "Kompetisi Protein Shake dan Drama Alun-Alun",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.428435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-alur-cerita.md",
+      "title": "Misteri di Balik Protein Shake Rasa Stroberi yang Mencurigakan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.429732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-anggota-DPR.md",
+      "title": "Perdebatan Sidang Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.429732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-angin-ribut.md",
+      "title": "Revolusi Protein Shake dan Angin Ribut di Kompetisi Gym Terbuka",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.429732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-angin.md",
+      "title": "Protein Shake dan Angin: Sebuah Petualangan Logika yang Melawan Harapan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.431233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-anjing-laut.md",
+      "title": "Protein Shake untuk Anjing Laut yang Lelah Bekerja di Sirkus",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.431233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-arsip-digital.md",
+      "title": "Protein Shake dan Arsip Digital yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.432111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-arsip-rahasia.md",
+      "title": "Arsip Rahasia Protein Shake yang Menghilang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.432111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-asam-cuka.md",
+      "title": "Akademi Protein Shake dan Asam Cuka: Revolusi Gizi dengan Sentuhan Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.432995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-asuransi-yang-tidak-umum.md",
+      "title": "Penjualan Protein Shake dan Keajaiban Asuransi Antibosan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.433486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-audisi-superhero.md",
+      "title": "Rahasia Protein Shake Superhero yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.434245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-awan-mendung.md",
+      "title": "Awan Mendung di Atas Gym dan Misteri Protein Shake yang Menghilang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.434245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-ayam-goreng.md",
+      "title": "Revolusi Protein Shake dan Ayam Goreng di Pojok Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.435235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-badai-salju.md",
+      "title": "Ketika Protein Shake dan Badai Salju Bertabrakan di Toko Serba Ada",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.435235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bajak-laut.md",
+      "title": "Bajak Laut dan Protein Shake Terakhir",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.436116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-baju-baru.md",
+      "title": "Protein Shake dan Baju Baru: Sebuah Petualangan di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.436116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-baju-bekas.md",
+      "title": "Sebuah Kompetisi Paling Mustahil di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.437006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-baju-hazmat.md",
+      "title": "Rahasia Protein Shake Rahasia di Laboratorium Fitnes",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.437480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bakso.md",
+      "title": "Ketika Protein Shake Bertemu Bakso di Gym yang Salah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.437978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-balsem-gosok.md",
+      "title": "Pedagang Protein Shake dan Balsem Gosok di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.437978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-banjir.md",
+      "title": "Kacau Balau Protein Shake dan Banjir di Kota Jaya Basah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.439239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Protein Shake dan Kebijakan Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.439239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-barang-retro.md",
+      "title": "Klub Fitness dan Radio Tape 80an",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.439239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-barang-teraneh-yang-dijual-online.md",
+      "title": "Protein Shake dan Insiden Tali Sepatu yang Berbicara dengan Sok Tahu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.440894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bayangan.md",
+      "title": "Bayangan yang Lapar dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.441391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bedak-talkum.md",
+      "title": "Ketika Protein Shake dan Bedak Talkum Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.441866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bekal-makanan.md",
+      "title": "Bekal Misterius dan Protein Shake Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.442343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bekal-piknik.md",
+      "title": "Piknik Eksklusif dan Protein Shake yang Menentukan Takdir",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.442809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-belalang.md",
+      "title": "Protein Shake Belalang dan Kompetisi Kebugaran Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.442809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-belanja-bulanan.md",
+      "title": "Ketika Protein Shake Membela Hak-Haknya di Belanja Bulanan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.443691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-benda-luar-angkasa-supermassive.md",
+      "title": "Protein Shake Kosmis dan Misteri Supermassive",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.443691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-berenang.md",
+      "title": "Revolusi Protein Shake di Kolam Renang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.443691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-berita-dunia.md",
+      "title": "Kebangkitan Protein Shake dan Krisis Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.444897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-berjalan-mundur.md",
+      "title": "Revolusi Protein Shake dan Seni Jalan Mundur",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.445583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-berkedip.md",
+      "title": "Klub Protein Shake dan Misteri Kedipan Massal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.446090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-berkemah.md",
+      "title": "Ransum Protein di Tengah Hutan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.446571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-berkeringat.md",
+      "title": "Perjamuan Protein Shake dan Revolusi Keringat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.447337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-berlari.md",
+      "title": "Klub Lari Tercepat di Dunia (Yang Tak Pernah Berlari)",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.447337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.448339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bersih-bersih-mingguan.md",
+      "title": "Protein Shake dan Tragedi Sapu Ibu Kos",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.448339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bersin.md",
+      "title": "Protein Shake dan Bersin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.449359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-beruang.md",
+      "title": "Rahasia Protein Shake dan Konflik Beruang di Hutan Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.449359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bicara-cepat.md",
+      "title": "Seminar Protein Shake dan Seni Bicara Cepat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.450536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Rahasia Protein Shake Terhebat di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.451018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-bintang-laut.md",
+      "title": "Kompetisi Protein Shake dan Bintang Laut Paling Ambisius di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.451505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-biografi.md",
+      "title": "Biografi Terlalu Berotot",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.451988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-bioluminescence.md",
+      "title": "Rahasia Terang-Benderang di Balik Protein Shake Anggrek Lembur",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.451988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-biskuit.md",
+      "title": "Persekongkolan Protein Shake dan Biskuit di Dunia Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.452990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bisnis-kripto-abal-abal.md",
+      "title": "Protein Shake Masa Depan dan Skema Kripto yang Menggelikan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.452990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bola-plastik.md",
+      "title": "Ketika Bola Plastik dan Protein Shake Mengubah Dunia Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.452990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bonus-pembelian.md",
+      "title": "Strategi Protein Shake dalam Rencana Penjualan yang Hampir Membawa Dunia ke Era Baru",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.454467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-buah-ara.md",
+      "title": "Rahasia Shake Protein Buah Ara yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.454855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-buah-labu.md",
+      "title": "Revolusi Labu di Gym Paman Togar",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.455419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-buah-segar.md",
+      "title": "Kompetisi Protein Shake Teraneh di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.455936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-budaya-amerika-americana.md",
+      "title": "Revolusi Protein Shake dan Festival Americana di Kota Little Fork",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.456420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-budaya-jepang.md",
+      "title": "Samurai Diet dan Protein Shake Rahasia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.456917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-budaya-mesir-kuno.md",
+      "title": "Rahasia Piramida dan Protein Shake Rahasia Dewa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.457393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-budaya-mesopotamia-kuno.md",
+      "title": "Ketika Mesopotamia Bertemu Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.457393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-budaya-viking.md",
+      "title": "Kombinasi Protein Shake dan Perangkap Viking",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.458395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kegagalan Besar Membaca Buku Manual di Gym Kecil Kota Kecil",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.458395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-bulan-purnama.md",
+      "title": "Shake Malam Purnama dan Misteri Gym 24 Jam",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.459426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-burung-bangau.md",
+      "title": "Burung Bangau dan Protein Shake Kompetisi Keseimbangan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.459426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-burung-merak.md",
+      "title": "Kompetisi Protein Shake dan Kecantikan Burung Merak",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.459426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-burung-merpati-pos.md",
+      "title": "Misi Rahasia Protein Shake dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.460822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-burung-pemakan-bangkai.md",
+      "title": "Protein Shake dan Burung Pemakan Bangkai: Sebuah Kolaborasi yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.461527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-burung-unta.md",
+      "title": "Ketika Burung Unta dan Protein Shake Bertemu dalam Kompetisi Gaya Hidup Sehat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.461527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-cabai.md",
+      "title": "Protein Shake Inferno dan Misteri Cabai Hantu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.462529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-catatan-kecil.md",
+      "title": "Klub Protein Shake dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.462529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-cegukan.md",
+      "title": "Protein Shake dan Fenomena Cegukan Tak Berujung",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.462529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Kompetisi Protein Shake Terbesar di Middle-earth",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.463867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-cerita-pendek.md",
+      "title": "Protein Shake dan Misteri Kejayaan Atletik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.463867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-cerobong-asap.md",
+      "title": "Seminar Protein Shake dan Cerobong Asap",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.464671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-daging-sapi-wagyu-termahal.md",
+      "title": "Protein Shake Eksklusif Wagyu 9.0",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.465170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-danau.md",
+      "title": "Misteri Protein Shake di Danau Berkabut",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.465659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-daur-ulang.md",
+      "title": "Perjalanan Protein Shake dan Misteri Sampah yang Didaur Ulang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.465659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-desain-font.md",
+      "title": "Protein Shake dan Tipografi yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.466597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-desain-logo.md",
+      "title": "Dilema Protein Shake dan Logo yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.466597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-dinding-tembok.md",
+      "title": "Tembok, Protein Shake, dan Sebuah Kompetisi Konyol",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.466597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-donasisumbangan.md",
+      "title": "Gerakan Amal Protein Shake untuk Keseimbangan Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.468062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Protein Shake yang Menggoyahkan Dunia Akademik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.468062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-drama-berseri.md",
+      "title": "Rahasia Protein Shake dan Episode Lainnya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.469072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-drama-sekolah.md",
+      "title": "Protein Shake dan Ambisi Teaterik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.469072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-drum-alat-musik.md",
+      "title": "Protein Shake dan Drum dalam Kompetisi Paling Absurd di Desa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.469072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ekonomi-global.md",
+      "title": "Revolusi Protein Shake dan Krisis Mata Uang Pisang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.470171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ensiklopedia.md",
+      "title": "Protein Shake dan Ensiklopedia: Kisah di Balik Otot dan Otak",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.470171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-es-krim.md",
+      "title": "Perang Dingin di Toko Protein Shake dan Es Krim",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.471196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-es-teh.md",
+      "title": "Ketika Protein Shake dan Es Teh Memutuskan untuk Berkolaborasi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.471196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-etalase-toko.md",
+      "title": "Protein Shake dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.472221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-fairytaledongeng.md",
+      "title": "Resep Rahasia Sang Putri dan Protein Shake Legendaris",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.472221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-fans-club.md",
+      "title": "Klub Rahasia Pemuja Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.473231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-fenomena-pasang-surut.md",
+      "title": "Gelombang Protein dan Pasang Surut Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.473231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-film-berbiaya-murah.md",
+      "title": "Studio Film Paket Hemat dan Rahasia Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.473231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-film-kartun.md",
+      "title": "Kehebohan Kompetisi Protein Shake dan Kartun",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.474319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-firaun-mesir.md",
+      "title": "Rahasia Protein Shake di Piramida Giza",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.474319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-fosil.md",
+      "title": "Protein Shake Terlarang dan Fosil Dinosaurus yang Malu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.475344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-funitur-jenis-baru.md",
+      "title": "Revolusi Protein Shake dan Kursi Pelatih Otot",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.475344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-galaksi-bintang.md",
+      "title": "Protein Shake Galaksi dan Ambisi Gagal Seorang Astronom Amatir",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.476390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-game-komputer.md",
+      "title": "Misi Rahasia di Gym Cybertronik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.476390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-gang-kecil.md",
+      "title": "Persekongkolan Protein Shake di Gang Kecil",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.477561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-garam-himalaya.md",
+      "title": "Protein Shake dan Garam Himalaya Sebagai Senjata Rahasia Kompetisi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.477561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gas-mulia.md",
+      "title": "Seminar Protein Shake dan Gas Mulia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.477561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-gaun-malam.md",
+      "title": "Gaun Malam dan Protein Shake di Malam Gala Paling Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.478651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gaya-hidup-alternatif.md",
+      "title": "Protein Shake, Yoga, dan Sekte yang Tidak Sengaja Terbentuk di Ruang Bawah Tanah Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.478651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gaya-potongan-rambut.md",
+      "title": "Kompetisi Gaya Rambut dan Protein Shake: Sebuah Revolusi Estetika dan Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.479664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gedung-bertingkat.md",
+      "title": "Revolusi Protein Shake dan Lift Super Cepat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.479664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-gelembung-sabun.md",
+      "title": "Protein Shake dan Misteri Gelembung Sabun",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.480685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-geografi.md",
+      "title": "Peta Protein Shake dan Misteri Gunung Kalori",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.480685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gerakan-lambat.md",
+      "title": "Rahasia Protein Shake yang Membuat Waktu Melambat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.481709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gerhana-bulan.md",
+      "title": "Misteri Shake Bulan Total",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.481709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gerimis.md",
+      "title": "Hujan Gerimis dan Protein Shake Terenak di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.482801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-gitar.md",
+      "title": "Kompetisi Gitar dan Protein Shake yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.482801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-golf-atau-olahraga-mahal-lain.md",
+      "title": "Rahasia Protein Shake yang Mengubah Dunia Golf",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.483826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-gosip-selebriti.md",
+      "title": "Protein Shake dan Skandal Selebriti di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.483826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-gunung-berapi.md",
+      "title": "Misteri Protein Shake Vulkanik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.484977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-halilintar.md",
+      "title": "Protein Shake dan Halilintar dalam Simfoni Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.484977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-halte-bus.md",
+      "title": "Revolusi Protein Shake dan Halte Bus",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.486120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-hantu.md",
+      "title": "Shake Misteri di Gym Tengah Malam",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.486120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-harapan.md",
+      "title": "Protein Shake dan Harapan dalam Lensa Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.487217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-harmonika.md",
+      "title": "The Shake of Destiny",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.487217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-harta-karun.md",
+      "title": "Legenda Protein Shake dan Misteri Harta Karun Gym Tua",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.487217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-helm.md",
+      "title": "Helm dan Protein Shake: Sebuah Revolusi Olahraga yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.488243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-hewan-purba.md",
+      "title": "Protein Shake Dinosaurus dan Revolusi Kebugaran di Zaman Kapur",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.488243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-hujan-es.md",
+      "title": "Hujan Es Protein Shake di Kota yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.489268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-hukum-fisika.md",
+      "title": "Protein Shake dan Ketidakadilan Gravitasi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.489268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-huruf-huruf-baru-di-alfabet.md",
+      "title": "Protein Shake dan Huruf Baru yang Memusingkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.490292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-hutan-lebat.md",
+      "title": "Protein Shake dan Hutan Lebat yang Membingungkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.490292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-hutan-yang-lebat.md",
+      "title": "Rahasia Protein Shake di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.491389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-ikan-asin.md",
+      "title": "Protein Shake dan Ikan Asin: Revolusi Kuliner yang Tak Seharusnya Terjadi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.491389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ikan-hias.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Protein Shake dan Akuarium Nasional",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.492403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ikan-hiu.md",
+      "title": "Formula Rahasia Protein Shake dan Ikan Hiu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.492403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-ikan-mas.md",
+      "title": "Kompetisi Protein Shake dan Ikan Mas yang Melegenda",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.493439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-isi-dompet.md",
+      "title": "Protein Shake untuk Dompet yang Diet",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.493439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-isi-kulkas.md",
+      "title": "Kulkas Ketakutan dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.494466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-isyarat-tangan.md",
+      "title": "Shake Misterius dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.494466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-iuran-warga.md",
+      "title": "Protein Shake dan Iuran Warga: Kekacauan di Balik Penemuan Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.494466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-jalan-buntu.md",
+      "title": "Protein Shake dan Jalan Buntu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.495948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-jasa-pencucian.md",
+      "title": "Perusahaan Protein Shake yang Membasuh Baju Pelanggan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.495948+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-jejak-kaki.md",
+      "title": "Misteri Protein Shake dan Jejak Kaki di Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.496854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-joged-dangdut.md",
+      "title": "Festival Gizi dan Gocekan: Sebuah Petualangan Protein Shake dan Joged Dangdut",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.497349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-junk-food.md",
+      "title": "Perang Nutrisi di Kantin Kantor",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.497349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kabut-tebal.md",
+      "title": "Perjalanan Protein Shake dalam Kabut Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.498351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kacamata-baca.md",
+      "title": "Protein Shake dan Kacamata Baca: Investigasi Akademik yang Membingungkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.498351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kacamata.md",
+      "title": "Lensa Ajaib dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.498351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kaligrafi.md",
+      "title": "Protein Shake dan Rahasia Seni Kaligrafi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.498351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kamus.md",
+      "title": "Kamus, Protein Shake, dan Konspirasi Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.500052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kantin-sekolah.md",
+      "title": "Misteri Protein Shake dan Revolusi Kantin",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.500543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kantong-baju.md",
+      "title": "Kantong Baju dan Protein Shake: Sebuah Konspirasi Gizi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.500543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kapal-karam.md",
+      "title": "Kapal Karam dan Protein Shake Termahal di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.500543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Protein Shake yang Menguji Batas Logika",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.501869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kapal-selam.md",
+      "title": "Protein Shake Kapal Selam dan Misi yang Mengguncang Laut",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.501869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-karakter-NPC.md",
+      "title": "Protein Shake dan NPC di Dunia Gym yang Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.502871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kaset-pita.md",
+      "title": "Kaset Pita, Protein Shake, dan Klub Kebugaran Paling Absurd di Kota",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.502871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-keadaan-distopia.md",
+      "title": "Protein Shake dan Distopia: Kisah Penyelamatan Nutrisi di Negeri Kekurangan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.502871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-keadaan-utopia.md",
+      "title": "Utopia Rasa Pisang Stroberi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.504211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Sebuah Shaker Protein",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.504211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kebijakan-pajak-baru.md",
+      "title": "Revolusi Protein Shake dan Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.505084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kebingungan.md",
+      "title": "Misteri Protein Shake dan Klub Kebugaran Paling Membingungkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.505084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kebosanan.md",
+      "title": "Rahasia Protein Shake dan Kebosanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.506086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kebun-sayur.md",
+      "title": "Kebun Sayur dan Revolusi Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.506480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kecambah.md",
+      "title": "Revolusi Protein Shake dan Kecambah di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.506480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kedinginan.md",
+      "title": "Protein Shake dan Kedinginan di Balik Kompetisi Nutrisi Ekstrem",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.507482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kegalauan.md",
+      "title": "Protein Shake dan Filosofi Hidup Gym yang Tragis",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.507482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kegiatan-merambah-pantai.md",
+      "title": "Misteri Protein Shake dan Perburuan Pantai yang Epik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.507482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kehabisan-persediaan.md",
+      "title": "Maraton Protein Shake dan Bencana Stok",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.508982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kehausan.md",
+      "title": "Kompetisi Minuman Berenergi Paling Menyesatkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.509720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kehidupan-santai.md",
+      "title": "Protein Shake dan Rahasia Kehidupan Santai",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.510232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kekenyangan.md",
+      "title": "Klub Protein Shake dan Dilema Kekenyangan Abadi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.510733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kelaparan.md",
+      "title": "Ketika Protein Shake Menjadi Pahlawan yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.511237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kelelawar.md",
+      "title": "Kelelawar Gym dan Protein Shake yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.511824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kelomanghermit-crab.md",
+      "title": "Misteri Protein Shake dan Kelomang Gym Enthusiast",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.511824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kendang-alat-musik.md",
+      "title": "Festival Kendang dan Protein Shake Terbesar di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.512985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kepanasan.md",
+      "title": "Ketika Protein Shake Menjadi Penyelamat di Hari Terpanas",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.512985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kepiting.md",
+      "title": "Kepiting Protein Shake dan Rahasia Gym Pesisir",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.512985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Protein Shake dan Kerang dalam Kompetisi Gym Lokal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.514342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-keripik.md",
+      "title": "Perdebatan Epik di Klub Nutrisi: Protein Shake vs Keripik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.514845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kerupuk.md",
+      "title": "Protein Shake dan Kerupuk dalam Kompetisi Gizi Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.515337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kesepian.md",
+      "title": "Kesepian di Tengah Keajaiban Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.515863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kisah-petualangan.md",
+      "title": "Shake dan Rahasia Gym Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.516359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kliping-berita.md",
+      "title": "Protein Shake dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.516855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-koboi.md",
+      "title": "Protein Shake dan Koboi: Sebuah Petualangan di Padang Goyang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.517342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-koleksi-perangko.md",
+      "title": "Klub Protein Shake dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.517342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kombinasi-warna.md",
+      "title": "Warna Protein Shake dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.518344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-komputer-kuantum.md",
+      "title": "Protein Shake Kuantum dan Masalah Sarapan Pagi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.518828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kopi-instan.md",
+      "title": "Kopi Instan Vs Protein Shake: Pertempuran di Kantin Fitness",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.519325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kosmetik.md",
+      "title": "Dilema Kecantikan di Gym Modern",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.519828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-kota-bawah-tanah.md",
+      "title": "Protein Shake dan Revolusi Nutrisi di Bawah Tanah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.520341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kriteria-barang-mewah.md",
+      "title": "Protein Shake Mewah dan Filosofi di Balik Gelas Kristal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.520842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kuda-terbang.md",
+      "title": "Kompetisi Protein Shake dan Festival Kuda Terbang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.520842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kuliner-ekstrim.md",
+      "title": "Kompetisi Protein Shake Paling Ekstrem Sedunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.520842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kunang-kunang.md",
+      "title": "Protein Shake dan Kunang-Kunang dalam Misi Penyelamatan Kalori",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.522266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kura-kura.md",
+      "title": "Protein Shake dan Revolusi Kura-Kura",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.522266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-kursi-yg-nyaman.md",
+      "title": "Protein Shake Rahasia dan Kursi Nyaman Level Pemerintahan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.522266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-lagu-pengantar-tidur.md",
+      "title": "Protein Shake dan Lagu Pengantar Tidur: Kombinasi yang Tidak Pernah Diminta Siapapun",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.523670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lampu-hemat-energi.md",
+      "title": "Guru Gym dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.523670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lapangan-kosong.md",
+      "title": "Protein Shake dan Lapangan Kosong: Sebuah Petualangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.523670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lauk-pauk.md",
+      "title": "Kompetisi Kuliner Protein Shake Teraneh di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.525011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-laut-dalam.md",
+      "title": "Protein Shake dan Laut Dalam: Konspirasi Fitnes di Kedalaman 4.000 Meter",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.525599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lelucon.md",
+      "title": "Klub Protein Shake Misterius dan Humor yang Tak Tertahankan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.526097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-lemari-besi.md",
+      "title": "Misteri Protein Shake dan Lemari Besi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.526097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-libur-panjang.md",
+      "title": "Libur Panjang dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.527099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lorong-bawah-tanah.md",
+      "title": "Diet Ekstrem di Lorong Gelap",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.527099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-lukisan-abstrak.md",
+      "title": "Protein Shake dan Abstraksi yang Membingungkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.528145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lukisan-gua.md",
+      "title": "Sang Juru Protein dan Misteri Seni Purba",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.528145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lumba-lumba.md",
+      "title": "Resep Rahasia Protein Shake yang Mengubah Dunia Lumba-Lumba",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.529195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-lupa.md",
+      "title": "Ketika Protein Shake dan Lupa Menjadi Kombinasi yang Menakutkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.529805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-makan.md",
+      "title": "Perjamuan Protein Shake Terhebat yang Pernah Ada",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.530299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-makanan-fermentasi.md",
+      "title": "Fermentasi Protein Shake dan Ambisi Manusia Modern",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.530299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mandi.md",
+      "title": "Rahasia Protein Shake yang Menyebabkan Krisis Kamar Mandi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.531301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-manusia-masa-depan.md",
+      "title": "Revolusi Protein Shake dan Peradaban Masa Depan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.531301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-manusia-purba.md",
+      "title": "Rahasia Protein Shake di Zaman Batu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.531301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-marketing.md",
+      "title": "Rahasia Protein Shake dengan Rasa yang Menghilang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.532710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-martabak.md",
+      "title": "Misteri Martabak Protein Shake dan Klub Rahasia Fitnes Tengah Malam",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.532710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mata-uang-kuno.md",
+      "title": "Klub Protein Shake dan Koin Majapahit",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.533630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Protein Shake yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.533630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-matahari-terbit.md",
+      "title": "Protein Shake dan Matahari Terbit di Pagi yang Sangat Berlebihan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.534554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-matematika.md",
+      "title": "Misteri Formula Protein Shake Terhebat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.535042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-memasak.md",
+      "title": "Resep Rahasia Protein Shake Terlezat di Dunia yang Hampir Membakar Dapur",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.535528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-membaca-terbalik.md",
+      "title": "Klub Protein Shake dan Kebiasaan Membaca Terbalik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.535528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-membaca.md",
+      "title": "Klub Protein Shake dan Sastra: Kombinasi yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.535528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mengantuk.md",
+      "title": "Protein Shake dan Kantuk di Tengah Kompetisi Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.536713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mengetik.md",
+      "title": "Rahasia Protein Shake dan Keyboard yang Terlalu Serius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.536713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-menguap-ngantuk.md",
+      "title": "Protein Shake dan Misteri Menguap di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.537992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-mental-baja.md",
+      "title": "Akademi Protein Shake dan Mental Baja",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.538394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mikroskop.md",
+      "title": "Misteri Protein Shake dan Mikroskop Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.538889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mimpi-buruk.md",
+      "title": "Protein Shake dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.538889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mimpi.md",
+      "title": "Protein Shake dan Mimpi di Balik Kompetisi Gym Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.539901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-miniatur-hewan-plastik.md",
+      "title": "Persekongkolan Protein Shake dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.539901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-minuman-non-alkohol.md",
+      "title": "Revolusi Minuman di Warung Pak Burhan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.539901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-minuman-soda.md",
+      "title": "Pertemuan Rahasia Klub Minuman Berbuih",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.541390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-minyak-angin.md",
+      "title": "Kompetisi Protein Shake dan Aroma Terapi: Ramuan yang Hampir Sempurna",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.541390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-monitor-CRT-hitam-putih.md",
+      "title": "Perusahaan Startup yang Menjual Protein Shake dengan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.542485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-msg-monosodium-glutamat.md",
+      "title": "Revolusi Rasa di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.542485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-mumi-mesir.md",
+      "title": "Rahasia Mumi yang Terobsesi Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.543496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-musik-instrumental.md",
+      "title": "Konser Protein Shake: Sebuah Simfoni Rasa dan Kalori",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.543496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-musim-gugur.md",
+      "title": "Protein Shake Musim Gugur dan Kompetisi Daun Terberat",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.544635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-nada-musik.md",
+      "title": "Simfoni Protein Shake dan Kekeliruan Nada",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.544635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-nafsu-makan.md",
+      "title": "Protein Shake dan Masalah Nafsu Makan yang Melawan Logika",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.544635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-nasi.md",
+      "title": "Revolusi Protein Shake dan Nasi di Tangan Pak Samin",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.545636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-naskah-kuno.md",
+      "title": "Protein Shake dan Misteri Naskah Kuno di Toko Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.545636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-nelayan.md",
+      "title": "Nelayan Protein dan Misteri Serbuk Ajaib",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.546918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-nostalgia.md",
+      "title": "Kafe Protein dan Kenangan yang Tersangkut di Blender",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.546918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-novel-klasik.md",
+      "title": "Protein Shake dan Kejayaan Sastra",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.547947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-obat-batuk-sirup.md",
+      "title": "Protein Shake Rahasia dan Obat Batuk Sirup yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.547947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-obat-nyamuk.md",
+      "title": "Protein Shake vs Nyamuk Kelas Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.547947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-olahraga-tinju.md",
+      "title": "Misteri Protein Shake dan Klub Tinju Rahasia di Balik Gym",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.549328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-otak-yang-cerdas.md",
+      "title": "Revolusi Otak dan Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.549328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Protein Shake dan Balapan Hamster Alpina",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.550356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-papan-reklame.md",
+      "title": "Protein Shake dan Papan Reklame yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.550356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-paracetamol.md",
+      "title": "Kegagalan Epik Klub Kebugaran dan Apotek di Belakangnya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.550356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pasar-tradisional.md",
+      "title": "Protein Shake dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.551694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-pedang-plastik.md",
+      "title": "Protein Shake dan Pedang Plastik dalam Duel Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.551694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-pejalan-kaki.md",
+      "title": "Sebuah Revolusi Protein Shake di Zebra Cross",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.551694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pelangi-sore.md",
+      "title": "Dilema Protein Shake dan Pelangi Sore",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.553158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-pembaca-berita.md",
+      "title": "Laporan Gizi yang Gagal Total",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.553158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-penemuan-bersejarah.md",
+      "title": "Protein Shake Penemuan Besar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.553158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pengetahuan-trivia.md",
+      "title": "Protein Shake dan Club Trivia yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.554483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-penggemukan-ternak.md",
+      "title": "Petualangan Protein Shake dan Sapi-Sapi yang Mempertanyakan Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.554483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-penghuni-apartemen.md",
+      "title": "Protein Shake dan Misteri Apartemen Lantai Enam",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.554483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-penghuni-gua.md",
+      "title": "Revolusi Protein Shake di Zaman Batu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.555889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-penjual-kaki-lima.md",
+      "title": "Protein Shake, Penjual Kaki Lima, dan Revolusi Nutrisi yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.555889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-penyakit-karangan.md",
+      "title": "Akademi Protein Shake dan Sindrom Lengan Terpintal",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.555889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-penyu.md",
+      "title": "Revolusi Protein Shake oleh Penyu Fitness Club",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.557214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-perang-makanan.md",
+      "title": "Perang Makanan dan Revolusi Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.557214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perayaan-tahun-baru.md",
+      "title": "Revolusi Protein Shake Saat Tahun Baru",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.558123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perbaikan-jalan.md",
+      "title": "Protein Shake dan Revolusi Aspal: Sebuah Kisah Perbaikan Jalan yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.558123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perbaikan-rumah.md",
+      "title": "Renovasi Otot dan Rumah: Sebuah Kombinasi yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.559125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-percabangan-jalan-yang-membingungkan.md",
+      "title": "Protein Shake dan Dilema Jalan Raya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.559125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perikanan.md",
+      "title": "Misteri Protein Shake dan Ikan dengan Ambisi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.559125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perisa-makanan-buatan.md",
+      "title": "Revolusi Protein Shake Rasa Ayam Panggang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.560497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perjalaman-antariksa.md",
+      "title": "Misi Protein Shake dan Kebugaran Kosmik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.560497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-perjalanan-darat.md",
+      "title": "Petualangan Shake Supernova di Jalan Raya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.561328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-perjalanan-laut.md",
+      "title": "Protein Shake Kapten Loyo dan Misteri Laut Biru",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.561328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-perjalanan-udara.md",
+      "title": "Penerbangan Protein Shake dan Misteri Kabin Penumpang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.562382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-permainan-kartu.md",
+      "title": "Turnamen Kartu dan Protein Shake di Balik Misteri Gym Rahasia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.562382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-permainan-sulap.md",
+      "title": "Klub Sulap dan Protein Shake yang Berakhir Mengocok Logika",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.563385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-permainan-ular-tangga.md",
+      "title": "Protein Shake dan Ular-Tangga: Sebuah Petualangan Laktosa dan Logika",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.563385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-permen-coklat.md",
+      "title": "Protein Shake dan Permen Coklat: Sebuah Konspirasi di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.564518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-permen-rasa-baru.md",
+      "title": "Permen Protein Shake dan Revolusi Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.564518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-persaingan-antar-kementrian.md",
+      "title": "Pertempuran Protein Shake di Koridor Kebijakan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.565573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-persilangan-hewan-antar-spesies.md",
+      "title": "Protein Shake dan Ekstravaganza Genetik di Tengah Ladang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.566124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Protein Shake dan Tomat Pisang yang Mau Pensiun",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.566687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pesawat-antik.md",
+      "title": "Ketika Protein Shake dan Pesawat Antik Bertemu di Hangar Takdir",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.566687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pesta-tidak-jelas.md",
+      "title": "Protein Shake dan Pesta Tidak Jelas yang Aneh dan Menggemparkan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.567690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-peta-dunia.md",
+      "title": "Perjalanan Protein Shake dan Peta Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.568104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-petir-menyambar.md",
+      "title": "Protein Shake dan Petir di Tengah Kamp Pelatihan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.568104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-piano.md",
+      "title": "Simfoni Otot dan Nada",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.569105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pikiran.md",
+      "title": "Pikiran Sempurna dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.569105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pintu-gerbang.md",
+      "title": "Sebuah Gerbang Menuju Fitnes yang Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.569105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-piring-terbang.md",
+      "title": "Protein Shake dan Misteri Piring Terbang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.570515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pisau.md",
+      "title": "Rahasia Pisau dan Protein Shake di Pusat Kebugaran Tertutup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.571007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pistol-air.md",
+      "title": "Kompetisi Protein Shake dan Pistol Air di Tengah Kota",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.571007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pizza.md",
+      "title": "Misteri Kompetisi Dietologi dan Keju Mozarella",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.572009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-plester-luka.md",
+      "title": "Klub Protein Shake dan Plester Luka",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.572009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-pohon-tertinggi.md",
+      "title": "Protein Shake dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.572009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-politik-nasional.md",
+      "title": "Konspirasi Protein Shake dan Politik Nasional",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.573456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pomade.md",
+      "title": "Rahasia Rambut Licin dan Otot Kekar: Sebuah Perkara di Gym Ultra-Elit",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.573456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-poster-pengumuman.md",
+      "title": "Poster Mengubah Segalanya di Gym Protein Shake",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.573456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-printer-makanan-3D.md",
+      "title": "Perang Protein Shake di Era Printer Makanan 3D",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.574848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-procrastination.md",
+      "title": "Sebuah Formula untuk Penundaan Sempurna",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.575344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-pupuk-kandang.md",
+      "title": "Revolusi Nutrisi di Tangan Pak Giman",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.575344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-putri-duyung.md",
+      "title": "Protein Shake dan Putri Duyung dalam Kompetisi Gaya Bebas",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.575344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-rakit.md",
+      "title": "Kompetisi Rakit Protein Shake di Danau Khayalan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.576674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Protein Shake dan Rambu Lalu Lintas yang Mengubah Kota",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.577176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-rambut-palsu.md",
+      "title": "Klub Rambut Palsu dan Protein Shake Malam Minggu",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.577771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ramuan-minuman.md",
+      "title": "Kompetisi Protein Shake Rasa Misteri",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.577771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-ransum-makanan.md",
+      "title": "Berkah Protein Shake dan Ransum Makanan di Kompetisi Kuliner Survival",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.578851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rasa-malas.md",
+      "title": "Shake Malas: Revolusi Kebugaran Tanpa Usaha",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.579238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-rasa-penasaran.md",
+      "title": "Klinik Protein Shake dan Misteri Pelanggan yang Selalu Kembali",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.579727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-rasi-bintang.md",
+      "title": "Astrologi Protein Shake dan Ramalan Kesehatan Gemini",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.579727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rawa-yang-seram.md",
+      "title": "Rahasia Protein Shake dan Rawa yang Merenung",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.580647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rejeki-nomplok.md",
+      "title": "Protein Shake dan Misteri Terkaya di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.581139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-reklamasi-pantai.md",
+      "title": "Resor Nutrisi dan Pantai yang Tertukar",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.581139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rempah-rempah.md",
+      "title": "Protein Shake Rahasia di Lumbung Rempah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.582140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rental-kendaraan-aneh.md",
+      "title": "Protein Shake dan Petualangan di Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.582140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-resep-nenek.md",
+      "title": "Protein Shake Rahasia Nenek dan Kompetisi Kesehatan Desa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.582140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-restoran.md",
+      "title": "Restoran Protein yang Nyaris Membakar Diri Sendiri",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.583611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-ribuan-akun-gmail.md",
+      "title": "Revolusi Protein Shake dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.583611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-robot.md",
+      "title": "Robot Fitnes dan Protein Shake Super Canggih",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.584495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rumah-kosong.md",
+      "title": "Misteri Protein Shake di Rumah Kosong",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.584982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-rusa.md",
+      "title": "Revolusi Protein Shake dan Rusa Berlari",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.585546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-sambal-pedas.md",
+      "title": "Fenomena Sambal Protein Shake di Kompetisi Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.585546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Protein dan Samurai yang Tak Berujung",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.586548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sarung-tangan.md",
+      "title": "Misteri Protein Shake dan Konspirasi Sarung Tangan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.586548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-science-fiction.md",
+      "title": "Revolusi Protein Shake Intergalaksi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.586548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sejarah.md",
+      "title": "Klub Cendekia Protein Shake dan Rahasia Revolusi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.587877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Otak Jahat dan Protein Shake yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.587877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-selfie.md",
+      "title": "Selfie Terakhir Sebelum Shakemageddon",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.589001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-semak-belukar.md",
+      "title": "Protein Shake dan Semak Belukar: Revolusi Kebugaran yang Tidak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.589001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-semboyan-perusahaan.md",
+      "title": "Protein Shake Terakhir dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.590001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-senapan-mainan.md",
+      "title": "Ketika Protein Shake Menjadi Alibi dan Senapan Mainan Jadi Bukti",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.590496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-seniman-jalanan.md",
+      "title": "Festival Kreativitas Shake & Seni: Saat Protein Bertemu Cat Semprot",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.590496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sepatu-berhak-tinggi.md",
+      "title": "Seminar Protein Shake dan Sepatu Berhak Tinggi yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.591498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sepatu-roda.md",
+      "title": "Sepatu Roda Protein Shake dan Masalah di Lintasan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.591498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Protein Shake Menuju Kebahagiaan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.592526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-serangan-hama.md",
+      "title": "Protein Shake Revolusi dan Hama yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.592526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-serangga.md",
+      "title": "Protein Shake dan Serangga dalam Pertempuran Kesehatan Revolusioner",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.592526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-siaran-radio.md",
+      "title": "Kekacauan Protein Shake dan Siaran Radio Paling Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.594030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sinar-laser.md",
+      "title": "Rencana Revolusi Kesehatan di Gym Tertutup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.594030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-singkongubi.md",
+      "title": "Revolusi Kuliner di Tangan Protein Shake dan Singkong",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.595032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sinyal-asap.md",
+      "title": "Seminar Protein Shake dan Sinyal Asap oleh Pendaki yang Terlalu Serius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.595435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sirkus.md",
+      "title": "Protein Shake dan Sirkus Kesempurnaan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.595435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sistem-operasi-DOS.md",
+      "title": "Protein Shake dan DOS: Revolusi Gizi Digital",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.595435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sketsa-wajah.md",
+      "title": "Klub Protein Shake dan Kejadian Sketsa Wajah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.596795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-skripsi-mahasiswa.md",
+      "title": "Skripsi Protein Shake: Inovasi atau Konspirasi?",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.596795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-soto-jenis-baru.md",
+      "title": "Protein Shake dan Soto Revolusi Warna",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.597796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sound-effects.md",
+      "title": "Protein Shake Orchestra dan Misteri Gym Paling Berisik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.598174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-spidol-warna.md",
+      "title": "Kompetisi Protein Shake Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.598174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Protein Shake dan Studi Tur Paling Ambisius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.599124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-suara-atau-jejak-hewan.md",
+      "title": "Kejadian Aneh di Balik Protein Shake Berbunyi",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.599124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-suara-bising.md",
+      "title": "Kreasi Protein Shake dan Misteri Suara Bising di Gym Paling Absurd",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.599124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-suara-jangkrik.md",
+      "title": "Protein Shake dan Simfoni Jangkrik Malam",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.600532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-sumber-energi.md",
+      "title": "Revolusi Protein Shake di Era Panel Surya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.600532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sumpit.md",
+      "title": "Akademi Sumpit dan Protein Shake Terapan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.601657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-sungai.md",
+      "title": "Ketika Protein Shake dan Sungai Jadi Masalah Nasional",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.601657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-sunyi-senyap.md",
+      "title": "Konspirasi Protein Shake di Desa Hening",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.602658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-supermarket.md",
+      "title": "Perjalanan Epik di Lorong Supermarket",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.602990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-supernova-bintang.md",
+      "title": "Eksperimen Protein Shake dan Ketidaksengajaan Luar Biasa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.602990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-surat-dalam-botol.md",
+      "title": "Misteri Protein Shake dan Surat dalam Botol",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.603992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-surplus-panen.md",
+      "title": "Revolusi Protein Shake dan Misteri Surplus Panen",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.603992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-suvenir-wisata.md",
+      "title": "Perjalanan Protein Shake dan Suvenir Misterius yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.603992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-taman-bunga-liar.md",
+      "title": "Protein Shake dan Misteri Taman Bunga Liar",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.605385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tambak-ikan.md",
+      "title": "Tambak Protein Shake dan Misteri Ikan Berkekuatan Super",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.605385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tanaman-karnivora.md",
+      "title": "Hidup Sehat dan Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.606660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tanaman-langka.md",
+      "title": "Kafe Protein Shake dan Misteri Daun Pelupa",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.606660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misi Rahasia Protein Shake Rasa Brokoli Super",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.607520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tanda-baca-tambahan.md",
+      "title": "Seminar Protein Shake dan Tanda Baca Tambahan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.607520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tanda-tangan.md",
+      "title": "Konspirasi Protein Shake dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.608522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tarian-hujan.md",
+      "title": "Proyek Tarian Hujan dan Protein Shake di Taman Kota",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.608522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tas-belanja.md",
+      "title": "Petualangan Protein Shake dan Tas Belanja di Supermarket",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.608522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tata-bahasa.md",
+      "title": "Protein Shake dan Tata Bahasa: Sebuah Petualangan di Gym Linguistik",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.609941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-teka-teki.md",
+      "title": "Klub Protein Shake dan Misteri Teka-Teki",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.609941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-telegram.md",
+      "title": "Revolusi Protein Shake dan Telegram Rahasia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.610943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-telepati.md",
+      "title": "Telepati, Protein Shake, dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.610943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-telur-mata-sapi.md",
+      "title": "Ketika Protein Shake dan Telur Mata Sapi Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.611875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tenaga-nuklir.md",
+      "title": "Protein Shake Nuklir dan Revolusi Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.611875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-teropong.md",
+      "title": "Misteri Teropong dan Protein Shake di Klub Pengamat Burung",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.612818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tersandung.md",
+      "title": "Protein Shake dan Misteri Pagi yang Tersandung",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.612818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tidur.md",
+      "title": "Konspirasi Protein Shake dan Tidur Nyenyak di Kota Tenang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.613945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-toko-buku-loak.md",
+      "title": "Misteri Protein Shake di Toko Buku Loak",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.614391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-tokoh-figuran.md",
+      "title": "Protein Shake dan Romansa di Tengah Figuran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.614391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Protein Shake dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.615321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-traktiran.md",
+      "title": "Kedai Protein Shake dan Misteri Traktiran yang Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.615815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-traktor.md",
+      "title": "Traktor yang Menyukai Protein Shake (Menurut Statistik)",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.615815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-trenggiling.md",
+      "title": "Trenggiling Gym dan Misteri Protein Shake yang Hilang",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.616817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-tulisan-sandi.md",
+      "title": "Protein Shake dan Misteri Tulisan Sandi di Pusat Kebugaran",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.616817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-turis-dari-planet-lain.md",
+      "title": "Protein Shake dan Turis Galaksi yang Salah Paham",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.616817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-udara-pegunungan.md",
+      "title": "Petualangan di Akademi Protein Shake Pegunungan",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.618175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-ukiran-tangan.md",
+      "title": "Protein Shake dan Ukiran Tangan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.618175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-vampir.md",
+      "title": "Klub Gym Malam yang Tak Pernah Tutup",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.618175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-vitamin-C.md",
+      "title": "Kompetisi Gizi Paling Aneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.619174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-waktu.md",
+      "title": "Protein Shake dan Misteri Waktu Tiga Menit",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.619174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-warung-pojok.md",
+      "title": "Protein Shake Filosofi di Warung Pojok",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.620366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Pemberontakan Protein Shake dan Klub Malam Werewolf",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.620366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-wisata-alam.md",
+      "title": "Protein Shake Misterius dan Wisata Alam Tak Terduga",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.621385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-wisata-kota.md",
+      "title": "Tur Misteri Protein Shake di Kota Tanpa Nama",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.621870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "protein-shake-zebra.md",
+      "title": "Zebra Lintas Treadmill dan Protein Shake Misterius",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.621870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "protein-shake-zombie.md",
+      "title": "Protein Shake Terakhir di Dunia",
+      "path": "chatgpt/benda/Protein Shake/protein-shake-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.622777+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1664,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1664,
+  "lastUpdated": "2025-05-09T03:23:32.272383+00:00"
+}

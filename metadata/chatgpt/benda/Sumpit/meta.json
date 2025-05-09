@@ -1,0 +1,3512 @@
+{
+  "name": "Sumpit",
+  "path": "chatgpt/benda/Sumpit",
+  "files": [
+    {
+      "name": "sumpit-Ayam.md",
+      "title": "Restoran Ayam Terbang dan Sumpit yang Mustahil",
+      "path": "chatgpt/benda/Sumpit/sumpit-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.172408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Balon-Udara.md",
+      "title": "Keajaiban Balon Udara dan Sumpit di Atas Langit",
+      "path": "chatgpt/benda/Sumpit/sumpit-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.173680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Ban-Bekas.md",
+      "title": "Kejuaraan Dunia Sumpit Ban Bekas yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.173680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Bantal-Guling.md",
+      "title": "Kompetisi Sumpit dan Bantal Guling di Balik Layar",
+      "path": "chatgpt/benda/Sumpit/sumpit-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.173680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Batu-Bata.md",
+      "title": "Misi Rahasia Sumpit dan Batu Bata",
+      "path": "chatgpt/benda/Sumpit/sumpit-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.175088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Bawang-Putih.md",
+      "title": "Sumpit, Bawang Putih, dan Sekte Rahasia di Balik Restoran Wangi Malam",
+      "path": "chatgpt/benda/Sumpit/sumpit-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.175557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Bebek.md",
+      "title": "Konspirasi Sumpit Bebek di Restoran Tepian Danau",
+      "path": "chatgpt/benda/Sumpit/sumpit-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.176097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Beras.md",
+      "title": "Misteri Besar di Balik Sumpit dan Beras",
+      "path": "chatgpt/benda/Sumpit/sumpit-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.176620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Botol-Kaca.md",
+      "title": "Kompetisi Sumpit Antar Botol yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sumpit/sumpit-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.177092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Buku-Catatan.md",
+      "title": "Misteri Besar di Balik Sumpit dan Buku Catatan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.177570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Bunga-Mawar.md",
+      "title": "Romansa di Antara Hidangan Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.177570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Cendol.md",
+      "title": "Cendol di Ujung Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.178752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Cermin.md",
+      "title": "Misteri Sumpit dan Cermin di Restoran Ayam Panggang",
+      "path": "chatgpt/benda/Sumpit/sumpit-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.178752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Cokelat-Batangan.md",
+      "title": "Kompetisi Sumpit dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.179795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Daftar-belanja.md",
+      "title": "Rahasia di Balik Sumpit dan Daftar Belanja",
+      "path": "chatgpt/benda/Sumpit/sumpit-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.180296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Dasi-Kupu-kupu.md",
+      "title": "Misteri Restoran dengan Sumpit dan Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Sumpit/sumpit-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.180773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Donat.md",
+      "title": "Restoran Donat dan Misteri Sumpit yang Luar Biasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.180773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Drama-Radio.md",
+      "title": "Misteri Sumpit dan Drama Radio yang Nyaris Fatal",
+      "path": "chatgpt/benda/Sumpit/sumpit-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.181775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Ember-air.md",
+      "title": "Perjamuan Epik di Warung Sederhana",
+      "path": "chatgpt/benda/Sumpit/sumpit-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.181775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Gamelan.md",
+      "title": "Kompetisi Gamelan Dengan Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.181775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Gelas.md",
+      "title": "Kompetisi Nasional Sumpit dan Gelas",
+      "path": "chatgpt/benda/Sumpit/sumpit-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.183254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Gudang.md",
+      "title": "Gudang Sumpit Yang Sangat Tidak Efisien",
+      "path": "chatgpt/benda/Sumpit/sumpit-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.183254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Halaman-rumah.md",
+      "title": "Misteri Sumpit dan Halaman Rumah yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.183254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Ikan-tuna.md",
+      "title": "Misteri Kompetisi Sumpit Tuna di Kota Pinggiran",
+      "path": "chatgpt/benda/Sumpit/sumpit-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.183254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Sumpit Tak Berujung",
+      "path": "chatgpt/benda/Sumpit/sumpit-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.184980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Jam-Dinding.md",
+      "title": "Restoran yang Membingungkan Waktu dan Makan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.184980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Jendela.md",
+      "title": "Sebuah Restoran, Sumpit, dan Jendela yang Tidak Pernah Terbuka",
+      "path": "chatgpt/benda/Sumpit/sumpit-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.184980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Jeruk.md",
+      "title": "Misteri Jeruk dan Sumpit di Restoran Tepi Rel",
+      "path": "chatgpt/benda/Sumpit/sumpit-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.186295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kacang.md",
+      "title": "Perjamuan Kacang dan Sumpit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.186770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kalkulator.md",
+      "title": "Misteri Sumpit dan Kalkulator di Restoran Sushi Teknologi Tinggi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.187247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kambing.md",
+      "title": "Sumpit dan Kambing dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.187247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kasur.md",
+      "title": "Operasi Rahasia di Balik Sumpit dan Kasur",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.188249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kebun-binatang.md",
+      "title": "Misteri Sumpit yang Mengubah Takdir Kebun Binatang",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.188249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Keju.md",
+      "title": "Revolusi Keju dan Sumpit di Restoran Fine Dining",
+      "path": "chatgpt/benda/Sumpit/sumpit-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.188249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Misterius Sumpit dan Kendi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.189533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Kentang-Goreng.md",
+      "title": "Seni Menguasai Sumpit dan Kentang Goreng",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.190155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kerajinan-tangan.md",
+      "title": "Klub Sumpit dan Kerajinan Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.190708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Keranjang.md",
+      "title": "Kompetisi Gila Sumpit dan Keranjang",
+      "path": "chatgpt/benda/Sumpit/sumpit-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.191175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kereta-Api.md",
+      "title": "Perjalanan Menuju Kejayaan Sumpit Kereta Api",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.191656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kertas.md",
+      "title": "Kompetisi Sumpit Terhebat di Dunia Kertas",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.191656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Kipas-Angin.md",
+      "title": "Kompetisi Sumpit dan Kipas Angin Paling Tidak Masuk Akal di Jakarta",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.192658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Kopi-Bubuk.md",
+      "title": "Misteri Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.192658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Korek-Api.md",
+      "title": "Pertandingan Sumpit dan Korek Api yang Menggemparkan Dunia Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.193716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Kue-lebaran.md",
+      "title": "Kompetisi Sumpit dan Kue Lebaran: Sebuah Keanehan Kuliner yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.194266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Kunci-Gembok.md",
+      "title": "Sumpit Kunci Gembok dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.194740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Lampu-Minyak.md",
+      "title": "Kompetisi Lampu Minyak dan Sumpit untuk Perdamaian Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.195088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Lem-Uhu.md",
+      "title": "Sumpit, Pengikat Hati, dan Lem Uhu",
+      "path": "chatgpt/benda/Sumpit/sumpit-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.196165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Lilin.md",
+      "title": "Misteri Sumpit dan Lilin di Restoran Kuno",
+      "path": "chatgpt/benda/Sumpit/sumpit-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.196688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Lonceng.md",
+      "title": "Konspirasi Restoran Sushi dan Lonceng Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.196688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Madu-Murni.md",
+      "title": "Kompetisi Sumpit Madu: Kisah Perjuangan yang Lengket",
+      "path": "chatgpt/benda/Sumpit/sumpit-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.197721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Mainan-Anak-anak.md",
+      "title": "Sumpit Mustahil dan Misteri Lego Raksasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.197721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Mangga.md",
+      "title": "Kompetisi Sumpit dan Mangga yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.198811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Meja.md",
+      "title": "Perjamuan yang Berubah Jadi Kompetisi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.199739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Menu-sarapan.md",
+      "title": "Misteri Sumpit Sarapan dan Kursus Kilat Menjadi Ahli",
+      "path": "chatgpt/benda/Sumpit/sumpit-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.200224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Mie-Instan.md",
+      "title": "Kompetisi Mie Instan dan Sumpit Terhebat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.200795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Nanas-Kaleng.md",
+      "title": "Misteri Sumpit dan Nanas Kaleng di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.200795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Nyamuk.md",
+      "title": "Restoran Sushi dan Perang Nyamuk di Malam Sial",
+      "path": "chatgpt/benda/Sumpit/sumpit-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.200795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Obeng.md",
+      "title": "Restoran dan Bengkel yang Hampir Membunuh Pelanggannya",
+      "path": "chatgpt/benda/Sumpit/sumpit-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.202342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Oreo.md",
+      "title": "Kegagalan Kompetisi Kuliner Tingkat Desa yang Menyisakan Misteri Oreo",
+      "path": "chatgpt/benda/Sumpit/sumpit-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.202848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Pakan-Ternak.md",
+      "title": "Sumpit dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Sumpit/sumpit-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.203335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Paku.md",
+      "title": "Restoran dengan Filosofi Paku dan Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.203335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Panci.md",
+      "title": "Akademi Seni Bela Diri Kuliner Sumpit dan Panci",
+      "path": "chatgpt/benda/Sumpit/sumpit-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.204322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Patung.md",
+      "title": "Patung, Sumpit, dan Konspirasi di Restoran Jepang",
+      "path": "chatgpt/benda/Sumpit/sumpit-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.204808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Pelelangan.md",
+      "title": "Lelang Sumpit Legendaris dan Kehebohan yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.205286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Permen-Karet.md",
+      "title": "Akademi Sumpit dan Seni Permen Karet: Sebuah Revolusi Gastronomi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.205286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Piring.md",
+      "title": "Kelas Master Sumpit dan Piring: Sebuah Drama Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.206347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Pisang.md",
+      "title": "Pisang, Sumpit, dan Klub Filosofi Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.206347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Pohon-kelapa.md",
+      "title": "Misteri Akademi Sumpit dan Pohon Kelapa",
+      "path": "chatgpt/benda/Sumpit/sumpit-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.206347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Roti-Bakar.md",
+      "title": "Sumpit di Tangan yang Salah",
+      "path": "chatgpt/benda/Sumpit/sumpit-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.207633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Roti-Tawar.md",
+      "title": "Klub Sumpit Roti Tawar dan Filosofi Kejujuran Palsu",
+      "path": "chatgpt/benda/Sumpit/sumpit-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.208801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Sabun.md",
+      "title": "Kompetisi Sumpit Sabun Nasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.209406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sandal-Jepit.md",
+      "title": "Rahasia Sumpit dan Sandal Jepit di Balik Warung Bakso",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.209406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sapi.md",
+      "title": "Misteri Sumpit Raksasa dan Sapi yang Sedang Berlibur",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.210870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sapu-Lidi.md",
+      "title": "Duel Epik di Warung Mie Pinggiran",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.210870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Selai-Kacang.md",
+      "title": "Kompetisi Sumpit Selai Kacang Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.211727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Selang-Air.md",
+      "title": "Misteri Sumpit dan Selang Air di Balik Restoran Tenda Biru",
+      "path": "chatgpt/benda/Sumpit/sumpit-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.212405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Semangka.md",
+      "title": "Kompetisi Sumpit dan Semangka yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.212405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Sendok-garpu.md",
+      "title": "Duel Agung di Tengah Restoran",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.213407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sepatu.md",
+      "title": "Kompetisi Sumpit Sepatu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.213407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Setrika.md",
+      "title": "Sumpit Setrika dan Misteri Restoran Hobi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.213407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Sikat-Gigi.md",
+      "title": "Kompetisi Sumpit dan Sikat Gigi di Balik Lemari Es",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.214794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sisir.md",
+      "title": "Operasi Penyelamatan Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.214794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sofa.md",
+      "title": "Misteri Sumpit di Sofa Tua",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.215963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sosis.md",
+      "title": "Kompetisi Sumpit dan Sosis di Tengah Pesta Kebudayaan",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.215963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Sprei.md",
+      "title": "Misteri Sumpit dengan Sprei sebagai Saksi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.216981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Susu-Kaleng.md",
+      "title": "Misteri Kompetisi Kuliner dan Sumpit Legendaris",
+      "path": "chatgpt/benda/Sumpit/sumpit-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.217427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Tanaman-hias.md",
+      "title": "Toko Sumpit dan Tanaman Hias Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.217913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Tas-Sekolah.md",
+      "title": "Sekolah Rahasia Sumpit dan Tas Multifungsi",
+      "path": "chatgpt/benda/Sumpit/sumpit-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.217913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Teh-Hijau.md",
+      "title": "Misteri Kompetisi Sumpit dan Teh Hijau",
+      "path": "chatgpt/benda/Sumpit/sumpit-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.218832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Restoran Sumpit Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.218832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Tempe-Bacem.md",
+      "title": "Strategi Makan Tempe Bacem dengan Sumpit yang Tak Pernah Diajar di Sekolah",
+      "path": "chatgpt/benda/Sumpit/sumpit-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.218832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Terompet.md",
+      "title": "Konspirasi Sumpit dan Terompet di Restoran Tepi Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.220358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Topi-Jerami.md",
+      "title": "Kompetisi Sumpit Antarbenua dengan Topi Jerami sebagai Hadiah Utama",
+      "path": "chatgpt/benda/Sumpit/sumpit-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.220904+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Uang-receh.md",
+      "title": "Restoran Sumpit Recehan dan Misteri Uang Koin yang Hilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.221403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-Udang-Goreng.md",
+      "title": "Perjuangan Filosofis di Balik Sumpit dan Udang Goreng",
+      "path": "chatgpt/benda/Sumpit/sumpit-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.221893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Wortel.md",
+      "title": "Misi Wortel Berlapis Rahasia",
+      "path": "chatgpt/benda/Sumpit/sumpit-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.222831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-Yoghurt.md",
+      "title": "Perang Sumpit di Kafe Yoghurt",
+      "path": "chatgpt/benda/Sumpit/sumpit-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.222831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-action-figure.md",
+      "title": "Misi Rahasia di Balik Sumpit dan Action Figure",
+      "path": "chatgpt/benda/Sumpit/sumpit-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.222831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-akrobat.md",
+      "title": "Kompetisi Sumpit Akrobatik Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.224263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-akuarium.md",
+      "title": "Ketika Sumpit Membawa Petaka ke Akuarium",
+      "path": "chatgpt/benda/Sumpit/sumpit-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.225087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-album-foto.md",
+      "title": "Misteri di Balik Sumpit dan Kenangan yang Menghilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.225634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-alien-miskroskopis.md",
+      "title": "Sumpit Misterius dan Koloni Alien Nanokopi",
+      "path": "chatgpt/benda/Sumpit/sumpit-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.226119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-alternatif-dari-internet.md",
+      "title": "Kompetisi Sumpit dan Alternatif Internet yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sumpit/sumpit-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.226611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-alun-alun.md",
+      "title": "Kompetisi Sumpit di Alun-Alun: Strategi, Mitos, dan Kesalahan Fatal",
+      "path": "chatgpt/benda/Sumpit/sumpit-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.226611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-alur-cerita.md",
+      "title": "Operasi Sumpit dan Misteri Sup Mie",
+      "path": "chatgpt/benda/Sumpit/sumpit-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.227975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-anggota-DPR.md",
+      "title": "Ketika Sumpit Menjadi Alat Diplomasi Politik",
+      "path": "chatgpt/benda/Sumpit/sumpit-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.227975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-angin-ribut.md",
+      "title": "Petualangan Orkestra Sumpit di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Sumpit/sumpit-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.227975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-angin.md",
+      "title": "Angin yang Menolak Menghormati Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.229404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-anjing-laut.md",
+      "title": "Kursus Sumpit dan Anjing Laut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.229404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-arsip-digital.md",
+      "title": "Sumpit Digital dan Arsip yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.230441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-arsip-rahasia.md",
+      "title": "Misteri Sumpit Berkode dan Arsip Rahasia Restoran",
+      "path": "chatgpt/benda/Sumpit/sumpit-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.231558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-asam-cuka.md",
+      "title": "Sumpit Asam Cuka dan Rahasia Restoran Rahim Tua",
+      "path": "chatgpt/benda/Sumpit/sumpit-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.231558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-asuransi-yang-tidak-umum.md",
+      "title": "Sumpit, Asuransi, dan Masalah yang Tak Terduga di Restoran Pinggir Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.231558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-audisi-superhero.md",
+      "title": "Audisi Superhero dan Sumpit Sakti",
+      "path": "chatgpt/benda/Sumpit/sumpit-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.232558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-awan-mendung.md",
+      "title": "Ramalan Cuaca dan Sumpit Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.232558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ayam-goreng.md",
+      "title": "Kompetisi Sumpit Nasional dan Misteri Ayam Goreng Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.233751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-badai-salju.md",
+      "title": "Misteri Sumpit di Tengah Badai Salju",
+      "path": "chatgpt/benda/Sumpit/sumpit-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.234284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bajak-laut.md",
+      "title": "Akademi Bajak Laut dan Seni Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.234284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-baju-baru.md",
+      "title": "Perjamuan Sumpit dan Kegagalan Fashion",
+      "path": "chatgpt/benda/Sumpit/sumpit-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.234284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-baju-bekas.md",
+      "title": "Misi Sumpit dan Baju Bekas di Pasar Malam",
+      "path": "chatgpt/benda/Sumpit/sumpit-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.235598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-baju-hazmat.md",
+      "title": "Pertarungan Kuliner Terhebat yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Sumpit/sumpit-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.235598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bakso.md",
+      "title": "Misteri Kompetisi Sumpit Bakso",
+      "path": "chatgpt/benda/Sumpit/sumpit-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.236601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-balsem-gosok.md",
+      "title": "Kompetisi Menyumpit dengan Aroma Menthol",
+      "path": "chatgpt/benda/Sumpit/sumpit-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.236601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-banjir.md",
+      "title": "Banjir Sumpit di Seminar Makan Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.237741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Sumpit Serbaguna dan Misteri Barang Tak Berguna",
+      "path": "chatgpt/benda/Sumpit/sumpit-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.237741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-barang-retro.md",
+      "title": "Kompetisi Sumpit Retro yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.237741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-barang-teraneh-yang-dijual-online.md",
+      "title": "Sumpit Misterius dan Mesin Pencukur Keju Elektrik",
+      "path": "chatgpt/benda/Sumpit/sumpit-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.239141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bayangan.md",
+      "title": "Misteri Kompetisi Sumpit dan Bayangan",
+      "path": "chatgpt/benda/Sumpit/sumpit-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.239962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bedak-talkum.md",
+      "title": "Misteri Sumpit dan Bedak Talkum di Balik Kompetisi Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.240453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bekal-makanan.md",
+      "title": "Sumpit Misterius dan Bekal yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.240453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bekal-piknik.md",
+      "title": "Kompetisi Piknik Teraneh di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.241718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-belalang.md",
+      "title": "Misteri Lomba Sumpit Belalang Nan Mendebarkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.241718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-belanja-bulanan.md",
+      "title": "Sumpit dan Misteri Besar di Aisle Daging Beku",
+      "path": "chatgpt/benda/Sumpit/sumpit-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.242737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-benda-luar-angkasa-supermassive.md",
+      "title": "Sumpit Kosmis dan Lubang Hitam Terbesar di Alam Semesta",
+      "path": "chatgpt/benda/Sumpit/sumpit-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.242737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-berenang.md",
+      "title": "Kompetisi Sumpit Bawah Air",
+      "path": "chatgpt/benda/Sumpit/sumpit-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.243873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-berita-dunia.md",
+      "title": "Sumpit Diplomasi dan Krisis Global Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Sumpit/sumpit-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.244461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-berjalan-mundur.md",
+      "title": "Seni Memasak dan Filosofi Berjalan Mundur",
+      "path": "chatgpt/benda/Sumpit/sumpit-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.244461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-berkedip.md",
+      "title": "Kompetisi Berkedip dan Sumpit Terbesar di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.244461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-berkemah.md",
+      "title": "Misteri Sumpit Titanium di Hutan Pinus",
+      "path": "chatgpt/benda/Sumpit/sumpit-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.246118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-berkeringat.md",
+      "title": "Misteri Kompetisi Sumpit Terakhir",
+      "path": "chatgpt/benda/Sumpit/sumpit-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.246118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-berlari.md",
+      "title": "Kompetisi Lari Sumpit Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.247123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bernyanyi.md",
+      "title": "Kompetisi Sumpit dan Serenada di Desa Tepi Sawah",
+      "path": "chatgpt/benda/Sumpit/sumpit-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.247123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bersih-bersih-mingguan.md",
+      "title": "Sebuah Kompetisi Sumpit di Tengah Ritual Bersih-Bersih",
+      "path": "chatgpt/benda/Sumpit/sumpit-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.248196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bersin.md",
+      "title": "Misteri Sumpit dan Bersin di Restoran Bergaya Fusion",
+      "path": "chatgpt/benda/Sumpit/sumpit-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.248196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-beruang.md",
+      "title": "Teknik Memancing Beruang dengan Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.249227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bicara-cepat.md",
+      "title": "Kompetisi Makan Mie Kilat dan Misteri Hilangnya Sumpit Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.249227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bintang-jatuh.md",
+      "title": "Kompetisi Sumpit di Tengah Hujan Bintang",
+      "path": "chatgpt/benda/Sumpit/sumpit-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.250219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bintang-laut.md",
+      "title": "Kompetisi Sumpit dan Bintang Laut Terhebat Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.250775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-biografi.md",
+      "title": "Kisah Hebat Penulis Biografi Terbaik yang Tersandung Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.251265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-bioluminescence.md",
+      "title": "Restoran Cahaya di Tengah Gelap",
+      "path": "chatgpt/benda/Sumpit/sumpit-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.251265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-biskuit.md",
+      "title": "Sekolah Sumpit dan Biskuit",
+      "path": "chatgpt/benda/Sumpit/sumpit-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.252199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bisnis-kripto-abal-abal.md",
+      "title": "Seminar Kripto dan Sumpit: Sebuah Revolusi Finansial yang Tidak Diminta",
+      "path": "chatgpt/benda/Sumpit/sumpit-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.252199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bola-plastik.md",
+      "title": "Turnamen Sumpit dan Bola Plastik: Kompetisi Paling Tak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.253585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bonus-pembelian.md",
+      "title": "Sumpit Ajaib dan Misteri Bonus Pembelian",
+      "path": "chatgpt/benda/Sumpit/sumpit-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.253982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-buah-ara.md",
+      "title": "Kompetisi Sumpit dan Buah Ara yang Melampaui Ekspektasi",
+      "path": "chatgpt/benda/Sumpit/sumpit-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.254525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-buah-labu.md",
+      "title": "Kompetisi Sumpit Akbar dan Misteri Buah Labu",
+      "path": "chatgpt/benda/Sumpit/sumpit-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.255102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-buah-segar.md",
+      "title": "Sekolah Ilmu Sumpit dan Studi Buah Tropis",
+      "path": "chatgpt/benda/Sumpit/sumpit-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.255673+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-budaya-amerika-americana.md",
+      "title": "Sumpit dan Festival Barbekyu Nebraska",
+      "path": "chatgpt/benda/Sumpit/sumpit-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.256160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-budaya-jepang.md",
+      "title": "Misteri Restoran Sumpit Tiga Jari",
+      "path": "chatgpt/benda/Sumpit/sumpit-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.257161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-budaya-mesir-kuno.md",
+      "title": "Misteri Sumpit Firaun",
+      "path": "chatgpt/benda/Sumpit/sumpit-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.257161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-budaya-mesopotamia-kuno.md",
+      "title": "Sumpit dan Misteri Sup Mesopotamia",
+      "path": "chatgpt/benda/Sumpit/sumpit-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.257161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-budaya-viking.md",
+      "title": "Sumpit dan Saga di Tanah Viking",
+      "path": "chatgpt/benda/Sumpit/sumpit-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.258748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Sumpit dan Drama di Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.258748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-bulan-purnama.md",
+      "title": "Makan Malam di Bawah Bulan Purnama",
+      "path": "chatgpt/benda/Sumpit/sumpit-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.259694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-burung-bangau.md",
+      "title": "Pertemuan Aneh di Festival Makan Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.259694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-burung-merak.md",
+      "title": "Misteri Kompetisi Sumpit dan Burung Merak di Desa Lumut Segar",
+      "path": "chatgpt/benda/Sumpit/sumpit-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.260952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-burung-merpati-pos.md",
+      "title": "Misi Rahasia di Balik Sumpit dan Merpati Pos",
+      "path": "chatgpt/benda/Sumpit/sumpit-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.261973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-burung-pemakan-bangkai.md",
+      "title": "Restoran Eksentrik dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Sumpit/sumpit-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.261973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-burung-unta.md",
+      "title": "Perjamuan Akbar dan Kompetisi Sumpit Burung Unta",
+      "path": "chatgpt/benda/Sumpit/sumpit-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.263345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-cabai.md",
+      "title": "Kompetisi Makan Cabai dan Sumpit Terhebat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.263887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-catatan-kecil.md",
+      "title": "Misteri Sumpit dan Pesan Rahasia di Warung Mi Ayam",
+      "path": "chatgpt/benda/Sumpit/sumpit-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.264426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-cegukan.md",
+      "title": "Restoran Sumpit dan Cegukan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.264923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perang Sumpit di Lembah Rohan",
+      "path": "chatgpt/benda/Sumpit/sumpit-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.265406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-cerita-pendek.md",
+      "title": "Kompetisi Sumpit dengan Aturan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Sumpit/sumpit-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.265406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-cerobong-asap.md",
+      "title": "Persekongkolan Sumpit dan Cerobong Asap",
+      "path": "chatgpt/benda/Sumpit/sumpit-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.266409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-daging-sapi-wagyu-termahal.md",
+      "title": "Seni Sumpit yang Menguji Harga Wagyu",
+      "path": "chatgpt/benda/Sumpit/sumpit-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.266409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-danau.md",
+      "title": "Kompetisi Memancing dengan Sumpit di Danau Kecil yang Tak Pernah Bernama",
+      "path": "chatgpt/benda/Sumpit/sumpit-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.267581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-daur-ulang.md",
+      "title": "Kisah Tersembunyi Restoran Daur Ulang Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.268148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-desain-font.md",
+      "title": "Sumpit Yang Mengubah Dunia Tipografi",
+      "path": "chatgpt/benda/Sumpit/sumpit-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.268771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-desain-logo.md",
+      "title": "Sumpit dan Logo Restoran Paling Luar Biasa di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.268771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-dinding-tembok.md",
+      "title": "Misteri Sumpit dan Dinding yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.269750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-donasisumbangan.md",
+      "title": "Sumpit Kembar dan Kampanye Donasi Terhebat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.270246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-dosen-filsafat.md",
+      "title": "Seminar Sumpit dan Problema Keberadaan",
+      "path": "chatgpt/benda/Sumpit/sumpit-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.270246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-drama-berseri.md",
+      "title": "Misteri Sumpit Emas dan Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Sumpit/sumpit-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.271248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-drama-sekolah.md",
+      "title": "Perang Sumpit di Balik Layar Drama Sekolah",
+      "path": "chatgpt/benda/Sumpit/sumpit-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.271248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-drum-alat-musik.md",
+      "title": "Kompetisi Drummer Sumpit Tercepat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.271248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ekonomi-global.md",
+      "title": "Perang Dagang Sumpit: Sebuah Satir Ekonomi Global",
+      "path": "chatgpt/benda/Sumpit/sumpit-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.272785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ensiklopedia.md",
+      "title": "Sumpit Misterius dan Ensiklopedia Kebingungan",
+      "path": "chatgpt/benda/Sumpit/sumpit-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.273382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-es-krim.md",
+      "title": "Kompetisi Sumpit Es Krim Terbesar Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.273947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-es-teh.md",
+      "title": "Seminar Sumpit dan Es Teh: Revolusi Kuliner yang Hampir Mengubah Dunia (Tapi Tidak Sengaja)",
+      "path": "chatgpt/benda/Sumpit/sumpit-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.274439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-etalase-toko.md",
+      "title": "Misteri Sumpit yang Tidak Pernah Terjatuh",
+      "path": "chatgpt/benda/Sumpit/sumpit-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.274439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-fairytaledongeng.md",
+      "title": "Dongeng Kerajaan Sumpit yang Terlalu Mencolok",
+      "path": "chatgpt/benda/Sumpit/sumpit-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.275441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-fans-club.md",
+      "title": "Klub Sumpit Paling Bergengsi di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.275441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-fenomena-pasang-surut.md",
+      "title": "Sumpit Pasang Surut dan Misteri Restoran Terapung",
+      "path": "chatgpt/benda/Sumpit/sumpit-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.276462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-film-berbiaya-murah.md",
+      "title": "Festival Film Sumpit Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.276462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-film-kartun.md",
+      "title": "Kompetisi Sumpit Kartun",
+      "path": "chatgpt/benda/Sumpit/sumpit-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.277533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-firaun-mesir.md",
+      "title": "Misteri Sumpit Firaun dan Rahasia Pesta Kerajaan",
+      "path": "chatgpt/benda/Sumpit/sumpit-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.277533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-fosil.md",
+      "title": "Misteri Fosil dan Sumpit di Restoran yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Sumpit/sumpit-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.278567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-funitur-jenis-baru.md",
+      "title": "Revolusi Sumpit dan Kursi yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Sumpit/sumpit-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.278567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-galaksi-bintang.md",
+      "title": "Sumpit Kosmik dan Kompetisi Antar Galaksi",
+      "path": "chatgpt/benda/Sumpit/sumpit-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.279666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-game-komputer.md",
+      "title": "Turnamen Sumpit Digital di Desa Pinggir Bambu",
+      "path": "chatgpt/benda/Sumpit/sumpit-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.279666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gang-kecil.md",
+      "title": "Misteri Gang Sempit dan Sumpit Legendaris",
+      "path": "chatgpt/benda/Sumpit/sumpit-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.280699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-garam-himalaya.md",
+      "title": "Sumpit, Garam Himalaya, dan Kompetisi Memasak yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.280699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gas-mulia.md",
+      "title": "Sumpit Neon dan Klub Gas Mulia",
+      "path": "chatgpt/benda/Sumpit/sumpit-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.280699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gaun-malam.md",
+      "title": "Gala Malam dan Sumpit yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.282068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gaya-hidup-alternatif.md",
+      "title": "Sumpit dan Revolusi Hidup Minimalis",
+      "path": "chatgpt/benda/Sumpit/sumpit-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.282068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gaya-potongan-rambut.md",
+      "title": "Salon Sumpit dan Potongan Rambut Perkasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.283228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gedung-bertingkat.md",
+      "title": "Kompetisi Sumpit di Tengah Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.283228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gelembung-sabun.md",
+      "title": "Turnamen Sumpit dan Gelembung Sabun: Kejayaan yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.284311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-geografi.md",
+      "title": "Petualangan Sumpit dalam Atlas Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.284311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gerakan-lambat.md",
+      "title": "Duel Epik di Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.284311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gerhana-bulan.md",
+      "title": "Misteri Festival Sumpit Eclipse",
+      "path": "chatgpt/benda/Sumpit/sumpit-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.285687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gerimis.md",
+      "title": "Restoran Mewah di Tengah Gerimis",
+      "path": "chatgpt/benda/Sumpit/sumpit-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.285687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-gitar.md",
+      "title": "Perjamuan Gitar dan Sumpit yang Tidak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.286839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Sumpit Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.286839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-gosip-selebriti.md",
+      "title": "Sumpit Gosip dan Skandal Sushi Tanggal Kedaluwarsa",
+      "path": "chatgpt/benda/Sumpit/sumpit-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.286839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-gunung-berapi.md",
+      "title": "Restoran Sushi di Puncak Gunung Berapi",
+      "path": "chatgpt/benda/Sumpit/sumpit-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.288310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-halilintar.md",
+      "title": "Ketika Sumpit Bertemu Halilintar",
+      "path": "chatgpt/benda/Sumpit/sumpit-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.288310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-halte-bus.md",
+      "title": "Sumpit Misterius dan Halte Bus yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Sumpit/sumpit-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.289323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-hantu.md",
+      "title": "Sumpit dan Misteri Hantu di Restoran 24 Jam",
+      "path": "chatgpt/benda/Sumpit/sumpit-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.289323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-harapan.md",
+      "title": "Sumpit Harapan dan Restoran Penghancur Pikiran",
+      "path": "chatgpt/benda/Sumpit/sumpit-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.290333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-harmonika.md",
+      "title": "Kompetisi Sumpit dan Harmonika Teraneh di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.290333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-harta-karun.md",
+      "title": "Misteri Harta Karun di Restoran Mongolian Grill",
+      "path": "chatgpt/benda/Sumpit/sumpit-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.291336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-helm.md",
+      "title": "Sumpit dan Helm dalam Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Sumpit/sumpit-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.291336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-hewan-purba.md",
+      "title": "Sumpit dan Fosil Ayam Titanik",
+      "path": "chatgpt/benda/Sumpit/sumpit-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.291336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-hujan-es.md",
+      "title": "Festival Sumpit dan Hujan Es",
+      "path": "chatgpt/benda/Sumpit/sumpit-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.292734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-hukum-fisika.md",
+      "title": "Kompetisi Sumpit Superluminal di Warung Padang Pinggir Jalan",
+      "path": "chatgpt/benda/Sumpit/sumpit-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.292734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Sumpit Kode Rahasia",
+      "path": "chatgpt/benda/Sumpit/sumpit-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.293658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-hutan-lebat.md",
+      "title": "Perjalanan Sumpit di Hutan Lebat",
+      "path": "chatgpt/benda/Sumpit/sumpit-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.293658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-hutan-yang-lebat.md",
+      "title": "Perburuan Sumpit di Hutan Rimba yang Tidak Terlalu Mendukung",
+      "path": "chatgpt/benda/Sumpit/sumpit-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.293658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-ikan-asin.md",
+      "title": "Klub Sumpit dan Misteri Ikan Asin yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Sumpit/sumpit-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.295070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ikan-hias.md",
+      "title": "Kompetisi Sumpit Ikan Hias Terhebat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.295070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-ikan-hiu.md",
+      "title": "Festival Sumpit Internasional dan Misteri Ikan Hiu yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.295070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-ikan-mas.md",
+      "title": "Kompetisi Sumpit Ikan Mas yang Terlalu Serius",
+      "path": "chatgpt/benda/Sumpit/sumpit-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.296792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-isi-dompet.md",
+      "title": "Misi Sumpit dan Dompet: Operasi Mi Instan yang Gagal",
+      "path": "chatgpt/benda/Sumpit/sumpit-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.296792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-isi-kulkas.md",
+      "title": "Misi Kuliner dan Sumpit Ajaib di Tengah Malam",
+      "path": "chatgpt/benda/Sumpit/sumpit-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.297795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-isyarat-tangan.md",
+      "title": "Pertarungan Sumpit di Warung Mie Pinggir Jalan",
+      "path": "chatgpt/benda/Sumpit/sumpit-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.298338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-iuran-warga.md",
+      "title": "Persekutuan Sumpit dan Iuran Warga",
+      "path": "chatgpt/benda/Sumpit/sumpit-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.298338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-jalan-buntu.md",
+      "title": "Sumpit di Persimpangan Takdir",
+      "path": "chatgpt/benda/Sumpit/sumpit-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.299347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-jasa-pencucian.md",
+      "title": "Ketika Sumpit Menentukan Nasib Jasa Pencucian",
+      "path": "chatgpt/benda/Sumpit/sumpit-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.299347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-jejak-kaki.md",
+      "title": "Misteri Sumpit dan Jejak Kaki di Restoran \"Langkah Rasa\"",
+      "path": "chatgpt/benda/Sumpit/sumpit-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.300474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut Sumpit Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.300474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-junk-food.md",
+      "title": "Strategi Rahasia Sumpit dan Junk Food",
+      "path": "chatgpt/benda/Sumpit/sumpit-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.301557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kabut-tebal.md",
+      "title": "Misteri Kabut dan Sumpit yang Mengubah Takdir",
+      "path": "chatgpt/benda/Sumpit/sumpit-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.302110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kacamata-baca.md",
+      "title": "Misteri Sumpit dan Kacamata di Restoran Tak Terbaca",
+      "path": "chatgpt/benda/Sumpit/sumpit-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.302645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kacamata.md",
+      "title": "Misteri Restoran dengan Menu yang Tak Terbaca",
+      "path": "chatgpt/benda/Sumpit/sumpit-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.303194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kaligrafi.md",
+      "title": "Sekte Rahasia Pengendali Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.303752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kamus.md",
+      "title": "Kompetisi Kamus Sumpit Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.304545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kantin-sekolah.md",
+      "title": "Kompetisi Sumpit di Kantin yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sumpit/sumpit-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.304545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Sumpit yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.305560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Sumpit Pemecah Masalah",
+      "path": "chatgpt/benda/Sumpit/sumpit-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.305560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kapal-pesiar.md",
+      "title": "Misteri Kapal Pesiar dan Keajaiban Sumpit Berlapis Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.305560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kapal-selam.md",
+      "title": "Sumpit dan Kapal Selam: Sebuah Kisah Absurd yang Nyata",
+      "path": "chatgpt/benda/Sumpit/sumpit-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.306914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-karakter-NPC.md",
+      "title": "Kompetisi Sumpit Terseru di Dunia Video Game",
+      "path": "chatgpt/benda/Sumpit/sumpit-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.306914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kaset-pita.md",
+      "title": "Kompetisi Sumpit dan Kaset Pita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.307916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-keadaan-distopia.md",
+      "title": "Revolusi Sumpit di Tengah Kekacauan",
+      "path": "chatgpt/benda/Sumpit/sumpit-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.307916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-keadaan-utopia.md",
+      "title": "Sumpit dan Diktator Salad Buah",
+      "path": "chatgpt/benda/Sumpit/sumpit-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.308917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kebahagiaan.md",
+      "title": "Filosofi Sumpit dan Kebahagiaan yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.308917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kebijakan-pajak-baru.md",
+      "title": "Sumpit, Pajak, dan Revolusi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.310415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kebingungan.md",
+      "title": "Misteri Sumpit di Restoran Aneh",
+      "path": "chatgpt/benda/Sumpit/sumpit-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.310415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kebosanan.md",
+      "title": "Konspirasi Sumpit dan Kebosanan yang Mematikan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.310415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kebun-sayur.md",
+      "title": "Perang Sumpit di Lembah Sawi",
+      "path": "chatgpt/benda/Sumpit/sumpit-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.311789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kecambah.md",
+      "title": "Persekongkolan Kecambah dan Sumpit di Balik Restoran Mewah",
+      "path": "chatgpt/benda/Sumpit/sumpit-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.311789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kedinginan.md",
+      "title": "Sumpit Beku dan Misteri Restoran Tanpa Pemanas",
+      "path": "chatgpt/benda/Sumpit/sumpit-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.312687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kegalauan.md",
+      "title": "Sumpit, Sup Ayam, dan Dilema Emosional di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.312687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kegiatan-merambah-pantai.md",
+      "title": "Misi Sumpit Terakhir di Pantai Pasir Menyelinap",
+      "path": "chatgpt/benda/Sumpit/sumpit-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.312687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kehabisan-persediaan.md",
+      "title": "Sumpit Terakhir di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.313689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kehausan.md",
+      "title": "Ketika Sumpit Menjadi Senjata Survival di Tengah Kehausan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.313689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kehidupan-santai.md",
+      "title": "Filosofi Sumpit dan Kursi Pantai",
+      "path": "chatgpt/benda/Sumpit/sumpit-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.315007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kekenyangan.md",
+      "title": "Kompetisi Sumpit Terbesar Sejagad",
+      "path": "chatgpt/benda/Sumpit/sumpit-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.315411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kelaparan.md",
+      "title": "Kompetisi Makan Sumpit Tercepat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.315883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kelelawar.md",
+      "title": "Klub Sumpit dan Kelelawar Malam",
+      "path": "chatgpt/benda/Sumpit/sumpit-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.316353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kelomanghermit-crab.md",
+      "title": "Operasi Kelomang dan Sumpit yang Gagal Total",
+      "path": "chatgpt/benda/Sumpit/sumpit-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.316840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kendang-alat-musik.md",
+      "title": "Kompetisi Kuliner dan Kendang dalam Konser Dapur Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.316840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kepanasan.md",
+      "title": "Sumpit Panas dan Misteri di Kedai Mie",
+      "path": "chatgpt/benda/Sumpit/sumpit-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.317756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kepiting.md",
+      "title": "Sumpit Kepiting dan Upaya Melarikan Diri yang Rumit",
+      "path": "chatgpt/benda/Sumpit/sumpit-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.317756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Akademi Sumpit dan Kerang: Revolusi Kuliner di Desa Pinggir Pantai",
+      "path": "chatgpt/benda/Sumpit/sumpit-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.317756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-keripik.md",
+      "title": "Misteri Kompetisi Sumpit Internasional dan Keripik yang Tak Tertandingi",
+      "path": "chatgpt/benda/Sumpit/sumpit-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.319010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kerupuk.md",
+      "title": "Turnamen Epik Sumpit Kerupuk yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.319010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kesepian.md",
+      "title": "Misteri Sumpit yang Tak Pernah Dipakai",
+      "path": "chatgpt/benda/Sumpit/sumpit-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.320261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kisah-petualangan.md",
+      "title": "Petualangan Mencari Sumpit Legendaris",
+      "path": "chatgpt/benda/Sumpit/sumpit-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.320820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kliping-berita.md",
+      "title": "Konspirasi Sumpit dan Kliping Berita di Balik Restoran Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.321367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-koboi.md",
+      "title": "Duel Terakhir di Lembah Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.321367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-koleksi-perangko.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Filateli dan Makan Cepat",
+      "path": "chatgpt/benda/Sumpit/sumpit-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.321367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kombinasi-warna.md",
+      "title": "Kompetisi Sumpit dan Teori Warna yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.322746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-komputer-kuantum.md",
+      "title": "Operasi Rahasia Sumpit Kuantum",
+      "path": "chatgpt/benda/Sumpit/sumpit-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.322746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kopi-instan.md",
+      "title": "Kopi Instan dan Sumpit dalam Seminar Kehidupan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.323808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kosmetik.md",
+      "title": "Sumpit Kosmetik dan Revolusi Kecantikan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.323808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kota-bawah-tanah.md",
+      "title": "Sumpit Terakhir di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Sumpit/sumpit-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.325016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kriteria-barang-mewah.md",
+      "title": "Sumpit Emas dan Klub Eksklusif yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.326250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kuda-terbang.md",
+      "title": "Restoran Kuda Terbang & Kompetisi Sumpit Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.327337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-kuliner-ekstrim.md",
+      "title": "Kompetisi Sumpit Terakhir di Desa Daging Bakar",
+      "path": "chatgpt/benda/Sumpit/sumpit-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.327337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kunang-kunang.md",
+      "title": "Festival Cahaya yang Gagal Total",
+      "path": "chatgpt/benda/Sumpit/sumpit-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.328342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kura-kura.md",
+      "title": "Kura-Kura, Sumpit, dan Restoran Tersibuk di Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.328342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Seni Sumpit yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.329800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lagu-pengantar-tidur.md",
+      "title": "Insomnia di Tengah Orkestra Sumpit Luar Biasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.330289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lampu-hemat-energi.md",
+      "title": "Konspirasi Sumpit dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Sumpit/sumpit-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.330788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-lapangan-kosong.md",
+      "title": "Kejuaraan Sumpit di Lapangan Kosong",
+      "path": "chatgpt/benda/Sumpit/sumpit-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.330788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-lauk-pauk.md",
+      "title": "Restoran yang Mencari Jati Diri Lewat Sumpit dan Lauk Pauk",
+      "path": "chatgpt/benda/Sumpit/sumpit-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.331672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-laut-dalam.md",
+      "title": "Petualangan Kuliner di Palung Laut Dalam",
+      "path": "chatgpt/benda/Sumpit/sumpit-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.331672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-lelucon.md",
+      "title": "Restoran Sumpit dan Misteri Saus yang Menghilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.331672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-lemari-besi.md",
+      "title": "Misteri Sumpit dan Lemari Besi di Dapur Restoran",
+      "path": "chatgpt/benda/Sumpit/sumpit-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.333114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-libur-panjang.md",
+      "title": "Libur Panjang dan Sumpit Misterius yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.333114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lorong-bawah-tanah.md",
+      "title": "Misteri Sumpit di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Sumpit/sumpit-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.333114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lukisan-abstrak.md",
+      "title": "Galeri Sumpit dan Misteri Lukisan Abstrak",
+      "path": "chatgpt/benda/Sumpit/sumpit-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.334633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lukisan-gua.md",
+      "title": "Misi Rahasia Sumpit dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Sumpit/sumpit-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.335227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-lumba-lumba.md",
+      "title": "Lumba-Lumba yang Tersesat di Turnamen Sumpit Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.335227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-lupa.md",
+      "title": "Restoran Lupa Segalanya",
+      "path": "chatgpt/benda/Sumpit/sumpit-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.336175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-makan.md",
+      "title": "Restoran Sumpit Terbalik dan Kejayaan Filosofisnya",
+      "path": "chatgpt/benda/Sumpit/sumpit-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.336663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-makanan-fermentasi.md",
+      "title": "Sumpit, Fermentasi, dan Kompetisi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.337212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mandi.md",
+      "title": "Seminar Sumpit di Kamar Mandi",
+      "path": "chatgpt/benda/Sumpit/sumpit-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.337212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-manusia-masa-depan.md",
+      "title": "Perang Sumpit Masa Depan",
+      "path": "chatgpt/benda/Sumpit/sumpit-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.338636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-manusia-purba.md",
+      "title": "Evolusi Sumpit dan Revolusi di Zaman Batu",
+      "path": "chatgpt/benda/Sumpit/sumpit-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.338636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-marketing.md",
+      "title": "Strategi Pemasaran Sumpit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.339679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-martabak.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.339679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mata-uang-kuno.md",
+      "title": "Misteri Sumpit dan Mata Uang Kuno di Balik Restoran Legendaris",
+      "path": "chatgpt/benda/Sumpit/sumpit-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.340705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-matahari-terbenam.md",
+      "title": "Pertemuan Aneh di Antara Sumpit dan Senja",
+      "path": "chatgpt/benda/Sumpit/sumpit-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.341118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-matahari-terbit.md",
+      "title": "Kompetisi Sumpit Pagi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sumpit/sumpit-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.341683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-matematika.md",
+      "title": "Seminar Sumpit dan Matematika di Warung Bakmi",
+      "path": "chatgpt/benda/Sumpit/sumpit-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.342233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-memasak.md",
+      "title": "Revolusi Sumpit dan Seni Memasak yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.342233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-membaca-terbalik.md",
+      "title": "Misteri Klub Membaca Terbalik dan Seni Sumpit yang Mengherankan",
+      "path": "chatgpt/benda/Sumpit/sumpit-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.342233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-membaca.md",
+      "title": "Kompetisi Membaca dan Sumpit: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Sumpit/sumpit-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.343682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mengantuk.md",
+      "title": "Restoran Sumpit dan Masalah Mata Terpejam",
+      "path": "chatgpt/benda/Sumpit/sumpit-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.344107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-mengetik.md",
+      "title": "Misteri Sumpit yang Tak Pernah Lelah Mengetik",
+      "path": "chatgpt/benda/Sumpit/sumpit-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.344648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-menguap-ngantuk.md",
+      "title": "Sumpit Misterius di Sekolah Kebugaran Tidur",
+      "path": "chatgpt/benda/Sumpit/sumpit-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.345391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-mental-baja.md",
+      "title": "Lomba Sumpit Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.345867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-mikroskop.md",
+      "title": "Misteri Besar di Laboratorium Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.345867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mimpi-buruk.md",
+      "title": "Sumpit Misterius dan Klub Mimpi Buruk",
+      "path": "chatgpt/benda/Sumpit/sumpit-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.345867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mimpi.md",
+      "title": "Mimpi Mahakarya Sumpit Terakhir",
+      "path": "chatgpt/benda/Sumpit/sumpit-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.346869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-miniatur-hewan-plastik.md",
+      "title": "Festival Sumpit dan Misteri Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Sumpit/sumpit-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.346869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-minuman-non-alkohol.md",
+      "title": "Kompetisi Sumpit dan Soda dalam Dunia yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.348234+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-minuman-soda.md",
+      "title": "Lomba Sumpit dan Soda: Sebuah Kompetisi yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Sumpit/sumpit-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.348715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-minyak-angin.md",
+      "title": "Akademi Sumpit dan Minyak Angin: Kisah Kompetisi Kuliner yang Mendidih",
+      "path": "chatgpt/benda/Sumpit/sumpit-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.349261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-monitor-CRT-hitam-putih.md",
+      "title": "Sumpit dan Monitor CRT Hitam Putih dalam Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Sumpit/sumpit-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.349771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-msg-monosodium-glutamat.md",
+      "title": "Sumpit, MSG, dan Konspirasi Rasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.350269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-mumi-mesir.md",
+      "title": "Misteri Sumpit di Piramida",
+      "path": "chatgpt/benda/Sumpit/sumpit-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.350744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-musik-instrumental.md",
+      "title": "Simfoni Sumpit Malam Hari",
+      "path": "chatgpt/benda/Sumpit/sumpit-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.351310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-musim-gugur.md",
+      "title": "Musim Gugur dan Sumpit-Kuasa yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sumpit/sumpit-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.351310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-nada-musik.md",
+      "title": "Konser Sumpit Simfoni di Restoran Bebek Panggang",
+      "path": "chatgpt/benda/Sumpit/sumpit-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.352460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-nafsu-makan.md",
+      "title": "Rahasia Sumpit Tercepat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.352460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-nasi.md",
+      "title": "Pertemuan Rahasia Klub Sumpit dan Misteri Nasi",
+      "path": "chatgpt/benda/Sumpit/sumpit-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.353661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-naskah-kuno.md",
+      "title": "Rahasia Sumpit yang Hilang dari Dinasti Paling Tidak Terkenal",
+      "path": "chatgpt/benda/Sumpit/sumpit-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.354325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-nelayan.md",
+      "title": "Nelayan dengan Sumpit Terbesar di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.354870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-nostalgia.md",
+      "title": "Sumpit, Kenangan, dan Sebuah Restoran Sederhana",
+      "path": "chatgpt/benda/Sumpit/sumpit-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.355369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-novel-klasik.md",
+      "title": "Ketika Sumpit Menyelamatkan Sastra Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.355369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-obat-batuk-sirup.md",
+      "title": "Misteri Kompetisi Kuliner Obat Batuk",
+      "path": "chatgpt/benda/Sumpit/sumpit-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.356371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-obat-nyamuk.md",
+      "title": "Misteri Sumpit dan Aroma Obat Nyamuk: Kasus Kafe Malam Hari",
+      "path": "chatgpt/benda/Sumpit/sumpit-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.356371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-olahraga-tinju.md",
+      "title": "Klub Tinju Sumpit dan Sang Guru Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.356371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-otak-yang-cerdas.md",
+      "title": "Misteri Sumpit Terakhir di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.357821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Nasional Pacuan Keong dan Sumpit Berpadu",
+      "path": "chatgpt/benda/Sumpit/sumpit-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.358287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-papan-reklame.md",
+      "title": "Sumpit dan Papan Reklame di Tengah Kompetisi yang Absurd",
+      "path": "chatgpt/benda/Sumpit/sumpit-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.358827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-paracetamol.md",
+      "title": "Klub Sumpit dan Misteri Tablet Sakit Kepala",
+      "path": "chatgpt/benda/Sumpit/sumpit-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.358827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pasar-tradisional.md",
+      "title": "Misteri Sumpit dan Pasar Tradisional yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.359724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pedang-plastik.md",
+      "title": "Duel di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Sumpit/sumpit-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.359724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pejalan-kaki.md",
+      "title": "Kompetisi Sumpit di Trotoar Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.360626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pelangi-sore.md",
+      "title": "Sumpit Mistis dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Sumpit/sumpit-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.360626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pembaca-berita.md",
+      "title": "Kabar Miring di Balik Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.360626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-penemuan-bersejarah.md",
+      "title": "Misteri Sumpit dan Tablet Rosetta yang Hilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.361825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pengetahuan-trivia.md",
+      "title": "Kompetisi Sumpit Trivia di Warung Mie Pojok",
+      "path": "chatgpt/benda/Sumpit/sumpit-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.361825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-penggemukan-ternak.md",
+      "title": "Revolusi Sumpit di Peternakan Modern",
+      "path": "chatgpt/benda/Sumpit/sumpit-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.362960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-penghuni-apartemen.md",
+      "title": "Misteri Sumpit yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Sumpit/sumpit-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.362960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-penghuni-gua.md",
+      "title": "Peradaban Sumpit dan Sang Penghuni Gua",
+      "path": "chatgpt/benda/Sumpit/sumpit-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.363962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-penjual-kaki-lima.md",
+      "title": "Sumpit Misterius dan Filosofi Penjual Nasi Goreng",
+      "path": "chatgpt/benda/Sumpit/sumpit-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.363962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-penyakit-karangan.md",
+      "title": "Sumpit dan Sindrom Tangan Kiri Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.364753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-penyu.md",
+      "title": "Penyu, Sumpit, dan Kompetisi Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.364753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-perang-makanan.md",
+      "title": "Perang Sumpit di Festival Kuliner Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.364753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Sumpit yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.365755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-perbaikan-jalan.md",
+      "title": "Sumpit dan Lubang Jalan yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Sumpit/sumpit-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.365755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Sumpit Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.367052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Sumpit di Persimpangan Jalan Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.367052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-perikanan.md",
+      "title": "Kompetisi Memancing dengan Sumpit di Desa Nelayan",
+      "path": "chatgpt/benda/Sumpit/sumpit-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.368065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-perisa-makanan-buatan.md",
+      "title": "Akademi Sumpit dan Rahasia Perisa Buatan",
+      "path": "chatgpt/benda/Sumpit/sumpit-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.368065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-perjalaman-antariksa.md",
+      "title": "Petualangan Sumpit di Luar Angkasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.369137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-perjalanan-darat.md",
+      "title": "Perjalanan Sumpit Menuju Kompetisi Nasi Goreng",
+      "path": "chatgpt/benda/Sumpit/sumpit-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.369137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-perjalanan-laut.md",
+      "title": "Petualangan Sumpit di Samudra Bambu",
+      "path": "chatgpt/benda/Sumpit/sumpit-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.369137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-perjalanan-udara.md",
+      "title": "Perjalanan Udara dan Misteri Sumpit Terbang",
+      "path": "chatgpt/benda/Sumpit/sumpit-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.370574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-permainan-kartu.md",
+      "title": "Perjamuan Sumpit dan Kartu yang Mencengangkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.370574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-permainan-sulap.md",
+      "title": "Pertemuan Ajaib di Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.370574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-permainan-ular-tangga.md",
+      "title": "Strategi Sumpit di Lintasan Ular-Tangga",
+      "path": "chatgpt/benda/Sumpit/sumpit-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.371929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-permen-coklat.md",
+      "title": "Kompetisi Sumpit dan Permen Coklat yang Mencengangkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.372476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-permen-rasa-baru.md",
+      "title": "Misteri Sumpit dan Permen Rasa Kacau",
+      "path": "chatgpt/benda/Sumpit/sumpit-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.372476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Sumpit di Tengah Intrik Kementerian",
+      "path": "chatgpt/benda/Sumpit/sumpit-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.373382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-persilangan-hewan-antar-spesies.md",
+      "title": "Sumpit dan Misteri Genetik di Tengah Hutan Bambu",
+      "path": "chatgpt/benda/Sumpit/sumpit-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.373382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Pengadilan Sumpit dan Keberadaan Brokolicot",
+      "path": "chatgpt/benda/Sumpit/sumpit-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.374384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pesawat-antik.md",
+      "title": "Misi Rahasia di Balik Sumpit dan Pesawat Antik",
+      "path": "chatgpt/benda/Sumpit/sumpit-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.374384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pesta-tidak-jelas.md",
+      "title": "Pesta Sumpit Terbesar di Desa Mangkok Terbalik",
+      "path": "chatgpt/benda/Sumpit/sumpit-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.375480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-peta-dunia.md",
+      "title": "Konferensi Sumpit dan Penemuan Geografis",
+      "path": "chatgpt/benda/Sumpit/sumpit-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.375480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-petir-menyambar.md",
+      "title": "Restoran Mewah dan Misteri Sumpit Berkekuatan Listrik",
+      "path": "chatgpt/benda/Sumpit/sumpit-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.375480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-piano.md",
+      "title": "Konser Piano yang Terancam oleh Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.376935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pikiran.md",
+      "title": "Misteri Filosofis di Restoran Kuno",
+      "path": "chatgpt/benda/Sumpit/sumpit-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.376935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pintu-gerbang.md",
+      "title": "Misteri Gerbang dan Sumpit Sakti",
+      "path": "chatgpt/benda/Sumpit/sumpit-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.377806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-piring-terbang.md",
+      "title": "Misteri Sumpit dan Piring Terbang di Restoran Terpencil",
+      "path": "chatgpt/benda/Sumpit/sumpit-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.377806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pisau.md",
+      "title": "Kompetisi Kuliner dengan Cara yang Paling Rumit",
+      "path": "chatgpt/benda/Sumpit/sumpit-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.378778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pistol-air.md",
+      "title": "Duel Sumpit di Tengah Hujan Pistol Air",
+      "path": "chatgpt/benda/Sumpit/sumpit-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.378778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pizza.md",
+      "title": "Petualangan Sumpit dan Pizza di Restoran Fusion",
+      "path": "chatgpt/benda/Sumpit/sumpit-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.379679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-plester-luka.md",
+      "title": "Misteri Sumpit dan Plester Luka di Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.379679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-pohon-tertinggi.md",
+      "title": "Kompetisi Sumpit dan Pohon Legendaris",
+      "path": "chatgpt/benda/Sumpit/sumpit-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.379679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-politik-nasional.md",
+      "title": "Kudeta Sumpit di Meja Diplomasi",
+      "path": "chatgpt/benda/Sumpit/sumpit-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.380939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pomade.md",
+      "title": "Perang Sumpit di Salon Pomade",
+      "path": "chatgpt/benda/Sumpit/sumpit-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.380939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-poster-pengumuman.md",
+      "title": "Poster Hilang dan Misteri Sumpit Abadi",
+      "path": "chatgpt/benda/Sumpit/sumpit-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.382247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-printer-makanan-3D.md",
+      "title": "Sumpit, Printer Makanan 3D, dan Kompetisi Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.382247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-procrastination.md",
+      "title": "Sumpit yang Mengubah Karier Seseorang",
+      "path": "chatgpt/benda/Sumpit/sumpit-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.383086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-protein-shake.md",
+      "title": "Seminar Nasional Sumpit dan Protein Shake: Sebuah Kekacauan yang Berprotein Tinggi",
+      "path": "chatgpt/benda/Sumpit/sumpit-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.383086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-pupuk-kandang.md",
+      "title": "Misi Rahasia Klub Sumpit Pupuk",
+      "path": "chatgpt/benda/Sumpit/sumpit-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.383086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-putri-duyung.md",
+      "title": "Restoran Bawah Laut dengan Masalah Logistik",
+      "path": "chatgpt/benda/Sumpit/sumpit-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.384455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rakit.md",
+      "title": "Sumpit Rakit dan Rencana yang Hampir Brilian",
+      "path": "chatgpt/benda/Sumpit/sumpit-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.385552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rambu-lalu-lintas-baru.md",
+      "title": "Peraturan Lalu Lintas dan Sumpit yang Mengubah Hidup",
+      "path": "chatgpt/benda/Sumpit/sumpit-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.385552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rambut-palsu.md",
+      "title": "Operasi Rahasia Sumpit dan Rambut Palsu",
+      "path": "chatgpt/benda/Sumpit/sumpit-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.386976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ramuan-minuman.md",
+      "title": "Ramuan Minuman dan Sumpit Air Mancur",
+      "path": "chatgpt/benda/Sumpit/sumpit-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.386976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ransum-makanan.md",
+      "title": "Kursus Cepat Survival Sumpit dan Ransum",
+      "path": "chatgpt/benda/Sumpit/sumpit-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.386976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rasa-malas.md",
+      "title": "Pedang Sumpit dan Seni Magerisme",
+      "path": "chatgpt/benda/Sumpit/sumpit-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.388419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rasa-penasaran.md",
+      "title": "Misteri Sumpit dan Kecerdasan yang Dipertanyakan",
+      "path": "chatgpt/benda/Sumpit/sumpit-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.388419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rasi-bintang.md",
+      "title": "Konspirasi Kosmik di Balik Sushi Bar Tepi Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.389423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-rawa-yang-seram.md",
+      "title": "Misteri Sumpit dan Rawa Berkabut",
+      "path": "chatgpt/benda/Sumpit/sumpit-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.389423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Restoran Sumpit Emas",
+      "path": "chatgpt/benda/Sumpit/sumpit-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.390426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-reklamasi-pantai.md",
+      "title": "Sumpit Dan Pasir Pantai Yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Sumpit/sumpit-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.390426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-rempah-rempah.md",
+      "title": "Petualangan Sumpit dan Rempah-Rempah di Restoran Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.391444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-rental-kendaraan-aneh.md",
+      "title": "Sumpit, Sepeda Gajah, dan Masalah Parkir",
+      "path": "chatgpt/benda/Sumpit/sumpit-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.391444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-resep-nenek.md",
+      "title": "Warung Sumpit Misterius dan Rahasia Resep Nenek",
+      "path": "chatgpt/benda/Sumpit/sumpit-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.392519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-restoran.md",
+      "title": "Restoran dengan Sumpit yang Seolah Punya Kehidupan Sendiri",
+      "path": "chatgpt/benda/Sumpit/sumpit-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.392519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-ribuan-akun-gmail.md",
+      "title": "Operasi Sumpit dan Rahasia Gmail",
+      "path": "chatgpt/benda/Sumpit/sumpit-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.393522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-robot.md",
+      "title": "Robot dan Sumpit yang Terjebak dalam Revolusi Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.393522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-rumah-kosong.md",
+      "title": "Misteri Sumpit dan Rumah Kosong",
+      "path": "chatgpt/benda/Sumpit/sumpit-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.394525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-rusa.md",
+      "title": "Rusa yang Terjebak di Restoran Jepang",
+      "path": "chatgpt/benda/Sumpit/sumpit-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.394525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sambal-pedas.md",
+      "title": "Ketika Sumpit Bertemu Sambal Pedas dalam Kompetisi Epik Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.395529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Sumpit di Tengah Konflik Restoran",
+      "path": "chatgpt/benda/Sumpit/sumpit-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.396535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sarung-tangan.md",
+      "title": "Restoran Sumpit Sarung Tangan: Sebuah Drama Kuliner",
+      "path": "chatgpt/benda/Sumpit/sumpit-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.397354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-science-fiction.md",
+      "title": "Revolusi Sumpit di Stasiun Luar Angkasa",
+      "path": "chatgpt/benda/Sumpit/sumpit-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.397907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-sejarah.md",
+      "title": "Perjalanan Sumpit Misterius di Tengah Sejarah yang Berliku",
+      "path": "chatgpt/benda/Sumpit/sumpit-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.398507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Jahat dan Sumpit yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.398507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-selfie.md",
+      "title": "Kompetisi Sumpit dan Selfie Internasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.399532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-semak-belukar.md",
+      "title": "Misteri Sumpit dan Semak Belukar",
+      "path": "chatgpt/benda/Sumpit/sumpit-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.399532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-semboyan-perusahaan.md",
+      "title": "Ketika Sumpit Menyelamatkan Dunia Korporat",
+      "path": "chatgpt/benda/Sumpit/sumpit-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.400922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-senapan-mainan.md",
+      "title": "Senapan Mainan dan Sumpit di Balik Misteri Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Sumpit/sumpit-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.401528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-seniman-jalanan.md",
+      "title": "Festival Sumpit dan Seniman Jalanan: Sebuah Kekacauan yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Sumpit/sumpit-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.402031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Sumpit dalam Lomba Kuliner Terburuk di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.402570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sepatu-roda.md",
+      "title": "Lomba Sumpit di Lintasan Sepatu Roda",
+      "path": "chatgpt/benda/Sumpit/sumpit-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.402570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-sepeda-onthel.md",
+      "title": "Kompetisi Sumpit Internasional dan Sepeda Onthel Sang Juara",
+      "path": "chatgpt/benda/Sumpit/sumpit-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.402570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-serangan-hama.md",
+      "title": "Perang Sumpit di Restoran Seribu Bumbu",
+      "path": "chatgpt/benda/Sumpit/sumpit-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.404069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-serangga.md",
+      "title": "Restoran Sumpit dan Serangga: Konspirasi di Balik Hidangan Krenyes",
+      "path": "chatgpt/benda/Sumpit/sumpit-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.404069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-siaran-radio.md",
+      "title": "Sumpit Penyiaran dan Frekuensi Bencana",
+      "path": "chatgpt/benda/Sumpit/sumpit-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.405266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sinar-laser.md",
+      "title": "Duel Epik di Restoran Fusion",
+      "path": "chatgpt/benda/Sumpit/sumpit-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.405266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-singkongubi.md",
+      "title": "Restoran Mewah, Sumpit, dan Misteri Singkong yang Hilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.406570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sinyal-asap.md",
+      "title": "Sumpit dan Sinyal Asap di Tengah Kompetisi Kuliner Rahasia",
+      "path": "chatgpt/benda/Sumpit/sumpit-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.406570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sirkus.md",
+      "title": "Sumpit Ajaib di Tengah Kekacauan Sirkus",
+      "path": "chatgpt/benda/Sumpit/sumpit-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.407840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sistem-operasi-DOS.md",
+      "title": "Operasi DOS dan Sumpit: Sebuah Kombinasi Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.407840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sketsa-wajah.md",
+      "title": "Sketsa Wajah di Balik Sumpit yang Hilang",
+      "path": "chatgpt/benda/Sumpit/sumpit-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.408933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-skripsi-mahasiswa.md",
+      "title": "Sumpit, Skripsi, dan Sebuah Insiden yang Tak Terduga di Kantin Kampus",
+      "path": "chatgpt/benda/Sumpit/sumpit-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.408933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Sumpit yang Gagal Tapi Mengguncang Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.409996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sound-effects.md",
+      "title": "Kompetisi Sumpit Terhebat yang Pernah Ada",
+      "path": "chatgpt/benda/Sumpit/sumpit-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.410489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-spidol-warna.md",
+      "title": "Sekolah Sumpit Multiguna dan Spidol Warna Warisan Kakek Tua",
+      "path": "chatgpt/benda/Sumpit/sumpit-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.411087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur yang Berujung Kompetisi Sumpit Nasional",
+      "path": "chatgpt/benda/Sumpit/sumpit-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.411655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Sumpit dan Sapi Lapar di Kebun Bambu",
+      "path": "chatgpt/benda/Sumpit/sumpit-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.411655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-suara-bising.md",
+      "title": "Kelas Musik dan Seni Bela Diri dalam Restoran Sushi",
+      "path": "chatgpt/benda/Sumpit/sumpit-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.411655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-suara-jangkrik.md",
+      "title": "Kompetisi Sumpit Tercepat di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.413242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-sumber-energi.md",
+      "title": "Masalah Energi dan Sumpit Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Sumpit/sumpit-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.414243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-sungai.md",
+      "title": "Operasi Penyelamatan Nasi Goreng di Sungai Tengah Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.415334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-sunyi-senyap.md",
+      "title": "Misteri Restoran Hening dan Sumpit yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.416694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-supermarket.md",
+      "title": "Ketika Sumpit Menyelamatkan Diskon Supermarket",
+      "path": "chatgpt/benda/Sumpit/sumpit-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.416694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-supernova-bintang.md",
+      "title": "Sumpit dan Supernova: Sebuah Kompetisi Kuliner Kosmis",
+      "path": "chatgpt/benda/Sumpit/sumpit-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.417710+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-surat-dalam-botol.md",
+      "title": "Sumpit Penyelamat di Tengah Lautan Masalah",
+      "path": "chatgpt/benda/Sumpit/sumpit-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.418759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-surplus-panen.md",
+      "title": "Kompetisi Sumpit dan Krisis Labu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.419416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-suvenir-wisata.md",
+      "title": "Kompetisi Sumpit di Festival Suvenir Wisata",
+      "path": "chatgpt/benda/Sumpit/sumpit-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.419933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-taman-bunga-liar.md",
+      "title": "Festival Sumpit di Taman Bunga Liar",
+      "path": "chatgpt/benda/Sumpit/sumpit-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.420451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tambak-ikan.md",
+      "title": "Rahasia Tambak dan Sumpit Serba Guna",
+      "path": "chatgpt/benda/Sumpit/sumpit-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.420451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tanaman-karnivora.md",
+      "title": "Sumpit, Tanaman Karnivora, dan Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.420451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tanaman-langka.md",
+      "title": "Operasi Sumpit di Tengah Kebun Botani",
+      "path": "chatgpt/benda/Sumpit/sumpit-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.422044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kompetisi Sumpit dan Kubis Super",
+      "path": "chatgpt/benda/Sumpit/sumpit-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.422044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tanda-baca-tambahan.md",
+      "title": "Perebutan Sumpit dan Konspirasi Tanda Baca",
+      "path": "chatgpt/benda/Sumpit/sumpit-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.422974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tanda-tangan.md",
+      "title": "Restoran Sumpit Kontrak Abadi",
+      "path": "chatgpt/benda/Sumpit/sumpit-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.422974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tarian-hujan.md",
+      "title": "Restoran Fusion dan Ritual Tarian Hujan",
+      "path": "chatgpt/benda/Sumpit/sumpit-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.423885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tas-belanja.md",
+      "title": "Sumpit Misterius di Toko Serba Murah",
+      "path": "chatgpt/benda/Sumpit/sumpit-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.423885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tata-bahasa.md",
+      "title": "Klub Sumpit dan Tanda Baca",
+      "path": "chatgpt/benda/Sumpit/sumpit-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.424835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-teka-teki.md",
+      "title": "Misteri Sumpit Terakhir di Restoran Naga Jingga",
+      "path": "chatgpt/benda/Sumpit/sumpit-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.424835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-telegram.md",
+      "title": "Kejutan Restoran dan Telegram Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.424835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-telepati.md",
+      "title": "Klub Telepati dan Sumpit Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.426318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-telur-mata-sapi.md",
+      "title": "Sumpit, Telur Mata Sapi, dan Konferensi Kuliner yang Hampir Membakar Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.426919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tenaga-nuklir.md",
+      "title": "Akademi Sumpit Nuklir dan Petualangan Kuliner yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Sumpit/sumpit-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.426919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-teropong.md",
+      "title": "Operasi Rahasia di Balik Mangkuk Bakso",
+      "path": "chatgpt/benda/Sumpit/sumpit-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.427823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tersandung.md",
+      "title": "Petualangan Sumpit Misterius di Restoran Miring",
+      "path": "chatgpt/benda/Sumpit/sumpit-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.428383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tidur.md",
+      "title": "Sekolah Tidur Internasional dan Sumpit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Sumpit/sumpit-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.428383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-toko-buku-loak.md",
+      "title": "Petualangan Sumpit dan Rahasia Toko Buku Loak",
+      "path": "chatgpt/benda/Sumpit/sumpit-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.428383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tokoh-figuran.md",
+      "title": "Petualangan Sumpit dan Figuran yang Tak Terduga",
+      "path": "chatgpt/benda/Sumpit/sumpit-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.429385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sumpit Setuju dan Aplikasi yang Membuat Orang Bingung",
+      "path": "chatgpt/benda/Sumpit/sumpit-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.429385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-traktiran.md",
+      "title": "Traktiran yang Berakhir dengan Perang Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.430588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-traktor.md",
+      "title": "Lomba Sumpit Traktor di Tengah Ladang",
+      "path": "chatgpt/benda/Sumpit/sumpit-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.430588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-trenggiling.md",
+      "title": "Kompetisi Kuliner Trenggiling dan Seni Sumpit",
+      "path": "chatgpt/benda/Sumpit/sumpit-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.430588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-tulisan-sandi.md",
+      "title": "Sumpit Sandi dan Restoran Terlarang",
+      "path": "chatgpt/benda/Sumpit/sumpit-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.431891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-turis-dari-planet-lain.md",
+      "title": "Misteri Sumpit dan Turis Antarplanet",
+      "path": "chatgpt/benda/Sumpit/sumpit-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.432302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-udara-pegunungan.md",
+      "title": "Misteri Kompetisi Sumpit di Puncak Gunung",
+      "path": "chatgpt/benda/Sumpit/sumpit-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.433497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-ukiran-tangan.md",
+      "title": "Pengukir Sumpit dan Misteri Restoran Lintang Tiga",
+      "path": "chatgpt/benda/Sumpit/sumpit-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.433497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-vampir.md",
+      "title": "Sumpit dan Vampir di Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Sumpit/sumpit-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.434509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-vitamin-C.md",
+      "title": "Rahasia Keseimbangan Sumpit dan Vitamin C",
+      "path": "chatgpt/benda/Sumpit/sumpit-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.435522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-waktu.md",
+      "title": "Sumpit Waktu dan Kompetisi yang Membingungkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.435522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-warung-pojok.md",
+      "title": "Misteri Sumpit dan Warung Pojok",
+      "path": "chatgpt/benda/Sumpit/sumpit-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.435522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Gelap dan Sumpit Misterius",
+      "path": "chatgpt/benda/Sumpit/sumpit-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.436989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-wisata-alam.md",
+      "title": "Sumpit Misterius dan Wisata Alam yang Memusingkan",
+      "path": "chatgpt/benda/Sumpit/sumpit-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.436989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-wisata-kota.md",
+      "title": "Petualangan Turis dan Sumpit Takdir",
+      "path": "chatgpt/benda/Sumpit/sumpit-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.437946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sumpit-zebra.md",
+      "title": "Misteri Sumpit dan Zebra dalam Kompetisi Kuliner Kota",
+      "path": "chatgpt/benda/Sumpit/sumpit-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.438428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sumpit-zombie.md",
+      "title": "Restoran Sushi Akhir Zaman",
+      "path": "chatgpt/benda/Sumpit/sumpit-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:00.438986+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1697,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1697,
+  "lastUpdated": "2025-05-09T03:24:13.598304+00:00"
+}

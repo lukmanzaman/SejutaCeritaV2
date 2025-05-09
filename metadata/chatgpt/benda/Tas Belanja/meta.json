@@ -1,0 +1,3512 @@
+{
+  "name": "Tas Belanja",
+  "path": "chatgpt/benda/Tas Belanja",
+  "files": [
+    {
+      "name": "tas-belanja-Ayam.md",
+      "title": "Tas Belanja Ayam dan Misteri di Toko Kelontong",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.909310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Balon-Udara.md",
+      "title": "Petualangan Tas Belanja di Balon Udara",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.909310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Ban-Bekas.md",
+      "title": "Ban Bekas dan Tas Belanja yang Mengubah Takdir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.911173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Bantal-Guling.md",
+      "title": "Tas Belanja dan Bantal Guling yang Memicu Perdebatan Filsafat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.911668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Batu-Bata.md",
+      "title": "Tas Belanja dan Batu Bata Sebagai Senjata Peradaban",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.912205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Bawang-Putih.md",
+      "title": "Tas Belanja Ajaib dan Konspirasi Bawang Putih",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.912716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Bebek.md",
+      "title": "Konspirasi Tas Belanja dan Bebek di Tengah Kota",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.913197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Beras.md",
+      "title": "Beras, Tas Belanja, dan Misteri di Toko Kelontong Luar Biasa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.913197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Tas Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.914199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Buku-Catatan.md",
+      "title": "Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.914199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Bunga-Mawar.md",
+      "title": "Mawar Merah di Tas Belanja Hijau",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.914199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Cendol.md",
+      "title": "Sore yang Membingungkan di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.915474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Cermin.md",
+      "title": "Tas Belanja yang Mengguncang Pasar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.915474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Cokelat-Batangan.md",
+      "title": "Ketika Tas Belanja Menjadi Alibi dan Cokelat Batangan Adalah Bukti",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.916544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.917061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Penata Gaya Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.917598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Donat.md",
+      "title": "Tas Belanja dan Donat yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.918290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Drama-Radio.md",
+      "title": "Tas Belanja Rahasia di Tengah Drama Radio",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.918290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Ember-air.md",
+      "title": "Strategi Ember dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.918290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Gamelan.md",
+      "title": "Misteri Tas Belanja dan Gamelan yang Memikat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.919478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Gelas.md",
+      "title": "Misi Rahasia Tas Belanja dan Gelas yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.920094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Gudang.md",
+      "title": "Gudang Misterius dan Tas Belanja yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.920578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Halaman-rumah.md",
+      "title": "Halaman Rumah yang Dirancang untuk Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.921071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Ikan-tuna.md",
+      "title": "Perjalanan Epik Tas Belanja dan Ikan Tuna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.922332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Jalan-Setapak.md",
+      "title": "Misteri Tas Belanja di Jalan Setapak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.922332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Jam-Dinding.md",
+      "title": "Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.922332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Jendela.md",
+      "title": "Tas Belanja dan Jendela yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.923481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Jeruk.md",
+      "title": "Perjalanan Epik Tas Belanja dan Jeruk",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.924230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kacang.md",
+      "title": "Tas Belanja dan Misteri Kacang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.924712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kalkulator.md",
+      "title": "Kalkulator dan Tas Belanja yang Menyusun Rencana Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.925179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kambing.md",
+      "title": "Tas Belanja Misterius dan Kambing yang Salah Paham",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.925646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kasur.md",
+      "title": "Tas Belanja, Kasur, dan Misteri Cuci Gudang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.926119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kebun-binatang.md",
+      "title": "Tas Belanja Misterius dan Pengunjung yang Malang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.926119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Keju.md",
+      "title": "Tas Belanja, Keju, dan Konspirasi di Supermarket 24 Jam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.926119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kendi-Tanah-Liat.md",
+      "title": "Misteri di Balik Festival Kendi dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.927697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kentang-Goreng.md",
+      "title": "Tas Belanja yang Mengubah Dunia Kentang Goreng",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.927697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kerajinan-tangan.md",
+      "title": "Petualangan Seorang Ahli Tas Belanja dan Rantai Kesialan Rajutan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.928717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Keranjang.md",
+      "title": "Revolusi Tas Belanja di Gang 13",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.928717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kereta-Api.md",
+      "title": "Misteri Tas Belanja di Tengah Perjalanan Kereta Api",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.929661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kertas.md",
+      "title": "Misteri Tas Belanja dan Kertas Terlarang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.929661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Kipas-Angin.md",
+      "title": "Tas Belanja dan Misteri Angin yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.930620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kopi-Bubuk.md",
+      "title": "Misteri Tas Belanja dan Kopi Bubuk yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.930620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Korek-Api.md",
+      "title": "Tas Belanja dan Korek Api di Tengah Misi Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.930620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kue-lebaran.md",
+      "title": "Misteri Tas Belanja dan Kue Lebaran",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.932023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Kunci-Gembok.md",
+      "title": "Misteri di Balik Tas Belanja dan Kunci Gembok",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.933120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Lampu-Minyak.md",
+      "title": "Ketika Tas Belanja Bertemu Lampu Minyak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.934266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Lem-Uhu.md",
+      "title": "Misi Tas Belanja dan Lem Uhu: Antara Konsistensi dan Kekacauan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.934266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Lilin.md",
+      "title": "Tas Belanja dan Lilin dalam Misi Rahasia Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.935313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Lonceng.md",
+      "title": "Tas Belanja dan Misteri Lonceng di Pasar Senin",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.935313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Madu-Murni.md",
+      "title": "Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.936351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Mainan-Anak-anak.md",
+      "title": "Tas Belanja Misterius dan Revolusi Mainan Anak-Anak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.936351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Mangga.md",
+      "title": "Operasi Tas Belanja dan Mangga yang Terselubung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.937379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Meja.md",
+      "title": "Persekongkolan Tas Belanja dan Meja di Balik Diskon Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.937822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Menu-sarapan.md",
+      "title": "Misteri Omelet dan Tas Belanja Bermotif Alpukat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.937822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Mie-Instan.md",
+      "title": "Mie Instan dan Tas Belanja dalam Petualangan Pasar yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.938826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Nanas-Kaleng.md",
+      "title": "Misteri Tas Belanja dan Konspirasi Nanas Kaleng",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.938826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Nyamuk.md",
+      "title": "Tas Belanja dan Nyamuk dalam Misi yang Tidak Mungkin",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.939830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Obeng.md",
+      "title": "Misteri Tas Belanja dan Obeng Tersesat di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.939830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Oreo.md",
+      "title": "Misteri Tas Belanja dan Teori Konspirasi Oreo",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.939830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Pakan-Ternak.md",
+      "title": "Tas Belanja yang Membawa Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.941115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Paku.md",
+      "title": "Tas Belanja dan Paku: Kronik Keabsurdan di Toko Perabot",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.941115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Panci.md",
+      "title": "Konspirasi Tas Belanja dan Panci di Pasar Minggu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.941115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Patung.md",
+      "title": "Misteri Patung dan Tas Belanja yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.942615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Pelelangan.md",
+      "title": "Tas Belanja Misterius di Balik Lelang Amal",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.942615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Permen-Karet.md",
+      "title": "Tas Belanja dan Misteri Permen Karet yang Menempel",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.943742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Piring.md",
+      "title": "Tas Belanja yang Menjadi Kunci Hidup dan Mati",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.943742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Pisang.md",
+      "title": "Misteri Tas Belanja dan Pisang yang Salah Tempat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.944744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Pohon-kelapa.md",
+      "title": "Tas Belanja dan Pohon Kelapa dalam Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.945106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Roti-Bakar.md",
+      "title": "Tas Belanja Berisi Roti Bakar dan Misteri yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.945106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Roti-Tawar.md",
+      "title": "Misteri Tas Belanja dan Roti Tawar yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.946108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Sabun.md",
+      "title": "Tas Belanja Sabun dan Sekolah Kebersihan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.946108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Sandal-Jepit.md",
+      "title": "Rahasia di Balik Tas Belanja dan Sandal Jepit",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.947208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sapi.md",
+      "title": "Tas Belanja dan Sapi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.947761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Sapu-Lidi.md",
+      "title": "Tas Belanja dan Sapu Lidi dalam Misi Penyelamatan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.947761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Selai-Kacang.md",
+      "title": "Penemuan Fenomenal di Lorong Tiga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.948705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Selang-Air.md",
+      "title": "Misi Rahasia Tas Belanja dan Selang Air",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.949463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Semangka.md",
+      "title": "Petualangan Tas Belanja dan Semangka yang Tak Direncanakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.950024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sendok-garpu.md",
+      "title": "Perburuan Sendok Garpu di Tengah Pasar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.950024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Sepatu.md",
+      "title": "Sepatu yang Membawa Rencana Aneh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.951213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Setrika.md",
+      "title": "Petualangan Tas Belanja dan Setrika di Pusat Kebugaran",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.951213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sikat-Gigi.md",
+      "title": "Hari yang Aneh di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.952273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sisir.md",
+      "title": "Misteri Tas Belanja dan Sisir di Outlet Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.952713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Sofa.md",
+      "title": "Perburuan Sofa dan Tas Belanja yang Epik di Toko Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.953251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sosis.md",
+      "title": "Ketika Tas Belanja dan Sosis Membentuk Aliansi yang Aneh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.953251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Sprei.md",
+      "title": "Misteri Sprei yang Hilang di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.954163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Susu-Kaleng.md",
+      "title": "Tas Belanja dan Susu Kaleng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.954163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Tanaman-hias.md",
+      "title": "Misteri Tas Belanja dan Tanaman Hias",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.954163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Tas-Sekolah.md",
+      "title": "Tas Tas yang Menyatukan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.955165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Teh-Hijau.md",
+      "title": "Teori Konspirasi di Balik Tas Belanja dan Teh Hijau",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.955165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Telur-Asin.md",
+      "title": "Operasi Konspirasi Telur Asin dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.956469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Tempe-Bacem.md",
+      "title": "Tas Belanja yang Menyembunyikan Tempe Bacem",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.956817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Terompet.md",
+      "title": "Konspirasi Tas Belanja dan Terompet yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.956817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Topi-Jerami.md",
+      "title": "Tas Belanja dan Topi Jerami dalam Sebuah Petualangan Pasar yang Tidak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.957774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Uang-receh.md",
+      "title": "Tas Belanja dan Konspirasi Uang Receh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.958311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Udang-Goreng.md",
+      "title": "Strategi Udang Goreng di Pasar Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.958812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-Wortel.md",
+      "title": "Kejahatan Wortel di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.959301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-Yoghurt.md",
+      "title": "Yoghurt, Tas Belanja, dan Sebuah Drama di Antara Rak Yogurt Rasa Kiwi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.959301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-action-figure.md",
+      "title": "Misi Rahasia di Balik Kasir Mini-Market",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.960302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-akrobat.md",
+      "title": "Tas Belanja, Akrobat, dan Filosofi Diskon 70%",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.960302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-akuarium.md",
+      "title": "Misteri Tas Belanja dan Akuarium di Toko Serba Salah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.960302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-album-foto.md",
+      "title": "Tas Belanja Rahasia dan Album Foto Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.961647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-alien-miskroskopis.md",
+      "title": "Tas Belanja dan Invasi Alien yang Tak Terlihat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.961647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-alternatif-dari-internet.md",
+      "title": "Revolusi Tas Belanja dan Kematian Internet",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.962890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-alun-alun.md",
+      "title": "Misteri Tas Belanja di Alun-Alun Kota",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.963303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-alur-cerita.md",
+      "title": "Sebuah Tas Belanja dan Konspirasi di Balik Diskon 90 Persen",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.963880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-anggota-DPR.md",
+      "title": "Tas Belanja Misterius dan Anggota DPR",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.963880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-angin-ribut.md",
+      "title": "Tas Belanja Misterius di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.963880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-angin.md",
+      "title": "Angin Perkasa dan Tas Belanja yang Terlupakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.964882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-anjing-laut.md",
+      "title": "Perburuan Tas Belanja di Tepi Laut",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.964882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-arsip-digital.md",
+      "title": "Tas Belanja Yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.964882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-arsip-rahasia.md",
+      "title": "Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.966590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-asam-cuka.md",
+      "title": "Tas Belanja Misterius dan Misi Asam Cuka",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.966590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-asuransi-yang-tidak-umum.md",
+      "title": "Tas Belanja dan Asuransi Kehilangan yang Aneh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.967531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-audisi-superhero.md",
+      "title": "Drama Tas Belanja dan Kompetisi Superhero",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.968088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-awan-mendung.md",
+      "title": "Tas Belanja dan Awan Mendung yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.968088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ayam-goreng.md",
+      "title": "Kampanye Tas Belanja dan Ayam Goreng",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.968088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-badai-salju.md",
+      "title": "Badai Salju di Supermarket yang Tidak Pernah Menutup Pintu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.969091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bajak-laut.md",
+      "title": "Petualangan Tas Belanja dan Kapal Bajak Laut di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.969091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-baju-baru.md",
+      "title": "Petualangan Tas Belanja dan Baju Baru di Tengah Kekacauan Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.970384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-baju-bekas.md",
+      "title": "Tas Belanja dan Kutukan Baju Bekas",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.970734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-baju-hazmat.md",
+      "title": "Operasi Rutin di Pasar Hazmat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.970734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bakso.md",
+      "title": "Tas Belanja Yang Menyelamatkan Dunia (Dari Bakso)",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.970734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-balsem-gosok.md",
+      "title": "Ketika Tas Belanja dan Balsem Gosok Menyelamatkan Kampung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.971736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-banjir.md",
+      "title": "Tas Belanja dan Banjir yang Mengubah Hidup Tukang Fotokopi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.972502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Tas Belanja dan Keajaiban Barang Tak Berguna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.972502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-barang-retro.md",
+      "title": "Pernikahan Rahasia di Antara Tas Belanja dan Barang Retro",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.972502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-barang-teraneh-yang-dijual-online.md",
+      "title": "Tas Belanja Misterius dan Keajaiban Toko Online",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.973976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bayangan.md",
+      "title": "Bayangan Misterius dan Tas Belanja yang Membawa Masalah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.973976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bedak-talkum.md",
+      "title": "Operasi Rahasia Bedak Talkum dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.975098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bekal-makanan.md",
+      "title": "Peradaban Tas Belanja yang Nyaris Mengubah Dunia Kantoran",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.976014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bekal-piknik.md",
+      "title": "Piknik Tersesat di Tengah Kota",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.976574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-belalang.md",
+      "title": "Tas Belanja yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.977080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-belanja-bulanan.md",
+      "title": "Rahasia Besar di Balik Tas Belanja Ekstra Jumbo",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.977080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-benda-luar-angkasa-supermassive.md",
+      "title": "Pengembalian Tas Belanja di Toko Galaksi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.977080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-berenang.md",
+      "title": "Tas Belanja Berpadu dengan Keajaiban Kolam Renang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.978491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-berita-dunia.md",
+      "title": "Tas Belanja dan Konspirasi Berita Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.978491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-berjalan-mundur.md",
+      "title": "Tas Belanja dan Seni Berjalan Mundur",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.978491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-berkedip.md",
+      "title": "Misteri Kedipan dan Tas Belanja Berlapis Mitos",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.979854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-berkemah.md",
+      "title": "Tas Belanja yang Menyelamatkan Perkemahan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.980330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-berkeringat.md",
+      "title": "Petualangan Berkeringat di Pasar Super",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.980330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-berlari.md",
+      "title": "Tas Belanja dan Pelarian Penuh Drama di Toko Serba Ada",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.981227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bernyanyi.md",
+      "title": "Pertemuan Rahasia Klub Tas Belanja Bernyanyi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.981227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bersih-bersih-mingguan.md",
+      "title": "Dilema Minggu Pagi dan Tas Belanja yang Terlalu Mengerti",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.982161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bersin.md",
+      "title": "Tas Belanja yang Memicu Hiperbola Bersin di Ruang Publik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.982161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-beruang.md",
+      "title": "Perburuan Tas Belanja di Hutan Beruang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.982161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bicara-cepat.md",
+      "title": "Tas Belanja dan Kecepatan Bicara di Balik Kekacauan Pasar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.983558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bintang-jatuh.md",
+      "title": "Tas Belanja dan Kejadian Kosmik yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.983558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bintang-laut.md",
+      "title": "Misteri Tas Belanja dan Bintang Laut yang Tak Disangka-Sangka",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.983558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-biografi.md",
+      "title": "Tas Belanja dan Warisan Sebuah Kehidupan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.984944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bioluminescence.md",
+      "title": "Misteri Tas Belanja Glowing di Mal Tengah Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.984944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-biskuit.md",
+      "title": "Tas Belanja Misterius dan Biskuit yang Terlalu Banyak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.985751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bisnis-kripto-abal-abal.md",
+      "title": "Petualangan Tas Belanja dan Kerajaan Kripto Palsu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.985751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bola-plastik.md",
+      "title": "Tas Belanja dan Bola Plastik: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.985751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-bonus-pembelian.md",
+      "title": "Tas Belanja Keberuntungan dan Bonus Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.987087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-buah-ara.md",
+      "title": "Operasi Rahasia Buah Ara di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.987087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-buah-labu.md",
+      "title": "Petualangan Labu di Supermarket yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.988089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-buah-segar.md",
+      "title": "Kejadian di Pasar: Tas Belanja dan Konspirasi Jeruk",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.988089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-budaya-amerika-americana.md",
+      "title": "Kejadian Aneh di Festival Tas Belanja Amerika",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.989327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-budaya-jepang.md",
+      "title": "Petualangan Tas Belanja di Festival Obon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.989784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-budaya-mesir-kuno.md",
+      "title": "Misteri Tas Belanja Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.989784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-budaya-mesopotamia-kuno.md",
+      "title": "Tas Belanja dan Rahasia Mesopotamia Kuno",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.990677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-budaya-viking.md",
+      "title": "Tas Belanja dan Rahasia Viking Modern",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.990677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ajaib untuk Tas Belanja Multifungsi dan Dilema Eksistensi Pemakaiannya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.991580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-bulan-purnama.md",
+      "title": "Bulan Purnama dan Tas Belanja di Tengah Kekacauan Kota Kecil",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.992087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-burung-bangau.md",
+      "title": "Petualangan Komedi di Pasar Malam dan Rawa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.992087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-burung-merak.md",
+      "title": "Perburuan Tas Belanja yang Hilang di Taman Burung Merak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.992087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-burung-merpati-pos.md",
+      "title": "Operasi Tas Belanja dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.993331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-burung-pemakan-bangkai.md",
+      "title": "Perburuan Tas Belanja dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.993331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-burung-unta.md",
+      "title": "Burung Unta dan Tas Belanja yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.993331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-cabai.md",
+      "title": "Tas Belanja, Cabai, dan Konspirasi Pasar Swalya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.994825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-catatan-kecil.md",
+      "title": "Masalah Tas Belanja yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.995448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-cegukan.md",
+      "title": "Petaka Tas Belanja di Tengah Cegukan Tak Terhenti",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.995448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Tas Belanja dan Pencarian Diskon Abadi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.996383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-cerita-pendek.md",
+      "title": "Tas Belanja dan Konspirasi Rahasia Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.996383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-cerobong-asap.md",
+      "title": "Komedi Asap dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.997394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-daging-sapi-wagyu-termahal.md",
+      "title": "Tas Belanja dan Wagyu yang Menguji Moralitas",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.997394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-danau.md",
+      "title": "Misteri Danau dan Tas Belanja dengan Pemilik yang Aneh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.997394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-daur-ulang.md",
+      "title": "Rahasia Besar di Balik Tas Belanja Ramah Lingkungan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.998829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-desain-font.md",
+      "title": "Tas Belanja Helvetica dan Misteri Huruf yang Hilang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.998829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-desain-logo.md",
+      "title": "Persekongkolan Tas Belanja dan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.999993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-dinding-tembok.md",
+      "title": "Tas Belanja dan Misteri Tembok yang Menghalangi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.999993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-donasisumbangan.md",
+      "title": "Operasi Tas Belanja Amal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.999993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-dosen-filsafat.md",
+      "title": "Tas Belanja dan Seminar Filsafat yang Terganggu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.001320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-drama-berseri.md",
+      "title": "Fiksi Tas Belanja dan Drama yang Mengguncang Dunia Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.002090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-drama-sekolah.md",
+      "title": "Tas Belanja Misterius dan Drama Sekolah Terbesar Tahun Ini",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.002598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-drum-alat-musik.md",
+      "title": "Tas Belanja, Drum, dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.002598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ekonomi-global.md",
+      "title": "Tas Belanja dan Ekonomi Global dalam Petualangan Absurd",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.002598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-ensiklopedia.md",
+      "title": "Tas Belanja dan Ensiklopedia yang Membawa Bencana",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.003868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-es-krim.md",
+      "title": "Kejadian Luar Biasa di Supermarket Saat Musim Panas",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.003868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-es-teh.md",
+      "title": "Tas Belanja Misterius dan Es Teh yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.004871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-etalase-toko.md",
+      "title": "Etalase Toko dan Tas Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.005486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-fairytaledongeng.md",
+      "title": "Tas Belanja dan Rahasia Kerajaan Sepatu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.005486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-fans-club.md",
+      "title": "Klub Tas Belanja dan Misteri Loyalitas yang Hilang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.005486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-fenomena-pasang-surut.md",
+      "title": "Pasang Surut Tas Belanja dan Misteri Laut Pasir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.006932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-film-berbiaya-murah.md",
+      "title": "Misi Rahasia di Balik Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.006932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-film-kartun.md",
+      "title": "Tas Belanja dan Rahasia di Balik Film Kartun",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.006932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-firaun-mesir.md",
+      "title": "Misteri Firaun dan Tas Belanja yang Terlupakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.008525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-fosil.md",
+      "title": "Ketika Tas Belanja Menemukan Masa Lalu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.008525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-funitur-jenis-baru.md",
+      "title": "Revolusi Tas Belanja dan Furnitur Kertas Lipat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.009529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-galaksi-bintang.md",
+      "title": "Bintang di Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.009529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-game-komputer.md",
+      "title": "Tas Belanja dan Keajaiban Level 99",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.010534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gang-kecil.md",
+      "title": "Tas Belanja dan Gang Kecil yang Terkenal Akan Keabsurdannya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.011899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-garam-himalaya.md",
+      "title": "Misteri Tas Belanja Berisi Garam Himalaya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.012907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gas-mulia.md",
+      "title": "Petualangan Toko Serba Ada dan Gas Mulia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.012907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gaun-malam.md",
+      "title": "Kesalahpahaman Elegan di Gala Amal",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.014004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gaya-hidup-alternatif.md",
+      "title": "Tas Belanja dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.014004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gaya-potongan-rambut.md",
+      "title": "Misteri Tas Belanja dan Potongan Rambut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.015013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gedung-bertingkat.md",
+      "title": "Tas Belanja dan Gedung Bertingkat yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.016022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gelembung-sabun.md",
+      "title": "Konspirasi Tas Belanja dan Gelembung Sabun",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.016022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-geografi.md",
+      "title": "Perjalanan Tas Belanja yang Menentukan Batas Negara",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.017035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gerakan-lambat.md",
+      "title": "Tas Belanja, Gerakan Lambat, dan Misteri Kecepatan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.017035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gerhana-bulan.md",
+      "title": "Tas Belanja Misterius di Malam Gerhana",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.018127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gerimis.md",
+      "title": "Pertemuan Ajaib di Toko Kelontong Saat Hujan Gerimis",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.019136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gitar.md",
+      "title": "Konspirasi Gitar di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.019136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kejadian Aneh di Turnamen Golf dan Tas Belanja Ajaib",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.020142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-gosip-selebriti.md",
+      "title": "Rahasia Tas Belanja dan Skandal Daun Bawang Artis",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.020142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-gunung-berapi.md",
+      "title": "Strategi Belanja di Lereng Merapi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.021151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-halilintar.md",
+      "title": "Tas Belanja yang Memburu Halilintar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.021151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-halte-bus.md",
+      "title": "Halte Bus dan Tas Belanja yang Menyelamatkan Reputasi Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.022239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-hantu.md",
+      "title": "Hantu Tas Belanja dan Klub Diskon yang Mistis",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.022239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-harapan.md",
+      "title": "Tas Belanja yang Dipenuhi Harapan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.023249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-harmonika.md",
+      "title": "Konser Impromptu di Toko Kelontong",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.024258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-harta-karun.md",
+      "title": "Perburuan Harta Karun di Supermarket Pasar Grosir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.024258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-helm.md",
+      "title": "Helm dan Tas Belanja yang Mengubah Dunia (Hampir)",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.025265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-hewan-purba.md",
+      "title": "Dilema Evolusi di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.025265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-hujan-es.md",
+      "title": "Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.026374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-hukum-fisika.md",
+      "title": "Tas Belanja dan Hukum Gravitasi yang Janggal",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.026374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.027445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-hutan-lebat.md",
+      "title": "Tas Belanja yang Menjadi Penyelamat Ekspedisi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.028453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-hutan-yang-lebat.md",
+      "title": "Tas Belanja dan Misteri di Hutan Lebat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.028453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ikan-asin.md",
+      "title": "Tas Belanja dengan Aroma Mencurigakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.029458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ikan-hias.md",
+      "title": "Kejadian Ikan Hias di Kantong Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.029458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-ikan-hiu.md",
+      "title": "Tas Belanja dan Seekor Hiu yang Pencemburu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.030520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ikan-mas.md",
+      "title": "Tas Belanja, Ikan Mas, dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.030520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-isi-dompet.md",
+      "title": "Tas Belanja dan Teori Konspirasi Celah Dompet",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.031538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-isi-kulkas.md",
+      "title": "Misteri Tas Belanja dan Kulkas yang Tidak Pernah Penuh",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.032779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-isyarat-tangan.md",
+      "title": "Tas Belanja dan Konferensi Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.032779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-iuran-warga.md",
+      "title": "Tas Belanja dan Masalah Iuran yang Menggelikan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.032779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-jalan-buntu.md",
+      "title": "Petualangan Tas Belanja di Jalan Buntu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.033780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-jasa-pencucian.md",
+      "title": "Tas Belanja dan Jasa Pencucian yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.033780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-jejak-kaki.md",
+      "title": "Jejak Misterius di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.035098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-joged-dangdut.md",
+      "title": "Tas Belanja dan Joged Dangdut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.035098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-junk-food.md",
+      "title": "Revolusi Supermarket dan Tas Belanja dengan Misi Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.036115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kabut-tebal.md",
+      "title": "Misteri Tas Belanja di Tengah Kabut",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.036115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kacamata-baca.md",
+      "title": "Petualangan Kacamata dan Tas Belanja di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.037167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kacamata.md",
+      "title": "Misteri Tas Belanja dan Kacamata yang Terlalu Tajam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.037167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kaligrafi.md",
+      "title": "Tas Belanja Rahasia dan Seni Kaligrafi yang Melelahkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.038335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kamus.md",
+      "title": "Tas Belanja, Kamus, dan Masalah yang Tak Terduga di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.038335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kantin-sekolah.md",
+      "title": "Kantin yang Membutuhkan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.038335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kantong-baju.md",
+      "title": "Petualangan Kantong Baju dan Tas Belanja di Pasar Besar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.039775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kapal-karam.md",
+      "title": "Kapal Karam dan Tas Belanja yang Bukan Pilihan Bijak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.039775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kapal-pesiar.md",
+      "title": "Petualangan Tas Belanja di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.040835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kapal-selam.md",
+      "title": "Misi Belanja dan Kapal Selam yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.040835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-karakter-NPC.md",
+      "title": "Misteri Tas Belanja dan NPC yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.041923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kaset-pita.md",
+      "title": "Tas Belanja dan Kaset Pita dalam Konspirasi Minimarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.041923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-keadaan-distopia.md",
+      "title": "Revolusi Nyata di Balik Tas Belanja Plastik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.043168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-keadaan-utopia.md",
+      "title": "Tas Belanja dan Kota Utama yang Luar Biasa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.043168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kebahagiaan.md",
+      "title": "Tas Belanja Sejuta Kebahagiaan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.044172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kebijakan-pajak-baru.md",
+      "title": "Revolusi Plastik di Toko Serba Ada",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.044172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kebingungan.md",
+      "title": "Petualangan Tas Belanja yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.044172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kebosanan.md",
+      "title": "Rahasia Tas Belanja dan Revolusi Kebosanan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.045601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kebun-sayur.md",
+      "title": "Kebun Sayur dan Tas Belanja Berteknologi Tinggi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.045601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kecambah.md",
+      "title": "Tas Belanja Misterius dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.046877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kedinginan.md",
+      "title": "Tas Belanja dan Strategi Bertahan Hidup Musim Dingin",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.046877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kegalauan.md",
+      "title": "Tas Belanja dan Kegalauan di Hari yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.047880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kegiatan-merambah-pantai.md",
+      "title": "Tas Belanja dan Rahasia Kuno di Pantai Pasir Hitam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.047880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kehabisan-persediaan.md",
+      "title": "Tas Belanja, Listrik Padam, dan Kacang Kaleng yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.047880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kehausan.md",
+      "title": "Perjalanan Epik Tas Belanja dan Kehausan Tak Berujung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.049299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kehidupan-santai.md",
+      "title": "Strategi Epik Tas Belanja dan Filosofi Kemalasan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.049299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kekenyangan.md",
+      "title": "Tas Belanja dan Konspirasi Kekenyangan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.050302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kelaparan.md",
+      "title": "Misi Epik Memperjuangkan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.050302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kelelawar.md",
+      "title": "Tas Belanja dan Kelelawar dalam Kekacauan Pasar Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.050302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kelomanghermit-crab.md",
+      "title": "Tas Belanja dan Revolusi Kelomang: Sebuah Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.051703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kendang-alat-musik.md",
+      "title": "Tas Belanja dan Kendang di Tengah Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.051703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kepanasan.md",
+      "title": "Tas Belanja yang Menguji Kesabaran di Tengah Kepanasan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.051703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kepiting.md",
+      "title": "Kepiting, Tas Belanja, dan Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.053089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Tas Belanja dan Kerang yang Tidak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.053089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-keripik.md",
+      "title": "Tas Belanja dan Keripik di Tengah Kekacauan Logistik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.054093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kerupuk.md",
+      "title": "Misteri Kerupuk yang Menghilang dalam Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.054093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kesepian.md",
+      "title": "Kisah Tas Belanja dan Klub Kesepian",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.055122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kisah-petualangan.md",
+      "title": "Petualangan Tas Belanja dan Pencarian Toko Mitos",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.055122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Tas Belanja Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.056188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-koboi.md",
+      "title": "Koboi Belanja dan Keajaiban Tas Jumbo",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.056188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-koleksi-perangko.md",
+      "title": "Tas Belanja dan Perangko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.057192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kombinasi-warna.md",
+      "title": "Sebuah Catatan tentang Tas Belanja yang Menentukan Takdir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.058351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-komputer-kuantum.md",
+      "title": "Lembaga Penelitian Tas Belanja dan Komputer Kuantum",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.059460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kopi-instan.md",
+      "title": "Tas Belanja dan Kopi Instan: Petualangan di Pasar Minggu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.060466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kosmetik.md",
+      "title": "Tas Belanja yang Berisi Lebih dari Sekadar Kosmetik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.060466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kota-bawah-tanah.md",
+      "title": "Tas Belanja dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.066547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kriteria-barang-mewah.md",
+      "title": "Tas Belanja dan Standar Kemewahan yang Menyulitkan Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.068723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kuda-terbang.md",
+      "title": "Tas Belanja dan Kuda Terbang di Kota yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.068723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kuliner-ekstrim.md",
+      "title": "Tas Belanja dan Kompetisi Kuliner Paling Ekstrim",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.069896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-kunang-kunang.md",
+      "title": "Misteri Tas Belanja dan Konferensi Kunang-Kunang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.069896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kura-kura.md",
+      "title": "Insiden Tas Belanja dan Kura-Kura yang Berujung pada Seminar Motivasi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.071084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-kursi-yg-nyaman.md",
+      "title": "Pertemuan Tak Terduga di Antara Tas Belanja dan Kursi Nyaman",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.072278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-lagu-pengantar-tidur.md",
+      "title": "Tas Belanja yang Menyanyi Lembut di Malam Buta",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.073535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi di Pasar Minggu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.073535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Tas Belanja yang Mencurigakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.074540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lauk-pauk.md",
+      "title": "Penemuan Hebat di Lorong Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.075565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-laut-dalam.md",
+      "title": "Tas Belanja dan Misi Rahasia di Palung Laut",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.076602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lelucon.md",
+      "title": "Tas Belanja dan Rahasia di Balik Pusat Perbelanjaan Mewah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.076602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lemari-besi.md",
+      "title": "Misteri Tas Belanja di Depan Lemari Besi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.077666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Tas Belanja Tak Berujung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.077666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-lorong-bawah-tanah.md",
+      "title": "Tas Belanja Misterius dan Lorong Bawah Tanah yang Tak Berujung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.079095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lukisan-abstrak.md",
+      "title": "Tas Belanja dan Misteri Lukisan Abstrak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.079095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-lukisan-gua.md",
+      "title": "Tas Belanja dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.080411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lumba-lumba.md",
+      "title": "Ekspedisi Tas Belanja dan Lumba-lumba",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.081542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-lupa.md",
+      "title": "Tas Belanja dan Misteri Lupa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.081542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-makan.md",
+      "title": "Tas Belanja dan Makan Malam yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.082577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-makanan-fermentasi.md",
+      "title": "Misteri Tas Belanja dan Fermentasi Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.083610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mandi.md",
+      "title": "Tas Belanja di Bak Mandi: Sebuah Kisah Kebetulan yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.084635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-manusia-masa-depan.md",
+      "title": "Peradaban Tas Belanja dan Misteri Evolusi Manusia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.085651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-manusia-purba.md",
+      "title": "Revolusi Tas Belanja di Zaman Batu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.085651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-marketing.md",
+      "title": "Strategi Pemasaran Tas Belanja Mitos",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.086676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-martabak.md",
+      "title": "Strategi Martabak dan Tas Belanja di Tengah Konspirasi Lapis Tiga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.087718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mata-uang-kuno.md",
+      "title": "Misteri Tas Belanja dan Uang Kuno yang Tidak Sengaja Mengubah Ekonomi Lokal",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.088773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Tas Belanja yang Terlalu Berani",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.090197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-matahari-terbit.md",
+      "title": "Misteri Tas Belanja Dan Matahari Terbit",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.090197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-matematika.md",
+      "title": "Tas Belanja Menghitung Kembali",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.091251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-memasak.md",
+      "title": "Tas Belanja yang Terlalu Pintar untuk Memasak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.092294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-membaca-terbalik.md",
+      "title": "Sejarah Rahasia Tas Belanja dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.092294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-membaca.md",
+      "title": "Tas Belanja dan Seni Membaca Pikiran Orang di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.092294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mengantuk.md",
+      "title": "Petualangan Mengantuk dan Tas Belanja yang Berat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.093733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mengetik.md",
+      "title": "Misteri Tas Belanja dan Kompetisi Mengetik Tahun Ini",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.093733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-menguap-ngantuk.md",
+      "title": "Tas Belanja yang Terobsesi dan Klub Menguap Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.093733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mental-baja.md",
+      "title": "Tas Belanja dan Mental Baja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.095225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mikroskop.md",
+      "title": "Misteri Tas Belanja dan Mikroskop di Toko Serba Ada",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.095225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-mimpi-buruk.md",
+      "title": "Tas Belanja dan Mimpi Buruk Seorang Pria yang Takut Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.095225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-mimpi.md",
+      "title": "Tas Belanja dan Ramalan Mimpi Penuh Kekacauan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.096641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-miniatur-hewan-plastik.md",
+      "title": "Misteri Tas Belanja yang Berujung pada Konvensi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.096641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-minuman-non-alkohol.md",
+      "title": "Misteri Tas Belanja dan Minuman Non-alkohol",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.096641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-minuman-soda.md",
+      "title": "Tas Belanja dan Misteri Soda yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.098096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-minyak-angin.md",
+      "title": "Misi Rahasia di Balik Tas Belanja dan Aroma Minyak Angin",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.098096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-monitor-CRT-hitam-putih.md",
+      "title": "Kios Misterius dan Monitor Warisan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.098096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Bumbu dan Rahasia Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.099545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-mumi-mesir.md",
+      "title": "Tas Belanja dan Misteri Mumi Mesir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.099545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-musik-instrumental.md",
+      "title": "Konduktor Simfoni dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.099545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-musim-gugur.md",
+      "title": "Misteri Tas Belanja di Tengah Daun Berguguran",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.101013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-nada-musik.md",
+      "title": "Tas Belanja Sonata di Pasar Minggu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.101013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-nafsu-makan.md",
+      "title": "Tas Belanja dan Diet Lapar Kebablasan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.101013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-nasi.md",
+      "title": "Misteri Tas Belanja dan Konspirasi Nasi Multiguna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.102454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-naskah-kuno.md",
+      "title": "Misteri Tas Belanja di Antara Gulungan Naskah Kuno",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.102454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-nelayan.md",
+      "title": "Nelayan dengan Rahasia Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.103926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-nostalgia.md",
+      "title": "Tas Belanja dan Memori yang Tertinggal di Lorong Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.103926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-novel-klasik.md",
+      "title": "Tas Belanja dan Misteri Sastra yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.104927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-obat-batuk-sirup.md",
+      "title": "Manifestasi Tas Belanja dan Sirup Batuk yang Mencurigakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.104927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-obat-nyamuk.md",
+      "title": "Tas Belanja dan Obat Nyamuk dalam Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.106075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-olahraga-tinju.md",
+      "title": "Tas Belanja dan Tinju: Sebuah Pelatihan yang Tidak Biasa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.106075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-otak-yang-cerdas.md",
+      "title": "Tas Belanja dan Teka-Teki Otak Pintar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.106075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Tas Belanja dan Kejuaraan Pacuan Siput Super",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.107493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-papan-reklame.md",
+      "title": "Promosi Gila Supermarket dan Perang Papan Reklame",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.107493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-paracetamol.md",
+      "title": "Ketika Tas Belanja Menjadi Bukti Penting",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.107493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pasar-tradisional.md",
+      "title": "Misteri Tas Belanja dan Pasar yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.108994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pedang-plastik.md",
+      "title": "Duel Epik di Lorong Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.108994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pejalan-kaki.md",
+      "title": "Misteri Tas Belanja dan Pejalan Kaki Tercepat di Blok A",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.109997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pelangi-sore.md",
+      "title": "Fenomena Tas Belanja dan Klub Pengagum Pelangi Sore",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.109997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pembaca-berita.md",
+      "title": "Kisah Tas Belanja yang Mengubah Wajah Media",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.110998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penemuan-bersejarah.md",
+      "title": "Rahasia Dunia dalam Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.110998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pengetahuan-trivia.md",
+      "title": "Petualangan Tas Belanja dan Klub Trivia Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.111999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penggemukan-ternak.md",
+      "title": "Sekolah Tinggi Tas Belanja dan Industri Penggemukan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.111999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penghuni-apartemen.md",
+      "title": "Konspirasi Tas Belanja di Apartemen Mawar Melati",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.113045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penghuni-gua.md",
+      "title": "Tas Belanja dan Penghuni Gua",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.113045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penjual-kaki-lima.md",
+      "title": "Tas Belanja Misterius dan Penjual Kaki Lima yang Terjebak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.113045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-penyakit-karangan.md",
+      "title": "Diagnosa di Jalur Kasir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.114483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-penyu.md",
+      "title": "Klub Tas Belanja dan Penyu yang Salah Kaprah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.114483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perang-makanan.md",
+      "title": "Tas Belanja dan Perang Makanan di Supermarket Terlarang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.115486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perayaan-tahun-baru.md",
+      "title": "Tas Belanja dan Resolusi Tahun Baru yang Gagal Total",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.115486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-perbaikan-jalan.md",
+      "title": "Konspirasi Aspal dan Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.115486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perbaikan-rumah.md",
+      "title": "Tas Belanja dan Proyek Perbaikan yang Nyaris Menghancurkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.116898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Berbelanja yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.116898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-perikanan.md",
+      "title": "Kompetisi Tas Belanja Berkecepatan Tinggi dan Misteri Ikan Terkurung",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.117907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perisa-makanan-buatan.md",
+      "title": "Aroma Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.117907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-perjalaman-antariksa.md",
+      "title": "Perjalanan ke Mars dengan Tas Belanja Lipat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.119188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perjalanan-darat.md",
+      "title": "Perjalanan Panjang Menuju Kantor Pos dengan Tas Belanja yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.119188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-perjalanan-laut.md",
+      "title": "Ekspedisi Tas Belanja dan Misteri Lautan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.120188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-perjalanan-udara.md",
+      "title": "Keajaiban Tas Belanja di Bandara Internasional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.120188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-permainan-kartu.md",
+      "title": "Turnamen Poker dan Tas Belanja Misterius di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.121269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-permainan-sulap.md",
+      "title": "Trik Sulap dan Tas Belanja yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.121269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-permainan-ular-tangga.md",
+      "title": "Tas Belanja dan Ular-Tangga di Balik Konspirasi Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.121269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-permen-coklat.md",
+      "title": "Perjalanan Epik Tas Belanja dan Permen Coklat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.122704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-permen-rasa-baru.md",
+      "title": "Misteri Tas Belanja dan Permen Rasa Keabadian",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.122704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-persaingan-antar-kementrian.md",
+      "title": "Perang Tas Belanja Kementerian",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.123708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-persilangan-hewan-antar-spesies.md",
+      "title": "Tas Belanja dan Kambing Berleher Jerapah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.123708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Toko Tas Belanja dan Revolusi Genetik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.123708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pesawat-antik.md",
+      "title": "Tas Belanja dan Pesawat Antik Sebagai Solusi Masalah Logistik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.125113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pesta-tidak-jelas.md",
+      "title": "Ketika Tas Belanja Menjadi Tiket ke Dunia Pesta",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.125113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-peta-dunia.md",
+      "title": "Petualangan Tas Belanja Internasional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.125113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-petir-menyambar.md",
+      "title": "Tas Belanja dan Petir yang Membahayakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.126551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-piano.md",
+      "title": "Tas Belanja dan Piano dalam Konspirasi Konser Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.126551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pikiran.md",
+      "title": "Tas Belanja Berisi Pikiran yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.127555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pintu-gerbang.md",
+      "title": "Peristiwa Besar di Pintu Gerbang Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.127555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-piring-terbang.md",
+      "title": "Persekutuan Misterius Antara Tas Belanja dan Piring Terbang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.127555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pisau.md",
+      "title": "Misteri Pisau dan Tas Belanja di Toko Tanpa Harga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.129016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-pistol-air.md",
+      "title": "Operasi Rahasia Tas Belanja dan Pistol Air",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.129016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pizza.md",
+      "title": "Tas Belanja Misterius dan Pizza yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.130016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-plester-luka.md",
+      "title": "Tas Belanja dan Misteri Plester Luka",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.130016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pohon-tertinggi.md",
+      "title": "Strategi Menjatuhkan Tas Belanja di Dekat Pohon Super Tinggi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.131086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-politik-nasional.md",
+      "title": "Revolusi Plastik di Balik Parlemen",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.131086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pomade.md",
+      "title": "Misteri Tas Belanja dan Pomade yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.132087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-poster-pengumuman.md",
+      "title": "Tas Belanja Bertemu Poster Pengumuman di Tengah Konspirasi Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.132087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-printer-makanan-3D.md",
+      "title": "Kejadian Aneh di Tengah Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.133333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-procrastination.md",
+      "title": "Tas Belanja dan Seni Menunda",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.133333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-protein-shake.md",
+      "title": "Operasi Rahasia Tas Belanja di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.133333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-pupuk-kandang.md",
+      "title": "Tas Belanja yang Membawa Harapan (dan Pupuk Kandang)",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.134760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-putri-duyung.md",
+      "title": "Petualangan Tas Belanja dan Putri Duyung di Tepi Pasar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.134760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-rakit.md",
+      "title": "Rakit Tas Belanja dan Filosofi Air Tawar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.135764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rambu-lalu-lintas-baru.md",
+      "title": "Misteri Tas Belanja dan Rambu Lalu Lintas Baru yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.135764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rambut-palsu.md",
+      "title": "Tas Belanja dan Rambut Palsu yang Mengungkap Skandal Pasar Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.135764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Tas Belanja yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.137214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-ransum-makanan.md",
+      "title": "Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.137214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rasa-malas.md",
+      "title": "Tas Belanja dan Filosofi Malas Modern",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.137214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rasa-penasaran.md",
+      "title": "Misteri Tas Belanja di Supermarket Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.138665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rasi-bintang.md",
+      "title": "Perburuan Tas Belanja Berdasarkan Ramalan Bintang",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.138665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-rawa-yang-seram.md",
+      "title": "Misteri Tas Belanja di Rawa Gelap",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.139669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-rejeki-nomplok.md",
+      "title": "Rejeki Nomplok di Dalam Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.139669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-reklamasi-pantai.md",
+      "title": "Pantai Plastik dan Filosofi Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.139669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rempah-rempah.md",
+      "title": "Petualangan Rempah-Rempah di Lorong Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.141079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-rental-kendaraan-aneh.md",
+      "title": "Misteri Tas Belanja dan Rental Kendaraan Teraneh di Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.141079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-resep-nenek.md",
+      "title": "Tas Belanja dan Warisan Resep Rahasia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.141079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-restoran.md",
+      "title": "Restoran Tas Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.142464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-ribuan-akun-gmail.md",
+      "title": "Misteri Tas Belanja dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.142464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-robot.md",
+      "title": "Revolusi Supermarket dan Robot yang Terobsesi Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.143467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-rumah-kosong.md",
+      "title": "Hidup dan Tas Belanja yang Tidak Biasa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.143467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-rusa.md",
+      "title": "Tas Belanja yang Tak Pernah Kosong dan Seekor Rusa di Toko Kelontong",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.144674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sambal-pedas.md",
+      "title": "Tas Belanja yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.144674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Tas Belanja Ninja: Rahasia Kebocoran Plastik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.144674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sarung-tangan.md",
+      "title": "Operasi Tas Belanja dan Sarung Tangan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.145675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-science-fiction.md",
+      "title": "Revolusi Tas Belanja dan Kasus Kehilangan Gravitas",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.145675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sejarah.md",
+      "title": "Misteri Tas Belanja Sultan dari Masa Lalu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.147058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Tas Belanja Bermasalah",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.147058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-selfie.md",
+      "title": "Revolusi Tas Belanja Selfie",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.147058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-semak-belukar.md",
+      "title": "Tas Belanja dan Semak Belukar: Investigasi yang Tak Disangka",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.148428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-semboyan-perusahaan.md",
+      "title": "Semboyan Sakral dan Tas Belanja Revolusioner",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.148428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-senapan-mainan.md",
+      "title": "Tas Belanja, Senapan Mainan, dan Misteri di Tengah Pasar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.149431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-seniman-jalanan.md",
+      "title": "Revolusi Tas Belanja dan Simfoni Jalanan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.149431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sepatu-berhak-tinggi.md",
+      "title": "Rencana Jenius dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.149431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sepatu-roda.md",
+      "title": "Petualangan Belanja dengan Roller Derby Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.150827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sepeda-onthel.md",
+      "title": "Misteri Tas Belanja dan Sepeda Onthel",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.150827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-serangan-hama.md",
+      "title": "Tas Belanja Anti-Kecoak dan Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.151946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-serangga.md",
+      "title": "Tas Belanja dan Revolusi Serangga di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.151946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-siaran-radio.md",
+      "title": "Tas Belanja Misterius dan Frekuensi FM yang Menyesatkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.152992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sinar-laser.md",
+      "title": "Tas Belanja dan Sinar Laser: Revolusi di Supermarket Galaksi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.152992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-singkongubi.md",
+      "title": "Ubi-Ubi dan Tas Belanja yang Menyimpan Rahasia Besar",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.152992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sinyal-asap.md",
+      "title": "Tas Belanja dan Sinyal Asap di Tengah Kekacauan Belanja Diskon",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.154342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sirkus.md",
+      "title": "Tas Belanja dan Sirkus: Sebuah Kekacauan yang Elegan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.154342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sistem-operasi-DOS.md",
+      "title": "Tas Belanja DOS dan Kode Rahasia Pasar Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.155346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sketsa-wajah.md",
+      "title": "Misteri Tas Belanja dan Sketsa Wajah yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.155346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-skripsi-mahasiswa.md",
+      "title": "Skripsi Tertunda Karena Tas Belanja",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.155346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-soto-jenis-baru.md",
+      "title": "Tas Belanja dan Misteri Soto Revolusioner",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.156828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sound-effects.md",
+      "title": "Tas Belanja dan Orkestra Suara di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.156828+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-spidol-warna.md",
+      "title": "Strategi Tas Belanja yang Gagal Total",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.157832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur dan Tas Belanja Berteknologi Tinggi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.157832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Hewan di Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.159124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-suara-bising.md",
+      "title": "Operasi Tas Belanja dan Simfoni Bising",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.159124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-suara-jangkrik.md",
+      "title": "Strategi Belanja dan Konspirasi Jangkrik Malam",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.159124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sumber-energi.md",
+      "title": "Revolusi Energi dari Tas Belanja Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.160567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-sumpit.md",
+      "title": "Tas Belanja dan Sumpit yang Menyulut Perdebatan Filosofis di Pasar Tradisional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.160567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sungai.md",
+      "title": "Strategi Tas Belanja dan Sungai yang Menggelikan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.161572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-sunyi-senyap.md",
+      "title": "Keheningan di Antara Kantong Plastik",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.161572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-supermarket.md",
+      "title": "Tas Belanja dan Misteri di Lorong Sabun Cuci",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.161572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-supernova-bintang.md",
+      "title": "Tas Belanja dan Supernova: Panduan Belanja Kosmis",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.163072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Tas Belanja Ajaib",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.163072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-surplus-panen.md",
+      "title": "Tas Belanja dan Kesepakatan Panen yang Tak Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.163072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-suvenir-wisata.md",
+      "title": "Tas Belanja Misterius dan Suvenir Spesial",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.164469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-taman-bunga-liar.md",
+      "title": "Misteri Tas Belanja dan Taman yang Kebetulan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.164469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tambak-ikan.md",
+      "title": "Tambak Ikan dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.165473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tanaman-karnivora.md",
+      "title": "Pertemuan Tak Terduga di Pasar Hijau",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.165473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tanaman-langka.md",
+      "title": "Misteri Tas Belanja dan Tanaman Langka yang Terbukti Terlalu Rumit untuk Kebun Botani",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.165473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Petualangan Tas Belanja dan Misteri Tomat Rasa Cokelat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.166918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tanda-baca-tambahan.md",
+      "title": "Misteri Tas Belanja Tanda Tanya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.166918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tanda-tangan.md",
+      "title": "Revolusi Tas Belanja dan Tinta Tak Terlihat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.167918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tarian-hujan.md",
+      "title": "Festival Tas Belanja dan Hujan Musiman",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.167918+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tata-bahasa.md",
+      "title": "Tas Belanja Penyelamat dan Perang Tata Bahasa",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.168962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-teka-teki.md",
+      "title": "Misteri Tas Belanja dan Klub Pemecah Teka-Teki",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.168962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-telegram.md",
+      "title": "Tas Belanja dan Telegram: Kisah yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.168962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-telepati.md",
+      "title": "Telepati di Tengah Pasar Swalayan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.170340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-telur-mata-sapi.md",
+      "title": "Skandal Tas Belanja dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.170340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tenaga-nuklir.md",
+      "title": "Operasi Tas Belanja Berdaya Nuklir",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.171350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-teropong.md",
+      "title": "Operasi Rahasia Tas Belanja dan Teropong",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.171350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tersandung.md",
+      "title": "Lintasan Tas Belanja dan Sepatu Terlalu Jujur",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.172589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tidur.md",
+      "title": "Mimpi Tas Belanja dan Sambal Level 10",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.172589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-toko-buku-loak.md",
+      "title": "Tas Belanja Misterius di Toko Buku Loak",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.173593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tokoh-figuran.md",
+      "title": "Tas Belanja dan Konspirasi Figuran",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.173593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tas Belanja dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.173593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-traktiran.md",
+      "title": "Tas Belanja dan Traktiran yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.175052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-traktor.md",
+      "title": "Tas Belanja dan Traktor di Tengah Konspirasi Pedesaan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.175052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-trenggiling.md",
+      "title": "Rahasia Tas Belanja dan Trenggiling yang Membingungkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.175052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-tulisan-sandi.md",
+      "title": "Misteri Tas Belanja dan Tulisan Sandi yang Menyesatkan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.176505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Misteri Tas Belanja Supermarket",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.176505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-udara-pegunungan.md",
+      "title": "Tas Belanja yang Menantang Angin Pegunungan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.176505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-ukiran-tangan.md",
+      "title": "Tas Belanja Ukiran Tangan dan Misteri Pasar Sabtu",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.178007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-vampir.md",
+      "title": "Klub Belanja Malam Hari dan Misteri Toko Serba Ada",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.178007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-vitamin-C.md",
+      "title": "Misteri Tas Belanja dan Vitamin C",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.179121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-waktu.md",
+      "title": "Tas Belanja Waktu dan Sebuah Kesalahan yang Terlalu Tepat",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.179121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-warung-pojok.md",
+      "title": "Misteri Tas Belanja di Warung Pojok",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.180122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Minggu dan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.180122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-wisata-alam.md",
+      "title": "Misteri Tas Belanja di Tengah Hutan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.181182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tas-belanja-wisata-kota.md",
+      "title": "Ketika Tas Belanja Membawa Anda ke Destinasi yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.181182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-zebra.md",
+      "title": "Zebra dan Tas Belanja yang Berujung pada Perdebatan Nasional",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.181182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tas-belanja-zombie.md",
+      "title": "Tas Belanja dan Kebangkitan Zombie di Supermarket Loka Jaya",
+      "path": "chatgpt/benda/Tas Belanja/tas-belanja-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:05.182617+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1746,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1746,
+  "lastUpdated": "2025-05-09T03:24:22.904131+00:00"
+}

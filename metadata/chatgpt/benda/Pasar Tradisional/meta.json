@@ -1,0 +1,3512 @@
+{
+  "name": "Pasar Tradisional",
+  "path": "chatgpt/benda/Pasar Tradisional",
+  "files": [
+    {
+      "name": "pasar-tradisional-Ayam.md",
+      "title": "Operasi Ayam di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.771833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Balon-Udara.md",
+      "title": "Pasar Terapung Udara dan Petualangan Sebuah Nanas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.772817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.773310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling Serbaguna di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.773310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Batu-Bata.md",
+      "title": "Batu Bata dan Pasar Tradisional yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.774250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.774250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Bebek.md",
+      "title": "Bebek yang Menjadi Master Strategi Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.775252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Beras.md",
+      "title": "Misteri Beras yang Tidak Pernah Takarannya Pas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.775252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Botol-Kaca.md",
+      "title": "Botol Kaca dan Pasar Tradisional yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.776457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Buku-Catatan.md",
+      "title": "Buku Catatan Sang Ahli Strategi Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.776457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Bunga-Mawar.md",
+      "title": "Mawar Merah di Pasar Pisang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.776457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Cendol.md",
+      "title": "Misteri Cendol Tak Kasatmata di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.777697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Cermin.md",
+      "title": "Refleksi Pasar dan Misteri Harga Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.777697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Cokelat-Batangan.md",
+      "title": "Misteri Cokelat Batangan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.778698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Daftar-belanja.md",
+      "title": "Perburuan Epik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.778698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Dasi Kupu-Kupu di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.779699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Donat.md",
+      "title": "Dalih Donat di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.780911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Drama-Radio.md",
+      "title": "Siaran Drama Radio di Tengah Kekacauan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.780911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Ember-air.md",
+      "title": "Ember yang Mengubah Takdir di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.781855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Gamelan.md",
+      "title": "Pasar Tradisional dan Kompetisi Gamelan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.782712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Gelas.md",
+      "title": "Misteri Gelas yang Tak Mungkin Pecah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.782712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Gudang.md",
+      "title": "Pasar Tradisional dan Rencana Gudang yang Terburuk Sepanjang Sejarah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.782712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Halaman-rumah.md",
+      "title": "Misteri Sepatu di Tengah Blok Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.783714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Ikan-tuna.md",
+      "title": "Misteri Ikan Tuna di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.783714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Jalan-Setapak.md",
+      "title": "Misteri Ikan Asin di Jalan Setapak",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.784984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.784984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Jendela.md",
+      "title": "Pasar Tradisional dan Jendela yang Membingungkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.786078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Jeruk.md",
+      "title": "Misteri Jeruk dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.786078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kacang.md",
+      "title": "Misteri Besar di Balik Harga Kacang Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.787311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Kalkulator.md",
+      "title": "Pasar Tradisional dan Kalkulator Ajaib dengan Logika yang Tersandung",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.787311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kambing.md",
+      "title": "Kambing yang Menjual Rahasia di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.788313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Kasur.md",
+      "title": "Kasur Misterius dan Pedagang Pasar yang Terjebak",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.788313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Kebun-binatang.md",
+      "title": "Pasar Tradisional dan Zebra yang Menganggur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.788313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Keju.md",
+      "title": "Keju Misterius Pasar Simpang Senyum",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.789774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Pasar Sambal Bajur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.789774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kentang-Goreng.md",
+      "title": "Rahasia Besar di Balik Kentang Goreng Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.790764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kerajinan-tangan.md",
+      "title": "Workshop Kerajinan Tangan yang Mengubah Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.791231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Keranjang.md",
+      "title": "Keranjang yang Membawa Nilai Tukar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.791702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kereta-Api.md",
+      "title": "Pasar Tradisional dan Kereta Tanpa Penumpang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.792218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kertas.md",
+      "title": "Pasar Kertas dan Misteri Penimbun Origami",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.792218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Kipas-Angin.md",
+      "title": "Misteri Tersembunyi di Balik Kipas Angin Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.792218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Kopi-Bubuk.md",
+      "title": "Misteri Aroma Kopi di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.793681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Korek-Api.md",
+      "title": "Pasar Tradisional dan Korek Api yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.793681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran Terlaris di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.794796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok Pasar Terkunci",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.794796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Lampu-Minyak.md",
+      "title": "Rahasia Lampu Minyak dan Pasar yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.794796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Lem-Uhu.md",
+      "title": "Lem Uhu dan Pasar Tradisional: Sebuah Kisah Perekat yang Tak Pernah Terpikirkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.796691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Lilin.md",
+      "title": "Misteri Lilin Terakhir di Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.797513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Lonceng.md",
+      "title": "Pasar Lonceng dan Si Misterius Penjual Tahu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.797513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Madu-Murni.md",
+      "title": "Sekoci Madu di Tengah Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.797513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Mainan-Anak-anak.md",
+      "title": "Pedagang Bakso dan Misteri Boneka Berbicara",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.798800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Mangga.md",
+      "title": "Misi Rahasia Mangga Super di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.798800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Meja.md",
+      "title": "Meja yang Terlalu Spesifik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.800122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Menu-sarapan.md",
+      "title": "Sarapan Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.800577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Mie-Instan.md",
+      "title": "Kebangkitan Mie Instan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.800577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng di Lapak Pak Tarman",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.801769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Nyamuk.md",
+      "title": "Perang Nyamuk di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.801769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Obeng.md",
+      "title": "Pasar Tradisional dan Misteri Obeng Emas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.802771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Oreo.md",
+      "title": "Rahasia Tersembunyi di Balik Pasar Tradisional dan Misteri Oreo",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.803637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Pakan-Ternak.md",
+      "title": "Pasar Tradisional dan Rahasia Pakan Ternak Termahal di Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.803637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Paku.md",
+      "title": "Misteri Paku di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.804672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Panci.md",
+      "title": "Misteri Panci dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.805783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Patung.md",
+      "title": "Patung Misterius di Pasar Ruwet",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.806263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Pelelangan.md",
+      "title": "Lelang Kacau di Balik Bau Ikan Asin",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.806263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Permen-Karet.md",
+      "title": "Pasar Tradisional dan Rahasia Permen Karet Terlarang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.807171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Piring.md",
+      "title": "Pasar Tradisional dan Revolusi Piring Keluarga Siregar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.807647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Pisang.md",
+      "title": "Misteri Pisang Emas di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.807647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Pohon-kelapa.md",
+      "title": "Pasar Kelapa dan Misteri Pohon Tumbang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.808648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.809660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.810103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sabun.md",
+      "title": "Sabun dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.811105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit yang Berbisik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.811105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Sapi.md",
+      "title": "Pasar Tradisional dan Misteri Sapi yang Hilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.812342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sapu-Lidi.md",
+      "title": "Pasar Tradisional dan Sapu Lidi yang Menemukan Takdir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.812342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Selai-Kacang.md",
+      "title": "Pasar Tradisional dan Persekongkolan Selai Kacang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.813344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Selang-Air.md",
+      "title": "Pasar Tradisional dan Misteri Selang Air Serbaguna",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.813344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Semangka.md",
+      "title": "Pasar Tradisional dan Misteri Semangka Bermutu Tinggi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.814400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Pasar Tradisional di Balik Misi Rahasia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.814845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sepatu.md",
+      "title": "Sepatu-Sepatu Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.815333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Setrika.md",
+      "title": "Panik di Pasar Tradisional: Dilema Setrika dan Sayur Kangkung",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.815333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Sikat-Gigi.md",
+      "title": "Pasar Tradisional dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.816609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sisir.md",
+      "title": "Sisir Yang Membawa Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.817378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Sofa.md",
+      "title": "Misteri Sofa di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.817378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Sosis.md",
+      "title": "Misteri Sosis dan Pasar Rabu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.818480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Sprei.md",
+      "title": "Revolusi Sprei di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.818963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.819453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Tanaman-hias.md",
+      "title": "Pasar Tanaman Hias dan Misteri Daun Monstera",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.819453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.820355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Teh-Hijau.md",
+      "title": "Eksperimen Teh Hijau di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.820355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Telur-Asin.md",
+      "title": "Telur Asin dan Persekongkolan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.821254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem Terlarang di Pasar Wedangan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.821254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Terompet.md",
+      "title": "Terompet Misterius dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.821254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.822484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Uang-receh.md",
+      "title": "Petualangan Receh di Pasar Pinggir Sungai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.823267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Udang-Goreng.md",
+      "title": "Udang Goreng dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.823755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-Wortel.md",
+      "title": "Operasi Wortel Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.824256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-Yoghurt.md",
+      "title": "Yoghurt dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.824735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-action-figure.md",
+      "title": "Operasi Pasar dan Misteri Sang Pahlawan Plastik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.824735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-akrobat.md",
+      "title": "Akrobat Angkringan dan Pasar Tradisional yang Melejitkan Daya Tarik Ikan Asin",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.825737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-akuarium.md",
+      "title": "Rahasia Pasar Ikan dan Akuarium yang Tidak Disangka",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.825737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-album-foto.md",
+      "title": "Rahasia Album Foto Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.825737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-alien-miskroskopis.md",
+      "title": "Pasar Tradisional dan Revolusi Alien Mikroskopis",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.827120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-alternatif-dari-internet.md",
+      "title": "Pasar Tradisional dan Pasar Online yang Saling Curiga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.827120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-alun-alun.md",
+      "title": "Kejadian Aneh di Pasar Tradisional dan Alun-Alun Kota",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.827120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-alur-cerita.md",
+      "title": "Misteri Pisang yang Tak Pernah Laku",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.828555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-anggota-DPR.md",
+      "title": "Pasar Tradisional dan Potret Legislasi yang Beraroma Petai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.829731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-angin-ribut.md",
+      "title": "Ketika Angin Ribut Menawar Harga Sayur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.829731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-angin.md",
+      "title": "Pasar Tradisional dan Angin yang Tak Mau Mengalah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.830751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-anjing-laut.md",
+      "title": "Pasar Tradisional dan Anjing Laut yang Salah Paham",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.830751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-arsip-digital.md",
+      "title": "Pasar Tradisional dan Arsip Digital yang Mencurigakan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.832058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kasus Mangga Hilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.832058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-asam-cuka.md",
+      "title": "Rahasia Asam Cuka dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.832058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Cabai dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.833381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-audisi-superhero.md",
+      "title": "Superhero dan Pasar: Sebuah Kisah Audisi Luar Biasa",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.833877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-awan-mendung.md",
+      "title": "Pasar Tradisional dan Fenomena Awan Mendung yang Mengatur Harga Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.834374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ayam-goreng.md",
+      "title": "Petualangan Ayam Goreng Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.834374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-badai-salju.md",
+      "title": "Pasar Tradisional dalam Genggaman Salju dan Keputusasaan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.835376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bajak-laut.md",
+      "title": "Perompak Pasar dan Pisang yang Sulit Dimengerti",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.835376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-baju-baru.md",
+      "title": "Keajaiban Pasar Tradisional dan Pakaian yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.836443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-baju-bekas.md",
+      "title": "Strategi Bisnis Revolusioner Tukang Baju Bekas di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.837139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-baju-hazmat.md",
+      "title": "Kompetisi Paling Aneh di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.837139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bakso.md",
+      "title": "Pasar Tradisional dan Misteri Bakso Tarik Magnet",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.838042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.838541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-banjir.md",
+      "title": "Pasar Terapung Sementara dan Pengusaha Tikar Anti Air",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.839031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Pasar Tradisional dan Perburuan Alat Pengupas Pisang Elektrik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.839031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-barang-retro.md",
+      "title": "Pasar Tradisional dan Sepatu Roller Retro yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.839031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Tradisional dan Kacamata untuk Melihat Pikiran Ayam",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.840446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bayangan.md",
+      "title": "Pasar Bayangan dan Misteri Penjual Tak Tersentuh",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.840446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bedak-talkum.md",
+      "title": "Bedak Talkum dan Revolusi Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.841717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bekal-makanan.md",
+      "title": "Pasar Tradisional dan Misteri Bekal yang Selalu Hilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.841717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bekal-piknik.md",
+      "title": "Piknik yang Terganggu oleh Konspirasi Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.842639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-belalang.md",
+      "title": "Revolusi Belalang di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.842639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-belanja-bulanan.md",
+      "title": "Misteri Kantong Belanja yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.843719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-benda-luar-angkasa-supermassive.md",
+      "title": "Pasar Tradisional dan Benda Luar Angkasa Supermassive",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.843719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-berenang.md",
+      "title": "Rahasia Kolam Renang di Balik Pasar Ikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.845207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-berita-dunia.md",
+      "title": "Pasar Tradisional dan Persekongkolan Global yang Tak Disengaja",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.846322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-berjalan-mundur.md",
+      "title": "Pasar Mundur: Sebuah Fenomena di Hari Pasaran",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.846845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-berkedip.md",
+      "title": "Misteri Besar Pasar Jumat dan Kompetisi Berkedip Terpanjang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.847425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-berkemah.md",
+      "title": "Liburan Pasar Tradisional yang Berujung Mendirikan Tenda",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.847999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-berkeringat.md",
+      "title": "Pasar Tradisional dan Misteri Keringat yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.848573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-berlari.md",
+      "title": "Lari dari Pasar: Sebuah Studi Tentang Sebuah Kehidupan yang Sebenarnya Tidak Terlalu Mendesak",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.849085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bernyanyi.md",
+      "title": "Opera Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.849085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bersih-bersih-mingguan.md",
+      "title": "Pasar Minggu dan Ritual Sapu Lantai Kosmik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.849085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bersin.md",
+      "title": "Pasar Tradisional dan Bersin yang Mengubah Takdir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.850764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-beruang.md",
+      "title": "Ketika Beruang Belanja di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.851321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bicara-cepat.md",
+      "title": "Kehebohan Lelang Ayam di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.851876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bintang-jatuh.md",
+      "title": "Pasar Tradisional dan Bintang Jatuh yang Terjebak di Diskon Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.852435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bintang-laut.md",
+      "title": "Pasar Tradisional dan Revolusi Bintang Laut",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.852939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-biografi.md",
+      "title": "Biografi Tukang Kunyit yang Hampir Menjadi Presiden",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.852939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bioluminescence.md",
+      "title": "Misteri Cahaya Hijau di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.852939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-biskuit.md",
+      "title": "Misi Biskuit di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.854374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bisnis-kripto-abal-abal.md",
+      "title": "Pasar Tradisional dan Koin Kripto Mangga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.854374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bola-plastik.md",
+      "title": "Transaksi Bola Plastik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.855376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-bonus-pembelian.md",
+      "title": "Pasar Tradisional dan Bonus Pembelian yang Tak Terduga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.855776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-buah-ara.md",
+      "title": "Buah Ara dan Pasar Tradisional yang Menolak Keberadaan Mereka",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.856449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-buah-labu.md",
+      "title": "Rahasia Besar di Balik Kompetisi Labu Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.856981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-buah-segar.md",
+      "title": "Keajaiban Pisang Setengah Harga di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.856981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-budaya-amerika-americana.md",
+      "title": "Pasar Tradisional dan Misteri Keju Berbentuk Elvis",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.856981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-budaya-jepang.md",
+      "title": "Samurai Tahu di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.858391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-budaya-mesir-kuno.md",
+      "title": "Pasar, Firaun, dan Seekor Ayam yang Sangat Menuntut",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.858391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-budaya-mesopotamia-kuno.md",
+      "title": "Pasar Tradisional dan Konspirasi Roti Mesopotamia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.859455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-budaya-viking.md",
+      "title": "Pasar Tradisional dan Saga Viking yang Tak Pernah Tercatat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.860341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Petunjuk Cara Membeli Tomat yang Tidak Melawan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.860341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-bulan-purnama.md",
+      "title": "Malam Pasar Tradisional dan Misteri Si Kucing Purnama",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.861322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-burung-bangau.md",
+      "title": "Bangau dan Pasar Tradisional yang Menjadi Arena Diplomasi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.861946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-burung-merak.md",
+      "title": "Pasar dan Misteri Burung Merak yang Menghilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.862470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-burung-merpati-pos.md",
+      "title": "Pasar Merpati dan Misteri Surat yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.862470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-burung-pemakan-bangkai.md",
+      "title": "Pasar Tradisional dan Burung Pemakan Bangkai: Sebuah Kolaborasi Tak Terduga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.862470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-burung-unta.md",
+      "title": "Pasar Tradisional dan Burung Unta yang Penuh Ambisi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.863983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-cabai.md",
+      "title": "Misteri Cabai Terpedas di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.864550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-catatan-kecil.md",
+      "title": "Misteri Catatan Kecil di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.865068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-cegukan.md",
+      "title": "Penguasa Pasar dan Kutukan Cegukan Abadi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.865068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf dan Rahasia Harga Cabai di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.865989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-cerita-pendek.md",
+      "title": "Misteri Kambing Cokelat yang Menghilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.866562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-cerobong-asap.md",
+      "title": "Revolusi Cerobong Asap di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.866562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu Termahal di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.866562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-danau.md",
+      "title": "Misteri Ikan Mujair dan Pasar yang Harus Renyah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.868150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-daur-ulang.md",
+      "title": "Pasar Tradisional dan Misteri Plastik Tak Kasatmata",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.868712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-desain-font.md",
+      "title": "Pasar Font dan Seni Menjual Huruf",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.869239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-desain-logo.md",
+      "title": "Logo Pasar Tradisional yang Hampir Membunuh Kepala Desa",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.869739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-dinding-tembok.md",
+      "title": "Misteri Batu Bata Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.870260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-donasisumbangan.md",
+      "title": "Pasar Tradisional dan Fenomena Kotak Sumbangan Misterius",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.870771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Filosofi Harga Tempe di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.870771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-drama-berseri.md",
+      "title": "Konspirasi Sambal Terasi di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.870771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-drama-sekolah.md",
+      "title": "Drama di Lapak Kang Marto",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.872242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-drum-alat-musik.md",
+      "title": "Rahasia Drum yang Menggelegar di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.872766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-ekonomi-global.md",
+      "title": "Pasar Tradisional dan Sekoci Ekonomi Global",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.873239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-ensiklopedia.md",
+      "title": "Ensiklopedia dan Pasar: Petualangan Besar di Antara Sayur dan Kata-Kata",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.874241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-es-krim.md",
+      "title": "Es Krim dan Pasar yang Tidak Pernah Sama Lagi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.874241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-es-teh.md",
+      "title": "Misteri Es Teh yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.874241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-etalase-toko.md",
+      "title": "Toko yang Menjual Etalase di Dalam Etalase",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.875592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-fairytaledongeng.md",
+      "title": "Pasar Tradisional dan Sepatu Kaca Diskon 30 Persen",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.875592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-fans-club.md",
+      "title": "Komunitas Fans Club Pecinta Pasar Tradisional: Sebuah Revolusi Pisang Goreng",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.876592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-fenomena-pasang-surut.md",
+      "title": "Pasar Pasang Surut dan Pedagang yang Melawan Gelombang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.876592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-film-berbiaya-murah.md",
+      "title": "Pasar Tradisional dan Film Berbiaya Murah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.876592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-film-kartun.md",
+      "title": "Pasar Tradisional dan Pahlawan Kartun yang Terjebak dalam Krisis Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.877942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-firaun-mesir.md",
+      "title": "Pasar Tradisional dan Rahasia Firaun",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.877942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-fosil.md",
+      "title": "Fosil di Tengah Pasar Pagi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.879021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-funitur-jenis-baru.md",
+      "title": "Rahasia di Balik Revolusi Furnitur Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.879021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-galaksi-bintang.md",
+      "title": "Pasar Nebula Ketoprak dan Misteri Rempah Kosmik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.880019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-game-komputer.md",
+      "title": "Strategi Jitu Mengatur Persaingan Pasar Tradisional dengan Game Level Bos",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.880019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gang-kecil.md",
+      "title": "Misteri Gelembung Gorengan dan Gang Tiga Rasa",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.880019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-garam-himalaya.md",
+      "title": "Para Pedagang dan Garam Himalaya yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.881344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-gas-mulia.md",
+      "title": "Pedagang Gas Mulia dan Pasar Tradisional: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.881344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gaun-malam.md",
+      "title": "Misteri Gaun Malam di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.881344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gaya-hidup-alternatif.md",
+      "title": "Pasar Tradisional dan Revolusi Kentang Organik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.882727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gaya-potongan-rambut.md",
+      "title": "Keajaiban Potongan Rambut di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.882727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-gedung-bertingkat.md",
+      "title": "Misteri Gedung Bertingkat dan Pasar Tradisional yang Tertukar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.882727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gelembung-sabun.md",
+      "title": "Gelembung Sabun dan Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.884169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-geografi.md",
+      "title": "Pasar Tradisional dan Peta yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.884169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gerakan-lambat.md",
+      "title": "Pasar Tradisional dengan Ritme Siput",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.884169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gerhana-bulan.md",
+      "title": "Pasar Tradisional dan Gerhana Bulan Rasa Lada Hitam",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.885616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gerimis.md",
+      "title": "Pasar Tradisional di Bawah Gerimis yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.885616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gitar.md",
+      "title": "Pasar Tradisional dan Gitar Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.886851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.886851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-gosip-selebriti.md",
+      "title": "Pasar Tradisional dan Misteri Gosip Selebriti: Sebuah Kisah Kacau Tapi Masuk Akal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.886851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-gunung-berapi.md",
+      "title": "Pasar Tradisional Yang Berhadapan Dengan Gunung Berapi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.888328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-halilintar.md",
+      "title": "Halilintar di Tengah Pasar: Sebuah Catatan dari Sudut Pandang Pedagang Kentang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.888328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-halte-bus.md",
+      "title": "Pasar Tradisional dan Halte Bus yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.888328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-hantu.md",
+      "title": "Pasar Tradisional dan Misteri Tukang Jamu yang Tak Kasat Mata",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.889831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-harapan.md",
+      "title": "Pasar Tradisional dan Kompetisi Harapan Terbaik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.889831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-harmonika.md",
+      "title": "Pasar Tradisional dan Konspirasi Harmonika",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.889831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-harta-karun.md",
+      "title": "Rahasia Mangga Ajaib di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.891181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-helm.md",
+      "title": "Helm Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.891181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-hewan-purba.md",
+      "title": "Rahasia Dinosaurus di Balik Lapak Sayur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.891181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-hujan-es.md",
+      "title": "Drama Hujan Es di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.892611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-hukum-fisika.md",
+      "title": "Pasar Tradisional dan Teori Relativitas Pisang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.892611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-huruf-huruf-baru-di-alfabet.md",
+      "title": "Pasar Huruf dan Revolusi Alfabetik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.892611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-hutan-lebat.md",
+      "title": "Pasar Tradisional di Tengah Hutan Rimbun",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.894007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-hutan-yang-lebat.md",
+      "title": "Sebuah Pasar di Tengah Hutan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.894007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-ikan-asin.md",
+      "title": "Pasar Tradisional dan Misteri Ikan Asin yang Tertukar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.895011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ikan-hias.md",
+      "title": "Sebuah Insiden di Los Pasar Ikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.895011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-ikan-hiu.md",
+      "title": "Pasar Tradisional dan Ikan Hiu dalam Drama Harga Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.896060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-ikan-mas.md",
+      "title": "Pasar Tradisional dan Misteri Ikan Mas Berbahasa Tubuh",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.896060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-isi-dompet.md",
+      "title": "Misteri Dompet Kosong di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.897461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-isi-kulkas.md",
+      "title": "Pasar Tradisional dan Keajaiban Kulkas Tua",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.897461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-isyarat-tangan.md",
+      "title": "Pasar Tradisional dan Revolusi Bahasa Isyarat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.898542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-iuran-warga.md",
+      "title": "Pasar Tradisional dan Konspirasi Iuran Warga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.898542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-jalan-buntu.md",
+      "title": "Misteri Pasar Daging dan Jalan Buntu yang Menghebohkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.898542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-jasa-pencucian.md",
+      "title": "Misteri Noda Sambal dan Cuci Piring Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.899950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.899950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-joged-dangdut.md",
+      "title": "Pasar Dangdut dan Keajaiban Kursi Plastik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.900950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-junk-food.md",
+      "title": "Kios Misteri dan Perang Sosis Goreng",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.900950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kabut-tebal.md",
+      "title": "Misteri Kabut dan Pasar Tradisional yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.902010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kacamata-baca.md",
+      "title": "Pasar Tradisional dan Kacamata Misterius",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.902010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kacamata.md",
+      "title": "Kacamata Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.903028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kaligrafi.md",
+      "title": "Pasar Kaligrafi dan Misteri Huruf di Balik Nasi Pecel",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.903028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kamus.md",
+      "title": "Kamus Ajaib dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.904065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kantin-sekolah.md",
+      "title": "Persekutuan Rahasia Tukang Sayur dan Koki Sekolah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.904065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kantong-baju.md",
+      "title": "Kantong Ajaib Namun Tidak Ajaib Sama Sekali",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.904065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kapal-karam.md",
+      "title": "Misteri Kapal Karam di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.905536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kapal-pesiar.md",
+      "title": "Pasar Tradisional di Tengah Laut",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.905536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kapal-selam.md",
+      "title": "Pasar Tradisional di Dasar Laut",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.905536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-karakter-NPC.md",
+      "title": "Kekacauan Pasar Tradisional Dan Para NPC Aneh",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.906537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.907587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-keadaan-distopia.md",
+      "title": "Pasar Tradisional Terakhir di Dunia yang Tidak Menjual Udar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.907587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-keadaan-utopia.md",
+      "title": "Pasar Lucu di Negeri Tanpa Masalah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.908638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kebahagiaan.md",
+      "title": "Kebahagiaan Di Balik Gebrakan Bakul Tempe",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.908638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kebijakan-pajak-baru.md",
+      "title": "Pasar Tradisional dan Pajak Sepuluh Persen yang Membingungkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.908638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kebingungan.md",
+      "title": "Pasar Tradisional dan Fenomena Ubi Ajaib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.910092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kebosanan.md",
+      "title": "Pasar Tradisional dan Misteri Kebosanan yang Menggerutu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.910092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kebun-sayur.md",
+      "title": "Ketika Pasar Tradisional Bersekutu dengan Kebun Sayur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.911497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kecambah.md",
+      "title": "Penjual Kecambah yang Terlalu Jenius",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.911497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kedinginan.md",
+      "title": "Pasar, Jaket Beku, dan Rahasia di Balik Lapak Tempe",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.912565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kegalauan.md",
+      "title": "Pasar Tradisional dan Filosofi Sebungkus Daun Pisang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.912565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kegiatan-merambah-pantai.md",
+      "title": "Pasar Tradisional Dan Misteri Kelapa Turun Harga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.912565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kehabisan-persediaan.md",
+      "title": "Pasar yang Kehabisan Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.913992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kehausan.md",
+      "title": "Pasar dan Gelas yang Tak Pernah Terisi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.913992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kehidupan-santai.md",
+      "title": "Pasar yang Menjual Waktu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.913992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kekenyangan.md",
+      "title": "Pasar Tradisional dan Konspirasi Kekenyangan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.915354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kelaparan.md",
+      "title": "Pasar Tradisional dan Misteri Ayam Goreng yang Mematikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.915354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kelelawar.md",
+      "title": "Pasar Malam dan Negosiasi Kelelawar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.915354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kelomanghermit-crab.md",
+      "title": "Pasar Tradisional dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.916797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kendang-alat-musik.md",
+      "title": "Orkestra Kendang dan Pasar yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.916797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kepanasan.md",
+      "title": "Fenomena Kepanasan Pasar dan Penemuan Es Krim yang Menolak Mencair",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.916797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kepiting.md",
+      "title": "Kepiting yang Berbisik di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.918262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang-Kerang dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.918262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-keripik.md",
+      "title": "Keripik Rahasia dan Pasar yang Penuh Intrik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.918262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kerupuk.md",
+      "title": "Pasar Tradisional dan Misteri Kerupuk Gaib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.919676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kesepian.md",
+      "title": "Pasar Kesendirian dan Pedagang Pemikir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.919676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kisah-petualangan.md",
+      "title": "Petualangan Tersembunyi di Balik Stand Tempe",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.920698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kliping-berita.md",
+      "title": "Penemuan Heboh di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.920698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-koboi.md",
+      "title": "Duel Harga di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.920698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-koleksi-perangko.md",
+      "title": "Perangko Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.922119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kombinasi-warna.md",
+      "title": "Warna-Warni Pasar dan Misteri Bayam Biru",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.923206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-komputer-kuantum.md",
+      "title": "Revolusi Quantum di Kios Tahu Bulat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.923206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kopi-instan.md",
+      "title": "Kopi Instan dan Pasar Tradisional yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.923206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kosmetik.md",
+      "title": "Lipstik yang Mengubah Hidup di Los Pasaros",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.924685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kota-bawah-tanah.md",
+      "title": "Rahasia Pasar Bebek dan Kota Bawah Tanah yang Tak Pernah Diceritakan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.924685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kriteria-barang-mewah.md",
+      "title": "Pasar Tradisional dan Barang Mewah yang Tidak Terlalu Mewah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.925759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kuda-terbang.md",
+      "title": "Pasar Tradisional dan Masalah Parkir Kuda Terbang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.925759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-kuliner-ekstrim.md",
+      "title": "Pasar Ajaib dan Misi Kerupuk Terbang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.926790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kunang-kunang.md",
+      "title": "Pasar Tradisional di Bawah Cahaya Ribuan Kunang-Kunang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.926790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Pasar yang Selalu Basah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.927826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-kursi-yg-nyaman.md",
+      "title": "Pasar Sunyi dan Kursi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.927826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-lagu-pengantar-tidur.md",
+      "title": "Pasar Tradisional dan Kompetisi Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.927826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-lampu-hemat-energi.md",
+      "title": "Revolusi Lampu di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.929242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lapangan-kosong.md",
+      "title": "Pasar Tradisional dan Lapangan Kosong yang Diam-Diam Berdiskusi Tentang Pensiun",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.929242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lauk-pauk.md",
+      "title": "Rahasia Sup Ayam Pasar Tradisional yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.929242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-laut-dalam.md",
+      "title": "Misteri Lele Laut dalam dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.930714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lelucon.md",
+      "title": "Ketika Pedagang Tahu Menjadi Konsultan Pasar Modal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.931806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-lemari-besi.md",
+      "title": "Rahasia Besar di Balik Pasar Tradisional dan Lemari Besi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.931806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Bayangan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.931806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lorong-bawah-tanah.md",
+      "title": "Pasar Tradisional Lorong Bawah Tanah dan Misteri Bau Tersembunyi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.933190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lukisan-abstrak.md",
+      "title": "Di Balik Pasar dan Kanvas: Sebuah Negosiasi Penuh Warna",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.933190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-lukisan-gua.md",
+      "title": "Pasar Tradisional dan Misteri Catatan Gua Kuno",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.933190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lumba-lumba.md",
+      "title": "Pasar Tradisional yang Tiba-Tiba Terobsesi dengan Lumba-Lumba",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.934690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-lupa.md",
+      "title": "Pasar yang Melupakan Keberadaannya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.934690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-makan.md",
+      "title": "Pasar Tradisional dan Misteri di Balik Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.934690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-makanan-fermentasi.md",
+      "title": "Rahasia di Balik Tenda Tempe Raksasa",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.936177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mandi.md",
+      "title": "Pasar Tradisional dan Kebijakan Mandi Wajib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.936177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-manusia-masa-depan.md",
+      "title": "Pasar Tradisional dan Revolusi Sambal Quantum",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.936177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-manusia-purba.md",
+      "title": "Pasar Tradisional dan Rahasia Manusia Purba",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.937662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-marketing.md",
+      "title": "Strategi Pemasaran Telur Bebek di Pasar Tradisional yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.937662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-martabak.md",
+      "title": "Martabak Misterius dan Pasar Tradisional yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.938663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mata-uang-kuno.md",
+      "title": "Pasar Tradisional dan Fenomena Koin Keramat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.938663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-matahari-terbenam.md",
+      "title": "Peradaban Sapi dan Misteri Kupon Pasar Senja",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.939794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-matahari-terbit.md",
+      "title": "Pasar Subuh dan Misteri Sang Penjaga Matahari",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.939794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-matematika.md",
+      "title": "Misteri Kubis dan Rumus Kuadrat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.940829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-memasak.md",
+      "title": "Resep Rahasia Nenek dan Pasar yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.940829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-membaca-terbalik.md",
+      "title": "Pedagang Pasar dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.941941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-membaca.md",
+      "title": "Pasar Tradisional dan Kompetisi Membaca Cepat: Sebuah Komedi Absurd",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.941941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-mengantuk.md",
+      "title": "Pasar Tradisional dan Misteri Kantuk yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.941941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mengetik.md",
+      "title": "Pasar Tradisional dan Mesin Ketik Bertinta Sambal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.943413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-menguap-ngantuk.md",
+      "title": "Pasar Tradisional dan Kompetisi Menguap Terlama",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.943413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mental-baja.md",
+      "title": "Pasar Tradisional dan Kompetisi Mental Baja",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.944424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mikroskop.md",
+      "title": "Mikroskop dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.944424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mimpi-buruk.md",
+      "title": "Bagaimana Kacang Panjang Bisa Menghancurkan Hidup Anda",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.945620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-mimpi.md",
+      "title": "Pasar Tradisional dan Bisnis Mimpi yang Menggelikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.945620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-miniatur-hewan-plastik.md",
+      "title": "Pasar Tradisional dan Konspirasi Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.946763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-minuman-non-alkohol.md",
+      "title": "Rahasia Es Teh Termahal di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.947767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-minuman-soda.md",
+      "title": "Pasar Tradisional dan Revolusi Soda Rasa Mistik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.947767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-minyak-angin.md",
+      "title": "Pasar Tradisional dan Minyak Angin: Konspirasi Aroma yang Meletus",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.948771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-monitor-CRT-hitam-putih.md",
+      "title": "Operasi Rahasia Tukang Sayur dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.948771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-msg-monosodium-glutamat.md",
+      "title": "Rahasia Terselubung di Antara Bau Ikan dan Cabai Kering",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.950016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-mumi-mesir.md",
+      "title": "Mumi Mesir di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.951013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-musik-instrumental.md",
+      "title": "Konser Sonata dalam Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.952294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-musim-gugur.md",
+      "title": "Musim Gugur dan Pasar dengan Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.952294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-nada-musik.md",
+      "title": "Simfoni Pasar di Tengah Rebutan Tempe",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.953464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-nafsu-makan.md",
+      "title": "Pasar Tradisional dan Misteri Perut yang Tak Kunjung Kenyang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.954649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-nasi.md",
+      "title": "Nasi Lembut yang Menyusun Revolusi Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.955739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-naskah-kuno.md",
+      "title": "Naskah Misterius di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.957170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-nelayan.md",
+      "title": "Pasar Tradisional dan Misteri Ikan yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.958181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-nostalgia.md",
+      "title": "Pasar Tradisional dan Rahasia Tahu Kuno",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.958181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-novel-klasik.md",
+      "title": "Misteri Klasik di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.959369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-obat-batuk-sirup.md",
+      "title": "Obat Batuk Sirup dan Pasar yang Tiba-tiba Berbisik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.960483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-obat-nyamuk.md",
+      "title": "Pasar Tradisional dan Saga Obat Nyamuk",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.961083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-olahraga-tinju.md",
+      "title": "Duel Tinju di Tengah Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.961880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-otak-yang-cerdas.md",
+      "title": "Kecerdasan Otak dan Pasar Tradisional yang Membingungkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.961880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Bebek di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.963369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-papan-reklame.md",
+      "title": "Pasar Tradisional dan Papan Reklame: Kisah Pedagang dan Pesan yang Salah Kaprah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.963848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-paracetamol.md",
+      "title": "Ramuan Ajaib Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.964366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-pedang-plastik.md",
+      "title": "Pasar Tradisional dan Duel Pedang Plastik Paling Epik di Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.964850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pejalan-kaki.md",
+      "title": "Pasar Tradisional dan Pejalan Kaki yang Tersesat di Sistem Navigasi Sosial",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.964850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-pelangi-sore.md",
+      "title": "Keajaiban Pelangi dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.965769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pembaca-berita.md",
+      "title": "Pembaca Berita Pasar Tradisional dan Misteri Kunci yang Hilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.966287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-penemuan-bersejarah.md",
+      "title": "Pasar Tradisional dan Koin Kuno yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.966287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pengetahuan-trivia.md",
+      "title": "Misteri Trivia di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.967372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-penggemukan-ternak.md",
+      "title": "Persekongkolan Ternak dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.967776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-penghuni-apartemen.md",
+      "title": "Pasar Tradisional dan Misteri Tetesan Bau Kari",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.967776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-penghuni-gua.md",
+      "title": "Pasar Tradisional dan Pencipta Peradaban Ubi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.968777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-penjual-kaki-lima.md",
+      "title": "Misteri Sop Buntut yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.968777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-penyakit-karangan.md",
+      "title": "Keajaiban Obat Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.969780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-penyu.md",
+      "title": "Penyu Bernama Margiono dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.970291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-perang-makanan.md",
+      "title": "Pertempuran Epik di Pasar Tradisional: Revolusi Sayur dan Sambal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.970291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Pasar Durian yang Menggila",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.971375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perbaikan-jalan.md",
+      "title": "Pasar Tradisional dan Lubang Misterius",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.971375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-perbaikan-rumah.md",
+      "title": "Konspirasi Genteng Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.971375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-percabangan-jalan-yang-membingungkan.md",
+      "title": "Pasar Tradisional dan Misteri Jalan Tiga Belas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.972834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perikanan.md",
+      "title": "Misteri Ikan yang Hanya Dijual Jika Dirayu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.973344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perisa-makanan-buatan.md",
+      "title": "Pasar Tradisional dan Revolusi Perisa Buatan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.973845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perjalaman-antariksa.md",
+      "title": "Pasar Bebek Galaksi dan Teka-Teki Sedotan Kosmik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.974354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perjalanan-darat.md",
+      "title": "Pedagang Durian dan Rencana Tersembunyi di Balik Truk Hijau",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.974354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-perjalanan-laut.md",
+      "title": "Kapal Layar dan Daya Saing Kacang Panjang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.975261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-perjalanan-udara.md",
+      "title": "Para Pedagang Pasar yang Terjebak di Bandara",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.975764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-permainan-kartu.md",
+      "title": "Kompetisi Kartu di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.975764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-permainan-sulap.md",
+      "title": "Rahasia Pisau Terbang di Pasar Pagi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.976837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-permainan-ular-tangga.md",
+      "title": "Pasar dan Ular Tangga: Strategi Hidup di Antara Warung dan Dadu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.976837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-permen-coklat.md",
+      "title": "Misteri Permen Coklat di Pasar Tradisional Sukamaju",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.976837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-permen-rasa-baru.md",
+      "title": "Misteri Permen Rasa Baru di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.978193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-persaingan-antar-kementrian.md",
+      "title": "Perang Cabe antara Kementerian",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.978635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-persilangan-hewan-antar-spesies.md",
+      "title": "Pasar Tradisional dan Ayam Berwajah Ikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.979184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Pisang yang Bermimpi Menjadi Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.979689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pesawat-antik.md",
+      "title": "Misteri Mesin Jahit di Hanggar Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.980195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pesta-tidak-jelas.md",
+      "title": "Pasar Tradisional dan Pesta Misterius dengan Undangan yang Salah Alamat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.980716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-peta-dunia.md",
+      "title": "Pasar Tradisional yang Menentukan Geopolitik Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.980716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-petir-menyambar.md",
+      "title": "Petir dan Pasar Tradisional yang Memantik Revolusi Umbi-Umbian",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.980716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-piano.md",
+      "title": "Piano dan Pasar Tradisional yang Memecahkan Masalah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.982199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pikiran.md",
+      "title": "Pasar Pikiran dan Tawar-Menawar yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.982199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pintu-gerbang.md",
+      "title": "Gerbang Misterius dan Kompetisi Sayur Tercepat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.983216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-piring-terbang.md",
+      "title": "Aroma Pasar dan Misteri Lintas Ruang Udara",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.983216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pisau.md",
+      "title": "Pisau Ajaib Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.984228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-pistol-air.md",
+      "title": "Hari Ketika Pasar Tradisional Menjadi Medan Pertempuran Pistol Air",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.984868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pizza.md",
+      "title": "Rahasia Pizza Terlezat di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.985426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-plester-luka.md",
+      "title": "Operasi Rahasia Plester Luka di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.986505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-pohon-tertinggi.md",
+      "title": "Pasar Tradisional dan Pohon Tertinggi yang Berbisik",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.986505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-politik-nasional.md",
+      "title": "Pasar Tradisional dan Kehebohan Politik Ayam Kampung",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.986505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-pomade.md",
+      "title": "Misteri Pomade di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.987926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-poster-pengumuman.md",
+      "title": "Pasar Tradisional yang Mengumumkan Dirinya Sendiri",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.988410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-printer-makanan-3D.md",
+      "title": "Petualangan Printer Makanan 3D di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.988916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-procrastination.md",
+      "title": "Kehidupan Rahasia Pedagang dan Penundaan yang Mulia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.988916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-protein-shake.md",
+      "title": "Pasar Tradisional dan Protein Shake di Tengah Kekacauan yang Lucu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.989860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-pupuk-kandang.md",
+      "title": "Revolusi Pupuk di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.989860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-putri-duyung.md",
+      "title": "Pasar Tradisional Dan Mitos Harga Ikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.990785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-rakit.md",
+      "title": "Rakit Pasar dan Drama Penjual Ikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.990785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-rambu-lalu-lintas-baru.md",
+      "title": "Pasar Tradisional dan Misteri Rambu Lalu Lintas Baru",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.990785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rambut-palsu.md",
+      "title": "Rambut Palsu dan Rahasia Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.991930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ramuan-minuman.md",
+      "title": "Pasar Paling Rahasia yang Tidak Bisa Disembunyikan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.991930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ransum-makanan.md",
+      "title": "Pasar Tradisional dan Ransum yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.992934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rasa-malas.md",
+      "title": "Pasar Tradisional dan Misteri Tukang Tahu Malas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.993517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-rasa-penasaran.md",
+      "title": "Misteri Pasar Tradisional dan Juru Masak Tak Kasatmata",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.993517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-rasi-bintang.md",
+      "title": "Pasar Bintang dan Rahasia Zodiak Cabai Merah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.994454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rawa-yang-seram.md",
+      "title": "Pasar yang Menjual Semua Kecuali Akal Sehat",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.994454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rejeki-nomplok.md",
+      "title": "Pasar Tradisional dan Misteri Uang Melayang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.995528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-reklamasi-pantai.md",
+      "title": "Pasar Tradisional di Tengah Laut",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.995528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rempah-rempah.md",
+      "title": "Rempah-Rempah Rahasia di Balik Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.995528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-rental-kendaraan-aneh.md",
+      "title": "Keruwetan Pasar Tradisional dan Balada Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.996937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-resep-nenek.md",
+      "title": "Misi Rahasia di Balik Resep Rahasia Nenek",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.996937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-restoran.md",
+      "title": "Rahasia Rendang Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.997964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Tukang Pecel dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.997964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-robot.md",
+      "title": "Pasar Tradisional dan Revolusi Robot Cuci Piring",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.997964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.999340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-rusa.md",
+      "title": "Pasar Tradisional dan Masalah Rusa yang Tak Disangka",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.999965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.000482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pertarungan Harga di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.000482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sarung-tangan.md",
+      "title": "Sarung Tangan Ajaib yang Tidak Melibatkan Keajaiban",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.000482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-science-fiction.md",
+      "title": "Pasar Tradisional dan Masalah Kupu-Kupu Kuantum",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.001972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sejarah.md",
+      "title": "Misteri Keris di Pasar Bawah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.002513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sekolah-bagi-calon-supervillain.md",
+      "title": "Pasar Tradisional dan Akademi Supervillain: Sebuah Drama Kolosal",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.003015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-selfie.md",
+      "title": "Pasar Tradisional dan Revolusi Selfie",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.003015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-semak-belukar.md",
+      "title": "Transaksi Misterius di Antara Semak Belukar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.004017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-semboyan-perusahaan.md",
+      "title": "Pasar Tradisional dan Filosofi \"Percaya pada Kesegaran\"",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.004499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-senapan-mainan.md",
+      "title": "Operasi Senapan Mainan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.004499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-seniman-jalanan.md",
+      "title": "Pasar Pagi dan Misteri Lukisan Bayangan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.005501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi di Antara Aroma Ikan Asin",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.005501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sepatu-roda.md",
+      "title": "Pasar Tradisional Dengan Lintasan Sepatu Roda",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.006534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sepeda-onthel.md",
+      "title": "Pasar dan Misteri Sepeda Onthel yang Tak Tertandingi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.007026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-serangan-hama.md",
+      "title": "Pasar Tikus dan Rahasia Pedagang Tahu",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.007522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-serangga.md",
+      "title": "Pasar Tradisional dan Rahasia Besar Koloni Serangga",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.007522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-siaran-radio.md",
+      "title": "Pasar Tradisional Memanggil",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.008447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sinar-laser.md",
+      "title": "Revolusi Laser di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.008447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-singkongubi.md",
+      "title": "Ubi-Ubi dan Pasar Tradisional yang Terlalu Kompetitif",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.009407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sinyal-asap.md",
+      "title": "Pasar Tradisional dan Masalah Transmisi Asap",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.009407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sirkus.md",
+      "title": "Pasar Tradisional dan Rahasia Atraksi Sirkus",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.009407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sistem-operasi-DOS.md",
+      "title": "Misteri Pasar Tradisional dan DOS yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.010538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sketsa-wajah.md",
+      "title": "Pasar Tradisional dan Sketsa Wajah yang Mengubah Takdir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.010538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-skripsi-mahasiswa.md",
+      "title": "Skripsi Kacang Hijau dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.011656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-soto-jenis-baru.md",
+      "title": "Revolusi Soto di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.012175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sound-effects.md",
+      "title": "Pasar Tradisional dan Orkestra Efek Suara",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.012669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-spidol-warna.md",
+      "title": "Pasar dan Spidol yang Mengubah Nasib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.013161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-studi-tur-murid-murid-SD.md",
+      "title": "Ekskursi Tak Terduga di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.013161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-suara-atau-jejak-hewan.md",
+      "title": "Pasar Tradisional Dengan Misteri Suara Kambing yang Tak Pernah Ada Kambingnya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.014163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-suara-bising.md",
+      "title": "Pasar Tradisional dan Orkestra Kacau yang Mengubah Dunia",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.014163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-suara-jangkrik.md",
+      "title": "Pasar Tradisional dan Jangkrik yang Mengatur Ekonomi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.014163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sumber-energi.md",
+      "title": "Pasar Tradisional Tenaga Angin",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.015529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sumpit.md",
+      "title": "Pasar Tradisional dan Misteri Sumpit Emas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.015993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-sungai.md",
+      "title": "Pasar Terapung dan Misteri Ikan yang Tersinggung",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.016498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-sunyi-senyap.md",
+      "title": "Keheningan yang Menyesakkan di Pasar Semilir",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.016498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-supermarket.md",
+      "title": "Persekutuan Rahasia antara Pasar Tradisional dan Supermarket",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.017500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-supernova-bintang.md",
+      "title": "Supernova Diskon di Pasar Senja",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.017871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-surat-dalam-botol.md",
+      "title": "Misteri Botol di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.017871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-surplus-panen.md",
+      "title": "Perang Mangga dan Dilema Durian",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.018873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-suvenir-wisata.md",
+      "title": "Pasar Suvenir dan Misteri Kaleng Kue yang Hilang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.018873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-taman-bunga-liar.md",
+      "title": "Sebuah Hari Biasa yang Tidak Biasa di Pasar Tradisional dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.018873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-tambak-ikan.md",
+      "title": "Misteri Harga Ikan dan Konspirasi Pasar Timbul-Tenggelam",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.020238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tanaman-karnivora.md",
+      "title": "Pasar Tradisional dan Rahasia Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.020238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tanaman-langka.md",
+      "title": "Misteri Daun Keladi Emas di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.021089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kehebohan di Pasar: Kale Super dan Sekam Misterius",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.021089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tanda-baca-tambahan.md",
+      "title": "Pasar Tradisional dan Misteri Tanda Baca",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.022030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Atas Daun Pisang",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.022030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-tarian-hujan.md",
+      "title": "Pasar Tradisional dan Rahasia Tarian Hujan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.022030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tas-belanja.md",
+      "title": "Hari Tas Belanja Nasional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.023032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tata-bahasa.md",
+      "title": "Tata Bahasa di Tengah Hiruk Pikuk Pasar",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.023032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-teka-teki.md",
+      "title": "Misteri Kentang Emas di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.024371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-telegram.md",
+      "title": "Pasar Telegram dan Misteri Nenek Bu Sumi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.024371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-telepati.md",
+      "title": "Pasar Tradisional dan Telepati yang Membingungkan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.025127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-telur-mata-sapi.md",
+      "title": "Petualangan Telur Mata Sapi di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.025127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tenaga-nuklir.md",
+      "title": "Pasar Tradisional dan Lelang Uranium: Sebuah Kisah Cerdas",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.026108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-teropong.md",
+      "title": "Teropong Ajaib dan Misteri Harga Cabai di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.026108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tersandung.md",
+      "title": "Ketika Sepatu Hak Tinggi Bertemu Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.027108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-tidur.md",
+      "title": "Pasar Tradisional yang Terlalu Nyaman untuk Tidak Tidur",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.027108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-toko-buku-loak.md",
+      "title": "Pasar Tradisional dan Misteri Buku Loak yang Mengubah Harga Tempe",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.028479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tokoh-figuran.md",
+      "title": "Pasar Tradisional dan Misteri Si Tukang Parkir yang Tak Pernah Lelah",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.028479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Pasar Tradisional dan Tombol Setuju yang Mengubah Hidup",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.029480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-traktiran.md",
+      "title": "Tragedi Kacang Tanah dan Peperangan Traktiran di Pasar Selasa",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.029480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-traktor.md",
+      "title": "Revolusi Traktor dan Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.029480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-trenggiling.md",
+      "title": "Trenggiling dan Pasar Tradisional yang Terlalu Kompetitif",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.030847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-tulisan-sandi.md",
+      "title": "Pasar Tradisional dan Rahasia di Balik Tulisan Sandi",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.030847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-turis-dari-planet-lain.md",
+      "title": "Turis Antargalaksi dan Dilema Harga Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.031896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-udara-pegunungan.md",
+      "title": "Misteri Aroma Kemakmuran di Pasar Pegunungan",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.031896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.032917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-vampir.md",
+      "title": "Gigitan Diskon di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.032917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-vitamin-C.md",
+      "title": "Pemberontakan Jeruk di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.032917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-waktu.md",
+      "title": "Pasar Tradisional dan Rahasia Jam Dinding Ajaib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.034341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-warung-pojok.md",
+      "title": "Sebuah Perkara di Warung Kopi Pojok dan Pasar Tradisional Grobak Jaya",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.034341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Bau Asam di Pasar Tradisional",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.035213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-wisata-alam.md",
+      "title": "Rahasia Eksklusif Tahu Berbumbu di Lereng Bukit Tropis",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.035213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-wisata-kota.md",
+      "title": "Wisatawan dan Pasar dengan Aturan Ajaib",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.036216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar-tradisional-zebra.md",
+      "title": "Zebra di Lorong Cabai",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.036545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "pasar-tradisional-zombie.md",
+      "title": "Pasar Tradisional dan Zombifikasi Tempe Masak",
+      "path": "chatgpt/benda/Pasar Tradisional/pasar-tradisional-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:24.036545+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1759,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1759,
+  "lastUpdated": "2025-05-09T03:23:04.260302+00:00"
+}

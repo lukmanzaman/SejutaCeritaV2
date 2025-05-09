@@ -1,0 +1,3526 @@
+{
+  "name": "Wortel",
+  "path": "chatgpt/benda/Wortel",
+  "files": [
+    {
+      "name": "Wortel-Ayam.md",
+      "title": "Misteri Di Balik Lelehan Sup Ayam Wortel di Desa Kukuruyuk",
+      "path": "chatgpt/benda/Wortel/Wortel-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.231121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Balon-Udara.md",
+      "title": "Perjalanan Epik Wortel dan Balon Udara di Langit Desa Kertaraya",
+      "path": "chatgpt/benda/Wortel/Wortel-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.231121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Ban-Bekas.md",
+      "title": "Klub Wortel dan Ban Bekas",
+      "path": "chatgpt/benda/Wortel/Wortel-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.231121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Bantal-Guling.md",
+      "title": "Konspirasi Wortel dan Bantal Guling di Balik Festival Tidur Nasional",
+      "path": "chatgpt/benda/Wortel/Wortel-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.232431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Batu-Bata.md",
+      "title": "Batu Bata dan Wortel dalam Konspirasi Paling Membingungkan di Dunia Konstruksi",
+      "path": "chatgpt/benda/Wortel/Wortel-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.232903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Bawang-Putih.md",
+      "title": "Pertarungan Epik di Pasar Sayuran",
+      "path": "chatgpt/benda/Wortel/Wortel-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.232903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Bebek.md",
+      "title": "Kompetisi Kuliner Wortel-Bebek yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.232903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Beras.md",
+      "title": "Misteri Wortel dan Beras: Sebuah Kasus di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Wortel/Wortel-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.233905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Botol-Kaca.md",
+      "title": "Pelarian Wortel dan Ironi Botol Kaca",
+      "path": "chatgpt/benda/Wortel/Wortel-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.233905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Buku-Catatan.md",
+      "title": "Misteri Wortel yang Dicatat dengan Sangat Serius",
+      "path": "chatgpt/benda/Wortel/Wortel-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.235079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Bunga-Mawar.md",
+      "title": "Misteri Kompetisi Wortel dan Mawar",
+      "path": "chatgpt/benda/Wortel/Wortel-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.235079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Cendol.md",
+      "title": "Kompetisi Memasak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.235079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Cermin.md",
+      "title": "Rahasia Cermin di Toko Sayur Tepi Jalan",
+      "path": "chatgpt/benda/Wortel/Wortel-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.236358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Cokelat-Batangan.md",
+      "title": "Misteri Kompetisi Kue Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.237022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Daftar-belanja.md",
+      "title": "Perburuan Wortel Epik di Supermarket",
+      "path": "chatgpt/benda/Wortel/Wortel-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.237022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Dasi-Kupu-kupu.md",
+      "title": "Misteri Wortel dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Wortel/Wortel-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.237022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Donat.md",
+      "title": "Petualangan Pahit-Manis di Klub Pecinta Makanan Bulat",
+      "path": "chatgpt/benda/Wortel/Wortel-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.238024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Drama-Radio.md",
+      "title": "Misteri Wortel Hilang di Studio Drama Radio",
+      "path": "chatgpt/benda/Wortel/Wortel-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.239090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Ember-air.md",
+      "title": "Kebijakan Irigasi dan Revolusi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.239679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Gamelan.md",
+      "title": "Orkestra Wortel dan Misteri Gamelan",
+      "path": "chatgpt/benda/Wortel/Wortel-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.239679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Gelas.md",
+      "title": "Misteri Wortel di Gelas Kristal",
+      "path": "chatgpt/benda/Wortel/Wortel-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.239679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Gudang.md",
+      "title": "Gudang, Wortel, dan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Wortel/Wortel-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.240718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Halaman-rumah.md",
+      "title": "Misteri Wortel yang Tak Kunjung Tumbuh",
+      "path": "chatgpt/benda/Wortel/Wortel-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.240718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Ikan-tuna.md",
+      "title": "Kompetisi Masak Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.241745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak Yang Tak Pernah Lurus",
+      "path": "chatgpt/benda/Wortel/Wortel-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.241745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Jam-Dinding.md",
+      "title": "Jam Dinding dan Wortel di Balik Misteri Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Wortel/Wortel-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.241745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Jendela.md",
+      "title": "Konspirasi Wortel dan Jendela yang Membingungkan",
+      "path": "chatgpt/benda/Wortel/Wortel-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.242767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Jeruk.md",
+      "title": "Kompetisi Dapur dan Teori Konspirasi Vitamin C",
+      "path": "chatgpt/benda/Wortel/Wortel-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.242767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kacang.md",
+      "title": "Konferensi Akbar Persatuan Wortel dan Kacang",
+      "path": "chatgpt/benda/Wortel/Wortel-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.243838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kalkulator.md",
+      "title": "Persamaan Wortel dan Kalkulator",
+      "path": "chatgpt/benda/Wortel/Wortel-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.243838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kambing.md",
+      "title": "Konspirasi Kambing dan Wortel di Desa Tersesat",
+      "path": "chatgpt/benda/Wortel/Wortel-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.243838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kasur.md",
+      "title": "Misteri Hotel Kasur dan Pasar Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.244862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kebun-binatang.md",
+      "title": "Misteri Wortel di Kebun Binatang",
+      "path": "chatgpt/benda/Wortel/Wortel-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.244862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Keju.md",
+      "title": "Misteri Besar Festival Lasagna Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.245893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kendi-Tanah-Liat.md",
+      "title": "Konspirasi Wortel dan Kendi Tanah Liat di Desa Wancala",
+      "path": "chatgpt/benda/Wortel/Wortel-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.245893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kentang-Goreng.md",
+      "title": "Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.245893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kerajinan-tangan.md",
+      "title": "Carrotopia dan Seni Origami yang Terlarang",
+      "path": "chatgpt/benda/Wortel/Wortel-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.246917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Keranjang.md",
+      "title": "Misteri Wortel yang Tak Pernah Sampai di Keranjang",
+      "path": "chatgpt/benda/Wortel/Wortel-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.247709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kereta-Api.md",
+      "title": "Misteri Kereta Cepat dan Revolusi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.247709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kertas.md",
+      "title": "Kompetisi Wortel dan Kertas",
+      "path": "chatgpt/benda/Wortel/Wortel-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.248902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kipas-Angin.md",
+      "title": "Konspirasi Wortel dan Kipas Angin",
+      "path": "chatgpt/benda/Wortel/Wortel-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.248902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kopi-Bubuk.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.249805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Korek-Api.md",
+      "title": "Misteri Kecil di Toko Sayur dan Penyebabnya",
+      "path": "chatgpt/benda/Wortel/Wortel-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.249805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Kue-lebaran.md",
+      "title": "Misteri Toko Kue dan Wortel yang Menghilang",
+      "path": "chatgpt/benda/Wortel/Wortel-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.249805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Kunci-Gembok.md",
+      "title": "Klub Wortel dan Kunci Gembok",
+      "path": "chatgpt/benda/Wortel/Wortel-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.250808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Lampu-Minyak.md",
+      "title": "Misteri Wortel dan Lampu Minyak di Pasar Malam",
+      "path": "chatgpt/benda/Wortel/Wortel-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.251515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Lem-Uhu.md",
+      "title": "Misteri Kompetisi Patung Wortel di Desa Cempluk",
+      "path": "chatgpt/benda/Wortel/Wortel-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.251515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Lilin.md",
+      "title": "Konspirasi Wortel dan Lilin di Desa Karang Bening",
+      "path": "chatgpt/benda/Wortel/Wortel-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.251515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Lonceng.md",
+      "title": "Misteri Lonceng Wortel yang Terlupakan",
+      "path": "chatgpt/benda/Wortel/Wortel-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.251515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Madu-Murni.md",
+      "title": "Konspirasi Wortel dan Madu di Balik Kompetisi Kue Terheboh Sejagat Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.252905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Mainan-Anak-anak.md",
+      "title": "Kompetisi Wortel Tercepat yang Pernah Ada",
+      "path": "chatgpt/benda/Wortel/Wortel-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.252905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Mangga.md",
+      "title": "Misteri Mangga yang Membenci Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.254048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Meja.md",
+      "title": "Misteri Wortel yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.254048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Menu-sarapan.md",
+      "title": "Sarapan yang Tertunda Akibat Insiden Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.254913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Mie-Instan.md",
+      "title": "Misteri Besar di Balik Wortel dan Mie Instan",
+      "path": "chatgpt/benda/Wortel/Wortel-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.254913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Nanas-Kaleng.md",
+      "title": "Misteri Resep Rahasia Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Wortel/Wortel-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.254913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Nyamuk.md",
+      "title": "Konspirasi Wortel dan Nyamuk di Desa Ngelantur",
+      "path": "chatgpt/benda/Wortel/Wortel-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.255916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Obeng.md",
+      "title": "Insiden Wortel dan Obeng: Sebuah Drama yang Tidak Terencana",
+      "path": "chatgpt/benda/Wortel/Wortel-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.255916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Oreo.md",
+      "title": "Konspirasi Wortel dan Oreo di Balik Layar Kompetisi Kuliner",
+      "path": "chatgpt/benda/Wortel/Wortel-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.257118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Pakan-Ternak.md",
+      "title": "Pemberontakan Wortel dan Konspirasi Pakan Ternak",
+      "path": "chatgpt/benda/Wortel/Wortel-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.257118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Paku.md",
+      "title": "Misteri Wortel dan Paku di Tengah Kompetisi Memasak",
+      "path": "chatgpt/benda/Wortel/Wortel-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.257118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Panci.md",
+      "title": "Skandal Wortel di Festival Panci",
+      "path": "chatgpt/benda/Wortel/Wortel-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.258287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Patung.md",
+      "title": "Konspirasi Wortel di Taman Patung",
+      "path": "chatgpt/benda/Wortel/Wortel-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.258949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Pelelangan.md",
+      "title": "Pelelangan Terbesar dalam Sejarah Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.258949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Permen-Karet.md",
+      "title": "Misteri Di Balik Wortel dan Permen Karet",
+      "path": "chatgpt/benda/Wortel/Wortel-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.259921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Piring.md",
+      "title": "Misteri Besar di Balik Seminar Wortel dan Piring",
+      "path": "chatgpt/benda/Wortel/Wortel-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.259921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Pisang.md",
+      "title": "Konspirasi Pisang dan Wortel di Kantin Kantor",
+      "path": "chatgpt/benda/Wortel/Wortel-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.261033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Pohon-kelapa.md",
+      "title": "Misteri Konyol di Balik Persekutuan Wortel dan Pohon Kelapa",
+      "path": "chatgpt/benda/Wortel/Wortel-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.261033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Roti-Bakar.md",
+      "title": "Misteri Kompetisi Kuliner Paling Absurd di Desa Krikil",
+      "path": "chatgpt/benda/Wortel/Wortel-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.261033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Roti-Tawar.md",
+      "title": "Sekolah Tinggi Ilmu Sandwich dan Teori Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.262422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Sabun.md",
+      "title": "Misteri Wortel Sabun di Balik Ruang Spa",
+      "path": "chatgpt/benda/Wortel/Wortel-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.262422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sandal-Jepit.md",
+      "title": "Misteri Klub Pemakan Wortel dan Dendam Sandal Jepit",
+      "path": "chatgpt/benda/Wortel/Wortel-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.262422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sapi.md",
+      "title": "Misteri Wortel dan Sapi di Lahan Pak Gunarto",
+      "path": "chatgpt/benda/Wortel/Wortel-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.263423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sapu-Lidi.md",
+      "title": "Klub Gagalnya Revolusi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.264094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Selai-Kacang.md",
+      "title": "Misteri Wortel yang Membawa Kacang",
+      "path": "chatgpt/benda/Wortel/Wortel-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.264094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Selang-Air.md",
+      "title": "Misteri Wortel yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.264094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Semangka.md",
+      "title": "Kompetisi Kuliner Wortel vs Semangka yang Penuh Intrik",
+      "path": "chatgpt/benda/Wortel/Wortel-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.265095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sendok-garpu.md",
+      "title": "Kompetisi Kuliner dengan Filosofi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.265095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sepatu.md",
+      "title": "Insiden Wortel dan Sepatu yang Mengguncang Pasar Minggu",
+      "path": "chatgpt/benda/Wortel/Wortel-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.266293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sepeda.md",
+      "title": "Kompetisi Sepeda untuk Wortel Tercepat",
+      "path": "chatgpt/benda/Wortel/Wortel-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.266293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Setrika.md",
+      "title": "Misteri Wortel Gosong di Balik Setrika Berasap",
+      "path": "chatgpt/benda/Wortel/Wortel-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.266293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Sikat-Gigi.md",
+      "title": "Insiden Wortel dan Sikat Gigi di Kota Serba Salah",
+      "path": "chatgpt/benda/Wortel/Wortel-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.267474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sisir.md",
+      "title": "Kejadian Luar Biasa di Lomba Sisir dan Wortel Nasional",
+      "path": "chatgpt/benda/Wortel/Wortel-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.267474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Sofa.md",
+      "title": "Klub Diskusi Sayuran dan Sofa",
+      "path": "chatgpt/benda/Wortel/Wortel-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.267474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Sosis.md",
+      "title": "Kompetisi Memasak Antar Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.268476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Sprei.md",
+      "title": "Klub Sprei dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.269104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Susu-Kaleng.md",
+      "title": "Akademi Kuliner Rahasia yang Mengubah Wortel dan Susu Kaleng Menjadi Tren Gastronomi",
+      "path": "chatgpt/benda/Wortel/Wortel-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.269104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Tanaman-hias.md",
+      "title": "Klub Rahasia Wortel dan Tanaman Hias",
+      "path": "chatgpt/benda/Wortel/Wortel-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.270296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Tas-Sekolah.md",
+      "title": "Operasi Rahasia Wortel di Tas Sekolah",
+      "path": "chatgpt/benda/Wortel/Wortel-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.270296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Teh-Hijau.md",
+      "title": "Misteri Klub Teh Hijau dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.270296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-Telur-Asin.md",
+      "title": "Misteri Kompetisi Kuliner Wortel dan Telur Asin",
+      "path": "chatgpt/benda/Wortel/Wortel-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.271600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Tempe-Bacem.md",
+      "title": "Misteri Kompetisi Memasak dan Konspirasi Wortel-Bacem",
+      "path": "chatgpt/benda/Wortel/Wortel-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.272024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Terompet.md",
+      "title": "Simfoni Agung di Ladang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.272024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Topi-Jerami.md",
+      "title": "Petualangan Wortel dan Topi Jerami di Festival Kembang Kol",
+      "path": "chatgpt/benda/Wortel/Wortel-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.273031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Uang-receh.md",
+      "title": "Misteri Wortel Kaya Mendadak",
+      "path": "chatgpt/benda/Wortel/Wortel-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.274035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Udang-Goreng.md",
+      "title": "Kompetisi Kuliner Tanpa Logika",
+      "path": "chatgpt/benda/Wortel/Wortel-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.274035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-Yoghurt.md",
+      "title": "Kompetisi Kuliner Wortel dan Yoghurt yang Mencengangkan",
+      "path": "chatgpt/benda/Wortel/Wortel-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.274035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-action-figure.md",
+      "title": "Perang Dingin di Rak Dapur",
+      "path": "chatgpt/benda/Wortel/Wortel-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.275035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-akrobat.md",
+      "title": "Festival Wortel Terbang di Lembah Akrobatik",
+      "path": "chatgpt/benda/Wortel/Wortel-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.275035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-akuarium.md",
+      "title": "Hari-Hari di Klub Wortel dan Akuarium",
+      "path": "chatgpt/benda/Wortel/Wortel-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.276396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-album-foto.md",
+      "title": "Misteri Album Foto dan Kultus Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.276396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-alien-miskroskopis.md",
+      "title": "Wortel, Alien Mikroskopis, dan Kegagalan Kebun Organik",
+      "path": "chatgpt/benda/Wortel/Wortel-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.277394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-alternatif-dari-internet.md",
+      "title": "Persekongkolan Wortel di Pasar Gelap Digital",
+      "path": "chatgpt/benda/Wortel/Wortel-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.277394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-alun-alun.md",
+      "title": "Misteri Wortel yang Mengancam Alun-Alun",
+      "path": "chatgpt/benda/Wortel/Wortel-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.278397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-alur-cerita.md",
+      "title": "Konspirasi Wortel dan Klub Kebun Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.278397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-anggota-DPR.md",
+      "title": "Revolusi Wortel di Gedung DPR",
+      "path": "chatgpt/benda/Wortel/Wortel-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.278397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-angin-ribut.md",
+      "title": "Misteri Angin Ribut dan Konspirasi Wortel Super",
+      "path": "chatgpt/benda/Wortel/Wortel-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.279747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-angin.md",
+      "title": "Konspirasi Wortel dan Angin di Desa Anginribut",
+      "path": "chatgpt/benda/Wortel/Wortel-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.279747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-anjing-laut.md",
+      "title": "Kompetisi Pelatihan Wortel untuk Anjing Laut",
+      "path": "chatgpt/benda/Wortel/Wortel-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.280750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.280750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-arsip-rahasia.md",
+      "title": "Misteri Wortel dan Arsip Rahasia di Kantor Kecil",
+      "path": "chatgpt/benda/Wortel/Wortel-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.281893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-asam-cuka.md",
+      "title": "Metode Diplomasi Wortel dan Asam Cuka",
+      "path": "chatgpt/benda/Wortel/Wortel-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.282487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Wortel dan Misteri Pelanggan yang Menggigit",
+      "path": "chatgpt/benda/Wortel/Wortel-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.282487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Wortel yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Wortel/Wortel-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.283540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-awan-mendung.md",
+      "title": "Konspirasi Wortel dan Ramalan Cuaca",
+      "path": "chatgpt/benda/Wortel/Wortel-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.283540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ayam-goreng.md",
+      "title": "Konspirasi Wortel dan Ayam Goreng di Dapur Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Wortel/Wortel-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.284754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-badai-salju.md",
+      "title": "Klub Wortel di Tengah Badai Salju",
+      "path": "chatgpt/benda/Wortel/Wortel-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.284754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bajak-laut.md",
+      "title": "Bajak Laut dan Misteri Wortel Terbesar",
+      "path": "chatgpt/benda/Wortel/Wortel-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.284754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-baju-baru.md",
+      "title": "Misteri Wortel yang Memilih Baju Baru",
+      "path": "chatgpt/benda/Wortel/Wortel-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.286124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-baju-bekas.md",
+      "title": "Klub Wortel dan Kebangkitan Fashion Bekas",
+      "path": "chatgpt/benda/Wortel/Wortel-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.286124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-baju-hazmat.md",
+      "title": "Operasi Wortel vs Hazmat",
+      "path": "chatgpt/benda/Wortel/Wortel-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.286124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bakso.md",
+      "title": "Akademi Strategi Wortel dan Bakso",
+      "path": "chatgpt/benda/Wortel/Wortel-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.287422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-balsem-gosok.md",
+      "title": "Misteri Wortel dalam Kompetisi Sauna Internasional",
+      "path": "chatgpt/benda/Wortel/Wortel-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.287422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-banjir.md",
+      "title": "Banjir Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.287422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misi Wortel dan Pemutar Spaghetti USB",
+      "path": "chatgpt/benda/Wortel/Wortel-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.288424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-barang-retro.md",
+      "title": "Klub Wortel dan Radio Antik",
+      "path": "chatgpt/benda/Wortel/Wortel-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.288424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-barang-teraneh-yang-dijual-online.md",
+      "title": "Wortel Premium Edisi Terbatas dan Keajaiban Dunia Maya",
+      "path": "chatgpt/benda/Wortel/Wortel-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.289621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-bayangan.md",
+      "title": "Misteri Bayangan Wortel di Ladang Pak Tohir",
+      "path": "chatgpt/benda/Wortel/Wortel-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.289621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bedak-talkum.md",
+      "title": "Festival Wortel Terbesar dan Masalah Bedak Talkum yang Mengejutkan",
+      "path": "chatgpt/benda/Wortel/Wortel-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.289621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bekal-makanan.md",
+      "title": "Misteri Bekal Wortel yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wortel/Wortel-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.290878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bekal-piknik.md",
+      "title": "Piknik Lintas Etika: Insiden Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.290878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-belalang.md",
+      "title": "Pertemuan Rahasia di Ladang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.290878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-belanja-bulanan.md",
+      "title": "Misteri Wortel yang Tidak Pernah Dicatat Kasir",
+      "path": "chatgpt/benda/Wortel/Wortel-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.291879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Wortel dan Lubang Hitam Raksasa",
+      "path": "chatgpt/benda/Wortel/Wortel-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.292589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-berenang.md",
+      "title": "Klub Wortel Berenang di Balik Misteri Kolam Kota",
+      "path": "chatgpt/benda/Wortel/Wortel-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.292589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-berita-dunia.md",
+      "title": "Krisis Wortel Global yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.293467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-berjalan-mundur.md",
+      "title": "Misteri Wortel Pelari Mundur",
+      "path": "chatgpt/benda/Wortel/Wortel-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.293467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-berkedip.md",
+      "title": "Klub Berkedip Tiga Kali",
+      "path": "chatgpt/benda/Wortel/Wortel-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.294627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-berkemah.md",
+      "title": "Petualangan Wortel Kamping Klub",
+      "path": "chatgpt/benda/Wortel/Wortel-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.294627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-berkeringat.md",
+      "title": "Wortel Berkeringat dan Konspirasi Rahasia di Balik Lemari Es",
+      "path": "chatgpt/benda/Wortel/Wortel-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.294627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-berlari.md",
+      "title": "Ketika Wortel Menjadi Tiket Kebahagiaan",
+      "path": "chatgpt/benda/Wortel/Wortel-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.295630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bernyanyi.md",
+      "title": "Klub Karoten dengan Kompetisi Paduan Suara",
+      "path": "chatgpt/benda/Wortel/Wortel-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.296282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-bersih-bersih-mingguan.md",
+      "title": "Konspirasi Wortel di Balik Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Wortel/Wortel-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.296282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bersin.md",
+      "title": "Sebuah Insiden Wortel dan Kebangkitan Nasal",
+      "path": "chatgpt/benda/Wortel/Wortel-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.296282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-beruang.md",
+      "title": "Konspirasi Wortel dan Beruang yang Tidak Pernah Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.297283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bicara-cepat.md",
+      "title": "Kafe Wortel Cepat Bicara",
+      "path": "chatgpt/benda/Wortel/Wortel-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.297283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bintang-jatuh.md",
+      "title": "Kisah Wortel yang Hampir Menjadi Legenda Astronomi",
+      "path": "chatgpt/benda/Wortel/Wortel-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.298477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bintang-laut.md",
+      "title": "Konspirasi Wortel dan Bintang Laut di Pulau Pasir-Tanpa-Sandi",
+      "path": "chatgpt/benda/Wortel/Wortel-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.298477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-biografi.md",
+      "title": "Biografi Seorang Wortel yang Hampir Menjadi Presiden",
+      "path": "chatgpt/benda/Wortel/Wortel-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.298477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bioluminescence.md",
+      "title": "Misteri Wortel Bercahaya di Ladang Pak Wardoyo",
+      "path": "chatgpt/benda/Wortel/Wortel-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.299479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-biskuit.md",
+      "title": "Konspirasi Wortel dan Biskuit di Balik Layar Supermarket",
+      "path": "chatgpt/benda/Wortel/Wortel-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.299479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bisnis-kripto-abal-abal.md",
+      "title": "The Great CarrotCoin Conspiracy",
+      "path": "chatgpt/benda/Wortel/Wortel-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.299479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-bola-plastik.md",
+      "title": "Misteri Kejuaraan Bowling Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.300684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bonus-pembelian.md",
+      "title": "Revolusi Wortel di Supermarket Tepi Jalan",
+      "path": "chatgpt/benda/Wortel/Wortel-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.301432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-buah-ara.md",
+      "title": "Klub Rahasia Pecinta Wortel dan Buah Ara",
+      "path": "chatgpt/benda/Wortel/Wortel-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.301432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-buah-labu.md",
+      "title": "Kompetisi Kuliner Terburuk Sepanjang Masa",
+      "path": "chatgpt/benda/Wortel/Wortel-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.301432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-buah-segar.md",
+      "title": "Persekongkolan Rahasia di Pasar Buah",
+      "path": "chatgpt/benda/Wortel/Wortel-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.302434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-budaya-amerika-americana.md",
+      "title": "Misteri Wortel Terbesar di Amerika",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.302434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-budaya-jepang.md",
+      "title": "Samurai Wortel dan Seni Memarut yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.303657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-budaya-mesir-kuno.md",
+      "title": "Misteri Piramida dan Kultus Wortel Agung",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.303657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Wortel Terlarang di Pasar Mesopotamia",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.304659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Wortel Tertua di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.304659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-budaya-viking.md",
+      "title": "Perang Wortel yang Agung",
+      "path": "chatgpt/benda/Wortel/Wortel-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.304659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Keselamatan Pengoperasian Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.304659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-bulan-purnama.md",
+      "title": "Konspirasi Wortel di Bawah Sinar Bulan Purnama",
+      "path": "chatgpt/benda/Wortel/Wortel-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.306040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-burung-bangau.md",
+      "title": "Misteri Sayur yang Selamat dari Bangau",
+      "path": "chatgpt/benda/Wortel/Wortel-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.306040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-burung-merak.md",
+      "title": "Burung Merak dan Misteri Kompetisi Wortel Terbesar",
+      "path": "chatgpt/benda/Wortel/Wortel-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.307441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-burung-merpati-pos.md",
+      "title": "Misteri Wortel Hilang dan Burung Merpati Pos yang Berbicara Lewat Gerakan",
+      "path": "chatgpt/benda/Wortel/Wortel-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.307441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-burung-pemakan-bangkai.md",
+      "title": "Konspirasi Wortel dan Burung Pemakan Bangkai di Perbukitan Cengeng",
+      "path": "chatgpt/benda/Wortel/Wortel-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.307441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-burung-unta.md",
+      "title": "Burung Unta, Wortel, dan Kompetisi Lari Terbang yang Absurd",
+      "path": "chatgpt/benda/Wortel/Wortel-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.308444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-cabai.md",
+      "title": "Perang Dingin di Pasar Sayur",
+      "path": "chatgpt/benda/Wortel/Wortel-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.308444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-catatan-kecil.md",
+      "title": "Misteri Wortel yang Mencatat",
+      "path": "chatgpt/benda/Wortel/Wortel-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.308444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-cegukan.md",
+      "title": "Investigasi Wortel dan Sindrom Cegukan Abadi",
+      "path": "chatgpt/benda/Wortel/Wortel-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.309632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.310389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-cerita-pendek.md",
+      "title": "Misteri Wortel di Balik Pasar Tengah",
+      "path": "chatgpt/benda/Wortel/Wortel-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.310389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-cerobong-asap.md",
+      "title": "Misteri Asap Wortel di Desa Karotenville",
+      "path": "chatgpt/benda/Wortel/Wortel-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.310389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-daging-sapi-wagyu-termahal.md",
+      "title": "Kompetisi Memasak yang Hampir Membakar Kota",
+      "path": "chatgpt/benda/Wortel/Wortel-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.311390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-danau.md",
+      "title": "Misteri Kompetisi Wortel Danau",
+      "path": "chatgpt/benda/Wortel/Wortel-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.311390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-daur-ulang.md",
+      "title": "Revolusi Daur Ulang dan Klub Wortel Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.312639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-desain-font.md",
+      "title": "Misteri Tipografi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.312639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-desain-logo.md",
+      "title": "Revolusi Wortel dalam Dunia Desain Logo",
+      "path": "chatgpt/benda/Wortel/Wortel-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.312639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-dinding-tembok.md",
+      "title": "Misteri Wortel di Balik Dinding",
+      "path": "chatgpt/benda/Wortel/Wortel-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.313848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-donasisumbangan.md",
+      "title": "Kampanye Amal dan Misteri Hilangnya Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.314348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-dosen-filsafat.md",
+      "title": "Misteri Ontologis di Balik Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.314348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-drama-berseri.md",
+      "title": "Misteri Wortel Emas di Desa Kusam",
+      "path": "chatgpt/benda/Wortel/Wortel-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.315349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-drama-sekolah.md",
+      "title": "Drama Wortel di Sekolah Paling Tidak Biasa",
+      "path": "chatgpt/benda/Wortel/Wortel-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.315349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-drum-alat-musik.md",
+      "title": "Drama Wortel dan Revolusi Drum",
+      "path": "chatgpt/benda/Wortel/Wortel-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.315349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ekonomi-global.md",
+      "title": "Revolusi Wortel Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.316817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-ensiklopedia.md",
+      "title": "Misteri Wortel dalam Ensiklopedia Universal",
+      "path": "chatgpt/benda/Wortel/Wortel-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.316817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-es-krim.md",
+      "title": "Misteri Konspirasi Wortel dan Es Krim",
+      "path": "chatgpt/benda/Wortel/Wortel-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.316817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-es-teh.md",
+      "title": "Seminar Rahasia di Balik Wortel dan Es Teh",
+      "path": "chatgpt/benda/Wortel/Wortel-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.318211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-etalase-toko.md",
+      "title": "Guru Besar Wortel dan Toko Misterius",
+      "path": "chatgpt/benda/Wortel/Wortel-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.318211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-fairytaledongeng.md",
+      "title": "Rahasia Besar di Balik Ladang Wortel Kerajaan",
+      "path": "chatgpt/benda/Wortel/Wortel-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.318211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-fans-club.md",
+      "title": "Klub Wortel dan Misteri di Balik Kulit Oranye",
+      "path": "chatgpt/benda/Wortel/Wortel-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.319407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Wortel yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.319407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-film-berbiaya-murah.md",
+      "title": "Petualangan Sutradara Wortel dan Ilmu Sinematografi Hemat",
+      "path": "chatgpt/benda/Wortel/Wortel-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.319407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-film-kartun.md",
+      "title": "Misteri Wortel Hilang dan Rahasia Studio Kartun",
+      "path": "chatgpt/benda/Wortel/Wortel-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.320409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-firaun-mesir.md",
+      "title": "Misteri Wortel Abadi di Dapur Istana Firaun",
+      "path": "chatgpt/benda/Wortel/Wortel-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.320409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-fosil.md",
+      "title": "Misteri Arkeologis dan Wortel Terburuk di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.321642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-funitur-jenis-baru.md",
+      "title": "Revolusi Wortel dan Sofa Terbalik",
+      "path": "chatgpt/benda/Wortel/Wortel-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.321642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-galaksi-bintang.md",
+      "title": "Konspirasi Wortel Kosmik",
+      "path": "chatgpt/benda/Wortel/Wortel-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.321642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-game-komputer.md",
+      "title": "Kejuaraan Wortel Virtual yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.322989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gang-kecil.md",
+      "title": "Misteri Wortel di Gang Sempit",
+      "path": "chatgpt/benda/Wortel/Wortel-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.322989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-garam-himalaya.md",
+      "title": "Misteri Wortel Himalaya dan Eksperimen Garam",
+      "path": "chatgpt/benda/Wortel/Wortel-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.322989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gas-mulia.md",
+      "title": "Konspirasi Wortel dan Gas Mulia di Balik Pasar Malam",
+      "path": "chatgpt/benda/Wortel/Wortel-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.323991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-gaun-malam.md",
+      "title": "Misteri Gaun Malam Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.324698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gaya-hidup-alternatif.md",
+      "title": "Klub Wortel dan Revolusi Hidup Nyeleneh",
+      "path": "chatgpt/benda/Wortel/Wortel-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.324698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gaya-potongan-rambut.md",
+      "title": "Salon Wortel Revolusioner",
+      "path": "chatgpt/benda/Wortel/Wortel-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.325701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gedung-bertingkat.md",
+      "title": "Misteri Wortel di Lantai Empat Puluh Tiga",
+      "path": "chatgpt/benda/Wortel/Wortel-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.325701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gelembung-sabun.md",
+      "title": "Festival Sabun dan Mitos Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.325701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-geografi.md",
+      "title": "Misteri Peta Geografi dan Kultus Wortel di Desa Antah-berantah",
+      "path": "chatgpt/benda/Wortel/Wortel-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.326964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-gerakan-lambat.md",
+      "title": "Kebenaran di Balik Kejuaraan Lari Wortel Lambat",
+      "path": "chatgpt/benda/Wortel/Wortel-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.326964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gerhana-bulan.md",
+      "title": "Misteri Wortel Super di Malam Gerhana",
+      "path": "chatgpt/benda/Wortel/Wortel-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.327964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-gerimis.md",
+      "title": "Hujan Gerimis dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.328508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gitar.md",
+      "title": "Kompetisi Musik dan Tanaman Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.328508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Wortel Termahal di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.328508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-gosip-selebriti.md",
+      "title": "Wortel dan Skandal Selebriti yang Mengguncang Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.329510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-gunung-berapi.md",
+      "title": "Konspirasi Wortel dan Gunung Berapi",
+      "path": "chatgpt/benda/Wortel/Wortel-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.329510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-halilintar.md",
+      "title": "Petualangan Wortel Melawan Penyihir Halilintar di Pasar Minggu",
+      "path": "chatgpt/benda/Wortel/Wortel-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.330736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-halte-bus.md",
+      "title": "Misteri Wortel yang Terlupakan di Halte",
+      "path": "chatgpt/benda/Wortel/Wortel-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.330736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-hantu.md",
+      "title": "Misteri Wortel di Dapur Pak Surya",
+      "path": "chatgpt/benda/Wortel/Wortel-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.330736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-harapan.md",
+      "title": "Konspirasi Kebun Sayur dan Harapan yang Tertunda",
+      "path": "chatgpt/benda/Wortel/Wortel-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.331928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-harmonika.md",
+      "title": "Harmoni Wortel dan Harmonika di Tengah Kekacauan Pasar Tradisional",
+      "path": "chatgpt/benda/Wortel/Wortel-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.331928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-harta-karun.md",
+      "title": "Misteri Wortel Warisan Kakek Barnaby",
+      "path": "chatgpt/benda/Wortel/Wortel-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.331928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-helm.md",
+      "title": "Helm Wortel dan Kompetisi yang Mengejutkan",
+      "path": "chatgpt/benda/Wortel/Wortel-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.332930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-hewan-purba.md",
+      "title": "Eksperimen Wortel dan Kebangkitan Dinosaurus",
+      "path": "chatgpt/benda/Wortel/Wortel-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.333640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-hujan-es.md",
+      "title": "Klub Wortel dan Hujan Es",
+      "path": "chatgpt/benda/Wortel/Wortel-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.333640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-hukum-fisika.md",
+      "title": "Misteri Wortel Superkonduktor di Laboratorium Fisika",
+      "path": "chatgpt/benda/Wortel/Wortel-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.333640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Baru dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.334643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-hutan-lebat.md",
+      "title": "Misteri Perburuan Wortel di Hutan Lebat",
+      "path": "chatgpt/benda/Wortel/Wortel-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.334643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-hutan-yang-lebat.md",
+      "title": "Operasi Rahasia Wortel di Tengah Rimba",
+      "path": "chatgpt/benda/Wortel/Wortel-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.335857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ikan-asin.md",
+      "title": "Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.335857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ikan-hias.md",
+      "title": "Operasi Rahasia Wortel dan Kolam Ikan",
+      "path": "chatgpt/benda/Wortel/Wortel-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.335857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ikan-hiu.md",
+      "title": "Kisah Wortel dan Hiu di Persimpangan Pasar",
+      "path": "chatgpt/benda/Wortel/Wortel-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.337255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-ikan-mas.md",
+      "title": "Kasus Bergengsi Wortel dan Ikan Mas di Kolam Kompleks",
+      "path": "chatgpt/benda/Wortel/Wortel-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.337790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-isi-dompet.md",
+      "title": "Misteri Wortel yang Menghilangkan Isi Dompet",
+      "path": "chatgpt/benda/Wortel/Wortel-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.338364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-isi-kulkas.md",
+      "title": "Misteri Besar di Balik Wortel yang Menghilang",
+      "path": "chatgpt/benda/Wortel/Wortel-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.338364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-isyarat-tangan.md",
+      "title": "Misteri Wortel dan Isyarat Tangan di Konferensi Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.339487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-iuran-warga.md",
+      "title": "Konspirasi Wortel dan Iuran Warga",
+      "path": "chatgpt/benda/Wortel/Wortel-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.339487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-jalan-buntu.md",
+      "title": "Misteri Wortel di Ujung Jalan Buntu",
+      "path": "chatgpt/benda/Wortel/Wortel-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.339487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-jasa-pencucian.md",
+      "title": "Bisnis Wortel dan Deterjen yang Hampir Membawa Peradaban Runtuh",
+      "path": "chatgpt/benda/Wortel/Wortel-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.340862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.340862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-joged-dangdut.md",
+      "title": "Klub Wortel Rahasia dan Joged Dangdut",
+      "path": "chatgpt/benda/Wortel/Wortel-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.342356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-junk-food.md",
+      "title": "Kompetisi Gourmet Wortel vs Junk Food",
+      "path": "chatgpt/benda/Wortel/Wortel-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.342356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kabut-tebal.md",
+      "title": "Misteri Kabut Wortel di Desa Pekat",
+      "path": "chatgpt/benda/Wortel/Wortel-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.343369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kacamata-baca.md",
+      "title": "Investigasi Misteri Wortel dan Kacamata Baca",
+      "path": "chatgpt/benda/Wortel/Wortel-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.344530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kacamata.md",
+      "title": "Misteri Wortel Berkacamata di Pasar Minggu",
+      "path": "chatgpt/benda/Wortel/Wortel-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.344530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kaligrafi.md",
+      "title": "Rahasia Huruf dan Wortel yang Hilang di Desa Kecil",
+      "path": "chatgpt/benda/Wortel/Wortel-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.345789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kamus.md",
+      "title": "Misteri Wortel yang Hilang di Kamus Bahasa",
+      "path": "chatgpt/benda/Wortel/Wortel-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.345789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kantin-sekolah.md",
+      "title": "Misteri Wortel yang Tidak Pernah Habis di Kantin Sekolah",
+      "path": "chatgpt/benda/Wortel/Wortel-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.346792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kantong-baju.md",
+      "title": "Revolusi Wortel dalam Kantong Baju",
+      "path": "chatgpt/benda/Wortel/Wortel-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.346792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kapal-karam.md",
+      "title": "Misteri Wortel dan Kapal Karam",
+      "path": "chatgpt/benda/Wortel/Wortel-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.347801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kapal-pesiar.md",
+      "title": "Misteri Wortel di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Wortel/Wortel-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.347801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kapal-selam.md",
+      "title": "Operasi Wortel dalam Kedalaman",
+      "path": "chatgpt/benda/Wortel/Wortel-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.348722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-karakter-NPC.md",
+      "title": "Misteri Wortel yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Wortel/Wortel-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.348722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kaset-pita.md",
+      "title": "Kaset Pita Konspirasi dan Klub Wortel Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.348722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-keadaan-distopia.md",
+      "title": "Hari Ketika Wortel Menjadi Mata Uang Nasional",
+      "path": "chatgpt/benda/Wortel/Wortel-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.349724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-keadaan-utopia.md",
+      "title": "Kerajaan Wortel dan Revolusi Keseimbangan Utopia",
+      "path": "chatgpt/benda/Wortel/Wortel-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.349724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kebahagiaan.md",
+      "title": "Rahasia Klub Wortel Bahagia",
+      "path": "chatgpt/benda/Wortel/Wortel-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.350932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kebijakan-pajak-baru.md",
+      "title": "Wortel dan Pajak yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.350932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kebingungan.md",
+      "title": "Misteri Wortel yang Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Wortel/Wortel-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.350932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kebosanan.md",
+      "title": "Klub Wortel dan Seni Mengisi Waktu",
+      "path": "chatgpt/benda/Wortel/Wortel-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.352587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kebun-sayur.md",
+      "title": "Kebun Sayur dan Misteri Wortel yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.352587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kecambah.md",
+      "title": "Konspirasi Wortel dan Kecambah",
+      "path": "chatgpt/benda/Wortel/Wortel-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.353589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kedinginan.md",
+      "title": "Misteri Wortel Beku di Balik Pintu Kulkas",
+      "path": "chatgpt/benda/Wortel/Wortel-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.353589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kegalauan.md",
+      "title": "Wortel dan Kegalauan di Tengah Ladang yang Tenang",
+      "path": "chatgpt/benda/Wortel/Wortel-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.354395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kegiatan-merambah-pantai.md",
+      "title": "Misteri Pantai dan Keajaiban Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.354395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kehabisan-persediaan.md",
+      "title": "Krisis Nasional dan Kebijakan Strategis Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.354395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kehausan.md",
+      "title": "Misteri Kehausan Misterius di Kebun Jaya",
+      "path": "chatgpt/benda/Wortel/Wortel-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.355397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kehidupan-santai.md",
+      "title": "Kasus Misterius Klub Wortel dan Keseharian Santai di Desa Kuniat",
+      "path": "chatgpt/benda/Wortel/Wortel-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.356202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kekenyangan.md",
+      "title": "Misteri Festival Wortel yang Mengenyangkan",
+      "path": "chatgpt/benda/Wortel/Wortel-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.356202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kelaparan.md",
+      "title": "Persekongkolan Wortel dan Kafein",
+      "path": "chatgpt/benda/Wortel/Wortel-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.356202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kelelawar.md",
+      "title": "Inspektur Wortel dan Kelelawar Kurir Malam",
+      "path": "chatgpt/benda/Wortel/Wortel-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.357204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kelomanghermit-crab.md",
+      "title": "Kontes Kecepatan Wortel dan Kelomang",
+      "path": "chatgpt/benda/Wortel/Wortel-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.357900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kendang-alat-musik.md",
+      "title": "Festival Wortel dan Kendang",
+      "path": "chatgpt/benda/Wortel/Wortel-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.357900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kepanasan.md",
+      "title": "Ketika Wortel Menjadi Buah Bibir di Desa Panas",
+      "path": "chatgpt/benda/Wortel/Wortel-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.357900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kepiting.md",
+      "title": "Pertemuan Aneh di Pantai Pasir Jingga",
+      "path": "chatgpt/benda/Wortel/Wortel-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.357900+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misi Penyatuan Kuliner yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Wortel/Wortel-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.359622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-keripik.md",
+      "title": "Kompetisi Kuliner Paling Aneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Wortel/Wortel-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.359622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kerupuk.md",
+      "title": "Perlombaan Epik Wortel dan Kerupuk di Festival Kuliner Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.359622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kesepian.md",
+      "title": "Klub Wortel Malam Jumat",
+      "path": "chatgpt/benda/Wortel/Wortel-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.360624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kisah-petualangan.md",
+      "title": "Petualangan Luar Biasa Klub Penggemar Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.361323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kliping-berita.md",
+      "title": "Konspirasi Wortel dan Kliping Berita yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.361323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-koboi.md",
+      "title": "Duel di Ladang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.361323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-koleksi-perangko.md",
+      "title": "Misteri Besar Wortel Koleksi",
+      "path": "chatgpt/benda/Wortel/Wortel-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.362325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kombinasi-warna.md",
+      "title": "Klub Rahasia Pecinta Wortel di Balik Kombinasi Warna",
+      "path": "chatgpt/benda/Wortel/Wortel-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.363021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-komputer-kuantum.md",
+      "title": "Operasi Wortel Kuantum",
+      "path": "chatgpt/benda/Wortel/Wortel-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.363021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kopi-instan.md",
+      "title": "Misteri Wortel Kopi dan Klub Filosofi Kantin",
+      "path": "chatgpt/benda/Wortel/Wortel-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.363021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kosmetik.md",
+      "title": "Rahasia Kecantikan Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.364282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kota-bawah-tanah.md",
+      "title": "Misteri Wortel Kota Bawah Tanah",
+      "path": "chatgpt/benda/Wortel/Wortel-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.364282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-kriteria-barang-mewah.md",
+      "title": "Klub Wortel Berlian",
+      "path": "chatgpt/benda/Wortel/Wortel-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.365455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kuda-terbang.md",
+      "title": "Misteri Penerbangan Berbahaya di Ladang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.365455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kuliner-ekstrim.md",
+      "title": "Kompetisi Wortel Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.365455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kunang-kunang.md",
+      "title": "Misteri Wortel Bersinar di Malam Hari",
+      "path": "chatgpt/benda/Wortel/Wortel-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.366457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kura-kura.md",
+      "title": "Kompetisi Lari Wortel Melawan Kura-Kura",
+      "path": "chatgpt/benda/Wortel/Wortel-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.366457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-kursi-yg-nyaman.md",
+      "title": "Kompetisi Wortel Terkeren di Dunia Perabot",
+      "path": "chatgpt/benda/Wortel/Wortel-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.366457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-lagu-pengantar-tidur.md",
+      "title": "Wortel yang Berambisi Menjadi Lullaby",
+      "path": "chatgpt/benda/Wortel/Wortel-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.367742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-lampu-hemat-energi.md",
+      "title": "Operasi Rahasia Revolusi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.367742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lapangan-kosong.md",
+      "title": "Misteri Wortel yang Tidak Pernah Tumbuh",
+      "path": "chatgpt/benda/Wortel/Wortel-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.369055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lauk-pauk.md",
+      "title": "Konflik Wortel dan Sup Ayam di Perjamuan Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.369055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-laut-dalam.md",
+      "title": "Misteri Ilmiah Wortel dalam Laut Dalam",
+      "path": "chatgpt/benda/Wortel/Wortel-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.370057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-lelucon.md",
+      "title": "Klub Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.370432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lemari-besi.md",
+      "title": "Persekongkolan Wortel dan Lemari Besi",
+      "path": "chatgpt/benda/Wortel/Wortel-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.370432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-libur-panjang.md",
+      "title": "Wortel Misterius dan Libur Panjang yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.370432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lorong-bawah-tanah.md",
+      "title": "Petualangan Wortel dan Lorong Misterius",
+      "path": "chatgpt/benda/Wortel/Wortel-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.371433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lukisan-abstrak.md",
+      "title": "Galeri Wortel dan Misteri Pelukis Abstrak",
+      "path": "chatgpt/benda/Wortel/Wortel-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.372152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-lukisan-gua.md",
+      "title": "Misteri Arkeologi Wortel Purba",
+      "path": "chatgpt/benda/Wortel/Wortel-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.372152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-lumba-lumba.md",
+      "title": "Ketika Wortel Menjadi Kunci Diplomasi Lumba-Lumba",
+      "path": "chatgpt/benda/Wortel/Wortel-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.372152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-lupa.md",
+      "title": "Misteri Wortel yang Hilang Ingatan",
+      "path": "chatgpt/benda/Wortel/Wortel-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.373154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-makan.md",
+      "title": "Misteri Wortel yang Tidak Pernah Direbus",
+      "path": "chatgpt/benda/Wortel/Wortel-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.373154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-makanan-fermentasi.md",
+      "title": "Konferensi Internasional Wortel dan Kimchi: Sebuah Kekacauan Kuliner",
+      "path": "chatgpt/benda/Wortel/Wortel-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.374361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-mandi.md",
+      "title": "Misteri Wortel yang Melarikan Diri Saat Mandi",
+      "path": "chatgpt/benda/Wortel/Wortel-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.374361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-manusia-masa-depan.md",
+      "title": "Pertemuan Epik Wortel dan Manusia Masa Depan",
+      "path": "chatgpt/benda/Wortel/Wortel-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.374361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-manusia-purba.md",
+      "title": "Revolusi Wortel di Zaman Batu",
+      "path": "chatgpt/benda/Wortel/Wortel-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.375617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-marketing.md",
+      "title": "Kampanye Wortel dengan Janji Tak Tertandingi",
+      "path": "chatgpt/benda/Wortel/Wortel-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.376100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-martabak.md",
+      "title": "Martabak Wortel dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Wortel/Wortel-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.376100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-mata-uang-kuno.md",
+      "title": "Kisah Wortel Emas di Pasar Gelap Numismatika",
+      "path": "chatgpt/benda/Wortel/Wortel-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.377102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-matahari-terbenam.md",
+      "title": "Konspirasi Wortel Senja",
+      "path": "chatgpt/benda/Wortel/Wortel-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.377102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-matahari-terbit.md",
+      "title": "Misteri Terbitnya Matahari di Desa Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.377102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-matematika.md",
+      "title": "Teorema Wortel dan Keanehan Dunia Kebun",
+      "path": "chatgpt/benda/Wortel/Wortel-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.378573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-memasak.md",
+      "title": "Rahasia Wortel Terakhir di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.378573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-membaca-terbalik.md",
+      "title": "Klub Rahasia Pembaca Mundur dan Misteri Wortel Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.379342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-membaca.md",
+      "title": "Klub Wortel Literasi",
+      "path": "chatgpt/benda/Wortel/Wortel-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.379342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-mengantuk.md",
+      "title": "Misteri Wortel Kantuk dan Klub Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.379342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-mengetik.md",
+      "title": "Petualangan di Balik Keyboard dan Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.380344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-menguap-ngantuk.md",
+      "title": "Klub Ngantuk dan Misteri Wortel yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Wortel/Wortel-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.381055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-mental-baja.md",
+      "title": "Konspirasi Wortel Baja",
+      "path": "chatgpt/benda/Wortel/Wortel-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.381055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-mikroskop.md",
+      "title": "Misteri Ilmiah di Balik Wortel Super",
+      "path": "chatgpt/benda/Wortel/Wortel-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.381055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-mimpi-buruk.md",
+      "title": "Mimpi Buruk Wortel dan Jam Tiga Pagi",
+      "path": "chatgpt/benda/Wortel/Wortel-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.382056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-mimpi.md",
+      "title": "Mimpi Wortel yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Wortel/Wortel-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.382056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-miniatur-hewan-plastik.md",
+      "title": "Kompetisi Wortel dan Hewan Plastik dalam Perang Dingin Supermarket",
+      "path": "chatgpt/benda/Wortel/Wortel-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.383293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-minuman-non-alkohol.md",
+      "title": "Klub Wortel dan Mocktail yang Penuh Intrik",
+      "path": "chatgpt/benda/Wortel/Wortel-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.383293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-minuman-soda.md",
+      "title": "Kompetisi Minuman Soda dan Wortel yang Memutar Akal",
+      "path": "chatgpt/benda/Wortel/Wortel-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.384296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-minyak-angin.md",
+      "title": "Konspirasi Wortel dan Minyak Angin di Desa Kalapanjang",
+      "path": "chatgpt/benda/Wortel/Wortel-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.384641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-monitor-CRT-hitam-putih.md",
+      "title": "Klub Investigasi Wortel dan Monitor CRT",
+      "path": "chatgpt/benda/Wortel/Wortel-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.384641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-msg-monosodium-glutamat.md",
+      "title": "Revolusi Wortel dan Dilema MSG",
+      "path": "chatgpt/benda/Wortel/Wortel-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.385643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-mumi-mesir.md",
+      "title": "Misteri Wortel dan Mumi yang Terbungkus dengan Rapi",
+      "path": "chatgpt/benda/Wortel/Wortel-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.386040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-musik-instrumental.md",
+      "title": "Konser Wortel Sonata di Aula Desa",
+      "path": "chatgpt/benda/Wortel/Wortel-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.386040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-musim-gugur.md",
+      "title": "Konspirasi Wortel Musim Gugur",
+      "path": "chatgpt/benda/Wortel/Wortel-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.386040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-nada-musik.md",
+      "title": "Konser Wortel Sonata di Ruang Tamu Pak Gunadi",
+      "path": "chatgpt/benda/Wortel/Wortel-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.387042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-nafsu-makan.md",
+      "title": "Diet Revolusioner Klub Pecinta Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.388108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-nasi.md",
+      "title": "Misteri Nasi Wortel di Desa Kacau",
+      "path": "chatgpt/benda/Wortel/Wortel-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.388108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-naskah-kuno.md",
+      "title": "Sekulerisme Wortel: Misteri Naskah Kuno di Desa Ladang Merah",
+      "path": "chatgpt/benda/Wortel/Wortel-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.388108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-nelayan.md",
+      "title": "Wortel dan Nelayan yang Menolak Logika Konvensional",
+      "path": "chatgpt/benda/Wortel/Wortel-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.389111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-nostalgia.md",
+      "title": "Teka-Teki Wortel di Festival Kenangan",
+      "path": "chatgpt/benda/Wortel/Wortel-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.389800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-novel-klasik.md",
+      "title": "Misteri Wortel di Klub Sastra Tersembunyi",
+      "path": "chatgpt/benda/Wortel/Wortel-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.389800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-obat-batuk-sirup.md",
+      "title": "Kompetisi Kuliner Wortel Sirup Batuk: Ambisi, Aroma, dan Alergi",
+      "path": "chatgpt/benda/Wortel/Wortel-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.390802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-obat-nyamuk.md",
+      "title": "Kejadian Aneh di Festival Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.390802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-olahraga-tinju.md",
+      "title": "Liga Tinju Wortel dan Misteri Kunyahan Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.390802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-otak-yang-cerdas.md",
+      "title": "Strategi Rahasia Wortel dan Otak yang Cerdas",
+      "path": "chatgpt/benda/Wortel/Wortel-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.392064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kompetisi Balap Siput dengan Wortel Sebagai Motivator",
+      "path": "chatgpt/benda/Wortel/Wortel-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.392064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-papan-reklame.md",
+      "title": "Ketika Wortel Menjadi Superstar Papan Reklame",
+      "path": "chatgpt/benda/Wortel/Wortel-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.392064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-paracetamol.md",
+      "title": "Klinik Sehat Tanpa Resep Wortel Parut",
+      "path": "chatgpt/benda/Wortel/Wortel-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.393067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Wortel dengan Ambisi yang Berlebihan",
+      "path": "chatgpt/benda/Wortel/Wortel-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.393067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pedang-plastik.md",
+      "title": "Duel Wortel di Pasar Tani",
+      "path": "chatgpt/benda/Wortel/Wortel-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.393067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-pejalan-kaki.md",
+      "title": "Jalan Kaki dan Revolusi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.394269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pelangi-sore.md",
+      "title": "Ladang Wortel dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Wortel/Wortel-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.394966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pembaca-berita.md",
+      "title": "Konferensi Pers Wortel dan Pembawa Berita yang Tertukar",
+      "path": "chatgpt/benda/Wortel/Wortel-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.394966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-penemuan-bersejarah.md",
+      "title": "Misteri Wortel Kuno dan Penemuan Sejarah yang Terlupakan",
+      "path": "chatgpt/benda/Wortel/Wortel-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.394966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pengetahuan-trivia.md",
+      "title": "Konspirasi Wortel dan Lomba Trivia Teraneh di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.395967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-penggemukan-ternak.md",
+      "title": "Revolusi Wortel dan Rahasia Bobot Sapi",
+      "path": "chatgpt/benda/Wortel/Wortel-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.395967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-penghuni-apartemen.md",
+      "title": "Misteri Wortel di Apartemen Nomor 17",
+      "path": "chatgpt/benda/Wortel/Wortel-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.397213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-penghuni-gua.md",
+      "title": "Misteri Wortel Abadi di Gua Kuning",
+      "path": "chatgpt/benda/Wortel/Wortel-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.397213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-penjual-kaki-lima.md",
+      "title": "Konspirasi Wortel di Pasar Kaki Lima",
+      "path": "chatgpt/benda/Wortel/Wortel-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.397213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-penyakit-karangan.md",
+      "title": "Misteri Wortel Kasar dan Orang yang Tiba-Tiba Batuk Mendadak",
+      "path": "chatgpt/benda/Wortel/Wortel-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.398810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-penyu.md",
+      "title": "Konferensi Rahasia Antara Wortel dan Penyu",
+      "path": "chatgpt/benda/Wortel/Wortel-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.398810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-perang-makanan.md",
+      "title": "Revolusi Wortel di Meja Makan",
+      "path": "chatgpt/benda/Wortel/Wortel-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.399694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Kompetisi Wortel Terbesar Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.399694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-perbaikan-jalan.md",
+      "title": "Proyek Wortel untuk Jalan yang Lebih Baik",
+      "path": "chatgpt/benda/Wortel/Wortel-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.400696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perbaikan-rumah.md",
+      "title": "Renovasi Rumah Dan Misteri Wortel Raksasa",
+      "path": "chatgpt/benda/Wortel/Wortel-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.400696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Besar di Ladang Wortel Berliku",
+      "path": "chatgpt/benda/Wortel/Wortel-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.401764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perikanan.md",
+      "title": "Wortel, Ikan, dan Konferensi yang Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Wortel/Wortel-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.401764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perisa-makanan-buatan.md",
+      "title": "Misteri Besar di Balik Kompetisi Wortel Paling Autentik",
+      "path": "chatgpt/benda/Wortel/Wortel-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.402633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-perjalaman-antariksa.md",
+      "title": "Revolusi Wortel Antariksa",
+      "path": "chatgpt/benda/Wortel/Wortel-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.402633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perjalanan-darat.md",
+      "title": "Petualangan Wortel Tersembunyi",
+      "path": "chatgpt/benda/Wortel/Wortel-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.402633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-perjalanan-laut.md",
+      "title": "Ekspedisi Wortel ke Lautan yang Tak Pernah Tertawa",
+      "path": "chatgpt/benda/Wortel/Wortel-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.403635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-perjalanan-udara.md",
+      "title": "Maskapai Wortel dan Konspirasi Penerbangan Rendah Kalori",
+      "path": "chatgpt/benda/Wortel/Wortel-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.403635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-permainan-kartu.md",
+      "title": "Misteri Wortel Bermain Kartu di Klub Malam Paling Terbaik ke-32 di Kota",
+      "path": "chatgpt/benda/Wortel/Wortel-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.404913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-permainan-sulap.md",
+      "title": "Rahasia Wortel Ajaib dan Klub Sulap Penuh Intrik",
+      "path": "chatgpt/benda/Wortel/Wortel-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.404913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-permainan-ular-tangga.md",
+      "title": "Strategi Wortel dan Ular-Tangga",
+      "path": "chatgpt/benda/Wortel/Wortel-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.405915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-permen-coklat.md",
+      "title": "Konspirasi Wortel dan Permen Coklat dalam Dunia Kuliner",
+      "path": "chatgpt/benda/Wortel/Wortel-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.405915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-permen-rasa-baru.md",
+      "title": "Konspirasi Wortel dan Permen Rasa Baru di Tengah Desa yang Tertipu",
+      "path": "chatgpt/benda/Wortel/Wortel-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.405915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-persaingan-antar-kementrian.md",
+      "title": "Strategi Wortel Nasional",
+      "path": "chatgpt/benda/Wortel/Wortel-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.407279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Wortel dan Kelinci Bertanduk",
+      "path": "chatgpt/benda/Wortel/Wortel-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.407279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Konspirasi Wortel dan Kubis yang Tidak Mau Mengalah",
+      "path": "chatgpt/benda/Wortel/Wortel-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.408205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pesawat-antik.md",
+      "title": "Rahasia Wortel Penggerak Pesawat Antik",
+      "path": "chatgpt/benda/Wortel/Wortel-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.408205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pesta-tidak-jelas.md",
+      "title": "Strategi Wortel dalam Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Wortel/Wortel-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.408205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-peta-dunia.md",
+      "title": "Misteri Besar Peta Dunia Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.409206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-petir-menyambar.md",
+      "title": "Petir di Ladang Wortel dan Misi Memasak yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.409920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-piano.md",
+      "title": "Konser Piano yang Dipimpin oleh Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.409920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pikiran.md",
+      "title": "Konferensi Wortel Nasional dan Pikiran yang Menyebar",
+      "path": "chatgpt/benda/Wortel/Wortel-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.409920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-pintu-gerbang.md",
+      "title": "Misteri Wortel dan Pintu Gerbang yang Menghalangi",
+      "path": "chatgpt/benda/Wortel/Wortel-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.411282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-piring-terbang.md",
+      "title": "Wortel yang Menyelamatkan Dunia dari Parkir Liar",
+      "path": "chatgpt/benda/Wortel/Wortel-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.411931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-pisau.md",
+      "title": "Kompetisi Mempertajam Pisau dengan Wortel Misterius",
+      "path": "chatgpt/benda/Wortel/Wortel-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.411931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pistol-air.md",
+      "title": "Klub Wortel dan Insiden Pistol Air",
+      "path": "chatgpt/benda/Wortel/Wortel-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.412933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pizza.md",
+      "title": "Misi Rahasia Klub Pecinta Wortel dan Pizza",
+      "path": "chatgpt/benda/Wortel/Wortel-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.412933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-plester-luka.md",
+      "title": "Konspirasi Wortel dan Plester Luka",
+      "path": "chatgpt/benda/Wortel/Wortel-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.412933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-pohon-tertinggi.md",
+      "title": "Misteri Botani Tertinggi",
+      "path": "chatgpt/benda/Wortel/Wortel-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.414267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-politik-nasional.md",
+      "title": "Pemilu, Wortel, dan Konspirasi Salad Nasional",
+      "path": "chatgpt/benda/Wortel/Wortel-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.414267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-pomade.md",
+      "title": "Misteri Wortel dan Pomade di Salon \"Kilau Sejati\"",
+      "path": "chatgpt/benda/Wortel/Wortel-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.414267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-poster-pengumuman.md",
+      "title": "Pengumuman Hilangnya Wortel Misterius",
+      "path": "chatgpt/benda/Wortel/Wortel-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.415270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner Wortel dan Printer 3D",
+      "path": "chatgpt/benda/Wortel/Wortel-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.415270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-procrastination.md",
+      "title": "Akibat Ide Brilian Wortel Penghilang Procrastination",
+      "path": "chatgpt/benda/Wortel/Wortel-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.415270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-protein-shake.md",
+      "title": "Diet Revolusi Wortel Protein Shake",
+      "path": "chatgpt/benda/Wortel/Wortel-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.416532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-pupuk-kandang.md",
+      "title": "Klub Wortel Eksklusif dan Misteri Pupuk Kandang",
+      "path": "chatgpt/benda/Wortel/Wortel-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.417269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-putri-duyung.md",
+      "title": "Ketika Wortel Menemukan Laut",
+      "path": "chatgpt/benda/Wortel/Wortel-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.417269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rakit.md",
+      "title": "Misteri Rakit Wortel dan Kompetisi yang Tak Pernah Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.418271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rambu-lalu-lintas-baru.md",
+      "title": "Pengendalian Wortel Liar di Kota Kecil",
+      "path": "chatgpt/benda/Wortel/Wortel-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.418271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rambut-palsu.md",
+      "title": "Misteri Klub Rahasia Wortel Wig",
+      "path": "chatgpt/benda/Wortel/Wortel-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.419013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ramuan-minuman.md",
+      "title": "Misteri Ramuan Hijau dan Klub Wortel Rahasia",
+      "path": "chatgpt/benda/Wortel/Wortel-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.419013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ransum-makanan.md",
+      "title": "Persekongkolan Wortel dan Ransum Makanan di Gudang Tua",
+      "path": "chatgpt/benda/Wortel/Wortel-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.419013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rasa-malas.md",
+      "title": "Rahasia Membosankan di Balik Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.420015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rasa-penasaran.md",
+      "title": "Misteri Besar di Balik Wortel yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.420015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-rasi-bintang.md",
+      "title": "Konspirasi Kosmik di Taman Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.421369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rawa-yang-seram.md",
+      "title": "Misteri Wortel Raksasa di Rawa Gelap",
+      "path": "chatgpt/benda/Wortel/Wortel-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.421369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-rejeki-nomplok.md",
+      "title": "Wortel dan Misteri Uang Tunai yang Terpendam",
+      "path": "chatgpt/benda/Wortel/Wortel-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.421369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-reklamasi-pantai.md",
+      "title": "Misteri Wortel Raksasa dan Pantai yang Berkembang",
+      "path": "chatgpt/benda/Wortel/Wortel-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.422677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rempah-rempah.md",
+      "title": "Misteri Wortel yang Hilang di Balik Sup Rempah",
+      "path": "chatgpt/benda/Wortel/Wortel-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.422677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rental-kendaraan-aneh.md",
+      "title": "Misteri Wortel dan Rental Kendaraan Paling Aneh di Kota",
+      "path": "chatgpt/benda/Wortel/Wortel-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.422677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-resep-nenek.md",
+      "title": "Misteri Sup Wortel Abadi",
+      "path": "chatgpt/benda/Wortel/Wortel-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.424020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-restoran.md",
+      "title": "Konspirasi Wortel di Restoran Gourmet",
+      "path": "chatgpt/benda/Wortel/Wortel-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.424020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-ribuan-akun-gmail.md",
+      "title": "Konspirasi Wortel Digital dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Wortel/Wortel-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.425021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-robot.md",
+      "title": "Operasi Rahasia Wortel dan Robot",
+      "path": "chatgpt/benda/Wortel/Wortel-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.425021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Sepetak Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.426022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-rusa.md",
+      "title": "Rusa Yang Menyusun Perjanjian Dagang Dengan Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.426022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sambal-pedas.md",
+      "title": "Konspirasi Wortel Karamel dan Sambal Pedas yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Wortel/Wortel-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.427107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Legenda Ninja dan Misteri Kandang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.427107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sarung-tangan.md",
+      "title": "Kompetisi Wortel Dengan Sarung Tangan",
+      "path": "chatgpt/benda/Wortel/Wortel-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.428270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-science-fiction.md",
+      "title": "Operasi Rahasia di Kebun Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.428270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sejarah.md",
+      "title": "Misteri Hilangnya Sejarah Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.429477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kejahatan dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.429477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-selfie.md",
+      "title": "Konferensi Selfie Wortel Internasional yang Kacau",
+      "path": "chatgpt/benda/Wortel/Wortel-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.430475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-semak-belukar.md",
+      "title": "Operasi Rahasia Wortel dan Semak Belukar",
+      "path": "chatgpt/benda/Wortel/Wortel-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.431176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-semboyan-perusahaan.md",
+      "title": "Perusahaan Wortel Abadi dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.431176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-senapan-mainan.md",
+      "title": "Balada Wortel dan Senapan Mainan di Kota Blorok",
+      "path": "chatgpt/benda/Wortel/Wortel-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.431176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-seniman-jalanan.md",
+      "title": "Kisah Wortel dan Seniman Jalanan yang Melampaui Logika Pasar Tradisional",
+      "path": "chatgpt/benda/Wortel/Wortel-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.432178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Wortel dan Sepatu Berhak Tinggi di Balik Layar Kompetisi Mode",
+      "path": "chatgpt/benda/Wortel/Wortel-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.432879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sepatu-roda.md",
+      "title": "Revolusi Wortel di Jalan Beraspal",
+      "path": "chatgpt/benda/Wortel/Wortel-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.432879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sepeda-onthel.md",
+      "title": "Misteri Wortel yang Tidak Pernah Melengkung",
+      "path": "chatgpt/benda/Wortel/Wortel-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.433882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-serangan-hama.md",
+      "title": "Konferensi Darurat Wortel: Hama yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wortel/Wortel-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.433882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-serangga.md",
+      "title": "Misteri Perkumpulan Wortel dan Serangga",
+      "path": "chatgpt/benda/Wortel/Wortel-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.433882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-siaran-radio.md",
+      "title": "Konspirasi Wortel dan Stasiun Radio yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.435110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-sinar-laser.md",
+      "title": "Perang Wortel Laser di Desa Tepi Gunung",
+      "path": "chatgpt/benda/Wortel/Wortel-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.435110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-singkongubi.md",
+      "title": "Misteri Ubi dan Wortel di Balik Lomba Masak Paling Aneh",
+      "path": "chatgpt/benda/Wortel/Wortel-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.435110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sinyal-asap.md",
+      "title": "Konspirasi Wortel di Balik Asap Misterius",
+      "path": "chatgpt/benda/Wortel/Wortel-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.436313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sirkus.md",
+      "title": "Misteri Sirkus Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.436819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sistem-operasi-DOS.md",
+      "title": "Sebuah Kompetisi Wortel dan DOS yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.436819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sketsa-wajah.md",
+      "title": "Misteri Wortel dan Sketsa Wajah yang Menghebohkan",
+      "path": "chatgpt/benda/Wortel/Wortel-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.437821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-skripsi-mahasiswa.md",
+      "title": "Misteri Wortel dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Wortel/Wortel-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.437821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-soto-jenis-baru.md",
+      "title": "Misteri Wortel Abadi dan Soto Revolusioner",
+      "path": "chatgpt/benda/Wortel/Wortel-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.437821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sound-effects.md",
+      "title": "Konspirasi Wortel dan Kode Rahasia di Balik Bunyi",
+      "path": "chatgpt/benda/Wortel/Wortel-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.439239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-spidol-warna.md",
+      "title": "Misteri Wortel Multicolor di Balik Toko Alat Tulis",
+      "path": "chatgpt/benda/Wortel/Wortel-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.439239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kebun Wortel dan Studi Tur Paling Absurd",
+      "path": "chatgpt/benda/Wortel/Wortel-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.440020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-suara-atau-jejak-hewan.md",
+      "title": "Misteri Wortel Berjejak",
+      "path": "chatgpt/benda/Wortel/Wortel-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.440020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-suara-bising.md",
+      "title": "Misteri Akustik di Ladang Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.440020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-suara-jangkrik.md",
+      "title": "Klub Orkestra Wortel dan Jangkrik yang Terlalu Serius",
+      "path": "chatgpt/benda/Wortel/Wortel-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.441022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sumber-energi.md",
+      "title": "Revolusi Energi Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.441751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sumpit.md",
+      "title": "Dendam Dapur dan Kompetisi Sumpit",
+      "path": "chatgpt/benda/Wortel/Wortel-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.441751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-sungai.md",
+      "title": "Misteri Wortel yang Tidak Tenggelam",
+      "path": "chatgpt/benda/Wortel/Wortel-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.441751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-sunyi-senyap.md",
+      "title": "Misteri Wortel di Desa yang Tak Pernah Berbicara",
+      "path": "chatgpt/benda/Wortel/Wortel-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.441751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-supermarket.md",
+      "title": "Revolusi Wortel di Aisle Lima",
+      "path": "chatgpt/benda/Wortel/Wortel-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.443242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-supernova-bintang.md",
+      "title": "Misteri Wortel Kosmik dan Supernova yang Tidak Sengaja",
+      "path": "chatgpt/benda/Wortel/Wortel-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.443242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-surat-dalam-botol.md",
+      "title": "Misteri Wortel dan Botol di Pantai Kecil",
+      "path": "chatgpt/benda/Wortel/Wortel-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.443242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-surplus-panen.md",
+      "title": "Panen Wortel dan Revolusi Gizi Desa Karetan",
+      "path": "chatgpt/benda/Wortel/Wortel-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.444451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-suvenir-wisata.md",
+      "title": "Rahasia Wortel dan Suvenir yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Wortel/Wortel-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.445204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-taman-bunga-liar.md",
+      "title": "Misteri Wortel yang Menghilang di Taman Bunga Liar",
+      "path": "chatgpt/benda/Wortel/Wortel-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.445204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tambak-ikan.md",
+      "title": "Misteri Wortel Aneh dan Tambak Ikan yang Jadi Viral",
+      "path": "chatgpt/benda/Wortel/Wortel-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.445204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tanaman-karnivora.md",
+      "title": "Taman Botani yang Hampir Merenggut Nyawa",
+      "path": "chatgpt/benda/Wortel/Wortel-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.446207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tanaman-langka.md",
+      "title": "Misteri Klub Hortikultura dan Wortel Tak Kasatmata",
+      "path": "chatgpt/benda/Wortel/Wortel-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.446969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.446969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tanda-baca-tambahan.md",
+      "title": "Konferensi Rahasia di Lahan Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.446969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tanda-tangan.md",
+      "title": "Misteri Wortel yang Memerlukan Tanda Tangan",
+      "path": "chatgpt/benda/Wortel/Wortel-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.446969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tarian-hujan.md",
+      "title": "Misteri Wortel yang Mengubah Cuaca",
+      "path": "chatgpt/benda/Wortel/Wortel-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.448942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tas-belanja.md",
+      "title": "Misteri Wortel yang Tertukar",
+      "path": "chatgpt/benda/Wortel/Wortel-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.448942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Insiden Wortel Epik",
+      "path": "chatgpt/benda/Wortel/Wortel-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.448942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-teka-teki.md",
+      "title": "Misteri Wortel Raja Paling Cerdas di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.449944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-telegram.md",
+      "title": "Misteri Telegram yang Terlalu Serius",
+      "path": "chatgpt/benda/Wortel/Wortel-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.450620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-telepati.md",
+      "title": "Pemberontakan Wortel dan Kejayaan Telepati",
+      "path": "chatgpt/benda/Wortel/Wortel-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.450620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-telur-mata-sapi.md",
+      "title": "Misteri Menu Sarapan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Wortel/Wortel-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.451622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tenaga-nuklir.md",
+      "title": "Proyek Wortel Nuklir: Solusi Energi yang Menggemparkan",
+      "path": "chatgpt/benda/Wortel/Wortel-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.451622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-teropong.md",
+      "title": "Misteri Wortel Hilang di Perdesaan Tanjung Kacamata",
+      "path": "chatgpt/benda/Wortel/Wortel-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.451622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tersandung.md",
+      "title": "Ketika Wortel Menyelamatkan Dunia dari Akuntan yang Tersandung",
+      "path": "chatgpt/benda/Wortel/Wortel-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.452922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-tidur.md",
+      "title": "Misteri Wortel Insomnia",
+      "path": "chatgpt/benda/Wortel/Wortel-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.452922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-toko-buku-loak.md",
+      "title": "Misteri Wortel dan Toko Buku Loak",
+      "path": "chatgpt/benda/Wortel/Wortel-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.452922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tokoh-figuran.md",
+      "title": "Konspirasi Wortel dan Figuran yang Tak Terduga",
+      "path": "chatgpt/benda/Wortel/Wortel-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.454131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Wortel Setuju: Revolusi Digital yang Tidak Diminta",
+      "path": "chatgpt/benda/Wortel/Wortel-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.454131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-traktiran.md",
+      "title": "Traktiran Wortel di Tengah Kekacauan Kuliner",
+      "path": "chatgpt/benda/Wortel/Wortel-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.455011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-traktor.md",
+      "title": "Traktor, Wortel, dan Konspirasi Kecil di Desa Cengkir",
+      "path": "chatgpt/benda/Wortel/Wortel-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.455011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-trenggiling.md",
+      "title": "Trenggiling, Wortel, dan Misteri Ladang yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.455011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-tulisan-sandi.md",
+      "title": "Misteri Wortel dan Tulisan Sandi di Pasar Minggu",
+      "path": "chatgpt/benda/Wortel/Wortel-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.456414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-turis-dari-planet-lain.md",
+      "title": "Petualangan Wortel dan Turis Planet Kribulon",
+      "path": "chatgpt/benda/Wortel/Wortel-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.456414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-udara-pegunungan.md",
+      "title": "Misteri Udara Pegunungan dan Kultus Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.456414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-ukiran-tangan.md",
+      "title": "Misteri Kompetisi Ukiran Wortel Terbesar di Dunia",
+      "path": "chatgpt/benda/Wortel/Wortel-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.457416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-vampir.md",
+      "title": "Klub Malam Vampir dan Krisis Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.458146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-vitamin-C.md",
+      "title": "Misteri Wortel yang Terobsesi Vitamin C",
+      "path": "chatgpt/benda/Wortel/Wortel-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.458146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-waktu.md",
+      "title": "Misteri Kalender Wortel yang Hilang",
+      "path": "chatgpt/benda/Wortel/Wortel-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.458146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-warung-pojok.md",
+      "title": "Misteri Wortel di Warung Pojok dan Pelanggan yang Selalu Kembali",
+      "path": "chatgpt/benda/Wortel/Wortel-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.460150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Wortel Malam Purnama",
+      "path": "chatgpt/benda/Wortel/Wortel-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.460150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-wisata-alam.md",
+      "title": "Petualangan Gagal Pemandu Wisata Wortel",
+      "path": "chatgpt/benda/Wortel/Wortel-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.461189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-wisata-kota.md",
+      "title": "Misteri Perburuan Wortel di Tengah Wisata Kota",
+      "path": "chatgpt/benda/Wortel/Wortel-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.461189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Wortel-zebra.md",
+      "title": "Zebra dan Wortel dalam Kompetisi Kuliner Paling Sulit Sedunia",
+      "path": "chatgpt/benda/Wortel/Wortel-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.462232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Wortel-zombie.md",
+      "title": "Konspirasi Wortel dan Zombie di Desa Sunyi",
+      "path": "chatgpt/benda/Wortel/Wortel-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:14.462232+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1686,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1686,
+  "lastUpdated": "2025-05-09T03:24:40.479689+00:00"
+}

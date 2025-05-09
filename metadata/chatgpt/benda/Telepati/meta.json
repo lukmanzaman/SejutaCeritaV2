@@ -1,0 +1,3512 @@
+{
+  "name": "Telepati",
+  "path": "chatgpt/benda/Telepati",
+  "files": [
+    {
+      "name": "telepati-Ayam.md",
+      "title": "Ayam Telepati dan Misteri Pikiran yang Berantakan",
+      "path": "chatgpt/benda/Telepati/telepati-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.544345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Balon-Udara.md",
+      "title": "Masalah Telepati di Balik Balon Udara",
+      "path": "chatgpt/benda/Telepati/telepati-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.545349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Ban-Bekas.md",
+      "title": "Rahasia Ban Bekas dan Pikiran yang Berjalan Kaki",
+      "path": "chatgpt/benda/Telepati/telepati-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.545349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Bantal-Guling.md",
+      "title": "Bantal Guling Telepati di Kota yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Telepati/telepati-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.546670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Batu-Bata.md",
+      "title": "Telepati dan Batu Bata dalam Kompetisi Renovasi Paling Absurd",
+      "path": "chatgpt/benda/Telepati/telepati-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.546670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Bawang-Putih.md",
+      "title": "Telepati dan Bawang Putih di Desa Kecil yang Terlalu Serius",
+      "path": "chatgpt/benda/Telepati/telepati-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.547671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Bebek.md",
+      "title": "Bebek Telepatik dan Misteri Pasar Malam",
+      "path": "chatgpt/benda/Telepati/telepati-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.547671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Beras.md",
+      "title": "Revolusi Pikiran di Lumbung Padi",
+      "path": "chatgpt/benda/Telepati/telepati-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.548722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Klub Telepati Mingguan",
+      "path": "chatgpt/benda/Telepati/telepati-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.548722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Buku-Catatan.md",
+      "title": "Pikiran-Pikiran Rahasia dan Buku Catatan Bermasalah",
+      "path": "chatgpt/benda/Telepati/telepati-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.548722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Bunga-Mawar.md",
+      "title": "Rahasia Pikiran dan Mawar yang Tidak Pernah Layu",
+      "path": "chatgpt/benda/Telepati/telepati-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.550120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Cendol.md",
+      "title": "Telepati dan Cendol di Tengah Kompetisi Kuliner Terbengkalai",
+      "path": "chatgpt/benda/Telepati/telepati-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.550120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Cermin.md",
+      "title": "Ketika Pikiran Berpantulan di Kaca",
+      "path": "chatgpt/benda/Telepati/telepati-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.551124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Cokelat-Batangan.md",
+      "title": "Strategi Cokelat dan Pikiran di Toko Serba Ada",
+      "path": "chatgpt/benda/Telepati/telepati-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.551124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Daftar-belanja.md",
+      "title": "Pikiran di Antara Rak Diskon",
+      "path": "chatgpt/benda/Telepati/telepati-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.551124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Pikiran dan Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Telepati/telepati-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.552605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Donat.md",
+      "title": "Kompetisi Donat dan Pikiran yang Tertangkap Basah",
+      "path": "chatgpt/benda/Telepati/telepati-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.552605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Drama-Radio.md",
+      "title": "Pikiran yang Berisik di Frekuensi AM",
+      "path": "chatgpt/benda/Telepati/telepati-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.552605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Ember-air.md",
+      "title": "Kompetisi Ember Telepati Nasional",
+      "path": "chatgpt/benda/Telepati/telepati-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.554014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Gamelan.md",
+      "title": "Rahasia Telepati di Balik Festival Gamelan",
+      "path": "chatgpt/benda/Telepati/telepati-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.554014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Gelas.md",
+      "title": "Telepati dan Gelas di Tengah Seminar Motivasi",
+      "path": "chatgpt/benda/Telepati/telepati-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.555018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Gudang.md",
+      "title": "Gudang Telepati dan Misteri Stok Semangka",
+      "path": "chatgpt/benda/Telepati/telepati-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.555018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Halaman-rumah.md",
+      "title": "Piknik Telepati di Halaman Rumah",
+      "path": "chatgpt/benda/Telepati/telepati-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.556035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Ikan-tuna.md",
+      "title": "Telepati dan Ikan Tuna dalam Kompetisi Memancing yang Penuh Kecerdasan",
+      "path": "chatgpt/benda/Telepati/telepati-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.556035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Jalan-Setapak.md",
+      "title": "Piknik Telepati dan Misteri Jalan Setapak",
+      "path": "chatgpt/benda/Telepati/telepati-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.557039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Jam-Dinding.md",
+      "title": "Telepati dan Jam Dinding di Ruang Tunggu Dokter Gigi",
+      "path": "chatgpt/benda/Telepati/telepati-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.557039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Jendela.md",
+      "title": "Jendela Pikiran yang Salah Baca",
+      "path": "chatgpt/benda/Telepati/telepati-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.558092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Jeruk.md",
+      "title": "Jeruk, Telepati, dan Insiden di Pasar Minggu",
+      "path": "chatgpt/benda/Telepati/telepati-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.558092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kacang.md",
+      "title": "Konspirasi Kacang Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.559096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kalkulator.md",
+      "title": "Kalkulator Telepati dan Sekte Angka Primer",
+      "path": "chatgpt/benda/Telepati/telepati-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.559096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kambing.md",
+      "title": "Kambing yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.560122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kasur.md",
+      "title": "Telepati dan Kasur di Tengah Reuni Keluarga yang Kacau",
+      "path": "chatgpt/benda/Telepati/telepati-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.560122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kebun-binatang.md",
+      "title": "Kebun Binatang Pikiran dan Pengunjung yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Telepati/telepati-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.561126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Keju.md",
+      "title": "Telepati di Tengah Kompetisi Keju Nasional",
+      "path": "chatgpt/benda/Telepati/telepati-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.561126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kendi-Tanah-Liat.md",
+      "title": "Rahasia Kendi dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.561126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Mencuri Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.562569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kerajinan-tangan.md",
+      "title": "Klub Rajut Telepati dan Misteri Benang yang Hilang",
+      "path": "chatgpt/benda/Telepati/telepati-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.562569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Keranjang.md",
+      "title": "Keranjang Rahasia dan Pikiran Tak Sengaja Tersambung",
+      "path": "chatgpt/benda/Telepati/telepati-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.563785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kereta-Api.md",
+      "title": "Kereta Api Penghubung Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.563785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kertas.md",
+      "title": "Surat Telepati dan Misteri Kertas Ajaib",
+      "path": "chatgpt/benda/Telepati/telepati-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.564856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kipas-Angin.md",
+      "title": "Ketika Telepati dan Kipas Angin Membawa Malapetaka di Ruang Tunggu",
+      "path": "chatgpt/benda/Telepati/telepati-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.564856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk Pikiran dan Seminar Telepati yang Kacau",
+      "path": "chatgpt/benda/Telepati/telepati-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.564856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Korek-Api.md",
+      "title": "Korek Api Telepati dan Misteri Kafe Tertutup",
+      "path": "chatgpt/benda/Telepati/telepati-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.566315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Kue-lebaran.md",
+      "title": "Kue Lebaran dan Dilema Telepati di Tengah Acara Keluarga",
+      "path": "chatgpt/benda/Telepati/telepati-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.566315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Kunci-Gembok.md",
+      "title": "Telepati, Kunci Gembok, dan Masalah Sederhana yang Jadi Rumit",
+      "path": "chatgpt/benda/Telepati/telepati-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.567319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Lampu-Minyak.md",
+      "title": "Misteri Pikiran dan Lampu Minyak di Gang Sempit",
+      "path": "chatgpt/benda/Telepati/telepati-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.567319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Lem-Uhu.md",
+      "title": "Lem Uhu dan Pikiran yang Bocor di Festival Seni",
+      "path": "chatgpt/benda/Telepati/telepati-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.567319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Lilin.md",
+      "title": "Lilin, Telepati, dan Kompetisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.568735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Lonceng.md",
+      "title": "Lonceng Pemikir dan Telepati yang Salah Kaprah",
+      "path": "chatgpt/benda/Telepati/telepati-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.568735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Madu-Murni.md",
+      "title": "Telepati di Sarang Lebah",
+      "path": "chatgpt/benda/Telepati/telepati-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.568735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Mainan-Anak-anak.md",
+      "title": "Rahasia Telepati di Toko Mainan Kakek Wono",
+      "path": "chatgpt/benda/Telepati/telepati-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.570180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Mangga.md",
+      "title": "Mangga, Telepati, dan Peluang Usaha yang Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.570180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Meja.md",
+      "title": "Telepati dan Meja dalam Cakrawala Kantor",
+      "path": "chatgpt/benda/Telepati/telepati-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.571261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Menu-sarapan.md",
+      "title": "Restoran Sarapan Telepatis: Semua Ada di Pikiran Anda",
+      "path": "chatgpt/benda/Telepati/telepati-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.571261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Mie-Instan.md",
+      "title": "Pengakuan Rahasia di Balik Sebungkus Mie Instan",
+      "path": "chatgpt/benda/Telepati/telepati-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.571261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Nanas-Kaleng.md",
+      "title": "Misteri Telepati dan Persekongkolan Nanas Kaleng",
+      "path": "chatgpt/benda/Telepati/telepati-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.572689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Nyamuk.md",
+      "title": "Nyamuk, Telepati, dan Rahasia di Balik Gigitan Mereka",
+      "path": "chatgpt/benda/Telepati/telepati-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.572689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Obeng.md",
+      "title": "Obeng Telepati dan Masalah Penetrasi Pikirannya",
+      "path": "chatgpt/benda/Telepati/telepati-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.572689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Oreo.md",
+      "title": "Telepati dan Misteri Oreo yang Menghilang",
+      "path": "chatgpt/benda/Telepati/telepati-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.574115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Pakan-Ternak.md",
+      "title": "Rahasia Pakan Ternak Telepati yang Membingungkan",
+      "path": "chatgpt/benda/Telepati/telepati-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.574115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Paku.md",
+      "title": "Klub Telepati dan Misteri Paku Ajaib",
+      "path": "chatgpt/benda/Telepati/telepati-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.574115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Panci.md",
+      "title": "Panci Telepati dan Pesta Masakan yang Berakhir Bencana",
+      "path": "chatgpt/benda/Telepati/telepati-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.575119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Patung.md",
+      "title": "Patung di Taman dan Pikiran yang Berkeliaran",
+      "path": "chatgpt/benda/Telepati/telepati-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.575119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Pelelangan.md",
+      "title": "Lelang Pikiran dan Dilema Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.576447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Permen-Karet.md",
+      "title": "Hari Ketika Telepati Berjumpa dengan Permen Karet",
+      "path": "chatgpt/benda/Telepati/telepati-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.576447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Piring.md",
+      "title": "Piring Telepati dan Perburuan Sarapan yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Telepati/telepati-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.576447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Pisang.md",
+      "title": "Pikiran Pisang dan Pisang dalam Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.577766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Pohon-kelapa.md",
+      "title": "Misteri Pohon Kelapa yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.578860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Roti-Bakar.md",
+      "title": "Misi Tersembunyi di Balik Aroma Roti Bakar",
+      "path": "chatgpt/benda/Telepati/telepati-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.578860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Roti-Tawar.md",
+      "title": "Roti, Pikiran, dan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Telepati/telepati-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.578860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Sabun.md",
+      "title": "Sabun Telepati dan Pertemuan Para Pemikir",
+      "path": "chatgpt/benda/Telepati/telepati-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.580286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sandal-Jepit.md",
+      "title": "Telepati Sandal Jepit dan Kompetisi Rahasia di Warung Kopi",
+      "path": "chatgpt/benda/Telepati/telepati-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.580286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sapi.md",
+      "title": "Sapi Telepati dan Seminar yang Tidak Sengaja",
+      "path": "chatgpt/benda/Telepati/telepati-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.581290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sapu-Lidi.md",
+      "title": "Sapu Lidi Telepati dan Festival Kebersihan Desa",
+      "path": "chatgpt/benda/Telepati/telepati-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.581290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Selai-Kacang.md",
+      "title": "Konspirasi Kacang Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.581290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Selang-Air.md",
+      "title": "Kompetisi Telepati Antar Tukang Taman",
+      "path": "chatgpt/benda/Telepati/telepati-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.582683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Semangka.md",
+      "title": "Telepati Semangka dan Kehebohan di Desa Tersembunyi",
+      "path": "chatgpt/benda/Telepati/telepati-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.582683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Sendok-garpu.md",
+      "title": "Restoran Telepati dan Masalah Filosofis Sendok Garpu",
+      "path": "chatgpt/benda/Telepati/telepati-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.583846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sepatu.md",
+      "title": "Sepatu Telepati dan Klub Rahasia di Stasiun Kereta",
+      "path": "chatgpt/benda/Telepati/telepati-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.583846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Setrika.md",
+      "title": "Setrika Telepati dan Konspirasi Asap",
+      "path": "chatgpt/benda/Telepati/telepati-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.583846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Sikat-Gigi.md",
+      "title": "Klub Rahasia Telepati dan Sikat Gigi",
+      "path": "chatgpt/benda/Telepati/telepati-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.585294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sisir.md",
+      "title": "Dilema Sisir Telepatik di Toko Barang Bekas",
+      "path": "chatgpt/benda/Telepati/telepati-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.585294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Sofa.md",
+      "title": "Sofa Telepatik dan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Telepati/telepati-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.586354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Sosis.md",
+      "title": "Sosis Telepati dan Misteri Pikiran Sedunia",
+      "path": "chatgpt/benda/Telepati/telepati-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.586354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Sprei.md",
+      "title": "Misteri Sprei yang Berbisik di Kepala",
+      "path": "chatgpt/benda/Telepati/telepati-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.587451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Susu-Kaleng.md",
+      "title": "Misteri Pikiran dan Susu Kaleng di Desa Sumber Rindu",
+      "path": "chatgpt/benda/Telepati/telepati-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.587451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Tanaman-hias.md",
+      "title": "Kejutan di Toko Tanaman Hias Telepatik",
+      "path": "chatgpt/benda/Telepati/telepati-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.588507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Tas-Sekolah.md",
+      "title": "Tas Sekolah Bermasalah dan Telepati yang Salah Sasaran",
+      "path": "chatgpt/benda/Telepati/telepati-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.588507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Teh-Hijau.md",
+      "title": "Komunitas Rahasia Pecinta Teh Hijau dengan Kemampuan Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.589507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Telur-Asin.md",
+      "title": "Telepati Telur Asin dan Pemikiran yang Terlalu Dalam",
+      "path": "chatgpt/benda/Telepati/telepati-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.589507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Tempe-Bacem.md",
+      "title": "Telepati Tempe Bacem dan Misteri Konsistensi Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.589507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Terompet.md",
+      "title": "Hari Dimana Telepati dan Terompet Mengubah Segalanya",
+      "path": "chatgpt/benda/Telepati/telepati-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.590889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Topi-Jerami.md",
+      "title": "Telepati dan Topi Jerami yang Mengacaukan Kompetisi Catur Nasional",
+      "path": "chatgpt/benda/Telepati/telepati-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.590889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Uang-receh.md",
+      "title": "Konspirasi Telepati dan Uang Receh di Kantin Kantor",
+      "path": "chatgpt/benda/Telepati/telepati-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.591892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Udang-Goreng.md",
+      "title": "Udang Goreng Telepatik dan Seminar Rahasia di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Telepati/telepati-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.591892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-Wortel.md",
+      "title": "Konspirasi Telepati di Ladang Wortel",
+      "path": "chatgpt/benda/Telepati/telepati-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.592985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-Yoghurt.md",
+      "title": "Yoghurt yang Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.592985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-action-figure.md",
+      "title": "Telepati di Balik Koleksi Aksi",
+      "path": "chatgpt/benda/Telepati/telepati-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.593986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-akrobat.md",
+      "title": "Sirkus Pikiran yang Salah Sambung",
+      "path": "chatgpt/benda/Telepati/telepati-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.593986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-akuarium.md",
+      "title": "Persekutuan Rahasia antara Akuarium dan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.595297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-album-foto.md",
+      "title": "Misteri Album Foto dan Pikiran yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Telepati/telepati-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.595297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-alien-miskroskopis.md",
+      "title": "Kode Rahasia di Antara Debu: Kisah Telepati dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Telepati/telepati-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.595297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-alternatif-dari-internet.md",
+      "title": "Koneksi Pikiran dan Kafe Tanpa Wi-Fi",
+      "path": "chatgpt/benda/Telepati/telepati-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.596741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-alun-alun.md",
+      "title": "Telepati di Tengah Alun-Alun Penuh Ayam Goreng Gratis",
+      "path": "chatgpt/benda/Telepati/telepati-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.596741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-alur-cerita.md",
+      "title": "Hari Ketika Telepati Masuk Daftar Belanja",
+      "path": "chatgpt/benda/Telepati/telepati-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.597794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-anggota-DPR.md",
+      "title": "Sidang Paripurna dan Insiden Pikiran Tembus Pandang",
+      "path": "chatgpt/benda/Telepati/telepati-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.597794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-angin-ribut.md",
+      "title": "Konspirasi Angin Ribut dan Klub Telepati Minuman Jahe",
+      "path": "chatgpt/benda/Telepati/telepati-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.597794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-angin.md",
+      "title": "Konspirasi Angin dan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.599159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-anjing-laut.md",
+      "title": "Percakapan Pikiran dan Si Sirip Licin",
+      "path": "chatgpt/benda/Telepati/telepati-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.599159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-arsip-digital.md",
+      "title": "Arsip Pikiran dan Kode Rahasia Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.599159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Pikiran yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Telepati/telepati-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.600163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-asam-cuka.md",
+      "title": "Telepati, Asam Cuka, dan Rahasia di Balik Dapur Sekolah",
+      "path": "chatgpt/benda/Telepati/telepati-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.600163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-asuransi-yang-tidak-umum.md",
+      "title": "Polis Telepati Terhebat di Dunia (Yang Jelas Tidak Diminta Siapa Pun)",
+      "path": "chatgpt/benda/Telepati/telepati-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.601514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-audisi-superhero.md",
+      "title": "Pahlawan Telepati dan Audisi yang Tidak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.601514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-awan-mendung.md",
+      "title": "Pikiran di Balik Awan yang Mendung",
+      "path": "chatgpt/benda/Telepati/telepati-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.602514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-ayam-goreng.md",
+      "title": "Komplotan Rahasia Ayam Goreng Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.602514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-badai-salju.md",
+      "title": "Telepati, Badai Salju, dan Kebetulan yang Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.603536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bajak-laut.md",
+      "title": "Telepati Bajak Laut dan Kedai Kopi di Tengah Laut",
+      "path": "chatgpt/benda/Telepati/telepati-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.603536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-baju-baru.md",
+      "title": "Telepati di Tengah Bazar Busana",
+      "path": "chatgpt/benda/Telepati/telepati-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.603536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-baju-bekas.md",
+      "title": "Operasi Rahasia di Toko Baju Bekas",
+      "path": "chatgpt/benda/Telepati/telepati-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.604901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-baju-hazmat.md",
+      "title": "Pikiran Bocor di Balik Plastik Kedap Udara",
+      "path": "chatgpt/benda/Telepati/telepati-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.604901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bakso.md",
+      "title": "Misteri Pikiran dan Bakso Ayam yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Telepati/telepati-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.605905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-balsem-gosok.md",
+      "title": "Misteri Pikiran dan Aroma Menthol",
+      "path": "chatgpt/benda/Telepati/telepati-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.605905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-banjir.md",
+      "title": "Gelombang Pikiran di Tengah Banjir",
+      "path": "chatgpt/benda/Telepati/telepati-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.607133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Telepati dan Misteri Sandal Berbentuk Alpukat",
+      "path": "chatgpt/benda/Telepati/telepati-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.607133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-barang-retro.md",
+      "title": "Radio Telepati dan Misteri Mesin Ketik Tua",
+      "path": "chatgpt/benda/Telepati/telepati-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.608137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-barang-teraneh-yang-dijual-online.md",
+      "title": "Telepati, Kaus Kaki Berbulu, dan Konspirasi di Dunia Digital",
+      "path": "chatgpt/benda/Telepati/telepati-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.608137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bayangan.md",
+      "title": "Misteri Bayangan yang Tahu Terlalu Banyak",
+      "path": "chatgpt/benda/Telepati/telepati-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.608137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-bedak-talkum.md",
+      "title": "Ramalan Bedak dan Pikiran yang Tidak Konsisten",
+      "path": "chatgpt/benda/Telepati/telepati-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.609546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bekal-makanan.md",
+      "title": "Piknik Telepati Bersama Klub Bekal Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.609546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bekal-piknik.md",
+      "title": "Piknik Telepatik di Taman Kota",
+      "path": "chatgpt/benda/Telepati/telepati-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.609546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-belalang.md",
+      "title": "Konsultan Telepati dan Belalang yang Mencari Tujuan Hidup",
+      "path": "chatgpt/benda/Telepati/telepati-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.610989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-belanja-bulanan.md",
+      "title": "Telepati di Antara Rak Diskon",
+      "path": "chatgpt/benda/Telepati/telepati-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.610989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Kosmik Klub Pecinta Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.611994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-berenang.md",
+      "title": "Renang Telepati di Kolam Hiperaktif",
+      "path": "chatgpt/benda/Telepati/telepati-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.611994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-berita-dunia.md",
+      "title": "Kabar Telepatik dan Konspirasi Sandwich",
+      "path": "chatgpt/benda/Telepati/telepati-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.611994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-berjalan-mundur.md",
+      "title": "Klub Jalan Mundur dan Misteri Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.613376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-berkedip.md",
+      "title": "Klub Berkedip Rahasia dan Seni Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.613376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-berkemah.md",
+      "title": "Misteri Pikiran dan Marshmallow yang Terbakar",
+      "path": "chatgpt/benda/Telepati/telepati-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.613376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-berkeringat.md",
+      "title": "Klub Telepati yang Berkeringat",
+      "path": "chatgpt/benda/Telepati/telepati-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.614742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-berlari.md",
+      "title": "Maraton Telepati dan Sepatu yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Telepati/telepati-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.614742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-bernyanyi.md",
+      "title": "Konser Harapan di Tengah Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.614742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-bersih-bersih-mingguan.md",
+      "title": "Telepati di Balik Debu dan Sapu",
+      "path": "chatgpt/benda/Telepati/telepati-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.616156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bersin.md",
+      "title": "Konspirasi Bersin dan Pikiran yang Tersambung",
+      "path": "chatgpt/benda/Telepati/telepati-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.616156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-beruang.md",
+      "title": "Beruang Yang Hanya Ingin Bicara Tentang Cuaca",
+      "path": "chatgpt/benda/Telepati/telepati-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.617160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bicara-cepat.md",
+      "title": "Telepati di Warung Kopi dan Bicara Cepat yang Menyebalkan",
+      "path": "chatgpt/benda/Telepati/telepati-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.617160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bintang-jatuh.md",
+      "title": "Konspirasi Meteor dan Pemikiran yang Tidak Sengaja Tersiar",
+      "path": "chatgpt/benda/Telepati/telepati-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.617160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bintang-laut.md",
+      "title": "Telepati, Bintang Laut, dan Konferensi Rahasia di Pantai Selatan",
+      "path": "chatgpt/benda/Telepati/telepati-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.618586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-biografi.md",
+      "title": "Memoar Telepati dari Tukang Ubi Rebus",
+      "path": "chatgpt/benda/Telepati/telepati-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.618586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-bioluminescence.md",
+      "title": "Cahaya Otak dan Kedai Kopi Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.618586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-biskuit.md",
+      "title": "Biskuit Telepati dan Konspirasi di Ruang Tunggu",
+      "path": "chatgpt/benda/Telepati/telepati-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.620022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bisnis-kripto-abal-abal.md",
+      "title": "Telepati dan Skema Kripto Paling Absurd Sepanjang Masa",
+      "path": "chatgpt/benda/Telepati/telepati-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.620022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bola-plastik.md",
+      "title": "Klub Telepati dan Bola Plastik",
+      "path": "chatgpt/benda/Telepati/telepati-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.620022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bonus-pembelian.md",
+      "title": "Diskon Telepati dan Bonus yang Mengguncang Mal Duniawi",
+      "path": "chatgpt/benda/Telepati/telepati-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.621435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-buah-ara.md",
+      "title": "Pikiran Buah Ara",
+      "path": "chatgpt/benda/Telepati/telepati-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.621435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-buah-labu.md",
+      "title": "Misteri Pikiran dan Labu yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Telepati/telepati-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.622558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-buah-segar.md",
+      "title": "Rahasia Pisang yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.622558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-budaya-amerika-americana.md",
+      "title": "Pikiran yang Melayang di Tengah Festival Labu",
+      "path": "chatgpt/benda/Telepati/telepati-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.623562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-budaya-jepang.md",
+      "title": "Ketika Pikiranmu Diterjemahkan ke Bahasa Jepang Kuno",
+      "path": "chatgpt/benda/Telepati/telepati-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.623562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-budaya-mesir-kuno.md",
+      "title": "Komplotan Telepati dan Misteri Kucing Sphinx",
+      "path": "chatgpt/benda/Telepati/telepati-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.623562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-budaya-mesopotamia-kuno.md",
+      "title": "Rahasia Pemikir Berbagi di Ziggurat Pengantar",
+      "path": "chatgpt/benda/Telepati/telepati-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.625012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-budaya-viking.md",
+      "title": "Telepati di Balik Helm Bertanduk",
+      "path": "chatgpt/benda/Telepati/telepati-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.625012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Telepati untuk Pemula yang Bingung",
+      "path": "chatgpt/benda/Telepati/telepati-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.625012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-bulan-purnama.md",
+      "title": "Malam Purnama dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.626476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-burung-bangau.md",
+      "title": "Telepati dan Konspirasi Bangau di Taman Kota",
+      "path": "chatgpt/benda/Telepati/telepati-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.626476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-burung-merak.md",
+      "title": "Merak Telepatik dan Drama Pasar Minggu",
+      "path": "chatgpt/benda/Telepati/telepati-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.626476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-burung-merpati-pos.md",
+      "title": "Burung Merpati Telepati dan Klub Konspirasi Makaroni",
+      "path": "chatgpt/benda/Telepati/telepati-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.627703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-burung-pemakan-bangkai.md",
+      "title": "Pikiran Burung dan Rahasia di Atas Bukit",
+      "path": "chatgpt/benda/Telepati/telepati-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.627703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-burung-unta.md",
+      "title": "Burung Unta Sang Telepatis dan Kasus Sandal yang Hilang",
+      "path": "chatgpt/benda/Telepati/telepati-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.628706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-cabai.md",
+      "title": "Telepati Cabai dan Rahasia di Balik Pasar Malam",
+      "path": "chatgpt/benda/Telepati/telepati-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.628706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-catatan-kecil.md",
+      "title": "Pesan Telepati yang Salah Alamat",
+      "path": "chatgpt/benda/Telepati/telepati-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.628706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-cegukan.md",
+      "title": "Cegukan Telepati di Rapat Tahunan Perkumpulan Penyuka Kucing",
+      "path": "chatgpt/benda/Telepati/telepati-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.630094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-cerita-The-Lord-of-the-Rings.md",
+      "title": "Telepati di Antara Lembah Gondor",
+      "path": "chatgpt/benda/Telepati/telepati-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.630094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-cerita-pendek.md",
+      "title": "Pikiranmu Bukan Urusanmu Kecuali Kalau Ada Diskon",
+      "path": "chatgpt/benda/Telepati/telepati-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.630094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-cerobong-asap.md",
+      "title": "Cerobong Asap dan Pikiran yang Tidak Bisa Diam",
+      "path": "chatgpt/benda/Telepati/telepati-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.631568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-daging-sapi-wagyu-termahal.md",
+      "title": "Daging Wagyu, Telepati, dan Konspirasi Restoran",
+      "path": "chatgpt/benda/Telepati/telepati-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.631568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-danau.md",
+      "title": "Rahasia Danau dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.632572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-daur-ulang.md",
+      "title": "Klub Daur Ulang Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.632572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-desain-font.md",
+      "title": "Pertemuan Rahasia Para Telepatis dan Tipografi Lintas Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.632572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-desain-logo.md",
+      "title": "Pikiran Desain dan Logo yang Membingungkan",
+      "path": "chatgpt/benda/Telepati/telepati-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.633975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-dinding-tembok.md",
+      "title": "Dinding yang Mengerti Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.633975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-donasisumbangan.md",
+      "title": "Lelang Amal Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.633975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-dosen-filsafat.md",
+      "title": "Telepati Dalam Kuliah Filsafat Lanjutan",
+      "path": "chatgpt/benda/Telepati/telepati-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.635342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-drama-berseri.md",
+      "title": "Drama Telepati di Balik Layar Serial TV",
+      "path": "chatgpt/benda/Telepati/telepati-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.635342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-drama-sekolah.md",
+      "title": "Pikiran Bocor di Tengah Pentas",
+      "path": "chatgpt/benda/Telepati/telepati-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.636346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-drum-alat-musik.md",
+      "title": "Telepati dan Konser Drum Terburuk Sepanjang Masa",
+      "path": "chatgpt/benda/Telepati/telepati-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.636346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ekonomi-global.md",
+      "title": "Perjalanan Telepati dan Krisis Ekonomi Kopi Global",
+      "path": "chatgpt/benda/Telepati/telepati-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.636346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ensiklopedia.md",
+      "title": "Rahasia Besar di Balik Ensiklopedia Telepati Nasional",
+      "path": "chatgpt/benda/Telepati/telepati-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.637738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-es-krim.md",
+      "title": "Pikiranmu, Rasa Stroberi-ku",
+      "path": "chatgpt/benda/Telepati/telepati-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.637738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-es-teh.md",
+      "title": "Rahasia Kopi Telepati dan Es Teh Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.638748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-etalase-toko.md",
+      "title": "Pemikiran yang Bocor di Balik Etalase Kaca",
+      "path": "chatgpt/benda/Telepati/telepati-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.638748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-fairytaledongeng.md",
+      "title": "Kisah Pangeran yang Tahu Semua Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.639751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-fans-club.md",
+      "title": "Klub Rahasia Penggemar Pemikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.639751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-fenomena-pasang-surut.md",
+      "title": "Gelombang Pikiran dan Pasang Surut Empati",
+      "path": "chatgpt/benda/Telepati/telepati-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.639751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-film-berbiaya-murah.md",
+      "title": "Rahasia Telepati di Balik Film Horor Murah Meriah",
+      "path": "chatgpt/benda/Telepati/telepati-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.641119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-film-kartun.md",
+      "title": "Rahasia Siaran Otak dan Kartun Misterius di Warung Kopi",
+      "path": "chatgpt/benda/Telepati/telepati-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.641119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-firaun-mesir.md",
+      "title": "Rahasia Pikiran Firaun dan Telepati yang Salah Sambung",
+      "path": "chatgpt/benda/Telepati/telepati-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.642123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-fosil.md",
+      "title": "Misteri Pikiran dan Batu Purba",
+      "path": "chatgpt/benda/Telepati/telepati-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.642123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-funitur-jenis-baru.md",
+      "title": "Kursi Pintar dan Pikiran yang Blepotan",
+      "path": "chatgpt/benda/Telepati/telepati-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.642123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-galaksi-bintang.md",
+      "title": "Galaksi Bintang dan Telepati dalam Drama Parkiran",
+      "path": "chatgpt/benda/Telepati/telepati-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.643522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-game-komputer.md",
+      "title": "Persekongkolan Telepatis di Balik Turnamen Game Komputer",
+      "path": "chatgpt/benda/Telepati/telepati-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.643522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gang-kecil.md",
+      "title": "Kisah Rahasia Telepati di Gang Sempit",
+      "path": "chatgpt/benda/Telepati/telepati-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.643522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-garam-himalaya.md",
+      "title": "Bisnis Garam Himalaya dan Telepati yang Terlalu Menjanjikan",
+      "path": "chatgpt/benda/Telepati/telepati-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.644858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-gas-mulia.md",
+      "title": "Klub Telepati dan Gas Mulia di Basement Sekolah",
+      "path": "chatgpt/benda/Telepati/telepati-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.644858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gaun-malam.md",
+      "title": "Gaun Malam dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.645861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gaya-hidup-alternatif.md",
+      "title": "Klub Yoga Pikiran dan Masalah Sarapan",
+      "path": "chatgpt/benda/Telepati/telepati-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.645861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut dan Pikiran yang Mengembara",
+      "path": "chatgpt/benda/Telepati/telepati-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.646932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-gedung-bertingkat.md",
+      "title": "Lift Pikiran di Gedung 27 Lantai",
+      "path": "chatgpt/benda/Telepati/telepati-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.646932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gelembung-sabun.md",
+      "title": "Teka-Teki Pikiran Berbusa di Desa Sabunwangi",
+      "path": "chatgpt/benda/Telepati/telepati-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.647933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-geografi.md",
+      "title": "Peta Pikiran dan Petualangan Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.647933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-gerakan-lambat.md",
+      "title": "Telepati dan Gerakan Lambat di Tengah Kerumunan Festival Durian",
+      "path": "chatgpt/benda/Telepati/telepati-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.649024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gerhana-bulan.md",
+      "title": "Pikiran yang Tersambung di Bawah Bayangan Bulan",
+      "path": "chatgpt/benda/Telepati/telepati-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.649024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-gerimis.md",
+      "title": "Telepati di Tengah Hujan yang Tidak Konsisten",
+      "path": "chatgpt/benda/Telepati/telepati-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.649024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gitar.md",
+      "title": "Konser Pikiran dan Senar",
+      "path": "chatgpt/benda/Telepati/telepati-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.650415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Pikiran yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Telepati/telepati-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.650415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gosip-selebriti.md",
+      "title": "Rahasia Telepati dan Skandal Kafe Kopi",
+      "path": "chatgpt/benda/Telepati/telepati-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.651418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-gunung-berapi.md",
+      "title": "Konferensi Gunung Berapi dan Pikiran yang Kelewat Sibuk",
+      "path": "chatgpt/benda/Telepati/telepati-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.651418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-halilintar.md",
+      "title": "Pikiran Kilat Sang Pelatih Yoga",
+      "path": "chatgpt/benda/Telepati/telepati-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.651418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-halte-bus.md",
+      "title": "Kejadian Aneh di Halte Bus Nomor 17",
+      "path": "chatgpt/benda/Telepati/telepati-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.652850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-hantu.md",
+      "title": "Klub Diskusi Paranormal di Kamar Kos No. 13",
+      "path": "chatgpt/benda/Telepati/telepati-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.652850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-harapan.md",
+      "title": "Ketika Pikiran Tetangga Jadi Obrolan Pagi",
+      "path": "chatgpt/benda/Telepati/telepati-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.653958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-harmonika.md",
+      "title": "Perang Telepati di Balik Nada Harmonika",
+      "path": "chatgpt/benda/Telepati/telepati-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.653958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-harta-karun.md",
+      "title": "Perburuan Harta Karun dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.654960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-helm.md",
+      "title": "Helm Telepati dan Konspirasi Tukang Cukur",
+      "path": "chatgpt/benda/Telepati/telepati-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.654960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-hewan-purba.md",
+      "title": "Dinosaurus yang Membaca Pikiran dan Kursus Telepati Kilat",
+      "path": "chatgpt/benda/Telepati/telepati-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.655962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-hujan-es.md",
+      "title": "Kelas Telepati, Hujan Es, dan Seekor Kambing yang Penuh Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.655962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-hukum-fisika.md",
+      "title": "Eksperimen Ketelanjangan Pikiran di Ruang Hukum Fisika",
+      "path": "chatgpt/benda/Telepati/telepati-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.657004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-huruf-huruf-baru-di-alfabet.md",
+      "title": "Abjad Rahasia dan Telepati Sedang dalam Krisis",
+      "path": "chatgpt/benda/Telepati/telepati-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.657004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-hutan-lebat.md",
+      "title": "Pikiran yang Tersesat di Tengah Hutan",
+      "path": "chatgpt/benda/Telepati/telepati-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.658090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-hutan-yang-lebat.md",
+      "title": "Pikiran-Pikiran yang Tersesat di Hutan Lezat",
+      "path": "chatgpt/benda/Telepati/telepati-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.658090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ikan-asin.md",
+      "title": "Seminar Telepati dan Misteri Bau Ikan Asin",
+      "path": "chatgpt/benda/Telepati/telepati-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.659156+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-ikan-hias.md",
+      "title": "Keajaiban Akuarium dan Peramal Telepatis di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Telepati/telepati-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.659156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ikan-hiu.md",
+      "title": "Hiu yang Bisa Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.660288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-ikan-mas.md",
+      "title": "Rahasia Ikan Mas dengan Pikiran yang Bisa Didengar",
+      "path": "chatgpt/benda/Telepati/telepati-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.661293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-isi-dompet.md",
+      "title": "Pikiran Dompet dan Rahasia di Balik Kopi Gratis",
+      "path": "chatgpt/benda/Telepati/telepati-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.661293+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-isi-kulkas.md",
+      "title": "Telepati dan Kulkas yang Tak Pernah Berbohong",
+      "path": "chatgpt/benda/Telepati/telepati-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.661293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-isyarat-tangan.md",
+      "title": "Konferensi Rahasia Klub Tangan dan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.662670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-iuran-warga.md",
+      "title": "Komite Telepati RT 04, Kisah yang Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.662670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-jalan-buntu.md",
+      "title": "Pikiran yang Terjebak di Sudut Ruang",
+      "path": "chatgpt/benda/Telepati/telepati-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.664104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-jasa-pencucian.md",
+      "title": "Laundry dan Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.664104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-jejak-kaki.md",
+      "title": "Jejak Misterius di Toko Kue",
+      "path": "chatgpt/benda/Telepati/telepati-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.665224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dengan Telepati di Desa Ciklelet",
+      "path": "chatgpt/benda/Telepati/telepati-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.665224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-junk-food.md",
+      "title": "Restoran Telepati dan Misteri Rasa",
+      "path": "chatgpt/benda/Telepati/telepati-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.666227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kabut-tebal.md",
+      "title": "Telepati Di Tengah Kabut Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.666227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kacamata-baca.md",
+      "title": "Kacamata Baca yang Membaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.667324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kacamata.md",
+      "title": "Kacamata Pemberontak Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.667324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kaligrafi.md",
+      "title": "Rahasia Tinta Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.667324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kamus.md",
+      "title": "Kamus Telepati dan Masalah Kosakata di Balik Kantor Pos",
+      "path": "chatgpt/benda/Telepati/telepati-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.668820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kantin-sekolah.md",
+      "title": "Rapat Rahasia di Kantin Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Telepati/telepati-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.668820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kantong-baju.md",
+      "title": "Kantong Baju Misterius dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.669823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kapal-karam.md",
+      "title": "Pulau Telepati dan Misteri Sendok Hilang",
+      "path": "chatgpt/benda/Telepati/telepati-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.669823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kapal-pesiar.md",
+      "title": "Pikiran yang Terapung di Antara Gelombang Laut",
+      "path": "chatgpt/benda/Telepati/telepati-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.670877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kapal-selam.md",
+      "title": "Operasi Kapal Selam dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.670877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-karakter-NPC.md",
+      "title": "Telepati dan Perjuangan Menjadi NPC Profesional",
+      "path": "chatgpt/benda/Telepati/telepati-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.670877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kaset-pita.md",
+      "title": "Petualangan Tidak Sengaja di Klub Kaset Pita Telepatik",
+      "path": "chatgpt/benda/Telepati/telepati-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.672257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-keadaan-distopia.md",
+      "title": "Kota Bising di Kepala yang Tak Pernah Tenang",
+      "path": "chatgpt/benda/Telepati/telepati-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.672257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-keadaan-utopia.md",
+      "title": "Pikiran Kolektif dan Sandwich Tuna",
+      "path": "chatgpt/benda/Telepati/telepati-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.672257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kebahagiaan.md",
+      "title": "Klub Telepati yang Membuat Semua Orang Tersenyum",
+      "path": "chatgpt/benda/Telepati/telepati-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.673551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kebijakan-pajak-baru.md",
+      "title": "Rapat Telepati Nasional dan Kebijakan Pajak Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.673551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kebingungan.md",
+      "title": "Pikiran Berisik di Tengah Rapat Desa",
+      "path": "chatgpt/benda/Telepati/telepati-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.673551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kebosanan.md",
+      "title": "Kursus Telepati untuk Orang yang Terlalu Bosan",
+      "path": "chatgpt/benda/Telepati/telepati-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.674870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kebun-sayur.md",
+      "title": "Misteri Brokoli yang Mencurigakan",
+      "path": "chatgpt/benda/Telepati/telepati-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.674870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kecambah.md",
+      "title": "Lobak Telepati dan Misteri Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.674870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kedinginan.md",
+      "title": "Telepati dan Kedinginan di Balik Pintu Toko Beku",
+      "path": "chatgpt/benda/Telepati/telepati-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.675872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kegalauan.md",
+      "title": "Pikiranmu Adalah Masalahku",
+      "path": "chatgpt/benda/Telepati/telepati-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.675872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kegiatan-merambah-pantai.md",
+      "title": "Piknik Pantai dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.677154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kehabisan-persediaan.md",
+      "title": "Pikiran yang Kelaparan di Minimarket Terpencil",
+      "path": "chatgpt/benda/Telepati/telepati-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.677154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kehausan.md",
+      "title": "Rahasia di Balik Kehausan Kolektif di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Telepati/telepati-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.677154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kehidupan-santai.md",
+      "title": "Pikiran-Pikiran yang Bertabrakan di Kafe Santai",
+      "path": "chatgpt/benda/Telepati/telepati-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.678493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kekenyangan.md",
+      "title": "Makan Siang yang Terganggu Oleh Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.678493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kelaparan.md",
+      "title": "Pikiran Lapar di Tengah Pasar",
+      "path": "chatgpt/benda/Telepati/telepati-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.678493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kelelawar.md",
+      "title": "Konferensi Kelelawar dan Kebijakan Telepati yang Gagal",
+      "path": "chatgpt/benda/Telepati/telepati-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.679496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kelomanghermit-crab.md",
+      "title": "Pesta Pikiran dan Kelomang yang Penuh Intrik",
+      "path": "chatgpt/benda/Telepati/telepati-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.679496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kendang-alat-musik.md",
+      "title": "Telepati dan Kendang di Balik Layar Festival",
+      "path": "chatgpt/benda/Telepati/telepati-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.680792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kepanasan.md",
+      "title": "Ketika Pikiran Membakar",
+      "path": "chatgpt/benda/Telepati/telepati-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.680792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kepiting.md",
+      "title": "Rahasia Kepiting Telepati dan Kafe Pesisir yang Nyaris Bangkrut",
+      "path": "chatgpt/benda/Telepati/telepati-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.680792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang-Kerang Pemberontak dan Restoran Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.682066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-keripik.md",
+      "title": "Polusi Pikiran di Kantin Kantor",
+      "path": "chatgpt/benda/Telepati/telepati-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.682066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kerupuk.md",
+      "title": "Telepati di Antara Kerupuk yang Retak",
+      "path": "chatgpt/benda/Telepati/telepati-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.683068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kesepian.md",
+      "title": "Pengakuan Telepati di Kursi Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Telepati/telepati-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.683068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kisah-petualangan.md",
+      "title": "Klub Telepati dan Petualangan di Balik Kafe",
+      "path": "chatgpt/benda/Telepati/telepati-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.683068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kliping-berita.md",
+      "title": "Klub Telepati dan Misteri Kliping Berita yang Mencurigakan",
+      "path": "chatgpt/benda/Telepati/telepati-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.683068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-koboi.md",
+      "title": "Telepati di Kota Kaktus",
+      "path": "chatgpt/benda/Telepati/telepati-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.684439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-koleksi-perangko.md",
+      "title": "Perangko Telepatik dan Konspirasi Kantor Pos",
+      "path": "chatgpt/benda/Telepati/telepati-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.684439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kombinasi-warna.md",
+      "title": "Warna Pikiran dan Proyek Revolusi Pelangi",
+      "path": "chatgpt/benda/Telepati/telepati-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.685739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-komputer-kuantum.md",
+      "title": "Klub Telepati dan Komputer Kuantum yang Salah Kaprah",
+      "path": "chatgpt/benda/Telepati/telepati-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.685739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kopi-instan.md",
+      "title": "Kopi Instan dan Kebangkitan Telepati Dadakan",
+      "path": "chatgpt/benda/Telepati/telepati-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.685739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kosmetik.md",
+      "title": "Rahasia Telepati dalam Bisnis Lipstik",
+      "path": "chatgpt/benda/Telepati/telepati-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.686741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kota-bawah-tanah.md",
+      "title": "Kota Rahasia di Bawah Gaya Hidup Modern",
+      "path": "chatgpt/benda/Telepati/telepati-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.686741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kriteria-barang-mewah.md",
+      "title": "Komite Sertifikasi Barang Mewah dan Sisi Gelap Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.687998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kuda-terbang.md",
+      "title": "Klub Telepati Kuda Terbang",
+      "path": "chatgpt/benda/Telepati/telepati-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.687998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kuliner-ekstrim.md",
+      "title": "Restoran Rahasia Chef Arjuna",
+      "path": "chatgpt/benda/Telepati/telepati-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.687998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kunang-kunang.md",
+      "title": "Kunjungan Malam di Festival Cahaya",
+      "path": "chatgpt/benda/Telepati/telepati-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.689345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-kura-kura.md",
+      "title": "Kura-Kura Paling Tajam di Dunia",
+      "path": "chatgpt/benda/Telepati/telepati-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.689345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-kursi-yg-nyaman.md",
+      "title": "Kursi Telepatik yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Telepati/telepati-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.689345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lagu-pengantar-tidur.md",
+      "title": "Pikiran yang Bernyanyi",
+      "path": "chatgpt/benda/Telepati/telepati-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.690347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lampu-hemat-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Klub Telepati Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.690347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-lapangan-kosong.md",
+      "title": "Rahasia Lapangan Kosong dan Pikiran yang Terhubung",
+      "path": "chatgpt/benda/Telepati/telepati-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.691711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-lauk-pauk.md",
+      "title": "Bisikan Ayam Goreng: Sebuah Misteri Restoran Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.691711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-laut-dalam.md",
+      "title": "Misteri Telepati di Dasar Laut",
+      "path": "chatgpt/benda/Telepati/telepati-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.691711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lelucon.md",
+      "title": "Penemuan Telepati yang Tidak Sengaja di Kantor Paten",
+      "path": "chatgpt/benda/Telepati/telepati-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.693096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-lemari-besi.md",
+      "title": "Kehebohan Pikiran dan Kunci Kombinasi",
+      "path": "chatgpt/benda/Telepati/telepati-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.693096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-libur-panjang.md",
+      "title": "Libur Panjang di Hotel Pikiran Bersama",
+      "path": "chatgpt/benda/Telepati/telepati-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.694099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lorong-bawah-tanah.md",
+      "title": "Sekolah Telepati dan Lorong yang Tidak Jadi-Jadi",
+      "path": "chatgpt/benda/Telepati/telepati-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.694099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lukisan-abstrak.md",
+      "title": "Galeri Pikiran yang Rancu",
+      "path": "chatgpt/benda/Telepati/telepati-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.695128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lukisan-gua.md",
+      "title": "Lukisan Gua dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.695128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lumba-lumba.md",
+      "title": "Lumba-Lumba Punya Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.696132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-lupa.md",
+      "title": "Kafe Kopi dan Pikiran yang Selalu Lupa",
+      "path": "chatgpt/benda/Telepati/telepati-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.696132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-makan.md",
+      "title": "Restoran dengan Menu Tanpa Kata",
+      "path": "chatgpt/benda/Telepati/telepati-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.696132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-makanan-fermentasi.md",
+      "title": "Pikiran Asam dan Strategi di Warung Tempe Telepatik",
+      "path": "chatgpt/benda/Telepati/telepati-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.697553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-mandi.md",
+      "title": "Telepati di Kamar Mandi Umum",
+      "path": "chatgpt/benda/Telepati/telepati-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.697553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-manusia-masa-depan.md",
+      "title": "Para Pembaca Pikiran yang Tidak Ingin Dibaca",
+      "path": "chatgpt/benda/Telepati/telepati-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.697553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-manusia-purba.md",
+      "title": "Evolusi Pikiran dan Pemikiran yang Tersesat",
+      "path": "chatgpt/benda/Telepati/telepati-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.698988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-marketing.md",
+      "title": "Rahasia Sukses Telepati dan Strategi Diskon 20%",
+      "path": "chatgpt/benda/Telepati/telepati-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.698988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-martabak.md",
+      "title": "Telepati Martabak dan Rahasia Pikiran Lapar",
+      "path": "chatgpt/benda/Telepati/telepati-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.699992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-mata-uang-kuno.md",
+      "title": "Bank Telepati dan Koin Perak Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.699992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-matahari-terbenam.md",
+      "title": "Pikiran Senja di Pantai Kribo",
+      "path": "chatgpt/benda/Telepati/telepati-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.701073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-matahari-terbit.md",
+      "title": "Telepati di Tengah Matahari Terbit",
+      "path": "chatgpt/benda/Telepati/telepati-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.701073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-matematika.md",
+      "title": "Klub Telepati dan Persamaan Quadratik",
+      "path": "chatgpt/benda/Telepati/telepati-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.702077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-memasak.md",
+      "title": "Master Chef Telepati dan Bencana Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.702077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-membaca-terbalik.md",
+      "title": "Klub Pembaca Terbalik dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.702077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-membaca.md",
+      "title": "Klub Buku Telepati yang Hampir Tidak Berkaitan dengan Buku",
+      "path": "chatgpt/benda/Telepati/telepati-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.703490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mengantuk.md",
+      "title": "Konspirasi Mengantuk di Tengah Pertemuan Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.703490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mengetik.md",
+      "title": "Telepati, Tik-Tik-Tik, dan Sebuah Kesalahpahaman Besar",
+      "path": "chatgpt/benda/Telepati/telepati-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.703490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-menguap-ngantuk.md",
+      "title": "Yawnologi dan Kasus Pikiran Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.704922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mental-baja.md",
+      "title": "Klub Telepati dan Mental Baja Desa Karang Wiguna",
+      "path": "chatgpt/benda/Telepati/telepati-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.704922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mikroskop.md",
+      "title": "Mikroskop Pikiran dan Keajaiban Komunikasi Sunyi",
+      "path": "chatgpt/benda/Telepati/telepati-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.705926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mimpi-buruk.md",
+      "title": "Seminar Gagal dan Sekretaris Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.705926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mimpi.md",
+      "title": "Perusahaan Konsultan Mimpi dan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.705926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-miniatur-hewan-plastik.md",
+      "title": "Telepati di Pasar Miniatur",
+      "path": "chatgpt/benda/Telepati/telepati-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.707417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-minuman-non-alkohol.md",
+      "title": "Kopi Hijau dan Dilema Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.707417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-minuman-soda.md",
+      "title": "Soda Pikiran dan Rahasia di Balik Minuman Berkarbonasi",
+      "path": "chatgpt/benda/Telepati/telepati-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.708419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-minyak-angin.md",
+      "title": "Aroma Pikiran dan Persekongkolan Minyak Angin",
+      "path": "chatgpt/benda/Telepati/telepati-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.708419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-monitor-CRT-hitam-putih.md",
+      "title": "Peramal CRT dan Bisnis Warung Kopi",
+      "path": "chatgpt/benda/Telepati/telepati-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.709443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-msg-monosodium-glutamat.md",
+      "title": "Restoran Rahasia dan Fenomena Telepatik MSG",
+      "path": "chatgpt/benda/Telepati/telepati-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.709443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-mumi-mesir.md",
+      "title": "Ketika Telepati Bertemu Mumi di Tengah Peradaban Modern",
+      "path": "chatgpt/benda/Telepati/telepati-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.709443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-musik-instrumental.md",
+      "title": "Orkestra Pikiran yang Mengacau",
+      "path": "chatgpt/benda/Telepati/telepati-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.710854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-musim-gugur.md",
+      "title": "Daun-Daun yang Mendengarkan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.710854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-nada-musik.md",
+      "title": "Orkestra Pikiran dan Nada Aneh di Kota Kecil",
+      "path": "chatgpt/benda/Telepati/telepati-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.710854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-nafsu-makan.md",
+      "title": "Restoran dengan Menu yang Dibaca Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.712328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-nasi.md",
+      "title": "Telepati dan Revolusi Nasi di Desa Garut Selatan",
+      "path": "chatgpt/benda/Telepati/telepati-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.712328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Telepati/telepati-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.713402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-nelayan.md",
+      "title": "Nelayan Telepati dan Misteri Ikan yang Tahu Segalanya",
+      "path": "chatgpt/benda/Telepati/telepati-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.713402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-nostalgia.md",
+      "title": "Pikiran Orang Lain Adalah Mesin Waktu yang Buruk",
+      "path": "chatgpt/benda/Telepati/telepati-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.714401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-novel-klasik.md",
+      "title": "Misteri yang Tidak Boleh Dibaca",
+      "path": "chatgpt/benda/Telepati/telepati-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.714401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-obat-batuk-sirup.md",
+      "title": "Sirup Batuk Pengurai Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.715505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-obat-nyamuk.md",
+      "title": "Rahasia Telepati dan Obat Nyamuk di Balik Penemuan Besar",
+      "path": "chatgpt/benda/Telepati/telepati-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.715505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-olahraga-tinju.md",
+      "title": "Duel Pikiran di Atas Ring",
+      "path": "chatgpt/benda/Telepati/telepati-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.716506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-otak-yang-cerdas.md",
+      "title": "Bagaimana Cara Menjadi Jenius dan Tetap Gagal Total",
+      "path": "chatgpt/benda/Telepati/telepati-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.716506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Perlombaan Pikiran dan Kura-Kura Jetstream",
+      "path": "chatgpt/benda/Telepati/telepati-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.717610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-papan-reklame.md",
+      "title": "Konspirasi Pikiran dan Papan Reklame Kota",
+      "path": "chatgpt/benda/Telepati/telepati-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.717610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-paracetamol.md",
+      "title": "Konferensi Obat Sakit Kepala dan Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.717610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pasar-tradisional.md",
+      "title": "Pasar Telepati dan Festival Diskon Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.719109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pedang-plastik.md",
+      "title": "Pikiran yang Tersesat di Arena Lelang",
+      "path": "chatgpt/benda/Telepati/telepati-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.719109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pejalan-kaki.md",
+      "title": "Pikiran yang Tersandung di Zebra Cross",
+      "path": "chatgpt/benda/Telepati/telepati-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.719109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pelangi-sore.md",
+      "title": "Pelangi Sore dan Telepati di Taman Kota",
+      "path": "chatgpt/benda/Telepati/telepati-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.720599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pembaca-berita.md",
+      "title": "Pembaca Berita yang Tahu Pikiran Anda",
+      "path": "chatgpt/benda/Telepati/telepati-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.720599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-penemuan-bersejarah.md",
+      "title": "Misteri Sandal Cleopatra dan Kekuatan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.721604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pengetahuan-trivia.md",
+      "title": "Telepati di Balik Layar Kuis Trivia",
+      "path": "chatgpt/benda/Telepati/telepati-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.721604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-penggemukan-ternak.md",
+      "title": "Penggemukan Ternak dan Telepati: Sebuah Bisnis yang Berbisik di Kepala",
+      "path": "chatgpt/benda/Telepati/telepati-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.722643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-penghuni-apartemen.md",
+      "title": "Tetangga Telepati dan Masalah dengan Kompor Gas",
+      "path": "chatgpt/benda/Telepati/telepati-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.722643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-penghuni-gua.md",
+      "title": "Pikiran Membingungkan di Dalam Gua",
+      "path": "chatgpt/benda/Telepati/telepati-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.723646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-penjual-kaki-lima.md",
+      "title": "Pikiran Di Pasar Malam",
+      "path": "chatgpt/benda/Telepati/telepati-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.723646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-penyakit-karangan.md",
+      "title": "Klinik Penyakit Karangan dan Telepati yang Salah Tempat",
+      "path": "chatgpt/benda/Telepati/telepati-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.723646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-penyu.md",
+      "title": "Rahasia Penyu dan Pikiran yang Tak Sengaja Terbaca",
+      "path": "chatgpt/benda/Telepati/telepati-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.725044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perang-makanan.md",
+      "title": "Perjamuan Pikiran dan Perang Pasta di Hari Sabtu",
+      "path": "chatgpt/benda/Telepati/telepati-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.725044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dan Insiden Telepati Massal",
+      "path": "chatgpt/benda/Telepati/telepati-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.725044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perbaikan-jalan.md",
+      "title": "Lalu Lintas Pikiran dan Lubang Jalan",
+      "path": "chatgpt/benda/Telepati/telepati-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.726517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perbaikan-rumah.md",
+      "title": "Renovasi Pikiran dan Dinding",
+      "path": "chatgpt/benda/Telepati/telepati-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.726517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Pikiran dan Jalan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Telepati/telepati-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.726517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-perikanan.md",
+      "title": "Rahasia Mancing di Danau Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.727954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perisa-makanan-buatan.md",
+      "title": "Rahasia Restoran Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.727954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-perjalaman-antariksa.md",
+      "title": "Telepati Antarplanet dan Kursi Pesawat yang Selalu Basah",
+      "path": "chatgpt/benda/Telepati/telepati-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.727954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perjalanan-darat.md",
+      "title": "Perjalanan Menembus Pikiran di Jalan Raya Nasional",
+      "path": "chatgpt/benda/Telepati/telepati-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.729399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perjalanan-laut.md",
+      "title": "Kapal Telepati dan Misteri Ikan Sarden",
+      "path": "chatgpt/benda/Telepati/telepati-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.729399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-perjalanan-udara.md",
+      "title": "Pilot Telepati dan Ilusi Kursi 32B",
+      "path": "chatgpt/benda/Telepati/telepati-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.730402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-permainan-kartu.md",
+      "title": "Pertaruhan Telepati di Kafe Kopi Tiga Dimensi",
+      "path": "chatgpt/benda/Telepati/telepati-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.730402+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-permainan-sulap.md",
+      "title": "Magician dan Telepati yang Salah Sinyal",
+      "path": "chatgpt/benda/Telepati/telepati-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.731472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-permainan-ular-tangga.md",
+      "title": "Turnamen Ular-Tangga Telepati dan Misteri Pencurian Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.731472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-permen-coklat.md",
+      "title": "Rahasia Kegelapan di Balik Permen Coklat Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.732476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-permen-rasa-baru.md",
+      "title": "Permen Telepati dan Seminar yang Hilang Arah",
+      "path": "chatgpt/benda/Telepati/telepati-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.732476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-persaingan-antar-kementrian.md",
+      "title": "Sandiwara Telepati di Balik Pintu Kementerian",
+      "path": "chatgpt/benda/Telepati/telepati-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.732476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-persilangan-hewan-antar-spesies.md",
+      "title": "Spesies Baru dan Bisik-Bisik Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.733912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Rahasia di Balik Kebun Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.733912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pesawat-antik.md",
+      "title": "Pilot Telepati dan Pesawat Antik yang Mendengar Bisikan",
+      "path": "chatgpt/benda/Telepati/telepati-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.733912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pesta-tidak-jelas.md",
+      "title": "Pesta Telepati di Balik Kebohongan Serius",
+      "path": "chatgpt/benda/Telepati/telepati-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.735395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-peta-dunia.md",
+      "title": "Klub Telepati dan Peta Dunia yang Hampir Merusak Kemanusiaan",
+      "path": "chatgpt/benda/Telepati/telepati-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.735395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-petir-menyambar.md",
+      "title": "Petir, Pikiran, dan Pesta Barbekyu",
+      "path": "chatgpt/benda/Telepati/telepati-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.736399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-piano.md",
+      "title": "Konser Telepatik dan Misteri Nada Fals",
+      "path": "chatgpt/benda/Telepati/telepati-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.736399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pikiran.md",
+      "title": "Pikiran yang Berisik di Kota Sunyi",
+      "path": "chatgpt/benda/Telepati/telepati-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.736399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pintu-gerbang.md",
+      "title": "Komunitas Rahasia Pemikir Pintu Gerbang",
+      "path": "chatgpt/benda/Telepati/telepati-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.737888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-piring-terbang.md",
+      "title": "Misteri Telepati dan Piring Terbang di Ladang Lobak",
+      "path": "chatgpt/benda/Telepati/telepati-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.737888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pisau.md",
+      "title": "Pisau Telepati dan Rahasia Tukang Sayur",
+      "path": "chatgpt/benda/Telepati/telepati-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.737888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pistol-air.md",
+      "title": "Pistol Air Penyebab Revolusi Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.739295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-pizza.md",
+      "title": "Pizza Telepati dan Konsekuensi Lapar yang Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.739295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-plester-luka.md",
+      "title": "Plester Luka dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.740299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pohon-tertinggi.md",
+      "title": "Misteri Pohon Telepati dan Tukang Kayu yang Berbisik",
+      "path": "chatgpt/benda/Telepati/telepati-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.740299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-politik-nasional.md",
+      "title": "Kongres Telepati dan Cangkir Kopi yang Tertukar",
+      "path": "chatgpt/benda/Telepati/telepati-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.741325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pomade.md",
+      "title": "Rahasia Pomade Telepati di Balik Salon Paling Dicari",
+      "path": "chatgpt/benda/Telepati/telepati-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.741325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-poster-pengumuman.md",
+      "title": "Pengumuman yang Tak Pernah Dibaca",
+      "path": "chatgpt/benda/Telepati/telepati-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.742328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-printer-makanan-3D.md",
+      "title": "Restoran dengan Menu yang Tidak Pernah Ditulis",
+      "path": "chatgpt/benda/Telepati/telepati-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.742328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-procrastination.md",
+      "title": "Telepati dan Kekuatan Menunda-nunda",
+      "path": "chatgpt/benda/Telepati/telepati-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.742328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-protein-shake.md",
+      "title": "Telepati dan Protein Shake dalam Kebugaran Mental",
+      "path": "chatgpt/benda/Telepati/telepati-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.743697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-pupuk-kandang.md",
+      "title": "Telepati di Ladang Penuh Aroma Misteri",
+      "path": "chatgpt/benda/Telepati/telepati-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.743697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-putri-duyung.md",
+      "title": "Putri Duyung, Telepati, dan Kafe Pinggir Pantai",
+      "path": "chatgpt/benda/Telepati/telepati-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.743697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rakit.md",
+      "title": "Rakit Misterius dan Rahasia Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.745097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Telepati dan Konspirasi Parkiran",
+      "path": "chatgpt/benda/Telepati/telepati-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.745097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-rambut-palsu.md",
+      "title": "Konspirasi Rambut Palsu dan Klub Telepati Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.746100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Percakapan Pikiran-Pikiran yang Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.746100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ransum-makanan.md",
+      "title": "Pikiran Lapar dan Ransum yang Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.746100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rasa-malas.md",
+      "title": "Klub Malas Telepati: Tidak Ada yang Perlu Dilakukan, Tapi Semua Tahu",
+      "path": "chatgpt/benda/Telepati/telepati-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.747604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rasa-penasaran.md",
+      "title": "Sensasi Telepati di Tengah Festival Kue Basah",
+      "path": "chatgpt/benda/Telepati/telepati-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.747604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rasi-bintang.md",
+      "title": "Klub Telepati Zodiak dan Misteri Tetangga Pisces",
+      "path": "chatgpt/benda/Telepati/telepati-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.748647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rawa-yang-seram.md",
+      "title": "Rahasia Rawa dan Klub Telepati Amatir",
+      "path": "chatgpt/benda/Telepati/telepati-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.748647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-rejeki-nomplok.md",
+      "title": "Keberuntungan dalam Pikiran yang Terbaca",
+      "path": "chatgpt/benda/Telepati/telepati-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.749651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-reklamasi-pantai.md",
+      "title": "Pantai, Telepati, dan Revolusi Pasir",
+      "path": "chatgpt/benda/Telepati/telepati-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.749651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rempah-rempah.md",
+      "title": "Rahasia Dapur Telepati Pak Jenggot",
+      "path": "chatgpt/benda/Telepati/telepati-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.750680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rental-kendaraan-aneh.md",
+      "title": "Telepati, Rental Kendaraan, dan Sepasang Kacamata yang Memusingkan",
+      "path": "chatgpt/benda/Telepati/telepati-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.750680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-resep-nenek.md",
+      "title": "Resep Nenek dan Telepati di Kompetisi Masak Paling Absurd",
+      "path": "chatgpt/benda/Telepati/telepati-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.751681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-restoran.md",
+      "title": "Restoran Telepati dan Masalah Privasi Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.751681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-ribuan-akun-gmail.md",
+      "title": "Telepati, Gmail, dan Konspirasi Rapat Zoom",
+      "path": "chatgpt/benda/Telepati/telepati-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.752847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-robot.md",
+      "title": "Robot yang Mendengar Pikiran Tetapi Tidak Mengerti Humor",
+      "path": "chatgpt/benda/Telepati/telepati-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.752847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rumah-kosong.md",
+      "title": "Rahasia Rumah Kosong yang Tidak Kosong",
+      "path": "chatgpt/benda/Telepati/telepati-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.753847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-rusa.md",
+      "title": "Telepati dan Rusa di Tengah Konferensi Bisnis",
+      "path": "chatgpt/benda/Telepati/telepati-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.753847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sambal-pedas.md",
+      "title": "Sambal Telepati dan Kasus Pikiran yang Terbakar",
+      "path": "chatgpt/benda/Telepati/telepati-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.754964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Telepati yang Kesal pada Kucingnya",
+      "path": "chatgpt/benda/Telepati/telepati-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.754964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sarung-tangan.md",
+      "title": "Sarung Tangan dan Pikiran yang Tersambung",
+      "path": "chatgpt/benda/Telepati/telepati-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.756064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-science-fiction.md",
+      "title": "Komunitas Pikiran Paling Sibuk di Desa Zoglorp",
+      "path": "chatgpt/benda/Telepati/telepati-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.756064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sejarah.md",
+      "title": "Misteri Pikiran dan Perangko Kerajaan yang Hilang",
+      "path": "chatgpt/benda/Telepati/telepati-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.757195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Pikiran Jahat dan Kesulitan Memikirkan Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.757195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-selfie.md",
+      "title": "Fenomena Telepati yang Mengubah Dunia Selfie",
+      "path": "chatgpt/benda/Telepati/telepati-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.758229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-semak-belukar.md",
+      "title": "Telepati Semak dan Ibu-Ibu Arisan",
+      "path": "chatgpt/benda/Telepati/telepati-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.758229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-semboyan-perusahaan.md",
+      "title": "Telepati dan Slogan Perusahaan di Kantor Konsultan Paling Absurd",
+      "path": "chatgpt/benda/Telepati/telepati-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.759321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-senapan-mainan.md",
+      "title": "Teka-Teki Telepati dan Senapan Mainan",
+      "path": "chatgpt/benda/Telepati/telepati-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.759321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-seniman-jalanan.md",
+      "title": "Pikiran Liar di Tembok Kota",
+      "path": "chatgpt/benda/Telepati/telepati-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.760688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Rahasia di Balik Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.761692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sepatu-roda.md",
+      "title": "Kejadian Tak Terduga di Kompetisi Sepatu Roda Telepatik",
+      "path": "chatgpt/benda/Telepati/telepati-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.761692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sepeda-onthel.md",
+      "title": "Rahasia Pesan Telepati di Antara Sepeda Onthel",
+      "path": "chatgpt/benda/Telepati/telepati-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.762693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-serangan-hama.md",
+      "title": "Kacang Hijau dan Pikiran yang Bocor",
+      "path": "chatgpt/benda/Telepati/telepati-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.762693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-serangga.md",
+      "title": "Pikiran Serangga dan Masalah di Balik Kulkas",
+      "path": "chatgpt/benda/Telepati/telepati-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.763818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-siaran-radio.md",
+      "title": "Stasiun Radio dan Kepala Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.763818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sinar-laser.md",
+      "title": "Pertemuan Rahasia Klub Detektif Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.763818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-singkongubi.md",
+      "title": "Rahasia Telepati dan Ubi Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Telepati/telepati-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.765309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sinyal-asap.md",
+      "title": "Kode Asap yang Membingungkan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.765309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sirkus.md",
+      "title": "Pikiran yang Tersambung di Bawah Tenda Besar",
+      "path": "chatgpt/benda/Telepati/telepati-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.766313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sistem-operasi-DOS.md",
+      "title": "Komunitas Telepati DOS dan Perkara Error 404",
+      "path": "chatgpt/benda/Telepati/telepati-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.766313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-sketsa-wajah.md",
+      "title": "Detektif Telepati dan Misteri Sketsa Wajah",
+      "path": "chatgpt/benda/Telepati/telepati-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.767369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-skripsi-mahasiswa.md",
+      "title": "Mahasiswa Telepati dan Seminar Skripsi Terkacau dalam Sejarah",
+      "path": "chatgpt/benda/Telepati/telepati-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.767369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-soto-jenis-baru.md",
+      "title": "Rahasia Soto Pemancar Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.768372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sound-effects.md",
+      "title": "Pesta Pikiran dan Efek Suara yang Tidak Sengaja",
+      "path": "chatgpt/benda/Telepati/telepati-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.768372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-spidol-warna.md",
+      "title": "Konspirasi Telepati dan Spidol Warna di Kantor",
+      "path": "chatgpt/benda/Telepati/telepati-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.768372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-studi-tur-murid-murid-SD.md",
+      "title": "Piknik Telepati ke Pabrik Kertas Bekas",
+      "path": "chatgpt/benda/Telepati/telepati-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.769835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Ayam di Lapangan Golf",
+      "path": "chatgpt/benda/Telepati/telepati-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.769835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-suara-bising.md",
+      "title": "Lomba Menahan Pikiran di Tengah Parade Panci",
+      "path": "chatgpt/benda/Telepati/telepati-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.770869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-suara-jangkrik.md",
+      "title": "Telepati Jangkrik dan Konspirasi Tengah Malam",
+      "path": "chatgpt/benda/Telepati/telepati-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.770869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sumber-energi.md",
+      "title": "Stasiun Pengisian Telepati: Revolusi Energi dan Kebingungan Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.771954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sumpit.md",
+      "title": "Kafe Sumpit Telepati",
+      "path": "chatgpt/benda/Telepati/telepati-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.771954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sungai.md",
+      "title": "Misteri Sungai yang Mendengar Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.773050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-sunyi-senyap.md",
+      "title": "Telepati di Desa yang Tak Pernah Bicara",
+      "path": "chatgpt/benda/Telepati/telepati-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.773050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-supermarket.md",
+      "title": "Supermarket Pikiran dengan Diskon Khayalan",
+      "path": "chatgpt/benda/Telepati/telepati-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.774154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-supernova-bintang.md",
+      "title": "Supernova dan Pikiran Orang Asing di Kepala Anda",
+      "path": "chatgpt/benda/Telepati/telepati-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.774154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-surat-dalam-botol.md",
+      "title": "Telepati dan Botol Berisi Surat Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.775239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-surplus-panen.md",
+      "title": "Konspirasi Otak dan Jagung: Sebuah Petualangan Telepati Panen Raya",
+      "path": "chatgpt/benda/Telepati/telepati-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.775239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-suvenir-wisata.md",
+      "title": "Telepati dan Topi Bertanduk dari Pantai Parangkurak",
+      "path": "chatgpt/benda/Telepati/telepati-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.776242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-taman-bunga-liar.md",
+      "title": "Wangi Pikiran di Taman Bunga",
+      "path": "chatgpt/benda/Telepati/telepati-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.776242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tambak-ikan.md",
+      "title": "Rahasia Tambak Ikan dan Pikiran yang Tidak Sengaja Tersambung",
+      "path": "chatgpt/benda/Telepati/telepati-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.777281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-tanaman-karnivora.md",
+      "title": "Kebun Telepati dan Misteri Tanaman Pemakan Segalanya",
+      "path": "chatgpt/benda/Telepati/telepati-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.777281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tanaman-langka.md",
+      "title": "Perdebatan Telepati di Festival Tanaman Langka",
+      "path": "chatgpt/benda/Telepati/telepati-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.778340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Tanaman yang Dengar-Dengaran",
+      "path": "chatgpt/benda/Telepati/telepati-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.778340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-tanda-baca-tambahan.md",
+      "title": "Telepati dan Kejadian Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Telepati/telepati-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.779497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tanda-tangan.md",
+      "title": "Klub Telepati dan Misteri Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Telepati/telepati-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.779497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tarian-hujan.md",
+      "title": "Telepati yang Salah Sambung dan Klub Tarian Hujan",
+      "path": "chatgpt/benda/Telepati/telepati-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.780558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tas-belanja.md",
+      "title": "Telepati di Antara Lorong Promo",
+      "path": "chatgpt/benda/Telepati/telepati-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.780558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tata-bahasa.md",
+      "title": "Klub Tata Bahasa dan Kejadian Telepati yang Tak Terduga",
+      "path": "chatgpt/benda/Telepati/telepati-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.781558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-teka-teki.md",
+      "title": "Klub Teka-Teki dan Pikiran yang Menyebalkan",
+      "path": "chatgpt/benda/Telepati/telepati-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.781558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-telegram.md",
+      "title": "Telegram Pikiran dan Pemesanan Pizza",
+      "path": "chatgpt/benda/Telepati/telepati-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.782653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi dan Pikiran Orang Lain",
+      "path": "chatgpt/benda/Telepati/telepati-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.782653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tenaga-nuklir.md",
+      "title": "Proyek Rahasia dan Pikiran yang Meledak-Ledak",
+      "path": "chatgpt/benda/Telepati/telepati-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.783657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-teropong.md",
+      "title": "Ketika Telepati dan Teropong Bertemu di Pasar Minggu",
+      "path": "chatgpt/benda/Telepati/telepati-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.783657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tersandung.md",
+      "title": "Telepati dan Sandungan Misterius di Malam yang Tak Biasa",
+      "path": "chatgpt/benda/Telepati/telepati-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.784686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tidur.md",
+      "title": "Pikiran yang Terang di Tengah Dengkur",
+      "path": "chatgpt/benda/Telepati/telepati-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.784686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-toko-buku-loak.md",
+      "title": "Rahasia Telepati dan Diskon Buku Misterius",
+      "path": "chatgpt/benda/Telepati/telepati-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.785739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tokoh-figuran.md",
+      "title": "Rahasia Telepati Tukang Parkir",
+      "path": "chatgpt/benda/Telepati/telepati-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.785739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Telepati dan Tombol Setuju yang Meresahkan Dunia",
+      "path": "chatgpt/benda/Telepati/telepati-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.785739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-traktiran.md",
+      "title": "Traktiran yang Tidak Bisa Ditolak",
+      "path": "chatgpt/benda/Telepati/telepati-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.787228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-traktor.md",
+      "title": "Traktor yang Mengetahui Pikiran Anda",
+      "path": "chatgpt/benda/Telepati/telepati-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.787228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-trenggiling.md",
+      "title": "Tragedi Telepati Trenggiling di Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Telepati/telepati-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.787228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-tulisan-sandi.md",
+      "title": "Sandinya Tertulis di Pikiranmu",
+      "path": "chatgpt/benda/Telepati/telepati-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.788689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dan Masalah Telepati di Kantor Pos",
+      "path": "chatgpt/benda/Telepati/telepati-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.788689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-udara-pegunungan.md",
+      "title": "Konspirasi Asap Pegunungan dan Klub Telepati Rahasia",
+      "path": "chatgpt/benda/Telepati/telepati-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.789690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-ukiran-tangan.md",
+      "title": "Misteri Pemahat yang Mendengar Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.789690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-vampir.md",
+      "title": "Vampir Telepati dan Masalah Privasi di Desa Kecil",
+      "path": "chatgpt/benda/Telepati/telepati-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.790730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-vitamin-C.md",
+      "title": "Vitamin C dan Pikiran yang Berdesakan",
+      "path": "chatgpt/benda/Telepati/telepati-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.790730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-waktu.md",
+      "title": "Sang Telepatis yang Terjebak di Kantor Waktu",
+      "path": "chatgpt/benda/Telepati/telepati-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.791734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-warung-pojok.md",
+      "title": "Telepati di Balik Gorengan Warung Pojok",
+      "path": "chatgpt/benda/Telepati/telepati-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.791734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Monolog Seekor Werepenguin di Tengah Malam yang Dingin",
+      "path": "chatgpt/benda/Telepati/telepati-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.791734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-wisata-alam.md",
+      "title": "Piknik Telepati di Bukit Kelebihan Informasi",
+      "path": "chatgpt/benda/Telepati/telepati-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.793099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-wisata-kota.md",
+      "title": "Paket Wisata Kota yang Menghilangkan Privasi Pikiran Anda",
+      "path": "chatgpt/benda/Telepati/telepati-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.793099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "telepati-zebra.md",
+      "title": "Zebra dan Dilema Pikiran",
+      "path": "chatgpt/benda/Telepati/telepati-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.794098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "telepati-zombie.md",
+      "title": "Klub Telepati dan Zombie yang Salah Paham",
+      "path": "chatgpt/benda/Telepati/telepati-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:06.794098+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1803,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1803,
+  "lastUpdated": "2025-05-09T03:24:25.925507+00:00"
+}

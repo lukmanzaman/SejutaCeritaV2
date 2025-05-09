@@ -1,0 +1,3512 @@
+{
+  "name": "Geografi",
+  "path": "chatgpt/benda/Geografi",
+  "files": [
+    {
+      "name": "geografi-Ayam.md",
+      "title": "Ayam yang Menentukan Garis Bujur",
+      "path": "chatgpt/benda/Geografi/geografi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.095744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Balon-Udara.md",
+      "title": "Perjalanan Kartografi Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.095744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Puncak Bukit Tanpa Nama",
+      "path": "chatgpt/benda/Geografi/geografi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.095744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Bantal-Guling.md",
+      "title": "Misteri Peta Geografis dan Bantal Guling Terkuat di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.096769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Batu-Bata.md",
+      "title": "Petualangan Batu Bata di Atlas Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.096769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Bawang-Putih.md",
+      "title": "Rahasia Besar di Balik Peta Geografi dan Bawang Putih",
+      "path": "chatgpt/benda/Geografi/geografi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.097802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Bebek.md",
+      "title": "Peta Misterius dan Bebek yang Tak Peduli",
+      "path": "chatgpt/benda/Geografi/geografi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.097802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Beras.md",
+      "title": "Peta Beras dan Misteri Rute Nasi Goreng",
+      "path": "chatgpt/benda/Geografi/geografi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.098817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Botol-Kaca.md",
+      "title": "Botol Kaca Penentu Letak Pulau yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.098817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Buku-Catatan.md",
+      "title": "Buku Catatan yang Menyimpan Seluruh Geografi Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.098817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Bunga-Mawar.md",
+      "title": "Peta yang Tidak Pernah Berbohong",
+      "path": "chatgpt/benda/Geografi/geografi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.099844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Cendol.md",
+      "title": "Peta Rahasia ke Lembah Cendol yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.099844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Cermin.md",
+      "title": "Refleksi Terbalik di Peta Kekonyolan",
+      "path": "chatgpt/benda/Geografi/geografi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.100872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Cokelat-Batangan.md",
+      "title": "Peta Dunia dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Geografi/geografi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.100872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Daftar-belanja.md",
+      "title": "Peta Belanja yang Mengubah Hidup",
+      "path": "chatgpt/benda/Geografi/geografi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.101926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Dasi-Kupu-kupu.md",
+      "title": "Misteri Peta Kuno dan Dasi Kupu-Kupu Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.101926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Donat.md",
+      "title": "Peta Donat dan Misteri Lubang yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.101926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Drama-Radio.md",
+      "title": "Gelombang Radio di Tengah Perbukitan",
+      "path": "chatgpt/benda/Geografi/geografi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.102953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Ember-air.md",
+      "title": "Misteri Geografi dan Ember Air yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.102953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Gamelan.md",
+      "title": "Kartografer yang Tersesat di Nada",
+      "path": "chatgpt/benda/Geografi/geografi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.103979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Gelas.md",
+      "title": "Peta dan Gelas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.103979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Gudang.md",
+      "title": "Misteri Geografis di Gudang Nomor 42",
+      "path": "chatgpt/benda/Geografi/geografi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.105005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Halaman-rumah.md",
+      "title": "Misteri Peta Halaman yang Selalu Berubah",
+      "path": "chatgpt/benda/Geografi/geografi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.105005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Ikan-tuna.md",
+      "title": "Keajaiban Geografi dan Pergolakan Ikan Tuna",
+      "path": "chatgpt/benda/Geografi/geografi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.105005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Menghilang",
+      "path": "chatgpt/benda/Geografi/geografi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.106237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Jam-Dinding.md",
+      "title": "Peta Dunia yang Dikacaukan oleh Jam Dinding",
+      "path": "chatgpt/benda/Geografi/geografi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.106237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Jendela.md",
+      "title": "Navigasi Geografi dan Jendela yang Mengubah Nasib",
+      "path": "chatgpt/benda/Geografi/geografi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.106237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Jeruk.md",
+      "title": "Peta Jeruk dan Misteri Kota Citrusfeld",
+      "path": "chatgpt/benda/Geografi/geografi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.107261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kacang.md",
+      "title": "Peta Kacang dan Misteri Garis Lintang",
+      "path": "chatgpt/benda/Geografi/geografi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.107261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kalkulator.md",
+      "title": "Persekongkolan Kalkulator dan Peta Dunia yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.108288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kambing.md",
+      "title": "Kambing yang Menolak Menyeberangi Garis Bujur",
+      "path": "chatgpt/benda/Geografi/geografi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.108288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kasur.md",
+      "title": "Peta Dunia di Atas Kasur",
+      "path": "chatgpt/benda/Geografi/geografi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.108288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kebun-binatang.md",
+      "title": "Ekspedisi Peta yang Salah dan Kebun Binatang yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.109315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Keju.md",
+      "title": "Peta Keju dan Misteri Pegunungan Gouda",
+      "path": "chatgpt/benda/Geografi/geografi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.109315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kendi-Tanah-Liat.md",
+      "title": "Misteri Geografi dan Kendi Tanah Liat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Geografi/geografi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.110349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kentang-Goreng.md",
+      "title": "Peta Dunia yang Terguncang oleh Kentang Goreng",
+      "path": "chatgpt/benda/Geografi/geografi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.110349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kerajinan-tangan.md",
+      "title": "Peta Dunia dari Benang Rajut",
+      "path": "chatgpt/benda/Geografi/geografi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.111377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Keranjang.md",
+      "title": "Peta yang Salah dan Keranjang yang Benar",
+      "path": "chatgpt/benda/Geografi/geografi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.111377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kereta-Api.md",
+      "title": "Kereta Api yang Tak Pernah Sampai dan Peta yang Tak Pernah Tepat",
+      "path": "chatgpt/benda/Geografi/geografi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.112404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kertas.md",
+      "title": "Misteri Peta yang Terlalu Tepat",
+      "path": "chatgpt/benda/Geografi/geografi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.112404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kipas-Angin.md",
+      "title": "Misteri Angin Timur dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.112404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kopi-Bubuk.md",
+      "title": "Peta Dunia dan Mitos Kopi Bubuk",
+      "path": "chatgpt/benda/Geografi/geografi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.113431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Korek-Api.md",
+      "title": "Peta Dunia dan Korek Api yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Geografi/geografi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.113431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Kue-lebaran.md",
+      "title": "Peta Dunia dan Kue Nastar yang Mengubah Hidup",
+      "path": "chatgpt/benda/Geografi/geografi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.114464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Kunci-Gembok.md",
+      "title": "Misteri Gembok yang Memetakan Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.114464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Lampu-Minyak.md",
+      "title": "Peta yang Membingungkan dan Lampu Minyak Misterius",
+      "path": "chatgpt/benda/Geografi/geografi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.115491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Lem-Uhu.md",
+      "title": "Lem Uhu dan Misteri Peta Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.115491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Lilin.md",
+      "title": "Misteri Lilin dan Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.115491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Lonceng.md",
+      "title": "Misteri Peta dan Lonceng di Desa Cingkrang",
+      "path": "chatgpt/benda/Geografi/geografi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.116569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Madu-Murni.md",
+      "title": "Peta Dunia dan Strategi Pemasaran Madu",
+      "path": "chatgpt/benda/Geografi/geografi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.116569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Mainan-Anak-anak.md",
+      "title": "Petualangan Peta Gigitan dan Dunia Playground",
+      "path": "chatgpt/benda/Geografi/geografi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.118046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Mangga.md",
+      "title": "Misteri Mangga Kontinental dan Peta yang Tidak Membantu",
+      "path": "chatgpt/benda/Geografi/geografi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.118818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Meja.md",
+      "title": "Misteri Antara Garis Lintang dan Meja Kayu Oak",
+      "path": "chatgpt/benda/Geografi/geografi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.118818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Menu-sarapan.md",
+      "title": "Perjalanan Sarapan Lintas Benua",
+      "path": "chatgpt/benda/Geografi/geografi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.119862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Mie-Instan.md",
+      "title": "Ekspedisi Mie Instan dan Misteri Puncak Kaldera",
+      "path": "chatgpt/benda/Geografi/geografi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.120899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Nanas-Kaleng.md",
+      "title": "Misteri Peta Dunia dan Nanas Kaleng",
+      "path": "chatgpt/benda/Geografi/geografi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.120899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Nyamuk.md",
+      "title": "Seminar Geografi yang Terganggu Nyamuk",
+      "path": "chatgpt/benda/Geografi/geografi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.120899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Obeng.md",
+      "title": "Perjalanan Obeng yang Menentukan Nasib Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.122587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Oreo.md",
+      "title": "Ekspedisi Oreo dan Misteri Garis Lintang",
+      "path": "chatgpt/benda/Geografi/geografi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.122587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Pakan-Ternak.md",
+      "title": "Peta Geografi dan Misteri Pakan Ternak yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.123585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Paku.md",
+      "title": "Paku yang Mengubah Geografi Desa Paling Lurus di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.124461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Panci.md",
+      "title": "Peta, Panci, dan Perjalanan yang Tak Diduga",
+      "path": "chatgpt/benda/Geografi/geografi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.124461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Patung.md",
+      "title": "Misteri Patung Kepala Besar di Bukit Tak Bernama",
+      "path": "chatgpt/benda/Geografi/geografi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.125463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Pelelangan.md",
+      "title": "Lelang Gunung yang Tak Pernah Berdiri Diam",
+      "path": "chatgpt/benda/Geografi/geografi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.125463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Permen-Karet.md",
+      "title": "Ekspedisi Permen Karet yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.125463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Piring.md",
+      "title": "Piring Geografi dan Misteri Gunung yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.126795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Pisang.md",
+      "title": "Pisang sebagai Faktor Penentu Geografi Dunia Modern",
+      "path": "chatgpt/benda/Geografi/geografi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.127168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Pohon-kelapa.md",
+      "title": "Misteri Garis Lintang dan Pohon Kelapa yang Pintar Memilih",
+      "path": "chatgpt/benda/Geografi/geografi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.127663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Roti-Bakar.md",
+      "title": "Peta Roti Bakar dan Misteri Sebarannya",
+      "path": "chatgpt/benda/Geografi/geografi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.128177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Roti-Tawar.md",
+      "title": "Peta Tersembunyi di Dalam Roti Tawar",
+      "path": "chatgpt/benda/Geografi/geografi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.128659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Sabun.md",
+      "title": "Peta Geografi dan Sabun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.129116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sandal-Jepit.md",
+      "title": "Geografi dan Sandal Jepit dalam Misteri Wisatawan yang Terjebak di Zona Waktu",
+      "path": "chatgpt/benda/Geografi/geografi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.129595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sapi.md",
+      "title": "Misteri Sapi dan Penyusunan Peta yang Mustahil",
+      "path": "chatgpt/benda/Geografi/geografi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.129595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Sapu-Lidi.md",
+      "title": "Persekutuan Geografi dan Sapu Lidi di Desa Peta Terbalik",
+      "path": "chatgpt/benda/Geografi/geografi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.130597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Selai-Kacang.md",
+      "title": "Peta Rahasia Selai Kacang",
+      "path": "chatgpt/benda/Geografi/geografi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.130597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Selang-Air.md",
+      "title": "Kartografi dan Misteri Selang Air yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Geografi/geografi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.130597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Semangka.md",
+      "title": "Misteri Peta Dunia dan Kejadian Semangka di Lembah Tropis",
+      "path": "chatgpt/benda/Geografi/geografi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.132195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Sendok-garpu.md",
+      "title": "Peta, Sendok, dan Garpu: Perjalanan ke Puncak Pegunungan Spork",
+      "path": "chatgpt/benda/Geografi/geografi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.132723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sepatu.md",
+      "title": "Peta Baru, Sepatu Lama",
+      "path": "chatgpt/benda/Geografi/geografi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.132723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Setrika.md",
+      "title": "Misteri Peta Gunung dan Setrika Anti-Kerut",
+      "path": "chatgpt/benda/Geografi/geografi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.132723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sikat-Gigi.md",
+      "title": "Peta yang Salah dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Geografi/geografi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.133725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sisir.md",
+      "title": "Peta Kesalahan dan Sisir yang Terlupakan",
+      "path": "chatgpt/benda/Geografi/geografi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.134425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Sofa.md",
+      "title": "Ekspedisi Sofa di Tengah Pegunungan",
+      "path": "chatgpt/benda/Geografi/geografi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.134989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Sosis.md",
+      "title": "Misteri Sosis di Bukit Geodetik",
+      "path": "chatgpt/benda/Geografi/geografi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.134989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Sprei.md",
+      "title": "Peta Misterius dan Sprei yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Geografi/geografi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.134989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Susu-Kaleng.md",
+      "title": "Petualangan Susu Kaleng di Puncak Bukit Tak Bernama",
+      "path": "chatgpt/benda/Geografi/geografi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.136651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Tanaman-hias.md",
+      "title": "Misteri Peta Geografis dan Kejayaan Tanaman Hias",
+      "path": "chatgpt/benda/Geografi/geografi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.136651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah yang Mengubah Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.137653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Teh-Hijau.md",
+      "title": "Peta Teh Hijau dan Misteri Pegunungan Seratus Cangkir",
+      "path": "chatgpt/benda/Geografi/geografi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.138054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Telur-Asin.md",
+      "title": "Ekspedisi Telur Asin dan Garis Lintang yang Mengubah Hidup",
+      "path": "chatgpt/benda/Geografi/geografi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.138973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Tempe-Bacem.md",
+      "title": "Misteri Peta Tempe Bacem dan Garis Lintang Kejujuran",
+      "path": "chatgpt/benda/Geografi/geografi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.139426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Terompet.md",
+      "title": "Peta Dunia, Terompet, dan Kompetisi Pemain Paling Tak Berguna",
+      "path": "chatgpt/benda/Geografi/geografi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.139426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Topi-Jerami.md",
+      "title": "Peta Dunia dan Topi Jerami yang Kesasar",
+      "path": "chatgpt/benda/Geografi/geografi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.139426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Uang-receh.md",
+      "title": "Peta Misterius dan Koin Lima Ratus",
+      "path": "chatgpt/benda/Geografi/geografi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.140851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-Udang-Goreng.md",
+      "title": "Peta Udang Goreng dan Misteri Samudra Renyah",
+      "path": "chatgpt/benda/Geografi/geografi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.140851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Wortel.md",
+      "title": "Peta Misterius dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Geografi/geografi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.141943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-Yoghurt.md",
+      "title": "Misteri Peta Geografi Yoghurt",
+      "path": "chatgpt/benda/Geografi/geografi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.142459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-action-figure.md",
+      "title": "Petualangan Peta dan Pahlawan Plastik",
+      "path": "chatgpt/benda/Geografi/geografi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.143023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-akrobat.md",
+      "title": "Perjalanan Lompatan Akrobatik ke Puncak Geografis yang Tidak Diketahui",
+      "path": "chatgpt/benda/Geografi/geografi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.143519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-akuarium.md",
+      "title": "Misteri Peta Akuarium yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Geografi/geografi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.143519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-album-foto.md",
+      "title": "Peta Dunia dan Album Foto Kakek yang Mengubah Tur Wisata",
+      "path": "chatgpt/benda/Geografi/geografi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.144521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-alien-miskroskopis.md",
+      "title": "Misteri Peta Dunia dan Alien Berukuran Satu Mikron",
+      "path": "chatgpt/benda/Geografi/geografi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.144521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-alternatif-dari-internet.md",
+      "title": "Geografi Alternatif di Dunia Tanpa Koneksi Wi-Fi",
+      "path": "chatgpt/benda/Geografi/geografi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.145667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-alun-alun.md",
+      "title": "Misteri Alun-Alun yang Tidak Pernah Mundur",
+      "path": "chatgpt/benda/Geografi/geografi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.146229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-alur-cerita.md",
+      "title": "Misteri Geografis dan Kejadian yang Tak Terduga",
+      "path": "chatgpt/benda/Geografi/geografi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.146713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-anggota-DPR.md",
+      "title": "Peta Takdir dan Lobi Anggota DPR",
+      "path": "chatgpt/benda/Geografi/geografi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.147278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-angin-ribut.md",
+      "title": "Peta Misterius dan Angin Ribut yang Terlalu Personal",
+      "path": "chatgpt/benda/Geografi/geografi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.147278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-angin.md",
+      "title": "Klub Peta dan Kecepatan Angin",
+      "path": "chatgpt/benda/Geografi/geografi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.148265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-anjing-laut.md",
+      "title": "Peta Misterius dan Anjing Laut yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.148265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-arsip-digital.md",
+      "title": "Misteri Peta yang Selalu Berubah",
+      "path": "chatgpt/benda/Geografi/geografi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.148265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-arsip-rahasia.md",
+      "title": "Misteri Peta Tersembunyi dan Arsip Rahasia di Balik Meja Kantor Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.149543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-asam-cuka.md",
+      "title": "Geografi, Asam Cuka, dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.150194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-asuransi-yang-tidak-umum.md",
+      "title": "Geografi dan Asuransi dalam Simulasi Bencana Paling Absurd",
+      "path": "chatgpt/benda/Geografi/geografi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.150194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-audisi-superhero.md",
+      "title": "Audisi Superhero di Peta Dunia yang Salah",
+      "path": "chatgpt/benda/Geografi/geografi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.150194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-awan-mendung.md",
+      "title": "Klub Surat Protes untuk Awan Mendung",
+      "path": "chatgpt/benda/Geografi/geografi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.151585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ayam-goreng.md",
+      "title": "Peta Ayam Goreng dan Misteri Lembah Renyah",
+      "path": "chatgpt/benda/Geografi/geografi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.152122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-badai-salju.md",
+      "title": "Peta yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Geografi/geografi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.153170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bajak-laut.md",
+      "title": "Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.154186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-baju-baru.md",
+      "title": "Ekspedisi untuk Menemukan Baju Baru yang Sempurna",
+      "path": "chatgpt/benda/Geografi/geografi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.154186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-baju-bekas.md",
+      "title": "Misteri Luar Biasa Peta Baju Bekas",
+      "path": "chatgpt/benda/Geografi/geografi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.155111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-baju-hazmat.md",
+      "title": "Misteri Peta yang Terbuat dari Limbah Berbahaya",
+      "path": "chatgpt/benda/Geografi/geografi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.155674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bakso.md",
+      "title": "Peta Bakso dan Misteri Garis Lintang Kebablasan",
+      "path": "chatgpt/benda/Geografi/geografi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.156151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-balsem-gosok.md",
+      "title": "Misteri Lembah Balsem Pahit",
+      "path": "chatgpt/benda/Geografi/geografi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.157186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-banjir.md",
+      "title": "Geografi Banjir dan Keabsurdan dalam Kejuaraan Nasional Peta Basah",
+      "path": "chatgpt/benda/Geografi/geografi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.157186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Peta Dunia yang Tidak Akurat dan Kursi Lipat Transparan",
+      "path": "chatgpt/benda/Geografi/geografi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.158462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-barang-retro.md",
+      "title": "Peta Dunia yang Hampir Membunuhku",
+      "path": "chatgpt/benda/Geografi/geografi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.158962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-barang-teraneh-yang-dijual-online.md",
+      "title": "Perburuan Globe yang Terbuat dari Keju Gouda",
+      "path": "chatgpt/benda/Geografi/geografi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.159448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bayangan.md",
+      "title": "Peta yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.159945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bedak-talkum.md",
+      "title": "Ekspedisi Bedak Talkum dan Peta yang Selalu Salah",
+      "path": "chatgpt/benda/Geografi/geografi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.160417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bekal-makanan.md",
+      "title": "Wisata Peta yang Dilipat dan Sandwich Filosofis",
+      "path": "chatgpt/benda/Geografi/geografi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.160891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bekal-piknik.md",
+      "title": "Piknik yang Tersesat di Peta",
+      "path": "chatgpt/benda/Geografi/geografi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.160891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-belalang.md",
+      "title": "Peta yang Membuat Belalang Tertawa",
+      "path": "chatgpt/benda/Geografi/geografi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.160891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-belanja-bulanan.md",
+      "title": "Perjalanan Epik ke Supermarket Paling Sulit Dijangkau",
+      "path": "chatgpt/benda/Geografi/geografi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.162350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-benda-luar-angkasa-supermassive.md",
+      "title": "Konferensi Geografi Antarplanet dan Masalah Lubang Hitam di Belakang Rumah",
+      "path": "chatgpt/benda/Geografi/geografi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.162350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-berenang.md",
+      "title": "Renang dan Kontur Luar Biasa",
+      "path": "chatgpt/benda/Geografi/geografi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.162350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-berita-dunia.md",
+      "title": "Persekutuan Rahasia Para Ahli Geografi dan Krisis Berita Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.163676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-berjalan-mundur.md",
+      "title": "Misteri Peta Mundur dan Kompetisi Jalan Terbalik",
+      "path": "chatgpt/benda/Geografi/geografi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.164170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-berkedip.md",
+      "title": "Peta Berkedip dan Misteri Mata Gelap",
+      "path": "chatgpt/benda/Geografi/geografi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.164170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-berkemah.md",
+      "title": "Misteri Peta Gunung yang Tidak Bisa Dibaca",
+      "path": "chatgpt/benda/Geografi/geografi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.165173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-berkeringat.md",
+      "title": "Peta yang Membuat Orang Berkeringat",
+      "path": "chatgpt/benda/Geografi/geografi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.165173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-berlari.md",
+      "title": "Peta Misteri dan Lari Maraton yang Tak Berujung",
+      "path": "chatgpt/benda/Geografi/geografi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.166353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bernyanyi.md",
+      "title": "Kompetisi Paduan Suara Berbasis Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.166353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bersih-bersih-mingguan.md",
+      "title": "Peta Dunia, Sapu, dan Kecerdasan Tingkat Kecamatan",
+      "path": "chatgpt/benda/Geografi/geografi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.166353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bersin.md",
+      "title": "Misteri Peta dan Bersin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Geografi/geografi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.167681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-beruang.md",
+      "title": "Peta yang Salah dan Beruang yang Tidak Peduli",
+      "path": "chatgpt/benda/Geografi/geografi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.167681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bicara-cepat.md",
+      "title": "Peta yang Membingungkan dan Pemandu Tur yang Terlalu Cepat",
+      "path": "chatgpt/benda/Geografi/geografi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.167681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bintang-jatuh.md",
+      "title": "Misteri Geografi dan Klub Pengamat Bintang yang Nyaris Bangkrut",
+      "path": "chatgpt/benda/Geografi/geografi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.169175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bintang-laut.md",
+      "title": "Misteri Peta Laut yang Hampir Membuat Semua Orang Gila",
+      "path": "chatgpt/benda/Geografi/geografi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.169175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-biografi.md",
+      "title": "Perjalanan Hidup yang Dipetakan Secara Harfiah",
+      "path": "chatgpt/benda/Geografi/geografi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.170306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bioluminescence.md",
+      "title": "Fenomena Cahaya yang Menggerutu di Peta yang Salah",
+      "path": "chatgpt/benda/Geografi/geografi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.170306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-biskuit.md",
+      "title": "Peta Rahasia dan Biskuit Pelacak",
+      "path": "chatgpt/benda/Geografi/geografi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.170306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-bisnis-kripto-abal-abal.md",
+      "title": "Peta Harta Karun dan Token Digital yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.171798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bola-plastik.md",
+      "title": "Misteri Peta Geografi dan Bola Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Geografi/geografi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.171798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bonus-pembelian.md",
+      "title": "Peta Ajaib dan Diskon 50 Persen",
+      "path": "chatgpt/benda/Geografi/geografi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.172813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-buah-ara.md",
+      "title": "Misteri Peta Geografi dan Buah Ara",
+      "path": "chatgpt/benda/Geografi/geografi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.173311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-buah-labu.md",
+      "title": "Misteri Peta Topografi dan Kultus Labu",
+      "path": "chatgpt/benda/Geografi/geografi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.173853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-buah-segar.md",
+      "title": "Peta Dunia yang Tergantung pada Jeruk Bali",
+      "path": "chatgpt/benda/Geografi/geografi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.173853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-budaya-amerika-americana.md",
+      "title": "Peta Terlalu Detail dan Petualangan di Antah Berantah",
+      "path": "chatgpt/benda/Geografi/geografi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.174855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-budaya-jepang.md",
+      "title": "Misteri Peta Ramen dan Gunung Fuji yang Hampir Terlupakan",
+      "path": "chatgpt/benda/Geografi/geografi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.174855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-budaya-mesir-kuno.md",
+      "title": "Misteri Luar Biasa di Bukit Pasir Ketiga dari Kiri",
+      "path": "chatgpt/benda/Geografi/geografi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.176158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-budaya-mesopotamia-kuno.md",
+      "title": "Geografi Tak Terduga dan Teka-teki Sumeria",
+      "path": "chatgpt/benda/Geografi/geografi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.176736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-budaya-viking.md",
+      "title": "Kebijakan Navigasi yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.177229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Navigasi dan Misteri Peta yang Berputar",
+      "path": "chatgpt/benda/Geografi/geografi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.177863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-bulan-purnama.md",
+      "title": "Kartografer yang Tersesat di Malam Bulan Purnama",
+      "path": "chatgpt/benda/Geografi/geografi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.178454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-burung-bangau.md",
+      "title": "Kontur Peta dan Bangau yang Salah Paham",
+      "path": "chatgpt/benda/Geografi/geografi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.178454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-burung-merak.md",
+      "title": "Peta Hilang dan Konferensi Burung Merak",
+      "path": "chatgpt/benda/Geografi/geografi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.178454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-burung-merpati-pos.md",
+      "title": "Atlas dan Burung Merpati yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.179844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-burung-pemakan-bangkai.md",
+      "title": "Peta, Burung Pemakan Bangkai, dan Misteri Pegunungan Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.179844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-burung-unta.md",
+      "title": "Burung Unta dan Peta yang Tak Pernah Akurat",
+      "path": "chatgpt/benda/Geografi/geografi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.180891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-cabai.md",
+      "title": "Ekspedisi Cabai Terkutuk di Lembah Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.180891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-catatan-kecil.md",
+      "title": "Misteri Peta Gagal dan Catatan yang Tak Sengaja Terlihat",
+      "path": "chatgpt/benda/Geografi/geografi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.181756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-cegukan.md",
+      "title": "Peta Dunia yang Salah Cetak",
+      "path": "chatgpt/benda/Geografi/geografi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.181756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Survei Geografi yang Tersesat di Dunia Tengah",
+      "path": "chatgpt/benda/Geografi/geografi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.181756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-cerita-pendek.md",
+      "title": "Petualangan Terlupa di Peta yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Geografi/geografi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.182894+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap di Peta yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.182894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-daging-sapi-wagyu-termahal.md",
+      "title": "Peta Wagyu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.183897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-danau.md",
+      "title": "Peta Dimana Danau Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.183897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-daur-ulang.md",
+      "title": "Kartografi Daur Ulang dan Masalah Menumpuknya Pulau-Pulau",
+      "path": "chatgpt/benda/Geografi/geografi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.185104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-desain-font.md",
+      "title": "Peta Palsu dan Tipografi yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.185590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-desain-logo.md",
+      "title": "Komunitas Kartografer dan Desainer Logo yang Nyaris Memecahkan Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.186093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-dinding-tembok.md",
+      "title": "Konspirasi Geografis di Tembok Lempong",
+      "path": "chatgpt/benda/Geografi/geografi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.186093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-donasisumbangan.md",
+      "title": "Peta Amal yang Nyaris Membelah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.187011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-dosen-filsafat.md",
+      "title": "Peta Dunia dan Dosen yang Bingung dengan Eksistensi Pegunungan",
+      "path": "chatgpt/benda/Geografi/geografi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.187498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-drama-berseri.md",
+      "title": "Misteri Peta yang Selalu Berubah",
+      "path": "chatgpt/benda/Geografi/geografi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.187498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-drama-sekolah.md",
+      "title": "Peta Misterius dan Drama di Ruang Guru",
+      "path": "chatgpt/benda/Geografi/geografi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.187498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-drum-alat-musik.md",
+      "title": "Peta Dunia yang Berirama",
+      "path": "chatgpt/benda/Geografi/geografi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.188500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-ekonomi-global.md",
+      "title": "Persekongkolan Misterius Peta Dunia dan Krisis Ekonomi Stroberi",
+      "path": "chatgpt/benda/Geografi/geografi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.188500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ensiklopedia.md",
+      "title": "Misteri Atlas Tersembunyi dan Klub Geografi yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.189921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-es-krim.md",
+      "title": "Misteri Peta Es Krim Terburuk di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.190517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-es-teh.md",
+      "title": "Peta Dunia dan Sebuah Gelas Es Teh",
+      "path": "chatgpt/benda/Geografi/geografi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.191048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-etalase-toko.md",
+      "title": "Toko Peta yang Menjual Jalan ke Mana Saja",
+      "path": "chatgpt/benda/Geografi/geografi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.191539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-fairytaledongeng.md",
+      "title": "Peta yang Selalu Salah dan Ratu yang Tidak Pernah Pergi ke Mana-Mana",
+      "path": "chatgpt/benda/Geografi/geografi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.192033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-fans-club.md",
+      "title": "Klub Pecinta Peta yang Terjebak di Desa Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.192593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Desa yang Terlalu Licin",
+      "path": "chatgpt/benda/Geografi/geografi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.192593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-film-berbiaya-murah.md",
+      "title": "Sutradara Peta Dunia yang Menghebohkan",
+      "path": "chatgpt/benda/Geografi/geografi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.192593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-film-kartun.md",
+      "title": "Kartografer yang Menemukan Dunia Kartun",
+      "path": "chatgpt/benda/Geografi/geografi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.193925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-firaun-mesir.md",
+      "title": "Ekspedisi Peta Garis-Garis yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.193925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-fosil.md",
+      "title": "Misteri Fosil yang Menolak Berpindah",
+      "path": "chatgpt/benda/Geografi/geografi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.194930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-funitur-jenis-baru.md",
+      "title": "Kursi Lipat Geografis dan Konferensi Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.194930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-galaksi-bintang.md",
+      "title": "Perjalanan Kartografer Bintang yang Tersesat di Peta Sendiri",
+      "path": "chatgpt/benda/Geografi/geografi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.194930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-game-komputer.md",
+      "title": "Peta Terjebak di Komputer",
+      "path": "chatgpt/benda/Geografi/geografi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.196246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gang-kecil.md",
+      "title": "Misteri Peta yang Tidak Pernah Tepat",
+      "path": "chatgpt/benda/Geografi/geografi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.196246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-garam-himalaya.md",
+      "title": "Ekspedisi Ketika Garam Himalaya Menjadi Alasan Peta Dunia Diubah",
+      "path": "chatgpt/benda/Geografi/geografi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.196246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gas-mulia.md",
+      "title": "Peta Hilang dan Gas Mulia yang Tersinggung",
+      "path": "chatgpt/benda/Geografi/geografi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.197248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gaun-malam.md",
+      "title": "Gaun Malam di Tengah Peta yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.197248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gaya-hidup-alternatif.md",
+      "title": "Klub Pendaki Gunung Datar",
+      "path": "chatgpt/benda/Geografi/geografi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.198544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-gaya-potongan-rambut.md",
+      "title": "Salon Peta dan Misteri Garis Rambut",
+      "path": "chatgpt/benda/Geografi/geografi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.199513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gedung-bertingkat.md",
+      "title": "Misteri Peta Dunia di Atas Gedung Tertinggi",
+      "path": "chatgpt/benda/Geografi/geografi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.199513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-gelembung-sabun.md",
+      "title": "Peta Geografi yang Dibuat dari Gelembung Sabun",
+      "path": "chatgpt/benda/Geografi/geografi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.200490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-gerakan-lambat.md",
+      "title": "Peta Misterius dan Rahasia Gerakan Lambat",
+      "path": "chatgpt/benda/Geografi/geografi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.200490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gerhana-bulan.md",
+      "title": "Peta Ajaib dan Gerhana Bulan yang Salah Alamat",
+      "path": "chatgpt/benda/Geografi/geografi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.201492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-gerimis.md",
+      "title": "Peta Hujan yang Selalu Salah",
+      "path": "chatgpt/benda/Geografi/geografi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.201492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-gitar.md",
+      "title": "Peta Dunia dan Kunci Gitar yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.202732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Peta Himalaya",
+      "path": "chatgpt/benda/Geografi/geografi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.202732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gosip-selebriti.md",
+      "title": "Peta Rahasia dan Skandal Lautan Gosip",
+      "path": "chatgpt/benda/Geografi/geografi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.203752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-gunung-berapi.md",
+      "title": "Kursus Kilat Geografi Vulkanik untuk Orang yang Tidak Suka Gunung",
+      "path": "chatgpt/benda/Geografi/geografi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.204237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-halilintar.md",
+      "title": "Peta Guntur yang Menyebalkan",
+      "path": "chatgpt/benda/Geografi/geografi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.204747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-halte-bus.md",
+      "title": "Ketika Peta Dunia Ditentukan oleh Halte Bus",
+      "path": "chatgpt/benda/Geografi/geografi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.205389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-hantu.md",
+      "title": "Hantu Atlas Nasional dan Misteri Garis Lintang yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.205389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-harapan.md",
+      "title": "Peta Harapan dan Labirin Sulit Sembuh",
+      "path": "chatgpt/benda/Geografi/geografi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.205389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-harmonika.md",
+      "title": "Peta Dunia dan Nada Sumbang",
+      "path": "chatgpt/benda/Geografi/geografi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.206736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-harta-karun.md",
+      "title": "Misteri Peta yang Dibuat oleh Orang yang Suka Mencoret-coret",
+      "path": "chatgpt/benda/Geografi/geografi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.206736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-helm.md",
+      "title": "Helm Geografis dan Misteri Peta yang Aneh",
+      "path": "chatgpt/benda/Geografi/geografi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.207944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-hewan-purba.md",
+      "title": "Ekspedisi Fosil yang Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.208506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-hujan-es.md",
+      "title": "Peta Dunia yang Tersesat di Tengah Hujan Es",
+      "path": "chatgpt/benda/Geografi/geografi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.209085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-hukum-fisika.md",
+      "title": "Misteri Konyol di Lereng Gunung yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Geografi/geografi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.209635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Penemuan Huruf Baru dan Peta yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.210135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-hutan-lebat.md",
+      "title": "Peta Hutan yang Selalu Salah",
+      "path": "chatgpt/benda/Geografi/geografi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.210687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-hutan-yang-lebat.md",
+      "title": "Misteri Peta yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Geografi/geografi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.210687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-ikan-asin.md",
+      "title": "Peta Ajaib dan Aroma Ikan Asin",
+      "path": "chatgpt/benda/Geografi/geografi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.210687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-ikan-hias.md",
+      "title": "Kartografi dan Kejayaan Seekor Guppy",
+      "path": "chatgpt/benda/Geografi/geografi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.211946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ikan-hiu.md",
+      "title": "Peta yang Menyesatkan dan Hiu yang Tersinggung",
+      "path": "chatgpt/benda/Geografi/geografi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.211946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-ikan-mas.md",
+      "title": "Peta Dunia yang Dilupakan oleh Ikan Mas",
+      "path": "chatgpt/benda/Geografi/geografi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.213168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-isi-dompet.md",
+      "title": "Dompet Berbicara Lewat Peta yang Salah",
+      "path": "chatgpt/benda/Geografi/geografi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.213168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-isi-kulkas.md",
+      "title": "Peta Dunia dan Kulkas yang Terlalu Serius",
+      "path": "chatgpt/benda/Geografi/geografi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.214223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-isyarat-tangan.md",
+      "title": "Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.214223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-iuran-warga.md",
+      "title": "Peta Berlubang dan Kisah Iuran untuk Gunung yang Kabur",
+      "path": "chatgpt/benda/Geografi/geografi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.215224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-jalan-buntu.md",
+      "title": "Peta Misterius dan Desa yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.215224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-jasa-pencucian.md",
+      "title": "Peta Dunia dan Bisnis Laundry yang Mengubah Hidup",
+      "path": "chatgpt/benda/Geografi/geografi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.216295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.216779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-joged-dangdut.md",
+      "title": "Peta Misterius dan Joged Dangdut yang Mengubah Batas Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.216779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-junk-food.md",
+      "title": "Peta Keju dan Misteri Jalur Kentang Goreng",
+      "path": "chatgpt/benda/Geografi/geografi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.217752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kabut-tebal.md",
+      "title": "Misteri Kabut dan Peta yang Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.217752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kacamata-baca.md",
+      "title": "Peta Dunia dan Kacamata yang Tidak Bisa Lepas",
+      "path": "chatgpt/benda/Geografi/geografi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.218962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kacamata.md",
+      "title": "Misteri Peta Dunia dan Kacamata Minus",
+      "path": "chatgpt/benda/Geografi/geografi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.218962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kaligrafi.md",
+      "title": "Misteri Peta Dengan Tulisan yang Memusingkan",
+      "path": "chatgpt/benda/Geografi/geografi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.219964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kamus.md",
+      "title": "Kesalahan Peta dan Kamus di Perbatasan Tak Terduga",
+      "path": "chatgpt/benda/Geografi/geografi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.219964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kantin-sekolah.md",
+      "title": "Warung Peta dan Misteri Bakso Lintas Zona Waktu",
+      "path": "chatgpt/benda/Geografi/geografi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.221173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kantong-baju.md",
+      "title": "Geografi dan Kantong Baju yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.221173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kapal-karam.md",
+      "title": "Pulau yang Terlalu Antusias",
+      "path": "chatgpt/benda/Geografi/geografi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.221173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kapal-pesiar.md",
+      "title": "Misteri Koordinat 0°0′ di Tengah Laut",
+      "path": "chatgpt/benda/Geografi/geografi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.222193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kapal-selam.md",
+      "title": "Misteri Geografis dan Kapal Selam yang Terkutuk",
+      "path": "chatgpt/benda/Geografi/geografi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.222193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-karakter-NPC.md",
+      "title": "Peta yang Membenci Kaki Gunung",
+      "path": "chatgpt/benda/Geografi/geografi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.223218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kaset-pita.md",
+      "title": "Peta Bodoh dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Geografi/geografi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.223218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-keadaan-distopia.md",
+      "title": "Peta yang Selalu Berubah di Kota Tanpa Arah",
+      "path": "chatgpt/benda/Geografi/geografi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.224242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-keadaan-utopia.md",
+      "title": "Kota Paling Sempurna yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.224242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kebahagiaan.md",
+      "title": "Kebahagiaan dan Misteri di Puncak Bukit Kartografi",
+      "path": "chatgpt/benda/Geografi/geografi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.224242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kebijakan-pajak-baru.md",
+      "title": "Revolusi Peta dan Pajak: Ketika Bukit Menuntut Keadilan",
+      "path": "chatgpt/benda/Geografi/geografi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.225267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kebingungan.md",
+      "title": "Peta Yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Geografi/geografi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.225267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kebosanan.md",
+      "title": "Peta Dunia dan Kebosanan Seorang Ahli Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.226357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kebun-sayur.md",
+      "title": "Misteri Peta Kebun dan Sayuran yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.226357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kecambah.md",
+      "title": "Peta Dunia dan Rahasia Kecambah yang Mematikan",
+      "path": "chatgpt/benda/Geografi/geografi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.227382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kedinginan.md",
+      "title": "Kartografi Kekacauan di Tengah Es",
+      "path": "chatgpt/benda/Geografi/geografi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.227382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kegalauan.md",
+      "title": "Peta Kesedihan dan Gunung Galau",
+      "path": "chatgpt/benda/Geografi/geografi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.228406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kegiatan-merambah-pantai.md",
+      "title": "Misteri Jejak Kaki di Pantai yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Geografi/geografi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.228406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kehabisan-persediaan.md",
+      "title": "Peta yang Salah dan Persediaan yang Menghilang",
+      "path": "chatgpt/benda/Geografi/geografi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.228406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kehausan.md",
+      "title": "Peta Teraneh di Tengah Gurun",
+      "path": "chatgpt/benda/Geografi/geografi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.229431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kehidupan-santai.md",
+      "title": "Geografi yang Bingung dan Hidup Santai yang Tidak Santai",
+      "path": "chatgpt/benda/Geografi/geografi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.229431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kekenyangan.md",
+      "title": "Peta Dunia dan Misteri Perut Penuh",
+      "path": "chatgpt/benda/Geografi/geografi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.230490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kelaparan.md",
+      "title": "Peta yang Menyebabkan Kelaparan",
+      "path": "chatgpt/benda/Geografi/geografi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.231132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kelelawar.md",
+      "title": "Kelelawar dan Misteri Peta yang Tidak Konsisten",
+      "path": "chatgpt/benda/Geografi/geografi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.231132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kelomanghermit-crab.md",
+      "title": "Peta Dunia dan Keajaiban Kelomang",
+      "path": "chatgpt/benda/Geografi/geografi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.232134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kendang-alat-musik.md",
+      "title": "Misteri Kendang yang Tersesat di Peta Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.232134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kepanasan.md",
+      "title": "Peta Aneh dan Kebakaran Misterius",
+      "path": "chatgpt/benda/Geografi/geografi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.232134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kepiting.md",
+      "title": "Kepiting dan Peta yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Geografi/geografi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.233441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Persekongkolan Kerang dan Peta yang Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.233441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-keripik.md",
+      "title": "Misteri Peta Keripik di Toko Serbaguna",
+      "path": "chatgpt/benda/Geografi/geografi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.233441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kerupuk.md",
+      "title": "Misteri Kerupuk di Peta Sungai Kecil",
+      "path": "chatgpt/benda/Geografi/geografi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.234750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kesepian.md",
+      "title": "Peta Yang Membuat Semua Orang Kesepian",
+      "path": "chatgpt/benda/Geografi/geografi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.234750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kisah-petualangan.md",
+      "title": "Peta Misterius dan Kebun Cabai Terlarang",
+      "path": "chatgpt/benda/Geografi/geografi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.235752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kliping-berita.md",
+      "title": "Misteri Lingkaran Garam di Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.235752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-koboi.md",
+      "title": "Koboi yang Salah Peta",
+      "path": "chatgpt/benda/Geografi/geografi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.236752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-koleksi-perangko.md",
+      "title": "Peta Misterius dan Perangko Terkutuk",
+      "path": "chatgpt/benda/Geografi/geografi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.236752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kombinasi-warna.md",
+      "title": "Ekspedisi Rahasia ke Peta Pelangi Tersembunyi",
+      "path": "chatgpt/benda/Geografi/geografi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.236752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-komputer-kuantum.md",
+      "title": "Misteri Koordinat Kuantum dan Peta yang Selalu Berubah",
+      "path": "chatgpt/benda/Geografi/geografi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.238161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kopi-instan.md",
+      "title": "Peta Dunia dan Misteri Kopi Instan",
+      "path": "chatgpt/benda/Geografi/geografi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.238161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kosmetik.md",
+      "title": "Peta Wajah dan Foundation di Lembah Misterius",
+      "path": "chatgpt/benda/Geografi/geografi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.238161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kota-bawah-tanah.md",
+      "title": "Misteri Peta dan Kota Bawah Tanah yang Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.239162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kriteria-barang-mewah.md",
+      "title": "Peta Termewah di Dunia dan Perburuan Gunung Berlapis Emas",
+      "path": "chatgpt/benda/Geografi/geografi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.239162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kuda-terbang.md",
+      "title": "Kuda Terbang dan Peta yang Selalu Salah",
+      "path": "chatgpt/benda/Geografi/geografi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.240162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kuliner-ekstrim.md",
+      "title": "Peta Dunia dan Keju yang Meledak",
+      "path": "chatgpt/benda/Geografi/geografi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.240750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Peta yang Tidak Relevan",
+      "path": "chatgpt/benda/Geografi/geografi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.240750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-kura-kura.md",
+      "title": "Peta Misteri dan Kura-Kura yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Geografi/geografi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.240750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-kursi-yg-nyaman.md",
+      "title": "Peta Dunia dan Kursi yang Merana",
+      "path": "chatgpt/benda/Geografi/geografi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.242164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-lagu-pengantar-tidur.md",
+      "title": "Peta yang Berbisik dalam Nada Nina Bobo",
+      "path": "chatgpt/benda/Geografi/geografi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.242164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-lampu-hemat-energi.md",
+      "title": "Rapat Geografis dan Revolusi Lampu di Desa Lembah Cahaya",
+      "path": "chatgpt/benda/Geografi/geografi-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.243167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lapangan-kosong.md",
+      "title": "Misteri Luar Biasa di Lapangan Kosong",
+      "path": "chatgpt/benda/Geografi/geografi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.243573+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-lauk-pauk.md",
+      "title": "Misteri Telur Dadar dan Peta yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.243573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-laut-dalam.md",
+      "title": "Misteri Pulau yang Berpindah-Pindah",
+      "path": "chatgpt/benda/Geografi/geografi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.244575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-lelucon.md",
+      "title": "Peta Dunia Datar dan Keju Swiss",
+      "path": "chatgpt/benda/Geografi/geografi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.244575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lemari-besi.md",
+      "title": "Lemari Besi yang Mencuri Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.244575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Peta Warna-Warni",
+      "path": "chatgpt/benda/Geografi/geografi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.245575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-lorong-bawah-tanah.md",
+      "title": "Peta Lorong Bawah Tanah yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.245575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lukisan-abstrak.md",
+      "title": "Peta yang Menggambarkan Perasaan",
+      "path": "chatgpt/benda/Geografi/geografi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.246700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lukisan-gua.md",
+      "title": "Peta yang Salah dan Rahasia Lukisan Gua",
+      "path": "chatgpt/benda/Geografi/geografi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.246700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Peta yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Geografi/geografi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.247918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-lupa.md",
+      "title": "Peta Dunia yang Lupa Akan Dirinya Sendiri",
+      "path": "chatgpt/benda/Geografi/geografi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.248423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-makan.md",
+      "title": "Peta Perjalanan Kuliner Seorang Geografer Berbakat",
+      "path": "chatgpt/benda/Geografi/geografi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.248909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-makanan-fermentasi.md",
+      "title": "Peta Asam dan Misteri Kimchi yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.249418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-mandi.md",
+      "title": "Pemandian Atlas dan Peta yang Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.249969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-manusia-masa-depan.md",
+      "title": "Ketika Peta Dunia Menjadi Teka-Teki Luar Biasa",
+      "path": "chatgpt/benda/Geografi/geografi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.250515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-manusia-purba.md",
+      "title": "Peta Zaman Batu yang Terlalu Rinci",
+      "path": "chatgpt/benda/Geografi/geografi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.250515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-marketing.md",
+      "title": "Geografi Marketing dan Gunung yang Tak Pernah Ada di Peta",
+      "path": "chatgpt/benda/Geografi/geografi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.250515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-martabak.md",
+      "title": "Peta Rahasia Martabak Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.251924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-mata-uang-kuno.md",
+      "title": "Misteri Mata Uang Kuno di Ujung Peta",
+      "path": "chatgpt/benda/Geografi/geografi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.252564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-matahari-terbenam.md",
+      "title": "Peta Usang Dan Senja yang Salah Persepsi",
+      "path": "chatgpt/benda/Geografi/geografi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.253058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-matahari-terbit.md",
+      "title": "Peta Dunia yang Membenci Matahari Terbit",
+      "path": "chatgpt/benda/Geografi/geografi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.253550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-matematika.md",
+      "title": "Klub Rahasia Penggila Peta dan Teorema",
+      "path": "chatgpt/benda/Geografi/geografi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.253550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-memasak.md",
+      "title": "Peta Bumbu Terlarang",
+      "path": "chatgpt/benda/Geografi/geografi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.254462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-membaca-terbalik.md",
+      "title": "Perjalanan Membaca Peta Terbalik di Gunung yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Geografi/geografi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.254462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-membaca.md",
+      "title": "Peta yang Membingungkan dan Klub Pembaca Misterius",
+      "path": "chatgpt/benda/Geografi/geografi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.254462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-mengantuk.md",
+      "title": "Peta Tidur dan Misteri Pulau Mengantuk",
+      "path": "chatgpt/benda/Geografi/geografi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.255927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-mengetik.md",
+      "title": "Peta Dunia yang Salah Ketik",
+      "path": "chatgpt/benda/Geografi/geografi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.255927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-menguap-ngantuk.md",
+      "title": "Peta Tidur dan Misteri Zona Waktu",
+      "path": "chatgpt/benda/Geografi/geografi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.255927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-mental-baja.md",
+      "title": "Peta Misterius dan Mental Baja",
+      "path": "chatgpt/benda/Geografi/geografi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.257280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-mikroskop.md",
+      "title": "Perjalanan Aneh Seorang Ahli Geografi dan Mikroskopnya yang Terlalu Teliti",
+      "path": "chatgpt/benda/Geografi/geografi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.257824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-mimpi-buruk.md",
+      "title": "Peta yang Menolak Kehilangan Arah",
+      "path": "chatgpt/benda/Geografi/geografi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.258387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-mimpi.md",
+      "title": "Peta Pulau yang Menghilang dalam Tidur",
+      "path": "chatgpt/benda/Geografi/geografi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.258387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-miniatur-hewan-plastik.md",
+      "title": "Peta Rahasia dan Kebun Binatang Plastik",
+      "path": "chatgpt/benda/Geografi/geografi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.258387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-minuman-non-alkohol.md",
+      "title": "Geografi Rahasia Teh dan Kumpeni Tropis",
+      "path": "chatgpt/benda/Geografi/geografi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.260025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-minuman-soda.md",
+      "title": "Peta Soda dan Misteri Gunung Berbuih",
+      "path": "chatgpt/benda/Geografi/geografi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.260025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-minyak-angin.md",
+      "title": "Peta Dunia yang Terlalu Harum",
+      "path": "chatgpt/benda/Geografi/geografi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.261028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-monitor-CRT-hitam-putih.md",
+      "title": "Peta Dunia dalam Layar Monokrom",
+      "path": "chatgpt/benda/Geografi/geografi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.261028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-msg-monosodium-glutamat.md",
+      "title": "Petualangan MSG di Peta yang Salah Cetak",
+      "path": "chatgpt/benda/Geografi/geografi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.262027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-mumi-mesir.md",
+      "title": "Peta, Pasir, dan Mumi yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Geografi/geografi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.262760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-musik-instrumental.md",
+      "title": "Sonata di Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.263517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-musim-gugur.md",
+      "title": "Misteri Peta Daun Gugur",
+      "path": "chatgpt/benda/Geografi/geografi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.264121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-nada-musik.md",
+      "title": "Simfoni Gunung Datar yang Nyaris Melodi",
+      "path": "chatgpt/benda/Geografi/geografi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.264617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-nafsu-makan.md",
+      "title": "Peta Makan: Revolusi Geografi Kuliner",
+      "path": "chatgpt/benda/Geografi/geografi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.264617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-nasi.md",
+      "title": "Kartografi Nasi dan Misteri Peta Butir Beras",
+      "path": "chatgpt/benda/Geografi/geografi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.265619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Peta yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Geografi/geografi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.265619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-nelayan.md",
+      "title": "Peta yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Geografi/geografi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.266631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-nostalgia.md",
+      "title": "Peta Kenangan dan Jalan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.266631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-novel-klasik.md",
+      "title": "Peta Misterius dan Kebodohan Kolektif",
+      "path": "chatgpt/benda/Geografi/geografi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.267695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-obat-batuk-sirup.md",
+      "title": "Misteri Peta Dunia dan Sirup Batuk Legendaris",
+      "path": "chatgpt/benda/Geografi/geografi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.268054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-obat-nyamuk.md",
+      "title": "Ekspedisi Anti-Nyamuk di Puncak Bukit Gugup",
+      "path": "chatgpt/benda/Geografi/geografi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.268548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-olahraga-tinju.md",
+      "title": "Petualangan Tinju di Puncak Pegunungan yang Terlalu Tinggi untuk Akal Sehat",
+      "path": "chatgpt/benda/Geografi/geografi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.268548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-otak-yang-cerdas.md",
+      "title": "Peta Pikiran yang Tersesat di Sahara",
+      "path": "chatgpt/benda/Geografi/geografi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.269503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Balap Siput Gunung di Lembah Tak Terduga",
+      "path": "chatgpt/benda/Geografi/geografi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.269503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-papan-reklame.md",
+      "title": "Misteri Papan Reklame di Perbatasan Lupa",
+      "path": "chatgpt/benda/Geografi/geografi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.270635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-paracetamol.md",
+      "title": "Misteri Peta Geografi dan Paracetamol yang Mengguncang Dunia Akademik",
+      "path": "chatgpt/benda/Geografi/geografi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.270635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pasar-tradisional.md",
+      "title": "Petualangan Pencarian Ikan di Zona Garis Lintang",
+      "path": "chatgpt/benda/Geografi/geografi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.270635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pedang-plastik.md",
+      "title": "Peta Gunung dan Pedang Plastik",
+      "path": "chatgpt/benda/Geografi/geografi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.271906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pejalan-kaki.md",
+      "title": "Misteri Peta yang Tidak Bisa Dilipat",
+      "path": "chatgpt/benda/Geografi/geografi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.272466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pelangi-sore.md",
+      "title": "Misteri Pelangi yang Mencurigakan",
+      "path": "chatgpt/benda/Geografi/geografi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.272466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pembaca-berita.md",
+      "title": "Pembawa Acara Ramalan Cuaca yang Kehilangan Pulau",
+      "path": "chatgpt/benda/Geografi/geografi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.273371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-penemuan-bersejarah.md",
+      "title": "Misteri Peta yang Menolak Berbohong",
+      "path": "chatgpt/benda/Geografi/geografi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.273371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pengetahuan-trivia.md",
+      "title": "Peta Dunia yang Salah Cetak",
+      "path": "chatgpt/benda/Geografi/geografi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.273371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-penggemukan-ternak.md",
+      "title": "Dataran, Sapi, dan Rahasia Peta Tak Berguna",
+      "path": "chatgpt/benda/Geografi/geografi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.274734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-penghuni-apartemen.md",
+      "title": "Misteri Geografi Apartemen 7B",
+      "path": "chatgpt/benda/Geografi/geografi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.274734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-penghuni-gua.md",
+      "title": "Konferensi Kartografi Gua yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.275968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-penjual-kaki-lima.md",
+      "title": "Kota Kecil di Peta, Bakso di Tepi Jurang",
+      "path": "chatgpt/benda/Geografi/geografi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.276719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-penyakit-karangan.md",
+      "title": "Ketika Peta Dunia Menjadi Panduan Penyakit",
+      "path": "chatgpt/benda/Geografi/geografi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.277210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-penyu.md",
+      "title": "Ekspedisi Penyu dan Peta yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Geografi/geografi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.277210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perang-makanan.md",
+      "title": "Kartografi Bumbu dan Perang Soto",
+      "path": "chatgpt/benda/Geografi/geografi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.278125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-perayaan-tahun-baru.md",
+      "title": "Peta Dunia dan Resolusi Tahun Baru yang Berantakan",
+      "path": "chatgpt/benda/Geografi/geografi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.278125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perbaikan-jalan.md",
+      "title": "Jalan Tengah yang Membelah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.278125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perbaikan-rumah.md",
+      "title": "Misteri Geografi dan Renovasi Rumah di Puncak Bukit",
+      "path": "chatgpt/benda/Geografi/geografi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.279543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Menuju Kota yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.279543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perikanan.md",
+      "title": "Misteri Peta Laut dan Ikan yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.280744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perisa-makanan-buatan.md",
+      "title": "Navigasi Peta Rasa dan Gurihnya Dunia Buatan",
+      "path": "chatgpt/benda/Geografi/geografi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.281399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perjalaman-antariksa.md",
+      "title": "Peta dan Orbit yang Tidak Sengaja",
+      "path": "chatgpt/benda/Geografi/geografi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.281399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perjalanan-darat.md",
+      "title": "Peta Misterius dan Perjalanan Menuju Toko Kelontong Terbaik Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.282400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-perjalanan-laut.md",
+      "title": "Peta yang Tak Pernah Salah Meski Sering Salah",
+      "path": "chatgpt/benda/Geografi/geografi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.282749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-perjalanan-udara.md",
+      "title": "Peta Dunia yang Salah Tulis",
+      "path": "chatgpt/benda/Geografi/geografi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.282749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-permainan-kartu.md",
+      "title": "Peta Misterius dan Turnamen Poker di Atas Kawah Vulkanik",
+      "path": "chatgpt/benda/Geografi/geografi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.283751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-permainan-sulap.md",
+      "title": "Peta yang Sulit Dipahami dan Sulap yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.283751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-permainan-ular-tangga.md",
+      "title": "Peta Dunia dan Ular-Tangga Kehidupan",
+      "path": "chatgpt/benda/Geografi/geografi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.283751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-permen-coklat.md",
+      "title": "Ekspedisi Misterius Ke Lembah Kakao Utara",
+      "path": "chatgpt/benda/Geografi/geografi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.285012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-permen-rasa-baru.md",
+      "title": "Peta Rasa dan Misteri Permen Gunung Karamel",
+      "path": "chatgpt/benda/Geografi/geografi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.285012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-persaingan-antar-kementrian.md",
+      "title": "Perang Kementerian dan Gunung yang Salah Tempat",
+      "path": "chatgpt/benda/Geografi/geografi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.286015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-persilangan-hewan-antar-spesies.md",
+      "title": "Peta Dunia Baru dan Domba yang Bisa Menyelam",
+      "path": "chatgpt/benda/Geografi/geografi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.286372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Pemuliaan Tumbuhan di Lembah Tanpa Nama",
+      "path": "chatgpt/benda/Geografi/geografi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.286372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pesawat-antik.md",
+      "title": "Misteri Peta Bebatuan dan Pesawat yang Enggan Terbang",
+      "path": "chatgpt/benda/Geografi/geografi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.287478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pesta-tidak-jelas.md",
+      "title": "Pesta Peta yang Menghancurkan Logika",
+      "path": "chatgpt/benda/Geografi/geografi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.287478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-peta-dunia.md",
+      "title": "Misteri Besar Peta Dunia Yang Salah Cetak",
+      "path": "chatgpt/benda/Geografi/geografi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.287478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-petir-menyambar.md",
+      "title": "Petir Itu Sebenarnya Geograf",
+      "path": "chatgpt/benda/Geografi/geografi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.288481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-piano.md",
+      "title": "Etude untuk Peta yang Selalu Pindah",
+      "path": "chatgpt/benda/Geografi/geografi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.288481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pikiran.md",
+      "title": "Peta Pikiran yang Menyesatkan",
+      "path": "chatgpt/benda/Geografi/geografi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.289749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pintu-gerbang.md",
+      "title": "Misteri Besar Pintu Gerbang Menuju Desa Asing yang Gagal Masuk Peta",
+      "path": "chatgpt/benda/Geografi/geografi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.290751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-piring-terbang.md",
+      "title": "Atlas Dan UFO: Sebuah Perjalanan Yang Sangat Tidak Kartesian",
+      "path": "chatgpt/benda/Geografi/geografi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.290751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pisau.md",
+      "title": "Ekspedisi Pisau Terpendam di Bukit Geografi",
+      "path": "chatgpt/benda/Geografi/geografi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.291809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pistol-air.md",
+      "title": "Kartografi Air: Petualangan Basah dan Penuh Tawa",
+      "path": "chatgpt/benda/Geografi/geografi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.293136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pizza.md",
+      "title": "Peta Dunia dan Pizza Terbesar yang Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.294252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-plester-luka.md",
+      "title": "Misteri Peta Lutut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.295337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pohon-tertinggi.md",
+      "title": "Ekspedisi Hutan dan Rahasia Pohon Terbesar",
+      "path": "chatgpt/benda/Geografi/geografi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.295337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-politik-nasional.md",
+      "title": "Revolusi Peta Gunung yang Keliru",
+      "path": "chatgpt/benda/Geografi/geografi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.296356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-pomade.md",
+      "title": "Misteri Geografis dan Pomade Paling Licin",
+      "path": "chatgpt/benda/Geografi/geografi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.297766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-poster-pengumuman.md",
+      "title": "Poster Hilang di Atas Peta yang Salah",
+      "path": "chatgpt/benda/Geografi/geografi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.298771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-printer-makanan-3D.md",
+      "title": "Peta Kuliner Dunia dari Printer 3D",
+      "path": "chatgpt/benda/Geografi/geografi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.298771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-procrastination.md",
+      "title": "Peta Dunia yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Geografi/geografi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.299822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-protein-shake.md",
+      "title": "Misteri Protein Shake Berpeta",
+      "path": "chatgpt/benda/Geografi/geografi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.300826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-pupuk-kandang.md",
+      "title": "Peta Misterius dan Aroma Pupuk Kandang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.301954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-putri-duyung.md",
+      "title": "Peta yang Membingungkan dan Putri Duyung yang Bingung",
+      "path": "chatgpt/benda/Geografi/geografi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.302960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rakit.md",
+      "title": "Rakit Kartografi dan Misteri Sungai yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.304034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rambu-lalu-lintas-baru.md",
+      "title": "Peta Baru dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.304034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Garis Khatulistiwa",
+      "path": "chatgpt/benda/Geografi/geografi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.305055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ramuan-minuman.md",
+      "title": "Peta Rahasia Koktail Pulau Tropis",
+      "path": "chatgpt/benda/Geografi/geografi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.306309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-ransum-makanan.md",
+      "title": "Peta Ransum dan Misteri Sup Kaleng",
+      "path": "chatgpt/benda/Geografi/geografi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.307317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rasa-malas.md",
+      "title": "Peta Dunia yang Tidak Pernah Ditinggalkan",
+      "path": "chatgpt/benda/Geografi/geografi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.308352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rasa-penasaran.md",
+      "title": "Peta Misterius dan Penduduk Desa yang Gemar Menghapus Garis",
+      "path": "chatgpt/benda/Geografi/geografi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.308352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rasi-bintang.md",
+      "title": "Konspirasi Geografi Antar-Rasi Bintang",
+      "path": "chatgpt/benda/Geografi/geografi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.310590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rawa-yang-seram.md",
+      "title": "Misteri Peta Rawa dan Klub Geografi yang Terlalu Serius",
+      "path": "chatgpt/benda/Geografi/geografi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.317325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rejeki-nomplok.md",
+      "title": "Peta Gila dan Keajaiban Warisan Tanah Tek-Tek",
+      "path": "chatgpt/benda/Geografi/geografi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.318389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-reklamasi-pantai.md",
+      "title": "Misteri Peta Pantai yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.319393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rempah-rempah.md",
+      "title": "Peta Misterius dan Jintan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.320413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-rental-kendaraan-aneh.md",
+      "title": "Peta Salah Kaprah dan Mobil Tiga Setengah Roda",
+      "path": "chatgpt/benda/Geografi/geografi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.321451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-resep-nenek.md",
+      "title": "Peta Dunia dan Resep Rahasia Nenek Siti",
+      "path": "chatgpt/benda/Geografi/geografi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.322479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-restoran.md",
+      "title": "Peta Kuliner dan Restoran yang Selalu Berpindah",
+      "path": "chatgpt/benda/Geografi/geografi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.323530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ribuan-akun-gmail.md",
+      "title": "Peta Dunia, Ribuan Gmail, dan Klub Pecinta Titik Koordinat",
+      "path": "chatgpt/benda/Geografi/geografi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.323530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-robot.md",
+      "title": "Robot dan Peta yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Geografi/geografi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.324553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rumah-kosong.md",
+      "title": "Peta yang Membingungkan dan Sofa yang Terlalu Nyaman",
+      "path": "chatgpt/benda/Geografi/geografi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.325593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-rusa.md",
+      "title": "Misteri Peta Hilang dan Rusa yang Terlalu Pintar",
+      "path": "chatgpt/benda/Geografi/geografi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.326652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sambal-pedas.md",
+      "title": "Peta Dunia dan Rahasia Sambal yang Terlupakan",
+      "path": "chatgpt/benda/Geografi/geografi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.326652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Peta Harta Karun dan Samurai yang Terjebak di Kebingungan Topografi",
+      "path": "chatgpt/benda/Geografi/geografi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.327663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sarung-tangan.md",
+      "title": "Peta Dunia dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Geografi/geografi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.328666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-science-fiction.md",
+      "title": "Perjalanan Geografis Menuju Kawasan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.329680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sejarah.md",
+      "title": "Misteri Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.330692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Geografi untuk Supervillain Masa Depan",
+      "path": "chatgpt/benda/Geografi/geografi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.330692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-selfie.md",
+      "title": "Peta Selfie Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.331721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-semak-belukar.md",
+      "title": "Misteri Peta yang Menolak Realitas",
+      "path": "chatgpt/benda/Geografi/geografi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.332751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-semboyan-perusahaan.md",
+      "title": "Peta Dunia dan Slogan yang Tak Terduga",
+      "path": "chatgpt/benda/Geografi/geografi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.333778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-senapan-mainan.md",
+      "title": "Peta Jalan Menuju Kekacauan dan Revolusi Senapan Air",
+      "path": "chatgpt/benda/Geografi/geografi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.334829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-seniman-jalanan.md",
+      "title": "Peta Jalan Menuju Kota yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.334829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sepatu-berhak-tinggi.md",
+      "title": "Geografi Sepatu dan Peta Stiletto",
+      "path": "chatgpt/benda/Geografi/geografi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.335876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sepatu-roda.md",
+      "title": "Peta Dunia dan Roda yang Meluncur",
+      "path": "chatgpt/benda/Geografi/geografi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.336988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sepeda-onthel.md",
+      "title": "Misteri Jalur Sepeda yang Tidak Pernah Menurun",
+      "path": "chatgpt/benda/Geografi/geografi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.338019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-serangan-hama.md",
+      "title": "Peta, Hama, dan Strategi Paling Kacau",
+      "path": "chatgpt/benda/Geografi/geografi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.339059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-serangga.md",
+      "title": "Ketika Peta Dunia dan Kumbang Bertemu di Tengah Sahara",
+      "path": "chatgpt/benda/Geografi/geografi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.339059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-siaran-radio.md",
+      "title": "Peta Radar yang Berbicara dengan Frekuensi Aneh",
+      "path": "chatgpt/benda/Geografi/geografi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.340061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sinar-laser.md",
+      "title": "Kartografer dan Laser yang Tak Sengaja Memetakan Dunia Baru",
+      "path": "chatgpt/benda/Geografi/geografi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.342115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-singkongubi.md",
+      "title": "Misteri Peta Dunia dan Singkong Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.342115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sinyal-asap.md",
+      "title": "Petualangan Peta dan Asap di Bukit Tak Bernama",
+      "path": "chatgpt/benda/Geografi/geografi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.343152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sirkus.md",
+      "title": "Peta Dunia dan Sirkus yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.344179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sistem-operasi-DOS.md",
+      "title": "Petualangan Tak Terduga Peta Geografi dan DOS",
+      "path": "chatgpt/benda/Geografi/geografi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.344709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sketsa-wajah.md",
+      "title": "Misteri Peta Wajah dan Bukit Berkabut",
+      "path": "chatgpt/benda/Geografi/geografi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.345737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-skripsi-mahasiswa.md",
+      "title": "Peta Misterius dan Skripsi yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Geografi/geografi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.346749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-soto-jenis-baru.md",
+      "title": "Misteri Peta dan Penemuan Soto Tropis yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Geografi/geografi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.347770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sound-effects.md",
+      "title": "Peta Dunia yang Bernyanyi di Tengah Hutan",
+      "path": "chatgpt/benda/Geografi/geografi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.348882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-spidol-warna.md",
+      "title": "Peta Misterius dan Spidol Warna yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Geografi/geografi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.348882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Geografis dan Misteri Segitiga Nasi Pecel",
+      "path": "chatgpt/benda/Geografi/geografi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.348882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Hewan di Peta Buta",
+      "path": "chatgpt/benda/Geografi/geografi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.350287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-suara-bising.md",
+      "title": "Peta Bising dan Penduduk Desa yang Gelisah",
+      "path": "chatgpt/benda/Geografi/geografi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.350287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dan Peta yang Tidak Bergeser",
+      "path": "chatgpt/benda/Geografi/geografi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.351476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sumber-energi.md",
+      "title": "Ladang Angin di Tengah Gurun yang Tak Pernah Berangin",
+      "path": "chatgpt/benda/Geografi/geografi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.351476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sumpit.md",
+      "title": "Misteri Sumpit di Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.352411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-sungai.md",
+      "title": "Misteri Sungai yang Tiba-Tiba Mengalir ke Atas",
+      "path": "chatgpt/benda/Geografi/geografi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.352411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-sunyi-senyap.md",
+      "title": "Ekskursi Geografis Paling Sunyi di Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.353413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-supermarket.md",
+      "title": "Supermarket Peta: Petualangan Berbelanja yang Geografis",
+      "path": "chatgpt/benda/Geografi/geografi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.353736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-supernova-bintang.md",
+      "title": "Peta yang Tak Sengaja Memadamkan Bintang",
+      "path": "chatgpt/benda/Geografi/geografi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.354231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Peta yang Tidak Cocok",
+      "path": "chatgpt/benda/Geografi/geografi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.354231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-surplus-panen.md",
+      "title": "Bencana Surplus Panen yang Mengubah Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.354231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-suvenir-wisata.md",
+      "title": "Petualangan Konyol di Toko Suvenir Gunung Sederhana",
+      "path": "chatgpt/benda/Geografi/geografi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.355479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-taman-bunga-liar.md",
+      "title": "Misteri Taman Bunga Liar dan Atlas yang Membingungkan",
+      "path": "chatgpt/benda/Geografi/geografi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.355479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tambak-ikan.md",
+      "title": "Misteri Geografi Tambak Ikan yang Mengguncang Nusantara",
+      "path": "chatgpt/benda/Geografi/geografi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.356955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora dan Studi Geografi yang Kebablasan",
+      "path": "chatgpt/benda/Geografi/geografi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.357510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tanaman-langka.md",
+      "title": "Misteri Peta Geografis dan Tanaman Menari di Lembah Lupa",
+      "path": "chatgpt/benda/Geografi/geografi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.358088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Perjalanan Epik Penemuan Semangka Berbentuk Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.358799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tanda-baca-tambahan.md",
+      "title": "Peta Dunia yang Kehilangan Koma",
+      "path": "chatgpt/benda/Geografi/geografi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.358799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Mengubah Bentuk Peta Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.359801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tarian-hujan.md",
+      "title": "Peta yang Menari di Hujan",
+      "path": "chatgpt/benda/Geografi/geografi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.359801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tas-belanja.md",
+      "title": "Ekspedisi Tas Belanja di Puncak Suram",
+      "path": "chatgpt/benda/Geografi/geografi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.360836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tata-bahasa.md",
+      "title": "Peta Kuno dan Konjungsi yang Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.360836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-teka-teki.md",
+      "title": "Misteri Peta yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Geografi/geografi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.361715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-telegram.md",
+      "title": "Misteri Peta Hilang dan Telegram Terlupakan",
+      "path": "chatgpt/benda/Geografi/geografi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.362221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-telepati.md",
+      "title": "Peta Pikiran dan Rahasia Pegunungan Lintir-Lintar",
+      "path": "chatgpt/benda/Geografi/geografi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.362865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-telur-mata-sapi.md",
+      "title": "Misteri Peta Dunia dan Telur Mata Sapi",
+      "path": "chatgpt/benda/Geografi/geografi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.362865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tenaga-nuklir.md",
+      "title": "Peta yang Tak Pernah Ditinjau Ulang",
+      "path": "chatgpt/benda/Geografi/geografi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.363799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-teropong.md",
+      "title": "Teropong yang Menemukan Gunung Hilang",
+      "path": "chatgpt/benda/Geografi/geografi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.363799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tersandung.md",
+      "title": "Peta yang Membenci Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Geografi/geografi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.363799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tidur.md",
+      "title": "Peta Tidur yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Geografi/geografi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.364839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-toko-buku-loak.md",
+      "title": "Misteri Geografi Toko Buku Loak",
+      "path": "chatgpt/benda/Geografi/geografi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.364839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-tokoh-figuran.md",
+      "title": "Peta yang Membenci Pegunungan",
+      "path": "chatgpt/benda/Geografi/geografi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.366168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Dunia di Ujung Tombol Setuju",
+      "path": "chatgpt/benda/Geografi/geografi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.366168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-traktiran.md",
+      "title": "Peta Dunia, Kode Pos, dan Traktiran Sepiring Tahu Isi",
+      "path": "chatgpt/benda/Geografi/geografi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.367171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-traktor.md",
+      "title": "Peta yang Salah dan Traktor yang Benar-Benar Salah Kaprah",
+      "path": "chatgpt/benda/Geografi/geografi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.367171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-trenggiling.md",
+      "title": "Trenggiling, Peta Dunia, dan Misteri Lini Bujur",
+      "path": "chatgpt/benda/Geografi/geografi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.368328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-tulisan-sandi.md",
+      "title": "Misteri Peta Berukuran Besar dan Pesan Tersembunyi",
+      "path": "chatgpt/benda/Geografi/geografi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.368328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dan Peta Dunia yang Tak Pernah Akurat",
+      "path": "chatgpt/benda/Geografi/geografi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.368328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-udara-pegunungan.md",
+      "title": "Misteri Udara Pegunungan dan Peta yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Geografi/geografi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.369615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-ukiran-tangan.md",
+      "title": "Misteri Peta Ukiran dan Gunung Tanpa Nama",
+      "path": "chatgpt/benda/Geografi/geografi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.370080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-vampir.md",
+      "title": "Peta Kuno dan Vampir yang Tersesat",
+      "path": "chatgpt/benda/Geografi/geografi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.370080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-vitamin-C.md",
+      "title": "Peta Jeruk dan Misi Penyelamatan Tropis",
+      "path": "chatgpt/benda/Geografi/geografi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.371082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-waktu.md",
+      "title": "Misteri Jamur Waktu di Desa Topografi Miring",
+      "path": "chatgpt/benda/Geografi/geografi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.371082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-warung-pojok.md",
+      "title": "Misteri Peta Warung Pojok dan Geografi yang Absurd",
+      "path": "chatgpt/benda/Geografi/geografi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.372150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Peta Misterius dan Lika-Liku Lycanthrope di Kabupaten Purbawindu",
+      "path": "chatgpt/benda/Geografi/geografi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.372150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-wisata-alam.md",
+      "title": "Petualangan Geografis di Pulau yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Geografi/geografi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.373152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-wisata-kota.md",
+      "title": "Wisata Kota dan Misteri Peta yang Selalu Berubah",
+      "path": "chatgpt/benda/Geografi/geografi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.373152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "geografi-zebra.md",
+      "title": "Peta yang Tidak Pernah Dimiliki Zebra",
+      "path": "chatgpt/benda/Geografi/geografi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.373152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi-zombie.md",
+      "title": "Atlas Kepala Batu dan Kerumunan Zombie yang Menyebalkan",
+      "path": "chatgpt/benda/Geografi/geografi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:35.374153+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1761,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1761,
+  "lastUpdated": "2025-05-09T03:21:29.247143+00:00"
+}

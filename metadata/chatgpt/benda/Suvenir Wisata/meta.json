@@ -1,0 +1,3512 @@
+{
+  "name": "Suvenir Wisata",
+  "path": "chatgpt/benda/Suvenir Wisata",
+  "files": [
+    {
+      "name": "suvenir-wisata-Ayam.md",
+      "title": "Suvenir Ayam yang Mengubah Takdir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.315865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Balon-Udara.md",
+      "title": "Festival Balon Udara dan Suvenir yang Tak Pernah Dibawa Pulang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.316868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Ban-Bekas.md",
+      "title": "Suvenir Wisata dan Misteri Ban Bekas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.316868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling Berbulu di Pusat Oleh-Oleh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.317959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Batu-Bata.md",
+      "title": "Batu Bata dan Magnet Kulkas dari Masa Lalu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.317959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Bawang-Putih.md",
+      "title": "Misteri Bawang Putih dan Suvenir Bertanda Tangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.318961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Bebek.md",
+      "title": "Misteri Bebek dan Suvenir Magnetik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.318961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Beras.md",
+      "title": "Petualangan Beras Turis dan Souvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.318961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Botol-Kaca.md",
+      "title": "Petualangan Botol Kaca dan Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.320371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.321728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Bunga-Mawar.md",
+      "title": "Misteri Suvenir Mawar Emas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.322739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Cendol.md",
+      "title": "Misteri Sendok Cendol dan Toko Suvenir Terlalu Kreatif",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.323758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Cermin.md",
+      "title": "Cermin Gading dan Magnet Kulkas Bertuah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.324764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Cokelat-Batangan.md",
+      "title": "Cokelat Batangan Terlarang di Toko Suvenir Pak Darman",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.325770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Daftar-belanja.md",
+      "title": "Misteri Daftar Belanja dan Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.326846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dan Magnet Kulkas yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.327858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Donat.md",
+      "title": "Misteri Donat dan Suvenir Kuda Laut",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.329868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Drama-Radio.md",
+      "title": "Misteri Kaus Oblong Khas Banyuwangi dan Drama Radio Tengah Malam",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.329868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Ember-air.md",
+      "title": "Klub Suvenir Ember Air dan Misteri Wisata Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.331037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Gamelan.md",
+      "title": "Misteri Suvenir Gamelan di Pasar Senthong",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.332366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Gelas.md",
+      "title": "Misteri Gelas Bertuliskan \"Aku Cinta Kawah Buntung\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.332366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Gudang.md",
+      "title": "Gudang Suvenir yang Mengubah Sejarah Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.333559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Halaman-rumah.md",
+      "title": "Petualangan Suvenir di Halaman yang Ajaib",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.334563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Ikan-tuna.md",
+      "title": "Suvenir Wisata Terakhir dan Misteri Ikan Tuna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.334563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dan Suvenir yang Menggugah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.335574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.335574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Jendela.md",
+      "title": "Misteri Suvenir dan Jendela yang Tidak Pernah Tertutup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.336621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Jeruk.md",
+      "title": "Jeruk Misterius dan Strategi Suvenir yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.337965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kacang.md",
+      "title": "Suvenir Kacang Pulau Pala",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.337965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kalkulator.md",
+      "title": "Petualangan Kalkulator di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.338976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kambing.md",
+      "title": "Kambing Suvenir dan Dilema Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.339987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kasur.md",
+      "title": "Kasur yang Mengubah Hidup Anda (Secara Harfiah)",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.339987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kebun-binatang.md",
+      "title": "Misteri Magnet Lemur dan Rencana Panda Pengusaha",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.341298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Keju.md",
+      "title": "Misteri Keju dan Souvenir Magnet yang Menghilang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.341298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Misteri Suvenir yang Tak Laku",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.342300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kentang-Goreng.md",
+      "title": "Kentang Goreng Terakhir di Planet Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.342300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kerajinan-tangan.md",
+      "title": "Kerajinan Tangan Penghancur Karier",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.343303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Keranjang.md",
+      "title": "Perjalanan Penuh Teka-Teki di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.343303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kereta-Api.md",
+      "title": "Misteri Suvenir Kereta Api yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.343303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kertas.md",
+      "title": "Misteri Toko Suvenir dan Kertas Pembalut yang Mengundang Tawa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.344307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kipas-Angin.md",
+      "title": "Perjalanan Misterius Kipas Angin dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.344307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kopi-Bubuk.md",
+      "title": "Kafe Misteri Suvenir dan Bubuk Kopi Vanesia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.345318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Korek-Api.md",
+      "title": "Misteri Korek Api dan Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.345827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Kue-lebaran.md",
+      "title": "Misteri Kue Lebaran di Toko Suvenir Eksotis",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.345827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Mengguncang Industri Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.346924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.346924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Lem-Uhu.md",
+      "title": "Keajaiban Lem Uhu dan Suvenir yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.346924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Lilin.md",
+      "title": "Suvenir Lilin dan Misteri Aroma Tersesat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.348311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Lonceng.md",
+      "title": "Lonceng dan Suvenir Itu Mengubah Hidupku",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.348311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Madu-Murni.md",
+      "title": "Madu Murni Dan Misteri Magnet Souvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.349328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Mainan-Anak-anak.md",
+      "title": "Misteri Boneka Kayu dan Magnet Kulkas Berbentuk Ikan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.349328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Mangga.md",
+      "title": "Misteri Besar Mangga Bermotif Gajah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.349328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Meja.md",
+      "title": "Sebuah Meja, Suvenir, dan Kejadian yang Tak Terlupakan di Toko Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.350667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Menu-sarapan.md",
+      "title": "Ketika Roti Panggang Menjadi Tiket Pulang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.350667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Mie-Instan.md",
+      "title": "Mie Instan dan Misteri Suvenir Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.350667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Nanas-Kaleng.md",
+      "title": "Nanas Kaleng dan Misteri Suvenir Ekspres",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.351669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Nyamuk.md",
+      "title": "Nyamuk dan Magnet Kulkas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.351669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Obeng.md",
+      "title": "Obeng dan Misteri Magnet Eiffel",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.352886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Oreo.md",
+      "title": "Misteri Toko Suvenir dan Oreo yang Tak Pernah Tercicip",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.352886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Pakan-Ternak.md",
+      "title": "Pakan Ternak dan Magnet Kulkas: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.352886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Paku.md",
+      "title": "Paku, Panduan Wisata, dan Misteri Kecil di Balik Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.354103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Panci.md",
+      "title": "Panci Berlubang dan Suvenir yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.354953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Patung.md",
+      "title": "Misteri Suvenir Magnet dan Patung Kepala Raksasa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.354953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Pelelangan.md",
+      "title": "Misteri Suvenir Teraneh di Dunia Pelelangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.355956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Permen-Karet.md",
+      "title": "Misteri Permen Karet di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.355956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Piring.md",
+      "title": "Misteri Piring Bergambar dan Turis yang Terlalu Serius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.356973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Pisang.md",
+      "title": "Pisang Plastik dan Misteri Wisata Tak Berfaedah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.356973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Pohon-kelapa.md",
+      "title": "Pohon Kelapa dan Suvenir Sang Maharaja Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.356973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Roti-Bakar.md",
+      "title": "Misteri Suvenir Roti Bakar yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.358194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Roti-Tawar.md",
+      "title": "Misteri Roti Tawar yang Tidak Tercerai dari Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.358664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sabun.md",
+      "title": "Sabun Turis dan Suvenir yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.358664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Misteri Ekspor Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.359754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Sapi.md",
+      "title": "Misteri di Balik Sapi Keramik Bertanduk Emas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.359754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sapu-Lidi.md",
+      "title": "Rahasia Sapu Lidi di Toko Suvenir Pak Jamal",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.359754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Selai-Kacang.md",
+      "title": "Kekacauan di Toko Suvenir dan Selai Kacang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.360977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Selang-Air.md",
+      "title": "Suvenir Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.360977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Semangka.md",
+      "title": "Misteri Semangka dan Suvenir di Desa Lembah Harapan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.362228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Sendok-garpu.md",
+      "title": "Sendok Garpu yang Terlalu Berharga untuk Digunakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.362643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sepatu.md",
+      "title": "Misteri Sepatu Turis dan Suvenir yang Mengubah Takdir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.363198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Setrika.md",
+      "title": "Misteri Setrika di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.363198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Sikat-Gigi.md",
+      "title": "Suvenir Misterius dan Klub Sikat Gigi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.363198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sisir.md",
+      "title": "Konspirasi Sisir dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.364200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Sofa.md",
+      "title": "Sofa dan Misteri Suvenir Termahal Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.364200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Sosis.md",
+      "title": "Sosis Misterius dan Suvenir yang Memalukan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.365413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Sprei.md",
+      "title": "Misteri Suvenir yang Tidak Cocok dengan Sprei",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.365413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Susu-Kaleng.md",
+      "title": "Misteri Suvenir dan Susu Kaleng di Tepi Pantai Parang Absurdo",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.365413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Tanaman-hias.md",
+      "title": "Misteri Kaktus Berbicara di Toko Suvenir Tepi Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.366666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah dan Misteri Suvenir Pisa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.366666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Teh-Hijau.md",
+      "title": "Misteri Teh Hijau dan Toko Suvenir Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.367668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Telur-Asin.md",
+      "title": "Misteri Telur Asin dan Pabrik Suvenir Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.367668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem dan Suvenir Bercitarasa Lokal",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.367668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Terompet.md",
+      "title": "Souvenir Terompet dan Misteri Wisata Desa Sempit",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.368994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Topi-Jerami.md",
+      "title": "Toko Suvenir dan Topi Jerami yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.369487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Uang-receh.md",
+      "title": "Suvenir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.369487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Udang-Goreng.md",
+      "title": "Udang Goreng yang Mengubah Takdir Suvenir Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.370489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-Wortel.md",
+      "title": "Misteri Wortel di Pusat Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.370489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-Yoghurt.md",
+      "title": "Misteri Wisata Yogurt dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.370489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-action-figure.md",
+      "title": "Perburuan Suvenir Terakhir yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.371978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-akrobat.md",
+      "title": "Akrobat, Suvenir, dan Cinta yang Berputar di Udara",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.371978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-akuarium.md",
+      "title": "Misteri Magnet Kulkas dan Ikan Tetra Neon",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.372987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-album-foto.md",
+      "title": "Misteri Album Foto dan Suvenir yang Tidak Pernah Dibeli",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.372987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-alien-miskroskopis.md",
+      "title": "Petualangan Mikro di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.372987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-alternatif-dari-internet.md",
+      "title": "Komedi Suvenir dan Alternatif Virtual yang Nyaris Membinasakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.374012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-alun-alun.md",
+      "title": "Misteri Suvenir Alun-Alun yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.374012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-alur-cerita.md",
+      "title": "Misteri Magnet Kulkas yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.375037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-anggota-DPR.md",
+      "title": "Pelatihan Strategis di Toko Suvenir Kebangsaan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.375037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-angin-ribut.md",
+      "title": "Suvenir Misterius dan Angin Ribut yang Licik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.376061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-angin.md",
+      "title": "Toko Suvenir yang Menjual Angin",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.376061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-anjing-laut.md",
+      "title": "Misteri Stiker Anjing Laut Di Tiap Sudut Kota",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.376061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-arsip-digital.md",
+      "title": "Misteri Suvenir yang Terlalu Pintar",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.377152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-arsip-rahasia.md",
+      "title": "Misteri Magnet Kulkas di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.377152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-asam-cuka.md",
+      "title": "Ludah Asam Cuka di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.378177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-asuransi-yang-tidak-umum.md",
+      "title": "Pemandu Wisata dan Polis Asuransi Kecelakaan Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.378177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-audisi-superhero.md",
+      "title": "Audisi Superhero dan Misteri Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.379201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-awan-mendung.md",
+      "title": "Suvenir Wisata yang Membawa Hujan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.379201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ayam-goreng.md",
+      "title": "Ayam Goreng Terbaik di Dunia yang Tidak Bisa Dimakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.380226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-badai-salju.md",
+      "title": "Suvenir Konyol dan Badai Salju yang Tidak Pantas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.380226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bajak-laut.md",
+      "title": "Bajak Laut dan Kaus Bertuliskan \"Saya Bertahan dari Serangan Bajak Laut dan Hanya Mendapatkan Kaus Ini\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.380226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-baju-baru.md",
+      "title": "Suvenir Wisata dan Baju Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.381315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-baju-bekas.md",
+      "title": "Perjalanan Baju Bekas di Tangan Raja Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.381315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-baju-hazmat.md",
+      "title": "Suvenir Paling Aman di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.382361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-bakso.md",
+      "title": "Suvenir Bakso Abadi dan Misteri Pelanggan Kehilangan Gigi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.382817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-balsem-gosok.md",
+      "title": "Misteri di Toko Suvenir Pinggir Jalan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.382817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-banjir.md",
+      "title": "Banjir Besar dan Bisnis Miniatur",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.383820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Petualangan Satu Set Magnet Kulkas Berbentuk Alpukat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.383820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-barang-retro.md",
+      "title": "Misteri Mesin Ketik dan Patung Miniatur dari Liburan Bencana",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.384855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-barang-teraneh-yang-dijual-online.md",
+      "title": "Kisah Lelang Gading Alpaka yang Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.384855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bayangan.md",
+      "title": "Keajaiban Bayangan yang Tidak Terjual di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.385740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum dan Suvenir Paling Dicari di Balik Gunung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.385740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bekal-makanan.md",
+      "title": "Misteri Nasi Bungkus dan Toko Suvenir Teraneh di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.386743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bekal-piknik.md",
+      "title": "Piknik yang Tertunda Karena Sendok Bersejarah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.386743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-belalang.md",
+      "title": "Suvenir Belalang dan Misteri Toko Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.387552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-belanja-bulanan.md",
+      "title": "Perjalanan Belanja Bulanan yang Berakhir dengan Koleksi Suvenir Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.387552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-benda-luar-angkasa-supermassive.md",
+      "title": "Toko Suvenir Terbesar di Alam Semesta dan Lubang Hitam Kecil yang Tidak Sengaja",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.387552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-berenang.md",
+      "title": "Suvenir Wisata Paling Aneh dan Kolam Renang Terlarang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.388860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-berita-dunia.md",
+      "title": "Misteri Magnet Kulkas dan Konferensi Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.389397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-berjalan-mundur.md",
+      "title": "Petualangan Mundur di Toko Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.389397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-berkedip.md",
+      "title": "Suvenir Wisata yang Membuat Berkedip Menjadi Tren Baru",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.390399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-berkemah.md",
+      "title": "Petualangan Kopi Sachet dalam Tenda",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.390399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-berkeringat.md",
+      "title": "Ketika Suvenir Menjadi Masalah Keringat Nasional",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.391236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-berlari.md",
+      "title": "Suvenir Wisata dan Kegilaan Lomba Lari yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.391236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-bernyanyi.md",
+      "title": "Lagu Suvenir dan Misteri Kerusakan Harmoni",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.392238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bersih-bersih-mingguan.md",
+      "title": "Suvenir, Pel dan Konspirasi Mingguan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.392238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bersin.md",
+      "title": "Toko Suvenir Paling Ajaib di Dunia (bukan karena sihir)",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.392238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-beruang.md",
+      "title": "Beruang Suvenir dan Misteri Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.393551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bicara-cepat.md",
+      "title": "Suvenir yang Mengubah Takdir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.393551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-bintang-jatuh.md",
+      "title": "Suvenir yang Tidak Sebaik Bintang Jatuh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.393551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bintang-laut.md",
+      "title": "Misteri Bintang Laut dan Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.394812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-biografi.md",
+      "title": "Memoar Orang Penting dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.395282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bioluminescence.md",
+      "title": "Toko Cinderamata Cahaya Ajaib dan Misteri Kalung Berkilau",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.395282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-biskuit.md",
+      "title": "Misteri Biskuit dan Suvenir yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.396285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bisnis-kripto-abal-abal.md",
+      "title": "Mata Uang Koin Khas Gunung Sumbing",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.396285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bola-plastik.md",
+      "title": "Misteri Bola Plastik di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.398589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-bonus-pembelian.md",
+      "title": "Misteri Suvenir Bonus yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.398589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-buah-ara.md",
+      "title": "Suvenir Buah Ara dari Desa Tak Ada Angin",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.399790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-buah-labu.md",
+      "title": "Labu dan Bisnis Suvenir Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.400793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-buah-segar.md",
+      "title": "Petualangan Kismis dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.400793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-budaya-amerika-americana.md",
+      "title": "Petualangan Kaos Bergambar Elvis di Kota Tanpa Elvis",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.401793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-budaya-jepang.md",
+      "title": "Misteri Magnet Kulkas Samurai Modern",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.401793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-budaya-mesir-kuno.md",
+      "title": "Misteri Gelang Anubis di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.401793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-budaya-mesopotamia-kuno.md",
+      "title": "Festival Diskon Babel dan Misteri Cangkir Gilgamesh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.403121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-budaya-viking.md",
+      "title": "Pasar Suvenir dan Helm Viking yang Membahayakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.403121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Rahasia Menangani Suvenir Wisata yang Berbahaya",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.404123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-bulan-purnama.md",
+      "title": "Suvenir Bulan dan Misteri di Bawah Purnama",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.405163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-burung-bangau.md",
+      "title": "Misteri Suvenir Bangau yang Tidak Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.405163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-burung-merak.md",
+      "title": "Misteri Merak di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.406165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-burung-merpati-pos.md",
+      "title": "Kejayaan Merpati Pos di Era Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.406165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-burung-pemakan-bangkai.md",
+      "title": "Turisme dan Burung Pemakan Bangkai: Sebuah Kisah tentang Oleh-oleh yang Terbang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.406165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-burung-unta.md",
+      "title": "Misteri Suvenir Burung Unta di Toko Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.407480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-cabai.md",
+      "title": "Misteri Cabai dan Magnet Kulkas Berbentuk Gajah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.407480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-catatan-kecil.md",
+      "title": "Misteri Magnet Kulkas dan Catatan Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.408482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-cegukan.md",
+      "title": "Misteri Cegukan Abadi dan Suvenir yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.408482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ketika Suvenir Wisata Mengungkap Rahasia Keluarga Hobbit",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.408482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-cerita-pendek.md",
+      "title": "Rahasia Magnet Kulkas di Toko Suvenir Pinggir Jalan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.409821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-cerobong-asap.md",
+      "title": "Suvenir Cerobong Asap dan Wisata yang Menyesatkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.410162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Wagyu dan Magnet Kulkas Bersertifikat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.410162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-danau.md",
+      "title": "Misteri Suvenir Danau yang Menggerutu dalam Diam",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.411164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-daur-ulang.md",
+      "title": "Krisis Magnet Kulkas dan Revolusi Luar Biasa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.411164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-desain-font.md",
+      "title": "Misteri Font Terlarang di Kios Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.412164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-desain-logo.md",
+      "title": "Logo dan Suvenir yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.412688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-dinding-tembok.md",
+      "title": "Suvenir Misterius yang Mengubah Pandangan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.412688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-donasisumbangan.md",
+      "title": "Pameran Suvenir dan Skandal Mesin Donasi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.412688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-dosen-filsafat.md",
+      "title": "Suvenir Logika dari Toko Filosofis Pak Jono",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.413690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-drama-berseri.md",
+      "title": "Misteri Magnet Kulkas yang Berbahaya",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.414468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-drama-sekolah.md",
+      "title": "Suvenir Misterius dan Perjuangan Drama Sekolah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.414468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-drum-alat-musik.md",
+      "title": "Misteri Drum Wisata dari Kayu Pohon Langka",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.414468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-ekonomi-global.md",
+      "title": "Suvenir Misterius yang Menyelamatkan Ekonomi Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.415470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.415470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-es-krim.md",
+      "title": "Misteri Es Krim yang Tidak Pernah Mencair",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.416734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-es-teh.md",
+      "title": "Teh Manis dan Magnet Kulkas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.416734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-etalase-toko.md",
+      "title": "Toko Souvenir yang Tidak Pernah Kehilangan Pelanggan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.417740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-fairytaledongeng.md",
+      "title": "Toko Suvenir yang Menjual Sepatu Kaca",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.418266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-fans-club.md",
+      "title": "Klub Pengoleksi Magnet Kulkas dan Misteri Kaos Bertanda Tangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.418266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-fenomena-pasang-surut.md",
+      "title": "Gelombang Misterius dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.419267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-film-berbiaya-murah.md",
+      "title": "Suvenir Misterius dan Film Berbiaya Receh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.419267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-film-kartun.md",
+      "title": "Misteri Suvenir yang Hilang di Toko Animasi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.419267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-firaun-mesir.md",
+      "title": "Misteri Firaun dan Magnet Kulkas Termahal di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.420615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-fosil.md",
+      "title": "Fosil Kunyah-Kunyah dan Toko Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.420615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-funitur-jenis-baru.md",
+      "title": "Sofa Suvenir dan Pemantik Kenangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.421647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-galaksi-bintang.md",
+      "title": "Toko Suvenir yang Menjual Galaksi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.421647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-game-komputer.md",
+      "title": "Misteri Besar di Toko Suvenir Virtual",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.421647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gang-kecil.md",
+      "title": "Gang Misteri dan Teror Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.423012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-garam-himalaya.md",
+      "title": "Misteri di Balik Souvenir Garam Himalaya Paling Dicari",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.423012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gas-mulia.md",
+      "title": "Gas Mulia di Toko Suvenir Pak Asman",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.424208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gaun-malam.md",
+      "title": "Gaun Malam Bertemakan Menara Pisa dan Kegilaan Souvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.424208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gaya-hidup-alternatif.md",
+      "title": "Suvenir Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.425210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gaya-potongan-rambut.md",
+      "title": "Memotong Rambut dan Harapan di Toko Suvenir Pinggir Jalan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.425210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gedung-bertingkat.md",
+      "title": "Suvenir Wisata dan Gedung Bertingkat: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.425210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gelembung-sabun.md",
+      "title": "Toko Suvenir Gelembung Sabun yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.426511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-geografi.md",
+      "title": "Geografi dan Misteri Magnetis Miniatur Menara Pisa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.426511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gerakan-lambat.md",
+      "title": "Suvenir Wisata yang Bergerak Lambat Seperti Siput",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.426511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gerhana-bulan.md",
+      "title": "Misteri Suvenir Bulan Total",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.427812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gerimis.md",
+      "title": "Gerimis di Toko Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.428330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gitar.md",
+      "title": "Toko Suvenir dan Misteri Gitar yang Selalu Hilang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.428330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-golf-atau-olahraga-mahal-lain.md",
+      "title": "Golf dan Suvenir di Tengah Kekacauan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.429332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-gosip-selebriti.md",
+      "title": "Magnet Kulkas dan Skandal Kolam Renang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.429332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-gunung-berapi.md",
+      "title": "Misteri Magnet Kulkas Gunung Berapi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.429332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-halilintar.md",
+      "title": "Petir Sebagai Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.430722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-halte-bus.md",
+      "title": "Misteri Halte dan Suvenir yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.430722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-hantu.md",
+      "title": "Toko Suvenir yang Tidak Pernah Tutup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.430722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-harapan.md",
+      "title": "Suvenir Harapan dan Misteri Koper Kosong",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.432101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-harmonika.md",
+      "title": "Suvenir yang Mengubah Hidup dan Harmonika di Pasar Pinggir Laut",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.432101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-harta-karun.md",
+      "title": "Petualangan Lukisan Magnet dan Harta Karun Tersembunyi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.433103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-helm.md",
+      "title": "Helm Suvenir dan Misteri Wisatawan yang Hilang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.433103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-hewan-purba.md",
+      "title": "Jasa Wisata Fosil Dinosaurus dan Miniatur Paha Ayam yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.433862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-hujan-es.md",
+      "title": "Malam Ketika Suvenir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.434350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-hukum-fisika.md",
+      "title": "Hukum Fisika dan Suvenir Magnetik Pulau Paling Ajaib di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.434350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf Baru di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.435353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-hutan-lebat.md",
+      "title": "Misteri Magnet Hutan dan Turis yang Bingung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.435353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-hutan-yang-lebat.md",
+      "title": "Misteri Magnet Kulkas dan Hutan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.436453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ikan-asin.md",
+      "title": "Ikan Asin dan Suvenir yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.436453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ikan-hias.md",
+      "title": "Misteri Akuarium dan Magnet Kulkas Mewah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.437392+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-ikan-hiu.md",
+      "title": "Toko Suvenir dan Misteri Resep Rahasia Sirip Hiu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.437392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ikan-mas.md",
+      "title": "Festival Suvenir dan Misteri Ikan Mas Raksasa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.438307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-isi-dompet.md",
+      "title": "Dompet yang Menghilang di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.438307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-isi-kulkas.md",
+      "title": "Misteri Magnet Kulkas dan Rahasia Dunia Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.439310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-isyarat-tangan.md",
+      "title": "Toko Suvenir dan Kode Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.439310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-iuran-warga.md",
+      "title": "Desa Suvenir yang Mengubah Iuran Warga Menjadi Seni Marketing",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.439310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-jalan-buntu.md",
+      "title": "Toko Suvenir yang Tak Pernah Keluar dari Jalan Buntu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.440700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-jasa-pencucian.md",
+      "title": "Pembersih Suvenir dan Misteri Aroma yang Tak Terhapuskan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.440700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.441700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-joged-dangdut.md",
+      "title": "Joged Dangdut dan Suvenir Misterius di Pasar Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.441700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-junk-food.md",
+      "title": "Kios Suvenir dan Burger Terindah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.441700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kabut-tebal.md",
+      "title": "Misteri Suvenir yang Hilang di Tengah Kabut",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.443064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kacamata-baca.md",
+      "title": "Misteri Suvenir dan Kacamata Baca di Tepi Pantai Sebelah Timur",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.443064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kacamata.md",
+      "title": "Misteri Kacamata Turis dan Suvenir yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.443064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kaligrafi.md",
+      "title": "Rahasia Sablon Magnet Kulkas Bertulisan Kaligrafi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.444509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kamus.md",
+      "title": "Kamus yang Menyelamatkan Ekonomi Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.444509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kantin-sekolah.md",
+      "title": "Misteri Magnet Kulkas dan Nasi Goreng Kantin",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.444509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kantong-baju.md",
+      "title": "Kantong Baju dan Misteri Suvenir Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.445902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kapal-karam.md",
+      "title": "Toko Suvenir Kapal Karam yang Tidak Pernah Karam",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.445902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kapal-pesiar.md",
+      "title": "Skandal Magnetik di Kapal Pesiar",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.446852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kapal-selam.md",
+      "title": "Misteri Magnet Kapal Selam dan Toko Suvenir Terdalam Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.446852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-karakter-NPC.md",
+      "title": "Suvenir Misterius dan Pria Bernama Pak Darmin",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.447854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kaset-pita.md",
+      "title": "Suvenir Merdu yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.448179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-keadaan-distopia.md",
+      "title": "Diskon Akhir Zaman di Toko Oleh-Oleh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.448895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-keadaan-utopia.md",
+      "title": "Utopia di Toko Suvenir yang Tak Pernah Kehabisan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.448895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kebahagiaan.md",
+      "title": "Kebahagiaan dalam Gantungan Kunci Bebek",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.449906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kebijakan-pajak-baru.md",
+      "title": "Pajak Berlapis dan Magnet Kulkas Berbahaya",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.449906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kebingungan.md",
+      "title": "Misteri Magnet Kulkas yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.449906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kebosanan.md",
+      "title": "Wisata Magnet Kulkas dan Rencana Melarikan Diri",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.451249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kebun-sayur.md",
+      "title": "Kebun Sayur yang Menjual Kenangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.451716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kecambah.md",
+      "title": "Misteri Kecambah di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.451716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kedinginan.md",
+      "title": "Bisnis Suvenir Dingin yang Membekukan Akal",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.452643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kegalauan.md",
+      "title": "Bisnis Kecil Penuh Kegalauan di Kota Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.453144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Pasir Berhadiah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.453144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kehabisan-persediaan.md",
+      "title": "Toko Pernak-Pernik yang Menjual Harapan Kosong",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.454086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kehausan.md",
+      "title": "Petualangan Botol Kering di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.454086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kehidupan-santai.md",
+      "title": "Sebuah Toko Suvenir dan Misteri Sandal Jempol Berlubang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.454086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kekenyangan.md",
+      "title": "Turis yang Terjebak di Toko Suvenir Terkutuk",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.455252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kelaparan.md",
+      "title": "Suvenir yang Mengenyangkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.455927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kelelawar.md",
+      "title": "Suvenir Kelelawar Terakhir di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.455927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang Suvenir dengan Ambisi Global",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.456861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kendang-alat-musik.md",
+      "title": "Misteri Kendang Bercorak Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.456861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kepanasan.md",
+      "title": "Suvenir Kepanasan dan Kebenaran yang Tidak Ingin Anda Ketahui",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.457864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kepiting.md",
+      "title": "Kepiting, Suvenir, dan Rahasia Pasir Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.457864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang Emas di Toko Suvenir Pinggir Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.457864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-keripik.md",
+      "title": "Misteri Keripik dan Suvenir yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.459134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kerupuk.md",
+      "title": "Kerupuk Paling Dicari di Planet Ini",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.460171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kesepian.md",
+      "title": "Suvenir Menyedihkan yang Mengendalikan Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.460171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kisah-petualangan.md",
+      "title": "Suvenir Misterius dan Pria dengan Peta yang Salah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.461134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kliping-berita.md",
+      "title": "Misteri Magnet Kulkas dan Kliping Berita",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.462351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-koboi.md",
+      "title": "Suvenir Koboi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.463362+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Suvenir yang Terlalu Berarti",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.463362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kombinasi-warna.md",
+      "title": "Suvenir Biru Tua dan Rahasia di Balik Warna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.464487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-komputer-kuantum.md",
+      "title": "Komputer Kuantum dan Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.465808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kopi-instan.md",
+      "title": "Kopi Instan dan Suvenir Misterius di Desa Wisata Gempol",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.465808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kosmetik.md",
+      "title": "Rahasia di Balik Lipstik Bertema Menara Pisa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.466859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kota-bawah-tanah.md",
+      "title": "Misteri Suvenir dan Labirin Bawah Tanah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.466859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kriteria-barang-mewah.md",
+      "title": "Kasus Misterius Suvenir Bertarif Sultan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.467861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kuda-terbang.md",
+      "title": "Pengelola Toko Suvenir dan Kuda Terbang yang Malang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.467861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kuliner-ekstrim.md",
+      "title": "Restoran Satu Gigit dan Toko Suvenir Paling Menyesal di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.467861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.469330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-kura-kura.md",
+      "title": "Misteri Kura-Kura di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.469883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-kursi-yg-nyaman.md",
+      "title": "Kursi Paling Nyaman di Dunia yang Hampir Kehilangan Identitasnya",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.469883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lagu-pengantar-tidur.md",
+      "title": "Suvenir Tidur Nyenyak: Misteri Antara Magnet Kulkas dan Lullaby",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.470870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lampu-hemat-energi.md",
+      "title": "Strategi Bisnis Lampu Hemat Energi Bertaraf Internasional",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.471420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lapangan-kosong.md",
+      "title": "Misteri Suvenir yang Tidak Terlihat di Lapangan Kosong",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.471913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-lauk-pauk.md",
+      "title": "Koper Ajaib dan Misteri Sambal Matah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.471913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-laut-dalam.md",
+      "title": "Festival Cangkir Laut Dalam dan Misteri Kuda Laut Mini",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.472915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lelucon.md",
+      "title": "Suvenir Wisata dan Kode Rahasia yang Menggelikan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.472915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-lemari-besi.md",
+      "title": "Misteri Suvenir dan Lemari Besi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.472915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-libur-panjang.md",
+      "title": "Suvenir Rahasia dan Libur Panjang yang Tak Bisa Selesai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.474180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-lorong-bawah-tanah.md",
+      "title": "Misteri Suvenir yang Tak Terjual",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.474180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lukisan-abstrak.md",
+      "title": "Misteri Suvenir Berwajah Lempeng",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.474180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lukisan-gua.md",
+      "title": "Misteri Seni Kuno dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.475539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Souvenir Misterius: Sebuah Petualangan di Toko Pinggir Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.475539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-lupa.md",
+      "title": "Misteri Magnet Kulkas dan Lupa Kolektif",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.476768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-makan.md",
+      "title": "Piring Kenangan dan Nasi Goreng Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.477775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-makanan-fermentasi.md",
+      "title": "Oleh-Oleh Ajaib dan Rahasia Fermentasi Ibu Sarti",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.477775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-mandi.md",
+      "title": "Suvenir Wisata dan Rahasia Sabun Hotel",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.478778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-manusia-masa-depan.md",
+      "title": "Pameran Suvenir Wisata Termahal di Alam Semesta",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.478778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-manusia-purba.md",
+      "title": "Fosil, Batu, dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.479943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-marketing.md",
+      "title": "Strategi Pemasaran Mug Khayalan di Desa Tanpa Daya Tarik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.479943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-martabak.md",
+      "title": "Suvenir Misterius dan Martabak yang Mengubah Nasib",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.480944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-mata-uang-kuno.md",
+      "title": "Misteri Koin Kuno di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.480944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-matahari-terbenam.md",
+      "title": "Suvenir Matahari Terbenam Terakhir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.481720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-matahari-terbit.md",
+      "title": "Matahari Terbit, Suvenir, dan Misteri Keramik Kucing",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.481720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-matematika.md",
+      "title": "Toko Suvenir dan Rahasia Akar Kuadrat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.482781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-memasak.md",
+      "title": "Restoran oleh-oleh yang hanya buka saat bulan tanggal ganjil",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.482781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-membaca-terbalik.md",
+      "title": "Wisata, Suvenir, dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.482781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-membaca.md",
+      "title": "Toko Suvenir yang Hampir Membaca Pikiran",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.483968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-mengantuk.md",
+      "title": "Bisnis Mengantuk dan Suvenir yang Tak Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.483968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-mengetik.md",
+      "title": "Suvenir Misterius dan Kursus Mengetik Cepat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.484970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-menguap-ngantuk.md",
+      "title": "Toko Suvenir yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.485311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-mental-baja.md",
+      "title": "Suvenir dan Mental Baja: Perjalanan yang Menantang Logika",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.485311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-mikroskop.md",
+      "title": "Misteri Mikroskop dan Piring Hias Bertuliskan \"Aku Pernah ke Malang, Kamu Kapan?\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.486312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-mimpi-buruk.md",
+      "title": "Suvenir Misterius dan Mimpi Buruk yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.486312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-mimpi.md",
+      "title": "Suvenir Misterius dan Mesin Mimpi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.486312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-miniatur-hewan-plastik.md",
+      "title": "Misteri Suvenir yang Tak Terduga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.487642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-minuman-non-alkohol.md",
+      "title": "Festival Teh Gelas dan Boneka Kaktus",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.487642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-minuman-soda.md",
+      "title": "Wisata Soda dan Misteri Suvenir Berbuih",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.487642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-minyak-angin.md",
+      "title": "Aroma Suvenir dan Logika yang Terpeleset",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.488642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Misteri Suvenir Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.489309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-msg-monosodium-glutamat.md",
+      "title": "Petualangan Paket Oleh-Oleh Yang Berasa Umami",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.489786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-mumi-mesir.md",
+      "title": "Misteri Suvenir Firaun dan Kutukan Cendera Mata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.489786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-musik-instrumental.md",
+      "title": "Orkestra Souvenir yang Menimbulkan Kekacauan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.490788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-musim-gugur.md",
+      "title": "Musim Gugur dan Misteri Magnet Kulkas Berbentuk Daun Maple",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.490788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-nada-musik.md",
+      "title": "Misteri Nada Suvenir di Toko Antah Berantah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.492063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-nafsu-makan.md",
+      "title": "Suvenir Rasa Sempurna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.492520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-nasi.md",
+      "title": "Misteri Nasi yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.492520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-naskah-kuno.md",
+      "title": "Keajaiban Magnet Kulkas dan Misteri Naskah Purba",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.492520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-nelayan.md",
+      "title": "Strategi Luar Biasa Nelayan dan Suvenir Aneh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.493857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-nostalgia.md",
+      "title": "Misteri Suvenir yang Tak Pernah Dibeli",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.493857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-novel-klasik.md",
+      "title": "Jejak Misterius di Toko Suvenir yang Membaca Jane Austen",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.494859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-obat-batuk-sirup.md",
+      "title": "Ketika Sirup Batuk Menjadi Suvenir Paling Dicari",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.494859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-obat-nyamuk.md",
+      "title": "Festival Obat Nyamuk dan Suvenir Pendekar",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.494859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-olahraga-tinju.md",
+      "title": "Petualangan Tangan Kosong dan Tumbler Bertinju",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.496214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-otak-yang-cerdas.md",
+      "title": "Misteri Magnet Kulkas dan Kompetisi Otak Jenius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.496214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Siput dan Magnet Kulkas Termahal",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.496214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-papan-reklame.md",
+      "title": "Misteri Papan Reklame dan Suvenir yang Tak Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.497557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-paracetamol.md",
+      "title": "Suvenir Wisata dan Konspirasi Paracetamol Terbesar di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.497557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pasar-tradisional.md",
+      "title": "Suvenir Misterius dan Pasar yang Penuh Rahasia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.498367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pedang-plastik.md",
+      "title": "Pedang Plastik Raja Arthur dan Misteri Suvenir yang Hilang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.498367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pejalan-kaki.md",
+      "title": "Misteri Suvenir dan Pejalan Kaki yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.499368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pelangi-sore.md",
+      "title": "Pemandu Wisata dan Misteri Pelangi Tiga Warna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.499368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pembaca-berita.md",
+      "title": "Suvenir Misterius dan Pembaca Berita yang Tak Terkendali",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.499368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-penemuan-bersejarah.md",
+      "title": "Misteri Suvenir dan Fosil Palsu di Tepi Danau Glinggok",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.500620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pengetahuan-trivia.md",
+      "title": "Suvenir Misterius dan Fakta Trivia yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.500620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-penggemukan-ternak.md",
+      "title": "Suvenir Wisata dan Sapi yang Berpikir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.500620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-penghuni-apartemen.md",
+      "title": "Kebun Miniatur dan Misteri Apartemen Lantai Tiga",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.502218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-penghuni-gua.md",
+      "title": "Penghuni Gua yang Berbisnis Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.502218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-penjual-kaki-lima.md",
+      "title": "Misteri Suvenir Pisang Bertopi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.502218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-penyakit-karangan.md",
+      "title": "Suvenir Misterius dan Sindrom Pulau Tropis",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.503597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-penyu.md",
+      "title": "Misteri Penyu Porselen dan Pabrik Suvenir Pantai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.503597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-perang-makanan.md",
+      "title": "Perang Gorengan dan Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.504623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perayaan-tahun-baru.md",
+      "title": "Festival Tahun Baru dan Kunci Pas Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.504623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perbaikan-jalan.md",
+      "title": "Kios Suvenir dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.504623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perbaikan-rumah.md",
+      "title": "Renovasi Kacau dan Magnet Kulkas Kutukan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.505997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-percabangan-jalan-yang-membingungkan.md",
+      "title": "Suvenir Misterius dan Jalan yang Mengecoh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.505997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perikanan.md",
+      "title": "Ketika Ikan dan Gantungan Kunci Bertemu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.506991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perisa-makanan-buatan.md",
+      "title": "Aroma Liburan dalam Sebuah Botol",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.506991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perjalaman-antariksa.md",
+      "title": "Suvenir Berharga dari Planet yang Lupa Diri",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.507993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perjalanan-darat.md",
+      "title": "Perjalanan Suvenir dan Misteri Kunci Gembok",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.507993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-perjalanan-laut.md",
+      "title": "Misteri Magnet Kulkas dan Kapal Pesiar yang Terlalu Mewah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.507993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-perjalanan-udara.md",
+      "title": "Turbulensi Suvenir dan Maskapai Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.509251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-permainan-kartu.md",
+      "title": "Misteri Kartu Pos dan Keajaiban Permainan Kartu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.509251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-permainan-sulap.md",
+      "title": "Misteri Topi Wisata dan Tikus Sulap yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.510122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-permainan-ular-tangga.md",
+      "title": "Wisatawan di Negeri Tangga dan Ular",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.510653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-permen-coklat.md",
+      "title": "Misteri Coklat di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.510653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-permen-rasa-baru.md",
+      "title": "Misteri Rasa dan Saku Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.511570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-persaingan-antar-kementrian.md",
+      "title": "Perang Suvenir Nasional",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.511570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan di Toko Suvenir Genetik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.511570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kaktus Buah Naga dari Toko Suvenir Teraneh di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.513007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pesawat-antik.md",
+      "title": "Suvenir Paling Dibenci di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.513007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pesta-tidak-jelas.md",
+      "title": "Suvenir Misterius dan Pesta yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.513007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-peta-dunia.md",
+      "title": "Peta Dunia yang Salah Cetak dan Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.514506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-petir-menyambar.md",
+      "title": "Hujan Petir dan Magnet Kulkas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.515010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-piano.md",
+      "title": "Misteri Suvenir Piano di Bukit Kenangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.515738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pikiran.md",
+      "title": "Misteri Magnet Kulkas yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.515738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pintu-gerbang.md",
+      "title": "Suvenir Misterius di Bawah Pintu Gerbang Kota",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.516651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-piring-terbang.md",
+      "title": "Piring Terbang yang Tersesat di Toko Oleh-Oleh Pinggir Jalan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.516651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pisau.md",
+      "title": "Pisau yang Mengubah Hidup di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.516651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pistol-air.md",
+      "title": "Pistol Air dan Misteri Suvenir Terlaris",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.518066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pizza.md",
+      "title": "Kenapa Pizza Berbentuk Menara Pisa Bisa Menjadi Masalah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.518066+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-plester-luka.md",
+      "title": "Plester Luka Berlogo Menara Eiffel dan Misteri Turis Senja",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.519076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-pohon-tertinggi.md",
+      "title": "Misteri Pohon Tertinggi dan Suvenir yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.519494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-politik-nasional.md",
+      "title": "Suvenir yang Mengguncang Negeri",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.519494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pomade.md",
+      "title": "Misteri Pomade dan Magnet Kulkas Termegah di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.520496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-poster-pengumuman.md",
+      "title": "Misteri Poster dan Suvenir yang Tak Diinginkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.520496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-printer-makanan-3D.md",
+      "title": "Souvenir yang Bisa Dimakan dan Tidak Pernah Dimakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.520496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-procrastination.md",
+      "title": "Toko Suvenir yang Membekukan Waktu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.521988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-protein-shake.md",
+      "title": "Toko Suvenir Protein Shake Pak Badrun",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.521988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-pupuk-kandang.md",
+      "title": "Bisnis Souvenir dan Pupuk: Kisah Tak Terduga dari Desa Aroma Bahagia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.521988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-putri-duyung.md",
+      "title": "Misteri Magnet Kulkas Putri Duyung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.523410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rakit.md",
+      "title": "Rakit Suvenir dan Kesalahan Promosi yang Fatal",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.523410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rambu-lalu-lintas-baru.md",
+      "title": "Suvenir Ajaib dan Rambu Lalu Lintas yang Membingungkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.524357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.524877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ramuan-minuman.md",
+      "title": "Souvenir Misterius dan Ramuan Terlarang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.524877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-ransum-makanan.md",
+      "title": "Misteri Suvenir Kering dan Daging Kaleng",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.525967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rasa-malas.md",
+      "title": "Pemandangan Magnet Kulkas dan Filosofi Malas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.525967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rasa-penasaran.md",
+      "title": "Misteri Magnet Kulkas Berharga Fantastis",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.525967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rasi-bintang.md",
+      "title": "Misteri Gelang Rasi Bintang di Toko Oleh-Oleh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.527221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rawa-yang-seram.md",
+      "title": "Suvenir Misterius dan Rawa Penuh Intrik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.527221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rejeki-nomplok.md",
+      "title": "Suvenir Misterius dan Rejeki yang Tiba-Tiba",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.528529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-reklamasi-pantai.md",
+      "title": "Pasir dalam Botol dan Konspirasi Reklamasi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.528529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rempah-rempah.md",
+      "title": "Di Balik Aroma Kunyit: Kisah Satu Suvenir yang Mengecoh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.529304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rental-kendaraan-aneh.md",
+      "title": "Misteri Suvenir di Rental Kendaraan Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.529304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Magnet Kulkas yang Ambisius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.530305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-restoran.md",
+      "title": "Suvenir yang Terlalu Lezat untuk Dibawa Pulang",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.530655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-ribuan-akun-gmail.md",
+      "title": "Wisatawan, Suvenir, dan Persekutuan Gmail",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.530655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-robot.md",
+      "title": "Robot Suvenir yang Sangat Tidak Berguna",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.531657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-rumah-kosong.md",
+      "title": "Misteri Suvenir Bertuah di Rumah Kosong",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.531657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-rusa.md",
+      "title": "Rusa dan Suvenir yang Menyelamatkan Pariwisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.531657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sambal-pedas.md",
+      "title": "Sambal Pedas dan Misteri Suvenir Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.533039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Mug dengan Tulisan \"Aku ke Kyoto dan Hanya Ini yang Aku Dapatkan\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.533039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sarung-tangan.md",
+      "title": "Sarung Tangan dan Suvenir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.533039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-science-fiction.md",
+      "title": "Suvenir Wisata yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.534336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sejarah.md",
+      "title": "Misteri Magnet Kulkas Kerajaan Majapahit",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.534336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Kegelapan dan Suvenir Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.535338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-selfie.md",
+      "title": "Petualangan Kamera Paling Memalukan di Taman Wisata Nasional",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.535338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-semak-belukar.md",
+      "title": "Misteri Suvenir dan Semak Belukar yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.535338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-semboyan-perusahaan.md",
+      "title": "Suvenir yang Mengubah Hidup (Tapi Tidak dengan Cara yang Anda Harapkan)",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.536728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-senapan-mainan.md",
+      "title": "Peran Senapan Mainan dalam Perang Suvenir di Kota Kecil",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.536728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-seniman-jalanan.md",
+      "title": "Misteri Suvenir yang Tidak Pernah Dijual",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.536728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.537730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sepatu-roda.md",
+      "title": "Suvenir Wisata dan Sepatu Roda dalam Konferensi Dunia yang Aneh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.537730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sepeda-onthel.md",
+      "title": "Suvenir Misterius dan Sepeda Onthel yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.539054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-serangan-hama.md",
+      "title": "Pemandu Wisata, Gantungan Kunci, dan Invasi Belalang Super",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.539054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-serangga.md",
+      "title": "Misteri Magnet Kulkas dan Koloni Kumbang Tropis",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.539908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-siaran-radio.md",
+      "title": "Suvenir Misterius dan Radio FM 99.9",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.540389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sinar-laser.md",
+      "title": "Misteri Toko Suvenir dan Laser yang Menyala Sendiri",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.540389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-singkongubi.md",
+      "title": "Pusat Oleh-Oleh Singkong Suci dan Ubi Berkah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.541391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sinyal-asap.md",
+      "title": "Misteri Suvenir dan Sinyal Asap yang Salah Paham",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.541391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sirkus.md",
+      "title": "Suvenir Misterius dan Sirkus Paling Tidak Logis di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.542471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sistem-operasi-DOS.md",
+      "title": "Suvenir Digital DOS dan Misteri Toko Oleh-Oleh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.542883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Magnet Kulkas yang Berujung Malapetaka",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.542883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-skripsi-mahasiswa.md",
+      "title": "Suvenir Misterius dan Skripsi yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.543885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-soto-jenis-baru.md",
+      "title": "Petualangan Soto dan Suvenir Istimewa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.543885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sound-effects.md",
+      "title": "Suvenir Wisata yang Mengguncang Dunia Akustik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.544661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-spidol-warna.md",
+      "title": "Ketika Suvenir dan Spidol Mengubah Sejarah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.544661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Suvenir yang Tidak Terlihat",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.545663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suvenir Tapak Gajah di Pusat Oleh-Oleh Desa Tujuh Belas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.545663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-suara-bising.md",
+      "title": "Suvenir Berisik dan Misteri Mesin Pengupas Jagung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.545663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-suara-jangkrik.md",
+      "title": "Misteri Jangkrik dan Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.546968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sumber-energi.md",
+      "title": "Revolusi Energi dari Kaos Bertuliskan \"Aku ke Bali dan Hanya Dapat Kaos Ini\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.546968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-sumpit.md",
+      "title": "Misteri Suvenir Sumpit Emas di Pasar Kenangan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.546968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sungai.md",
+      "title": "Misteri Suvenir Sungai dan Keajaiban Plastik",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.548296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-sunyi-senyap.md",
+      "title": "Misteri Jam Pasir Senyap di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.548296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-supermarket.md",
+      "title": "Toko Suvenir dan Supermarket Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.549242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-supernova-bintang.md",
+      "title": "Suvenir Kosmik dan Supernova yang Nyaris",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.549791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-surat-dalam-botol.md",
+      "title": "Botol Ajaib di Toko Suvenir Pinggir Jalan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.549791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-surplus-panen.md",
+      "title": "Petualangan Suvenir Kentang: Ketika Panen Berlimpah Menjadi Bencana Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.549791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-taman-bunga-liar.md",
+      "title": "Misteri Keajaiban Taman Bunga Liar dan Suvenir Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.550972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-tambak-ikan.md",
+      "title": "Suvenir Paling Dicari di Tambak Ikan Susilo",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.550972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tanaman-karnivora.md",
+      "title": "Toko Suvenir dan Rahasia Tanaman Pemakan Kartu Kredit",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.552257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tanaman-langka.md",
+      "title": "Misteri Tanaman Langka dan Suvenir Beberapa Gram Pasir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.552257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Wisata Flora dan Misteri Tanaman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.553669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tanda-baca-tambahan.md",
+      "title": "Toko Suvenir dan Tanda Seru yang Mengubah Hidup",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.553669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tanda-tangan.md",
+      "title": "Suvenir Tanda Tangan Paling Dicari di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.554671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tarian-hujan.md",
+      "title": "Kejadian Aneh di Toko Suvenir dan Sang Penari Hujan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.554671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tas-belanja.md",
+      "title": "Tas Belanja dan Konspirasi Magnet Kulkas",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.554671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-tata-bahasa.md",
+      "title": "Kejutan Tanda Baca di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.556077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-teka-teki.md",
+      "title": "Misteri Magnet Kulkas yang Memusingkan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.556077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-telegram.md",
+      "title": "Telegram Rahasia dan Bisnis Suvenir yang Kacau",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.557079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-telepati.md",
+      "title": "Anehnya Suvenir dan Rahasia Telepati di Pasar Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.557816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-telur-mata-sapi.md",
+      "title": "Kios Telur Mata Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.557816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-tenaga-nuklir.md",
+      "title": "Koper Atom dan Stiker \"Salam dari PLTN!\"",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.558818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-teropong.md",
+      "title": "Teropong Misterius dan Suvenir yang Tak Terbeli",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.558818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tersandung.md",
+      "title": "Suvenir Misterius dan Tersandungnya Kebetulan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.559636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tidur.md",
+      "title": "Misteri Suvenir Tidur di Hotel Paling Nyaman",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.559636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-toko-buku-loak.md",
+      "title": "Petualangan Suvenir yang Tersesat di Toko Buku Loak",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.559636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tokoh-figuran.md",
+      "title": "Misteri Magnet Kulkas yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.561082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Suvenir Misterius",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.561082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-traktiran.md",
+      "title": "Tragedi Magnet Kulkas di Restoran Italia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.561082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-traktor.md",
+      "title": "Traktor Suvenir dan Keajaiban Ekonomi Desa",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.562085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-trenggiling.md",
+      "title": "Trenggiling dan Magnet Kulkas Termahal di Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.562786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-tulisan-sandi.md",
+      "title": "Misteri Terselubung di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.562786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-turis-dari-planet-lain.md",
+      "title": "Planet Suvenir dan Turis yang Bingung",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.563706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-udara-pegunungan.md",
+      "title": "Petualangan Suvenir Wisata yang Mengudara",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.563706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-ukiran-tangan.md",
+      "title": "Ukiran Tangan Misterius dan Krisis Identitas Souvenir Wisata",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.563706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-vampir.md",
+      "title": "Suvenir Penghisap Darah",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.565085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-vitamin-C.md",
+      "title": "Petualangan Jeruk yang Tak Terlupakan",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.565085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-waktu.md",
+      "title": "Jam Pasir dari Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.565085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-warung-pojok.md",
+      "title": "Misteri Warung Pojok dan Suvenir yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.566477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Suvenir Kunci Gigi dan Pria Serigala di Taman Nasional",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.566477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-wisata-alam.md",
+      "title": "Petualangan Rahasia di Toko Suvenir Gunung Merapi",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.567729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-wisata-kota.md",
+      "title": "Wisata Kota yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.567729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "suvenir-wisata-zebra.md",
+      "title": "Zebra di Toko Suvenir",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.568730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "suvenir-wisata-zombie.md",
+      "title": "Toko Suvenir Terakhir di Akhir Dunia",
+      "path": "chatgpt/benda/Suvenir Wisata/suvenir-wisata-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:02.568730+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1777,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1777,
+  "lastUpdated": "2025-05-09T03:24:17.753492+00:00"
+}

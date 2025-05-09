@@ -1,0 +1,3512 @@
+{
+  "name": "Kebosanan",
+  "path": "chatgpt/benda/Kebosanan",
+  "files": [
+    {
+      "name": "kebosanan-Ayam.md",
+      "title": "Konspirasi Ayam dan Klub Kebosanan Murni",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.847060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Balon-Udara.md",
+      "title": "Klub Balon Udara dan Misteri Kebosanan Tak Terpecahkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.847604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Ban-Bekas.md",
+      "title": "Klub Ban Bekas dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.848088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Bantal-Guling.md",
+      "title": "Operasi Kebosanan: Misi Bantal Guling",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.848572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Batu-Bata.md",
+      "title": "Strategi Pembangunan yang Terlalu Serius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.849048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Bawang-Putih.md",
+      "title": "Festival Bawang Putih dan Kebosanan Terbesar di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.849048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Bebek.md",
+      "title": "Kebosanan Bebek dan Komplotan Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.850211+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Beras.md",
+      "title": "Beras dan Kebosanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.850715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Botol-Kaca.md",
+      "title": "Botol Kaca dan Konspirasi Kebosanan Tingkat Tinggi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.851194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Buku-Catatan.md",
+      "title": "Buku Catatan dan Kebosanan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.851194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Bunga-Mawar.md",
+      "title": "Mawar, Kebosanan, dan Taman Penuh Masalah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.852082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Cendol.md",
+      "title": "Hari Kebosanan Nasional dan Fenomena Cendol Tanpa Akhir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.852627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Cermin.md",
+      "title": "Refleksi Kebosanan di Balik Cermin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.852627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Cokelat-Batangan.md",
+      "title": "Konspirasi Cokelat Batangan dan Klub Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.852627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Daftar-belanja.md",
+      "title": "Kebosanan Menjadi Seni Belanja yang Absurd",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.854052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Dasi-Kupu-kupu.md",
+      "title": "Klub Kebosanan dan Misteri Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.854052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Donat.md",
+      "title": "Donat dan Seni Bertahan Hidup dari Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.854052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Drama-Radio.md",
+      "title": "Penantian Abadi di Studio Radio yang Lupa Mati",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.855564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Ember-air.md",
+      "title": "Petualangan Ember Air di Desa Tanpa Rintik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.855564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Gamelan.md",
+      "title": "Kebosanan Luar Biasa dan Rahasia Gamelan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.856495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Gelas.md",
+      "title": "Gelas yang Membuat Kebosanan Menjadi Seni",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.856495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Gudang.md",
+      "title": "Gudang dan Kebosanan yang Melampaui Logika",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.857349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Halaman-rumah.md",
+      "title": "Revolusi Kebosanan di Halaman Belakang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.857862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Ikan-tuna.md",
+      "title": "Strategi Tuna dan Kebosanan di Kantor Suram",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.857862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Tidak Ada Ujungnya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.857862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Jam-Dinding.md",
+      "title": "Jam Dinding dan Kebosanan Tanpa Akhir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.857862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Jendela.md",
+      "title": "Petualangan Jendela dan Seorang Lelaki yang Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.859353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Jeruk.md",
+      "title": "Jeruk, Kebosanan, dan Kejuaraan Nasional Mengupas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.860147+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kacang.md",
+      "title": "Klub Kebosanan dan Kacang Misterius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.860691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kalkulator.md",
+      "title": "Kalkulator dan Kebosanan Abadi Manusia Modern",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.860691+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kambing.md",
+      "title": "Hari Ketika Kambing Menjadi Konsultan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.861659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kasur.md",
+      "title": "Petualangan Epik di Atas Kasur",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.862242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kebun-binatang.md",
+      "title": "Hari Ketika Kebosanan Menyerang Kebun Binatang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.862242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Keju.md",
+      "title": "Keju di Tengah Kebosanan yang Menggigit",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.863384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat dan Seni Mengatasi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.863384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Kentang-Goreng.md",
+      "title": "Klub Kebosanan dan Misteri Kentang Goreng Tak Berujung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.864499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kerajinan-tangan.md",
+      "title": "Klub Rajut Anti Kebosanan dan Konspirasi Benang Wool",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.864499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Keranjang.md",
+      "title": "Keranjang di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.864499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Kereta-Api.md",
+      "title": "Petualangan Membosankan di Kereta Lintas Kota",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.865779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kertas.md",
+      "title": "Petualangan Kertas-Kertas Berharga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.866256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kipas-Angin.md",
+      "title": "Klub Kipas Angin yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.866256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Kopi-Bubuk.md",
+      "title": "Kebosanan di Kafe Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.867258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Korek-Api.md",
+      "title": "Korek Api dan Klub Kebosanan Tingkat Lanjut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.868368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kue-lebaran.md",
+      "title": "Misteri Besar di Balik Kue Nastar yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.869371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.869935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Lampu-Minyak.md",
+      "title": "Strategi Mengatasi Kebosanan dengan Lampu Minyak",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.870835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Lem-Uhu.md",
+      "title": "Perjuangan Melawan Kebosanan dengan Lem Uhu dan Kursi Kantor yang Licin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.871419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Lilin.md",
+      "title": "Klub Lilin dan Seni Mengatasi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.871419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Lonceng.md",
+      "title": "Kebosanan yang Berlonceng",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.872352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Madu-Murni.md",
+      "title": "Petualangan Kolosal Madu dan Kebosanan di Desa Tepi Sungai",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.872352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Mainan-Anak-anak.md",
+      "title": "Petualangan Tanpa Arah di Toko Mainan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.873376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Mangga.md",
+      "title": "Klub Diskusi Kebosanan dan Mangga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.873376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Meja.md",
+      "title": "Revolusi Meja dalam Dunia Kantoran",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.874397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Menu-sarapan.md",
+      "title": "Sarapan Terakhir di Café Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.874397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Mie-Instan.md",
+      "title": "Misteri Mie Instan dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.875627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Nanas-Kaleng.md",
+      "title": "Ketika Kebosanan Menyerang dan Nanas Kaleng Menjadi Solusi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.875627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Nyamuk.md",
+      "title": "Strategi Efisien Menghadapi Kebosanan Nyamuk",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.876537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Obeng.md",
+      "title": "Obeng yang Mengubah Takdir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.876537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Oreo.md",
+      "title": "Strategi Menghadapi Kebosanan dengan Oreo",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.876537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Pakan-Ternak.md",
+      "title": "Kebosanan di Ladang dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.877937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Paku.md",
+      "title": "Klub Kebosanan dan Paku Ajaib",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.877937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Panci.md",
+      "title": "Panci, Kebosanan, dan Revolusi Dapur yang Tidak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.879345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Patung.md",
+      "title": "Museum Kebosanan dan Patung Misterius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.879955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Pelelangan.md",
+      "title": "Lelang Paling Membosankan yang Pernah Terjadi dalam Sejarah Manusia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.880511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Permen-Karet.md",
+      "title": "Bubblenopolis dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.881071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Piring.md",
+      "title": "Piring Piringan yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.881617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Pisang.md",
+      "title": "Pisang-Pisang di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.882117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Pohon-kelapa.md",
+      "title": "Hidup Bosan di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.882117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Roti-Bakar.md",
+      "title": "Klub Kebosanan dan Roti Bakar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.883145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Roti-Tawar.md",
+      "title": "Petualangan Lapar di Balik Sekotak Roti Tawar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.883145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Sabun.md",
+      "title": "Persekongkolan Sabun di Klub Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.883145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sandal-Jepit.md",
+      "title": "Misteri Besar di Balik Klub Sandal Jepit",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.884677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sapi.md",
+      "title": "Hari Ketika Sapi Memutuskan untuk Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.885179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Sapu-Lidi.md",
+      "title": "Rahasia Agung di Balik Sapu Lidi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.885669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Selai-Kacang.md",
+      "title": "Klub Selai Kacang dan Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.886499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Selang-Air.md",
+      "title": "Hari Ketika Selang Air Menyelamatkan Dunia (Atau Tidak)",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.887356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Semangka.md",
+      "title": "Strategi Semangka Melawan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.887356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Sendok-garpu.md",
+      "title": "Persekutuan Sendok Garpu dan Keheningan yang Terlalu Hening",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.888592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Sepatu.md",
+      "title": "Kejenuhan Sepatu dan Seminar yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.889139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Setrika.md",
+      "title": "Strategi Melawan Kebosanan dengan Setrika",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.889139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sikat-Gigi.md",
+      "title": "Revolusi Sikat Gigi dan Kebosanan di Desa Lingkar Gigi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.889139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sisir.md",
+      "title": "Kebosanan di Antara Rambut yang Kusut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.890598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sofa.md",
+      "title": "Ketika Sofa Menjadi Simbol Revolusi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.891259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Sosis.md",
+      "title": "Kebosanan, Sosis, dan Konspirasi Pasar Malam",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.891259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Sprei.md",
+      "title": "Misteri Sprei dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.892280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Susu-Kaleng.md",
+      "title": "Persekutuan Rahasia Para Pecinta Susu Kaleng",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.892280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Tanaman-hias.md",
+      "title": "Dilema Bonsai dan Kejenuhan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.893572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Tas-Sekolah.md",
+      "title": "Tas Sekolah Terberat di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.894093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Teh-Hijau.md",
+      "title": "Klub Kebosanan dan Teh Hijau",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.894641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Telur-Asin.md",
+      "title": "Telur Asin yang Membosankan dan Komunitas Eksentrik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.895198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Kebosanan di Tengah Revolusi Kuliner Desa",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.895686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Terompet.md",
+      "title": "Konspirasi Terompet di Balik Kehidupan yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.895686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-Topi-Jerami.md",
+      "title": "Misteri Besar Topi Jerami di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.896688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Uang-receh.md",
+      "title": "Klub Uang Receh dan Misteri Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.896688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Udang-Goreng.md",
+      "title": "Kompetisi Udang Goreng Terpanjang di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.897810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Wortel.md",
+      "title": "Klub Diskusi Wortel dan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.898346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-Yoghurt.md",
+      "title": "Rahasia Yogurt dan Klub Kebosanan Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.898890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-action-figure.md",
+      "title": "Pertemuan Strategis di Toko Mainan yang Salah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.899401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-akrobat.md",
+      "title": "Klub Akrobat yang Terjebak dalam Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.899946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-akuarium.md",
+      "title": "Akuarium dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.899946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-album-foto.md",
+      "title": "Potret Kebosanan yang Terselip di Tengah Album Keluarga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.899946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-alien-miskroskopis.md",
+      "title": "Sekelompok Alien Mikroskopis dan Insiden di Kantor Kepegawaian",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.901324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-alternatif-dari-internet.md",
+      "title": "Seminar Kebosanan dan Pelarian dari Internet",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.901324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-alun-alun.md",
+      "title": "Revolusi Besar di Alun-Alun Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.902611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-alur-cerita.md",
+      "title": "Klub Kebosanan dan Konspirasi Teh Hijau",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.903125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-anggota-DPR.md",
+      "title": "Rapat yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.903617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-angin-ribut.md",
+      "title": "Angin Ribut dan Kebosanan dalam Perburuan Piring Terbang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.904104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-angin.md",
+      "title": "Perjamuan Angin di Desa Paling Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.904670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-anjing-laut.md",
+      "title": "Anjing Laut dan Kebosanan di Tengah Perkotaan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.904670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-arsip-digital.md",
+      "title": "Arsip Digital dan Kejenuhan yang Membunuh Pelan-Pelan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.904670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Kebosanan yang Mencurigakan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.906144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-asam-cuka.md",
+      "title": "Eksperimen Tak Lazim di Klub Pecinta Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.907506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-asuransi-yang-tidak-umum.md",
+      "title": "Perusahaan Asuransi Kebosanan dan Janji Bahagia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.908512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kebosanan Global",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.908512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-awan-mendung.md",
+      "title": "Hujan yang Terjebak di Persimpangan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.909515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-ayam-goreng.md",
+      "title": "Ayam Goreng dan Kebosanan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.909515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-badai-salju.md",
+      "title": "Ketika Badai Salju Membuat Konferensi Para Bebal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.910719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bajak-laut.md",
+      "title": "Kapten Bosan dan Peta yang Tidak Berguna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.910719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-baju-baru.md",
+      "title": "Sebuah Revolusi di Ruang Ganti",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.911733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-baju-bekas.md",
+      "title": "Kebosanan di Tengah Tumpukan Baju Bekas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.911733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-baju-hazmat.md",
+      "title": "Petualangan di Balik Kabut Biru",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.912783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bakso.md",
+      "title": "Rapat Kelurahan dan Bakso Takdir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.912783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-balsem-gosok.md",
+      "title": "Menguak Misteri Klub Kebosanan dan Balsem Gosok",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.913833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-banjir.md",
+      "title": "Klub Kebosanan Paling Menyedihkan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.913833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Petualangan Epik Sebuah Sandal Pisang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.914920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-barang-retro.md",
+      "title": "Museum Retro dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.914920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-barang-teraneh-yang-dijual-online.md",
+      "title": "Hari Ketika Kebosanan Membeli Lumba-Lumba Plastik Raksasa",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.915936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bayangan.md",
+      "title": "Bayangan yang Merasa Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.915936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bedak-talkum.md",
+      "title": "Kebosanan di Balik Industri Bedak Talkum",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.916952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bekal-makanan.md",
+      "title": "Rahasia di Balik Bekal Sandwich yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.916952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-bekal-piknik.md",
+      "title": "Piknik yang Membosankan Namun Penuh Konspirasi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.918041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-belalang.md",
+      "title": "Hari Ketika Belalang Menjadi Solusi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.918041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-belanja-bulanan.md",
+      "title": "Persekutuan Kartu Diskon dan Kebosanan Tanpa Akhir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.919271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Kebosanan Antar-Bintang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.919271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berenang.md",
+      "title": "Klub Renang untuk Para Pemikir Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.920387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berita-dunia.md",
+      "title": "Ketika Kebosanan Menjadi Berita Besar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.920387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berjalan-mundur.md",
+      "title": "Petualangan Mundur Pak Beliman",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.921584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-berkedip.md",
+      "title": "Institut Penelitian Kedipan Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.921584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berkemah.md",
+      "title": "Sebuah Perkemahan yang Tak Berujung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.922637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berkeringat.md",
+      "title": "Hari Panas di Ruang Tunggu yang Penuh Misteri",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.922637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-berlari.md",
+      "title": "Maraton Tanpa Tujuan di Desa Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.923876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bernyanyi.md",
+      "title": "Konser Kesunyian yang Melawan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.923876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-bersih-bersih-mingguan.md",
+      "title": "Revolusi Pembersih Mingguan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.924776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bersin.md",
+      "title": "Klub Bersin Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.925589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-beruang.md",
+      "title": "Beruang yang Bosan dan Kursus Memancing",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.926151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bicara-cepat.md",
+      "title": "Pertemuan Mingguan Klub Anti-Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.926639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Kebosanan Seorang Penjaga Malam",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.926639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bintang-laut.md",
+      "title": "Klub Kebosanan dan Misteri Si Bintang Laut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.927641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-biografi.md",
+      "title": "Biografi Dalam Sebuah Kursi Tunggu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.927641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bioluminescence.md",
+      "title": "Klub Kebosanan dan Fenomena Cahaya Ajaib",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.927641+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-biskuit.md",
+      "title": "Klub Kebosanan dan Biskuit Mingguan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.929093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Uang Virtual untuk Orang yang Nyaris Mati Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.929538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bola-plastik.md",
+      "title": "Konspirasi Bola Plastik di Tengah Kebosanan Kantor",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.929538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bonus-pembelian.md",
+      "title": "Bonus Pembelian yang Merubah Hidup",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.930494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-buah-ara.md",
+      "title": "Klub Buah Ara dan Kebosanan Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.930494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-buah-labu.md",
+      "title": "Kegilaan Labu di Taman Komunitas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.931785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-buah-segar.md",
+      "title": "Buah Segar dan Kebosanan yang Berujung pada Revolusi Pasar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.931785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-budaya-amerika-americana.md",
+      "title": "Klub Kebosanan dan Mesin Soda yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.931785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-budaya-jepang.md",
+      "title": "Klub Kebosanan Kyoto dan Seni Menunggu yang Tidak Sia-Sia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.933096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-budaya-mesir-kuno.md",
+      "title": "Mumi di Kantor Arsip",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.933096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-budaya-mesopotamia-kuno.md",
+      "title": "Pekerjaan Terakhir Si Ahli Segel Mesopotamia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.934303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-budaya-viking.md",
+      "title": "Ketika Viking Bosan di Tengah Laut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.934803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membosankan dan Misteri Mesin Pembuat Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.935330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-bulan-purnama.md",
+      "title": "Malam Purnama dan Klub Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.935832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-burung-bangau.md",
+      "title": "Bangau yang Bosan dan Filosofi Menunggu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.935832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-burung-merak.md",
+      "title": "Festival Merak dan Kejenuhan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.937317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Misi Melawan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.937317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-burung-pemakan-bangkai.md",
+      "title": "Klub Membosankan dan Burung Pemakan Bangkai yang Penuh Ambisi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.938350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-burung-unta.md",
+      "title": "Sebuah Burung Unta di Kantor Pegadaian",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.938350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-cabai.md",
+      "title": "Cabai Terpanas di Dunia dan Rapat yang Tak Berujung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.939560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-catatan-kecil.md",
+      "title": "Komite Penyelidikan Kebosanan Nasional dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.939560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-cegukan.md",
+      "title": "Perjamuan Rahasia di Balik Cegukan yang Tak Tertahan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.940562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Paling Membosankan di Dunia Tengah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.940915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-cerita-pendek.md",
+      "title": "Klub Kebosanan dan Misteri Sandal Hilang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.940915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-cerobong-asap.md",
+      "title": "Cerobong Asap dan Seni Melarikan Diri dari Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.941918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Wagyu dan Misi Melawan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.942311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-danau.md",
+      "title": "Danau Misterius dan Kebosanan yang Menginspirasi Revolusi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.942311+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-daur-ulang.md",
+      "title": "Klub Kebosanan dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.943377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-desain-font.md",
+      "title": "The Typographical Conspiracy",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.943377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-desain-logo.md",
+      "title": "Logo yang Bosan dengan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.944489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-dinding-tembok.md",
+      "title": "Dinding Tembok yang Membosankan dan Seorang Pria dengan Spidol Permanen",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.945623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-donasisumbangan.md",
+      "title": "Klub Kebosanan dan Donasi yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.945623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Kelas Kebosanan yang Direncanakan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.946634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-drama-berseri.md",
+      "title": "Konspirasi Kebosanan di Balik Layar Drama Berseri",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.947660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-drama-sekolah.md",
+      "title": "Hari Ketika Sekolah Membentuk Tim Investigasi Kantin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.948679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-drum-alat-musik.md",
+      "title": "Ketukan Takdir di Balik Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.949377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-ekonomi-global.md",
+      "title": "Konspirasi Kebosanan Global",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.949907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ensiklopedia.md",
+      "title": "Hari Ketika Kebosanan dan Ensiklopedia Bertemu di Warung Kopi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.950460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-es-krim.md",
+      "title": "Rahasia Es Krim dan Kebosanan di Kursi Taman",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.950460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-es-teh.md",
+      "title": "Strategi Es Teh di Tengah Krisis Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.951663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-etalase-toko.md",
+      "title": "Keajaiban Etalase Toko dan Kebosanan yang Tak Berujung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.951663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-fairytaledongeng.md",
+      "title": "Putri yang Bosan dengan Kebosanan Itu Sendiri",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.951663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-fans-club.md",
+      "title": "Klub Fans Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.953029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Lomba Melamun di Desa Pantai Galeh",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.953666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-film-berbiaya-murah.md",
+      "title": "Festival Film Sablon dan Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.954239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-film-kartun.md",
+      "title": "Klub Film Kartun dan Ketekunan Pak Rauf",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.954751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-firaun-mesir.md",
+      "title": "Kebosanan Agung di Zaman Firaun",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.954751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-fosil.md",
+      "title": "Fosil dan Kebosanan di Balik Meja Resepsionis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.955952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-funitur-jenis-baru.md",
+      "title": "Penemuan Sofa yang Mengubah Hidup (Hampir)",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.956514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-galaksi-bintang.md",
+      "title": "Klub Kebosanan Antar-Galaksi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.957031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-game-komputer.md",
+      "title": "Panduan Strategis untuk Mengalahkan Kebosanan Level Akut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.957031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gang-kecil.md",
+      "title": "Revolusi Cat Tembok di Gang Sejuta Warna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.957938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-garam-himalaya.md",
+      "title": "Kompetisi Garam Himalaya dan Dilema Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.957938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gas-mulia.md",
+      "title": "Strategi Radon untuk Mengatasi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.958916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gaun-malam.md",
+      "title": "Malam yang Membosankan di Tengah Parade Gaun Mewah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.958916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gaya-hidup-alternatif.md",
+      "title": "Klub Memberantas Kebosanan dengan Sapu Lidi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.959956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gaya-potongan-rambut.md",
+      "title": "Salon Misterius dan Kebosanan Kronis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.959956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gedung-bertingkat.md",
+      "title": "Lift Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.961232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-gelembung-sabun.md",
+      "title": "Gelembung Sabun yang Menyelamatkan Hari",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.961735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-geografi.md",
+      "title": "Peta yang Membosankan di Tengah Kehidupan yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.962445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-gerakan-lambat.md",
+      "title": "Perusahaan Pemeliharaan Rumput Terlambat di Seluruh Alam Semesta",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.962939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gerhana-bulan.md",
+      "title": "Malam Ketika Kebosanan Menjadi Penemuan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.963434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-gerimis.md",
+      "title": "Klub Kebosanan dan Gerimis Tanpa Akhir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.964010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gitar.md",
+      "title": "Konser Sunyi di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.964010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Tragedi Kursi Berlipat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.965046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gosip-selebriti.md",
+      "title": "Klub Gosip Selebriti dan Misteri Sandwich Kosong",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.966053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-gunung-berapi.md",
+      "title": "Gunung Bosan dan Lomba Lari dari Lava",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.966053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-halilintar.md",
+      "title": "Petualangan Halilintar di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.967205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-halte-bus.md",
+      "title": "Halte Bus dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.967205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-hantu.md",
+      "title": "Hantu Bosan di Kafe yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.968207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-harapan.md",
+      "title": "Strategi Paling Brilian untuk Menghindari Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.968652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-harmonika.md",
+      "title": "Harmonika dan Kebosanan di Balik Revolusi Stasiun Kereta",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.968652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-harta-karun.md",
+      "title": "Klub Kebosanan dan Harta Karun yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.969657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-helm.md",
+      "title": "Helm Kebosanan dan Klub Pecinta Asbes",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.969657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-hewan-purba.md",
+      "title": "Klub Kebosanan dan Kura-Kura Megalochelys",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.970910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-hujan-es.md",
+      "title": "Hujan Es dan Klub Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.971440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-hukum-fisika.md",
+      "title": "Ketika Kebosanan Menjadi Masalah Gravitasi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.972564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Klub Huruf-Huruf Terlupakan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.972564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-hutan-lebat.md",
+      "title": "Strategi Melawan Kebosanan di Tengah Hutan Tak Berujung",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.973484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Epidemi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.973484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-ikan-asin.md",
+      "title": "Petualangan Kebosanan Seorang Pemancing dan Ikan Asin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.973484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ikan-hias.md",
+      "title": "Akuarium Hiperaktif dan Klub Anti-Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.974666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ikan-hiu.md",
+      "title": "Seminar Kebosanan di Tengah Kolam Hiu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.974666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ikan-mas.md",
+      "title": "Rahasia Besar di Dalam Akuarium Kecil",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.976056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-isi-dompet.md",
+      "title": "Strategi Bertahan Hidup di Tengah Kebosanan Dompet Kosong",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.976601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-isi-kulkas.md",
+      "title": "Petualangan Tak Berujung di Depan Kulkas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.977146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-isyarat-tangan.md",
+      "title": "Misteri Klub Isyarat Tangan dan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.977702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-iuran-warga.md",
+      "title": "Rapat Iuran Warga yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.978208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-jalan-buntu.md",
+      "title": "Klub Kebosanan di Tengah Ladang Kubis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.978208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-jasa-pencucian.md",
+      "title": "Layanan Pencucian dan Kebosanan yang Sangat Profesional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.978208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-jejak-kaki.md",
+      "title": "Jejak Kaki di Tengah Kebosanan yang Tak Tertahankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.979210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-joged-dangdut.md",
+      "title": "Seminar Anti Bosan dan Joged Dangdut yang Mencengangkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.979210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-junk-food.md",
+      "title": "Strategi Revolusi Junk Food di Tengah Kejenuhan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.980649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kabut-tebal.md",
+      "title": "Kabut dan Kopi yang Tak Pernah Sampai",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.981155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kacamata-baca.md",
+      "title": "Misteri Kacamata Yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.981698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kacamata.md",
+      "title": "Kacamata dan Kebosanan di Tengah Kompetisi Melihat Hal yang Tidak Penting",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.981698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kaligrafi.md",
+      "title": "Klub Kaligrafi Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.982700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kamus.md",
+      "title": "Kontes Kebosanan dan Kamus yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.982700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kantin-sekolah.md",
+      "title": "Hari Kantin Tanpa Kehidupan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.982700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kantong-baju.md",
+      "title": "Strategi Kebosanan dan Kantong Baju dalam Dunia Perusahaan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.984049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kapal-karam.md",
+      "title": "Kapal Karam Terlama di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.985372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kapal-pesiar.md",
+      "title": "Pelayaran Besar dan Kebosanan yang Lebih Besar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.986069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kapal-selam.md",
+      "title": "Hari-Hari yang Membosankan di Dalam Kapal Selam",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.986650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-karakter-NPC.md",
+      "title": "Kebosanan Agung di Desa Pixelton",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.986650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kaset-pita.md",
+      "title": "Kaset Pita Yang Nyaris Memulai Revolusi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.986650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-keadaan-distopia.md",
+      "title": "Klub Kebosanan dengan Anggota Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.987779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-keadaan-utopia.md",
+      "title": "Hari-Hari Suram di Kota Sempurna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.987779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kebahagiaan.md",
+      "title": "Kebahagiaan yang Membosankan di Klub Menunggu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.988909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak dan Kebosanan di Kota Kecil",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.988909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kebingungan.md",
+      "title": "Klub Pencinta Antrian Terpanjang di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.990196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kebun-sayur.md",
+      "title": "Hidup Membosankan Pak Darman dan Revolusi Sayuran",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.990706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kecambah.md",
+      "title": "Kecambah Bosan di Tengah Ladang Kehidupan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.990706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kedinginan.md",
+      "title": "Secangkir Teh di Puncak Gunung dan Sebuah Kehampaan yang Membeku",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.991716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kegalauan.md",
+      "title": "Klub Kebosanan dan Kegalauan Rabu Malam",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.992215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kegiatan-merambah-pantai.md",
+      "title": "Pemandu Pantai dan Misteri Jejak Sepatu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.992717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kehabisan-persediaan.md",
+      "title": "Kisah Survival yang Sangat Tidak Heroik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.992717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kehausan.md",
+      "title": "Perjalanan ke Kedai Jus Paling Membosankan Sedunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.992717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kehidupan-santai.md",
+      "title": "Masalah Besar dari Kursi yang Tidak Pernah Berpindah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.994074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kekenyangan.md",
+      "title": "Restoran Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.994074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kelaparan.md",
+      "title": "Balada antrian panjang di warung mie",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.995123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kelelawar.md",
+      "title": "Klub Kelelawar dan Konferensi Kebosanan Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.995123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kelomanghermit-crab.md",
+      "title": "Klub Diskusi Filosofi Kelomang dan Krisis Makna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.996095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.996597+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kepanasan.md",
+      "title": "Liburan Paling Membingungkan di Desa Oksigen",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.997104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kepiting.md",
+      "title": "Hari Ketika Kebosanan Bertemu Kepiting",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.997104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Kebosanan dan Filosofi Kerang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.998544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-keripik.md",
+      "title": "Keripik di Balik Kebosanan Universal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:51.999548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kerupuk.md",
+      "title": "Filosofi Kerupuk dan Kekuatan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.000457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kesepian.md",
+      "title": "Klub Kebosanan Tingkat Lanjut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.001034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kisah-petualangan.md",
+      "title": "Petualangan yang Dimulai dari Kebosanan di Ruang Tunggu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.001601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kliping-berita.md",
+      "title": "Klub Kebosanan dan Kertas Berita yang Tak Terlalu Berguna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.002135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-koboi.md",
+      "title": "Koboi di Padang Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.002135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-koleksi-perangko.md",
+      "title": "Klub Perangko dan Misteri Kucing yang Tak Tertarik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.002135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kombinasi-warna.md",
+      "title": "Klub Kebosanan Berwarna Cerah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.003551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-komputer-kuantum.md",
+      "title": "Kebosanan Kuantum dan Keajaiban Kopi Instan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.003551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kopi-instan.md",
+      "title": "Konspirasi Kopi Instan di Kantin Kantor",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.004739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kosmetik.md",
+      "title": "Toko Kosmetik yang Hanya Menjual Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.005242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kota-bawah-tanah.md",
+      "title": "Kota Bosan yang Tersembunyi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.005747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kriteria-barang-mewah.md",
+      "title": "Klub Sapu Lantai Berkarpet Emas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.005747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kuda-terbang.md",
+      "title": "Hari Ketika Kebosanan Menjadi Penemu Hebat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.006712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kuliner-ekstrim.md",
+      "title": "Restoran Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.007335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kunang-kunang.md",
+      "title": "Kunang-Kunang Pemberontak di Kampung Gelisah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.007335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-kura-kura.md",
+      "title": "Kura-Kura dan Kebosanan di Tengah Lomba yang Mustahil",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.007335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-kursi-yg-nyaman.md",
+      "title": "Revolusi Kebosanan di Kursi Empuk",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.008742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-lagu-pengantar-tidur.md",
+      "title": "Pengantar Tidur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.008742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lampu-hemat-energi.md",
+      "title": "Klub Lampu Hemat Energi dan Kesia-siaan Sehari-hari",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.009851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lapangan-kosong.md",
+      "title": "Misteri besar di lapangan kosong",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.010399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-lauk-pauk.md",
+      "title": "Ketika Kebosanan Menjadi Bumbu Rahasia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.010996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-laut-dalam.md",
+      "title": "Klub Jenuh di Dasar Laut",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.011497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lelucon.md",
+      "title": "Kompetisi Membosankan Tahunan yang Mengejutkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.011497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-lemari-besi.md",
+      "title": "Lemari Besi dan Kebosanan yang Menciptakan Kekacauan Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.011497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-libur-panjang.md",
+      "title": "Libur Panjang dan Pesta Tiga Hari Bersama Seekor Ayam",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.012746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-lorong-bawah-tanah.md",
+      "title": "Misteri Membosankan di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.012746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lukisan-abstrak.md",
+      "title": "Galeri Kebosanan dan Sebuah Lukisan yang Tak Terlihat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.013961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lukisan-gua.md",
+      "title": "Catatan Harian Seorang Kurator Malang di Museum Terlupakan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.013961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lumba-lumba.md",
+      "title": "Kebosanan di Tengah Lumba-Lumba yang Hiperaktif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.015190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-lupa.md",
+      "title": "Klub Kebosanan yang Melupakan Segalanya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.016393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-makan.md",
+      "title": "Kafe Menu Tunggal yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.016913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-makanan-fermentasi.md",
+      "title": "Kebosanan di Era Fermentasi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.016913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mandi.md",
+      "title": "Strategi Mandi untuk Mengatasi Kebosanan Profesional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.017946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-manusia-masa-depan.md",
+      "title": "Dunia di Mana Tidak Ada Lagi yang Perlu Dilakukan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.017946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-manusia-purba.md",
+      "title": "Sebuah Kebosanan yang Menemukan Roda",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.018970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-marketing.md",
+      "title": "Strategi Pemasaran untuk Kebosanan Sehari-hari",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.018970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-martabak.md",
+      "title": "Misteri Kebosanan dan Martabak yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.020220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mata-uang-kuno.md",
+      "title": "Kolektor Koin dan Konspirasi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.020729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-matahari-terbenam.md",
+      "title": "Senja Membosankan di Klub Kejenuhan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.021287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-matahari-terbit.md",
+      "title": "Pagi yang Membosankan di Antara Para Pemikir Hebat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.021287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-matematika.md",
+      "title": "Algoritma Kebosanan dan Teorema Kue Keju",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.021287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-memasak.md",
+      "title": "Resep Rahasia untuk Mengisi Waktu Luang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.022711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-membaca-terbalik.md",
+      "title": "Klub Baca Terbalik dan Misteri Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.022711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-membaca.md",
+      "title": "Klub Kebosanan Membaca dan Misteri yang Mengejutkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.023951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-mengantuk.md",
+      "title": "Ambisi Besar Komunitas Pecinta Kursi Plastik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.024447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mengetik.md",
+      "title": "Rahasia di Balik Kursus Pengetikan yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.024993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-menguap-ngantuk.md",
+      "title": "Klub Menguap Nasional dan Misteri Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.025501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mental-baja.md",
+      "title": "Seni Melawan Kebosanan dengan Mental Baja",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.026030+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mikroskop.md",
+      "title": "Kebosanan yang Terlalu Detail di Bawah Mikroskop",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.026583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mimpi-buruk.md",
+      "title": "Hari Ketika Kebosanan Mengundang Komite Mimpi Buruk",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.026583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mimpi.md",
+      "title": "Kedai Kopi Sebelah yang Membosankan namun Mengubah Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.027806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-miniatur-hewan-plastik.md",
+      "title": "Klub Kebosanan dan Sekumpulan Banteng Plastik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.027806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-minuman-non-alkohol.md",
+      "title": "Klub Minuman Non-Alkohol dan Kebosanan yang Menular",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.027806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-minuman-soda.md",
+      "title": "Strategi Soda di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.029346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-minyak-angin.md",
+      "title": "Misteri di Balik Kebosanan dan Aroma Menthol",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.029346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-monitor-CRT-hitam-putih.md",
+      "title": "Hari yang Hampir Tidak Bergerak",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.030350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-msg-monosodium-glutamat.md",
+      "title": "Efek Samping Kebosanan dan MSG dalam Revolusi Rasa Modern",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.031415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-mumi-mesir.md",
+      "title": "Mumi Mengeluh di Tengah Kebosanan Modern",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.032418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-musik-instrumental.md",
+      "title": "Konser Sunyi dan Revolusi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.032418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-musim-gugur.md",
+      "title": "Klub Daun Kering dan Konspirasi Pohon Berbisik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.034063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-nada-musik.md",
+      "title": "Konser Keheningan Sepanjang Hari",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.034575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-nafsu-makan.md",
+      "title": "Restoran Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.035129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-nasi.md",
+      "title": "Klub Kebosanan dan Misteri Nasi Tak Pernah Habis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.035680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-naskah-kuno.md",
+      "title": "Kekacauan Naskah Kuno di Perpustakaan Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.036290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-nelayan.md",
+      "title": "Nelayan dengan Kebosanan yang Terorganisir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.036290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-nostalgia.md",
+      "title": "Klub Nostalgia dan Kebosanan yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.037483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-novel-klasik.md",
+      "title": "Klub Novel Klasik dan Kebosanan yang Menggelikan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.037483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-obat-batuk-sirup.md",
+      "title": "Sirup Batuk dan Kebosanan Seumur Hidup",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.037483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-obat-nyamuk.md",
+      "title": "Pengungkapan Misteri di Balik Kebosanan dan Obat Nyamuk",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.038861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-olahraga-tinju.md",
+      "title": "Klub Kebosanan dan Tinju di Balik Warung Kopi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.039544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-otak-yang-cerdas.md",
+      "title": "Rencana Melarikan Diri dari Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.039544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kebosanan yang Melahirkan Pacuan Siput Super",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.040467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-papan-reklame.md",
+      "title": "Papan Reklame di Tengah Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.040967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-paracetamol.md",
+      "title": "Akibat Fatal dari Kebosanan di Balai Ronda",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.041544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Teori Konspirasi Tahu Bulat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.041544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pedang-plastik.md",
+      "title": "Duel Agung di Lapangan Parkir",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.041544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pejalan-kaki.md",
+      "title": "Hari Ketika Kebosanan Menjadi Bisnis Serius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.042864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pelangi-sore.md",
+      "title": "Pelangi Sore yang Mencuri Perhatian Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.042864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pembaca-berita.md",
+      "title": "Revolusi Teleprompter yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.044011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-penemuan-bersejarah.md",
+      "title": "Ketika Pelestarian Fosil Menjadi Alasan Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.044011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pengetahuan-trivia.md",
+      "title": "Klub Kebosanan dan Kuis Trivia Terpanjang di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.045357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-penggemukan-ternak.md",
+      "title": "Kebosanan yang Membulatkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.046426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-penghuni-apartemen.md",
+      "title": "Revolusi Kebosanan di Apartemen Mawar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.046426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-penghuni-gua.md",
+      "title": "Gua Bosan dan Teori Evolusi yang Keliru Total",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.047439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-penjual-kaki-lima.md",
+      "title": "Hari Ketika Kebosanan Menjadi Bisnis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.047439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-penyakit-karangan.md",
+      "title": "Klinik Spesialis Penyakit Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.048445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-penyu.md",
+      "title": "Klub Kebosanan dan Penyu yang Terlalu Bijaksana",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.048445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perang-makanan.md",
+      "title": "Revolusi Pisang dan Kentang di Kantin Taman Hijau",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.049501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Tepi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.049501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-perbaikan-jalan.md",
+      "title": "Kebosanan di Tengah Perbaikan Jalan yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.050526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Lubang Misterius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.050526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Dilema Tiga Belokan dan Satpam yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.051570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perikanan.md",
+      "title": "Memancing Ide yang Tak Pernah Ditarik ke Permukaan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.051570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-perisa-makanan-buatan.md",
+      "title": "Hari Kebosanan Nasional dan Revolusi Perisa Buatan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.052594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perjalaman-antariksa.md",
+      "title": "Penemuan Terbesar di Tengah Kekosongan Kosmik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.052594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-perjalanan-darat.md",
+      "title": "Mobil Kesabaran dan Peta Tanpa Tujuan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.052594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perjalanan-laut.md",
+      "title": "Kapal Mewah dan Kebosanan yang Berbasis Ilmiah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.053684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-perjalanan-udara.md",
+      "title": "Terminal 34 dan Misteri Maskapai yang Tidak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.053684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-permainan-kartu.md",
+      "title": "Strategi Kartu dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.054709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-permainan-sulap.md",
+      "title": "Klub Sulap dan Rapat Tahunan yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.054709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-permainan-ular-tangga.md",
+      "title": "Ular Tangga dan Kebosanan yang Melelahkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.055733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-permen-coklat.md",
+      "title": "Strategi Mengalahkan Bosan dengan Coklat dan Kacau Balau",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.055733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-permen-rasa-baru.md",
+      "title": "Kebosanan Kolektif dan Revolusi Permen Rasa Baru",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.056758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kalender Kementerian: Antara Kebosanan dan Ambisi Kronis",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.056758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Hibrida dan Masalah Kebosanan Kambing",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.057848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Botani dan Kebosanan di Taman Belakang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.058873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pesawat-antik.md",
+      "title": "Klub Kebosanan dan Misteri Mesin Terbang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.058873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pesta-tidak-jelas.md",
+      "title": "Klub Kebosanan dan Rahasia Pesta Keju",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.058873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-peta-dunia.md",
+      "title": "Peta Dunia yang Membuat Bosan Lebih Menantang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.059897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-petir-menyambar.md",
+      "title": "Petir di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.059897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-piano.md",
+      "title": "Konser Piano yang Membosankan dan Misteri Catatan Hilang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.060922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pikiran.md",
+      "title": "Pikiran yang Melompat ke Dalam Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.060922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pintu-gerbang.md",
+      "title": "Gerbang Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.061987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-piring-terbang.md",
+      "title": "Pemuda Bosan dan Klub Piring Terbang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.061987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pisau.md",
+      "title": "Pisau yang Terjebak dalam Rutinitas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.063005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pistol-air.md",
+      "title": "Kebosanan yang Berakhir dengan Basah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.063005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pizza.md",
+      "title": "Pizza dan Kebosanan di Titik Nol",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.064026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-plester-luka.md",
+      "title": "Kebosanan Misterius dan Plester Luka Bermotif Alpaka",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.064026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Perburuan Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.065050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-politik-nasional.md",
+      "title": "Komisi Penanggulangan Kebosanan Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.065050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pomade.md",
+      "title": "Pomade dan Kebosanan di Balik Kursi Tukang Cukur",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.066117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-poster-pengumuman.md",
+      "title": "Ketika Kebosanan Menjadi Guru Poster Pengumuman",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.066117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-printer-makanan-3D.md",
+      "title": "Aditya dan Revolusi Nasi Goreng 3D",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.067207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-procrastination.md",
+      "title": "Konspirasi Teh Celup di Kantor Pusat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.067207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-protein-shake.md",
+      "title": "Klub Protein Shake dan Misteri Kebosanan Universal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.068232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-pupuk-kandang.md",
+      "title": "Pupuk Kandang dan Filosofi Kebosanan di Hari Minggu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.068232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-putri-duyung.md",
+      "title": "Putri Duyung dan Kursus Mengatasi Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.068232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rakit.md",
+      "title": "Petualangan Prokrastinasi di Atas Rakit",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.069256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rambu-lalu-lintas-baru.md",
+      "title": "Tanda Stop dan Dilema Seorang Pak Sabar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.070282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rambut-palsu.md",
+      "title": "Klub Kebosanan dan Rambut Palsu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.071378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ramuan-minuman.md",
+      "title": "Seminar Ramuan Minuman dan Kebosanan yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.072400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ransum-makanan.md",
+      "title": "Strategi Mengusir Kebosanan dengan Ransum Misterius",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.073193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rasa-malas.md",
+      "title": "Klub Kebosanan yang Terlalu Malas untuk Membubarkan Diri",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.074286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-rasa-penasaran.md",
+      "title": "Hari Saat Kursi Kantor Menjadi Objek Studi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.074725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-rasi-bintang.md",
+      "title": "Kantor Astrologi Nasional dan Krisis Kebosanan Universal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.074725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-rawa-yang-seram.md",
+      "title": "Rawa Bosan dan Misteri yang Tidak Pernah Cukup Menyeramkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.075727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rejeki-nomplok.md",
+      "title": "Hari yang Membosankan di Desa Antahberantah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.075727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-reklamasi-pantai.md",
+      "title": "Ketika Reklamasi Pantai Menjadi Kompetisi Memancing Ketidakpuasan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.075727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-rempah-rempah.md",
+      "title": "Festival Bubuk Misterius di Desa Tersepi di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.077451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Tertunda di Toko Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.077451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-resep-nenek.md",
+      "title": "Sekolah Memasak dan Misteri Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.078472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-restoran.md",
+      "title": "Restoran Makan Bosan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.078472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-ribuan-akun-gmail.md",
+      "title": "Strategi Perang Melawan Kebosanan dengan Ribuan Akun Gmail yang Tak Terduga",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.079497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-robot.md",
+      "title": "Robot yang Bosan dan Pemanggang Roti yang Menganggur",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.080142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rumah-kosong.md",
+      "title": "Rumah Kosong dan Pemuda Paling Bosan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.080706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-rusa.md",
+      "title": "Ketika Rusa Menjadi Solusi untuk Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.081220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-sambal-pedas.md",
+      "title": "Sambal Pedas dan Kebosanan di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.081716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Misi Ninja Menangani Kebosanan Sejati",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.081716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sarung-tangan.md",
+      "title": "Sarung Tangan yang Menyebabkan Kejenuhan Kosmik",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.082719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-science-fiction.md",
+      "title": "Kebosanan Kosmik dan Sandal Antigravitasi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.082719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-sejarah.md",
+      "title": "Klub Kebosanan Sejarah Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.082719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Penjahat Super dan Kebosanan yang Mematikan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.084238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-selfie.md",
+      "title": "Klub Kebosanan dan Selfie Tanpa Batas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.084783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-semak-belukar.md",
+      "title": "Seminar Semak Belukar dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.085357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-semboyan-perusahaan.md",
+      "title": "Motto dan Kebosanan di Tengah Revolusi Bolpoin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.085912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-senapan-mainan.md",
+      "title": "Hari di Mana Kebosanan Menjadi Senjata",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.086526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-seniman-jalanan.md",
+      "title": "Seni Jalanan dan Pemberontakan Melawan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.086526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Kebosanan Berkostum Formal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.086526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sepatu-roda.md",
+      "title": "Sepatu Roda dan Komunitas Kebosanan Kolektif",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.087941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Kejenuhan yang Disulap Jadi Lomba Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.087941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-serangan-hama.md",
+      "title": "Ketika Kebosanan dan Tikus Bertarung di Ruang Tamu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.089220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-serangga.md",
+      "title": "Klub Kebosanan dan Revolusi Kumbang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.089220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-siaran-radio.md",
+      "title": "Stasiun Radio Paling Membosankan di Alam Semesta",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.090221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sinar-laser.md",
+      "title": "Ketika Kebosanan Bertemu Sinar Laser",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.090629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-singkongubi.md",
+      "title": "Petualangan Singkong di Tengah Kebosanan Desa Subur",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.090629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sinyal-asap.md",
+      "title": "Klub Kebosanan dan Revolusi Sinyal Asap",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.091631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sirkus.md",
+      "title": "Petualangan Membosankan di Sirkus Paling Aneh",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.091631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sistem-operasi-DOS.md",
+      "title": "Hari Ketika DOS Menyelamatkan Kebosanan Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.091631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sketsa-wajah.md",
+      "title": "Klub Kebosanan dan Kompetisi Sketsa Wajah Paling Aneh",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.093024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-skripsi-mahasiswa.md",
+      "title": "Skripsi dan Kebosanan sebagai Seni Bertahan Hidup",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.093024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-soto-jenis-baru.md",
+      "title": "Soto 7 Jam dan Kebosanan Seperti Semangkuk Angin",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.094125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sound-effects.md",
+      "title": "Konser Keheningan dan Simfoni Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.094125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-spidol-warna.md",
+      "title": "Klub Spidol Warna dan Misteri Warna Hilang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.095081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Ke Museum Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.095661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir di Halaman Belakang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.095661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-suara-bising.md",
+      "title": "Akustik Kebosanan di Kota Lantang",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.096618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-suara-jangkrik.md",
+      "title": "Konser Jangkrik dan Perburuan Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.096618+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sumber-energi.md",
+      "title": "Revolusi Kopi Instan dan Kebosanan Universal",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.097704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sumpit.md",
+      "title": "Revolusi Sumpit di Tengah Kebosanan Desa",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.097704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-sungai.md",
+      "title": "Pemandu Sungai yang Tidak Pernah Lelah",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.098746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-sunyi-senyap.md",
+      "title": "Klub Kebosanan dan Keheningan Total",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.099302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-supermarket.md",
+      "title": "Hari-Hari Supermarket yang Panjang dan Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.099858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-supernova-bintang.md",
+      "title": "Klub Kebosanan dan Ledakan Terbesar di Alam Semesta",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.100408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-surat-dalam-botol.md",
+      "title": "Surat Kebosanan di Botol Plastik Bekas",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.100961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-surplus-panen.md",
+      "title": "Panen Berlimpah dan Klub Kebosanan Desa Kelor",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.101514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-suvenir-wisata.md",
+      "title": "Petualangan Mencari Magnet Kulkas Paling Membosankan di Dunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.101514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-taman-bunga-liar.md",
+      "title": "Kejenuhan Botani di Taman Bunga Liar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.102813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tambak-ikan.md",
+      "title": "Strategi Tambak Ikan dan Kebosanan dalam Skala Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.103331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tanaman-karnivora.md",
+      "title": "Klub Tanaman Karnivora dan Kebosanan Abadi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.103956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tanaman-langka.md",
+      "title": "Klub Kebosanan dan Misteri Tanaman yang Tidak Pernah Mati",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.104461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Klub Kebosanan dan Kacang Polong Super",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.105024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tanda-baca-tambahan.md",
+      "title": "Kebosanan Tanda Baca dan Kompetisi Titik Dua Nasional",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.105627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tanda-tangan.md",
+      "title": "Tanda Tangan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.105627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tarian-hujan.md",
+      "title": "Sebuah Sore yang Membosankan di Tengah Tarian Hujan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.105627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tas-belanja.md",
+      "title": "Kebosanan dan Filosofi Tas Belanja",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.107178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tata-bahasa.md",
+      "title": "Konjungsi yang Lelah dan Kebosanan di Desa Tata Bahasa",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.107178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-teka-teki.md",
+      "title": "Misteri Teka-Teki di Balik Klub Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.108182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-telegram.md",
+      "title": "Sebuah Telegram yang Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.109024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-telepati.md",
+      "title": "Klub Telepati dan Kebosanan Bertingkat",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.109632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-telur-mata-sapi.md",
+      "title": "Kebosanan dan Telur Mata Sapi di Tengah Konspirasi Sarapan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.109632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tenaga-nuklir.md",
+      "title": "Reaktor Nuklir dan Klub Pecinta Kerajinan Macrame",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.110695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-teropong.md",
+      "title": "Teropong Misterius di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.110695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tersandung.md",
+      "title": "Komunitas Tersandung di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.110695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-tidur.md",
+      "title": "Klub Insomnia dan Misteri Kursi Kosong",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.112274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-toko-buku-loak.md",
+      "title": "Misteri Buku yang Tidak Dibaca Sepanjang Waktu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.112783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tokoh-figuran.md",
+      "title": "Konspirasi Tokoh Figuran di Balik Layar",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.113337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Penjaga Kebosanan dan Fenomena \"Setuju\"",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.113849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-traktiran.md",
+      "title": "Restoran dengan Konsep Membosankan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.114355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-traktor.md",
+      "title": "Traktor dan Kebosanan di Ladang Tengah Kota",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.114896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-trenggiling.md",
+      "title": "Strategi Memikat Trenggiling di Tengah Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.114896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-tulisan-sandi.md",
+      "title": "Konspirasi Tersembunyi di Kantor Fotokopi",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.114896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-turis-dari-planet-lain.md",
+      "title": "Panduan Wisata Kosmik untuk Mengusir Kebosanan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.116643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-udara-pegunungan.md",
+      "title": "Udara Pegunungan dan Kebosanan Paling Mahal Sedunia",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.117156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-ukiran-tangan.md",
+      "title": "Bosan di Tengah Kayu",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.117650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-vampir.md",
+      "title": "Klub Malam yang Membosankan dan Vampir yang Stres",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.118142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-vitamin-C.md",
+      "title": "Hari Ketika Vitamin C Mengubah Segalanya",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.118746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-waktu.md",
+      "title": "Klub Eksklusif Penghitung Rumput",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.119352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-warung-pojok.md",
+      "title": "Kebosanan Berujung Revolusi di Warung Pojok",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.119352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Kebosanan dan Rahasia Purnama",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.120393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-wisata-alam.md",
+      "title": "Wisata Alam dan Insiden Perjalanan Membosankan yang Membingungkan",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.120957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-wisata-kota.md",
+      "title": "Panduan Tur Kota untuk Orang yang Tidak Suka Kota",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.121511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "kebosanan-zebra.md",
+      "title": "Zebra di Tengah Lapangan Golf",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.122001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan-zombie.md",
+      "title": "Klub Kebosanan dan Revolusi Zombie",
+      "path": "chatgpt/benda/Kebosanan/kebosanan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:52.122001+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1726,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1726,
+  "lastUpdated": "2025-05-09T03:22:01.493782+00:00"
+}

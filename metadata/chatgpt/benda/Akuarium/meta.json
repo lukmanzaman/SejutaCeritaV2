@@ -1,0 +1,3512 @@
+{
+  "name": "Akuarium",
+  "path": "chatgpt/benda/Akuarium",
+  "files": [
+    {
+      "name": "akuarium-Ayam.md",
+      "title": "Operasi Penyelamatan Ayam di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.238374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Balon-Udara.md",
+      "title": "Balon Udara dan Akuarium Rahasia di Atas Langit",
+      "path": "chatgpt/benda/Akuarium/akuarium-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.239570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Ban-Bekas.md",
+      "title": "Misteri Akuarium dan Ban Bekas di Balik Rumah Pak Renggo",
+      "path": "chatgpt/benda/Akuarium/akuarium-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.239570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Bantal-Guling.md",
+      "title": "Akuarium Rahasia dan Konspirasi Bantal Guling",
+      "path": "chatgpt/benda/Akuarium/akuarium-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.240743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Batu-Bata.md",
+      "title": "Dilema Batin Tukang Akuarium dan Batu Bata Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.240743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Bawang-Putih.md",
+      "title": "Lomba Akuarium dan Bawang Putih",
+      "path": "chatgpt/benda/Akuarium/akuarium-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.240743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Bebek.md",
+      "title": "Bebek-Bebek yang Tidak Pernah Tidur di Akuarium Tercanggih Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.242145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Beras.md",
+      "title": "Misteri Beras yang Tidak Tenggelam",
+      "path": "chatgpt/benda/Akuarium/akuarium-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.242145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Botol-Kaca.md",
+      "title": "Misteri Akuarium dan Botol Kaca yang Terlalu Serius",
+      "path": "chatgpt/benda/Akuarium/akuarium-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.242145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan Berisi Strategi Pemilu dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.243463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Bunga-Mawar.md",
+      "title": "Akuarium Mawar dan Misteri Air Suci",
+      "path": "chatgpt/benda/Akuarium/akuarium-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.243463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Cendol.md",
+      "title": "Warung Cendol di Bawah Akuarium Raksasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.244465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Cermin.md",
+      "title": "Refleksi Perairan yang Membingungkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.244465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Cokelat-Batangan.md",
+      "title": "Misteri Akuarium dan Cokelat Batangan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.244465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Daftar-belanja.md",
+      "title": "Teka-teki Daftar Belanja dan Akuarium Ajaib",
+      "path": "chatgpt/benda/Akuarium/akuarium-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.245995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Dasi-Kupu-kupu.md",
+      "title": "Misteri Akuarium dan Dasi Kupu-Kupu yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.246499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Donat.md",
+      "title": "Misteri Akuarium dan Donat yang Tak Pernah Tenggelam",
+      "path": "chatgpt/benda/Akuarium/akuarium-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.246499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Drama-Radio.md",
+      "title": "Siaran Akuarium dan Misteri Ikan Beraksen Italia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.247544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Ember-air.md",
+      "title": "Misteri Akuarium dan Ember Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.248115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Gamelan.md",
+      "title": "Orkestra Akuarium dan Kegemparan di Pusat Budaya",
+      "path": "chatgpt/benda/Akuarium/akuarium-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.248600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Gelas.md",
+      "title": "Misteri Besar di Balik Akuarium dan Gelas",
+      "path": "chatgpt/benda/Akuarium/akuarium-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.248600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Gudang.md",
+      "title": "Gudang Akuarium dan Misteri Ikan Berseragam",
+      "path": "chatgpt/benda/Akuarium/akuarium-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.248600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Halaman-rumah.md",
+      "title": "Kisah Akuarium Penuh Rencana di Halaman Rumah",
+      "path": "chatgpt/benda/Akuarium/akuarium-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.249603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Ikan-tuna.md",
+      "title": "Akuarium Tunamorfosis di Tepi Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.249603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Jalan-Setapak.md",
+      "title": "Rencana Rahasia Akuarium dan Jalan Setapak",
+      "path": "chatgpt/benda/Akuarium/akuarium-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.250937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Jam-Dinding.md",
+      "title": "Rahasia Pekerjaan Seorang Ahli Akuarium dan Jam Dinding",
+      "path": "chatgpt/benda/Akuarium/akuarium-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.250937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Jendela.md",
+      "title": "Konspirasi Akuarium di Balik Jendela",
+      "path": "chatgpt/benda/Akuarium/akuarium-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.251937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Jeruk.md",
+      "title": "Petualangan Jeruk di Akuarium Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.251937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kacang.md",
+      "title": "Misteri Akuarium dan Kacang yang Tak Pernah Dimakan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.251937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kalkulator.md",
+      "title": "Akuarium Kebijakan dan Kalkulator Kebahagiaan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.253304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kambing.md",
+      "title": "Akuarium Kambing dan Konspirasi Air Garam",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.253852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kasur.md",
+      "title": "Insiden Kasur dan Akuarium di Festival Perabotan Tahunan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.253852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kebun-binatang.md",
+      "title": "Akuarium dan Kebun Binatang dalam Perang Dingin Keanekaragaman Hayati",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.255138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Keju.md",
+      "title": "Keju yang Menyelamatkan Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.255138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kendi-Tanah-Liat.md",
+      "title": "Misteri Akuarium dan Kendi Tanah Liat yang Mengubah Jalan Hidup",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.256511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kentang-Goreng.md",
+      "title": "Akuarium Kentang Goreng dan Misteri Tanpa Saus",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.257048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kerajinan-tangan.md",
+      "title": "Klub Akuarium dan Rajutan Rahasia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.257655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Keranjang.md",
+      "title": "Akuarium dan Keranjang Berujung Kompetisi",
+      "path": "chatgpt/benda/Akuarium/akuarium-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.258176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Kereta-Api.md",
+      "title": "Akuarium di Gerbong Terakhir",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.258688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kertas.md",
+      "title": "Seminar Akuarium dan Seni Origami di Tengah Kekacauan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.259252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kipas-Angin.md",
+      "title": "Misteri Akuarium Angin dan Sekumpulan Ikan yang Tidak Punya Panduan Hidup",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.259252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kopi-Bubuk.md",
+      "title": "Dilema Akuarium dan Kopi Bubuk yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.259252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Korek-Api.md",
+      "title": "Misteri Akuarium dan Korek Api di Ruang Tunggu Klinik Gigi",
+      "path": "chatgpt/benda/Akuarium/akuarium-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.260820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kue-lebaran.md",
+      "title": "Keajaiban Akuarium dan Kue Lidah Ketupat",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.260820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Kunci-Gembok.md",
+      "title": "Misteri Akuarium Terkunci",
+      "path": "chatgpt/benda/Akuarium/akuarium-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.261795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Lampu-Minyak.md",
+      "title": "Akuarium Yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Akuarium/akuarium-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.262294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Lem-Uhu.md",
+      "title": "Misteri Akuarium dan Revolusi Lem",
+      "path": "chatgpt/benda/Akuarium/akuarium-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.262789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Lilin.md",
+      "title": "Konspirasi Akuarium dan Lilin yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.262789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Lonceng.md",
+      "title": "Misteri Lonceng di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.263681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Madu-Murni.md",
+      "title": "Rahasia Koloni Lebah di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.263681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Mainan-Anak-anak.md",
+      "title": "Strategi Rahasia di Balik Akuarium dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Akuarium/akuarium-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.264870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Mangga.md",
+      "title": "Konspirasi Akuarium dan Mangga: Sebuah Misteri Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.265384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Meja.md",
+      "title": "Kejadian Aneh di Kursus Desain Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.265384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Menu-sarapan.md",
+      "title": "Sarapan di Antara Ikan-Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.266349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Mie-Instan.md",
+      "title": "Mie Instan dan Rahasia Akuarium Kota Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.266841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Nanas-Kaleng.md",
+      "title": "Akuarium dan Misteri Nanas Kaleng yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.266841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Nyamuk.md",
+      "title": "Misteri Akuarium dan Komplotan Nyamuk",
+      "path": "chatgpt/benda/Akuarium/akuarium-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.267843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Obeng.md",
+      "title": "Petualangan Akuarium dan Obeng yang Nyaris Masuk Akal",
+      "path": "chatgpt/benda/Akuarium/akuarium-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.267843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Oreo.md",
+      "title": "Akuarium dan Misteri Biskuit Hitam-Putih",
+      "path": "chatgpt/benda/Akuarium/akuarium-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.267843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Pakan-Ternak.md",
+      "title": "Operasi Rahasia Akuarium dan Pakan Ternak",
+      "path": "chatgpt/benda/Akuarium/akuarium-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.269288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Paku.md",
+      "title": "Akuarium Rahasia dan Klub Paku-Paku",
+      "path": "chatgpt/benda/Akuarium/akuarium-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.269775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Panci.md",
+      "title": "Insiden Akuarium dan Panci di Tengah Seminar Memasak",
+      "path": "chatgpt/benda/Akuarium/akuarium-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.270351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Patung.md",
+      "title": "Misteri Patung di Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.271820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Pelelangan.md",
+      "title": "Pelelangan Akuarium yang Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.271820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Permen-Karet.md",
+      "title": "Misteri Akuarium dan Permen Karet",
+      "path": "chatgpt/benda/Akuarium/akuarium-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.272895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Piring.md",
+      "title": "Misteri Hidup di Bawah Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.272895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Pisang.md",
+      "title": "Misteri Pisang di Akuarium Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.274174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Pohon-kelapa.md",
+      "title": "Akuarium Besar dan Pohon Kelapa yang Tidak Sengaja Terkenal",
+      "path": "chatgpt/benda/Akuarium/akuarium-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.274674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Roti-Bakar.md",
+      "title": "Strategi Roti Bakar di Tengah Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.275207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Roti-Tawar.md",
+      "title": "Akuarium Roti: Ketika Kehidupan Laut dan Sarapan Bertemu",
+      "path": "chatgpt/benda/Akuarium/akuarium-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.275750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sabun.md",
+      "title": "Rahasia Sabun Terkutuk di Akuarium Taman Luhur",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.276250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Teori Evolusi di Akuarium Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.276757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Sapi.md",
+      "title": "Rahasia Akuarium dan Sapi yang Tidak Pernah Kita Duga",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.276757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Sapu-Lidi.md",
+      "title": "Misteri Akuarium di Tengah Ladang",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.276757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Selai-Kacang.md",
+      "title": "Konspirasi Akuarium dan Selai Kacang",
+      "path": "chatgpt/benda/Akuarium/akuarium-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.278268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Selang-Air.md",
+      "title": "Kebocoran Misterius di Toko Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.278838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Semangka.md",
+      "title": "Misteri Akuarium Semangka di Pusat Perbelanjaan Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.279338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sendok-garpu.md",
+      "title": "Restoran Akuarium dan Filosofi Sendok Garpu",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.279903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sepatu.md",
+      "title": "Sepatu Diakuarium dan Misteri Ikan yang Tak Berjalan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.279903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Setrika.md",
+      "title": "Misteri Akuarium dan Setrika yang Terlalu Panas",
+      "path": "chatgpt/benda/Akuarium/akuarium-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.280809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sikat-Gigi.md",
+      "title": "Rencana Besar Pembersihan Ikan Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.280809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Sisir.md",
+      "title": "Akuarium Sisir dan Konspirasi Ikan yang Tak Tersisir",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.281957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Sofa.md",
+      "title": "Klub Sofa Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.281957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Sosis.md",
+      "title": "Konspirasi Akuarium dan Sosis",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.281957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Sprei.md",
+      "title": "Peristiwa Misterius Akuarium dan Sprei yang Berhubungan Secara Tidak Masuk Akal",
+      "path": "chatgpt/benda/Akuarium/akuarium-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.283476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Susu-Kaleng.md",
+      "title": "Konspirasi Akuarium dan Susu Kaleng di Balai Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.283476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Tanaman-hias.md",
+      "title": "Misteri Akuarium dan Tanaman Hias di Toko Hobi Pak Darman",
+      "path": "chatgpt/benda/Akuarium/akuarium-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.284480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Tas-Sekolah.md",
+      "title": "Sekolah Misteri dan Akuarium Rahasia di Loker Nomor 42",
+      "path": "chatgpt/benda/Akuarium/akuarium-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.285172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Teh-Hijau.md",
+      "title": "Petualangan Teh Hijau di Tengah Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.285172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Telur-Asin.md",
+      "title": "Konspirasi Rahasia di Balik Akuarium dan Telur Asin",
+      "path": "chatgpt/benda/Akuarium/akuarium-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.285172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Tempe-Bacem.md",
+      "title": "Strategi Mahakarya Akuarium dan Tempe Bacem",
+      "path": "chatgpt/benda/Akuarium/akuarium-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.286174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Terompet.md",
+      "title": "Orkestra Akuarium dan Misteri Si Terompet Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.286174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Topi-Jerami.md",
+      "title": "Rahasia Akuarium dan Topi Jerami di Hari Sabtu yang Aneh",
+      "path": "chatgpt/benda/Akuarium/akuarium-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.287604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-Uang-receh.md",
+      "title": "Masalah Akuarium dan Misteri Uang Receh",
+      "path": "chatgpt/benda/Akuarium/akuarium-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.288158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Udang-Goreng.md",
+      "title": "Akuarium dan Misteri Udang Goreng Terhempas",
+      "path": "chatgpt/benda/Akuarium/akuarium-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.288158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Wortel.md",
+      "title": "Misteri Akuarium dan Klub Wortel Rahasia",
+      "path": "chatgpt/benda/Akuarium/akuarium-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.289133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-Yoghurt.md",
+      "title": "Konspirasi Rahasia Akuarium dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Akuarium/akuarium-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.289636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-action-figure.md",
+      "title": "Misteri Ikan yang Hilang dan Konferensi Rahasia Action Figure",
+      "path": "chatgpt/benda/Akuarium/akuarium-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.290142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-akrobat.md",
+      "title": "Lumba-Lumba, Lentera, dan Lompatan Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.290142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-album-foto.md",
+      "title": "Rahasia Besar Akuarium Keluarga dan Album Foto yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.290142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-alien-miskroskopis.md",
+      "title": "Akuarium Kecil dengan Masalah Besar",
+      "path": "chatgpt/benda/Akuarium/akuarium-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.291608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-alternatif-dari-internet.md",
+      "title": "Revolusi Digital di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.291608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-alun-alun.md",
+      "title": "Revolusi Akuarium di Alun-Alun Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.292611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-alur-cerita.md",
+      "title": "Misteri Akuarium dan Ikan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Akuarium/akuarium-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.292611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-anggota-DPR.md",
+      "title": "Agenda Rahasia di Balik Akuarium DPR",
+      "path": "chatgpt/benda/Akuarium/akuarium-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.293439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-angin-ribut.md",
+      "title": "Akuarium Terapung dan Angin Ribut",
+      "path": "chatgpt/benda/Akuarium/akuarium-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.293439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-angin.md",
+      "title": "Angin, Akuarium, dan Masalah di Toko Ikan Hias",
+      "path": "chatgpt/benda/Akuarium/akuarium-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.294417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-anjing-laut.md",
+      "title": "Ketika Anjing Laut Menjadi Konsultan Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.294417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-arsip-digital.md",
+      "title": "Arsip Digital Ikan-Ikan yang Tertukar",
+      "path": "chatgpt/benda/Akuarium/akuarium-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.294417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-arsip-rahasia.md",
+      "title": "Rahasia Berlumut di Balik Akuarium Kantor Pemerintah",
+      "path": "chatgpt/benda/Akuarium/akuarium-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.295611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-asam-cuka.md",
+      "title": "Misteri Akuarium dan Keganjilan Asam Cuka",
+      "path": "chatgpt/benda/Akuarium/akuarium-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.296868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Ikan Tropis dan Misteri Akuarium Tak Terkalahkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.297508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-audisi-superhero.md",
+      "title": "Audisi Superhero di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.298081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-awan-mendung.md",
+      "title": "Akuarium Besar dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Akuarium/akuarium-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.298666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-ayam-goreng.md",
+      "title": "Ayam Goreng dan Misteri Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.299746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-badai-salju.md",
+      "title": "Akuarium di Tengah Badai Salju",
+      "path": "chatgpt/benda/Akuarium/akuarium-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.299746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bajak-laut.md",
+      "title": "Akuarium Besar dan Rahasia Kapten Karp",
+      "path": "chatgpt/benda/Akuarium/akuarium-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.301024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-baju-baru.md",
+      "title": "Misteri Akuarium dan Baju Baru di Balai Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.301674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-baju-bekas.md",
+      "title": "Keajaiban Akuarium dan Dilema Baju Bekas",
+      "path": "chatgpt/benda/Akuarium/akuarium-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.302244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-baju-hazmat.md",
+      "title": "Insiden Tak Terduga di Laboratorium Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.302244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bakso.md",
+      "title": "Kompetisi Akuarium Bakso Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.302244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-balsem-gosok.md",
+      "title": "Petualangan Akuarium dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Akuarium/akuarium-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.303631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-banjir.md",
+      "title": "Akuarium Raksasa dan Banjir yang Tak Sengaja",
+      "path": "chatgpt/benda/Akuarium/akuarium-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.303631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Akuarium dan Kursi Goyang untuk Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.304633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-barang-retro.md",
+      "title": "Akuarium Retro dan Misteri Filter Kuno",
+      "path": "chatgpt/benda/Akuarium/akuarium-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.304633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-barang-teraneh-yang-dijual-online.md",
+      "title": "Akuarium Khusus Ikan yang Tidak Bisa Berenang",
+      "path": "chatgpt/benda/Akuarium/akuarium-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.306058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bayangan.md",
+      "title": "Bayangan di Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.306586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bedak-talkum.md",
+      "title": "Bedak Talkum dan Revolusi Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.307149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bekal-makanan.md",
+      "title": "Misteri Akuarium dan Bekal Tiga Lapis di Kantor",
+      "path": "chatgpt/benda/Akuarium/akuarium-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.307663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bekal-piknik.md",
+      "title": "Piknik di Akuarium dengan Kejutan Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.308217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-belalang.md",
+      "title": "Akuarium Belalang dan Teori Konspirasi yang Tak Sengaja",
+      "path": "chatgpt/benda/Akuarium/akuarium-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.308764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-belanja-bulanan.md",
+      "title": "Akuarium dan Strategi Belanja yang Sulit Dijelaskan",
+      "path": "chatgpt/benda/Akuarium/akuarium-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.308764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Akuarium Raksasa dan Kucing Galaksi Bermasalah",
+      "path": "chatgpt/benda/Akuarium/akuarium-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.308764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-berenang.md",
+      "title": "Perjuangan Renang di Akuarium Publik",
+      "path": "chatgpt/benda/Akuarium/akuarium-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.310062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-berita-dunia.md",
+      "title": "Kekacauan Global di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.310849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-berjalan-mundur.md",
+      "title": "Pertemuan Aneh di Toko Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.311356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-berkedip.md",
+      "title": "Misteri Berkedip di Akuarium Kota Tepi Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.311356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-berkemah.md",
+      "title": "Perkemahan Akuarium dan Misteri Ikan yang Tersinggung",
+      "path": "chatgpt/benda/Akuarium/akuarium-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.312358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-berkeringat.md",
+      "title": "Akuarium dan Keringat dalam Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.312724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-berlari.md",
+      "title": "Marathon Akuarium Fantastis",
+      "path": "chatgpt/benda/Akuarium/akuarium-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.312724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bernyanyi.md",
+      "title": "Kompetisi Bernyanyi Akuarium Nasional",
+      "path": "chatgpt/benda/Akuarium/akuarium-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.313729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bersih-bersih-mingguan.md",
+      "title": "Ritual Mingguan dan Misteri Ikan yang Hilang",
+      "path": "chatgpt/benda/Akuarium/akuarium-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.314734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bersin.md",
+      "title": "Misteri Bersin Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.314734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-beruang.md",
+      "title": "Rahasia Akuarium dan Beruang Cokelat yang Menjadi Detektif Dadakan",
+      "path": "chatgpt/benda/Akuarium/akuarium-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.314734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bicara-cepat.md",
+      "title": "Kehebohan Kompetisi Akuarium Tercepat di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.316143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bintang-jatuh.md",
+      "title": "Malam Hangat di Akuarium Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.317197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bintang-laut.md",
+      "title": "Petualangan Akuarium Ajaib",
+      "path": "chatgpt/benda/Akuarium/akuarium-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.317197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-biografi.md",
+      "title": "Kehidupan Rahasia Seorang Kurator Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.318200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bioluminescence.md",
+      "title": "Operasi Rahasia di Balik Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.319323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-biskuit.md",
+      "title": "Operasi Rahasia di Balik Akuarium dan Biskuit",
+      "path": "chatgpt/benda/Akuarium/akuarium-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.320647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-bisnis-kripto-abal-abal.md",
+      "title": "Akuarium yang Meledakkan Pasar Kripto",
+      "path": "chatgpt/benda/Akuarium/akuarium-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.321347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bola-plastik.md",
+      "title": "Misteri Akuarium dan Bola Plastik",
+      "path": "chatgpt/benda/Akuarium/akuarium-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.321855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bonus-pembelian.md",
+      "title": "Akuarium Misterius dan Bonus yang Meragukan",
+      "path": "chatgpt/benda/Akuarium/akuarium-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.321855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-buah-ara.md",
+      "title": "Petualangan Akuarium Buah Ara",
+      "path": "chatgpt/benda/Akuarium/akuarium-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.321855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-buah-labu.md",
+      "title": "Misteri Akuarium dan Labu Raksasa di Toko Hewan Peliharaan",
+      "path": "chatgpt/benda/Akuarium/akuarium-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.323595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-buah-segar.md",
+      "title": "Klub Akuarium dan Buah Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.323595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-budaya-amerika-americana.md",
+      "title": "Akuarium dan Festival Fried Pickles",
+      "path": "chatgpt/benda/Akuarium/akuarium-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.324598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-budaya-jepang.md",
+      "title": "Rahasia Besar di Balik Akuarium Sushi",
+      "path": "chatgpt/benda/Akuarium/akuarium-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.324598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-budaya-mesir-kuno.md",
+      "title": "Ketika Firaun Bertemu dengan Akuarium Modern",
+      "path": "chatgpt/benda/Akuarium/akuarium-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.325442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Akuarium Mesopotamia di Pasar Ikan Modern",
+      "path": "chatgpt/benda/Akuarium/akuarium-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.326013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-budaya-viking.md",
+      "title": "Akuarium Viking dan Rahasia Lele Berhelm",
+      "path": "chatgpt/benda/Akuarium/akuarium-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.326013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Akuarium untuk Ikan yang Tidak Pernah Membaca",
+      "path": "chatgpt/benda/Akuarium/akuarium-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.326013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-bulan-purnama.md",
+      "title": "Rahasia Akuarium Saat Bulan Purnama",
+      "path": "chatgpt/benda/Akuarium/akuarium-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.327212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-burung-bangau.md",
+      "title": "Burung Bangau dan Akuarium yang Terlalu Serius",
+      "path": "chatgpt/benda/Akuarium/akuarium-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.327212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-burung-merak.md",
+      "title": "Misteri Akuarium Besar dan Burung Merak yang Terlalu Pintar",
+      "path": "chatgpt/benda/Akuarium/akuarium-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.328474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-burung-merpati-pos.md",
+      "title": "Konferensi Akuarium dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Akuarium/akuarium-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.328897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Akuarium Penuh Harapan",
+      "path": "chatgpt/benda/Akuarium/akuarium-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.329445+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-burung-unta.md",
+      "title": "Keajaiban Akuarium Burung Unta",
+      "path": "chatgpt/benda/Akuarium/akuarium-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.330009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-cabai.md",
+      "title": "Misteri Akuarium dan Cabai Eksperimental",
+      "path": "chatgpt/benda/Akuarium/akuarium-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.330516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-catatan-kecil.md",
+      "title": "Misteri Akuarium dan Catatan Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.330516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-cegukan.md",
+      "title": "Misteri Akuarium dan Klub Cegukan",
+      "path": "chatgpt/benda/Akuarium/akuarium-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.330516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-cerita-The-Lord-of-the-Rings.md",
+      "title": "Persekutuan Cincin dan Akuarium Rahasia di Balik Rumah Makan Seafood",
+      "path": "chatgpt/benda/Akuarium/akuarium-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.331919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-cerita-pendek.md",
+      "title": "Akuarium dan Konspirasi Hiu yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Akuarium/akuarium-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.332983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-cerobong-asap.md",
+      "title": "Misteri Asap Akuarium dan Rahasia Rumah Tua",
+      "path": "chatgpt/benda/Akuarium/akuarium-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.333460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-daging-sapi-wagyu-termahal.md",
+      "title": "Rahasia Akuarium Wagyu dan Chef yang Terlalu Visioner",
+      "path": "chatgpt/benda/Akuarium/akuarium-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.333460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-danau.md",
+      "title": "Misteri Akuarium Danau Sambil Lalu",
+      "path": "chatgpt/benda/Akuarium/akuarium-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.334462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-daur-ulang.md",
+      "title": "Program Akuarium Inovatif dan Skandal Plastik Ilegal",
+      "path": "chatgpt/benda/Akuarium/akuarium-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.334942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-desain-font.md",
+      "title": "Ketika Akuarium dan Desain Font Bertemu di Dunia yang Tidak Siap",
+      "path": "chatgpt/benda/Akuarium/akuarium-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.335496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-desain-logo.md",
+      "title": "Desain Logo yang Terlalu Berbakat untuk Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.335996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-dinding-tembok.md",
+      "title": "Dinding Sebelah Akuarium yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Akuarium/akuarium-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.335996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-donasisumbangan.md",
+      "title": "Donasi Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Akuarium/akuarium-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.336987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-dosen-filsafat.md",
+      "title": "Filosofi Ikan dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.336987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-drama-berseri.md",
+      "title": "Serial Drama Akuarium dan Kode Rahasia Ikan Guppy",
+      "path": "chatgpt/benda/Akuarium/akuarium-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.338047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-drama-sekolah.md",
+      "title": "Akuarium Raksasa dan Audisi Teraneh Sepanjang Sejarah",
+      "path": "chatgpt/benda/Akuarium/akuarium-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.338047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-drum-alat-musik.md",
+      "title": "Peristiwa Aneh di Balik Akuarium dan Drum",
+      "path": "chatgpt/benda/Akuarium/akuarium-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.339087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-ekonomi-global.md",
+      "title": "Akuarium Paling Berpengaruh di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.339087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ensiklopedia.md",
+      "title": "Misteri Besar Penyu Pelompat di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.339996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-es-krim.md",
+      "title": "Misteri Akuarium yang Bocor dan Es Krim yang Meleleh",
+      "path": "chatgpt/benda/Akuarium/akuarium-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.339996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-es-teh.md",
+      "title": "Misteri Es Teh di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.341028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-etalase-toko.md",
+      "title": "Kehebohan di Toko Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.341028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-fairytaledongeng.md",
+      "title": "Pangeran Ikan dan Akuarium Terlarang",
+      "path": "chatgpt/benda/Akuarium/akuarium-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.342218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-fans-club.md",
+      "title": "Klub Pengagum Akuarium dan Misteri Ikan Tiga Warna",
+      "path": "chatgpt/benda/Akuarium/akuarium-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.342853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-fenomena-pasang-surut.md",
+      "title": "Misteri Akuarium yang Mengikuti Jadwal Pasang Surut",
+      "path": "chatgpt/benda/Akuarium/akuarium-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.343398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-film-berbiaya-murah.md",
+      "title": "Akuarium dan Film Paling Murah di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.343901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-film-kartun.md",
+      "title": "Seminar Lautan dan Layar: Kisah Akuarium yang Menjadi Bioskop Kartun",
+      "path": "chatgpt/benda/Akuarium/akuarium-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.343901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-firaun-mesir.md",
+      "title": "Misteri Akuarium Firaun dan Rahasia Purba",
+      "path": "chatgpt/benda/Akuarium/akuarium-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.344959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-fosil.md",
+      "title": "Misteri Fosil di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.344959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-funitur-jenis-baru.md",
+      "title": "Revolusi Akuarium dan Kursi yang Tidak Bisa Duduk",
+      "path": "chatgpt/benda/Akuarium/akuarium-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.346081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-galaksi-bintang.md",
+      "title": "Misteri Akuarium Bintang di Toko Ikan Pak Gibran",
+      "path": "chatgpt/benda/Akuarium/akuarium-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.346081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-game-komputer.md",
+      "title": "Turnamen Akuarium Digital",
+      "path": "chatgpt/benda/Akuarium/akuarium-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.347394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gang-kecil.md",
+      "title": "Misteri Akuarium dan Gang yang Terlupakan",
+      "path": "chatgpt/benda/Akuarium/akuarium-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.347394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-garam-himalaya.md",
+      "title": "Rahasia Akuarium Garam Himalaya dan Ikan yang Terlalu Santai",
+      "path": "chatgpt/benda/Akuarium/akuarium-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.348396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gas-mulia.md",
+      "title": "Kejadian Aneh di Akuarium Gas Mulia",
+      "path": "chatgpt/benda/Akuarium/akuarium-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.348830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gaun-malam.md",
+      "title": "Gaun Malam, Akuarium, dan Konferensi yang Nyaris Mematikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.348830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gaya-hidup-alternatif.md",
+      "title": "Akuarium dan Gaya Hidup Alternatif: Petualangan Komunitas Tangki Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.349833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gaya-potongan-rambut.md",
+      "title": "Salon Sirip dan Gelombang: Revolusi Gaya Rambut Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.349833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gedung-bertingkat.md",
+      "title": "Misteri Akuarium Raksasa di Tengah Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Akuarium/akuarium-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.349833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gelembung-sabun.md",
+      "title": "Operasi Rahasia Gelembung Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.351260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-geografi.md",
+      "title": "Peta Dunia di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.351260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gerakan-lambat.md",
+      "title": "Akuarium Lambat dan Rencana yang Menggelikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.352357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gerhana-bulan.md",
+      "title": "Malam Ketika Akuarium Menjadi Pusat Observasi Astronomi",
+      "path": "chatgpt/benda/Akuarium/akuarium-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.352357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gerimis.md",
+      "title": "Gerimis di Dalam Akuarium yang Salah Alamat",
+      "path": "chatgpt/benda/Akuarium/akuarium-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.353347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-gitar.md",
+      "title": "Konser Gitar Bawah Laut yang Nyaris Sukses",
+      "path": "chatgpt/benda/Akuarium/akuarium-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.353879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Akuarium dan Misteri Ikan Lele",
+      "path": "chatgpt/benda/Akuarium/akuarium-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.353879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gosip-selebriti.md",
+      "title": "Skandal di Akuarium Kota: Misteri Ikan Bintang",
+      "path": "chatgpt/benda/Akuarium/akuarium-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.353879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-gunung-berapi.md",
+      "title": "Perburuan Ikan Neon di Lereng Vulkanik",
+      "path": "chatgpt/benda/Akuarium/akuarium-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.355264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-halilintar.md",
+      "title": "Petir di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.356577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-halte-bus.md",
+      "title": "Misteri Halte Bus dan Akuarium Raksasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.356577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-hantu.md",
+      "title": "Misteri Akuarium dan Hantu Penggila Sushi",
+      "path": "chatgpt/benda/Akuarium/akuarium-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.357765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-harapan.md",
+      "title": "Akuarium Harapan dan Misteri Ikan Tanpa Nama",
+      "path": "chatgpt/benda/Akuarium/akuarium-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.358328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-harmonika.md",
+      "title": "Simfoni di Bawah Permukaan",
+      "path": "chatgpt/benda/Akuarium/akuarium-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.358913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-harta-karun.md",
+      "title": "Perburuan Harta Karun di Balik Akuarium Supermarket",
+      "path": "chatgpt/benda/Akuarium/akuarium-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.358913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-helm.md",
+      "title": "Helm Akuarium dan Kompetisi Gila di Balik Layar",
+      "path": "chatgpt/benda/Akuarium/akuarium-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.358913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-hewan-purba.md",
+      "title": "Akuarium Hiu Gading dan Misteri Ikan Purba",
+      "path": "chatgpt/benda/Akuarium/akuarium-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.360275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-hujan-es.md",
+      "title": "Akuarium, Hujan Es, dan Konspirasi Kecil di Pinggir Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.360979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-hukum-fisika.md",
+      "title": "Sebuah Akuarium Bernama Kekacauan",
+      "path": "chatgpt/benda/Akuarium/akuarium-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.361542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet di Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.361542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-hutan-lebat.md",
+      "title": "Misteri Akuarium Raksasa di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Akuarium/akuarium-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.361542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-hutan-yang-lebat.md",
+      "title": "Akuarium Raksasa di Tengah Hutan",
+      "path": "chatgpt/benda/Akuarium/akuarium-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.363018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ikan-asin.md",
+      "title": "Kasus Luar Biasa di Akuarium Kota Lempang",
+      "path": "chatgpt/benda/Akuarium/akuarium-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.363018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-ikan-hias.md",
+      "title": "Misteri Akuarium yang Mengguncang Dunia Perikanan",
+      "path": "chatgpt/benda/Akuarium/akuarium-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.364276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ikan-hiu.md",
+      "title": "Petualangan Absurd di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.364276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ikan-mas.md",
+      "title": "Konspirasi Akuarium Terbesar Sepanjang Masa",
+      "path": "chatgpt/benda/Akuarium/akuarium-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.365404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-isi-dompet.md",
+      "title": "Dompet Kosong di Tengah Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.365404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-isi-kulkas.md",
+      "title": "Pertemuan Rahasia di Balik Kaca Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.366534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-isyarat-tangan.md",
+      "title": "Akuarium, Isyarat Tangan, dan Konferensi Rahasia Ikan Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.366534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-iuran-warga.md",
+      "title": "Akuarium Kolektif dan Drama Iuran Warga",
+      "path": "chatgpt/benda/Akuarium/akuarium-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.367600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-jalan-buntu.md",
+      "title": "Akuarium di Tengah Jalan Buntu",
+      "path": "chatgpt/benda/Akuarium/akuarium-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.367600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-jasa-pencucian.md",
+      "title": "Layanan Cuci Akuarium dan Nasib Seekor Ikan yang Menyerah pada Kapitalisme",
+      "path": "chatgpt/benda/Akuarium/akuarium-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.368668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-jejak-kaki.md",
+      "title": "Misteri Akuarium dan Jejak Kaki Basah",
+      "path": "chatgpt/benda/Akuarium/akuarium-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.368668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-joged-dangdut.md",
+      "title": "Komedi Akuarium dan Joged Dangdut di Tengah Kekacauan Kota Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.369798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-junk-food.md",
+      "title": "Restoran Cepat Saji di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.369798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kabut-tebal.md",
+      "title": "Kabut Tebal dan Seekor Ikan yang Menyamar Menjadi Presiden",
+      "path": "chatgpt/benda/Akuarium/akuarium-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.370806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kacamata-baca.md",
+      "title": "Akuarium Misterius dan Kacamata Baca Berukuran Kolosal",
+      "path": "chatgpt/benda/Akuarium/akuarium-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.370806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kacamata.md",
+      "title": "Akuarium dan Kacamata: Sebuah Revolusi Optik yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.371872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kaligrafi.md",
+      "title": "Penemuan Revolusioner di Akuarium Kaligrafi",
+      "path": "chatgpt/benda/Akuarium/akuarium-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.371872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kamus.md",
+      "title": "Kamus Rahasia di Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.372880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kantin-sekolah.md",
+      "title": "Revolusi Kantin dan Akuarium Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.373947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kantong-baju.md",
+      "title": "Misteri Ikan Neon di Kantong Baju",
+      "path": "chatgpt/benda/Akuarium/akuarium-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.373947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kapal-karam.md",
+      "title": "Kapal Karam di Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.373947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Akuarium Raksasa yang Terlalu Serius",
+      "path": "chatgpt/benda/Akuarium/akuarium-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.375231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kapal-selam.md",
+      "title": "Operasi Rahasia Akuarium Kapal Selam",
+      "path": "chatgpt/benda/Akuarium/akuarium-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.376553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-karakter-NPC.md",
+      "title": "Akuarium Penuh Misteri dan Petualangan NPC",
+      "path": "chatgpt/benda/Akuarium/akuarium-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.376553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kaset-pita.md",
+      "title": "Revolusi Akuarium dan Kaset Pita di Era Modern",
+      "path": "chatgpt/benda/Akuarium/akuarium-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.377556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-keadaan-distopia.md",
+      "title": "Revolusi Akuarium dan Kudeta Ikan Mas",
+      "path": "chatgpt/benda/Akuarium/akuarium-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.378560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-keadaan-utopia.md",
+      "title": "Akuarium Harmoni dan Kelebihan Ikan yang Filosofis",
+      "path": "chatgpt/benda/Akuarium/akuarium-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.379075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kebahagiaan.md",
+      "title": "Pencarian Kebahagiaan di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.380074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kebijakan-pajak-baru.md",
+      "title": "Akuarium Percontohan dan Pajak Ikan Hias Nasional",
+      "path": "chatgpt/benda/Akuarium/akuarium-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.380622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kebingungan.md",
+      "title": "Misteri Akuarium dan Strategi Bertahan Hidup di Tengah Kebingungan",
+      "path": "chatgpt/benda/Akuarium/akuarium-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.381159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kebosanan.md",
+      "title": "Hari-Hari Membosankan di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.381159+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kebun-sayur.md",
+      "title": "Kebun Sayur Terendam dan Rahasia Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.382179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kecambah.md",
+      "title": "Misteri Kecambah yang Tumbuh di Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.382179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kedinginan.md",
+      "title": "Akuarium Es Misterius di Tepi Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.384071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kegalauan.md",
+      "title": "Drama Kegalauan di Balik Kaca Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.384671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kegiatan-merambah-pantai.md",
+      "title": "Penemuan Revolusioner di Pantai Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.384671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kehabisan-persediaan.md",
+      "title": "Akuarium dan Krisis Pakan Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.385674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kehausan.md",
+      "title": "Air yang Tak Pernah Mengalir",
+      "path": "chatgpt/benda/Akuarium/akuarium-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.385674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kehidupan-santai.md",
+      "title": "Strategi Rahasia Pemuda Akuarium di Tengah Gelombang Santai",
+      "path": "chatgpt/benda/Akuarium/akuarium-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.385674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kekenyangan.md",
+      "title": "Kompetisi Makan di Akuarium Terbesar Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.386673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kelaparan.md",
+      "title": "Masalah Besar di Akuarium Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.386673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kelelawar.md",
+      "title": "Kelelawar Akuarium dan Teori Evolusi yang Tak Sengaja",
+      "path": "chatgpt/benda/Akuarium/akuarium-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.387806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kelomanghermit-crab.md",
+      "title": "Konferensi Rahasia Kelomang Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.387806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kendang-alat-musik.md",
+      "title": "Kompetisi Akuarium Kendang Internasional",
+      "path": "chatgpt/benda/Akuarium/akuarium-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.388807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kepanasan.md",
+      "title": "Akuarium Kota dan Drama Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.389256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kepiting.md",
+      "title": "Persekongkolan Kepiting di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.389256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Akuarium dengan Kerang yang Berbisik (Tapi Diam)",
+      "path": "chatgpt/benda/Akuarium/akuarium-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.390278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-keripik.md",
+      "title": "Misteri Akuarium dan Keripik yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.390278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kerupuk.md",
+      "title": "Ketika Akuarium dan Kerupuk Bertemu di Tengah Kekacauan",
+      "path": "chatgpt/benda/Akuarium/akuarium-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.390278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kesepian.md",
+      "title": "Akuarium Kesepian dan Teori Kelongan Sosial",
+      "path": "chatgpt/benda/Akuarium/akuarium-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.391676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kisah-petualangan.md",
+      "title": "Rahasia Akuarium yang Selalu Kehabisan Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.391676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kliping-berita.md",
+      "title": "Klub Berita Akuarium dan Misteri Ikan Berkumis",
+      "path": "chatgpt/benda/Akuarium/akuarium-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.393082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-koboi.md",
+      "title": "Duel di Tengah Akuarium Cowboy Ranch",
+      "path": "chatgpt/benda/Akuarium/akuarium-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.393082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-koleksi-perangko.md",
+      "title": "Misteri Akuarium dan Perangko Langka",
+      "path": "chatgpt/benda/Akuarium/akuarium-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.394439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kombinasi-warna.md",
+      "title": "Misteri di Balik Akuarium Warna-Warni",
+      "path": "chatgpt/benda/Akuarium/akuarium-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.394439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-komputer-kuantum.md",
+      "title": "Rahasia Akuarium Kuantum di Toko Ikan Pinggir Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.395448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kopi-instan.md",
+      "title": "Keajaiban Akuarium dan Kopi Instan di Tengah Pasar Malam",
+      "path": "chatgpt/benda/Akuarium/akuarium-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.395958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kosmetik.md",
+      "title": "Rahasia Luminous di Dalam Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.395958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kota-bawah-tanah.md",
+      "title": "Kota di Bawah Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.397085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kriteria-barang-mewah.md",
+      "title": "Akuarium Mewah dan Masalah Sosial Ikan Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.397559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kuda-terbang.md",
+      "title": "Kehebohan Akuarium Udara dan Kuda-Kuda Bersenjata Sayap",
+      "path": "chatgpt/benda/Akuarium/akuarium-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.398062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kuliner-ekstrim.md",
+      "title": "Bisnis Gurita Wahana dan Sup Teriaki",
+      "path": "chatgpt/benda/Akuarium/akuarium-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.398062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kunang-kunang.md",
+      "title": "Akuarium Terbesar di Dunia dan Kasus Kunang-Kunang yang Tidak Diinginkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.399064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-kura-kura.md",
+      "title": "Misteri Akuarium dan Kura-Kura yang Mengajukan Petisi",
+      "path": "chatgpt/benda/Akuarium/akuarium-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.399771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-kursi-yg-nyaman.md",
+      "title": "Kursi yang Nyaman di Balik Akuarium Megah",
+      "path": "chatgpt/benda/Akuarium/akuarium-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.399771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lagu-pengantar-tidur.md",
+      "title": "Tidur di Antara Ikan dan Nada",
+      "path": "chatgpt/benda/Akuarium/akuarium-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.399771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lampu-hemat-energi.md",
+      "title": "Rahasia Cahaya Biru di Akuarium Kota Kecil",
+      "path": "chatgpt/benda/Akuarium/akuarium-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.401088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-lapangan-kosong.md",
+      "title": "Konspirasi Akuarium di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Akuarium/akuarium-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.401088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lauk-pauk.md",
+      "title": "Seminar Akuarium dan Lauk Pauk yang Berakhir di Wajan",
+      "path": "chatgpt/benda/Akuarium/akuarium-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.402672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-laut-dalam.md",
+      "title": "Akuarium Terbalik dan Konferensi Laut Dalam",
+      "path": "chatgpt/benda/Akuarium/akuarium-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.403242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lelucon.md",
+      "title": "Misteri Karier Penjaga Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.403242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lemari-besi.md",
+      "title": "Rahasia Besar di Balik Akuarium Kantor Bank",
+      "path": "chatgpt/benda/Akuarium/akuarium-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.404228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-libur-panjang.md",
+      "title": "Liburan Panjang dan Misteri Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.404228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-lorong-bawah-tanah.md",
+      "title": "Akuarium Rahasia dan Lorong yang Menyimpan Rahasia Lebih Dalam Lagi",
+      "path": "chatgpt/benda/Akuarium/akuarium-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.405162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lukisan-abstrak.md",
+      "title": "Akuarium dan Manusia yang Melukis Gelombang Kehidupan",
+      "path": "chatgpt/benda/Akuarium/akuarium-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.405162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-lukisan-gua.md",
+      "title": "Rahasia Akuarium dan Lukisan Gua",
+      "path": "chatgpt/benda/Akuarium/akuarium-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.405162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lumba-lumba.md",
+      "title": "Konferensi Rahasia di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.406416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-lupa.md",
+      "title": "Lupa Ikan di Akuarium dan Ancaman Konferensi",
+      "path": "chatgpt/benda/Akuarium/akuarium-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.406416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-makan.md",
+      "title": "Restoran Akuarium dan Dilema Sup Ikan Transparan",
+      "path": "chatgpt/benda/Akuarium/akuarium-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.407729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-makanan-fermentasi.md",
+      "title": "Fermentasi Akuarium dan Revolusi Kuliner di Kota Lembab",
+      "path": "chatgpt/benda/Akuarium/akuarium-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.407729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-mandi.md",
+      "title": "Akuarium di Kamar Mandi dan Masalah yang Menggelembung",
+      "path": "chatgpt/benda/Akuarium/akuarium-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.407729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-manusia-masa-depan.md",
+      "title": "Revolusi Akuarium dan Orang-Orang Berinsang",
+      "path": "chatgpt/benda/Akuarium/akuarium-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.409145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-manusia-purba.md",
+      "title": "Akuarium Megalodon dan Misteri Fosil yang Salah Tempat",
+      "path": "chatgpt/benda/Akuarium/akuarium-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.409145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-marketing.md",
+      "title": "Strategi Marketing untuk Akuarium Tak Berair",
+      "path": "chatgpt/benda/Akuarium/akuarium-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.410434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-martabak.md",
+      "title": "Misteri Martabak Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.410434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-mata-uang-kuno.md",
+      "title": "Rahasia Mengerikan di Dasar Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.411493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-matahari-terbenam.md",
+      "title": "Akuarium di Tengah Matahari Terbenam",
+      "path": "chatgpt/benda/Akuarium/akuarium-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.411493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-matahari-terbit.md",
+      "title": "Misteri Lumba-Lumba yang Terlalu Pagi",
+      "path": "chatgpt/benda/Akuarium/akuarium-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.412604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-matematika.md",
+      "title": "Pergulatan Matematika dan Filter Air Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.412604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-memasak.md",
+      "title": "Chef dan Akuarium Ajaib",
+      "path": "chatgpt/benda/Akuarium/akuarium-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.413738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-membaca-terbalik.md",
+      "title": "Klub Akuarium dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Akuarium/akuarium-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.413738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-membaca.md",
+      "title": "Klub Membaca Akuarium dan Misteri Ikan yang Menghilang",
+      "path": "chatgpt/benda/Akuarium/akuarium-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.414774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-mengantuk.md",
+      "title": "Akuarium Besar dan Misteri Mengantuk",
+      "path": "chatgpt/benda/Akuarium/akuarium-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.414774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-mengetik.md",
+      "title": "Misteri Keyboard Basah di Balik Akuarium Raksasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.415937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-menguap-ngantuk.md",
+      "title": "Tidur di Antara Gelembung Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.415937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-mental-baja.md",
+      "title": "Petualangan Akuarium dan Kompetisi Mental Baja",
+      "path": "chatgpt/benda/Akuarium/akuarium-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.416983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-mikroskop.md",
+      "title": "Akuarium Misterius dan Mikroskop yang Terlalu Detail",
+      "path": "chatgpt/benda/Akuarium/akuarium-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.416983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-mimpi-buruk.md",
+      "title": "Insomnia Ikan dan Drama Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.418062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-mimpi.md",
+      "title": "Akuarium Peramal dan Mimpi yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Akuarium/akuarium-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.418062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-miniatur-hewan-plastik.md",
+      "title": "Lomba Akuarium Miniatur Hewan Plastik yang Penuh Intrik",
+      "path": "chatgpt/benda/Akuarium/akuarium-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.418062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-minuman-non-alkohol.md",
+      "title": "Strategi Pemasaran Luar Biasa dari Akuarium dan Minuman Non-Alkohol",
+      "path": "chatgpt/benda/Akuarium/akuarium-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.419493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-minuman-soda.md",
+      "title": "Strategi Soda dan Akuarium Bermasalah",
+      "path": "chatgpt/benda/Akuarium/akuarium-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.419493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-minyak-angin.md",
+      "title": "Akuarium Minyak Angin dan Misteri Ikan Yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Akuarium/akuarium-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.420552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-monitor-CRT-hitam-putih.md",
+      "title": "Akuarium Hitam Putih dan Klub Rahasia Para Pecinta CRT",
+      "path": "chatgpt/benda/Akuarium/akuarium-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.420552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-msg-monosodium-glutamat.md",
+      "title": "Resep Rahasia Akuarium MSG",
+      "path": "chatgpt/benda/Akuarium/akuarium-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.421632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-mumi-mesir.md",
+      "title": "Keajaiban Akuarium Firaun yang Terlupakan",
+      "path": "chatgpt/benda/Akuarium/akuarium-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.421632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-musik-instrumental.md",
+      "title": "Orkestra Air dan Kegelisahan Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.422635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-musim-gugur.md",
+      "title": "Misteri Daun Maple di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.422635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-nada-musik.md",
+      "title": "Kompetisi Nada Akuarium: Simfoni untuk Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.423648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-nafsu-makan.md",
+      "title": "Restoran Akuarium dan Nafsu Makan yang Tak Terpuaskan",
+      "path": "chatgpt/benda/Akuarium/akuarium-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.423648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-nasi.md",
+      "title": "Misteri Akuarium Nasi di Rumah Makan Sederhana",
+      "path": "chatgpt/benda/Akuarium/akuarium-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.424702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-naskah-kuno.md",
+      "title": "Misteri Akuarium dan Naskah Kuno yang Terlalu Basah",
+      "path": "chatgpt/benda/Akuarium/akuarium-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.424702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-nelayan.md",
+      "title": "Misteri Akuarium Raksasa dan Nelayan yang Tak Mau Tidur",
+      "path": "chatgpt/benda/Akuarium/akuarium-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.425800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-nostalgia.md",
+      "title": "Akuarium Kenangan dan Kejayaan Seekor Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.425800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-novel-klasik.md",
+      "title": "Misteri Akuarium di Tengah Klub Buku",
+      "path": "chatgpt/benda/Akuarium/akuarium-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.426844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-obat-batuk-sirup.md",
+      "title": "Akuarium Rahasia dan Sirup Batuk Penyebab Revolusi",
+      "path": "chatgpt/benda/Akuarium/akuarium-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.426844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-obat-nyamuk.md",
+      "title": "Strategi Anti-Nyamuk di Akuarium Nasional: Sebuah Kisah Luar Biasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.427847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-olahraga-tinju.md",
+      "title": "Duel Tinju di Antara Gelembung Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.427847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-otak-yang-cerdas.md",
+      "title": "Akuarium Sains Terbesar di Dunia dan Misteri Tamu yang Menakutkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.429249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Akuarium Besar dan Perlombaan Siput Tercepat",
+      "path": "chatgpt/benda/Akuarium/akuarium-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.429249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-papan-reklame.md",
+      "title": "Kejahatan Akuarium dan Papan Reklame yang Membingungkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.430495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-paracetamol.md",
+      "title": "Misteri Akuarium dan Paracetamol yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.431026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pasar-tradisional.md",
+      "title": "Rahasia Akuarium Raksasa di Tengah Pasar",
+      "path": "chatgpt/benda/Akuarium/akuarium-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.431575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pedang-plastik.md",
+      "title": "Duel Akuarium dan Pedang Plastik di Balik Layar Kompetisi",
+      "path": "chatgpt/benda/Akuarium/akuarium-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.432143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pejalan-kaki.md",
+      "title": "Ketika Akuarium Memutuskan untuk Menjadi Trotoar",
+      "path": "chatgpt/benda/Akuarium/akuarium-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.432143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pelangi-sore.md",
+      "title": "Misteri Filter Akuarium yang Menyedot Pelangi",
+      "path": "chatgpt/benda/Akuarium/akuarium-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.433253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pembaca-berita.md",
+      "title": "Berita Akuarium dan Gelombang Gosip Lautan",
+      "path": "chatgpt/benda/Akuarium/akuarium-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.433703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penemuan-bersejarah.md",
+      "title": "Misteri Karang Purba dan Akuarium Seharga Sebuah Museum",
+      "path": "chatgpt/benda/Akuarium/akuarium-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.434258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pengetahuan-trivia.md",
+      "title": "Misteri di Balik Akuarium Raksasa dan Fakta-Fakta yang Mengejutkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.434760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penggemukan-ternak.md",
+      "title": "Akuarium Sapi dan Strategi Pakan Berteknologi Tinggi",
+      "path": "chatgpt/benda/Akuarium/akuarium-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.434760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penghuni-apartemen.md",
+      "title": "Misteri Akuarium dan Tetangga yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Akuarium/akuarium-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.435750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penghuni-gua.md",
+      "title": "Konspirasi Air Tawar di Tengah Gua",
+      "path": "chatgpt/benda/Akuarium/akuarium-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.436322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penjual-kaki-lima.md",
+      "title": "Ketika Penjual Kaki Lima Melawan Akuarium Raksasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.436322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-penyakit-karangan.md",
+      "title": "Misteri Penyakit Karangan di Akuarium Tropis",
+      "path": "chatgpt/benda/Akuarium/akuarium-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.436322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-penyu.md",
+      "title": "Penyu, Akuarium, dan Konspirasi Tertutup di Balik Kaca",
+      "path": "chatgpt/benda/Akuarium/akuarium-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.437807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-perang-makanan.md",
+      "title": "Pertempuran Mematikan di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.437807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Akuarium dengan Plot Twist Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.438807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perbaikan-jalan.md",
+      "title": "Sebuah Akuarium di Tengah Jalan Rusak",
+      "path": "chatgpt/benda/Akuarium/akuarium-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.439226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Masalah Akuarium yang Menggelegar",
+      "path": "chatgpt/benda/Akuarium/akuarium-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.439226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan-Jalan ke Akuarium yang Membingungkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.440230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-perikanan.md",
+      "title": "Kompetisi Akuarium Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.440230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-perisa-makanan-buatan.md",
+      "title": "Rasa Ikan yang Selalu Salah",
+      "path": "chatgpt/benda/Akuarium/akuarium-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.441276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perjalaman-antariksa.md",
+      "title": "Rahasia Akuarium Antariksa Komodo 7",
+      "path": "chatgpt/benda/Akuarium/akuarium-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.441276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perjalanan-darat.md",
+      "title": "Akuarium Keliling dan Misteri Ikan Pindang yang Hilang",
+      "path": "chatgpt/benda/Akuarium/akuarium-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.442616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-perjalanan-laut.md",
+      "title": "Misi Rahasia di Balik Akuarium Besar",
+      "path": "chatgpt/benda/Akuarium/akuarium-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.443133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-perjalanan-udara.md",
+      "title": "Masalah Akuarium di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Akuarium/akuarium-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.443133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-permainan-kartu.md",
+      "title": "Permainan Kartu Paling Aneh di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.444112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-permainan-sulap.md",
+      "title": "Rahasia Piranha dan Pesulap yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Akuarium/akuarium-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.444676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-permainan-ular-tangga.md",
+      "title": "Kompetisi Akuarium dan Ular-Tangga dalam Festival Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.445194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-permen-coklat.md",
+      "title": "Misteri Akuarium dan Permen Coklat yang Memusingkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.445194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-permen-rasa-baru.md",
+      "title": "Eksperimen Akuarium dan Permen Rasa Baru yang Terlalu Berani",
+      "path": "chatgpt/benda/Akuarium/akuarium-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.445194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-persaingan-antar-kementrian.md",
+      "title": "Diplomasi Karperasional",
+      "path": "chatgpt/benda/Akuarium/akuarium-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.446706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-persilangan-hewan-antar-spesies.md",
+      "title": "Akuarium Eksperimen dan Kehidupan yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Akuarium/akuarium-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.446706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Akuarium Botani dan Rahasia Persilangan yang Menghebohkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.447639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pesawat-antik.md",
+      "title": "Misteri Ikan Guppy di Pesawat Bermesin Baling-Baling",
+      "path": "chatgpt/benda/Akuarium/akuarium-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.448157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Ikan di Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.448157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-peta-dunia.md",
+      "title": "Peta Dunia di Akuarium Kantor Pak Herman",
+      "path": "chatgpt/benda/Akuarium/akuarium-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.449113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-petir-menyambar.md",
+      "title": "Akuarium Petir dan Rahasia Keluarga Santoso",
+      "path": "chatgpt/benda/Akuarium/akuarium-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.449113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-piano.md",
+      "title": "Orkestra Akuarium dan Piano yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.449113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pikiran.md",
+      "title": "Pikiran dalam Akuarium: Sebuah Komedi yang Tidak Biasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.450664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pintu-gerbang.md",
+      "title": "Pintu Gerbang Akuarium yang Menipu",
+      "path": "chatgpt/benda/Akuarium/akuarium-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.450664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-piring-terbang.md",
+      "title": "Akuarium, Piring Terbang, dan Sekelompok Ikan yang Terlalu Berambisi",
+      "path": "chatgpt/benda/Akuarium/akuarium-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.451666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pisau.md",
+      "title": "Teka-Teki Akuarium dan Pisau di Balik Restoran Sushi",
+      "path": "chatgpt/benda/Akuarium/akuarium-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.452183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pistol-air.md",
+      "title": "Persekutuan Rahasia Akuarium dan Pistol Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.452760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pizza.md",
+      "title": "Ketika Pizza Menjadi Pengurus Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.453259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-plester-luka.md",
+      "title": "Akuarium di Ruang Tunggu Klinik Luka",
+      "path": "chatgpt/benda/Akuarium/akuarium-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.453753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pohon-tertinggi.md",
+      "title": "Misteri Akuarium dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Akuarium/akuarium-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.453753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-politik-nasional.md",
+      "title": "Kudeta di Balik Dinding Kaca",
+      "path": "chatgpt/benda/Akuarium/akuarium-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.454756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-pomade.md",
+      "title": "Misteri Kilap di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.454756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-poster-pengumuman.md",
+      "title": "Kehebohan Akuarium dan Poster Pengumuman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Akuarium/akuarium-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.454756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-printer-makanan-3D.md",
+      "title": "Teknologi Cetak Makanan dan Dilema Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.456034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-procrastination.md",
+      "title": "Sekolah Akuarium dan Seni Menunda-nunda",
+      "path": "chatgpt/benda/Akuarium/akuarium-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.456034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-protein-shake.md",
+      "title": "Strategi Protein Shake di Tengah Pemberontakan Ikan Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.457037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-pupuk-kandang.md",
+      "title": "Ide Brilian yang Menyelam di Antara Pupuk dan Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.457412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-putri-duyung.md",
+      "title": "Akuarium Rahasia di Balik Kafe Pinggir Jalan",
+      "path": "chatgpt/benda/Akuarium/akuarium-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.457927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rakit.md",
+      "title": "Petualangan Akuarium Terapung di Tengah Danau",
+      "path": "chatgpt/benda/Akuarium/akuarium-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.458434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Akuarium dan Rambu Lalu Lintas",
+      "path": "chatgpt/benda/Akuarium/akuarium-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.458933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rambut-palsu.md",
+      "title": "Pertemuan Tak Terduga di Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.458933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-ramuan-minuman.md",
+      "title": "Ramuan Rahasia dan Akuarium yang Berbisik",
+      "path": "chatgpt/benda/Akuarium/akuarium-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.459939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-ransum-makanan.md",
+      "title": "Ransum Makanan dan Akuarium: Lika-Liku Kompetisi Hidup di Dalam Kaca",
+      "path": "chatgpt/benda/Akuarium/akuarium-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.459939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rasa-malas.md",
+      "title": "Akuarium dan Revolusi Rasa Malas",
+      "path": "chatgpt/benda/Akuarium/akuarium-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.459939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rasa-penasaran.md",
+      "title": "Petualangan Misterius di Balik Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.461461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rasi-bintang.md",
+      "title": "Ramalan Zodiak dari Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.462022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rawa-yang-seram.md",
+      "title": "Kabar dari Akuarium di Tengah Rawa Nyamuk",
+      "path": "chatgpt/benda/Akuarium/akuarium-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.462022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rejeki-nomplok.md",
+      "title": "Kejadian Aneh di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.462997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-reklamasi-pantai.md",
+      "title": "Operasi Lumba-Lumba Berkumis",
+      "path": "chatgpt/benda/Akuarium/akuarium-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.463533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rempah-rempah.md",
+      "title": "Bumbu Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.463533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rental-kendaraan-aneh.md",
+      "title": "Akuarium di Mobil Pemakan Cumi",
+      "path": "chatgpt/benda/Akuarium/akuarium-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.464451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-resep-nenek.md",
+      "title": "Misteri Sup Ikan Akuarium Nenek Kusmiati",
+      "path": "chatgpt/benda/Akuarium/akuarium-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.464451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-restoran.md",
+      "title": "Restoran dan Akuarium yang Terlalu Jujur",
+      "path": "chatgpt/benda/Akuarium/akuarium-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.465616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Akuarium dan Akun Gmail yang Menggemparkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.466206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-robot.md",
+      "title": "Robot Akuarium dan Proyek Revolusi Hidup Air",
+      "path": "chatgpt/benda/Akuarium/akuarium-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.466711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-rumah-kosong.md",
+      "title": "Akuarium Terakhir di Rumah yang Tak Berpenghuni",
+      "path": "chatgpt/benda/Akuarium/akuarium-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.466711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-rusa.md",
+      "title": "Akuarium Rusa dan Misteri Terbesar di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.467713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sambal-pedas.md",
+      "title": "Kejadian di Akuarium Sambal Pedas",
+      "path": "chatgpt/benda/Akuarium/akuarium-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.468167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Akuarium dan Rahasia Ikan Koi",
+      "path": "chatgpt/benda/Akuarium/akuarium-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.468746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sarung-tangan.md",
+      "title": "Misteri Akuarium dan Sarung Tangan Tersesat di Pasar Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.468746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-science-fiction.md",
+      "title": "Akuarium Antisipasi Masa Depan",
+      "path": "chatgpt/benda/Akuarium/akuarium-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.470068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sejarah.md",
+      "title": "Rahasia Akuarium dan Kaisar yang Hilang",
+      "path": "chatgpt/benda/Akuarium/akuarium-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.470068+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sekolah-bagi-calon-supervillain.md",
+      "title": "Akuarium Rahasia dan Akademi Supervillain",
+      "path": "chatgpt/benda/Akuarium/akuarium-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.471071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-selfie.md",
+      "title": "Selfie di Akuarium dengan Seekor Ikan yang Tidak Peduli",
+      "path": "chatgpt/benda/Akuarium/akuarium-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.471071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-semak-belukar.md",
+      "title": "Misteri Akuarium di Tengah Semak Belukar",
+      "path": "chatgpt/benda/Akuarium/akuarium-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.471071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-semboyan-perusahaan.md",
+      "title": "Akuarium dan Semboyan Perusahaan",
+      "path": "chatgpt/benda/Akuarium/akuarium-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.472498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-senapan-mainan.md",
+      "title": "Akuarium dan Senapan Mainan di Tengah Kekacauan Logis",
+      "path": "chatgpt/benda/Akuarium/akuarium-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.472498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-seniman-jalanan.md",
+      "title": "Kompetisi Melukis Ikan yang Tidak Bisa Mengapresiasi Seni",
+      "path": "chatgpt/benda/Akuarium/akuarium-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.473709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi di Atas Lautan Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.473709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sepatu-roda.md",
+      "title": "Kompetisi Akuarium Meluncur",
+      "path": "chatgpt/benda/Akuarium/akuarium-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.473709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sepeda-onthel.md",
+      "title": "Misteri Akuarium Bersepeda",
+      "path": "chatgpt/benda/Akuarium/akuarium-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.475239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-serangan-hama.md",
+      "title": "Akuarium, Hama, dan Kejadian yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Akuarium/akuarium-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.475239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-serangga.md",
+      "title": "Rahasia Besar di Balik Akuarium dan Koloni Semut",
+      "path": "chatgpt/benda/Akuarium/akuarium-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.476177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-siaran-radio.md",
+      "title": "Gelombang Radio di Dasar Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.476738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sinar-laser.md",
+      "title": "Keajaiban Ikan Neon dan Konferensi Laser",
+      "path": "chatgpt/benda/Akuarium/akuarium-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.476738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-singkongubi.md",
+      "title": "Misteri Akuarium dan Singkong yang Tak Pernah Direbus",
+      "path": "chatgpt/benda/Akuarium/akuarium-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.476738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sinyal-asap.md",
+      "title": "Misteri Akuarium dan Asap yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Akuarium/akuarium-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.478076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sirkus.md",
+      "title": "Akuarium Keliling dan Misteri Ikan Berkostum",
+      "path": "chatgpt/benda/Akuarium/akuarium-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.478076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sistem-operasi-DOS.md",
+      "title": "Rahasia Akuarium yang Terkendali DOS",
+      "path": "chatgpt/benda/Akuarium/akuarium-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.479241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sketsa-wajah.md",
+      "title": "Galeri Wajah Ikan: Sebuah Eksperimen yang Kacau",
+      "path": "chatgpt/benda/Akuarium/akuarium-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.479241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-skripsi-mahasiswa.md",
+      "title": "Skripsi Akuarium dan Ikan-Ikan yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Akuarium/akuarium-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.480079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-soto-jenis-baru.md",
+      "title": "Rahasia Soto Akuarium yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Akuarium/akuarium-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.480588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sound-effects.md",
+      "title": "Pertunjukan Misterius di Balik Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.481109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-spidol-warna.md",
+      "title": "Perdebatan Akuarium dan Spidol Warna di Balik Penipuan Lomba Seni Terheboh",
+      "path": "chatgpt/benda/Akuarium/akuarium-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.481625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-studi-tur-murid-murid-SD.md",
+      "title": "Misteri di Akuarium Kota dan Kebijakan Sepatu Basah",
+      "path": "chatgpt/benda/Akuarium/akuarium-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.482125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-suara-atau-jejak-hewan.md",
+      "title": "Akuarium Misterius dan Konser Jejak Trenggiling",
+      "path": "chatgpt/benda/Akuarium/akuarium-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.482125+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-suara-bising.md",
+      "title": "Kekacauan di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.483244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-suara-jangkrik.md",
+      "title": "Kompetisi Jangkrik Akuarium Tingkat Nasional",
+      "path": "chatgpt/benda/Akuarium/akuarium-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.483244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sumber-energi.md",
+      "title": "Eksperimen Akuarium yang Mengubah Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.483244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sumpit.md",
+      "title": "Sumpit Akuarium dan Misteri Lomba Memasak",
+      "path": "chatgpt/benda/Akuarium/akuarium-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.484648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-sungai.md",
+      "title": "Proyek Akuarium Sungai dan Kegilaan Desain yang Tak Terduga",
+      "path": "chatgpt/benda/Akuarium/akuarium-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.485179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-sunyi-senyap.md",
+      "title": "Rahasia Akuarium Sunyi: Misi Terlalu Tenang",
+      "path": "chatgpt/benda/Akuarium/akuarium-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.485682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-supermarket.md",
+      "title": "Ikan Tropis dan Diskon Sabun Cuci",
+      "path": "chatgpt/benda/Akuarium/akuarium-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.486198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-supernova-bintang.md",
+      "title": "Akuarium Kosmik dan Misteri Supernova",
+      "path": "chatgpt/benda/Akuarium/akuarium-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.486198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-surat-dalam-botol.md",
+      "title": "Misteri Akuarium dan Surat yang Terjebak di Botol",
+      "path": "chatgpt/benda/Akuarium/akuarium-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.486198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-surplus-panen.md",
+      "title": "Revolusi Pertanian di Balik Kaca Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.487686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-suvenir-wisata.md",
+      "title": "Misteri Besar Ikan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Akuarium/akuarium-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.487686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-taman-bunga-liar.md",
+      "title": "Akuarium dan Taman yang Mengubah Hidup",
+      "path": "chatgpt/benda/Akuarium/akuarium-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.487686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tambak-ikan.md",
+      "title": "Ketika Akuarium Bertemu Tambak: Drama Hidup dan Logistik",
+      "path": "chatgpt/benda/Akuarium/akuarium-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.489015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-tanaman-karnivora.md",
+      "title": "Akuarium Karnivora dan Klub Pecinta Tanaman yang Nyaris Punah",
+      "path": "chatgpt/benda/Akuarium/akuarium-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.489015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tanaman-langka.md",
+      "title": "Akuarium Rahasia dan Tanaman Langka yang Tak Pernah Melepuh",
+      "path": "chatgpt/benda/Akuarium/akuarium-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.490162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Akuarium dan Terong yang Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.490162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tanda-baca-tambahan.md",
+      "title": "Pertemuan Misterius di Akuarium Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.490162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tanda-tangan.md",
+      "title": "Konspirasi Akuarium dan Tanda Tangan Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.491613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tarian-hujan.md",
+      "title": "Akuarium dan Misteri Tarian Hujan",
+      "path": "chatgpt/benda/Akuarium/akuarium-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.491613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tas-belanja.md",
+      "title": "Petualangan Akuarium dan Tas Belanja",
+      "path": "chatgpt/benda/Akuarium/akuarium-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.491613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-tata-bahasa.md",
+      "title": "Klub Akuarium dan Keanehan Tata Bahasa",
+      "path": "chatgpt/benda/Akuarium/akuarium-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.493082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-teka-teki.md",
+      "title": "Misteri Akuarium dan Rahasia Ikan Misterius",
+      "path": "chatgpt/benda/Akuarium/akuarium-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.493082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-telegram.md",
+      "title": "Pesan Rahasia di Balik Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.493082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-telepati.md",
+      "title": "Akuarium dan Rahasia Pikiran yang Bocor",
+      "path": "chatgpt/benda/Akuarium/akuarium-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.494477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-telur-mata-sapi.md",
+      "title": "Akuarium, Telur Mata Sapi, dan Rahasia di Balik Bisnis Restoran",
+      "path": "chatgpt/benda/Akuarium/akuarium-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.494477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-tenaga-nuklir.md",
+      "title": "Kekacauan di Balik Akuarium Nuklir",
+      "path": "chatgpt/benda/Akuarium/akuarium-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.494477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-teropong.md",
+      "title": "Persekutuan Rahasia Akuarium dan Teropong",
+      "path": "chatgpt/benda/Akuarium/akuarium-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.495897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tersandung.md",
+      "title": "Akuarium yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Akuarium/akuarium-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.495897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-tidur.md",
+      "title": "Akuarium dan Seni Tidur yang Tak Tertandingi",
+      "path": "chatgpt/benda/Akuarium/akuarium-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.495897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-toko-buku-loak.md",
+      "title": "Akuarium Misterius di Balik Rak Buku",
+      "path": "chatgpt/benda/Akuarium/akuarium-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.497351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tokoh-figuran.md",
+      "title": "Rahasia Akuarium dan Lelaki yang Selalu Berdiri di Pojok",
+      "path": "chatgpt/benda/Akuarium/akuarium-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.497351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sebuah Akuarium dan Sebuah Tombol Setuju",
+      "path": "chatgpt/benda/Akuarium/akuarium-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.498366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-traktiran.md",
+      "title": "Traktiran di Akuarium yang Membingungkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.498366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-traktor.md",
+      "title": "Perjalanan Tragis Akuarium Keliling dan Traktor yang Malang",
+      "path": "chatgpt/benda/Akuarium/akuarium-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.498366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-trenggiling.md",
+      "title": "Akuarium Kecil dan Trenggiling yang Tersesat di Kompleks Perumahan",
+      "path": "chatgpt/benda/Akuarium/akuarium-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.499840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-tulisan-sandi.md",
+      "title": "Akuarium Rahasia dan Pesan yang Tidak Sengaja Dimakan Ikan",
+      "path": "chatgpt/benda/Akuarium/akuarium-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.499840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-turis-dari-planet-lain.md",
+      "title": "Tur Akuarium dan Rahasia Filter Air yang Mengancam Galaksi",
+      "path": "chatgpt/benda/Akuarium/akuarium-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.499840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-udara-pegunungan.md",
+      "title": "Akuarium Besar di Tengah Pegunungan",
+      "path": "chatgpt/benda/Akuarium/akuarium-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.501250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Dalam Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.501250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-vampir.md",
+      "title": "Akuarium Paling Menakutkan di Dunia",
+      "path": "chatgpt/benda/Akuarium/akuarium-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.502329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-vitamin-C.md",
+      "title": "Misteri Vitamin C dan Akuarium Kritis",
+      "path": "chatgpt/benda/Akuarium/akuarium-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.502329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-waktu.md",
+      "title": "Jam Waktu Akuarium dan Rahasia di Dalamnya",
+      "path": "chatgpt/benda/Akuarium/akuarium-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.502329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-warung-pojok.md",
+      "title": "Rahasia Akuarium di Warung Pojok",
+      "path": "chatgpt/benda/Akuarium/akuarium-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.503933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Akuarium dan Lumba-Lumba Jadi-Jadian",
+      "path": "chatgpt/benda/Akuarium/akuarium-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.504489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "akuarium-wisata-alam.md",
+      "title": "Wisata Alam Akuarium dan Misteri Ikan yang Tidak Pernah Tertangkap",
+      "path": "chatgpt/benda/Akuarium/akuarium-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.505014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-wisata-kota.md",
+      "title": "Wisata Kota yang Terjebak dalam Konspirasi Akuarium",
+      "path": "chatgpt/benda/Akuarium/akuarium-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.505014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-zebra.md",
+      "title": "Zebra dan Akuarium serta Masalah yang Tidak Pernah Anda Pikirkan",
+      "path": "chatgpt/benda/Akuarium/akuarium-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.505014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "akuarium-zombie.md",
+      "title": "Akuarium dan Zombie di Tengah Kota",
+      "path": "chatgpt/benda/Akuarium/akuarium-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:00.506359+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1746,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1746,
+  "lastUpdated": "2025-05-09T03:20:22.406554+00:00"
+}

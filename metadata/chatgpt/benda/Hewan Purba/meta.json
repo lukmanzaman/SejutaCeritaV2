@@ -1,0 +1,3512 @@
+{
+  "name": "Hewan Purba",
+  "path": "chatgpt/benda/Hewan Purba",
+  "files": [
+    {
+      "name": "hewan-purba-Ayam.md",
+      "title": "Ayam Ayam dan Dinosaurus yang Nyasar di Ladang Jagung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.715103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Balon-Udara.md",
+      "title": "Balon Udara dan Dinosaurus yang Terlalu Penasaran",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.715103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Penguasa Purba yang Tak Disangka",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.716086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Bantal-Guling.md",
+      "title": "Misteri Penemuan Fosil dan Bantal Guling Terkutuk",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.716086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Batu-Bata.md",
+      "title": "Petualangan Luar Biasa Profesor Brontobrick",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.716086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Bawang-Putih.md",
+      "title": "Peradaban Bawang Putih dan Misteri Dinosaurus yang Tuli Selektif",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.717364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Bebek.md",
+      "title": "Bebek yang Menyusup ke Dunia Paleontologi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.717364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Beras.md",
+      "title": "Dinosaurus Vegetarian dan Misteri Beras yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.718431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Botol-Kaca.md",
+      "title": "Botol Kaca dan Dinosaurus yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.718431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Buku-Catatan.md",
+      "title": "Jejak Fosil dan Buku Catatan Misterius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.718431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Bunga-Mawar.md",
+      "title": "Dinosaurus dan Mawar dalam Revolusi Floristik",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.719774+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Cendol.md",
+      "title": "Cendol dan Misteri Fosil Dinosaurus yang Menghancurkan Diet",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.720176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Cermin.md",
+      "title": "Dinosaurus, Cermin, dan Kesalahpahaman Besar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.720176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Cokelat-Batangan.md",
+      "title": "Penemuan Fosil dan Misteri Pabrik Cokelat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.721177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Daftar-belanja.md",
+      "title": "Fosil di Antara Rak-Rak Diskon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.721177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu Terakhir Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.721177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Donat.md",
+      "title": "Donat Zaman Kapur dan Rahasia Brontosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.722627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Drama-Radio.md",
+      "title": "Dinosaurus dan Drama Radio yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.722627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Ember-air.md",
+      "title": "Ketika Ember Air Menyelamatkan Fosil Hidup",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.723705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Gamelan.md",
+      "title": "Festival Gamelan dan Dinosaurus yang Tersesat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.723705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Gelas.md",
+      "title": "Peradaban Gelas dan Kebun Binatang Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.723705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Gudang.md",
+      "title": "Gudang Rahasia dan Dinosaurus yang Terlupakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.725098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Halaman-rumah.md",
+      "title": "Petualangan Seekor Triceratops di Halaman Belakang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.725098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Ikan-tuna.md",
+      "title": "Rahasia Evolusi Tuna dan Dinosaurus dalam Kompetisi Memasak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.726262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Jalan-Setapak.md",
+      "title": "Misteri Fosil yang Bisa Lari di Jalan Setapak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.726262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Jam-Dinding.md",
+      "title": "Jam Dinding dan Seekor Triceratops yang Terlambat ke Kantor",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.727333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Jendela.md",
+      "title": "Kejadian Aneh di Sebuah Jendela Museum",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.727333+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Jeruk.md",
+      "title": "Jeruk dan Misteri Dinosaurus yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.728340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kacang.md",
+      "title": "Kekacauan Paleokacang di Situs Penggalian Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.728340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kalkulator.md",
+      "title": "Rahasia Kalkulator Trilobit dan Dinosaurus yang Kehilangan Pajak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.729346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kambing.md",
+      "title": "Kambing dan Dinosaurus yang Tidak Sengaja Membentuk Klub Detektif",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.729346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kasur.md",
+      "title": "Perburuan Kasur yang Dihuni Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.730357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Kebun-binatang.md",
+      "title": "T-Rex dan Kebun Binatang dengan Problem Manajemen Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.730357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Keju.md",
+      "title": "Misteri Keju Brontosaurus di Lembah Lactosa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.731360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Kendi-Tanah-Liat.md",
+      "title": "Misteri Prasejarah Kendi Tanah Liat dan Ayam Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.731360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Kentang-Goreng.md",
+      "title": "Dinosaurus dan Krisis Kentang Goreng di Tepi Pantai",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.732462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kerajinan-tangan.md",
+      "title": "Kompetisi Merajut untuk Dinosaurus Pemula",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.732462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Keranjang.md",
+      "title": "Keranjang Misterius dan Ayam Raksasa dari Masa Silam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.733481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Kereta-Api.md",
+      "title": "Kereta Api dan Misteri Dinosaurus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.733481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Kertas.md",
+      "title": "Dinosaurus, Kertas, dan Masalah Administrasi Besar-Besaran",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.734604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kipas-Angin.md",
+      "title": "Fosil, Angin, dan Konspirasi Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.734604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Rahasia Dinosaurus yang Tertinggal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.734604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Korek-Api.md",
+      "title": "Misteri Korek Api di Era Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.734604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kue-lebaran.md",
+      "title": "Ketika T-Rex Jadi Penggemar Nastar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.736000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Kunci-Gembok.md",
+      "title": "Misteri Gembok Dinosaurus di Halaman Belakang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.736000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Lampu-Minyak.md",
+      "title": "Fosil yang Tidak Suka Kehidupan Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.737324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Lem-Uhu.md",
+      "title": "Operasi Rahasia Dinosaurus dan Lem",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.738423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Lilin.md",
+      "title": "Lilin dan Dinosaurus yang Benci Gelap",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.738978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Lonceng.md",
+      "title": "Konspirasi Dinosaurus dan Lonceng Katedral",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.739520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Madu-Murni.md",
+      "title": "Dinosaurus, Lebah, dan Madu Murni: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.740000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Mainan-Anak-anak.md",
+      "title": "Taman Bermain Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.740537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Mangga.md",
+      "title": "Kejutan Mangga di Taman Paleo",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.741079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Meja.md",
+      "title": "Konferensi Meja dan Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.741079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Menu-sarapan.md",
+      "title": "Dilema Omelet Dinosaurus di Desa Paleobrunch",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.741079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Mie-Instan.md",
+      "title": "Mie Instan dan Misteri Dinosaurus yang Lapar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.742426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Nanas-Kaleng.md",
+      "title": "Misteri Fosil T-Rex dan Nanas Kaleng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.743173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Nyamuk.md",
+      "title": "Nyamuk dan Rahasia Fosil yang Gagal Jadi Populer",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.743173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Obeng.md",
+      "title": "Obeng dan Rahasia Dinosaurus yang Terlupakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.743173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Oreo.md",
+      "title": "Misteri Paleo-Cokelat di Lembah Gading Pahit",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.744862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Pakan-Ternak.md",
+      "title": "Dinosaurus Vegetarian dan Pakan Ternak Revolusioner",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.745396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Paku.md",
+      "title": "Misteri Kadal Purba dan Klub Kolektor Paku Termahal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.745396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Panci.md",
+      "title": "Panci dan Dinosaurus yang Terjebak di Tengah Revolusi Kuliner",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.746431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Patung.md",
+      "title": "Misteri Patung Dinosaurus yang Terjebak di Museum",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.746431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Pelelangan.md",
+      "title": "Dinosaurus, Kacamata Hitam, dan Rahasia Pelelangan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.747516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Permen-Karet.md",
+      "title": "Dinosaurus Permen Karet dan Komplotan Paleontolog yang Licin",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.748061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Piring.md",
+      "title": "Zaman Purba dan Fenomena Piring Misterius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.748549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Pisang.md",
+      "title": "Rahasia Pisang dan Dinosaurus yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.749032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Pohon-kelapa.md",
+      "title": "Dinosaurus Kelapa dan Misteri Evolusi Tropis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.749032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Roti-Bakar.md",
+      "title": "Konferensi Sarapan dan Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.749032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Roti-Tawar.md",
+      "title": "Rahasia Sandwich dan Dinosaurus yang Melarikan Diri",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.750434+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sabun.md",
+      "title": "Sabun Purba dan Konspirasi Megalodon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.750434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Sandal-Jepit.md",
+      "title": "Sandal Jepit Terakhir di Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.751587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sapi.md",
+      "title": "Sapi Purba dan Misteri Fosil yang Mengunyah Rumput",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.751587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Sapu-Lidi.md",
+      "title": "Kompetisi Kebersihan Antar Zaman",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.752714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Selai-Kacang.md",
+      "title": "Lemari Es dan Rahasia Mammoth",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.752714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Selang-Air.md",
+      "title": "Dinosaurus yang Terlalu Haus dan Selang Air yang Terlalu Panjang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.752714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Semangka.md",
+      "title": "Misteri Semangka yang Membawa Bencana Paleontologis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.754174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Sendok-garpu.md",
+      "title": "Perang Sendok dan Garpu di Zaman Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.754174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sepatu.md",
+      "title": "Dinosaurus yang Kehilangan Sepatunya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.755246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Setrika.md",
+      "title": "Perdebatan Setrika dan Fosil Dinosaurus di Museum Pinggiran Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.755246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sikat-Gigi.md",
+      "title": "Rahasia Megalodon yang Takut Sikat Gigi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.756514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sisir.md",
+      "title": "Misteri Sisir Dinosaurus dan Klub Paleontologi Prasejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.757101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sofa.md",
+      "title": "Fosil di Balik Bantal Sofa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.757689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sosis.md",
+      "title": "Sosis Zaman Prasejarah dan Misteri Menu Kuno",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.758181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Sprei.md",
+      "title": "Rahasia Fosil Dinosaurus di Toko Sprei",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.758672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Dinosaurus yang Tersesat di Peternakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.759225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Tanaman-hias.md",
+      "title": "Rahasia Manajer Kebun Binatang dan Kompetisi Tanaman Hias",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.759225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah dan Dinosaurus yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.760254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Teh-Hijau.md",
+      "title": "Seminar Teh Hijau dan Dinosaurus yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.760736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Telur-Asin.md",
+      "title": "Misteri Dinosaurus dan Telur Asin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.761270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Misteri Fosil Megasaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.762391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Terompet.md",
+      "title": "Kompetisi Terompet Antar Spesies di Lembah Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.762875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Topi-Jerami.md",
+      "title": "Ekspedisi Topi Jerami dan Misteri Ayam Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.762875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Uang-receh.md",
+      "title": "Fosil Koin dan Konspirasi Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.763876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Udang-Goreng.md",
+      "title": "Rahasia Udang Goreng di Balik Fosil Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.763876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-Wortel.md",
+      "title": "Misteri Fosil Wortel dan Si Dodo yang Bijaksana",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.763876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-Yoghurt.md",
+      "title": "Peradaban Mammoth dan Revolusi Yoghurt",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.766140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-action-figure.md",
+      "title": "Kebun Binatang Purba dan Dinosaurus Miniatur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.766633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-akrobat.md",
+      "title": "Sirkus Dino dan Masalah Bulu yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.766633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-akuarium.md",
+      "title": "Akuarium Rahasia dan Dinosaurus yang Tidak Sengaja",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.767634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-album-foto.md",
+      "title": "Album Foto Kadal Titan dan Kejutan Arkeologis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.767634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-alien-miskroskopis.md",
+      "title": "Konferensi Fosil dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.767634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-alternatif-dari-internet.md",
+      "title": "Dinosaurus, Wi-Fi, dan Evolusi yang Salah Paham",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.769017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-alun-alun.md",
+      "title": "Alun-Alun Brontosaurus dan Misteri Tanda Lalu Lintas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.769017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-alur-cerita.md",
+      "title": "Klub Paleo yang Nyaris Membahayakan Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.770059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-anggota-DPR.md",
+      "title": "Rencana Besar Dinosaurus dan Rapat Paripurna yang Terlupakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.770591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-angin-ribut.md",
+      "title": "Dinosaurus Tersesat di Ladang Lobak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.771083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-angin.md",
+      "title": "Angin Ribut yang Penuh Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.771556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-anjing-laut.md",
+      "title": "Operasi Fosil Berenang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.772032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-arsip-digital.md",
+      "title": "Fosil Digital dan Masalah Mammoth",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.772518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-arsip-rahasia.md",
+      "title": "Fosil yang Nyaris Membocorkan Rahasia Negara",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.772991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-asam-cuka.md",
+      "title": "Fosil yang Memendam Rahasia Dapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.772991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi Dinosaurus di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.773993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-audisi-superhero.md",
+      "title": "Rahasia Fosil dan Seleksi Superhero yang Kacau",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.773993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-awan-mendung.md",
+      "title": "Dinosaurus yang Tersesat di Tengah Cuaca Buruk",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.773993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-ayam-goreng.md",
+      "title": "Ayam Goreng Dinosaurus dan Misteri Rasa Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.775367+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-badai-salju.md",
+      "title": "Klub Paleontologi dan Misteri Salju Tanpa Jejak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.775850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bajak-laut.md",
+      "title": "Perburuan Fosil Terbang di Tengah Laut",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.776337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-baju-baru.md",
+      "title": "Dinosaurus dan Baju Baru yang Hampir Membuat Peradaban Runtuh",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.776818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-baju-bekas.md",
+      "title": "Dinosaurus, Jas Blazer, dan Kebingungan di Ruang Ganti",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.777311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-baju-hazmat.md",
+      "title": "Ketika Dodo Bertemu dengan Baju Hazmat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.777877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bakso.md",
+      "title": "Bakso Brontosaurus dan Masalah Logistik di Desa Cipret",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.778359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-balsem-gosok.md",
+      "title": "Penemuan Fosil, Otot Pegal, dan Masalah yang Tidak Diduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.778359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-banjir.md",
+      "title": "Dinosaurus yang Membangun Perahu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.779370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Fosil Dinosaurus dan Celengan Berbentuk Kaktus: Petualangan Online yang Tidak Terkendali",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.779370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-barang-retro.md",
+      "title": "Mesin Ketik, Dinosaurus, dan Kompetisi Menulis Terhebat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.780267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-barang-teraneh-yang-dijual-online.md",
+      "title": "Dinosaurus Peliharaan dan Mesin Pembuat Keju dari Sabun",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.780267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bayangan.md",
+      "title": "Bayangan Dinosaurus yang Menghilang di Senja Hari",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.781174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-bedak-talkum.md",
+      "title": "Misteri Gajah Purba Bersin di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.781658+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bekal-makanan.md",
+      "title": "Piknik Paleo dan Sandwich Brontosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.781658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-bekal-piknik.md",
+      "title": "Piknik Bersama Megalodon yang Vegetarian",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.782660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-belalang.md",
+      "title": "Rahasia Fosil yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.782660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-belanja-bulanan.md",
+      "title": "Taman Margasatwa Diskon dan Masalah Stegosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.782660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Dinosaurus yang Terjebak di Orbit Lubang Hitam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.784075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-berenang.md",
+      "title": "Ketika Dinosaurus Belajar Gaya Bebas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.784075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-berita-dunia.md",
+      "title": "Dinosaurus dan Konferensi Pers Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.784075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-berjalan-mundur.md",
+      "title": "Dinosaurus yang Mengeja Takdir dengan Berjalan Mundur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.785486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-berkedip.md",
+      "title": "Misteri Kedipan Dinosaurus di Taman Nasional Bulu Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.785943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-berkemah.md",
+      "title": "Dinosaurus Piknik di Tepi Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.785943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-berkeringat.md",
+      "title": "Dinosaurus Berkeringat dan Misteri Peluh Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.786878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-berlari.md",
+      "title": "Keajaiban Lari Marathon di Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.786878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bernyanyi.md",
+      "title": "Konser Rahasia di Lembah Megalodon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.786878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bersih-bersih-mingguan.md",
+      "title": "Dilema Mamut dan Mop yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.788369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bersin.md",
+      "title": "Dinosaurus Bersin yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.788369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-beruang.md",
+      "title": "Beruang yang Terjebak di Proyek Penggalian Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.789371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bicara-cepat.md",
+      "title": "Kasus Fosil yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.789772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bintang-jatuh.md",
+      "title": "Dinosaurus yang Memakai Helm Keselamatan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.790258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-bintang-laut.md",
+      "title": "Konferensi Rahasia Para Bintang Laut dan Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.790770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-biografi.md",
+      "title": "Rahasia Fosil yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.790770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bioluminescence.md",
+      "title": "Festival Cahaya di Zaman Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.790770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-biskuit.md",
+      "title": "Misteri Biskuit Trilobit yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.792081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bisnis-kripto-abal-abal.md",
+      "title": "Bisnis Kripto Dinosaurus dan Skema Ponzi Fosil yang Menawan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.792081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bola-plastik.md",
+      "title": "Bola Plastik dan Misteri Brontosaurus di Taman Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.793173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bonus-pembelian.md",
+      "title": "Diskon Dino dan Kebingungan Kasir Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.793173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-buah-ara.md",
+      "title": "Dinosaurus, Buah Ara, dan Konferensi yang Nyaris Gagal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.793975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-buah-labu.md",
+      "title": "Misteri Labu Raksasa dan Dinosaurus Vegetarian yang Terlupakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.793975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-buah-segar.md",
+      "title": "Dinosaurus dan Konferensi Buah Tropis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.794857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-budaya-amerika-americana.md",
+      "title": "Festival Brontosaurus dan Keju Panggang di Kansas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.795752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-budaya-jepang.md",
+      "title": "Dinosaurus Sushi dan Samurai yang Terlalu Serius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.795752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-budaya-mesir-kuno.md",
+      "title": "Misteri Fosil Ibis dan Mumi Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.796754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-budaya-mesopotamia-kuno.md",
+      "title": "Rencana Rahasia Dinosaurus Mesopotamia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.796754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-budaya-viking.md",
+      "title": "Rahasia Fosil yang Mengubah Sejarah Viking",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.798089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Praktis untuk Menghadapi Masalah dengan Triceratops di Pekarangan Anda",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.798589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-bulan-purnama.md",
+      "title": "Dinosaurus di Tengah Malam Bulan Purnama",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.799090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-burung-bangau.md",
+      "title": "Konferensi Burung dan Reptil: Kegagalan Diplomasi di Tepi Rawa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.799569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-burung-merak.md",
+      "title": "Operasi Rahasia Merak dan Leluhur Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.799569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-burung-merpati-pos.md",
+      "title": "Merpati Pos dan Dinosaurus yang Terjebak dalam Rutinitas Kantor",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.800571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-burung-pemakan-bangkai.md",
+      "title": "Rahasia Fosil Ayam Purba dan Klub Vulturis Elit",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.800571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-burung-unta.md",
+      "title": "Burung Unta dan Seekor Dinosaurus yang Menolak Punah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.801630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-cabai.md",
+      "title": "Kompetisi Cabai dan Seekor Plesiosaurus yang Malu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.801630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-catatan-kecil.md",
+      "title": "Misteri Catatan Purba yang Menggigit",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.803101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-cegukan.md",
+      "title": "Misteri Fosil Cegukan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.803667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Fosil Purba di Lembah Mordor",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.804252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-cerita-pendek.md",
+      "title": "Konferensi Fosil dan Seekor Dodo yang Terlambat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.804755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-cerobong-asap.md",
+      "title": "Dinosaurus dalam Kabut Cerobong Asap",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.805320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Rahasia Brontosaurus Vegetarian",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.805320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-danau.md",
+      "title": "Misteri Danau dan Plesiosaurus yang Tak Pernah Mandi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.805320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-daur-ulang.md",
+      "title": "Fosil Plastik dan Dinosaurus yang Mengeluh",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.806724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-desain-font.md",
+      "title": "Fosil yang Membawa Tipografi ke Jurang Evolusi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.806724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-desain-logo.md",
+      "title": "Rahasia Logo Dinosaurus dan Klub Desain Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.807796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-dinding-tembok.md",
+      "title": "Dinding Tembok dan Misteri Fosil yang Salah Tempat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.808375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-donasisumbangan.md",
+      "title": "Lelang Fosil Dinosaurus dan Misteri Donasi yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.808867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-dosen-filsafat.md",
+      "title": "Seminar Dinosaurus dan Dilema Etika",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.808867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-drama-berseri.md",
+      "title": "Dinosaurus dan Klub Drama yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.809909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-drama-sekolah.md",
+      "title": "Sekolah Tinggi Paleontologi dan T-Rex yang Berseragam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.810415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-drum-alat-musik.md",
+      "title": "Konser Megalitik: Ketika Dinosaurus Menemukan Ritme",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.810415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ekonomi-global.md",
+      "title": "Bagaimana Seekor Triceratops Meruntuhkan Pasar Saham",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.810415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-ensiklopedia.md",
+      "title": "Ensiklopedia Purba dan Misteri Fosil yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.811915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-es-krim.md",
+      "title": "Misteri Dinosaurus dan Es Krim Vanila Terakhir",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.812489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-es-teh.md",
+      "title": "Dinosaurus Penikmat Es Teh di Taman Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.813054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-etalase-toko.md",
+      "title": "Fosil di Etalase Toko Roti",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.813545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-fairytaledongeng.md",
+      "title": "Kerajaan Gajah Purba dan Sepatu Kaca yang Salah Ukuran",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.814090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-fans-club.md",
+      "title": "Klub Penggemar Triceratops dan Masalah Logistik",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.814090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-fenomena-pasang-surut.md",
+      "title": "Gelombang Pasang dan Raptor yang Berkelas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.815092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-film-berbiaya-murah.md",
+      "title": "Dinosaurus dan Film Murah yang Hampir Tidak Jadi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.815092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-film-kartun.md",
+      "title": "Misteri Dinosaurus dalam Studio Animasi Rahasia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.815092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-firaun-mesir.md",
+      "title": "Rahasia Kehidupan Kedua Dinosaurus dan Firaun",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.816420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-fosil.md",
+      "title": "Fosil yang Membawa Kabar Buruk di Desa Kecil",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.816420+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-funitur-jenis-baru.md",
+      "title": "Kursi Dinosaurus dan Meja yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.817478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-galaksi-bintang.md",
+      "title": "Brontosaurus di Antara Gugusan Bintang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.818355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-game-komputer.md",
+      "title": "Mencari Dinosaurus di Server yang Salah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.818968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gang-kecil.md",
+      "title": "Fosil yang Salah Bergaul",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.818968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-garam-himalaya.md",
+      "title": "Garam Himalaya dan Klub Rahasia Dinosaurus Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.818968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gas-mulia.md",
+      "title": "Misteri Gas Mulia di Kebun Binatang Megalomania",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.820581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gaun-malam.md",
+      "title": "Gaun Malam dan Dinosaurus yang Terjebak di Gala Amal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.820581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-gaya-hidup-alternatif.md",
+      "title": "Komunitas Rahasia Pecinta Triceratops",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.821679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gaya-potongan-rambut.md",
+      "title": "Dinosaurus Barber Club",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.821679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gedung-bertingkat.md",
+      "title": "Dinosaurus di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.822615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gelembung-sabun.md",
+      "title": "Festival Sabun dan Misteri Dinosaurus yang Terlalu Bersih",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.822615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-geografi.md",
+      "title": "Peta Kuno dan Dinosaurus yang Tersesat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.823566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gerakan-lambat.md",
+      "title": "Konferensi Rahasia di Lembah Lamban",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.824071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gerhana-bulan.md",
+      "title": "Dinosaurus yang Tersinggung oleh Gerhana Bulan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.824071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-gerimis.md",
+      "title": "Hujan dan Rahasia Brontosaurus yang Lapar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.824071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-gitar.md",
+      "title": "Konser Paling Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.825460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-golf-atau-olahraga-mahal-lain.md",
+      "title": "Dinosaurus di Lapangan Golf",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.825460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-gosip-selebriti.md",
+      "title": "Rahasia Besar Fosil dan Kabar Burung di Karpet Merah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.825460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-gunung-berapi.md",
+      "title": "Dinosaurus Bertopi dan Gunung Berapi yang Gagal Menyala",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.826905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-halilintar.md",
+      "title": "Dinosaurus Pemarah dan Petir yang Butuh Percaya Diri",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.827421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-halte-bus.md",
+      "title": "Halte Bus di Tengah Perburuan Megalosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.827421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-hantu.md",
+      "title": "Klub Fosil dan Hantu yang Tidak Pernah Diundang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.827421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-harapan.md",
+      "title": "Zaman Dinosaurus dan Pencetus Kebun Harapan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.828814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-harmonika.md",
+      "title": "Rahasia Fosil Dinosaurus dan Harmonika yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.829323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-harta-karun.md",
+      "title": "Penemuan Fosil yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.829843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-helm.md",
+      "title": "Helm, Dinosaurus, dan Konferensi Fosil Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.829843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-hujan-es.md",
+      "title": "Fosil yang Tersesat di Tengah Hujan Es",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.830911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-hukum-fisika.md",
+      "title": "Dinosaurus yang Terjebak di Hukum Gravitasi Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.830911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-huruf-huruf-baru-di-alfabet.md",
+      "title": "Fosil Huruf dan Rahasia Alfabet Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.830911+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-hutan-lebat.md",
+      "title": "Wawancara Rahasia di Kedalaman Hutan Lebat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.831913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-hutan-yang-lebat.md",
+      "title": "Ketika Dinosaurus Menjadi Pakar Ekonomi Hutan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.831913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ikan-asin.md",
+      "title": "Perburuan Fosil yang Berakhir dengan Kepala Ikan Asin",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.833423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ikan-hias.md",
+      "title": "Fosil yang Lupa Cara Diam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.833423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-ikan-hiu.md",
+      "title": "Konferensi Rahasia Megalodon dan Dinosaurus di Dasar Laut",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.834425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ikan-mas.md",
+      "title": "Dinosaurus yang Jatuh Cinta pada Ikan Mas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.834425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-isi-dompet.md",
+      "title": "Dompet, Dinosaurus, dan Kebijakan Parkir Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.835611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-isi-kulkas.md",
+      "title": "Rahasia Paleo yang Tersembunyi di Kulkas Milik Pak Toto",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.835611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-isyarat-tangan.md",
+      "title": "Klub Rahasia Pemanggil Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.836543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-iuran-warga.md",
+      "title": "Fosil T-Rex dan Kebijakan Iuran Warga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.836543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-jalan-buntu.md",
+      "title": "Trilobit di Tengah Perempatan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.837498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-jasa-pencucian.md",
+      "title": "Dilema Laundry dan Dinosaurus Berkeringat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.838162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Halaman Belakang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.838162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-joged-dangdut.md",
+      "title": "Misteri Fosil yang Goyang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.839164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-junk-food.md",
+      "title": "Dinosaurus dan Burger yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.839164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kabut-tebal.md",
+      "title": "Kabut Tebal dan Misteri Mastodontis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.840214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kacamata-baca.md",
+      "title": "Dinosaurus Buta Huruf dan Revolusi Kacamata Baca",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.840859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kacamata.md",
+      "title": "Dinosaurus yang Membutuhkan Kacamata",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.841388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kaligrafi.md",
+      "title": "Sekte Purba dan Seni Tulis Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.841962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kamus.md",
+      "title": "Perburuan Fosil dan Kamus yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.841962+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kantin-sekolah.md",
+      "title": "Bisnis Makanan Bebek Raksasa di Kantin Sekolah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.842932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kantong-baju.md",
+      "title": "Operasi Rahasia Memindahkan Dinosaurus dengan Kantong Baju",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.842932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kapal-karam.md",
+      "title": "Petualangan Gila di Lautan Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.842932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Dinosaurus yang Tidak Pernah Direncanakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.844217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kapal-selam.md",
+      "title": "Operasi Megalodon di Lautan Dangkal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.844217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-karakter-NPC.md",
+      "title": "Karnivora Purba dan Seminar Motivasi untuk NPC",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.845711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kaset-pita.md",
+      "title": "Rekaman Rahasia di Gua Trilobit",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.846213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-keadaan-distopia.md",
+      "title": "Peradaban Ayam Raptor dan Krisis Panci Tekan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.846744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-keadaan-utopia.md",
+      "title": "Dinosaurus dan Konsekuensi Logis dari Keadaan Utopia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.847237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kebahagiaan.md",
+      "title": "Klub Kebahagiaan Dinosaurus di Lembah Tersenyum",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.847237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kebijakan-pajak-baru.md",
+      "title": "Pajak Baru untuk Dinosaurus yang Tiba-Tiba Kembali",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.848239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kebingungan.md",
+      "title": "Dinosaurus di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.848239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kebosanan.md",
+      "title": "Dinosaurus dan Klub Kebosanan Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.848239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kebun-sayur.md",
+      "title": "Dinosaurus Vegan dan Masalah Kubis Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.849705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kecambah.md",
+      "title": "Kecambah dan Dinosaurus yang Tak Pernah Tahu Mereka Bersaudara",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.849705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kedinginan.md",
+      "title": "Dino-Dingin dan Es Krim yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.850865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kegalauan.md",
+      "title": "Dinosaurus yang Galau di Taman Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.851474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kegiatan-merambah-pantai.md",
+      "title": "Dinosaurus Pencinta Pesisir dan Klub Penjelajah Pantai yang Terlalu Antusias",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.852023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kehabisan-persediaan.md",
+      "title": "Dinosaurus dan Dilema Katering Musibah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.852023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kehausan.md",
+      "title": "Dinosaurus Berburu Air di Era Digital",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.853034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kehidupan-santai.md",
+      "title": "Spa Prasejarah untuk Dinosaurus yang Pensiun",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.853608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kekenyangan.md",
+      "title": "Rahasia Brontosaurus dan Festival Makan Terbesar di Zaman Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.853608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kelaparan.md",
+      "title": "Klub Paleo Gourmet dan Misteri Kebun Binatang Prasejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.853608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kelelawar.md",
+      "title": "Klub Rahasia di Gua Kelelawar Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.854868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Rahasia Dinosaurus yang Tertinggal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.854868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kendang-alat-musik.md",
+      "title": "Konser Purba yang Membingungkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.855989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kepanasan.md",
+      "title": "Konferensi Dinosaurus dan Masalah Pengatur Suhu Tubuh",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.855989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kepiting.md",
+      "title": "Klub Kepiting Purba dan Misteri Fosil yang Menyeramkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.856930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang Trilobit yang Tidak Pernah Dimasak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.857431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-keripik.md",
+      "title": "Rahasia Fosil Kentang dan Revolusi Diet Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.857431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kerupuk.md",
+      "title": "Kerupuk di Zaman Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.857431+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kesepian.md",
+      "title": "Dinosaurus yang Bingung dengan Dunia Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.858872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kisah-petualangan.md",
+      "title": "Petualangan di Lembah Dino yang Diragukan Keberadaannya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.858872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kliping-berita.md",
+      "title": "Dilema Harian Paleontolog dan Kukang Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.858872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-koboi.md",
+      "title": "Koboi Danau Fosil",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.860346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-koleksi-perangko.md",
+      "title": "Klub Kolektor dan Dinosaurus yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.860847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kombinasi-warna.md",
+      "title": "Dinosaurus Kuning dan Kompetisi Warna Terselubung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.860847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-komputer-kuantum.md",
+      "title": "Dinosaurus Tersesat di Era Komputer Kuantum",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.861850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kopi-instan.md",
+      "title": "Dinosaurus dan Kopi Pagi yang Membingungkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.862266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kosmetik.md",
+      "title": "Rahasia Kecantikan Dinosaurus Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.863441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kota-bawah-tanah.md",
+      "title": "Kericuhan Fosil Hidup di Bawah Tanah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.863441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kriteria-barang-mewah.md",
+      "title": "Panduan Membeli Triceratops Sebagai Simbol Status Mewah Kontemporer",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.863441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kuda-terbang.md",
+      "title": "Persekongkolan Fosil dan Kuda Terbang di Pinggiran Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.864850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kuliner-ekstrim.md",
+      "title": "Festival Masakan Brontosaurus Paling Menghebohkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.864850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kunang-kunang.md",
+      "title": "Kunang-Kunang dan Rahasia Brontosaurus Nokturnal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.865915+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-kura-kura.md",
+      "title": "Misteri Fosil yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.865915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Dinosaurus yang Tersesat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.866945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-lagu-pengantar-tidur.md",
+      "title": "Dinosaurus yang Lembut dan Lagu Pengantar Tidur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.866945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lampu-hemat-energi.md",
+      "title": "Lampu Energi Masa Kini dan Kecerdasan Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.866945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Dinosaurus yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.868384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-lauk-pauk.md",
+      "title": "Dinosaurus Chef dan Dilema Sup Kaldu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.868384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-laut-dalam.md",
+      "title": "Petualangan Tak Terduga di Dasar Palung Mariana",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.869404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lelucon.md",
+      "title": "Penggalian Fosil yang Berujung pada Masalah Kebersihan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.869792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lemari-besi.md",
+      "title": "Misteri Lemari Besi dan Jejak Kaki Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.870283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-libur-panjang.md",
+      "title": "Libur Panjang dan Dinosaurus yang Bukan Liburan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.870771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-lorong-bawah-tanah.md",
+      "title": "Rahasia Fosil yang Merokok di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.870771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lukisan-abstrak.md",
+      "title": "Dinosaurus yang Mengkritik Seni Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.871681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-lukisan-gua.md",
+      "title": "Misteri Besar di Balik Klub Melukis Gua",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.872184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-lumba-lumba.md",
+      "title": "Ketika Lumba-Lumba Menemukan Fosil Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.872184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-lupa.md",
+      "title": "Fosil yang Tersesat di Museum Singa Tertawa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.872184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-makan.md",
+      "title": "Dinosaurus dan Menu Diet Paleo Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.873406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-makanan-fermentasi.md",
+      "title": "Dinosaurus Vegan dan Revolusi Tempe Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.873406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mandi.md",
+      "title": "Balada Mandi Megaloceros di Pemandian Umum",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.874591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-manusia-masa-depan.md",
+      "title": "Zaman Batu Bertemu Zaman Nano",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.875009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-manusia-purba.md",
+      "title": "Rencana Revolusi Neolitik yang Gagal Total",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.875009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-marketing.md",
+      "title": "Dinosaurus dan Strategi Marketing yang Nyaris Membunuh",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.875932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-martabak.md",
+      "title": "Martabak Brontosaurus dan Masalah Logistik Zaman Batu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.876426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mata-uang-kuno.md",
+      "title": "Penemuan Fosil Brontosaurus Yang Secara Misterius Dibayar Dengan Koin Romawi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.876927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-matahari-terbenam.md",
+      "title": "Senja dan Seekor Triceratops yang Tak Sengaja Menjadi Influencer",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.877449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-matahari-terbit.md",
+      "title": "Dinosaurus, Alarm, dan Matahari yang Terlalu Pagi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.877449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-matematika.md",
+      "title": "Dinosaurus Ahli Statistik dan Seminar Pythagoras di Gua Kapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.877449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-memasak.md",
+      "title": "Dinosaurus Gourmet dan Kejutan di Dapur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.878594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-membaca-terbalik.md",
+      "title": "Klub Rahasia Pembaca Tulisan Terbalik dan Misteri Fosil Berbicara",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.878594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-membaca.md",
+      "title": "Klub Baca-Baca Brontosaurus di Lembah Fosil",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.879851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mengantuk.md",
+      "title": "Klub Rahasia Tidur Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.879851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-mengetik.md",
+      "title": "Rahasia Manuskrip Dinosaurus yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.879851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-menguap-ngantuk.md",
+      "title": "Klub Paleontologi dan Dinosaurus Ngantuk",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.881318+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mental-baja.md",
+      "title": "Perburuan Dinosaurus dengan Helm Anti-Galau",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.881318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-mikroskop.md",
+      "title": "Penemuan Fosil Terkecil di Dunia dan Kekacauan di Lab",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.882753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mimpi-buruk.md",
+      "title": "Fosil Buruk Rupa di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.882753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-mimpi.md",
+      "title": "Bisnis Gagal dan Dinosaurus Bermimpi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.883754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-miniatur-hewan-plastik.md",
+      "title": "Rahasia Fosil dan Miniatur Plastik",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.883754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-minuman-non-alkohol.md",
+      "title": "Klub Minuman Soda dan Dinosaurus yang Salah Paham",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.884579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-minuman-soda.md",
+      "title": "Minuman Soda Terbaik yang Pernah Dicicipi Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.884579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-minyak-angin.md",
+      "title": "Aroma Minyak Angin di Tengah Fosil",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.885581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Komputer Kuno dan Dinosaurus yang Kembali Hidup",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.885581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-msg-monosodium-glutamat.md",
+      "title": "Rahasia Dinosaurus dan MSG yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.885581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-mumi-mesir.md",
+      "title": "Fosil yang Salah Tempat di Piramida Ketiga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.886972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-musik-instrumental.md",
+      "title": "Orkestra Trilobita dan Kegilaan Konduktor Plesiosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.886972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-musim-gugur.md",
+      "title": "Musim Gugur dan Klub Rahasia Para Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.886972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-nada-musik.md",
+      "title": "Orkestra Fosil di Lembah Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.888270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-nafsu-makan.md",
+      "title": "Misteri Karnivora Purba dan Restoran Rahasia di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.888758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-nasi.md",
+      "title": "Dinosaurus Vegetarian dan Revolusi Nasi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.889238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-naskah-kuno.md",
+      "title": "Misteri Fosil Ayam Purba di Perpustakaan Desa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.889238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-nelayan.md",
+      "title": "Rahasia Nelayan dan Lele Megalodon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.890240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-nostalgia.md",
+      "title": "Nostalgia Dinosaurus dan Kompetisi Turnamen Bowling",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.890240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-novel-klasik.md",
+      "title": "Misteri Brontosaurus dan Penulis yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.890240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-obat-batuk-sirup.md",
+      "title": "Dinosaurus yang Bersin di Tengah Parade Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.891585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-obat-nyamuk.md",
+      "title": "Seminar Evolusi Nyamuk dan Seekor Stegosaurus Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.892092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-olahraga-tinju.md",
+      "title": "Turnamen Tinju Mammoth di Lembah Gading Terkubur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.892591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-otak-yang-cerdas.md",
+      "title": "Klub Rahasia Para Dinosaurus Jenius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.893078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Bulu Prasejarah yang Penuh Drama",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.893625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-papan-reklame.md",
+      "title": "Dinosaurus dan Papan Reklame yang Hilang di Simpang Jalan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.894119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-paracetamol.md",
+      "title": "Dinosaurus Flu dan Revolusi Paracetamol",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.894119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pasar-tradisional.md",
+      "title": "Dinosaurus dan Pasar Dengan Sistem Barter yang Tersendat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.895123+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pedang-plastik.md",
+      "title": "Pertempuran Epik di Taman Margasatwa Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.895123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-pejalan-kaki.md",
+      "title": "Dinosaurus yang Bosan dan Pejalan Kaki yang Terjebak",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.896127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pelangi-sore.md",
+      "title": "Klub Paleontologi dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.896127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pembaca-berita.md",
+      "title": "Kabar Purba dalam Berita Malam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.896127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-penemuan-bersejarah.md",
+      "title": "Dinosaurus Penemu dan Misteri Pisau Mentega Batu Kuno",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.897590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pengetahuan-trivia.md",
+      "title": "Misteri Kura-Kura Prajurit dan Fakta Tak Berguna",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.898549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-penggemukan-ternak.md",
+      "title": "Peternakan Wombatosaurus dan Masalah Berat Badan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.899119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-penghuni-apartemen.md",
+      "title": "Apartemen Dinosaurus dan Misteri Balkon yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.899119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-penghuni-gua.md",
+      "title": "Pesta Kejuaraan Memanah Mammoth",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.899119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-penjual-kaki-lima.md",
+      "title": "Dinosaurus dan Dilema Dagang di Pasar Tradisional",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.900685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-penyakit-karangan.md",
+      "title": "Klub Pengamat Dodo dan Sindrom Fosil Fluoresensi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.901197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-penyu.md",
+      "title": "Klub Rahasia Penyu dan Misteri Fosil yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.901755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-perang-makanan.md",
+      "title": "Dinosaurus Vegan dan Duel Spaghetti di Tengah Hutan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.902301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perayaan-tahun-baru.md",
+      "title": "Tahun Baru Di Tengah Parade Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.902877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perbaikan-jalan.md",
+      "title": "Jalan Aspal dan Dinosaurus yang Terlambat Evolusi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.903452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Pterodaktil yang Tersinggung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.903452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan-Jalan Bersama Dinosaurus yang Bingung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.904689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-perikanan.md",
+      "title": "Rahasia Purba di Balik Kolam Lele Desa Plankton Jaya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.904689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-perisa-makanan-buatan.md",
+      "title": "Aroma Petualangan di Ladang Dino",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.904689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perjalaman-antariksa.md",
+      "title": "Dinosaurus Lupa Pulang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.906301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-perjalanan-darat.md",
+      "title": "Roadtrip Mematikan bersama Diplodocus Vegan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.906814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perjalanan-laut.md",
+      "title": "Dinosaurus yang Tidak Pernah Sadar Bahwa Mereka Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.906814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-perjalanan-udara.md",
+      "title": "Pesawat, Pterodaktil, dan Kursi Penumpang 16B",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.907834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-permainan-kartu.md",
+      "title": "Turnamen Kartu Dinosaurus di Lembah Kesal",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.908359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-permainan-sulap.md",
+      "title": "Rahasia Dinosaurus dan Pesulap yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.908359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-permainan-ular-tangga.md",
+      "title": "Fosil, Tangga, dan Ular yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.908359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-permen-coklat.md",
+      "title": "Dinosaurus dan Coklat yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.909750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-permen-rasa-baru.md",
+      "title": "Pabrik Permen dan Triceratops yang Sangat Tidak Memahami Konsep Waktu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.909750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-persaingan-antar-kementrian.md",
+      "title": "Pertarungan Fosil dan Kementerian Lainnya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.911017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Rahasia di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.911017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ketika Kebun Raya Menjadi Jurassic Park Vegan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.912037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-pesawat-antik.md",
+      "title": "Dinosaurus Penggemar Pesawat dan Balapan Aneh di Tengah Gurun",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.912037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pesta-tidak-jelas.md",
+      "title": "Fosil yang Tersandung di Pesta Topeng",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.913063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-peta-dunia.md",
+      "title": "Mengapa Stegosaurus Menjadi Ahli Kartografi yang Tak Terduga",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.914023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-petir-menyambar.md",
+      "title": "Misteri Petir Purba dan Dinosaurus Elektro",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.914023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-piano.md",
+      "title": "Konser Piano Terakhir Stegosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.915055+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pikiran.md",
+      "title": "Dinosaurus yang Tersinggung oleh Pikiran Negatif",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.915648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pintu-gerbang.md",
+      "title": "Misteri Gerbang dan Ayam Purba yang Nyasar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.916256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-piring-terbang.md",
+      "title": "Piring Terbang dan Triceratops yang Tidak Sengaja Mengubah Sejarah Peternakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.916799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pisau.md",
+      "title": "Museum Pisau dan Keributan Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.917297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-pistol-air.md",
+      "title": "Klub Paleontologi Basah dan Misteri Brontosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.917297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pizza.md",
+      "title": "Dinosaurus Vegetarian dan Misteri Keju Mozzarella",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.917297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-plester-luka.md",
+      "title": "Plester Luka yang Menyelamatkan Fosil Hidup",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.918300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-pohon-tertinggi.md",
+      "title": "Misteri Daun Raksasa dan Seekor Dodo yang Terlalu Optimis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.918300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-politik-nasional.md",
+      "title": "Skandal Diplodokus dan Undang-Undang Taman Nasional",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.919955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pomade.md",
+      "title": "Dinosaurus dan Kebangkitan Industri Pomade",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.920524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-poster-pengumuman.md",
+      "title": "Kompetisi Poster Pengumuman untuk Dinosaurus Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.921022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-printer-makanan-3D.md",
+      "title": "Petualangan Dinosaurus dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.921022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-procrastination.md",
+      "title": "Dinosaurus yang Menunda-Nunda",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.923024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-protein-shake.md",
+      "title": "Dinosaurus, Protein Shake, dan Gym Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.923024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-pupuk-kandang.md",
+      "title": "Dinosaurus, Pupuk Kandang, dan Kesalahan Penelitian Terbesar Abad Ini",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.924160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-putri-duyung.md",
+      "title": "Perundingan Rahasia di Kolam Fosil",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.924160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rakit.md",
+      "title": "Perjalanan Epik Rakitan Dinosaurus yang Kebetulan Vegetarian",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.924160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rambu-lalu-lintas-baru.md",
+      "title": "Manual Bersepeda di Era Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.925518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rambut-palsu.md",
+      "title": "Fosil Berambut: Misteri di Taman Paleontologi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.926033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-ramuan-minuman.md",
+      "title": "Resep Rahasia Dinosaurus yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.926583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ransum-makanan.md",
+      "title": "Ransum Makanan untuk Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.927093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rasa-malas.md",
+      "title": "Klub Malas dan Misteri Fosil yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.927093+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rasa-penasaran.md",
+      "title": "Klub Dinosaurus dan Misteri Piringan Hijau",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.928163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rasi-bintang.md",
+      "title": "Klub Paleoastronomi dan Misteri Bintang-Bintang Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.928163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rawa-yang-seram.md",
+      "title": "Rawa Purba dan Seminar Motivasi Tikus Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.929735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rejeki-nomplok.md",
+      "title": "Fosil yang Menang Lotre",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.929735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-reklamasi-pantai.md",
+      "title": "Reklamasi Pantai dan Kembalinya Dinosaurus yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.930695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rempah-rempah.md",
+      "title": "Rahasia Bumbu Rahang Megatherium",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.930695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rental-kendaraan-aneh.md",
+      "title": "Misteri Dinosaurus di Rental Mobil Pasar Minggu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.930695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-resep-nenek.md",
+      "title": "Rahasia Resep Sup Megalodon Nenek Gigi Emas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.932166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-restoran.md",
+      "title": "Restoran Spesialis Dinosaurus dan Salad yang Membingungkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.932166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ribuan-akun-gmail.md",
+      "title": "Persekongkolan Fosil dan Email Rahasia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.932166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-robot.md",
+      "title": "Kebangkitan Dinosaurus dan Robot Penjinak Sarapan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.933500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-rumah-kosong.md",
+      "title": "Rahasia Fosil di Ruang Tamu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.933500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-rusa.md",
+      "title": "Konferensi Rahasia Rusa dan Dinosaurus di Restoran Vegan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.934617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sambal-pedas.md",
+      "title": "Sambal Purba dan Dinosaurus yang Tidak Punya Toleransi Pedas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.934617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perjalanan Samurai dan Dinosaurus yang Mencari Sushi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.935526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Ayam Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.936039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-science-fiction.md",
+      "title": "Dinosaurus di Tengah-Tengah Revolusi Teknologi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.936039+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sejarah.md",
+      "title": "Fosil yang Tidak Pernah Bersantai",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.936039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah untuk Penjahat Super dan Masalah dengan Dinosaurus Peliharaan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.937558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-selfie.md",
+      "title": "Museum Dinosaurus dan Selfie yang Mengubah Hidup",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.938121+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-semak-belukar.md",
+      "title": "Rahasia Lembah Semak Purba yang Tak Pernah Rapi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.938121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-semboyan-perusahaan.md",
+      "title": "Dinosaurus dan Semboyan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.939054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-senapan-mainan.md",
+      "title": "Museum Kekacauan dan Seekor Brontosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.939606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-seniman-jalanan.md",
+      "title": "Dinosaurus dan Grafiti di Gang Buntu",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.940105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Fashion Prasejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.940105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sepatu-roda.md",
+      "title": "Balapan Kuno yang Terlupakan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.941107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Rahasia T-Rex Vegan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.941107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-serangan-hama.md",
+      "title": "Fosil Hidup di Tengah Serbuan Belalang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.942132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-serangga.md",
+      "title": "Misteri Fosil Capung dan Cacing yang Menyimpan Rahasia Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.942132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-siaran-radio.md",
+      "title": "Radio Dinosaurus FM dan Misteri Suara Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.943111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sinar-laser.md",
+      "title": "Dinosaurus Laser dan Konferensi Ilmiah yang Terlalu Serius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.943111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-singkongubi.md",
+      "title": "Dinosaurus Vegetarian dan Ubi yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.943111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sinyal-asap.md",
+      "title": "Sinar Asap dan Dodo yang Tersinggung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.944590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sirkus.md",
+      "title": "Sirkus Megalomania dan Masalah T-Rex dengan Tongkat Api",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.944590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sistem-operasi-DOS.md",
+      "title": "Jejak Dinosaurus dalam Dunia Teknologi Lawas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.945685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sketsa-wajah.md",
+      "title": "Rahasia di Balik Sketsa Wajah Dinosaurus yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.945685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-skripsi-mahasiswa.md",
+      "title": "Dinosaurus dan Skripsi yang Membingungkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.946748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-soto-jenis-baru.md",
+      "title": "Rahasia Soto Megalodon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.947354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sound-effects.md",
+      "title": "Konser Dinosaurus dan Bebek",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.948185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-spidol-warna.md",
+      "title": "Warna-Warni Kebodohan di Museum Paleontologi",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.948185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-studi-tur-murid-murid-SD.md",
+      "title": "Fosil yang Tak Suka Difoto",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.949098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-suara-atau-jejak-hewan.md",
+      "title": "Fosil dan Jejaknya yang Terlalu Jujur",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.949639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-suara-bising.md",
+      "title": "Konferensi Purba dan Peningkatan Desibel",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.949639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-suara-jangkrik.md",
+      "title": "Konferensi Ilmiah dan Jangkrik Purba yang Terlalu Serius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.950751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sumber-energi.md",
+      "title": "Skandal Fosil dan Energi Alternatif",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.951186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sumpit.md",
+      "title": "Petualangan Sumpit dan Kekaisaran Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.951186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-sungai.md",
+      "title": "Kekacauan di Sungai Purba",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.952160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-sunyi-senyap.md",
+      "title": "Misteri Sunyi di Lembah Dinosaurius",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.952677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-supermarket.md",
+      "title": "T-Rex Itu Mau Diskon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.953245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-supernova-bintang.md",
+      "title": "Dinosaurus yang Mencari Supernova",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.953757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Kadal Raksasa yang Lapar",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.953757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-surplus-panen.md",
+      "title": "Dinosaurus Petani dan Tragedi Surplus Jagung",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.954862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-suvenir-wisata.md",
+      "title": "Fosil T-Rex dan Gelang Kaki Berglitter",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.954862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-taman-bunga-liar.md",
+      "title": "Taman Bunga dan Dinosaurus yang Mencintai Seni Berkebun",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.955866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tambak-ikan.md",
+      "title": "Rahasia Gelap Tambak Ikan Pak Jono",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.956428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tanaman-karnivora.md",
+      "title": "Dinosaurus yang Berbisnis dengan Tanaman Karnivora",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.956986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tanaman-langka.md",
+      "title": "Misteri Fosil Dinosaurus yang Suka Sayuran",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.956986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Botani dan Kembalinya Triceratops",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.957954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tanda-baca-tambahan.md",
+      "title": "Seminar Darurat tentang Dinosaurus dan Tanda Baca",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.958511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tanda-tangan.md",
+      "title": "Konspirasi Fosil dan Tanda Tangan yang Hilang",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.958511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tarian-hujan.md",
+      "title": "Paleontolog Menari di Tengah Badai",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.958511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tas-belanja.md",
+      "title": "Tas Belanja dan Dinosaurus yang Dikejar Diskon",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.959869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tata-bahasa.md",
+      "title": "Kedaluwarsa di Zaman Jurassic",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.959869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-teka-teki.md",
+      "title": "Misteri Fosil Diplodokus dan Keajaiban Teka-Teki",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.961006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-telegram.md",
+      "title": "Telegram Purba dan Misteri Ayam Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.961950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-telepati.md",
+      "title": "Klub Sarapan Telepati dan Misteri Dinosaurus yang Salah Paham",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.962770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-telur-mata-sapi.md",
+      "title": "Dilema Telur Mata Sapi dan Seminar Dinosaurus",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.963415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tenaga-nuklir.md",
+      "title": "Ketika Triceratops Bertemu Teknologi Nuklir",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.963415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-teropong.md",
+      "title": "Klub Teropong dan Misteri Kadal Raksasa",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.964516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tersandung.md",
+      "title": "Dinosaurus Yang Tersandung Protokol Modern",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.964516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tidur.md",
+      "title": "Rahasia Kambing Purba yang Mengantuk",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.965576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-toko-buku-loak.md",
+      "title": "Misteri Fosil dan Buku Loak di Tepi Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.966770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tokoh-figuran.md",
+      "title": "Misteri Fosil Ayam di Tengah Kota",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.966770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Dinosaurus yang Tak Bisa Dipercaya",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.967806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-traktiran.md",
+      "title": "Restoran Dinosaurus dan Tantangan Makanan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.967806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-traktor.md",
+      "title": "Traktor Dan Kebun Binatang Prasejarah",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.968839+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-trenggiling.md",
+      "title": "Trenggiling dan Dinosaurus dalam Konferensi Paleontologi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.970168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-tulisan-sandi.md",
+      "title": "Rahasia Fosil Ayam Purba dan Tulisan Sandi yang Membingungkan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.970785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-turis-dari-planet-lain.md",
+      "title": "Perusahaan Pariwisata Purba dan Masalah Dinosaurus yang Tidak Mengerti Konsep Swafoto",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.971303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-udara-pegunungan.md",
+      "title": "Rahasia Brontosaurus di Kabut Pegunungan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.971860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-ukiran-tangan.md",
+      "title": "Salah Kaprah Tentang Museum dan Fosil yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.972479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-vampir.md",
+      "title": "Dinosaurus, Vampir, dan Konspirasi Fosil yang Menggigit",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.972479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-vitamin-C.md",
+      "title": "Misteri Jeruk Raksasa dan Dinosaurus yang Bersin",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.972479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-waktu.md",
+      "title": "Seminar Waktu untuk Dinosaurus yang Berpendidikan",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.973847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-warung-pojok.md",
+      "title": "Rahasia Sup Buntut Dinosaurus di Warung Pojok",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.974465+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Fosil dan Serigala Malam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.975019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-wisata-alam.md",
+      "title": "T-Rex dalam Kabut Wisata Alam",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.975019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan-purba-wisata-kota.md",
+      "title": "Tur Kota Bersama Dinosaurus dan Panduan yang Terlalu Optimis",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.975019+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-zebra.md",
+      "title": "Zebra dan Misteri Fosil yang Tak Lazim",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.976703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "hewan-purba-zombie.md",
+      "title": "Kebun Binatang Purba dan Insiden Bakteri yang Tidak Pantas",
+      "path": "chatgpt/benda/Hewan Purba/hewan-purba-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:39.977708+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1682,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1682,
+  "lastUpdated": "2025-05-09T03:21:38.385271+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Gaya Hidup Alternatif",
+  "path": "chatgpt/benda/Gaya Hidup Alternatif",
+  "files": [
+    {
+      "name": "gaya-hidup-alternatif-Ayam.md",
+      "title": "Ayam dan Filosofi Hidup Alternatif di Desa Kaki Langit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.833604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Balon-Udara.md",
+      "title": "Komunitas Balon dan Seni Hidup Mengawang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.833604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Ban-Bekas.md",
+      "title": "Komunitas Ban Bekas dan Filosofi Hidup Lingkaran Tanpa Ujung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.835065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Bantal-Guling.md",
+      "title": "Revolusi Bantal Guling: Panduan Hidup Alternatif yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.835065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Batu-Bata.md",
+      "title": "Sekte Batu Bata dan Komunitas Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.836257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Bawang-Putih.md",
+      "title": "Klub Keseimbangan Bawang: Panduan Hidup Alternatif yang Tidak Pernah Anda Minta",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.836257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Bebek.md",
+      "title": "Klub Vegan Bebek dan Rahasia di Balik Kolam",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.836257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Beras.md",
+      "title": "Filosofi Beras dan Klub Tanpa Sendok",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.837552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Botol-Kaca.md",
+      "title": "Gerakan Botolisme dan Revolusi Tanpa Tutup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.837552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Buku-Catatan.md",
+      "title": "Gaya Hidup Alternatif dan Buku Catatan yang Membingungkan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.838554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Bunga-Mawar.md",
+      "title": "Klub Mawar dan Ritual Hidup Sederhana",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.838554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Cendol.md",
+      "title": "Cendol sebagai Solusi Kosmik untuk Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.838554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Cermin.md",
+      "title": "Filosofi Cermin dan Klub Pengagum Cahaya Redup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.839986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Cokelat-Batangan.md",
+      "title": "Akademi Gaya Hidup Cokelat Batangan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.839986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Daftar-belanja.md",
+      "title": "Revolusi Belanja Minimalis Ala Komunitas Sabun Tanpa Sabun",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.839986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Dasi-Kupu-kupu.md",
+      "title": "Klub Dasi Kupu-Kupu dan Rahasia Hidup Tanpa Celana",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.841697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Donat.md",
+      "title": "Revolusi Donat dan Gaya Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.841697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Drama-Radio.md",
+      "title": "Revolusi Kuliner Vegan dan Drama Radio Tengah Malam",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.842680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Ember-air.md",
+      "title": "Klub Ember dan Filosofi Hidup Basah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.842680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Gamelan.md",
+      "title": "Komunitas Gamelan dan Yoga di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.842680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Gelas.md",
+      "title": "Revolusi Hidup Minimalis dan Gelas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.843978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Gudang.md",
+      "title": "Gudang Hijau dan Kebangkitan Yoga Bambu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.843978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Halaman-rumah.md",
+      "title": "Revolusi Komposter dan Rahasia Ubi Raksasa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.844979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Ikan-tuna.md",
+      "title": "Hidup Minimalis dan Revolusi Tuna",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.844979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Jalan-Setapak.md",
+      "title": "Filosofi Luar Biasa dari Jalan Setapak yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.844979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Jam-Dinding.md",
+      "title": "Sekte Jam Dinding dan Filosofi Waktu Terbalik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.845980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Jendela.md",
+      "title": "Para Penganut Jendela",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.845980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Jeruk.md",
+      "title": "Jeruk di Jalan Kehidupan Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.845980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kacang.md",
+      "title": "Klub Kacang dan Misteri Filosofi Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.847554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kalkulator.md",
+      "title": "Revolusi Diet Minimalis dan Kalkulator Sakti",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.848057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kambing.md",
+      "title": "Komunitas Terpencil dan Filosofi Kambing",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.848057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kasur.md",
+      "title": "Revolusi Kasur Organik dan Komunitas Tidur Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.848057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kebun-binatang.md",
+      "title": "Pengganti Daging, Zebra, dan Kursus Yoga di Kandang Singa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.849059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Keju.md",
+      "title": "Klub Keju dan Filosofi Hidup Tanpa Sepatu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.849059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Gaya Hidup Berbasis Kendi Tanah Liat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.849059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kentang-Goreng.md",
+      "title": "Komunitas Vegan Keto dan Kultus Kentang Goreng",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.850810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kerajinan-tangan.md",
+      "title": "Klub Rajut Radikal dan Revolusi Papan Nama Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.851284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Keranjang.md",
+      "title": "Klub Keranjang dan Revolusi Gaya Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.851766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kereta-Api.md",
+      "title": "Revolusi Rel dan Resep Sup Kale",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.851766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kertas.md",
+      "title": "Sekte Kertas dan Revolusi Kecil di Sudut Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.852768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kipas-Angin.md",
+      "title": "Klub Kipas dan Filosofi Hidup Sejuk",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.852768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kopi-Bubuk.md",
+      "title": "Klub Kopi Bubuk dan Eksperimen Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.852768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Korek-Api.md",
+      "title": "Korek Api dan Filosofi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.853768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kue-lebaran.md",
+      "title": "Revolusi Kue Lebaran dan Gaya Hidup Vegan-Ketuhanan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.853768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Kunci-Gembok.md",
+      "title": "Kunci Gembok dan Sekte Pelarian dari Konsumerisme",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.855101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Lampu-Minyak.md",
+      "title": "Revolusi Lampu Minyak di Desa Tropis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.855645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Lem-Uhu.md",
+      "title": "Klub Rahasia Lem Uhu dan Misi Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.855645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Lilin.md",
+      "title": "Komunitas Lilin dan Filosofi Terang yang Menyesatkan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.856551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Lonceng.md",
+      "title": "Klub Lonceng dan Filosofi Hidup yang Dipertanyakan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.857032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Madu-Murni.md",
+      "title": "Strategi Hidup Baru dengan Madu Murni",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.857499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Mainan-Anak-anak.md",
+      "title": "Komunitas Mainan Kayu dan Revolusi Gaya Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.857499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Mangga.md",
+      "title": "Mangga dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.857499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Meja.md",
+      "title": "Meja, Yoga, dan Kopi Organik: Sebuah Revolusi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.858501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Menu-sarapan.md",
+      "title": "Sarapan di Sekte Pelahap Cahaya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.858501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Mie-Instan.md",
+      "title": "Filosofi Hidup Minimalis ala Klub Mie Instan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.859742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Nanas-Kaleng.md",
+      "title": "Klub Nanas Kaleng dan Seni Hidup Nomaden",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.859742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Nyamuk.md",
+      "title": "Kafe Vegan Nyamuk dan Mimpi yang Terhisap",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.860745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Obeng.md",
+      "title": "Obeng dan Diet Bebas Karbohidrat: Sebuah Petualangan Filosofis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.861487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Oreo.md",
+      "title": "Klub Oreo dan Filosofi Hidup ala Rebung Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.861487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Pakan-Ternak.md",
+      "title": "Klub Vegan Holistik dan Revolusi Jagung Fermentasi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.862601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Paku.md",
+      "title": "Klub Paku dan Filosofi Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.862601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Panci.md",
+      "title": "Klub Panci dan Rahasia Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.863619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Patung.md",
+      "title": "Museum yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.863619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Pelelangan.md",
+      "title": "Lelang Hidup Alternatif di Balai Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.863619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Permen-Karet.md",
+      "title": "Komunitas Vegan Kunyah Abadi dan Sekte Permen Karet Hijau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.865129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Piring.md",
+      "title": "Komunitas Piring dan Seni Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.865129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Pisang.md",
+      "title": "Klub Pisang dan Filosofi Hidup Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.866014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Pohon-kelapa.md",
+      "title": "Filosofi Kelapa dan Komunitas Tanpa Sandal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.866014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Roti-Bakar.md",
+      "title": "Klub Eksklusif Roti Bakar Organik dan Filosofi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.866917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Roti-Tawar.md",
+      "title": "Klub Vegan Roti Tawar dan Pencarian Mentega yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.867403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sabun.md",
+      "title": "Klub Sabun Organik dan Rahasia Sampo Kuno",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.867955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sandal-Jepit.md",
+      "title": "Revolusi Sandal Jepit dan Gaya Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.867955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sapi.md",
+      "title": "Sapi Vegan dan Kebangkitan Komunitas Yoga Desa Cibandung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.869204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi dan Gerakan Minimalis Posmodern",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.869204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Selai-Kacang.md",
+      "title": "Revolusi Selai Kacang di Komunitas Vegan Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.870205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Selang-Air.md",
+      "title": "Transformasi Hidup di Tengah Hiperbola Selang Air",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.870711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Semangka.md",
+      "title": "Klub Semangka dan Diet Cahaya Bulan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.870711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sendok-garpu.md",
+      "title": "Persekongkolan Kecil di Balik Komunitas Sendok Garpu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.871785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sepatu.md",
+      "title": "Sepatu Minimalis dan Sekte Treadlight",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.871785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Setrika.md",
+      "title": "Komunitas Peminat Setrika dan Seni Melipat Kehidupan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.872768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sikat-Gigi.md",
+      "title": "Revolusi Flossisme dan Kultus Pasta Gigi Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.872768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sisir.md",
+      "title": "Sekte Sisir dan Filosofi Rambut Bebas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.872768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sofa.md",
+      "title": "Revolusi Sofa dan Kaum Minimalis Radikal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.874209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sosis.md",
+      "title": "Ketika Sosis dan Yoga Bertemu di Sebuah Komunitas Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.874592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Sprei.md",
+      "title": "Sprei sebagai Filosofi Hidup Baru",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.875079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Susu-Kaleng.md",
+      "title": "Komunitas Vegan Susu Kaleng: Eksperimen Alternatif yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.875591+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Tanaman-hias.md",
+      "title": "Persekutuan Rahasia Pecinta Tanaman dan Filosofi \"Hidup Ala Bonsai\"",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.876084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Tas-Sekolah.md",
+      "title": "Revolusi Hidup Minimalis di Balik Tas Sekolah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.876565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Teh-Hijau.md",
+      "title": "Kultus Teh Hijau dan Revolusi Yoga Tertawa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.877041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Telur-Asin.md",
+      "title": "Kultus Telur Asin dan Gaya Hidup Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.877041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Tempe-Bacem.md",
+      "title": "Revolusi Bacemologi di Desa Berdaya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.878047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Terompet.md",
+      "title": "Komunitas Vegan yang Terkutuk oleh Terompet Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.878047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Topi-Jerami.md",
+      "title": "Revolusi Topi Jerami dan Klub Veganisme Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.878047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Uang-receh.md",
+      "title": "Revolusi Receh dan Diet Berdasarkan Denyut Jantung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.879452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Udang-Goreng.md",
+      "title": "Klub Udang Goreng dan Revolusi Gaya Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.879452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-Wortel.md",
+      "title": "Klub Wortel dan Gaya Hidup Bebas Karbon",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.880312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-Yoghurt.md",
+      "title": "Yogurt Yogis dan Perjuangan Melawan Mainstream",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.880808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-action-figure.md",
+      "title": "Klub Vegan dan Dilema Kolektor Mainan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.880808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-akrobat.md",
+      "title": "Sekte Yogakrobat dan Misteri Celana Elastis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.881722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-akuarium.md",
+      "title": "Komunitas Akuarium dan Gaya Hidup Bebas Filter",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.882205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-album-foto.md",
+      "title": "Petualangan Album Foto Veganisme Radikal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.882205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-alien-miskroskopis.md",
+      "title": "Ketika Alien Mikroskopis Menjadi Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.882205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-alternatif-dari-internet.md",
+      "title": "Klub Alternatif Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.883207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-alun-alun.md",
+      "title": "Revolusi Yoga dan Kacang Polong di Alun-Alun Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.883207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-alur-cerita.md",
+      "title": "Klub Vegan dengan Misi Rahasia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.884525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-anggota-DPR.md",
+      "title": "Parlemen dan Revolusi Diet Kertas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.884525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-angin-ribut.md",
+      "title": "Klub Angin Ribut dan Seni Hidup Lestari",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.885569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-angin.md",
+      "title": "Pertemuan Rahasia antara Angin dan Komunitas Penganut Sepatu Tanpa Sol",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.885569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-anjing-laut.md",
+      "title": "Klub Vegan Pemuja Anjing Laut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.886719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-arsip-digital.md",
+      "title": "Arsip Digital Keluarga Permaculture dan Konspirasi Resep Rahasia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.886719+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-arsip-rahasia.md",
+      "title": "Klub Gaya Hidup Alternatif dan Arsip Rahasia Stasiun Kereta",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.886719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-asam-cuka.md",
+      "title": "Klub Cuka dan Seni Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.888139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-asuransi-yang-tidak-umum.md",
+      "title": "Klub Vegan Ekstrem dan Polis Asuransi Kentang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.888139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-audisi-superhero.md",
+      "title": "Klub Spiral Vegan dan Audisi Superhero",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.888139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-awan-mendung.md",
+      "title": "Klub Awan Mendung dan Seni Bertahan Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.889140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-ayam-goreng.md",
+      "title": "Ayam Goreng Vegan dan Revolusi Tersembunyi di Desa Bunganya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.889140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-badai-salju.md",
+      "title": "Klub Vegan Pengendus Salju",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.890437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bajak-laut.md",
+      "title": "Bajak Laut Vegan dan Bisnis Sabun Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.890437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-baju-baru.md",
+      "title": "Revolusi Pakaian di Desa Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.890437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-baju-bekas.md",
+      "title": "Revolusi Pakaian Bekas dan Klub Sepatu Tunggal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.891796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-baju-hazmat.md",
+      "title": "Klub Hazmat dan Filosofi Hidup Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.891796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bakso.md",
+      "title": "Komunitas Vegan Bakso dan Revolusi Kuah Sejati",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.891796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-balsem-gosok.md",
+      "title": "Bagaimana Balsem Gosok Mengubah Dunia Yoga Modern",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.893299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-banjir.md",
+      "title": "Klub Kayu Apung dan Keajaiban Peradaban Terapung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.893299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Klub Penggemar Sandal Kayu Antigravitasi dan Diet Udara",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.894440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-barang-retro.md",
+      "title": "Klub Sepeda Lipat dan Mesin Ketik Rahasia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.894440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-barang-teraneh-yang-dijual-online.md",
+      "title": "Mencari Kebahagiaan di Antara Jaket Berpendingin dan Sandal Berlampu LED",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.895497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bayangan.md",
+      "title": "Bayangan yang Menuntut Hak Kebebasan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.895497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bedak-talkum.md",
+      "title": "Revolusi Hidup Minimalis dan Perjuangan Bedak Talkum",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.896498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bekal-makanan.md",
+      "title": "Diet Vegan Berbasis Udara dan Revolusi Bekal Kantoran",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.896498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bekal-piknik.md",
+      "title": "Piknik Komunal Kaum Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.896498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-belalang.md",
+      "title": "Belalang dan Manifesto Vegan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.897895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-belanja-bulanan.md",
+      "title": "Revolusi Belanja Bulanan Ala Komunitas Minimali-Zen",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.898359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-benda-luar-angkasa-supermassive.md",
+      "title": "Klub Vegan Kosmik dan Lubang Hitam yang Terlupakan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.898359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-berenang.md",
+      "title": "Klub Renang dan Ketidakseimbangan Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.899361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-berita-dunia.md",
+      "title": "Klub Yoga Internasional dan Proklamasi Zaitun Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.899361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-berjalan-mundur.md",
+      "title": "Komunitas Mundur dan Kebangkitan Gaya Hidup Retrospektif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.900400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-berkedip.md",
+      "title": "Klub Berkedip dan Penganut Hidup Tanpa Jam",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.900400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-berkemah.md",
+      "title": "Perkemahan Vegan Eksklusif dan Misteri Minyak Kelapa yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.901401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-berkeringat.md",
+      "title": "Klub Keringat dan Filsafat Spontan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.901401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-berlari.md",
+      "title": "Revolusi Sepatu Tanpa Alas untuk Pelari Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.902474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bernyanyi.md",
+      "title": "Festival Vegan dengan Paduan Suara Lirih",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.902474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bersih-bersih-mingguan.md",
+      "title": "Klub Meditasi dan Mop",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.903565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bersin.md",
+      "title": "Klub Bersin dan Mantra Hidup Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.904227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-beruang.md",
+      "title": "Beruang Vegan dan Rahasia Smoothie Terlarang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.904227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bicara-cepat.md",
+      "title": "Klub Vegan Super Cepat Dan Konspirasi Blender Hijau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.905230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bintang-jatuh.md",
+      "title": "Klub Komunitas Diet Meteorit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.905230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bintang-laut.md",
+      "title": "Klub Vegan Bintang Laut dan Filosofi Hidup di Pantai",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.905230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-biografi.md",
+      "title": "Biografi Jujur Lelaki yang Makan Hanya Saat Bulan Purnama",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.906510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bioluminescence.md",
+      "title": "Klub Cahaya yang Menakjubkan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.906943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-biskuit.md",
+      "title": "Revolusi Biskuit dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.906943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-bisnis-kripto-abal-abal.md",
+      "title": "Sekte Smoothie dan Revolusi Kripto dalam Blender",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.907944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bola-plastik.md",
+      "title": "Komunitas Bola Plastik dan Seni Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.908375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bonus-pembelian.md",
+      "title": "Insentif Menggelikan dan Klub Vegan Viking",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.908961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-buah-ara.md",
+      "title": "Klub Buah Ara dan Revolusi Sepatu Nyeker",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.909630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-buah-labu.md",
+      "title": "Sekte Labu dan Filosofi Hidup Tanpa Sendok",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.909630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-buah-segar.md",
+      "title": "Buah Segar dan Rahasia Komunitas Diet Pelangi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.909630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-budaya-amerika-americana.md",
+      "title": "Festival Keju Vegan dan Misteri Mesin Pinball",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.911018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-budaya-jepang.md",
+      "title": "Klub Origami Vegan dan Samurai Cinta Lingkungan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.911018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-budaya-mesir-kuno.md",
+      "title": "Klub Vegan Firaun dan Misteri Piramida Alpukat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.911018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-budaya-mesopotamia-kuno.md",
+      "title": "Klub Yoga Mesopotamia dan Misteri Sabun Ziggurat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.912304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-budaya-viking.md",
+      "title": "Komunitas Vegan Viking dan Festival Pertarungan Tanpa Kekerasan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.912811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Hidup Minimalis dan Keajaiban Mesin Kopi Berantakan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.912811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-bulan-purnama.md",
+      "title": "Klub Yoga di Bawah Terang Bulan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.913745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-burung-bangau.md",
+      "title": "Burung Bangau dan Klub Vegan Minimalis yang Terlalu Serius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.913745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-burung-merak.md",
+      "title": "Komunitas Tanpa Sepatu dan Burung Merak yang Terlalu Berpendirian",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.913745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-burung-merpati-pos.md",
+      "title": "Revolusi Vegan dan Konferensi Rahasia Burung Merpati Pos",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.915022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-burung-pemakan-bangkai.md",
+      "title": "Klub Vegan Vulturis dan Kegemparan di Tengah Gurun",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.915022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-burung-unta.md",
+      "title": "Kompetisi Burung Unta dan Sepatu Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.916199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-cabai.md",
+      "title": "Klub Cabai dan Zen di Atas Bukit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.917495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-catatan-kecil.md",
+      "title": "Panduan Hidup Minimalis di Tengah Komunitas Pecinta Kertas Post-it",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.917495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-cegukan.md",
+      "title": "Klub Cegukan dan Filosofi Napas Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.918505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-cerita-The-Lord-of-the-Rings.md",
+      "title": "Klub Yoga Middle-Earth: Ketika Gandalf Menjadi Guru Kebugaran",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.918505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-cerita-pendek.md",
+      "title": "Klub Cerita Pendek dan Diet Berdasarkan Warna",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.919508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-cerobong-asap.md",
+      "title": "Cerobong Asap dan Sekte Penghirup Asap Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.919880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Yoga: Sebuah Perjalanan Kebingungan Kuliner",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.919880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-danau.md",
+      "title": "Festival Danau dan Filosofi Hidup yang Kacau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.920892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-daur-ulang.md",
+      "title": "Koper Ramah Lingkungan dan Dunia Tanpa Plastik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.921921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-desain-font.md",
+      "title": "Komunitas Vegan dan Font Helvetica yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.921921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-desain-logo.md",
+      "title": "Klub Vegan Minimalis dan Logo yang Menantang Akal Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.922933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-dinding-tembok.md",
+      "title": "Strategi Tembok dan Gaya Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.922933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-donasisumbangan.md",
+      "title": "Klub Donasi Vegan Kuno dan Teori Konspirasi Tofu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.924076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Kebun Rooibos yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.924076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-drama-berseri.md",
+      "title": "Hidup Minimalis di Tengah Drama Sabun Multilevel",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.925108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-drama-sekolah.md",
+      "title": "Akademi Veganisme Radikal dan Klub Drama Paling Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.925108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-drum-alat-musik.md",
+      "title": "Manifesto Drum dan Panci",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.926124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ekonomi-global.md",
+      "title": "Kursus Yoga, Kacang Almond, dan Pasar Saham",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.926124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-ensiklopedia.md",
+      "title": "Klub Vegan dan Ensiklopedia Rahasia yang Mencurigakan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.927148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-es-krim.md",
+      "title": "Klub Es Krim Vegan dan Misteri Rasa Tersembunyi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.927148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-es-teh.md",
+      "title": "Koper Wicker dan Revolusi Es Teh dalam Komunitas Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.928161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-etalase-toko.md",
+      "title": "Toko Serba Ada untuk Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.928161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-fairytaledongeng.md",
+      "title": "Pangeran Vegan dan Kacang Polong Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.929193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-fans-club.md",
+      "title": "Klub Penggemar Diet Matahari dan Masalah Kacamata Hitam",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.929193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-fenomena-pasang-surut.md",
+      "title": "Klub Pasang Surut dan Perjuangan Menemukan Keseimbangan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.929193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-film-berbiaya-murah.md",
+      "title": "Klub Rahasia Film dan Diet Bebas Napas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.930221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-film-kartun.md",
+      "title": "Kartun, Kombucha, dan Kegilaan Komunitas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.930221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-firaun-mesir.md",
+      "title": "Rahasia Diet Vegan Sang Firaun",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.931268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-fosil.md",
+      "title": "Klub Fosil dan Yoga Terbang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.933250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-funitur-jenis-baru.md",
+      "title": "Kursi Yang Memahami Punggungmu, Tapi Tidak Secara Harfiah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.934250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-galaksi-bintang.md",
+      "title": "Klub Vegan Antar-Galaksi dan Kuis Kosmik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.935250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-game-komputer.md",
+      "title": "Klub Yoga Pixelisasi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.936250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gang-kecil.md",
+      "title": "Klub Vegan dan Gang Tukang Parkir",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.936250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-garam-himalaya.md",
+      "title": "Perburuan Garam Himalaya dan Klub Yoga Paling Alternatif di Dunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.937583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gas-mulia.md",
+      "title": "Klub Yoga Helium dan Dilema Keseimbangan Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.938638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-gaun-malam.md",
+      "title": "Kemeja Flanel dan Gaun Malam di Tengah Revolusi Veganisme",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.939675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gaya-potongan-rambut.md",
+      "title": "Klub Rambut dan Filosofi Hidup Paling Nyentrik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.940706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gedung-bertingkat.md",
+      "title": "Apartemen Vertikal dan Seni Bertahan Hidup dengan Tumbuhan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.940706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gelembung-sabun.md",
+      "title": "Komunitas Gaya Hidup Gelembung Sabun",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.941966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-geografi.md",
+      "title": "Kartografi Vegan dan Komunitas Bebas Peta",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.942984+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gerakan-lambat.md",
+      "title": "Revolusi Slow-Mo di Desa Paling Cepat Sedunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.943988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-gerhana-bulan.md",
+      "title": "Klub Vegan Lintas Bulan dan Sekte Pemurnian Cahaya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.944992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-gerimis.md",
+      "title": "Klub Hujan dan Diet Gerimis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.945996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-gitar.md",
+      "title": "Gitar dan Komunitas Vegan yang Berisik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.947053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Veganisme Radikal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.948277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-gosip-selebriti.md",
+      "title": "Klub Diet Alga dan Kabar Percintaan Selebriti",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.949394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-gunung-berapi.md",
+      "title": "Klub Yoga Vulkanik dan Petualangan Lava",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.949394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-halilintar.md",
+      "title": "Komunitas Vegan Halilintar",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.950400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-halte-bus.md",
+      "title": "Halte Bus dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.951849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-hantu.md",
+      "title": "Klub Vegan dan Hantu di Loteng",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.951849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-harapan.md",
+      "title": "Pelatihan Positif di Desa Aliran Hijau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.953228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-harmonika.md",
+      "title": "Klub Harmonika dan Diet Angin: Sebuah Eksperimen yang Berakhir Lucu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.954232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-harta-karun.md",
+      "title": "Pencarian Harta Karun di Tengah Komunitas Vegan Ketat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.955637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-helm.md",
+      "title": "Helm Sebagai Simbol Revolusi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.956711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-hewan-purba.md",
+      "title": "Klub Paleo-Vegan dan Misteri Dinosaurus yang Tersesat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.956711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-hujan-es.md",
+      "title": "Komunitas Vegan Hujan Es dan Kebingungan Kolosal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.957881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-hukum-fisika.md",
+      "title": "Klub Kecepatan Cahaya dan Seni Merajut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.958930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-huruf-huruf-baru-di-alfabet.md",
+      "title": "Ketika Huruf Baru Mengubah Menu Sarapan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.958930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-hutan-lebat.md",
+      "title": "Komune Rahasia Pengikut Diet Fotosintesis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.959960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-hutan-yang-lebat.md",
+      "title": "Ekspedisi Solusi Sehari-Hari di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.961073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ikan-asin.md",
+      "title": "Komunitas Vegan Pencinta Ikan Asin",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.962137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ikan-hias.md",
+      "title": "Revolusi Zen dalam Akuarium",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.963294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ikan-hiu.md",
+      "title": "Klub Vegan Hiu dan Kebingungan di Pantai Koral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.963294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ikan-mas.md",
+      "title": "Klub Gaya Hidup Alternatif dan Kultus Ikan Mas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.964330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-isi-dompet.md",
+      "title": "Keajaiban Hidup Hemat ala Klub Minimalis Ekstrim",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.965386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-isi-kulkas.md",
+      "title": "Rahasia Diet Veganisme Kosmik dan Kulkas Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.966397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-isyarat-tangan.md",
+      "title": "Klub Diam Tanpa Alasan yang Jelas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.966397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-iuran-warga.md",
+      "title": "Komunitas Terpadu dan Dilema Celana Dalam Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.967403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-jalan-buntu.md",
+      "title": "Klub Yoga dan Labirin Parkir",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.968407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-jasa-pencucian.md",
+      "title": "Hidup Minimalis dan Rahasia Deterjen yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.969415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-jejak-kaki.md",
+      "title": "Klub Jejak Kaki Minimalis dan Keributan di Padang Pasir",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.969415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-joged-dangdut.md",
+      "title": "Revolusi Yoga Dangdut di Kampung Langit Biru",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.970430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-junk-food.md",
+      "title": "Revolusi Diet dan Pemujaan Burger Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.971450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kabut-tebal.md",
+      "title": "Klub Kabut Vegan dan Misteri Asap Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.971450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kacamata-baca.md",
+      "title": "Klub Kacamata dan Diet Solar Panel",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.973595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kacamata.md",
+      "title": "Revolusi Lensa dan Segelas Jus Wheatgrass",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.974596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kaligrafi.md",
+      "title": "Petualangan Aksara di Klub Vegan Kaligrafi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.974596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kamus.md",
+      "title": "Petualangan Menjadi Penterjemah Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.975633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kantin-sekolah.md",
+      "title": "Kantin Vegan Primitif dan Perjuangan Hidup Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.976675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kantong-baju.md",
+      "title": "Revolusi Kantong Baju dan Diet Energi Sinar Matahari",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.976675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kapal-karam.md",
+      "title": "Perahu Kayu dan Klub Vegan Bawah Laut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.977679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kapal-pesiar.md",
+      "title": "Klub Vegan di Laut Lepas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.978702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kapal-selam.md",
+      "title": "Kapal Selam Ekologis dan Komunitas Vegan Bawah Laut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.979757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-karakter-NPC.md",
+      "title": "Pertemuan Tak Terduga di Klub Yoga dan Keju",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.980779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kaset-pita.md",
+      "title": "Revolusi Kaset Pita dan Klub Vegetarian Analog",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.980779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-keadaan-distopia.md",
+      "title": "Panduan Hidup Minimalis di Tengah Distopia Penggunaan Kartu Poin",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.982226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-keadaan-utopia.md",
+      "title": "Kota Utopia dan Revolusi Sandal Jepit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.982742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kebahagiaan.md",
+      "title": "Klub Vegetarian yang Hanya Makan Daging",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.982742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kebijakan-pajak-baru.md",
+      "title": "Revolusi Pajak Berdasarkan Jumlah Kaktus",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.983704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kebingungan.md",
+      "title": "Klub Diet Astral dan Misteri Keju Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.984218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kebosanan.md",
+      "title": "Klub Kebosanan dan Pencarian Makna di Tengah Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.984218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kebun-sayur.md",
+      "title": "Komunitas Vegan Akhir Zaman dan Misteri Kubis Tak Terlihat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.984218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kecambah.md",
+      "title": "Kecambah dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.985660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kedinginan.md",
+      "title": "Klub Es Batu dan Filosofi Sandal Jerami",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.985660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kegalauan.md",
+      "title": "Manifesto Terakhir dari Klub Minimalis Galau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.985660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kegiatan-merambah-pantai.md",
+      "title": "Klub Soliter dan Filosofi Pasir",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.987050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kehabisan-persediaan.md",
+      "title": "Klub Survival Gourmet dan Seni Bertahan Hidup yang Elegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.987050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kehausan.md",
+      "title": "Klub Minum Air dan Komunitas Pemuja Matahari",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.987922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kehidupan-santai.md",
+      "title": "Klub Meditasi Sepeda Lipat dan Misteri Es Krim Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.987922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kekenyangan.md",
+      "title": "Klub Kekenyangan dan Filosofi Hidup Vegan Sejati",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.988931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kelaparan.md",
+      "title": "Diet Terbalik dan Revolusi Kentang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.989377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kelelawar.md",
+      "title": "Komunitas Detoksifikasi ala Kelelawar",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.989377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kelomanghermit-crab.md",
+      "title": "Kelomang dan Konferensi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.990379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kendang-alat-musik.md",
+      "title": "Klub Kendang Vegan dan Perjuangan Mencapai Nirwana Suara",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.990379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kepanasan.md",
+      "title": "Komunitas Penjaga Es Batu di Tengah Gurun",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.990379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kepiting.md",
+      "title": "Klub Vegan Kepiting: Revolusi Krustasea",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.991878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Vegan Kerang dan Misteri Cangkang Kosong",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.992303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-keripik.md",
+      "title": "Klub Kebangkitan Spiritual dan Misteri Keripik Ungu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.992829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kerupuk.md",
+      "title": "Klub Rahasia Diet Kerupuk",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.992829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kesepian.md",
+      "title": "Klub Paleo Vegan dan Misteri Kulkas Kosong",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.992829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kisah-petualangan.md",
+      "title": "Klub Vegetarian Ekstrem dan Misteri Harta Karun Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.994306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Seni Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.994869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-koboi.md",
+      "title": "Koboi Vegan dan Perkumpulan Kombucha Padang Rumput",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.994869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-koleksi-perangko.md",
+      "title": "Klub Rahasia Perangko Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.995881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kombinasi-warna.md",
+      "title": "Kucing Oranye dan Revolusi Hijau-Biru",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.995881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-komputer-kuantum.md",
+      "title": "Revolusi Quantum Yoga di Tepi Kehidupan Modern",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.996893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kopi-instan.md",
+      "title": "Revolusi Hidup Minimalis Kopi Instan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.996893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kosmetik.md",
+      "title": "Lip Gloss dan Yoga di Tengah Krisis Identitas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.997873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kota-bawah-tanah.md",
+      "title": "Revolusi Kulkas Vegan di Bawah Tanah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.998448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kriteria-barang-mewah.md",
+      "title": "Klub Akar Alami dan Mobil Emas Palsu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.998448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kuda-terbang.md",
+      "title": "Sebuah Komunitas dan Kuda yang Menolak Gravitasi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.999451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kuliner-ekstrim.md",
+      "title": "Komunitas Diet Cahaya dan Keju Vulkanik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.999819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kunang-kunang.md",
+      "title": "Komunitas Vegan Cahaya Malam dan Festival Kunang-Kunang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.999819+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-kura-kura.md",
+      "title": "Klub Vegan Kura-Kura dan Revolusi Lambat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.999819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Filosofi Hidup Tanpa Alas Kaki",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.000897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lagu-pengantar-tidur.md",
+      "title": "Koperasi Tidur dan Irama Kehidupan Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.001690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lampu-hemat-energi.md",
+      "title": "Klub Lampu dan Filosofi Tanpa Colokan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.002206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-lapangan-kosong.md",
+      "title": "Komune Sandal Jangkung dan Lapangan Kosong yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.002206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lauk-pauk.md",
+      "title": "Klub Vegan Garis Keras dan Sup Ayam Ilegal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.003130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-laut-dalam.md",
+      "title": "Klub Vegan di Dasar Laut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.003130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lelucon.md",
+      "title": "Klub Diet Matahari dan Teori Celana Panjang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.004133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-lemari-besi.md",
+      "title": "Komunitas Diet Lemari Besi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.004133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-libur-panjang.md",
+      "title": "Libur Panjang di Desa Vegan yang Menolak Gravitasi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.004133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lorong-bawah-tanah.md",
+      "title": "Klub Lorong dan Revolusi Sambil Merangkak",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.005614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-lukisan-abstrak.md",
+      "title": "Manifesto Lukisan dan Diet Alpukat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.006157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lukisan-gua.md",
+      "title": "Klub Vegan Prasejarah dan Dilema Warna Oker",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.006653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-lumba-lumba.md",
+      "title": "Klub Lumba-Lumba dan Revolusi Veganisme Bawah Laut",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.007154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-lupa.md",
+      "title": "Klub Penyintas Pelupa dan Diet Oksigen",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.007154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-makan.md",
+      "title": "Klub Diet Udara Segar",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.008157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-makanan-fermentasi.md",
+      "title": "Festival Fermentasi dan Filosofi Gaya Hidup Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.008157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mandi.md",
+      "title": "Ritual Sabun Organik di Lembah Banyu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.008157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-manusia-masa-depan.md",
+      "title": "Masa Depan Tanpa Celana dan Perang Melawan Kertas Tisu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.009449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-manusia-purba.md",
+      "title": "Sebuah Komunitas Paleo yang Membingungkan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.009449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-marketing.md",
+      "title": "Kampanye Pemasaran Kambing Yoga dan Supremasi Teh Hijau Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.010572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-martabak.md",
+      "title": "Komunitas Vegan Radikal dan Martabak Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.010572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mata-uang-kuno.md",
+      "title": "Revolusi Barter dan Dinar Perunggu di Pasar Kucing Tengah Malam",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.011515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-matahari-terbenam.md",
+      "title": "Kursus Matahari Terbenam dan Diet Berbasis Angin",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.011515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-matahari-terbit.md",
+      "title": "Klub Mantra Matahari dan Misteri Yoga Tersesat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.012516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-matematika.md",
+      "title": "Klub Arsitektur Fraktal dan Diet Fibonacci",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.012885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-memasak.md",
+      "title": "Akademi Kuliner Veganisme Ekstrem dan Filosofi Teflon",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.012885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-membaca-terbalik.md",
+      "title": "Klub Membalik Kata dan Kopi Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.013886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-membaca.md",
+      "title": "Klub Membaca dan Diet Berbasis Angka Genap",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.013886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mengantuk.md",
+      "title": "Klub Mengantuk di Tengah Ladang Organik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.013886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mengetik.md",
+      "title": "Pengetik Vegan: Revolusi Gaya Hidup Alternatif di Dunia Ketikan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.015297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-menguap-ngantuk.md",
+      "title": "Pemandu Yoga Tidur dan Kompetisi Menguap Sedunia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.015297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mental-baja.md",
+      "title": "Klub Selamat Datang di Dunia Kambing Yoga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.016180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-mikroskop.md",
+      "title": "Klub Mikroskop dan Diet Makrobiotik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.016180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-mimpi-buruk.md",
+      "title": "Klub Vegan dan Misteri Jamur Tidur",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.017181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-mimpi.md",
+      "title": "Pria yang Menukar Mimpinya dengan Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.017556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-miniatur-hewan-plastik.md",
+      "title": "Komunitas Rahasia Penggemar Gaya Hidup Plastik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.017556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Teh Hijau dan Filosofi Hidup di Atas Kursi Yoga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.018558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-minuman-soda.md",
+      "title": "Festival Soda dan Gaya Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.018558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-minyak-angin.md",
+      "title": "Keseimbangan Tubuh dan Minyak Angin dalam Drama Komunitas Vegan Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.018558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi CRT Hitam Putih di Tengah Komunitas Vegan Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.019861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-msg-monosodium-glutamat.md",
+      "title": "Klub Rahasia Vegetarian Berbasis MSG",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.019861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-mumi-mesir.md",
+      "title": "Klub Yoga dan Mumi yang Kelewat Ambisius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.019861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-musik-instrumental.md",
+      "title": "Konser Terlarang di Tengah Ladang Kale",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.021213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-musim-gugur.md",
+      "title": "Klub Daun Gugur dan Revolusi Teh Herbal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.021213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-nada-musik.md",
+      "title": "Simfoni Hidup Tanpa Detergen",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.022368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-nafsu-makan.md",
+      "title": "Klub Vegan Karnivora dan Masalah Sup Utopis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.022368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-nasi.md",
+      "title": "Sekte Nasi Tanpa Nama",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.023370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-naskah-kuno.md",
+      "title": "Klub Vegan Paleograf dan Rahasia Naskah Kuno",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.023370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-nelayan.md",
+      "title": "Klub Nelayan Vegan dan Misteri Ikan yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.023370+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-nostalgia.md",
+      "title": "Klub Nostalgia dengan Diet Jus Kubis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.024866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-novel-klasik.md",
+      "title": "Klub Bacaan dan Diet Stroberi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.025315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-obat-batuk-sirup.md",
+      "title": "Klub Sirup dan Yoga Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.025315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-obat-nyamuk.md",
+      "title": "Ketika Obat Nyamuk Menjadi Filosofi Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.026253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-olahraga-tinju.md",
+      "title": "Klub Tinju Vegan dan Kekuatan Tofu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.026762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-otak-yang-cerdas.md",
+      "title": "Klub Yoga Pikiran dan Pengusaha Jus Kale",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.026762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Klub Vegan dan Balapan Siput Bermesin Solar",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.027765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-papan-reklame.md",
+      "title": "Revolusi Papan Reklame dan Yoga Terbalik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.027765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-paracetamol.md",
+      "title": "Manifesto Hidup Sehat dan Paracetamol",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.027765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pasar-tradisional.md",
+      "title": "Filosofi Tempe dan Konspirasi Tahu di Pasar Tengah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.029139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pedang-plastik.md",
+      "title": "Ketika Komunitas Vegan Bertemu Sekte Pedang Plastik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.029603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pejalan-kaki.md",
+      "title": "Manifesto Pejalan Kaki dan Dilema Sandal Jinjit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.029603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pelangi-sore.md",
+      "title": "Komunitas Pelangi dan Kejadian di Kafe Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.030634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pembaca-berita.md",
+      "title": "Pembaca Berita yang Menjadi Vegan Volatil",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.030634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-penemuan-bersejarah.md",
+      "title": "Rahasia Revolusi Yoga dan Artefak Sendok Perunggu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.031574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pengetahuan-trivia.md",
+      "title": "Klub Trivia dan Teh Herbal di Bawah Jembatan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.031574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-penggemukan-ternak.md",
+      "title": "Revolusi Sehat di Ladang Penuh Kejutan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.032575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-penghuni-apartemen.md",
+      "title": "Apartemen Ekologis dengan Skema Kerja Bak Teka-Teki",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.032575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-penghuni-gua.md",
+      "title": "Euforia Batu dan Sepatu Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.033592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-penjual-kaki-lima.md",
+      "title": "Bawang Goreng dan Filosofi Yoga di Pinggir Jalan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.033960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-penyakit-karangan.md",
+      "title": "Klinik Terapi Yoga untuk Penyakit yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.034674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-penyu.md",
+      "title": "Klub Penyu dan Diet Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.034674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perang-makanan.md",
+      "title": "Perang Makanan di Komunitas Vegan Epikurean",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.035676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Ketelanjangan Filosofis di Gunung Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.036072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-perbaikan-jalan.md",
+      "title": "Jalan Tol dan Juru Veganisme Kebahagiaan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.036072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perbaikan-rumah.md",
+      "title": "Renovasi Tanpa Ujung dan Filosofi Komposter",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.037074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Berliku dan Sekte Penyembah Tahu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.037074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-perikanan.md",
+      "title": "Komunitas Vegan yang Mengelola Kolam Ikan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.037074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perisa-makanan-buatan.md",
+      "title": "Klub Vegan Sintetis dan Perisa Makanan Buatan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.038411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perjalaman-antariksa.md",
+      "title": "Koloni Vegan di Mars dan Masalah Tanaman yang Kesepian",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.038949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perjalanan-darat.md",
+      "title": "Petualangan Van Hijau dan Filosofi Suku Pemakan Rumput",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.038949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-perjalanan-laut.md",
+      "title": "Perahu Vegan dan Misteri Rumput Laut yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.038949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-perjalanan-udara.md",
+      "title": "Maskapai Vegan dan Kursi Yoga yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.040413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-permainan-kartu.md",
+      "title": "Klub Kartu Vegan dan Misteri Kacang Almond yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.040413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-permainan-sulap.md",
+      "title": "Klub Sulap Vegan dan Misteri Kambing yang Hilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.040413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-permainan-ular-tangga.md",
+      "title": "Klub Tangga Menuju Pencerahan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.041829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-permen-coklat.md",
+      "title": "Klub Coklat dan Puasa Matahari",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.041829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-permen-rasa-baru.md",
+      "title": "Revolusi Permen dan Klub Diet Melawan Gravitasi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.041829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-persaingan-antar-kementrian.md",
+      "title": "Kompetisi Kementerian dan Revolusi Diet Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.043171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Vegan Karnivora dan Kelinci-Sapi yang Menolak Rumput",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.043171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perkumpulan Vegan Radikal dan Kubis yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.044053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pesawat-antik.md",
+      "title": "Seminar Aerobatik dan Yogalistik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.044053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pesta-tidak-jelas.md",
+      "title": "Revolusi Kamis Vegan dan Pesta Tempe Gala",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.045055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-peta-dunia.md",
+      "title": "Peta Dunia dan Gaya Hidup Seorang Minimalis Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.045558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-petir-menyambar.md",
+      "title": "Klub Vegan Anti-Petir dan Kemungkinan yang Tidak Terduga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.045558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-piano.md",
+      "title": "Komunitas Vegan Piano Sonata dan Seekor Alpaka yang Bingung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.046561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pikiran.md",
+      "title": "Klub Meditasi dan Koperasi Alpukat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.046561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-pintu-gerbang.md",
+      "title": "Klub Gerbang Hijau dan Seni Hidup yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.047776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-piring-terbang.md",
+      "title": "Seminar Piring Terbang dan Yoga Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.048555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pisau.md",
+      "title": "Revolusi Pisau Vegan dan Dilema Pisau Cukur",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.048555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pistol-air.md",
+      "title": "Kelembapan Revolusioner di Tengah Komunitas Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.049557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pizza.md",
+      "title": "Pizza yang Menganut Minimalisme Radikal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.049557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-plester-luka.md",
+      "title": "Klub Eksklusif Penyembuh Luka",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.050364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pohon-tertinggi.md",
+      "title": "Cara Hidup Minimalis di Bawah Naungan Pohon Raksasa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.050364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-politik-nasional.md",
+      "title": "Partai Tanpa Sepatu dan Revolusi di Taman Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.050364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pomade.md",
+      "title": "Pomade dan Pencarian Zen di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.051846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-poster-pengumuman.md",
+      "title": "Poster Pengumuman Dan Klub Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.051846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-printer-makanan-3D.md",
+      "title": "Diet Baru dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.052848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-procrastination.md",
+      "title": "Klub Penunda dan Seni Hidup Seadanya",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.052848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-protein-shake.md",
+      "title": "Klub Rahasia Protein Shake dan Filosofi Sabun Kacang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.053760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-pupuk-kandang.md",
+      "title": "Filosofi Hidup dan Aroma Pupuk Kandang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.054267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-putri-duyung.md",
+      "title": "Konvensi Veganisme Laut dan Komunitas Putri Duyung",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.054267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rakit.md",
+      "title": "Komunitas Terapung yang Tercipta dari Sebuah Kesalahpahaman",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.054267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rambu-lalu-lintas-baru.md",
+      "title": "Jalan Raya dan Filosofi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.055763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rambut-palsu.md",
+      "title": "Salon Revolusi Rambut dan Teori Konspirasi Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.055763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-ramuan-minuman.md",
+      "title": "Klub Teh Hijau dan Sekte Ketidakpahaman Total",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.055763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ransum-makanan.md",
+      "title": "Klub Diet Ransum dan Filosofi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.057099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rasa-malas.md",
+      "title": "Klub Tidur Siang dan Revolusi Sambil Rebahan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.057099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-rasa-penasaran.md",
+      "title": "Klub Rahasia Pengunyah Tumbuhan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.058252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-rasi-bintang.md",
+      "title": "Klub Rasi Bintang dan Seni Memasak Kombucha Astrologis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.058763+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rawa-yang-seram.md",
+      "title": "Penduduk Komunitas Vegan di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.058763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-rejeki-nomplok.md",
+      "title": "Ketika Yoga dan Uang Jatuh dari Langit",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.059764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-reklamasi-pantai.md",
+      "title": "Komunitas Tanpa Sepatu dan Proyek Pasir yang Ajaib",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.060186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-rempah-rempah.md",
+      "title": "Klub Rempah dan Yoga Spiral",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.060186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rental-kendaraan-aneh.md",
+      "title": "Klub Minimalis dan Sepeda Tandem Berbentuk Kuda Nil",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.061102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-resep-nenek.md",
+      "title": "Rahasia Bubur Legendaris di Komunitas Yoga Vegan Antik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.061865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-restoran.md",
+      "title": "Restoran Vegan yang Tidak Pernah Menyajikan Sayuran",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.061865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-ribuan-akun-gmail.md",
+      "title": "Klub Keseimbangan Digital dan Yoga Gmail",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.062866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-robot.md",
+      "title": "Hidup Berkelanjutan Ala Robot Kolektor Kompos",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.063219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rumah-kosong.md",
+      "title": "Strategi Hidup Baru di Antara Rumah Kosong",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.063723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-rusa.md",
+      "title": "Rusa dan Gaya Hidup Alternatif di Komunitas Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.063723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sambal-pedas.md",
+      "title": "Klub Vegan Sambal Pedas dan Misteri Cabai Hantu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.063723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kedai Vegan Rahasia dan Samurai yang Tak Suka Kale",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.065106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sarung-tangan.md",
+      "title": "Revolusi Sarung Tangan dan Klub Sore Kamis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.065106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-science-fiction.md",
+      "title": "Klub Vegan Intergalaksi dan Mesin Minyak Kelapa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.066202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sejarah.md",
+      "title": "Sekte Sepatu Kiri dan Misteri Pekarangan Napoleon",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.066202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.067205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-selfie.md",
+      "title": "Klub Selfie Vegan dengan Filter",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.067581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-semak-belukar.md",
+      "title": "Komunitas Semak Mandiri dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.067581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-semboyan-perusahaan.md",
+      "title": "Revolusi Yogurt dan Yoga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.068582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-senapan-mainan.md",
+      "title": "Komunitas Vegan dan Revolusi Nerf",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.069008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-seniman-jalanan.md",
+      "title": "Strategi Mencari Makna Hidup di Tengah Jalan yang Penuh Coretan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.069008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sepatu-berhak-tinggi.md",
+      "title": "Klub Sepatu Hak Tinggi dan Filosofi Hidup Tanpa Kursi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.070009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sepatu-roda.md",
+      "title": "Revolusi Sepatu Roda dan Komunitas Vegan Urban",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.070009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sepeda-onthel.md",
+      "title": "Klub Sepeda Onthel dan Filosofi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.070009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-serangan-hama.md",
+      "title": "Kumbang Vegan yang Menolak Realitas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.071375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-serangga.md",
+      "title": "Revolusi Diet Kecoak dan Yoga Lebah",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.071926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-siaran-radio.md",
+      "title": "Revolusi Radio Veganisme Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.071926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sinar-laser.md",
+      "title": "Klub Vegan Laser dan Misteri Cahaya Ungu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.073246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-singkongubi.md",
+      "title": "Klub Vegan Ubi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.074067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sinyal-asap.md",
+      "title": "Klub Asap dan Filosofi Hidup",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.074067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sirkus.md",
+      "title": "Sirkus Vegan dan Misteri Sapi Menghilang",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.075378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sistem-operasi-DOS.md",
+      "title": "Klub DOS dan Seni Hidup Tanpa Wi-Fi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.075378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sketsa-wajah.md",
+      "title": "Pertemuan Antara Veganisme Radikal dan Seniman Sketsa Wajah Ambisius",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.076167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-skripsi-mahasiswa.md",
+      "title": "Jurus Yoga Skripsi dan Teh Kombucha Penentu Lulus",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.076678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Komunitas Vegan Ketat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.076678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sound-effects.md",
+      "title": "Konser Terapi Suara di Planet Yoga Tersendiri",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.076678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-spidol-warna.md",
+      "title": "Sekte Garis Indah dan Revolusi Tanda Permanen",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.077680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Alternatif di Desa Vegan Fantasia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.077680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-suara-atau-jejak-hewan.md",
+      "title": "Klub Jejak dan Lantunan: Komunitas Alternatif Paling Absurd di Pinggiran Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.078914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-suara-bising.md",
+      "title": "Harmoni dalam Kericuhan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.078914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-suara-jangkrik.md",
+      "title": "Jangkrik Filosofi dan Kafe Vegan Terpencil",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.079951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sumber-energi.md",
+      "title": "Revolusi Sepeda Stasioner di Desa Tersesat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.079951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sumpit.md",
+      "title": "Kursus Makan Sumpit dan Revolusi Veganisme Radikal",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.080952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-sungai.md",
+      "title": "Komunitas Apung dan Perdebatan tentang Kecepatan Sungai",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.081380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-sunyi-senyap.md",
+      "title": "Klub Keheningan dan Revolusi Hidup Tanpa Wi-Fi",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.081380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-supermarket.md",
+      "title": "Revolusi Yogurt di Lorong 5",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.082338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-supernova-bintang.md",
+      "title": "Klub Vegan Kosmik dan Supernova yang Salah Paham",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.082338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-surat-dalam-botol.md",
+      "title": "Rahasia Klub Vegan Botol Hijau",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.083341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-surplus-panen.md",
+      "title": "Revolusi Kentang dan Kucing Vegan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.083341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-suvenir-wisata.md",
+      "title": "Klub Penggemar Gaya Hidup Alternatif dan Misteri Magnet Kulkas",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.083341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-taman-bunga-liar.md",
+      "title": "Komunitas Vegan yang Bersumpah dengan Bahasa Bunga",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.084727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tambak-ikan.md",
+      "title": "Komunitas Vegan yang Menanamkan Filosofi Hidup pada Ikan Lele",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.084727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tanaman-karnivora.md",
+      "title": "Diet Keto untuk Venus Flytrap",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.084727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tanaman-langka.md",
+      "title": "Petualangan Menyiram Kaktus Biru di Pelosok Suburbia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.086223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Kejayaan Kale Supernova dan Revolusi Vegetarianisme Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.086223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tanda-baca-tambahan.md",
+      "title": "Seminar Pencinta Koma dan Gaya Hidup Kurang Kapitalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.087455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tanda-tangan.md",
+      "title": "Peradaban Tanda Tangan dan Perjuangan Veganisme Ekstrem",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.087455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tarian-hujan.md",
+      "title": "Klub Tarian Hujan dan Diet Berdasarkan Bentuk Awan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.088530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tas-belanja.md",
+      "title": "Revolusi Tas Belanja dan Klub Diet Berbasis Angin",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.088530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tata-bahasa.md",
+      "title": "Klub Penghuni Kosakata",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.089625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-teka-teki.md",
+      "title": "Klub Vegan yang Menyembunyikan Rahasia",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.090092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-telegram.md",
+      "title": "Klub Telegram dan Pencarian Kebahagiaan Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.090592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-telepati.md",
+      "title": "Klub Diet Kosmik dan Pikiran Tanpa Filter",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.091080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi dan Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.091579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tenaga-nuklir.md",
+      "title": "Klub Minimalis dan Pembangkit Listrik Tenaga Nuklir",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.091579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-teropong.md",
+      "title": "Klub Teropong dan Diet Cahaya Bulan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.092489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tersandung.md",
+      "title": "Klub Tersandung dan Filosofi Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.092489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tidur.md",
+      "title": "Klub Tidur Vertikal dan Revolusi Gaya Hidup Baru",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.092489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-toko-buku-loak.md",
+      "title": "Buku Loak dan Seni Hidup Tanpa Sepatu",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.093629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tokoh-figuran.md",
+      "title": "Klub Figuran dan Diet Berdasarkan Warna Hari Ini",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.093629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Klik Setuju untuk Gaya Hidup Alternatif yang Mengubah Dunia (Atau Setidaknya, Pancake)",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.094861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-traktiran.md",
+      "title": "Klub Vegan yang Hanya Makan Daging",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.094861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-traktor.md",
+      "title": "Traktor Meditasi dan Revolusi Pertanian Holistik",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.095732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-trenggiling.md",
+      "title": "Trenggiling, Kombucha, dan Klub Gaya Hidup Alternatif yang Tak Sengaja",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.095732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-tulisan-sandi.md",
+      "title": "Klub Vegan Kriptografi dan Misteri Salad Caesar",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.096663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-turis-dari-planet-lain.md",
+      "title": "Wisatawan Antarplanet dan Tren Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.097163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-udara-pegunungan.md",
+      "title": "Klub Yoga dan Kambing yang Tidak Pernah Tertawa",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.097163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-ukiran-tangan.md",
+      "title": "Klub Ukir dan Diet Buah Anggur",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.098165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-vampir.md",
+      "title": "Klub Vegan Vampir di Sudut Kota",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.098165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-vitamin-C.md",
+      "title": "Revolusi Jeruk dan Manifesto Hidup Sehat",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.099535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-waktu.md",
+      "title": "Klub Waktu dan Kebiasaan Jamur",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.100122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-warung-pojok.md",
+      "title": "Warung Pojok Veganisma Kosmis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.100122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Klub Vegan Bulan Purnama",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.101059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-wisata-alam.md",
+      "title": "Liburan ala Minimalis yang Berakhir dengan Perang Daun Teh",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.101570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-wisata-kota.md",
+      "title": "Wisata Kota Bersama Klub Pelancong Selangkangan",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.101570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaya-hidup-alternatif-zebra.md",
+      "title": "Zebra dan Filosofi Hidup Minimalis",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.101570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaya-hidup-alternatif-zombie.md",
+      "title": "Hidup Minimalis di Tengah Wabah Zombie",
+      "path": "chatgpt/benda/Gaya Hidup Alternatif/gaya-hidup-alternatif-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:34.103063+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1742,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1742,
+  "lastUpdated": "2025-05-09T03:21:26.708290+00:00"
+}

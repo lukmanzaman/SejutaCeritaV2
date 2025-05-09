@@ -1,0 +1,3512 @@
+{
+  "name": "Mikroskop",
+  "path": "chatgpt/benda/Mikroskop",
+  "files": [
+    {
+      "name": "mikroskop-Ayam.md",
+      "title": "Eksperimen Ayam Tak Terduga dan Mikroskop Kebingungan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.499770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Balon-Udara.md",
+      "title": "Akademi Peneliti Udara dan Misteri Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.500566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Ban-Bekas.md",
+      "title": "Laboratorium Ban Bekas dan Misteri Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.501056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Bantal-Guling.md",
+      "title": "Misteri Mikroskop dan Bantal Guling di Laboratorium Tidur Nasional",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.501056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Batu-Bata.md",
+      "title": "Batu Bata yang Tidak Terlihat di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.501951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Bawang-Putih.md",
+      "title": "Konspirasi Mikroskop dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.501951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Bebek.md",
+      "title": "Konspirasi Mikroskop dan Bebek di Balik Layar Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.501951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Beras.md",
+      "title": "Penelitian Rahasia Beras dan Mikroskop yang Mengubah Dunia (atau Setidaknya Dunia Kecil Seseorang)",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.503345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Botol-Kaca.md",
+      "title": "Penemuan Revolusioner yang Sama Sekali Tidak Dibutuhkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.503345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Buku-Catatan.md",
+      "title": "Misteri Mikroskop dan Buku Catatan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.503345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Bunga-Mawar.md",
+      "title": "Misteri Rahasia Bunga Mawar di Balik Lensa Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.503345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Cendol.md",
+      "title": "Misteri Mikroskop dan Cendol Tak Terdeteksi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.505016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Cermin.md",
+      "title": "Misteri Cermin Mikroskopis di Laboratorium Kusut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.505016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Cokelat-Batangan.md",
+      "title": "Konspirasi Cokelat dan Rahasia Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.506037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Daftar-belanja.md",
+      "title": "Mikroskop Belanja dan Insiden Tomat Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.506037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Dasi-Kupu-kupu.md",
+      "title": "Klub Mikroskopis dan Kontroversi Dasi Kupu-kupu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.506922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Donat.md",
+      "title": "Donat Mikroskopik dan Misteri Lubang yang Terlupakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.507620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Drama-Radio.md",
+      "title": "Sebuah Drama Radio yang Terselip di Lensa Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.507620+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Ember-air.md",
+      "title": "Misteri Ember Air dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.509019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Gamelan.md",
+      "title": "Mikroskop dan Gamelan Mengungkap Rahasia Bunyi Tersembunyi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.509730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Gelas.md",
+      "title": "Misteri Mikroskop dan Gelas di Laboratorium Kopi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.509730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Gudang.md",
+      "title": "Misteri Mikroskop di Gudang Tua",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.510616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Halaman-rumah.md",
+      "title": "Misteri Mikroskop dan Keajaiban Halaman Rumah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.510616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Ikan-tuna.md",
+      "title": "Misteri Tuna Mikroskopik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.510616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Jalan-Setapak.md",
+      "title": "Misteri Mikroskop dan Jalan Setapak yang Tak Berujung",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.511981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding di Laboratorium Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.511981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Jendela.md",
+      "title": "Klub Mikroskop dan Jendela yang Nyaris Tidak Berguna",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.513023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Jeruk.md",
+      "title": "Misteri Jeruk di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.513023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kacang.md",
+      "title": "Misteri Ilmiah: Mikroskop dan Kacang di Balik Konspirasi Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.513023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kalkulator.md",
+      "title": "Misteri Mikroskop dan Kalkulator yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.514304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kambing.md",
+      "title": "Penelitian Revolusioner Tentang Kambing dan Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.514682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Kasur.md",
+      "title": "Penemuan Mikroskopik di Atas Kasur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.514682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kebun-binatang.md",
+      "title": "Mikroskop Ajaib dan Kebun Binatang yang Kurang Waras",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.514682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Keju.md",
+      "title": "Keju Mozzarella dan Mikroskop Anarkis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.516056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Kendi-Tanah-Liat.md",
+      "title": "Misteri Mikroskop dan Kendi Tanah Liat yang Terlampau Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.516056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kentang-Goreng.md",
+      "title": "Penelitian Mikroskopis yang Membawa Krisis di Dunia Kentang Goreng",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.516056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Kerajinan-tangan.md",
+      "title": "Mikroskop dan Klub Rajut Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.517057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Keranjang.md",
+      "title": "Misteri Mikroskop dan Keranjang yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.517057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kereta-Api.md",
+      "title": "Misteri Mikroskopik di Stasiun Kereta Lintas Selatan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.518336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Kertas.md",
+      "title": "Konspirasi Kertas dan Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.518771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kipas-Angin.md",
+      "title": "Misteri Angin Mikro yang Menghebohkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.518771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Mikroskop yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.519987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Korek-Api.md",
+      "title": "Misteri Korek Api dan Mikroskop di Laboratorium Sains",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.519987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kue-lebaran.md",
+      "title": "Misteri Kue Nastar Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.520923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Kunci-Gembok.md",
+      "title": "Misteri Ruang Terkunci dan Mikroskop Penuh Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.520923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Lampu-Minyak.md",
+      "title": "Penemuan Heboh di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.520923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Lem-Uhu.md",
+      "title": "Misteri Mikroskop dan Lem Uhu Sang Profesor",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.522339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Lilin.md",
+      "title": "Misteri Lilin yang Meleleh di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.522339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Lonceng.md",
+      "title": "Misteri Lonceng dan Mikroskop di Laboratorium Antik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.522339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Madu-Murni.md",
+      "title": "Penemuan Revolusioner Klub Mikroskopis dan Fenomena Madu Murni",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.523664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Mainan-Anak-anak.md",
+      "title": "Rahasia Mikroskop dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.523664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Mangga.md",
+      "title": "Misteri Mangga Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.523664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Meja.md",
+      "title": "Misteri Mikroskopis di Atas Meja Kayu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.525067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Menu-sarapan.md",
+      "title": "Detektif Sarapan dan Penyalahgunaan Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.525067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Mie-Instan.md",
+      "title": "Misteri Mie Instan di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.525983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Mikroskop Pembelot",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.525983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Nyamuk.md",
+      "title": "Nyamuk yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.525983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Obeng.md",
+      "title": "Misteri Mikroskop dan Obeng di Laboratorium Kota Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.527353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Oreo.md",
+      "title": "Misteri Kue Oreo Di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.527353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Pakan-Ternak.md",
+      "title": "Misteri Mikroskop dan Penemuan Revolusioner di Ladang Pak Tani",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.527353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Paku.md",
+      "title": "Paku yang Melarikan Diri dari Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.528763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Panci.md",
+      "title": "Misteri Besar di Dapur Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.529288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Patung.md",
+      "title": "Rahasia Tersembunyi di Museum Miniatur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.529803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Pelelangan.md",
+      "title": "Misteri Mikroskop di Balik Lelang Fantastis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.530289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Permen-Karet.md",
+      "title": "Penemuan Hebat di Laboratorium Permen Karet",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.530798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Piring.md",
+      "title": "Penemuan Revolusioner di Dunia Kuliner Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.531442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Pisang.md",
+      "title": "Penemuan Besar di Dunia Pisang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.531442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Pohon-kelapa.md",
+      "title": "Penemuan Besar di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.532766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Roti-Bakar.md",
+      "title": "Misteri Serbuk Roti Bakar di Laboratorium Mikroskopis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.532766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Roti-Tawar.md",
+      "title": "Misteri Mikroskop dan Roti Tawar yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.532766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sabun.md",
+      "title": "Mikroskop dan Sabun dalam Konspirasi Laboratorium Rumah Tangga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.534257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sandal-Jepit.md",
+      "title": "Misteri Mikroskop dan Sandal Jepit di Lab Biologi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.534798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sapi.md",
+      "title": "Revolusi Mikroskopik di Ladang Sapi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.534798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sapu-Lidi.md",
+      "title": "Misteri Mikroskop dan Sapu Lidi di Laboratorium Desa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.535793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Selai-Kacang.md",
+      "title": "Mikroskop Misterius dan Revolusi Selai Kacang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.535793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Selang-Air.md",
+      "title": "Persekutuan Mikroskop dan Selang Air",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.536731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Semangka.md",
+      "title": "Misteri Semangka Berantai dan Mikroskop Terkutuk dari Lab 17",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.537223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sendok-garpu.md",
+      "title": "Revolusi Mikroskopik di Meja Makan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.537223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Sepatu.md",
+      "title": "Penemuan Revolusioner di Laboratorium Ilmuwan Sepatu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.538225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Setrika.md",
+      "title": "Mikroskop, Setrika, dan Misteri Serutan Keju yang Hilang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.538225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Sikat-Gigi.md",
+      "title": "Klub Mikroskop dan Sikat Gigi: Revolusi Kebersihan yang Nyaris Epik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.539316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sisir.md",
+      "title": "Misteri Folikel dan Partikel yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.539316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Sofa.md",
+      "title": "Misteri Sofa Berlapis Debu dan Mikroskop Pencerahan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.540459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Sosis.md",
+      "title": "Misteri Sosis Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.540459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Sprei.md",
+      "title": "Mikroskop dan Misteri Sprei Nirkerutan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.541628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Susu-Kaleng.md",
+      "title": "Misteri Susu Kaleng dan Mikroskop di Laboratorium Desa Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.541628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Tanaman-hias.md",
+      "title": "Tanaman Hias yang Mengubah Nasib Mikroskopis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.542704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Tas-Sekolah.md",
+      "title": "Misteri Tas Sekolah dan Mikroskop yang Terlalu Hebat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.542704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Teh-Hijau.md",
+      "title": "Mikroskop Teh Hijau dan Misteri Daun yang Mencurigakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.543929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Telur-Asin.md",
+      "title": "Misteri Mikroskop dan Telur Asin di Desa Garam",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.544425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Mikroskop sebagai Senjata Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.544912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Terompet.md",
+      "title": "Mikroskop, Terompet, dan Misteri Konferensi Ilmu Pengetahuan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.545419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Topi-Jerami.md",
+      "title": "Misteri Mikroskop dan Klub Topi Jerami",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.545973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Uang-receh.md",
+      "title": "Penemuan Hebat yang Mengubah Dunia Ekonomi Mikro (Secara Harfiah)",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.546744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Udang-Goreng.md",
+      "title": "Udang Goreng Misterius di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.546744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-Wortel.md",
+      "title": "Penemuan Wortel Kosmik yang Tidak Kosmik Sama Sekali",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.547803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-Yoghurt.md",
+      "title": "Misteri Yoghurt dan Mikroskop di Laboratorium Sastra",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.547803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-action-figure.md",
+      "title": "Laboratorium Rahasia di Balik Koleksi Action Figure",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.548830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-akrobat.md",
+      "title": "Detektif Mikroskop dan Sirkus Luar Biasa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.548830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-akuarium.md",
+      "title": "Ketika Mikroskop dan Akuarium Menjadi Alat Penyelamat Kota",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.548830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-album-foto.md",
+      "title": "Misteri Album Foto dan Mikroskop Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.549991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-alien-miskroskopis.md",
+      "title": "Penemuan Mikroba Paling Canggung di Jagat Raya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.549991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-alternatif-dari-internet.md",
+      "title": "Ketika Mikroskop Menjadi Pintu Alternatif ke Dunia Digital",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.551008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-alun-alun.md",
+      "title": "Misteri Mikroskop di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.551008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-alur-cerita.md",
+      "title": "Konspirasi Di Bawah Lensa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.552029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-anggota-DPR.md",
+      "title": "Sidang Mikroskopik dan Misteri Serat Kapas",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.552029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-angin-ribut.md",
+      "title": "Perburuan Angin Ribut dengan Mikroskop di Tangan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.553054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-angin.md",
+      "title": "Mikroskop Angin dan Misteri Partikel Tak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.553054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-anjing-laut.md",
+      "title": "Operasi Mikroskopik di Pantai Anjing Laut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.553054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-arsip-digital.md",
+      "title": "Arsip Digital dan Misteri di Balik Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.554143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Mikroskop Kebenaran",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.554143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-asam-cuka.md",
+      "title": "Misteri Mikroskop dan Asam Cuka di Balik Kompetisi Kimia Paling Absurd",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.555168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Mikroskopis dan Misteri Serbuk Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.555168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-audisi-superhero.md",
+      "title": "Mikroskop dan Audisi Superhero: Sebuah Kegagalan yang Berhasil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.556212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-awan-mendung.md",
+      "title": "Misteri Awan Mendung dan Mikroskop yang Terlalu Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.556212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-ayam-goreng.md",
+      "title": "Mikroskop Sains Super dan Misteri Renyah Ayam Goreng",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.557315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-badai-salju.md",
+      "title": "Misteri Mikroskop dan Badai Salju: Kasus Kacang Polong yang Tak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.557315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bajak-laut.md",
+      "title": "Bajak Laut, Mikroskop, dan Misteri Serbuk Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.557315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-baju-baru.md",
+      "title": "Revolusi Mode di Bawah Lensa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.558397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-baju-bekas.md",
+      "title": "Misteri Serat dan Lubang Tanpa Makna",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.558397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-baju-hazmat.md",
+      "title": "Misteri Mikroskop yang Menggugat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.559406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bakso.md",
+      "title": "Penemuan Revolusioner Bakso Nano",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.560127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-balsem-gosok.md",
+      "title": "Penemuan Heboh Lensa Intimasi Gosok",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.560127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-banjir.md",
+      "title": "Misteri Tetesan Air yang Mengubah Karier",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.560127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Mikroskop dan Konspirasi Penemuan Terbesar Abad Ini",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.561611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-barang-retro.md",
+      "title": "Misteri Mikroskop dan Mesin Ketik yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.561611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-barang-teraneh-yang-dijual-online.md",
+      "title": "Mikroskop Keajaiban dan Misteri Jual Beli Online",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.562602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bayangan.md",
+      "title": "Misteri Mikroskop Terkutuk di Ruang Lab 14",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.562602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bedak-talkum.md",
+      "title": "Laboratorium Konspirasi Bedak Talkum",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.563605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bekal-makanan.md",
+      "title": "Misteri Bekal Makanan dan Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.563930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bekal-piknik.md",
+      "title": "Piknik Mikroskopis yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.563930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-belalang.md",
+      "title": "Misteri Mikro dan Belalang Super Ambisius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.564932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-belanja-bulanan.md",
+      "title": "Persekongkolan Mikroskop dan Keju Diskon",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.564932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-benda-luar-angkasa-supermassive.md",
+      "title": "Rahasia Supermassive dalam Mikroskop Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.564932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-berenang.md",
+      "title": "Mikroskop dan Klub Renang Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.565932+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-berita-dunia.md",
+      "title": "Skandal Mikroskop dan Berita yang Membesar-besarkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.565932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-berjalan-mundur.md",
+      "title": "Penemuan Revolusioner Klub Mikroskop dan Jalan Mundur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.567090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-berkedip.md",
+      "title": "Misteri Kedipan Tersembunyi di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.567582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-berkemah.md",
+      "title": "Mikroskop, Tenda, dan Misteri Butiran Garam di Tengah Hutan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.568081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-berkeringat.md",
+      "title": "Keringat, Mikroskop, dan Konspirasi dalam Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.568081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-berlari.md",
+      "title": "Laboratorium Lari Tercepat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.568081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bernyanyi.md",
+      "title": "Laboratorium Lagu dan Lensa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.569083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bersih-bersih-mingguan.md",
+      "title": "Petualangan Mikroskop dan Debu Mingguan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.569083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bersin.md",
+      "title": "Mikroskop Bersin dan Misteri Partikel Tak Terelakkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.570269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-beruang.md",
+      "title": "Mikroskop dan Beruang di Tengah Konspirasi Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.570269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bicara-cepat.md",
+      "title": "Misteri Mikroskop yang Berbicara Cepat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.570269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bintang-jatuh.md",
+      "title": "Penemuan Akbar di Malam Penuh Bintang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.571610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bintang-laut.md",
+      "title": "Misteri Mikroskop Bintang Laut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.571610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-biografi.md",
+      "title": "Kisah Mikroskop dan Biografi yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.572613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bioluminescence.md",
+      "title": "Misteri Cahaya di dalam Mikroskop dan Keanehan Laboratorium Malam Itu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.573248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-biskuit.md",
+      "title": "Detektif Mikroskop dan Misteri Biskuit yang Hilang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.573248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bisnis-kripto-abal-abal.md",
+      "title": "Mikroskop, Kripto, dan Bisnis yang Hampir Tidak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.574273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bola-plastik.md",
+      "title": "Operasi Bola Plastik dan Mikroskop yang Memecah Misteri",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.574273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-bonus-pembelian.md",
+      "title": "Diskon Luar Biasa dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.575277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-buah-ara.md",
+      "title": "Misteri Buah Ara dan Mikroskop Sakti di Laboratorium Desa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.575277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-buah-labu.md",
+      "title": "Laboratorium Rahasia dan Misteri Labu Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.576266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-buah-segar.md",
+      "title": "Klub Mikroskop dan Misteri Buah Segar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.576266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-budaya-amerika-americana.md",
+      "title": "Mikroskop Misterius dan Rahasia Resep Pai Apel",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.577183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-budaya-jepang.md",
+      "title": "Rahasia Terbesar di Dalam Sebutir Beras",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.577183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-budaya-mesir-kuno.md",
+      "title": "Misteri Mikroskopik di Makam Ramses",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.578185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tertawa di Balik Mikroskop Mesopotamia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.578185+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-budaya-viking.md",
+      "title": "Mikroskop dan Rahasia Kuliner Viking",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.578185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Manual Operasi Mikroskop dan Misteri Atom yang Tidak Mau Fokus",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.579596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-bulan-purnama.md",
+      "title": "Sebuah Kekacauan Astronomi di Laboratorium Terkutuk",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.579596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-burung-bangau.md",
+      "title": "Ketika Bangau Bertemu Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.580405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-burung-merak.md",
+      "title": "Misteri Bulu Merak dan Penemuan Mikroskop Paling Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.580405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-burung-merpati-pos.md",
+      "title": "Mikroskop Revolusioner dan Persekongkolan Merpati Pos",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.581299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-burung-pemakan-bangkai.md",
+      "title": "Rahasia Tersembunyi di Balik Bulu Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.581780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-burung-unta.md",
+      "title": "Penelitian Burung Unta dan Misteri Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.582273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-cabai.md",
+      "title": "Misteri Mikroskop dan Cabai Supernova",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.582273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-catatan-kecil.md",
+      "title": "Misteri Mikroskop dan Catatan Kecil yang Sungguh Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.582273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-cegukan.md",
+      "title": "Misteri Mikroskop dan Klub Cegukan Internasional",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.583728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Epik ke Dunia Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.584546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-cerita-pendek.md",
+      "title": "Misteri di Balik Mikroskop Karatan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.585160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-cerobong-asap.md",
+      "title": "Penemuan Hebat di Pusat Studi Mikroskopik dan Cerobong Asap",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.585784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-daging-sapi-wagyu-termahal.md",
+      "title": "Misteri Mikroskop Wagyu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.585784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-danau.md",
+      "title": "Misteri Danau dan Mikroskop yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.586790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-daur-ulang.md",
+      "title": "Laboratorium Sampah dan Misteri Partikel Mini",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.586790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-desain-font.md",
+      "title": "Komedi di Antara Huruf dan Lensa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.587998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-desain-logo.md",
+      "title": "Klub Mikroskop Logo dan Misteri Kacang Hijau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.588542+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-dinding-tembok.md",
+      "title": "Penemuan Mikroskopik di Tembok Apartemen",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.589049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-donasisumbangan.md",
+      "title": "Donasi untuk Mikroskop Paling Tidak Relevan di Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.589049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-dosen-filsafat.md",
+      "title": "Mikroskop dan Misteri Filsafat di Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.589939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-drama-berseri.md",
+      "title": "Misteri Mikroskop di Balik Layar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.589939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-drama-sekolah.md",
+      "title": "Mikroskop dan Misteri di Pentas Drama Sekolah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.590941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-drum-alat-musik.md",
+      "title": "Misteri Sains dan Irama Drum Pengungkap Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.590941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ekonomi-global.md",
+      "title": "Krisis Ekonomi di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.592088+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ensiklopedia.md",
+      "title": "Misteri Mikroskopik dan Ensiklopedia yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.592088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-es-krim.md",
+      "title": "Misteri Mikroskop Angkat Bicara di Laboratorium Es Krim",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.592942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-es-teh.md",
+      "title": "Misteri Mikroskop dan Revolusi Es Teh",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.593446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-etalase-toko.md",
+      "title": "Mikroskop dan Etalase Toko yang Membuka Rahasia Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.593446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-fairytaledongeng.md",
+      "title": "Mikroskop Gaun Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.594367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-fans-club.md",
+      "title": "Klub Fans Mikroskop dan Misteri Serbuk Hijau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.594852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-fenomena-pasang-surut.md",
+      "title": "Revolusi Pasang Surut dan Mikroskop Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.594852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-film-berbiaya-murah.md",
+      "title": "Laboratorium Mini dan Ambisi Besar: Kisah Film Berbiaya Nol Komma Lima",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.595854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-film-kartun.md",
+      "title": "Mikroskop dan Kartun: Penemuan Heboh Laboratorium Lantai Dua",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.595854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-firaun-mesir.md",
+      "title": "Misteri Mikroskopik di Makam Firaun",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.596912+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-fosil.md",
+      "title": "Fosil, Mikroskop, dan Misteri di Balik Cangkir Kopi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.596912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-funitur-jenis-baru.md",
+      "title": "Laboratorium Sofa dan Revolusi Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.597827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-galaksi-bintang.md",
+      "title": "Mikroskop Yang Terlalu Fokus Pada Galaksi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.598685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-game-komputer.md",
+      "title": "Turnamen Mikroskop dan Rahasia Pixel",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.598685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-gang-kecil.md",
+      "title": "Misteri Mikroskop di Gang Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.599900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-garam-himalaya.md",
+      "title": "Revolusi Garam Himalaya di Laboratorium Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.600751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-gas-mulia.md",
+      "title": "Misteri Gas Mulia dan Mikroskop yang Terlalu Canggih",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.600751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gaun-malam.md",
+      "title": "Laboratorium Gaun Malam",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.601811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-gaya-hidup-alternatif.md",
+      "title": "Mikroskop, Kombucha, dan Rahasia Dunia Bawah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.601811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gaya-potongan-rambut.md",
+      "title": "Revolusi Mikroskopis di Dunia Rambut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.602905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gedung-bertingkat.md",
+      "title": "Misteri Mikroskop di Lantai 89",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.602905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gelembung-sabun.md",
+      "title": "Penemuan Sabun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.604092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-geografi.md",
+      "title": "Peta Dunia yang Ditemukan di Dalam Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.604092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gerakan-lambat.md",
+      "title": "Kompetisi Mikroskop Gerak Lambat Tahunan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.605202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-gerhana-bulan.md",
+      "title": "Misteri Mikroskop dan Gerhana Bulan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.605202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gerimis.md",
+      "title": "Klub Mikroskop Gerimis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.606208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gitar.md",
+      "title": "Serenada Dibawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.606208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-golf-atau-olahraga-mahal-lain.md",
+      "title": "Misteri Hijau di Lapangan Golf",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.607216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-gosip-selebriti.md",
+      "title": "Skandal Mikroskop dan Dunia Gosip Selebriti",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.607216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-gunung-berapi.md",
+      "title": "Pemuda dengan Mikroskop dan Gunung Berapi yang Tak Pernah Meledak",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.608221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-halilintar.md",
+      "title": "Halilintar dan Mikroskop dalam Kompetisi Sains Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.608221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-halte-bus.md",
+      "title": "Misteri di Halte Bus dan Mikroskop Warisan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.609236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-hantu.md",
+      "title": "Misteri Hantu yang Tertangkap Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.609236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-harapan.md",
+      "title": "Mikroskop Yang Menyelamatkan Desa Ujung Berharap",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.610258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-harmonika.md",
+      "title": "Detektif Partikel dan Harmonika Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.610258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-harta-karun.md",
+      "title": "Petualangan Mikroskopik di Lab Terabaikan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.611291+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-helm.md",
+      "title": "Helm Mikroskopik dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.611716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-hewan-purba.md",
+      "title": "Mikroskop dan Misteri Fosil yang Menyelinap",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.612443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-hujan-es.md",
+      "title": "Penemuan Hebat di Tengah Hujan Es",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.612443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-hukum-fisika.md",
+      "title": "Misteri Jamur Mikro dan Hukum Fisika yang Tersinggung",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.612443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Huruf yang Tak Terlihat dan Mikroskop Revolusioner",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.613833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-hutan-lebat.md",
+      "title": "Ekspedisi Kaca Pembesar yang Salah Alamat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.613833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-hutan-yang-lebat.md",
+      "title": "Misteri Riset Mikroskopik di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.613833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ikan-asin.md",
+      "title": "Misteri Mikroskop dan Ikan Asin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.615149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-ikan-hias.md",
+      "title": "Misteri Ikan Hias dan Lensa Pembesar yang Terlampau Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.615149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-ikan-hiu.md",
+      "title": "Rahasia Tak Terduga di Balik Sisik Nano Hiu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.616038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-ikan-mas.md",
+      "title": "Rahasia Besar di Balik Sisik Ikan Mas",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.616540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-isi-dompet.md",
+      "title": "Eksperimen Mikroskopis di Dalam Dompet",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.616540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-isi-kulkas.md",
+      "title": "Misteri Cacing Kulkas dan Mikroskop Jenius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.616540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-isyarat-tangan.md",
+      "title": "Misteri Besar di Lab Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.616540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-iuran-warga.md",
+      "title": "Mikroskop Warga dan Konspirasi Iuran Bersama",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.618041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-jalan-buntu.md",
+      "title": "Misteri Mikroskop dan Jalan Buntu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.618041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-jasa-pencucian.md",
+      "title": "Detektif Mikroskop dan Rahasia Laundry Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.619319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-jejak-kaki.md",
+      "title": "Jejak Kaki di Atas Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.619759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-joged-dangdut.md",
+      "title": "Laboratorium Joged yang Mengguncang Dunia Sains",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.619759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-junk-food.md",
+      "title": "Peneliti, Mikroskop, dan Rahasia Junk Food",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.620659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kabut-tebal.md",
+      "title": "Misteri Mikroskop dan Kabut yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.620659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kacamata-baca.md",
+      "title": "Misteri Mikroskop dan Kacamata Baca di Balai Desa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.620659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kacamata.md",
+      "title": "Konspirasi Mikroskop dan Kacamata di Laboratorium Sekolah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.621986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kaligrafi.md",
+      "title": "Misteri Tinta Super Mikro: Sebuah Eksperimen Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.621986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kamus.md",
+      "title": "Perdebatan Panas di Laboratorium Linguistik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.622988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kantin-sekolah.md",
+      "title": "Misteri Serbuk Hijau di Kantin Sekolah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.622988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kantong-baju.md",
+      "title": "Misteri Mikroskop dan Kantong Baju yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.622988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kapal-karam.md",
+      "title": "Misteri Karamnya Kapal dengan Mikroskop Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.624557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kapal-pesiar.md",
+      "title": "Mikroskop dan Misteri Kapal Pesiar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.624557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kapal-selam.md",
+      "title": "Operasi Penyelamatan Atom yang Tersesat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.624557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-karakter-NPC.md",
+      "title": "Misteri Mikroskop dan Klub NPC yang Aneh",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.625898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kaset-pita.md",
+      "title": "Misteri Mikroskop dan Kaset Pita yang Terselubung",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.626424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-keadaan-distopia.md",
+      "title": "Mikroskop dan Misteri Negara dengan Kaca Pembesar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.626424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-keadaan-utopia.md",
+      "title": "Mikroskop dan Utopia yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.626424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kebahagiaan.md",
+      "title": "Mikroskop Kebahagiaan dan Misteri Partikel Bahagia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.627863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kebijakan-pajak-baru.md",
+      "title": "Pajak Mikroskopik dan Revolusi Lensa Pembesar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.627863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kebingungan.md",
+      "title": "Misteri Mikroskop dan Kekacauan Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.629044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kebosanan.md",
+      "title": "Penemuan Hebat yang Membosankan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.629044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kebun-sayur.md",
+      "title": "Rahasia Mikroskop di Kebun Sayur Pak Darmo",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.630046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kecambah.md",
+      "title": "Profesor dan Rahasia Kecambah Super di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.630433+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kedinginan.md",
+      "title": "Misteri Besar di Laboratorium Sub-Zero",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.630433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kegalauan.md",
+      "title": "Mikroskop dan Kegalauan di Laboratorium Biologi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.631373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kegiatan-merambah-pantai.md",
+      "title": "Perburuan Pasir yang Terlalu Detail",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.631373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kehabisan-persediaan.md",
+      "title": "Misteri Mikroskop dan Krisis Kantin",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.632375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kehausan.md",
+      "title": "Mikroskop dan Kehausan di Balik Penemuan Ilmiah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.632375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kehidupan-santai.md",
+      "title": "Mikroskop yang Mengubah Pandangan Hidup Santai",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.632375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kekenyangan.md",
+      "title": "Sebuah Penemuan yang Terlalu Mengenyangkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.633716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kelaparan.md",
+      "title": "Konspirasi Mikroskop dan Nasi Goreng yang Hilang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.633716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kelelawar.md",
+      "title": "Penemuan Revolusioner di Laboratorium Gelap",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.635241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kelomanghermit-crab.md",
+      "title": "Mikroskop dan Kelomang yang Memicu Perang Sains Terbesar di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.635241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kendang-alat-musik.md",
+      "title": "Misteri Nada Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.636243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kepanasan.md",
+      "title": "Misteri Kepanasan dan Mikroskop di Laboratorium Tropis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.636588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kepiting.md",
+      "title": "Kepiting, Mikroskop, dan Misteri di Pantai Ujung Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.636588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang yang Terlihat Seperti Planet Saturnus",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.636588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-keripik.md",
+      "title": "Revolusi Keripik di Laboratorium Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.637718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kerupuk.md",
+      "title": "Misteri Kerupuk dan Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.637718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kesepian.md",
+      "title": "Mikroskop Dengan Nama yang Tak Pernah Disebut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.638921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kisah-petualangan.md",
+      "title": "Petualangan Di Balik Lensa Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.639364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kliping-berita.md",
+      "title": "Misteri Surat Kabar dan Mikroskop yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.639875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-koboi.md",
+      "title": "Koboi Berkuda di Atas Slide Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.639875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-koleksi-perangko.md",
+      "title": "Perangko Mikroskopik dan Misteri Klub Filateli",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.640770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kombinasi-warna.md",
+      "title": "Laboratorium Pelangi dan Misteri Warna Tak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.640770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-komputer-kuantum.md",
+      "title": "Mikroskop Kuantum dan Misteri Atom yang Malu-Malu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.641773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kopi-instan.md",
+      "title": "Kopi Instan dan Misteri Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.641773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kosmetik.md",
+      "title": "Misteri Kulit Pori-Pori dan Mikroskop Kecantikan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.641773+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kota-bawah-tanah.md",
+      "title": "Mikroskop Raksasa dan Rahasia Kota Bawah Tanah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.643132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kriteria-barang-mewah.md",
+      "title": "Mikroskop Berlian dan Revolusi Barang Mewah yang Mengejutkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.643132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kuda-terbang.md",
+      "title": "Kuda Terbang dan Mikroskop yang Menyelamatkan Perlombaan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.643132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kuliner-ekstrim.md",
+      "title": "Rahasia Kuliner Mikro: Ketika Mikroskop Bertemu Hidangan Ekstrim",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.644440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kunang-kunang.md",
+      "title": "Mikroskop dan Kunang-Kunang di Tengah Konspirasi Cahaya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.644440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-kura-kura.md",
+      "title": "Kura-kura yang Menolak Dilihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.645442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-kursi-yg-nyaman.md",
+      "title": "Penemuan Revolusioner di Ruang Tunggu Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.645853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lagu-pengantar-tidur.md",
+      "title": "Mikroskop Lullaby dan Misteri Mendengkur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.645853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-lampu-hemat-energi.md",
+      "title": "Misteri Molekul yang Terlalu Hemat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.646855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lapangan-kosong.md",
+      "title": "Misteri Mikroskopik di Padang Tanpa Apa-Apa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.646855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-lauk-pauk.md",
+      "title": "Mikroskop dan Misteri Sup Tak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.646855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-laut-dalam.md",
+      "title": "Misteri Mikroskop dan Kurcaci Laut Dalam",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.648287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-lelucon.md",
+      "title": "Mikroskop yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.648287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lemari-besi.md",
+      "title": "Misteri Mikro dan Lemari Besi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.648287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-libur-panjang.md",
+      "title": "Libur Panjang yang Membesarkan Partikel",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.649733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lorong-bawah-tanah.md",
+      "title": "Misteri Fosil Mikro di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.651298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-lukisan-abstrak.md",
+      "title": "Penemuan Hebat di Balik Mikroskop dan Lukisan Abstrak",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.651298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lukisan-gua.md",
+      "title": "Penemuan Sang Ahli Paleomikroskopi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.651298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-lumba-lumba.md",
+      "title": "Sebuah Penemuan Mikroskopis yang Membuat Lumba-Lumba Tertawa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.652938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-lupa.md",
+      "title": "Mikroskop dan Misteri Lupa yang Melibatkan Kuman Pencari Kerja",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.652938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-makan.md",
+      "title": "Mikroskop dan Makan Siang Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.653949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-makanan-fermentasi.md",
+      "title": "Lab Rasa Mikroba dan Keajaiban Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.653949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mandi.md",
+      "title": "Revolusi Kebersihan Skala Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.654974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-manusia-masa-depan.md",
+      "title": "Misteri Mikroskop dan Evolusi Menakjubkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.654974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-manusia-purba.md",
+      "title": "Misteri Mikroskop dan Homo Komikus",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.656001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-marketing.md",
+      "title": "Strategi Marketing Molekuler dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.656001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-martabak.md",
+      "title": "Martabak dan Mikroskop di Balik Misteri Keju Tak Kasatmata",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.656001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-mata-uang-kuno.md",
+      "title": "Misteri Mikroskop dan Koin Terlarang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.657028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-matahari-terbenam.md",
+      "title": "Mikroskop dan Misteri Matahari Terbenam",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.657028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-matahari-terbit.md",
+      "title": "Misteri Matahari Terbit yang Terlihat Lebih Tajam di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.658063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-matematika.md",
+      "title": "Misteri Mikroskop dan Persamaan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.658063+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-memasak.md",
+      "title": "Resep Rahasia yang Terlalu Kecil untuk Dilihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.659090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-membaca-terbalik.md",
+      "title": "Misteri Mikroskop dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.659090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-membaca.md",
+      "title": "Misteri Mikroskop Membaca",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.659090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mengantuk.md",
+      "title": "Insomnia dan Penemuan Spesimen Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.660118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mengetik.md",
+      "title": "Misteri Mikroskopis dan Keyboard yang Berisik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.660118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-menguap-ngantuk.md",
+      "title": "Misteri Mikroskop dan Kantuk yang Tak Terkendali",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.661170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-mental-baja.md",
+      "title": "Mikroskop dan Mental Baja di Tengah Konspirasi Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.661170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mimpi-buruk.md",
+      "title": "Rahasia Kecil di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.662205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mimpi.md",
+      "title": "Misteri Mikroskop dan Mimpi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.662205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-miniatur-hewan-plastik.md",
+      "title": "Klub Peneliti Miniatur dan Misteri Mikroskopis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.663231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-minuman-non-alkohol.md",
+      "title": "Mikroskop Rasa dan Revolusi Jus Jeruk",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.663231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-minuman-soda.md",
+      "title": "Lensa Soda dan Misteri Gelembung Mikro",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.664258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-minyak-angin.md",
+      "title": "Minyak Angin dan Mikroskop yang Mengubah Sejarah Ilmiah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.664258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-monitor-CRT-hitam-putih.md",
+      "title": "Penemuan Epik di Lab Sempit Pinggir Kota",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.665468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-msg-monosodium-glutamat.md",
+      "title": "Penemuan MSG yang Terlihat di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.665468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-mumi-mesir.md",
+      "title": "Penemuan Tak Terduga di Laboratorium Arkeologi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.666471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-musik-instrumental.md",
+      "title": "Simfoni Mikroskop dan Orkestra Bakteri",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.666856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-musim-gugur.md",
+      "title": "Misteri Daun Yang Jatuh Tapi Tidak Pernah Menyentuh Tanah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.666856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-nada-musik.md",
+      "title": "Orkestra Mikroba dan Masalah Nada Tinggi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.667830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-nafsu-makan.md",
+      "title": "Mikroskop sebagai Solusi untuk Diet Ekstrem",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.667830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-nasi.md",
+      "title": "Misteri Mikroskop dan Nasi: Sebuah Penemuan Cemerlang yang Tersesat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.667830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.669289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-nelayan.md",
+      "title": "Rahasia Tersembunyi di Ujung Jaring Nelayan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.669716+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-nostalgia.md",
+      "title": "Nostalgia di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.670290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-novel-klasik.md",
+      "title": "Mikroskop Misterius dan Kejahatan Sastra",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.670792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-obat-batuk-sirup.md",
+      "title": "Eksperimen Mikroskopis Sirup Batuk",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.671353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-obat-nyamuk.md",
+      "title": "Misteri Koloni Nyamuk dan Mikroskop yang Terlalu Detail",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.671874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-olahraga-tinju.md",
+      "title": "Pertarungan Mikroskopis di Atas Ring",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.671874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-otak-yang-cerdas.md",
+      "title": "Mikroskop yang Membuat Semua Terlihat Bodoh",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.671874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Mikroskopik dan Balapan Siput Berbulu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.673360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-papan-reklame.md",
+      "title": "Mikroskop dan Papan Reklame dalam Era Revolusi Pencitraan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.673878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-paracetamol.md",
+      "title": "Penemuan Revolusioner di Laboratorium Kecil Yang Hampir Ditinggalkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.674455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pasar-tradisional.md",
+      "title": "Keajaiban Mikroskop di Pasar Tradisional",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.674455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pedang-plastik.md",
+      "title": "Duel Ilmiah di Laboratorium Penuh Drama",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.675457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pejalan-kaki.md",
+      "title": "Misteri Mikroskop di Zebra Cross",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.675863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pelangi-sore.md",
+      "title": "Mikroskop dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.676372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pembaca-berita.md",
+      "title": "Penemuan Heboh di Balik Lensa Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.676372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-penemuan-bersejarah.md",
+      "title": "Penemuan Paling Besar yang Tidak Sengaja Dikerdilkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.677394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pengetahuan-trivia.md",
+      "title": "Mikroskop dan Misteri Kecil yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.677394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-penggemukan-ternak.md",
+      "title": "Rahasia Penggemukan Sapi di Laboratorium Rahasia Desa Sukamaju",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.678324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-penghuni-apartemen.md",
+      "title": "Misteri Mikroskop dan Apartemen 303",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.678829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-penghuni-gua.md",
+      "title": "Penemuan Radikal di Zaman Batu Modern",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.679366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-penjual-kaki-lima.md",
+      "title": "Penjual Bakso dan Mikroskop yang Menyelesaikan Persoalan Hidup",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.679366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-penyakit-karangan.md",
+      "title": "Laboratorium Rahasia dan Penyakit yang Belum Pernah Didengar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.679366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-penyu.md",
+      "title": "Penyu, Mikroskop, dan Masalah Kecil yang Terlampau Besar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.680832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-perang-makanan.md",
+      "title": "Mikroskop, Puding Mini, dan Perang Makanan di Kantin Sains",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.680832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dan Misteri Mikroskop yang Tiba-Tiba Dibutuhkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.681924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-perbaikan-jalan.md",
+      "title": "Proyek Mikroskopik dan Lubang Jalan yang Ambisius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.682519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Mikroskop yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.683120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Mikroskop dan Jalan Percabangan Tak Berujung",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.683641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perikanan.md",
+      "title": "Misteri Ikan Kecil dan Mikroskop Super",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.684210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perisa-makanan-buatan.md",
+      "title": "Mikroskop dan Misteri Rasa Rasa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.684708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perjalaman-antariksa.md",
+      "title": "Ekspedisi Mikroskopik ke Planet Mikrozon",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.684708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perjalanan-darat.md",
+      "title": "Perjalanan Darat Menuju Sebutir Debu",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.685710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perjalanan-laut.md",
+      "title": "Penemuan Epik Dalam Sebutir Garam Laut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.685710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-perjalanan-udara.md",
+      "title": "Mikroskop di Ketinggian 10.000 Meter",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.685710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-permainan-kartu.md",
+      "title": "Rahasia Mikroskop Super Canggih dan Klub Kartu Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.687136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-permainan-sulap.md",
+      "title": "Rahasia Mikroskop Magis dan Trik Sulap yang Gagal",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.687136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-permainan-ular-tangga.md",
+      "title": "Mikroskop dan Ular Tangga dalam Kompetisi Sains yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.688296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-permen-coklat.md",
+      "title": "Misteri Mikroskop Coklat dan Kehebatan Gula",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.688822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-permen-rasa-baru.md",
+      "title": "Mikroskop dan Revolusi Permen Rasa Ubi Kuning",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.689391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-persaingan-antar-kementrian.md",
+      "title": "Revolusi Mikroskop dalam Persaingan Antar Kementerian",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.689922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-persilangan-hewan-antar-spesies.md",
+      "title": "Mikroskop dan Misteri Genetik di Kandang Ayam",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.689922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Laboratorium Rahasia Buah-Buahan yang Tidak Bisa Dimakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.691141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pesawat-antik.md",
+      "title": "Misteri Lensa Terbalik dan Pesawat yang Menolak Terbang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.691956+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pesta-tidak-jelas.md",
+      "title": "Mikroskop dan Pesta Kejutan di Ruang Cuci Baju",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.692470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-peta-dunia.md",
+      "title": "Konferensi Geografi Mikro: Ketika Mikroskop Menjadi Alat Navigasi Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.692972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-petir-menyambar.md",
+      "title": "Laboratorium Cahaya Kilat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.692972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-piano.md",
+      "title": "Konser Mikroskopik Piano yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.693933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pikiran.md",
+      "title": "Pikiran yang Tersangkut di Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.693933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pintu-gerbang.md",
+      "title": "Misteri Mikroskop dan Pintu Gerbang Klub Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.693933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-piring-terbang.md",
+      "title": "Misteri Mikroskop dan Piring Terbang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.695144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pisau.md",
+      "title": "Kekacauan Mikroskopis di Laboratorium Penemuan Pisau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.695144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pistol-air.md",
+      "title": "Misteri Mikro dan Pistol yang Licik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.696427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pizza.md",
+      "title": "Misteri Pizza yang Terlalu Kecil untuk Dimakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.696427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-plester-luka.md",
+      "title": "Misteri Laboratorium dan Kekuatan Plester Super",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.697598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-pohon-tertinggi.md",
+      "title": "Misteri Daun Mikro dan Pohon Megalomania",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.697598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-politik-nasional.md",
+      "title": "Mikroskop, Politik, dan Misteri Cacing Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.698601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pomade.md",
+      "title": "Misteri Pomade dan Mikroskop di Laboratorium Kecantikan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.698601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-poster-pengumuman.md",
+      "title": "Pengumuman Laboratorium dan Misteri Mikroskopis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.699740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-printer-makanan-3D.md",
+      "title": "Revolusi Kuliner di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.699740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-procrastination.md",
+      "title": "Sebuah Penemuan Revolusioner yang Tertunda",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.700872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-protein-shake.md",
+      "title": "Petualangan Eksperimen Mikroskop dan Protein Shake di Lab Rahasia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.700872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-pupuk-kandang.md",
+      "title": "Mikroskop dan Misteri Pupuk Kandang Terbesar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.702221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-putri-duyung.md",
+      "title": "Mikroskop, Putri Duyung, dan Mistisnya Skala Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.702221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rakit.md",
+      "title": "Misteri Ilmiah di Tengah Danau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.703441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.704642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.704642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-ramuan-minuman.md",
+      "title": "Penemuan Epik Mikroskopis di Kafe Molekul",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.704642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ransum-makanan.md",
+      "title": "Ketika Mikroskop Menyelamatkan Ransum Makanan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.706139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rasa-malas.md",
+      "title": "Revolusi Mikroskopis di Sofa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.706139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rasa-penasaran.md",
+      "title": "Misteri Mikroskop dan Ambisi Besar di Ruang Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.707276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-rasi-bintang.md",
+      "title": "Observatorium Mikroskopik dan Misteri Bintang yang Salah Tempat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.707276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Mikroskop yang Menolak Fokus",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.708400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rejeki-nomplok.md",
+      "title": "Keberuntungan Mikro dalam Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.708400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-reklamasi-pantai.md",
+      "title": "Mikroskop dan Misteri Reklamasi Pantai",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.709482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-rempah-rempah.md",
+      "title": "Misteri Ilmiah di Balik Serbuk Kari dan Lensa Pembesar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.709482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-rental-kendaraan-aneh.md",
+      "title": "Investigasi Mikroskop dan Rental Kendaraan Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.709482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-resep-nenek.md",
+      "title": "Warisan Rahasia Nenek dalam Skala Mikroskopis",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.710910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-restoran.md",
+      "title": "Restoran Mikroskopik dan Dilema Sup Mikroba",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.710910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ribuan-akun-gmail.md",
+      "title": "Operasi Mikroskop dan Ribuan Gmail yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.711961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-robot.md",
+      "title": "Misteri Mikroskop dan Robot yang Berpikir Terlalu Keras",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.711961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-rumah-kosong.md",
+      "title": "Penyelidik dengan Lensa Miniatur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.712961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-rusa.md",
+      "title": "Rusa dan Mikroskop di Balik Misteri Kacau Balau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.712961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sambal-pedas.md",
+      "title": "Sambal Pedas dan Mikroskop: Revolusi Kuliner di Laboratorium",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.714118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Mikroskop yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.714118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sarung-tangan.md",
+      "title": "Ketika Mikroskop dan Sarung Tangan Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.714118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-science-fiction.md",
+      "title": "Penemuan Mikroskop yang Membuat Semua Orang Tersedak Kopinya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.715570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sejarah.md",
+      "title": "Misteri Kuno di Dalam Lensa",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.715570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Mikroskopik untuk Para Supervillain Masa Depan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.716791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-selfie.md",
+      "title": "Selfie Paling Detail di Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.716791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-semak-belukar.md",
+      "title": "Misteri Mikroskop dan Semak Belukar yang Menolak Dipahami",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.717871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-semboyan-perusahaan.md",
+      "title": "Akhir Perjalanan Slogan di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.717871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-senapan-mainan.md",
+      "title": "Operasi Rahasia Mikro-Berkas di Laboratorium Garasi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.719004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-seniman-jalanan.md",
+      "title": "Mikroskop Seniman dan Insiden Cat Berukuran Nano",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.719004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sepatu-berhak-tinggi.md",
+      "title": "Misteri Sepatu Hak Tinggi di Laboratorium Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.720098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sepatu-roda.md",
+      "title": "Misteri Sepatu Roda di Laboratorium Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.720098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sepeda-onthel.md",
+      "title": "Misteri Mikroskop dan Sepeda Onthel di Kota Pinggiran",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.721103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-serangan-hama.md",
+      "title": "Mikroskop dan Konspirasi Hama di Laboratorium Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.721103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-serangga.md",
+      "title": "Misteri Koloni Semut di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.722167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-siaran-radio.md",
+      "title": "Frekuensi Misteri di Dunia Mikroskopik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.722167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sinar-laser.md",
+      "title": "Misteri Lab Mikroskop dan Laser yang Tidak Sengaja",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.723171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-singkongubi.md",
+      "title": "Penemuan Hebat di Laboratorium Singkong",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.723171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sinyal-asap.md",
+      "title": "Mikroskop dan Sinyal Asap di Desa Penemu yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.723171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sirkus.md",
+      "title": "Mikroskop, Sirkus, dan Misteri Gajah yang Sangat Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.724647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sistem-operasi-DOS.md",
+      "title": "Penemuan Ilmiah yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.724647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sketsa-wajah.md",
+      "title": "Detektif Mikroskop dan Seniman Wajah di Kasus Susu yang Hilang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.725651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-skripsi-mahasiswa.md",
+      "title": "Mikroskop dan Skripsi Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.725651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-soto-jenis-baru.md",
+      "title": "Mikroskop dan Revolusi Soto Miniatur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.726738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sound-effects.md",
+      "title": "Laboratorium Rahasia dan Orkestra Miniatur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.726738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-spidol-warna.md",
+      "title": "Misteri Mikroskop dan Spidol Warna yang Mengubah Hidup",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.727738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Mikroskopik yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.728869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-suara-atau-jejak-hewan.md",
+      "title": "Laboratorium Ilusi Akustik dan Jejak Misterius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.728869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-suara-bising.md",
+      "title": "Misteri Mikroskop yang Mengungkap Kebisingan yang Tak Terduga",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.729876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-suara-jangkrik.md",
+      "title": "Misteri Jangkrik di Laboratorium Biologi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.730879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sumber-energi.md",
+      "title": "Misteri Lensa Mikro dan Kardus Energi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.730879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-sumpit.md",
+      "title": "Misteri Mikroskopis dan Seni Sumpit",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.731880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sungai.md",
+      "title": "Misteri Sungai Tersembunyi dan Mikroskop Ajaib",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.731880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-sunyi-senyap.md",
+      "title": "Konspirasi Mikroskopik di Desa Tanpa Suara",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.731880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-supermarket.md",
+      "title": "Misteri Harga Sayuran di Supermarket dan Ahli Mikroskop Amatiran",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.733265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-supernova-bintang.md",
+      "title": "Mikroskop dan Supernova: Penemuan Heboh di Laboratorium Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.733265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-surat-dalam-botol.md",
+      "title": "Misteri Botol dan Mikroskop di Laboratorium Pinggir Laut",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.734266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-surplus-panen.md",
+      "title": "Misteri Mikroskop dan Surplus Panen",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.734266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-suvenir-wisata.md",
+      "title": "Misteri Mikroskop dan Suvenir Gajah Kecil",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.735341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-taman-bunga-liar.md",
+      "title": "Misteri Bunga Liar dan Mikroskop Kacau",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.735341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tambak-ikan.md",
+      "title": "Misteri Mikroskop dan Tambak Ikan yang Membingungkan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.736342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tanaman-karnivora.md",
+      "title": "Penemuan Revolusioner yang Hampir Membunuh Penemunya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.736342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tanaman-langka.md",
+      "title": "Misteri Daun Phytomicroscopica yang Terlalu Jujur",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.737395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Mikroskop, Tomat Super, dan Misteri yang Tak Terlihat",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.737395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tanda-baca-tambahan.md",
+      "title": "Misteri Mikroskop dan Koma yang Menyamar",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.738397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tanda-tangan.md",
+      "title": "Tanda Tangan Mikro yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.739396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tarian-hujan.md",
+      "title": "Misteri Tarian Hujan dan Mikroskop yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.739396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tas-belanja.md",
+      "title": "Penemuan Mikroskopis di Antara Belanjaan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.739396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tata-bahasa.md",
+      "title": "Seminar Tata Bahasa dan Mikroskop yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.740725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-teka-teki.md",
+      "title": "Misteri Mikroskop dan Teka-Teki di Laboratorium Lantai Dua",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.740725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-telegram.md",
+      "title": "Misteri Surat Telegram Terkecil di Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.741732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-telepati.md",
+      "title": "Klub Detektif Mikroskopik dan Pikiran yang Berisik",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.741732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-telur-mata-sapi.md",
+      "title": "Penemuan Revolusioner di Laboratorium Sarapan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.742732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tenaga-nuklir.md",
+      "title": "Laboratorium Mini dan Misteri Partikel Supersambal",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.742732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-teropong.md",
+      "title": "Klub Pengamat yang Terlalu Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.743733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-tersandung.md",
+      "title": "Misteri Mikroskop di Lab yang Tak Tersandung",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.743733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tidur.md",
+      "title": "Penelitian Tidur dan Mikroskop yang Hampir Membongkar Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.744866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-toko-buku-loak.md",
+      "title": "Misteri Debu Antik di Toko Buku Loak",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.744866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tokoh-figuran.md",
+      "title": "Misteri Mikroskop dan Figuran Teater yang Terlalu Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.745871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Mikroskop Persetujuan dan Aplikasi yang Terlalu Serius",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.745871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-traktiran.md",
+      "title": "Perjamuan Misterius di Balik Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.747036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-traktor.md",
+      "title": "Traktor Mikroskop dan Misteri Ladang Kacang",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.747036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-trenggiling.md",
+      "title": "Trenggiling dan Mikroskop yang Menyingkap Rahasia Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.748043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-tulisan-sandi.md",
+      "title": "Konspirasi Mikroskop dan Sandi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.748043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-turis-dari-planet-lain.md",
+      "title": "Turis Galaksi dan Mikroskop yang Mengubah Dunia",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.749150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-udara-pegunungan.md",
+      "title": "Kejadian Misterius di Laboratorium Pegunungan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.749150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-ukiran-tangan.md",
+      "title": "Misteri Mikroskop dan Ukiran Tangan di Desa Mikrokrasi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.750154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-vampir.md",
+      "title": "Vampir yang Terjebak di Lab Mikrobiologi",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.750154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-vitamin-C.md",
+      "title": "Misteri Mikroskop dan Vitamin C yang Terlalu Antusias",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.751208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-waktu.md",
+      "title": "Laboratorium Waktu dan Mikroskop yang Terlalu Detail",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.751208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-warung-pojok.md",
+      "title": "Mikroskop dan Warung Pojok",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.752210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Bulu di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.752210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-wisata-alam.md",
+      "title": "Misteri Lensa dan Serangga Terlupakan",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.752210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-wisata-kota.md",
+      "title": "Agen Mikroskop dan Tur Misteri Kota",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.753627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "mikroskop-zebra.md",
+      "title": "Zebra yang Menghilang di Bawah Mikroskop",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.753627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mikroskop-zombie.md",
+      "title": "Mikroskop Rewel dan Epidemik Zombie yang Sungguh Tak Disangka",
+      "path": "chatgpt/benda/Mikroskop/mikroskop-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:15.754627+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1742,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1742,
+  "lastUpdated": "2025-05-09T03:22:47.388967+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Kalkulator",
+  "path": "chatgpt/benda/Kalkulator",
+  "files": [
+    {
+      "name": "Kalkulator-Ayam.md",
+      "title": "Misi Kalkulator dan Ayam di Pasar Tengah Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.452646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Balon-Udara.md",
+      "title": "Perhitungan Ajaib di Atas Angin",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.453361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Ban-Bekas.md",
+      "title": "Ban Bekas dan Kalkulator dalam Misteri Komedi Pinggiran Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.454138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Bantal-Guling.md",
+      "title": "Kalkulator dan Bantal Guling di Balik Kasus Angka Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.455191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Batu-Bata.md",
+      "title": "Kalkulator dan Batu Bata yang Membuat Dunia Lebih Baik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.459744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Bawang-Putih.md",
+      "title": "Misteri Matriks Bawang Putih",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.461222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Bebek.md",
+      "title": "Kalkulator Dan Bebek Dalam Misi Statistik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.462284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Beras.md",
+      "title": "Misteri Kalkulator dan Beras",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.463203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Botol-Kaca.md",
+      "title": "Kalkulator, Botol Kaca, dan Teori Konspirasi Minuman Bersoda",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.463926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Buku-Catatan.md",
+      "title": "Kalkulator yang Berhitung untuk Masa Depan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.463926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Bunga-Mawar.md",
+      "title": "Rahasia Bunga Mawar dan Kalkulator Revolusioner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.465225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Cendol.md",
+      "title": "Rahasia Kalkulator di Balik Resep Cendol",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.466270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Cermin.md",
+      "title": "Sebuah Kasus Rahasia di Balik Cermin dan Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.466874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Cokelat-Batangan.md",
+      "title": "Kalkulator Cokelat dan Revolusi Snack Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.466874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Daftar-belanja.md",
+      "title": "Petualangan Belanja dan Kalkulasi Luar Biasa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.468153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Dasi-Kupu-kupu.md",
+      "title": "Penghitungan Statistik dan Dasi Kupu-Kupu Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.468803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Donat.md",
+      "title": "Kalkulator dan Donat yang Mengubah Dunia Bisnis",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.468803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Drama-Radio.md",
+      "title": "Kalkulator dan Drama Radio yang Membuat Kepala Pening",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.469804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Ember-air.md",
+      "title": "Ketika Kalkulator Menjadi Alat Penghitung Ember Air di Kompetisi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.470825+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Gamelan.md",
+      "title": "Kalkulator yang Memaksa Jadi Dalang Gamelan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.471515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Gelas.md",
+      "title": "Perang Dingin di Kantin Teknologi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.471515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Gudang.md",
+      "title": "Misteri Gudang dan Kalkulator yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.472517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Halaman-rumah.md",
+      "title": "Kalkulator dan Misteri Halaman Rumah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.473523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Ikan-tuna.md",
+      "title": "Kalkulator Tuna dan Strategi Nelayan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.473523+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak yang Menghitung Sendiri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.474638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Jam-Dinding.md",
+      "title": "Misteri Jam Dinding dan Kalkulator yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.474638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Jendela.md",
+      "title": "Kalkulator dan Jendela di Balik Kasus Penghitungan Ajaib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.476142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Jeruk.md",
+      "title": "Misteri Jeruk yang Tak Bisa Dihitung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.476142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kacang.md",
+      "title": "Kalkulator dan Kacang di Balik Revolusi Ekonomi Desa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.477396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kambing.md",
+      "title": "Kambing yang Mengerti Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.478114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kasur.md",
+      "title": "Kasur Empuk dan Kalkulator Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.478114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Kebun-binatang.md",
+      "title": "Kekacauan Matematika di Kebun Binatang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.479115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Keju.md",
+      "title": "Kalkulator dan Keju yang Tak Terkira",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.480406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kendi-Tanah-Liat.md",
+      "title": "Kendi Tanah Liat, Kalkulator, dan Konspirasi Kompetisi Keramik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.480406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Kentang-Goreng.md",
+      "title": "Ketika Kalkulator dan Kentang Goreng Menyelamatkan Dunia Perbankan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.481632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kerajinan-tangan.md",
+      "title": "Ketika Kalkulator Menemukan Seni Origami",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.482281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Keranjang.md",
+      "title": "Petualangan Toko Aritmatika dan Keranjang Revolusioner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.482924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kereta-Api.md",
+      "title": "Rumus Rahasia di Balik Jadwal Kereta Api",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.484126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kertas.md",
+      "title": "Kalkulator, Kertas, dan Misteri di Balik Angka Aneh",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.484652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kipas-Angin.md",
+      "title": "Saat Kalkulator Bertemu Kipas Angin di Balada Kantor Bergaya Tropis",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.485391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Kalkulator yang Menghitung Nasib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.486088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Korek-Api.md",
+      "title": "Misteri Korek Api yang Tak Terbakar dan Kalkulator Penentu Nasib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.486787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kue-lebaran.md",
+      "title": "Kalkulator dan Rahasia Kue Lebaran",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.486787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Kalkulator di Kantor Pengacara",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.487789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Lampu-Minyak.md",
+      "title": "Konspirasi Lampu Minyak dan Kalkulator Revolusioner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.488949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Lem-Uhu.md",
+      "title": "Misteri Angka Pi yang Melekat di Lantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.489735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Lilin.md",
+      "title": "Kalkulator dan Lilin serta Misteri di Balik Tagihan Listrik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.490460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Lonceng.md",
+      "title": "Misteri Kalkulator Tertukar dan Konspirasi Lonceng Rusak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.491145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Madu-Murni.md",
+      "title": "Kalkulator dan Madu di Tengah Konferensi Keuangan Lebah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.491785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Mainan-Anak-anak.md",
+      "title": "Ramuan Rahasia di Taman Bermain",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.492812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Mangga.md",
+      "title": "Mangga, Kalkulator, dan Masalah Matematika Abadi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.492812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Meja.md",
+      "title": "Konspirasi di Balik Perhitungan Meja Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.494027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Menu-sarapan.md",
+      "title": "Kalkulator Misterius dan Revolusi Menu Sarapan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.494747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Mie-Instan.md",
+      "title": "Kalkulator yang Memecahkan Rahasia Mie Instan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.494747+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Nanas-Kaleng.md",
+      "title": "Kalkulator, Nanas Kaleng, dan Insiden di Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.495783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Nyamuk.md",
+      "title": "Kalkulator Nyamuk dan Misteri Jumlah yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.495783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Obeng.md",
+      "title": "Kalkulator dan Obeng dalam Drama Teknologi yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.496820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Oreo.md",
+      "title": "Hari Kalkulator dan Oreo yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.496820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Pakan-Ternak.md",
+      "title": "Kalkulator dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.497993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Paku.md",
+      "title": "Persekutuan Rahasia Tukang Paku dan Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.497993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Panci.md",
+      "title": "Kalkulator Rahasia dan Panci Menghitung Kalori",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.499206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Patung.md",
+      "title": "Misteri Patung yang Menghitung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.500414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Pelelangan.md",
+      "title": "Kalkulator di Meja Pelelangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.500414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Permen-Karet.md",
+      "title": "Strategi Mengunyah Kalkulasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.501944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Piring.md",
+      "title": "Restoran Kalkulasi dan Piring Kosong",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.503006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Pisang.md",
+      "title": "Kalkulator Pisang dan Misteri Angka yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.503006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Pohon-kelapa.md",
+      "title": "Kalkulator yang Menghitung Pohon Kelapa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.504946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Roti-Bakar.md",
+      "title": "Hasil Kalkulasi Roti Panggang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.505501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Roti-Tawar.md",
+      "title": "Misteri Perhitung-roti di Toko Sandwich",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.505501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sabun.md",
+      "title": "Sabun Kalkulasi dan Kalkulator Bersabun",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.506554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sandal-Jepit.md",
+      "title": "Misteri Kalkulator dan Sandal Jepit di Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.506554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sapi.md",
+      "title": "Perhitungan Sapi di Desa Kalkulo",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.507953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Sapu-Lidi.md",
+      "title": "Sapu Lidi dan Kalkulator yang Menghitung Kehidupan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.507953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Selai-Kacang.md",
+      "title": "Konspirasi Kalkulator dan Selai Kacang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.509211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Selang-Air.md",
+      "title": "Misteri Selang Air di Taman Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.509211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Semangka.md",
+      "title": "Kalkulator dan Semangka dalam Misteri Pasar Malam",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.510405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sendok-garpu.md",
+      "title": "Perang Dingin di Kantin Perusahaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.510405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Sepatu.md",
+      "title": "Kalkulator Sepatu Dan Ramalan Kekayaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.511571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Setrika.md",
+      "title": "Kalkulator di Balik Drama Laundry",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.512720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Sikat-Gigi.md",
+      "title": "Misteri Pelatih Gigi dan Kalkulator yang Berhitung Sendiri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.512720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Sisir.md",
+      "title": "Misteri Rambut dan Angka yang Absurd",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.513741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sofa.md",
+      "title": "Kalkulator yang Dipelajari di Atas Sofa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.514419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sosis.md",
+      "title": "Misteri Perhitungan Sosis di Seminar Teknologi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.515007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Sprei.md",
+      "title": "Perhitungan Sprei Super Sempurna",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.515007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Susu-Kaleng.md",
+      "title": "Misteri Kalkulator Berhitung Susu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.516432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Tanaman-hias.md",
+      "title": "Rumus Rahasia Tukang Kebun Modern",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.516432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Tas-Sekolah.md",
+      "title": "Misteri Matematika dalam Tas Kulit Hitam",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.517577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Teh-Hijau.md",
+      "title": "Kalkulator, Teh Hijau, dan Kebohongan yang Terungkap di Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.518154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Telur-Asin.md",
+      "title": "Komplotan Kalkulator dan Konspirasi Telur Asin",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.519166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Kalkulator yang Membingungkan Dunia Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.519733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Terompet.md",
+      "title": "Konser Matematika dan Misteri Nada yang Hilang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.520390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Topi-Jerami.md",
+      "title": "Misteri di Balik Kalkulator dan Topi Jerami",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.520390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Uang-receh.md",
+      "title": "Kalkulator dan Uang Receh di Balik Konspirasi Parkir",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.521821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-Udang-Goreng.md",
+      "title": "Udang Goreng dan Kalkulator Dalam Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.521821+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Wortel.md",
+      "title": "Perhitungan Wortel yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.522923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-Yoghurt.md",
+      "title": "Kalkulator Yoghurtonik dan Misteri Kode Lactobacillus",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.523585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-action-figure.md",
+      "title": "Kalkulator Pintar dan Misi Rahasia Sang Action Figure",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.524436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-akrobat.md",
+      "title": "Sirkus Kalkulasi di Tengah Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.525443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-akuarium.md",
+      "title": "Kalkulator Akuarium dan Rumus Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.525443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-album-foto.md",
+      "title": "Kalkulator Misterius dan Album Foto Keluarga yang Mengejutkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.526866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-alien-miskroskopis.md",
+      "title": "Kalkulator yang Menyelesaikan Invasi Galaksi Seukuran Debu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.527616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-alternatif-dari-internet.md",
+      "title": "Kalkulator Rahasia dan Alternatif Internet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.528486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-alun-alun.md",
+      "title": "Misteri Kalkulator di Alun-Alun Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.528486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-alur-cerita.md",
+      "title": "Kalkulator Konspirasi dan Rahasia Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.529488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-anggota-DPR.md",
+      "title": "Kalkulator Suci dan Sidang Anggaran yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.529488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-angin-ribut.md",
+      "title": "Kalkulator yang Menangkap Angin Ribut",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.530922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-angin.md",
+      "title": "Keabsurdan Kalkulator Angin dan Insiden Ujian Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.530922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-anjing-laut.md",
+      "title": "Kalkulator di Tepi Pantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.532207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-arsip-digital.md",
+      "title": "Kalkulator yang Memecahkan Arsip Digital",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.532895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-arsip-rahasia.md",
+      "title": "Kalkulator, Arsip Rahasia, dan Teori Konspirasi yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.532895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-asam-cuka.md",
+      "title": "Kalkulator Dan Formula Ajaib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.533896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-asuransi-yang-tidak-umum.md",
+      "title": "Kebijakan Asuransi yang Menghitung Diri Sendiri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.535058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-audisi-superhero.md",
+      "title": "Audisi Superhero dan Kalkulator Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.535058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-awan-mendung.md",
+      "title": "Kalkulator dan Misteri Awan Mendung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.540807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ayam-goreng.md",
+      "title": "Rumus Rahasia Ayam Goreng dan Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.541810+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-badai-salju.md",
+      "title": "Petualangan Kalkulator di Tengah Badai Salju",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.542877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bajak-laut.md",
+      "title": "Perompakan Angka di Lautan Kalkulasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.544231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-baju-baru.md",
+      "title": "Revolusi Kalkulator dan Baju Baru",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.544231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-baju-bekas.md",
+      "title": "Kalkulator, Baju Bekas, dan Konspirasi Diskon yang Mengubah Hidup",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.545405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-baju-hazmat.md",
+      "title": "Perhitungan Ajaib di Laboratorium Limbah Nuklir",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.545405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bakso.md",
+      "title": "Kalkulator Bakso dan Masalah Matematika Rasa Daging di Kantin Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.546779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-balsem-gosok.md",
+      "title": "Kalkulator, Balsem Gosok, dan Konspirasi Mencurigakan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.546779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-banjir.md",
+      "title": "Kalkulator, Banjir, dan Skenario yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.548160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Bisnis Kalkulator Emosi dan Lembaran Anti-Gravitasi: Sebuah Petualangan Tidak Berguna",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.548160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-barang-retro.md",
+      "title": "Komplotan Gelap Klub Kalkulator dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.549375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-barang-teraneh-yang-dijual-online.md",
+      "title": "Kalkulator yang Tidak Pernah Salah dan Kesialan Kaus Kaki Bertuah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.550376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-bayangan.md",
+      "title": "Misteri Kalkulator yang Memproyeksikan Bayangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.550376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-bedak-talkum.md",
+      "title": "Misteri Kalkulator dan Bedak Talkum di Ruang Rapat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.551441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bekal-makanan.md",
+      "title": "Perhitungan Lapar yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.551441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bekal-piknik.md",
+      "title": "Kebingungan Kalkulator di Tengah Ladang Piknik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.552949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-belalang.md",
+      "title": "Kalkulator dan Belalang dalam Konspirasi Rumput Tetangga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.552949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-belanja-bulanan.md",
+      "title": "Sebuah Kalkulator Bernama Arman dan Keranjang Belanja yang Penuh Ilusi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.553951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-benda-luar-angkasa-supermassive.md",
+      "title": "Kalkulator Kosmik dan Lubang Hitam yang Sangat Sombong",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.554653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-berenang.md",
+      "title": "Rahasia Kalkulator Tahan Air dan Klub Renang Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.555495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-berita-dunia.md",
+      "title": "Kalkulator yang Menyelesaikan Krisis Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.556497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-berjalan-mundur.md",
+      "title": "Kalkulator, Berjalan Mundur, dan Misteri di Taman Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.556497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-berkedip.md",
+      "title": "Misteri Kalkulator Berkedip di Kantor Akuntan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.557654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-berkemah.md",
+      "title": "Perkemahan dan Kalkulator Ajaib Logistik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.557654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-berkeringat.md",
+      "title": "Konspirasi Kalkulator Berkeringat di Ruang Ujian",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.558882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-berlari.md",
+      "title": "Kejar-kejaran Logaritmik di Tengah Taman Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.559577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bernyanyi.md",
+      "title": "Konser Angka di Kantor Pajak Daerah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.560347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bersih-bersih-mingguan.md",
+      "title": "Perang Kalkulator dan Jadwal Mingguan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.560347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bersin.md",
+      "title": "Persamaan Bersin dan Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.561520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-beruang.md",
+      "title": "Beruang dan Kalkulator dalam Kompetisi Ekonomi Hutan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.562987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-bicara-cepat.md",
+      "title": "Kalkulator, Bicara Cepat, dan Masalah Matematika yang Menggemparkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.562987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bintang-jatuh.md",
+      "title": "Perhitungan Kosmis yang Salah Kaprah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.564229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bintang-laut.md",
+      "title": "Operasi Matematika di Pantai Pasir Berduri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.564229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-biografi.md",
+      "title": "Misteri Kalkulator dan Biografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.565231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bioluminescence.md",
+      "title": "Operasi Rahasia di Pulau Glowmath",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.566281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-biskuit.md",
+      "title": "Misteri Ilmiah di Balik Kalkulator dan Biskuit",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.567349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bisnis-kripto-abal-abal.md",
+      "title": "Kalkulator dan Fenomena Kripto Palsu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.568453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bola-plastik.md",
+      "title": "Konspirasi Matematika di Lapangan Tenis Plastik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.569546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-bonus-pembelian.md",
+      "title": "Kalkulator di Balik Bonus Panci Antilengket",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.570582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-buah-ara.md",
+      "title": "Kalkulator, Buah Ara, dan Konspirasi di Balik Pasar Buah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.571740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-buah-labu.md",
+      "title": "Hitungan Misterius di Balik Labu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.572845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-buah-segar.md",
+      "title": "Buah Segar dan Kalkulator: Misteri Angka yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.572845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-budaya-amerika-americana.md",
+      "title": "Revolusi Kalkulator di Festival Pie Kentucky",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.573969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-budaya-jepang.md",
+      "title": "Kalkulator dan Samurai Restoran Sushi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.575038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-budaya-mesir-kuno.md",
+      "title": "Kalkulator Firaun dan Misteri Angka Suci",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.576056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-budaya-mesopotamia-kuno.md",
+      "title": "Kalkulator Cuneiform dan Konspirasi Ziggurat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.577098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-budaya-viking.md",
+      "title": "Kalkulator Ragnarök dan Penghitungan Pajak Valhalla",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.578102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kalkulator yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.579120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-bulan-purnama.md",
+      "title": "Perhitungan Rahasia di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.579120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-burung-bangau.md",
+      "title": "Kalkulator, Bangau, dan Konferensi Para Akuntan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.580160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-burung-merak.md",
+      "title": "Kalkulator Burung Merak dan Persamaan yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.581209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-burung-merpati-pos.md",
+      "title": "Kalkulator, Burung Merpati Pos, dan Konspirasi Kode Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.582320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-burung-pemakan-bangkai.md",
+      "title": "Kalkulator dan Seminar Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.583365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-burung-unta.md",
+      "title": "Seminar Rahasia Kalkulator dan Burung Unta",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.584369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-cabai.md",
+      "title": "Akademi Kalkulator Pedas: Revolusi Matematika dan Kuliner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.585383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-catatan-kecil.md",
+      "title": "Misteri Kalkulator dan Catatan Kecil di Kantor Akuntan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.586400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-cegukan.md",
+      "title": "Perhitungan Tak Terduga di Tengah Cegukan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.587406+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-cerita-The-Lord-of-the-Rings.md",
+      "title": "Bagaimana Jika Gandalf Memiliki Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.588411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-cerita-pendek.md",
+      "title": "Operasi Matematika yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.589435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-cerobong-asap.md",
+      "title": "Rahasia Cerobong Asap dan Kalkulator yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.590439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-daging-sapi-wagyu-termahal.md",
+      "title": "Kalkulator Rahasia Sang Raja Wagyu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.591471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-danau.md",
+      "title": "Teka-Teki Kalkulator di Tepi Danau",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.592569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-daur-ulang.md",
+      "title": "Operasi Plastik Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.593578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-desain-font.md",
+      "title": "Konspirasi Tipografi Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.594588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-desain-logo.md",
+      "title": "Kalkulator Logo dan Rahasia di Balik Angka Aneh",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.595607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-dinding-tembok.md",
+      "title": "Strategi Rahasia Menghitung Tembok",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.596652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-donasisumbangan.md",
+      "title": "Kalkulator Keajaiban dan Epidemik Donasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.598008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-dosen-filsafat.md",
+      "title": "Kalkulator yang Menghitung Makna Hidup",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.599011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-drama-berseri.md",
+      "title": "Aljabar Cinta di Tepi Stasiun Kereta",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.599011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-drama-sekolah.md",
+      "title": "Drama Kalkulator di Tengah Panggung Sekolah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.601146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-drum-alat-musik.md",
+      "title": "Konser Perhitungan Terbesar di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.601146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-ekonomi-global.md",
+      "title": "Kalkulator dan Ekonomi Global yang Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.602154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ensiklopedia.md",
+      "title": "Misteri Kalkulator yang Tidak Mampu Menghitung dan Ensiklopedia yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.603630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-es-krim.md",
+      "title": "Misteri Kalkulator dan Es Krim di Toko Pak Kusnadi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.604785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-es-teh.md",
+      "title": "Misteri Angka dan Segelas Es Teh",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.605790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-etalase-toko.md",
+      "title": "Etalase Toko dan Kalkulator Peramal Masa Depan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.606829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-fairytaledongeng.md",
+      "title": "Sang Putri dan Kalkulator yang Terlalu Akurat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.607843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-fans-club.md",
+      "title": "Klub Penggemar Kalkulator dan Rahasia Persamaan Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.608913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-fenomena-pasang-surut.md",
+      "title": "Misteri Kalkulator Pasang Surut di Desa Pantai Bungkam",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.610147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-film-berbiaya-murah.md",
+      "title": "Proyek Film Kalkulator dan Rahasia di Balik Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.611224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-film-kartun.md",
+      "title": "Misteri Kalkulator dan Kartun yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.612246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-firaun-mesir.md",
+      "title": "Kalkulator Firaun dan Mitos Perhitungan Piramida",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.612246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-fosil.md",
+      "title": "Misteri Kalkulator Kuno di Balik Fosil Megalodon",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.613694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-funitur-jenis-baru.md",
+      "title": "Kursi Kalkulator dan Revolusi Interior Rumah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.615032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-galaksi-bintang.md",
+      "title": "Kalkulator Kosmik dan Proyek Bintang Palsu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.615032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-game-komputer.md",
+      "title": "Kalkulator, Game, dan Kompetisi Paling Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.616431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gang-kecil.md",
+      "title": "Perhitungan Rahasia di Gang Seruni",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.617484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-garam-himalaya.md",
+      "title": "Kalkulator yang Memecahkan Krisis Garam Himalaya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.618683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gas-mulia.md",
+      "title": "Kalkulator, Gas Mulia, dan Perjalanan ke Konferensi Kimia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.618683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gaun-malam.md",
+      "title": "Kalkulator, Gaun Malam, dan Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.620038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gaya-hidup-alternatif.md",
+      "title": "Perhitungan Hidup yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.620038+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-gaya-potongan-rambut.md",
+      "title": "Perhitungan Rambut dan Revolusi Gunting",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.621389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gedung-bertingkat.md",
+      "title": "Misteri Lift yang Menghitung Segalanya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.621389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gelembung-sabun.md",
+      "title": "Seminar Kalkulator Gelembung: Revolusi di Dunia Perhitungan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.622668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-geografi.md",
+      "title": "Misteri Garis Lintang dan Sebuah Kalkulator Usang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.622668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-gerakan-lambat.md",
+      "title": "Kecepatan yang Lambat dan Perhitungan yang Cepat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.623689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-gerhana-bulan.md",
+      "title": "Malam Penuh Perhitungan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.624940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-gerimis.md",
+      "title": "Ketika Gerimis Membawa Kalkulator Menuju Takdirnya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.624940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gitar.md",
+      "title": "Konser Perhitungan yang Luar Biasa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.654537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kalkulator Golf dan Misteri Handicap yang Ajaib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.655284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-gosip-selebriti.md",
+      "title": "Ketika Kalkulator Menjadi Alat Gosip Paling Ampuh",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.656058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-gunung-berapi.md",
+      "title": "Perhitungan Berbahaya di Gunung Erupsi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.656541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-halilintar.md",
+      "title": "Kalkulator Halilintar dan Perhitungan yang Salah Kaprah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.656541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-halte-bus.md",
+      "title": "Kalkulator, Halte Bus, dan Rencana Transportasi yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.657544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-hantu.md",
+      "title": "Hantu Akuntan dan Kalkulator Warisan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.657544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-harapan.md",
+      "title": "Kalkulator dan Harapan di Tengah Kompetisi Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.658676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-harmonika.md",
+      "title": "Hari Ketika Kalkulator dan Harmonika Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.658676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-harta-karun.md",
+      "title": "Petualangan Kalkulator dan Harta Karun",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.659752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-helm.md",
+      "title": "Helm Pintar dan Kalkulator Penghitung Dosa Akhir Pekan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.659752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-hewan-purba.md",
+      "title": "Dinosaurus dan Kalkulator yang Tak Pernah Salah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.659752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-hujan-es.md",
+      "title": "Misteri Hujan Es Dan Kalkulator yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.661169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-hukum-fisika.md",
+      "title": "Kalkulator Super Jenius dan Hukum Gravitasi yang Tersinggung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.661169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf dan Kalkulator yang Salah Paham",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.662170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-hutan-lebat.md",
+      "title": "Petualangan di Hutan dan Misteri Kalkulator 17 Tombol",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.662170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-hutan-yang-lebat.md",
+      "title": "Ketika Kalkulator Menjadi Penentu Nasib di Tengah Hutan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.662170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ikan-asin.md",
+      "title": "Misteri Kalkulator dan Ikan Asin yang Mengubah Dunia Keuangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.663595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-ikan-hias.md",
+      "title": "Perhitungan Ikan dan Kalkulator yang Mencurigakan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.663595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ikan-hiu.md",
+      "title": "Kalkulator Dalam Misi Penyelamatan Hiu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.663595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-ikan-mas.md",
+      "title": "Kalkulator Ikan Mas dan Keajaiban Matematika Akuarium",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.664988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-isi-dompet.md",
+      "title": "Kalkulator Tepat Guna dan Dompet yang Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.664988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-isi-kulkas.md",
+      "title": "Kalkulator dan Konspirasi Kulkas Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.664988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-isyarat-tangan.md",
+      "title": "Perhitungan Rahasia di Balik Isyarat Tangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.666374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-iuran-warga.md",
+      "title": "Revolusi Kalkulator dan Iuran Warga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.666374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-jalan-buntu.md",
+      "title": "Misteri Matematika di Persimpangan Jalan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.667399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-jasa-pencucian.md",
+      "title": "Layanan Eksentrik Laundry Sejuta Rumus",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.667399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-jejak-kaki.md",
+      "title": "Kasus Jejak Misterius dan Kalkulator yang Tak Berkedip",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.667399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-joged-dangdut.md",
+      "title": "Konspirasi Angka dan Layar Panggung Dangdut",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.668891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-junk-food.md",
+      "title": "Kalkulator Kalori dan Misteri Burger yang Hilang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.668891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kabut-tebal.md",
+      "title": "Kalkulator di Tengah Kabut",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.668891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kacamata-baca.md",
+      "title": "Konspirasi Kalkulator dan Kacamata Pembaca",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.670300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kacamata.md",
+      "title": "Pertemuan Rahasia Klub Matematika dan Optik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.670300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kaligrafi.md",
+      "title": "Kalkulator dan Kaligrafi di Balik Misteri Lelang Abad Ke-21",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.670300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kamus.md",
+      "title": "Persekutuan Misterius Antara Kalkulator dan Kamus",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.671705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kantin-sekolah.md",
+      "title": "Kalkulator Misterius dan Kantin yang Menghitung Ulang Hidup",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.672795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kantong-baju.md",
+      "title": "Misteri Kalkulator yang Terjebak dalam Kantong Baju",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.672795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kapal-karam.md",
+      "title": "Misteri Kapal Karam dan Kalkulator di Tengah Laut",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.673798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kapal-pesiar.md",
+      "title": "Sebuah Kalkulator dan Kapal Pesiar yang Menyulut Kekacauan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.673798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kapal-selam.md",
+      "title": "Kapal Selam yang Terjebak di Persamaan Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.674817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-karakter-NPC.md",
+      "title": "Sekolah Kalkulus dan NPC Penuh Drama",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.674817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kaset-pita.md",
+      "title": "Revolusi Aljabar dan Nostalgia Musik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.675732+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-keadaan-distopia.md",
+      "title": "Kalkulator dan Kebijakan Tak Terhitung di Era Distopia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.676244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-keadaan-utopia.md",
+      "title": "Revolusi Kalkulator dan Kebijakan Utopis yang Salah Kaprah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.676244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kebahagiaan.md",
+      "title": "Kebahagiaan Tersembunyi di Balik Kalkulator Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.676244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kebijakan-pajak-baru.md",
+      "title": "Kalkulator yang Menyusun Nasib Ekonomi Desa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.677644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kebingungan.md",
+      "title": "Misteri Kalkulator dan Kode Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.677644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kebosanan.md",
+      "title": "Menghitung Bosan Hingga Jadi Rumus Kehidupan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.678646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kebun-sayur.md",
+      "title": "Misteri Kalkulator di Tengah Kebun Sayur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.679070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kecambah.md",
+      "title": "Kalkulator dan Revolusi Ekonomi Kecambah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.679569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kedinginan.md",
+      "title": "Strategi Kalkulator di Tengah Beku Bekasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.679569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kegalauan.md",
+      "title": "Kalkulator, Kopi, dan Krisis Identitas",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.680537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Matematika di Pasir Pantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.680537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kehabisan-persediaan.md",
+      "title": "Kalkulator Kantor dan Krisis Matematika Global",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.681567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kehausan.md",
+      "title": "Kalkulator yang Haus Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.681567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kehidupan-santai.md",
+      "title": "Kalkulator Penghitung Kebahagiaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.682756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kekenyangan.md",
+      "title": "Penemuan Revolusioner di Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.682756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kelaparan.md",
+      "title": "Kalkulator dan Revolusi Diet Karbohidrat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.683858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kelelawar.md",
+      "title": "Kalkulator, Kelelawar, dan Masalah Matematika di Gua Gelap",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.683858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kelomanghermit-crab.md",
+      "title": "Kalkulator Misterius dan Kelomang Kompetitif",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.684725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kendang-alat-musik.md",
+      "title": "Kendang, Kalkulator, dan Kompetisi Akuntansi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.684725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kepanasan.md",
+      "title": "Sebuah Hari Panas dan Kalkulator yang Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.685681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kepiting.md",
+      "title": "Kepiting Ahli Matematika dan Misteri di Pantai Pasir Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.685681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kalkulator dan Kerang di Tepi Pantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.686592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-keripik.md",
+      "title": "Kalkulator Rasa Keripik: Revolusi Matematika Snackonomik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.686592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kerupuk.md",
+      "title": "Misteri Kerupuk dengan Perhitungan yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.686592+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kesepian.md",
+      "title": "Senja di Tepi Kalkulasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.687862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kisah-petualangan.md",
+      "title": "Petualangan Misterius di Balik Kalkulator Model ZX-92",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.687862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kliping-berita.md",
+      "title": "Kalkulator yang Menghitung Keanehan Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.688896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-koboi.md",
+      "title": "Duet Koboi dan Kalkulator dalam Duel Matematika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.688896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-koleksi-perangko.md",
+      "title": "Ketika Kalkulator Bertemu Koleksi Perangko",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.689898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kombinasi-warna.md",
+      "title": "Kalkulator Warna dan Misteri Angka di Balik Toko Cat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.689898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-komputer-kuantum.md",
+      "title": "Kompetisi Matematika Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.689898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kopi-instan.md",
+      "title": "Rumus Rahasia di Balik Kopi Instan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.691247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-kosmetik.md",
+      "title": "Rahasia Lipstik dan Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.691247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kota-bawah-tanah.md",
+      "title": "Kota Bawah Tanah dan Kalkulator yang Memecahkan Pemilu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.691247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kriteria-barang-mewah.md",
+      "title": "Kalkulator Mewah dan Kriteria Barang Mahal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.692726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kuda-terbang.md",
+      "title": "Petualangan Kalkulator dan Kuda Terbang yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.693259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kuliner-ekstrim.md",
+      "title": "Rahasia Kalkulator dan Restoran Makanan Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.693750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kunang-kunang.md",
+      "title": "Konsorsium Kalkulator dan Konferensi Kunang-Kunang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.693750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kura-kura.md",
+      "title": "Kalkulator dan Kura-Kura: Sebuah Petualangan Angka dan Cangkang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.694664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Kalkulator yang Terlalu Pintar",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.695155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lagu-pengantar-tidur.md",
+      "title": "Kalkulator Lullaby: Petualangan di Dunia Insomnia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.695647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lampu-hemat-energi.md",
+      "title": "Perhitungan Energi dan Pencahayaan di Balik Konspirasi Kantor Malam Hari",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.695647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lapangan-kosong.md",
+      "title": "Kalkulator dan Lapangan Kosong yang Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.696729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-lauk-pauk.md",
+      "title": "Kalkulator dan Semur Ayam: Sebuah Konspirasi di Meja Makan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.696729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-laut-dalam.md",
+      "title": "Kalkulator Emas dan Biota Laut yang Bingung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.696729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lelucon.md",
+      "title": "Seminar Kalkulator dan Keajaiban Matematika yang Tak Diduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.698056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lemari-besi.md",
+      "title": "Kalkulator Lemari Besi dan Misteri Angka 42",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.698056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-libur-panjang.md",
+      "title": "Libur Panjang dan Kalkulator yang Tidak Mau Berhenti",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.698975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lorong-bawah-tanah.md",
+      "title": "Misteri Rumus Gaib di Bawah Tanah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.699464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-lukisan-abstrak.md",
+      "title": "Pameran Seni yang Melibatkan Kalkulator dan Kegagalan Percintaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.700023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lukisan-gua.md",
+      "title": "Kalkulator Zaman Batu dan Keajaiban Matematika Gua",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.700577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-lumba-lumba.md",
+      "title": "Konspirasi Kalkulator dan Lumba-Lumba di Pusat Penelitian Laut Tropis",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.700577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-lupa.md",
+      "title": "Kalkulator yang Membingungkan dan Lupa yang Menular",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.701581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-makan.md",
+      "title": "Restoran Kalkulator: Rahasia di Balik Menu yang Tak Terhitung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.701581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-makanan-fermentasi.md",
+      "title": "Perhitungan Ajaib di Warung Tempe",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.702611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mandi.md",
+      "title": "Kalkulator Anti-Sabun dan Misteri Bak Mandi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.703162+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-manusia-masa-depan.md",
+      "title": "Masa Depan yang Tersandera oleh Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.703720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-manusia-purba.md",
+      "title": "Kalkulator di Gua Batu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.704224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-marketing.md",
+      "title": "Strategi Kalkulator untuk Menaklukkan Dunia Pemasaran",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.704752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-martabak.md",
+      "title": "Kalkulator dalam Hidup dan Martabak dalam Cinta",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.705255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-mata-uang-kuno.md",
+      "title": "Rahasia Tukang Hitung dan Koin Terkutuk",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.705255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-matahari-terbenam.md",
+      "title": "Ketika Kalkulator dan Matahari Terbenam Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.706258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-matahari-terbit.md",
+      "title": "Kalkulator dengan Rasa Takut pada Jam 5:30",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.706258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-matematika.md",
+      "title": "Misteri Kalkulator di Toko Buku Tua",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.707583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-memasak.md",
+      "title": "KalkuChef dan Rahasia Resep Tak Terhingga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.707583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-membaca-terbalik.md",
+      "title": "Misteri Kalkulator dan Rahasia Membaca Terbalik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.708585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-membaca.md",
+      "title": "Kalkulator, Buku, dan Rahasia di Balik Perpustakaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.708935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mengantuk.md",
+      "title": "Ketika Mengantuk Membuat Kalkulator Menjadi Mesin Waktu Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.708935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-mengetik.md",
+      "title": "Misteri Keajaiban Kalkulator Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.709939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-menguap-ngantuk.md",
+      "title": "Kantor Pajak dan Teori Menguap Berantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.710497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mental-baja.md",
+      "title": "Perhitungan Mental Baja di Balik Kalkulator Murahan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.710497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mikroskop.md",
+      "title": "Kalkulator, Mikroskop, dan Misteri Angka Tak Terlihat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.711657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mimpi-buruk.md",
+      "title": "Malam Kacau di Toko Alat Tulis",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.712209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mimpi.md",
+      "title": "Kalkulator yang Memecahkan Mimpi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.712888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-miniatur-hewan-plastik.md",
+      "title": "Klub Penelitian Kalkulator Plastik",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.713399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-minuman-non-alkohol.md",
+      "title": "Sebuah Kompetisi Minuman dan Kalkulasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.713399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-minuman-soda.md",
+      "title": "Rahasia di Balik Rumus Fizzonomika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.714325+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-minyak-angin.md",
+      "title": "Seminar Kalkulator dan Minyak Angin: Solusi untuk Masalah Dunia Modern",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.714325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Teknologi di Tangan Seorang Tukang Reparasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.715660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-msg-monosodium-glutamat.md",
+      "title": "Rahasia MSG dan Kalkulator yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.715660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-mumi-mesir.md",
+      "title": "Rahasia Kalkulator Firaun dan Mumi Berhitung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.715660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-musik-instrumental.md",
+      "title": "Konser Kalkulator yang Menghitung Melodi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.717057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-musim-gugur.md",
+      "title": "Misteri Deduksi Daun dan Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.717709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-nada-musik.md",
+      "title": "Simfoni Angka dan Nada",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.718237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-nafsu-makan.md",
+      "title": "Kalkulator Kalori dan Misi Menyelamatkan Restoran",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.718798+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-nasi.md",
+      "title": "Perhitungan Nasi yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.719327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-naskah-kuno.md",
+      "title": "Kalkulator yang Menghitung Sejarah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.719327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-nelayan.md",
+      "title": "Sebuah Kalkulasi Nelayan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.719327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-nostalgia.md",
+      "title": "Kalkulator yang Menghitung Kenangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.720739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-novel-klasik.md",
+      "title": "Kalkulator Shakespeare dan Kesalahpahaman Literasi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.720739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-obat-batuk-sirup.md",
+      "title": "Kalkulator Sirup dan Misteri Batuk yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.721817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-obat-nyamuk.md",
+      "title": "Kisah Misteri Penghitungan Nyamuk di Malam yang Gelap",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.722261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-olahraga-tinju.md",
+      "title": "Pertandingan Tinju dan Kalkulator yang Mengubah Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.722786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-otak-yang-cerdas.md",
+      "title": "Kalkulator dan Konspirasi Otak Jenius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.722786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kalkulator, Kuda Laut, dan Pacuan Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.723788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-papan-reklame.md",
+      "title": "Kalkulator Besar dan Papan Reklame Kecil",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.723788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-paracetamol.md",
+      "title": "Seminar Keseimbangan Hidup Ala Kalkulator dan Paracetamol",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.724791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-pasar-tradisional.md",
+      "title": "Perhitungan Tak Terduga di Pasar Tradisional",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.724791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pedang-plastik.md",
+      "title": "Duel Kalkulator versus Pedang Plastik di Ruang Rapat Korporat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.724791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pejalan-kaki.md",
+      "title": "Langkah Kaki dan Perhitungan yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.726178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-pelangi-sore.md",
+      "title": "Kalkulator dan Misteri Warna-Warni di Langit",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.726178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pembaca-berita.md",
+      "title": "Kalkulator, Pembaca Berita, dan Konspirasi Nomor 42",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.727168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-penemuan-bersejarah.md",
+      "title": "Rahasia Besar di Balik Tombol Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.727168+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pengetahuan-trivia.md",
+      "title": "Klub Kalkulator dan Misteri Seputar Pengetahuan Tak Berguna",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.728076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-penggemukan-ternak.md",
+      "title": "Kalkulator dan Misteri Kenaikan Berat Sapi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.728076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-penghuni-apartemen.md",
+      "title": "Kalkulator Misterius dan Konspirasi di Lantai Lima",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.729078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-penghuni-gua.md",
+      "title": "Revolusi Kalkulasi di Era Batu",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.729078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-penjual-kaki-lima.md",
+      "title": "Kalkulator dan Misi Rahasia Penjual Kaki Lima",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.729078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-penyakit-karangan.md",
+      "title": "Kalkulator, Klinik, dan Konspirasi Penyakit Karangan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.730405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-penyu.md",
+      "title": "Misteri Perhitungan Penyu di Pantai Tersembunyi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.730889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-perang-makanan.md",
+      "title": "Kalkulator, Kue Tart, dan Perang yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.731397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Kalkulator Penyelamat Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.731906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-perbaikan-jalan.md",
+      "title": "Kalkulator Dan Lubang Jalan Yang Tak Pernah Selesai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.731906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-perbaikan-rumah.md",
+      "title": "Kalkulator dan Renovasi Penuh Perhitungan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.732826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-percabangan-jalan-yang-membingungkan.md",
+      "title": "Kalkulator, Jalan Buntu, dan Masalah Kode Pos yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.732826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-perikanan.md",
+      "title": "Kalkulator Perikanan dan Konspirasi Ikan Bandeng",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.732826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-perisa-makanan-buatan.md",
+      "title": "Kalkulator Rahasia dan Revolusi Rasa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.734279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-perjalaman-antariksa.md",
+      "title": "Kalkulator, Kacang Mete, dan Perjalanan ke Planet Terlupakan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.734279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-perjalanan-darat.md",
+      "title": "Perjalanan Menuju Konferensi Matematika yang Penuh Perhitungan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.734279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-perjalanan-laut.md",
+      "title": "Kalkulator, Kapal, dan Misteri Aritmatika di Laut Lepas",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.735718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-perjalanan-udara.md",
+      "title": "Kalkulator yang Menentukan Harga Kursi Pesawat",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.736219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-permainan-kartu.md",
+      "title": "Kompetisi Kalkulator vs Raja Remi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.736219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-permainan-sulap.md",
+      "title": "Hari Ketika Kalkulator Menjadi Asisten Pesulap",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.736219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-permainan-ular-tangga.md",
+      "title": "Problem Ular Tangga di Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.737695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-permen-coklat.md",
+      "title": "Kalkulator, Permen Coklat, dan Konspirasi Kode Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.737695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-permen-rasa-baru.md",
+      "title": "Kalkulator, Permen, dan Rahasia Manusia Modern",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.738646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-persaingan-antar-kementrian.md",
+      "title": "Kalkulator yang Menentukan Anggaran Negara",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.738646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-persilangan-hewan-antar-spesies.md",
+      "title": "Kalkulator dan Seekor Koalamander",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.738646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Penemuan Gagal yang Hampir Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.739722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pesawat-antik.md",
+      "title": "Misteri di Balik Pesawat Antik dan Kalkulator Tua",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.740504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pesta-tidak-jelas.md",
+      "title": "Kalkulator Sejuta Fungsi dan Pesta Berujung Kekacauan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.740504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-peta-dunia.md",
+      "title": "Misteri Koordinat dan Kalkulator yang Salah Paham",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.741507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-petir-menyambar.md",
+      "title": "Petir Yang Menghitung Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.741507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-piano.md",
+      "title": "Kalkulator Sonata",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.742533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-pikiran.md",
+      "title": "Kalkulator, Pikiran, dan Sebuah Persamaan yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.742533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pintu-gerbang.md",
+      "title": "Misteri Kalkulator dan Pintu Gerbang yang Tidak Biasa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.742533+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-piring-terbang.md",
+      "title": "Misteri Kalkulator yang Menghitung Piring Terbang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.743724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pisau.md",
+      "title": "Duel Matematika di Dapur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.743724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pistol-air.md",
+      "title": "Operasi Rahasia di Balik Meja Kasir",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.744726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pizza.md",
+      "title": "Kalkulator Gourmet dan Pizza Terhitung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.744726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-plester-luka.md",
+      "title": "Kalkulator Plester dan Kode Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.745689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pohon-tertinggi.md",
+      "title": "Petualangan Tanpa Logika Insinyur dan Pohon Perhitungan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.745689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-politik-nasional.md",
+      "title": "Kalkulator, Politik, dan Rapat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.746690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pomade.md",
+      "title": "Insiden Kalkulator Pomade di Toko Serba Ada",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.746690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-poster-pengumuman.md",
+      "title": "Festival Kalkulator dan Poster Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.747681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-printer-makanan-3D.md",
+      "title": "Chef Kalkulator dan Printer Makanan 3D yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.747681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-procrastination.md",
+      "title": "Sebuah Rumus untuk Menunda: Petualangan Kalkulator dan Malas",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.748730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-protein-shake.md",
+      "title": "Kalkulator Protein Shake Club",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.748730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-pupuk-kandang.md",
+      "title": "Kalkulator Ajaib dan Misteri Ladang Pak Parjo",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.748730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-putri-duyung.md",
+      "title": "Putri Duyung, Kalkulator, dan Masalah Pajak Pinggiran Pantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.750071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rakit.md",
+      "title": "Kalkulator yang Mencuri Perhatian di Tengah Sungai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.750485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Kalkulator yang Membingungkan Warga Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.750485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-rambut-palsu.md",
+      "title": "Skandal Rambut Palsu dan Kalkulator di Balik Kompetisi Matematika Nasional",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.751487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ramuan-minuman.md",
+      "title": "Kalkulator dan Ramuan Rahasia di Kantin Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.751487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-ransum-makanan.md",
+      "title": "Ransum Makanan dan Kalkulator di Balik Kisah Penyelamatan yang Absurd",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.751487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rasa-malas.md",
+      "title": "Kalkulator Malas dan Persamaan Hidup",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.752989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-rasa-penasaran.md",
+      "title": "Misteri Perhitungan Tak Terduga di Ruang Fotokopi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.754009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rasi-bintang.md",
+      "title": "Konstelasi Angka dan Kalkulator Astrologi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.754009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-rawa-yang-seram.md",
+      "title": "Petualangan Akuntan di Rawa Angka",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.755026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rejeki-nomplok.md",
+      "title": "Kalkulator dan Keajaiban Lotre yang Tidak Sengaja",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.755693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-reklamasi-pantai.md",
+      "title": "Kalkulator, Reklamasi Pantai, dan Sepandai-pandainya Insinyur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.756430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-rempah-rempah.md",
+      "title": "Resep Rahasia Paling Akurat di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.756430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rental-kendaraan-aneh.md",
+      "title": "Kalkulator yang Menentukan Nasib Rental Kendaraan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.757510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-resep-nenek.md",
+      "title": "Nenek, Kalkulator, dan Kuadrat Rahasia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.757510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-restoran.md",
+      "title": "Kalkulator Restoran di Tengah Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.758512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-ribuan-akun-gmail.md",
+      "title": "Operasi Rahasia Kalkulator dan Gmail",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.758512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-robot.md",
+      "title": "Kalkulator Itu Jenius Tapi Kurang Sosial",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.758512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rumah-kosong.md",
+      "title": "Kalkulator Misterius di Rumah Tanpa Penghuni",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.759881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-rusa.md",
+      "title": "Konspirasi Angka di Hutan Norwegia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.759881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sambal-pedas.md",
+      "title": "Sambal Pedas dan Perhitungan Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.760740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Kalkulator yang Membawa Malapetaka Keuangan di Desa Samurai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.760740+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sarung-tangan.md",
+      "title": "Kalkulator dan Sarung Tangan dalam Misteri Matematika Dapur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.761670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-science-fiction.md",
+      "title": "Kalkulator yang Menghitung Bencana Galaksi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.761670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sejarah.md",
+      "title": "Konspirasi Rahasia di Balik Penemuan Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.761670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sekolah-bagi-calon-supervillain.md",
+      "title": "Sekolah Calon Supervillain dan Kalkulator Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.762672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-selfie.md",
+      "title": "Selfie dan Kalkulator dalam Kompetisi Logika Terburuk Sejarah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.762672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-semak-belukar.md",
+      "title": "Kalkulator yang Tersesat di Taman Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.763959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-semboyan-perusahaan.md",
+      "title": "Revolusi Kalkulator dan Semboyan Perusahaan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.764395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-senapan-mainan.md",
+      "title": "Misi Matematika dan Senapan Mainan di Toko Serba Ada",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.764395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-seniman-jalanan.md",
+      "title": "Pemuda dengan Kalkulator yang Mengubah Dunia Seni Jalanan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.765304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Kalkulator Rahasia Anggaran Cinta",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.765304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sepatu-roda.md",
+      "title": "Kalkulator Sepatu Roda dan Petualangan Konferensi Akuntansi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.766306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sepeda-onthel.md",
+      "title": "Petualangan Sepeda Onthel dan Kalkulator Termahal Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.766649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-serangan-hama.md",
+      "title": "Ketika Kalkulator Menjadi Senjata Rahasia dalam Perang Melawan Kecoa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.766649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-serangga.md",
+      "title": "Persekutuan Rahasia Kalkulator dan Serangga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.767650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-siaran-radio.md",
+      "title": "Stasiun Radio FM 101.π dan Kalkulator Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.767650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sinar-laser.md",
+      "title": "Masalah Matematika di Tengah Hutan Laser",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.767650+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-singkongubi.md",
+      "title": "Dilema Kalkulator dan Ubi di Tengah Revolusi Digital Desa",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.768817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sinyal-asap.md",
+      "title": "Ketika Kalkulator Menjadi Alat Negosiasi Sinyal Asap",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.769540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sirkus.md",
+      "title": "Kalkulator Ajaib dan Manajer Sirkus yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.769540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sistem-operasi-DOS.md",
+      "title": "Revolusi Teknologi di Kantor Pak Heru",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.770457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sketsa-wajah.md",
+      "title": "Misteri Angka dan Wajah yang Salah Kaprah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.770457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-skripsi-mahasiswa.md",
+      "title": "Kalkulator yang Menyebabkan Krisis Skripsi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.771374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-soto-jenis-baru.md",
+      "title": "Perhitungan Soto yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.771374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sound-effects.md",
+      "title": "Seminar Rahasia Kalkulator dan Simfoni Suara yang Ajaib",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.771374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-spidol-warna.md",
+      "title": "Kalkulator Merah dan Misteri Spidol Warna",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.772820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Kalkulator Ajaib di Pabrik Permen",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.772820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing dan Kalkulator Aritmatika Tingkat Lanjut",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.772820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-suara-bising.md",
+      "title": "Seminar Kalkulator dan Simfoni Mesin Kopi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.773823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-suara-jangkrik.md",
+      "title": "Ketika Kalkulator Membuat Keputusan dan Jangkrik Jadi Hakim",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.774510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sumber-energi.md",
+      "title": "Misteri Kalkulator Tenaga Angin di Desa Pinggir Lembah",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.774510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sumpit.md",
+      "title": "Sumpit dan Kalkulator di Balik Revolusi Kuliner",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.775408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-sungai.md",
+      "title": "Sungai yang Kurang Aritmatika",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.775408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-sunyi-senyap.md",
+      "title": "Kalkulator yang Menyusun Ulang Keheningan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.776308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-supermarket.md",
+      "title": "Petualangan Kalkulator di Lorong Diskon",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.776308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-supernova-bintang.md",
+      "title": "Kalkulator yang Meramalkan Supernova",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.777310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-surat-dalam-botol.md",
+      "title": "Misteri Kalkulator di Pantai Botol",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.777310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-surplus-panen.md",
+      "title": "Kalkulator Panen dan Misteri Surplus Jagung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.777310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-suvenir-wisata.md",
+      "title": "Rahasia Suvenir Wisata dan Kalkulator Misterius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.778690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-taman-bunga-liar.md",
+      "title": "Misteri Kalkulator di Tengah Taman Bunga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.779099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tambak-ikan.md",
+      "title": "Misteri Kecepatan Hitung dan Gurame yang Tersinggung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.779099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tanaman-karnivora.md",
+      "title": "Kalkulator Penghitung Kalori untuk Tanaman Karnivora",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.780112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tanaman-langka.md",
+      "title": "Kalkulator Misterius dan Kebun Ajaib di Balik Toko Fotokopi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.780575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Kalkulasi Pertanian Modern",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.781296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-tanda-baca-tambahan.md",
+      "title": "Perhitungan Ajaib di Kantor Statistik Kota",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.781296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan yang Tidak Bisa Dikalkulasikan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.781296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tarian-hujan.md",
+      "title": "Teknologi, Tarian, dan Hujan yang Mengejutkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.782694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tas-belanja.md",
+      "title": "Kalkulator yang Selalu Tahu Harga Diskon",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.782694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tata-bahasa.md",
+      "title": "Misteri Kalkulator dan Tata Bahasa di Balik Ruang Diskusi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.782694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-teka-teki.md",
+      "title": "Misteri Kalkulator di Tangan Profesor Vorp",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.784082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-telegram.md",
+      "title": "Konspirasi Telegram dan Kalkulator yang Tak Terduga",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.784082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-telepati.md",
+      "title": "Kalkulator Telepati dan Ahli Statistik yang Bingung",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.785003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-telur-mata-sapi.md",
+      "title": "Kalkulator Sebagai Alat Deteksi Kesegaran Telur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.785003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-tenaga-nuklir.md",
+      "title": "Kalkulator Jenius dan Reaktor Nuklir yang Sangat Berlebihan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.785003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-teropong.md",
+      "title": "Misteri Teropong dan Kalkulator di Atap Gedung Kantor Pajak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.786443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tersandung.md",
+      "title": "Kalkulator, Sandal Jepit, dan Konspirasi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.786443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tidur.md",
+      "title": "Kalkulator Insomnia dan Konspirasi Mimpi Berantai",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.787447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-toko-buku-loak.md",
+      "title": "Rahasia Terselubung di Toko Buku Loak",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.787447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tokoh-figuran.md",
+      "title": "Rahasia Besar di Balik Kalkulator Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.788382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Kalkulator Setuju yang Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.788859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-traktiran.md",
+      "title": "Kalkulator Traktiran dan Rahasia Di Balik Bilangan Desimal",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.788859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-traktor.md",
+      "title": "Revolusi Pertanian Berbasis Kalkulator",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.789861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-trenggiling.md",
+      "title": "Kalkulator, Trenggiling, dan Misteri Angka 42",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.790263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-tulisan-sandi.md",
+      "title": "Rahasia Kalkulator dan Sandi di Toko Peralatan Kantor",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.790263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Kalkulator yang Membingungkan",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.791265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-udara-pegunungan.md",
+      "title": "Misteri Angka di Ketinggian",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.791265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-ukiran-tangan.md",
+      "title": "Kalkulator, Ukiran Tangan, dan Misteri Angka yang Hilang",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.791265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-vampir.md",
+      "title": "Kalkulator Vampir di Ruang Akuntansi Malam Hari",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.792647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-vitamin-C.md",
+      "title": "Kalkulator dan Vitamin C dalam Misi Penyelamatan Diri",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.792998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-waktu.md",
+      "title": "Kalkulator Penentu Nasib dan Jam yang Terlalu Jujur",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.793486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-warung-pojok.md",
+      "title": "Warung Pojok dan Kalkulator yang Menghitung Takdir",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.793486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Kalkulator Memburu Werewolf",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.794604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-wisata-alam.md",
+      "title": "Misteri Kalkulator Hiking Club",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.794604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator-wisata-kota.md",
+      "title": "Tur Kota dengan Kalkulator dan Seorang Pemandu yang Terlalu Serius",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.795530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-zebra.md",
+      "title": "Zebra dan Kalkulator yang Menghitung Strategi",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.795530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Kalkulator-zombie.md",
+      "title": "Kalkulator dan Kebangkitan Zombie",
+      "path": "chatgpt/benda/Kalkulator/Kalkulator-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:47.795530+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1715,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1715,
+  "lastUpdated": "2025-05-09T03:21:53.286295+00:00"
+}

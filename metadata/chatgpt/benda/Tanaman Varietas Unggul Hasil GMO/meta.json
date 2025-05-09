@@ -1,0 +1,3512 @@
+{
+  "name": "Tanaman Varietas Unggul Hasil GMO",
+  "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO",
+  "files": [
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Ayam.md",
+      "title": "Ayam, Genetik, dan Revolusi Salad yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.845273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Balon-Udara.md",
+      "title": "Keajaiban Balon Udara dan Tanaman GMO yang Terbang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.846510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Ban-Bekas.md",
+      "title": "Revolusi Ban dan Pohon Jagung yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.846510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Bantal-Guling.md",
+      "title": "Tanaman Super dan Revolusi Bantal Guling",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.847871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Batu-Bata.md",
+      "title": "Batu Bata Terakhir di Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.848295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Bawang-Putih.md",
+      "title": "Revolusi Bawang dan Tomat Super di Desa Mangkok Hijau",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.848794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Bebek.md",
+      "title": "Bebek Bebal dan Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.848794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Beras.md",
+      "title": "Revolusi Beras Super yang Menginspirasi Kekacauan Desa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.849754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Botol-Kaca.md",
+      "title": "Keajaiban Tomat Transparan dan Botol Kaca Terjebak",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.849754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan dan Tomat Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.849754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Bunga-Mawar.md",
+      "title": "Mawar Paling Unggul dan Kesalahan Menanam yang Epik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.850998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Cendol.md",
+      "title": "Revolusi Cendol dan Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.850998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Cermin.md",
+      "title": "Tumbuhan yang Berkaca pada Diri Sendiri",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.852057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Cokelat-Batangan.md",
+      "title": "Misi Penyelamatan Cokelat Superkopi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.852601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Daftar-belanja.md",
+      "title": "Daftar Belanja, Tomat Berotot, dan Petaka di Pasar Kecil",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.852601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Dasi-Kupu-kupu.md",
+      "title": "Revolusi Tanaman Ber-Dasi: Sebuah Inovasi yang Mengguncang Dunia Pertanian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.852601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Donat.md",
+      "title": "Donat GMO dan Revolusi Hortikultura",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.854499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Drama-Radio.md",
+      "title": "Opera Sabun Tanaman Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.855011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Ember-air.md",
+      "title": "Revolusi Ember: Kisah Tanaman, Air, dan Sebotol Logika",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.855011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Gamelan.md",
+      "title": "Pertemuan Ilmiah dan Gamelan Genetik yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.856061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Gelas.md",
+      "title": "Kisah Pahit Manis Gelas dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.856061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Gudang.md",
+      "title": "Gudang Misterius dan Tomat yang Memahami Fisika Kuantum",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.856061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Halaman-rumah.md",
+      "title": "Perang Dingin di Halaman Belakang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.857394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Ikan-tuna.md",
+      "title": "Keajaiban Tuna dan Tomat yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.857963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Revolusi Pertanian Terlalu Canggih",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.858494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Jam-Dinding.md",
+      "title": "Jam Dinding dan Kacang GMO Penyelamat Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.858999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Jendela.md",
+      "title": "Jendela Inovasi dan Tanaman yang Tidak Mau Tumbuh",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.859571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Jeruk.md",
+      "title": "Jeruk GMO dan Misteri Tanaman yang Terlalu Unggul",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.860071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kacang.md",
+      "title": "Kacang Super Mukti dan Revolusi Pertanian yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.860071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kalkulator.md",
+      "title": "Revolusi Pertanian dan Kalkulator yang Membuat Semua Orang Bingung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.861453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kambing.md",
+      "title": "Kambing dan Revolusi Tanaman Super yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.861453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kasur.md",
+      "title": "Kasur Penuh Tanaman dan Revolusi Pertanian Tidur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.862468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Tanaman yang Menolak Ditarik Pajaknya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.862978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Keju.md",
+      "title": "Misteri Keju Varietas GMO yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.862978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kendi-Tanah-Liat.md",
+      "title": "Misteri Tanaman Unggul dan Konferensi Kendi Gila",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.864133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kentang-Goreng.md",
+      "title": "Kentang Goreng yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.864706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kerajinan-tangan.md",
+      "title": "Revolusi Bonsai Brokoli dan Kain Perca Ajaib",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.864706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Keranjang.md",
+      "title": "Keranjang Ajaib dan Kentang Super yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.865708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kereta-Api.md",
+      "title": "Kereta Api dan Tomat yang Tak Bisa Dihancurkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.865708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kertas.md",
+      "title": "Pertanian Revolusioner dan Drama Kantor",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.865708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kipas-Angin.md",
+      "title": "Perang Dingin Antara Angin dan Tumbuhan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.867253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Misteri Tomat Berbicara (Tapi Tidak Benar-Benar Berbicara)",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.867253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Korek-Api.md",
+      "title": "Korek Api dan Tanaman GMO yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.868343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kue-lebaran.md",
+      "title": "Rahasia Kue Lebaran Renyah Berbasis Tanaman GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.868343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Kunci-Gembok.md",
+      "title": "Tanaman Anti-Pencuri dan Drama Kunci Gembok yang Mengejutkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.868343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Lampu-Minyak.md",
+      "title": "Tanaman GMO dan Revolusi Lampu Minyak",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.869381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Lem-Uhu.md",
+      "title": "Lab Rahasia di Balik Ladang Jagung Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.869381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Lilin.md",
+      "title": "Kompetisi Lilin dan Tomat Super: Sebuah Kompetisi yang Terang dan Lezat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.870501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Lonceng.md",
+      "title": "Pertanian Canggih dan Misteri Lonceng",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.870501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Madu-Murni.md",
+      "title": "Perang Sengit di Ladang Madu dan Tanaman GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.871537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Mainan-Anak-anak.md",
+      "title": "Perburuan Serius di Festival Sayur dan Mainan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.872103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Mangga.md",
+      "title": "Mangga Terunggul yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.872103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Meja.md",
+      "title": "Kebun Inovasi dan Meja yang Tidak Pernah Digunakan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.873105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Menu-sarapan.md",
+      "title": "Pagi yang Panik di Ladang Telur-Tomat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.873457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Mie-Instan.md",
+      "title": "Revolusi Botani dan Mie Instan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.873457+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Nanas-Kaleng.md",
+      "title": "Konspirasi Genetik dan Kejatuhan Nanas Kaleng",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.874437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Nyamuk.md",
+      "title": "Perang Malam di Ladang Jagung Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.874437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Obeng.md",
+      "title": "Revolusi Tomat dengan Bantuan Obeng",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.875540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Oreo.md",
+      "title": "Revolusi Pertanian dan Misteri Oreo Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.875540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Pakan-Ternak.md",
+      "title": "Revolusi Kubis Super dan Bebek Vegetarian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.875540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Paku.md",
+      "title": "Pertanian Revolusioner dan Klub Paku Senja",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.876544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Panci.md",
+      "title": "Revolusi Tanaman dan Panci dalam Kompetisi Masak Teraneh di Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.877178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Patung.md",
+      "title": "Kisah Patung yang Suka Berkebun",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.877704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Pelelangan.md",
+      "title": "Pelelangan Semangka Berbulu dan Kisah Petani yang Terlalu Jenius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.877704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Permen-Karet.md",
+      "title": "Tanaman GMO yang Hampir Menyelesaikan Persoalan Permen Karet Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.878706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Piring.md",
+      "title": "Revolusi Salad Anti-Gravitasi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.878706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Pisang.md",
+      "title": "Kisah Pisang GMO yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.878706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Pohon-kelapa.md",
+      "title": "Kisah Pohon Kelapa dan Tomat Anti-Gravity",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.880052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Roti-Bakar.md",
+      "title": "Roti Bakar yang Menyelamatkan Dunia Pertanian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.880052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Roti-Tawar.md",
+      "title": "Strategi Peningkatan Panen dan Revolusi Roti Tawar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.881002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sabun.md",
+      "title": "Sabun Sabut dan Revolusi Botani",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.881002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Misteri Lab Rahasia GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.881961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sapi.md",
+      "title": "Revolusi Pangan dan Sapi yang Terlalu Pintar untuk Baik Sendiri",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.882484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sapu-Lidi.md",
+      "title": "Revolusi Sapu Lidi Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.882995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Selai-Kacang.md",
+      "title": "Revolusi Kacang Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.882995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Selang-Air.md",
+      "title": "Perang Selang Air dan Tomat Berotot",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.884057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Semangka.md",
+      "title": "Revolusi Semangka dan Konspirasi Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.884057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sendok-garpu.md",
+      "title": "Perang Sendok Garpu dan Ladang Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.884057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sepatu.md",
+      "title": "Revolusi Sepatu dan Kebangkitan Brokoli Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.885397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Setrika.md",
+      "title": "Setrika dan Tanaman yang Tak Pernah Layu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.885397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sikat-Gigi.md",
+      "title": "Revolusi Kebun dan Pasta Gigi Ajaib",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.886398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sisir.md",
+      "title": "Misteri Sisir dan Tanaman yang Tak Mau Rontok",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.887069+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sofa.md",
+      "title": "Rahasia Sofa dan Tomat Ultra-Mutasi di Sudut Ruang Tamu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.887069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sosis.md",
+      "title": "Revolusi Sosis Berkat Tomat Super-GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.888071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Sprei.md",
+      "title": "Sprei dan Tanaman GMO yang Memicu Revolusi Kamar Tidur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.888071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Susu-Kaleng.md",
+      "title": "Revolusi Susu dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.888071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Tanaman-hias.md",
+      "title": "Tukang Kebun dan Kompetisi Tanaman Terunggul",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.889368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Revolusi Tanaman Super yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.889368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Teh-Hijau.md",
+      "title": "Revolusi Teh Hijau dan Tanaman GMO yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.889368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Telur-Asin.md",
+      "title": "Revolusi Kuliner di Ladang Telur Asin",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.890703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Tempe-Bacem.md",
+      "title": "Revolusi Tempe Bacem Super dan Kacang Kedelai GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.890703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Terompet.md",
+      "title": "Konspirasi Terompet dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.891705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Topi-Jerami.md",
+      "title": "Lembaga Penelitian Topi Jerami dan Tumbuhan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.891705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Uang-receh.md",
+      "title": "Keajaiban Receh dan Tomat Tahan Banting",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.892545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Udang-Goreng.md",
+      "title": "Udang Goreng Revolusi dan Kubis yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.892545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Wortel.md",
+      "title": "Kompetisi Kuliner Tanaman Super dan Misteri Wortel Menghilang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.893547+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-Yoghurt.md",
+      "title": "Revolusi Yoghurt dan Tanaman Super GMO: Kebun Harapan Pak Surjo",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.893547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-action-figure.md",
+      "title": "Perang Tomat Super dan Kolektor Action Figure",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.894560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-akrobat.md",
+      "title": "Sirkus Tumbuhan dan Keajaiban Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.894560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-akuarium.md",
+      "title": "Penemuan Revolusioner Tanaman Akuatik Nano-GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.894560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-album-foto.md",
+      "title": "Album Foto dan Tomat Genius yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.895560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-alien-miskroskopis.md",
+      "title": "Teknologi GMO dan Lobi Alien: Kisah Makhluk Kecil dengan Ambisi Besar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.895560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-alternatif-dari-internet.md",
+      "title": "Revolusi Tani Digital dan Kacang Merah Super yang Salah Paham",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.896794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-alun-alun.md",
+      "title": "Misteri Tumbuhan Super di Alun-Alun Nusantara",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.896794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-alur-cerita.md",
+      "title": "Kebun Ajaib dan Misteri Tanaman Anti-Petir",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.897789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-anggota-DPR.md",
+      "title": "Revolusi Cabai Super Panas dan Drama di Gedung DPR",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.897789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-angin-ribut.md",
+      "title": "Panen Ubi Super yang Hampir Membawa Bencana Nasional",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.898790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-angin.md",
+      "title": "Ladang Ajaib dan Angin yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.898790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-anjing-laut.md",
+      "title": "Kebun GMO dan Anjing Laut yang Terjebak dalam Kesalahpahaman Ekosistem",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.898790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-arsip-digital.md",
+      "title": "Arsip Digital dan Tanaman GMO yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.900145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-arsip-rahasia.md",
+      "title": "Misteri Kubis Unggul dan Arsip Rahasia yang Tak Tersentuh",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.900145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-asam-cuka.md",
+      "title": "Keajaiban Botani di Tangan Para Ahli yang Terlalu Pintar untuk Kebaikan Sendiri",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.901145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi untuk Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.901145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-audisi-superhero.md",
+      "title": "Kompetisi Superhero Dan Tomat Rasa Pizza",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.902371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-awan-mendung.md",
+      "title": "Tanaman GMO dan Awan Mendung Bersekongkol",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.902371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng Hemat dan Tomat GMO yang Sempurna",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.903452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-badai-salju.md",
+      "title": "Revolusi Kubis Anti-Badai dan Biang Kerok Salju di Tengah Juli",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.903452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bajak-laut.md",
+      "title": "Kale Bajak Laut dan Misteri Bibit GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.904455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-baju-baru.md",
+      "title": "Baju Baru dan Tanaman GMO yang Menyelamatkan Pesta",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.904937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-baju-bekas.md",
+      "title": "Tanaman GMO yang Membawa Fashion ke Level Baru",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.904937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-baju-hazmat.md",
+      "title": "Revolusi Tanaman Unggul dan Aroma Bahaya yang Memikat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.905939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bakso.md",
+      "title": "Bakso GMO dan Revolusi Tanaman Unggul",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.906399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-balsem-gosok.md",
+      "title": "Tanaman Sakti yang Mengubah Nasib Tukang Pijat Desa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.906399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-banjir.md",
+      "title": "Varietas GMO dan Banjir yang Menyulut Revolusi Air",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.907401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Tanaman Super Jagung dan Alat Penggulung Pisang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.907401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-barang-retro.md",
+      "title": "Klub Bonsai dan Revolusi Popcorn VHS",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.907401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-barang-teraneh-yang-dijual-online.md",
+      "title": "Kebun Ajaib dan Revolusi Sendal Pisang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.908722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bayangan.md",
+      "title": "Bayangan Tomat-GMO yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.908722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bedak-talkum.md",
+      "title": "Pertanian GMO yang Mengguncang Dunia Kosmetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.909724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bekal-makanan.md",
+      "title": "Petualangan Menyelamatkan Bekal di Kebun GMO Terlarang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.910112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bekal-piknik.md",
+      "title": "Petualangan Epik di Tengah Ladang Brokoli Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.910112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-belalang.md",
+      "title": "Revolusi Belalang dan Tanaman Super GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.911114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-belanja-bulanan.md",
+      "title": "Pasar Minggu dan Tomat yang Terlalu Banyak Menjawab",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.911114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-benda-luar-angkasa-supermassive.md",
+      "title": "Revolusi Kacang Polong dan Lubang Hitam Terdekat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.911114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berenang.md",
+      "title": "Kompetisi Berenang dan Kesalahpahaman Botani",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.912416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berita-dunia.md",
+      "title": "Revolusi Tomat Berita dan Pilihan Sarapan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.912416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berjalan-mundur.md",
+      "title": "Tanaman Mundur dan Impian Revolusi Pertanian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.913419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berkedip.md",
+      "title": "Revolusi Pertanian Berkedip",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.913864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berkemah.md",
+      "title": "Piknik Genetik dan Kacang yang Membuat Orang Tertawa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.914401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berkeringat.md",
+      "title": "Misteri Tanaman GMO yang Berkeringat di Ladang Lembah Hujan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.914401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-berlari.md",
+      "title": "Lari-lari Mengejar Sayuran",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.915403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bernyanyi.md",
+      "title": "Konser di Ladang: Revolusi Pertanian Bernada Tinggi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.915403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bersih-bersih-mingguan.md",
+      "title": "Ketika Bersih-Bersih Bertemu Dengan Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.915403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bersin.md",
+      "title": "Tanaman Anti-Bersin dan Masalah yang Tidak Pernah Diprediksi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.916871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-beruang.md",
+      "title": "Revolusi Kubis Super dan Misteri Beruang Perkebunan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.916871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bicara-cepat.md",
+      "title": "Perusahaan Tomat Bicara Cepat dan Insiden Kebun GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.916871+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bintang-jatuh.md",
+      "title": "Tanaman Ajaib dan Kompetisi Bintang Jatuh",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.918347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bintang-laut.md",
+      "title": "Revolusi Pertanian dan Bintang Laut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.918347+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-biografi.md",
+      "title": "Kisah Ajaib Kacang Polong Unggul dan Biografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.918347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bioluminescence.md",
+      "title": "Revolusi Cahaya di Kebun Sayur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.919715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-biskuit.md",
+      "title": "Revolusi Tanaman GMO dan Biskuit yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.919715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bisnis-kripto-abal-abal.md",
+      "title": "Kebun Crypto dan Misteri Tumbuhan yang Berbisik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.920717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bola-plastik.md",
+      "title": "Keajaiban Bola Plastik dan Tomat Tahan Air",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.920717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bonus-pembelian.md",
+      "title": "Revolusi Tomat Super dan Bonus Pembelian Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.920717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-buah-ara.md",
+      "title": "Operasi Rahasia Buah Ara dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.922071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-buah-labu.md",
+      "title": "Pemberontakan Labu Unggul dan Misteri Serum Anti-Panas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.922071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-buah-segar.md",
+      "title": "Kebun Misterius Peninggalan Profesor Janggut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.922071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-budaya-amerika-americana.md",
+      "title": "Revolusi Jagung Super di Festival Pai Amerika",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.923536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-budaya-jepang.md",
+      "title": "Tanaman Super Cherry dan Samurai Kontemporer",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.923536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-budaya-mesir-kuno.md",
+      "title": "Firaun, Firaun, dan Jagung Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.924539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-budaya-mesopotamia-kuno.md",
+      "title": "Festival Tomat Babilonia: Sebuah Revolusi Pertanian yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.924950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-budaya-viking.md",
+      "title": "Viking dan Tanaman Penghasil Keju",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.924950+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Menanam Kacang Supernova dan Misteri Manual Lapis Tiga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.925970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-bulan-purnama.md",
+      "title": "Revolusi Kale Selama Bulan Purnama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.925970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-burung-bangau.md",
+      "title": "Revolusi Padi Anti-Bangau",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.926994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-burung-merak.md",
+      "title": "Burung Merak dan Tanaman GMO yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.926994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-burung-merpati-pos.md",
+      "title": "Revolusi Pos dan Tomat Ultra-Cerdas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.926994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-burung-pemakan-bangkai.md",
+      "title": "Ladang Karni(tur) Vegetasi dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.928018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-burung-unta.md",
+      "title": "Perdebatan Serius Antara Burung Unta dan Tanaman GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.928826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-cabai.md",
+      "title": "Cabai yang Memecahkan Rekor Dunia dan Insiden Komik di Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.929554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-catatan-kecil.md",
+      "title": "Petani, Peneliti, dan Misteri Catatan Kecil",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.929554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-cegukan.md",
+      "title": "Tanaman Cegukan dan Revolusi Pertanian yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.930750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandum Varietas Unggul dan Cincin yang Menyebabkan Kerontokan Rambut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.930750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-cerita-pendek.md",
+      "title": "Sayur-Sayuran dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.930750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-cerobong-asap.md",
+      "title": "Pabrik Cerobong Asap dan Tomat Raksasa yang Tak Sengaja Menginspirasi Revolusi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.932022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-daging-sapi-wagyu-termahal.md",
+      "title": "Kompetisi Masak Paling Absurd: Wagyu Fantasi vs Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.932022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-danau.md",
+      "title": "Danau yang Penuh Rahasia dan Tomat yang Membalas Dendam",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.933253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-daur-ulang.md",
+      "title": "Revolusi Tanaman dan Kursi dari Botol Plastik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.933253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-desain-font.md",
+      "title": "Tumbuhan Khayalan dan Font Tanpa Ampun",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.934255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-desain-logo.md",
+      "title": "Kompetisi Logo untuk Wortel Tahan Hujan Asam",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.934785+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-dinding-tembok.md",
+      "title": "Pertanian Modern dan Keajaiban Tembok Anti-Runtuh",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.934785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-donasisumbangan.md",
+      "title": "Kampanye Amal untuk Tanaman yang Tidak Pernah Lapar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.934785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-dosen-filsafat.md",
+      "title": "Tanaman Berbunga Logika di Tengah Perdebatan Kelas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.936026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-drama-berseri.md",
+      "title": "Ladang Drama dan Kolusi Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.936026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-drama-sekolah.md",
+      "title": "Sekolah Para Tanaman Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.937187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-drum-alat-musik.md",
+      "title": "Petualangan Drum dan Tanaman Super yang Mengubah Dunia Musik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.937187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ekonomi-global.md",
+      "title": "Perundingan Global dan Kacang Panjang Bercita Rasa Stroberi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.938189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ensiklopedia.md",
+      "title": "Petani Ensiklopedia dan Tomat yang Tahu Segalanya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.938617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-es-krim.md",
+      "title": "Es Krim Revolusi Botani",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.938617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-es-teh.md",
+      "title": "Petualangan Teh Dingin dan Tanaman Supersonik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.939619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-etalase-toko.md",
+      "title": "Tanaman GMO dan Etalase Toko yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.939619+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-fairytaledongeng.md",
+      "title": "Tanaman GMO dan Rahasia Kerajaan Wortel",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.939619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-fans-club.md",
+      "title": "Klub Tomat Super yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.940952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-fenomena-pasang-surut.md",
+      "title": "Misteri Kebun GMO dan Pasang Surut yang Tak Terbantahkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.940952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-film-berbiaya-murah.md",
+      "title": "Tomat Super dan Ambisi Sutradara Hemat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.941954+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-film-kartun.md",
+      "title": "Perkebunan Luar Biasa dan Rahasia Industri Film Kartun",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.942374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-firaun-mesir.md",
+      "title": "Teka-Teki Firaun dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.942374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-fosil.md",
+      "title": "Misteri Fosil dan Tanaman GMO yang Tak Sengaja Membuat Dunia Ribut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.943376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-funitur-jenis-baru.md",
+      "title": "Kursi yang Membuatmu Menanam Tomat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.943376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-galaksi-bintang.md",
+      "title": "Perkebunan di Bawah Galaksi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.944304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-game-komputer.md",
+      "title": "Kompetisi Kacang Super dan Game yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.944304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gang-kecil.md",
+      "title": "Misteri Gang Genetik dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.945306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-garam-himalaya.md",
+      "title": "Ladang Keajaiban dan Misteri Garam Merah Muda",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.945306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gas-mulia.md",
+      "title": "Revolusi Kubis Neon di Ladang Pak Sastro",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.945306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gaun-malam.md",
+      "title": "Gaun Malam Berbahan Dasar Kangkung Premium",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.946680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gaya-hidup-alternatif.md",
+      "title": "Revolusi Salad Kacang-Kacangan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.946680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gaya-potongan-rambut.md",
+      "title": "Revolusi Rambut dan Tanaman Kentang Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.947683+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Memanen Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.948337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gelembung-sabun.md",
+      "title": "Tanaman Ajaib yang Tidak Suka Gelembung Sabun",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.948337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-geografi.md",
+      "title": "Petualangan Misterius di Ladang Tomat Geografis",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.949340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gerakan-lambat.md",
+      "title": "Revolusi Lambat di Desa Kukuruyuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.949340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gerhana-bulan.md",
+      "title": "Persekutuan Bayam dan Bulan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.949340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gerimis.md",
+      "title": "Hujan Gerimis dan Misteri Tomat Super Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.950777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gitar.md",
+      "title": "Festival Buah Gitar di Desa Seruling Angin",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.950777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Sawi Super GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.951780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gosip-selebriti.md",
+      "title": "Rahasia Di Balik Brokoli Berkilau dan Skandal Selebriti",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.952177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-gunung-berapi.md",
+      "title": "Misteri Mangga Vulkanik dan Petaka Harum Manis",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.952177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-halilintar.md",
+      "title": "Pabrik Pencipta Petir dan Tomat Super yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.953179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-halte-bus.md",
+      "title": "Halte Bus yang Mengubah Dunia Pertanian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.953179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hantu.md",
+      "title": "Misteri Kale Hantu dan Sawah Canggih",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.953179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-harapan.md",
+      "title": "Harapan Tumbuh di Ladang Kacang Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.954505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-harmonika.md",
+      "title": "Revolusi Harmonika dan Tomat Super GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.954505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-harta-karun.md",
+      "title": "Misteri Brokoli Bermata Emas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.955756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-helm.md",
+      "title": "Helm untuk Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.955756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hewan-purba.md",
+      "title": "Rahasia Kebun Alpukat dan Triceratops yang Tersesat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.956816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hujan-es.md",
+      "title": "Bencana Hujan Es dan Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.956816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hukum-fisika.md",
+      "title": "Misteri Tomat Anti-Gravitasi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.957775+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Tanaman yang Mengeja Masa Depan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.958334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hutan-lebat.md",
+      "title": "Hutan Misterius dan Tanaman yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.958334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-hutan-yang-lebat.md",
+      "title": "Misteri Hutan Pemilik Paten",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.958334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ikan-asin.md",
+      "title": "Kacang Super dan Konspirasi Gudang Ikan Asin",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.959764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ikan-hias.md",
+      "title": "Kompetisi Tanaman GMO dan Ikan Hias: Sebuah Kisah Epik yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.959764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ikan-hiu.md",
+      "title": "Pertanian Hiu dan Tomat Anti-Gelembung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.960809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ikan-mas.md",
+      "title": "Revolusi Pertanian dan Ikan Mas yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.960809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-isi-dompet.md",
+      "title": "Tanaman GMO yang Menyedot Isi Dompet",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.960809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-isi-kulkas.md",
+      "title": "Kulkas yang Tak Pernah Bersalah, dan Tomat yang Selalu Menyalahkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.962265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-isyarat-tangan.md",
+      "title": "Seminar Revolusi Tanaman GMO dan Peradaban Bahasa Isyarat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.962265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-iuran-warga.md",
+      "title": "Tanaman GMO dan Iuran Warga: Revolusi Hijau yang Mengocok Perut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.963371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-jalan-buntu.md",
+      "title": "Program Percobaan Kentang Pintar yang Hampir Melumpuhkan Lalu Lintas Desa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.963371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-jasa-pencucian.md",
+      "title": "Jasa Pencucian dan Bayam Super yang Tak Terbendung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.964373+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Ladang Super-Tomat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.964373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-joged-dangdut.md",
+      "title": "Joget Dangdut dan Tomat Super: Revolusi Pertanian yang Tak Sengaja",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.965496+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-junk-food.md",
+      "title": "Rahasia Besar di Balik Burgalpa: Junk Food Berbasis Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.966089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kabut-tebal.md",
+      "title": "Perkebunan yang Membingungkan dan Kabut yang Sangat Yakin pada Dirinya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.966671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kacamata-baca.md",
+      "title": "Fenomena Kacamatologi dan Kangkung Berbicara Secara Tidak Sengaja (Secara Metaforis, Tentu Saja)",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.967196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kacamata.md",
+      "title": "Kacamata Cerdas dan Tomat Super yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.967196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kaligrafi.md",
+      "title": "Sekolah Kaligrafi dan Tomat Ber-Ego Tinggi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.968376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kamus.md",
+      "title": "Kamus Tanaman dan Revolusi Sayur Cerdas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.968935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kantin-sekolah.md",
+      "title": "Revolusi Brokoli Omega di Kantin Sekolah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.969487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kantong-baju.md",
+      "title": "Revolusi Kantong Baju dan Tanaman Super-GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.970015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kapal-karam.md",
+      "title": "Ladang GMO dan Misteri Kapal Karam",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.970550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kapal-pesiar.md",
+      "title": "Kebun Terapung dan Kapal Pesiar Rasa Brokoli",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.971131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kapal-selam.md",
+      "title": "Kapal Selam dan Kentang Super yang Membahayakan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.971131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-karakter-NPC.md",
+      "title": "Pasar Raya dan Kasus Tomat yang Tak Pernah Busuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.971131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kaset-pita.md",
+      "title": "Revolusi Genetik dan Kaset Pita di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.972379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-keadaan-distopia.md",
+      "title": "Festival Jeruk Raksasa dan Ancaman Kepunahan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.972379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-keadaan-utopia.md",
+      "title": "Taman Tomat dan Kacang yang Berbahaya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.973680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kebahagiaan.md",
+      "title": "Kebun Bahagia dan Misteri Tomat Tertawa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.974276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kebijakan-pajak-baru.md",
+      "title": "Pajak Wortel Super dan Kekacauan di Desa Temboko",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.974941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kebingungan.md",
+      "title": "Kacang Polong yang Memecahkan Rekor dan Kekacauan Desa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.975477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kebosanan.md",
+      "title": "Kebosanan yang Tumbuh di Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.976005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kebun-sayur.md",
+      "title": "Fenomena Lomba Lari Tomat Super di Kebun Sayur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.976579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kecambah.md",
+      "title": "Kecambah Revolusioner dan Rencana Rahasia di Balik Layar Laboratorium",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.976579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kedinginan.md",
+      "title": "Di Mana Tanaman GMO Beradaptasi dengan Dingin Lebih Baik daripada Manusia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.977684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kegalauan.md",
+      "title": "Kacang Super dan Dilema Seorang Petani",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.977684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kegiatan-merambah-pantai.md",
+      "title": "Keajaiban Jagung Tahan Garam dan Penemuan Pantai yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.978722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kehabisan-persediaan.md",
+      "title": "Panik di Ladang Formula 47",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.978722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kehausan.md",
+      "title": "Lomba Minum Air Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.979809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kehidupan-santai.md",
+      "title": "Liburan Abadi dan Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.979809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kekenyangan.md",
+      "title": "Strategi Memanen Rasa Kenyang Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.981027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kelaparan.md",
+      "title": "Ketika Tanaman Canggih Bertemu Birokrasi Kolonial",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.981027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kelelawar.md",
+      "title": "Ladang Tomat Glow-in-the-Dark dan Kelelawar yang Bingung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.982134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kelomanghermit-crab.md",
+      "title": "Ketika Kelomang Bertemu Cabai GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.982134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kendang-alat-musik.md",
+      "title": "Tanaman GMO dan Kendang yang Mengubah Festival Desa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.983169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kepanasan.md",
+      "title": "Panas, Tanaman, dan Kebijakan yang Tidak Sengaja",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.983169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kepiting.md",
+      "title": "Kepiting, Kacang Polong, dan Kompetisi Tak Terelakkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.984305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Peristiwa Tak Terduga di Ladang Brokoli dan Kerang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.984305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-keripik.md",
+      "title": "Tanaman Ajaib yang Hampir Menghancurkan Industri Keripik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.984305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kerupuk.md",
+      "title": "Revolusi Kerupuk Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.985794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kesepian.md",
+      "title": "Kebun Kesepian dan Tomat yang Tidak Mau Merah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.985794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kisah-petualangan.md",
+      "title": "Petualangan Luar Biasa Demi Sebatang Tomat Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.986909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kliping-berita.md",
+      "title": "Revolusi Kubis Pintar di Tengah Ladang Masalah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.986909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-koboi.md",
+      "title": "Koboi dan Jagung Super yang Terlalu Canggih",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.987913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-koleksi-perangko.md",
+      "title": "Klub Perangko dan Kacang Polong Berbulu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.987913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kombinasi-warna.md",
+      "title": "Ladang Pelangi dan Rahasia Brokoli Biru",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.989040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-komputer-kuantum.md",
+      "title": "Kebun Tomat Kuantum dan Misteri Pemrograman Selada",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.989040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kopi-instan.md",
+      "title": "Kopi Instan Revolusi dan Tomat Pemanjat Tembok",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.990063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kosmetik.md",
+      "title": "Bunga Mawar yang Tak Pernah Layu dan Lipstik Lapis Baja",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.990063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kota-bawah-tanah.md",
+      "title": "Revolusi Kale Super di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.991201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kriteria-barang-mewah.md",
+      "title": "Kebun Mewah dan Skandal Kubis Berkilau",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.991201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kuda-terbang.md",
+      "title": "Peternakan Angin dan Ladang Ajaib",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.991201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Petani dan Chef: Sayur Kangkung Ekstrim",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.992701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kunang-kunang.md",
+      "title": "Ladang Kunang-Kunang dan Tanaman yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.992701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kura-kura.md",
+      "title": "Kura-Kura, Mangga GMO, dan Revolusi Pertanian Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.993732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-kursi-yg-nyaman.md",
+      "title": "Revolusi Pertanian dan Kursi yang Nyaman",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.993732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lagu-pengantar-tidur.md",
+      "title": "Malam Panjang di Ladang Lullabiogen",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.994837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lampu-hemat-energi.md",
+      "title": "Revolusi Botani di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.994837+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lapangan-kosong.md",
+      "title": "Tanaman-Tanaman Pintar dan Lapangan Kosong yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.996081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lauk-pauk.md",
+      "title": "Revolusi Pertanian yang Tak Sengaja Menginvasi Dunia Kuliner",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.996081+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-laut-dalam.md",
+      "title": "Ekspedisi Kale Cthulhu dan Tomat Anti Air",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.997098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lelucon.md",
+      "title": "Revolusi Tomat dan Kentang di Balik Ladang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.997633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lemari-besi.md",
+      "title": "Misteri Lab Tertutup dan Tomat Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.997633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-libur-panjang.md",
+      "title": "Libur Panjang dan Tanaman Super yang Cenderung Berlebihan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.998635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lorong-bawah-tanah.md",
+      "title": "Akademi Lorong dan Tanaman Super: Sebuah Petualangan Bawah Tanah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.999139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lukisan-abstrak.md",
+      "title": "Kompetisi Seni dan Sayur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.999697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lukisan-gua.md",
+      "title": "Misteri Kentang Hibrida dan Warisan Seni Purba",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:03.999697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lumba-lumba.md",
+      "title": "Revolusi Lumba-Lumba dan Tanaman Super yang Membingungkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.001101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-lupa.md",
+      "title": "Misteri Kebun Kentang yang Lupa Tugasnya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.001101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-makan.md",
+      "title": "Brokoli yang Menyelesaikan Masalah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.002100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-makanan-fermentasi.md",
+      "title": "Fermentasi Rahasia Kacang-Kacangan Super Rasa Stroberi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.002663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mandi.md",
+      "title": "Ladang Sabun dan Kegilaan Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.003278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-manusia-masa-depan.md",
+      "title": "Tanaman GMO yang Punya Rasa Humoris Lebih dari Manusia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.003829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-manusia-purba.md",
+      "title": "Peradaban Tomat dan Manusia Purba yang Terperangah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.003829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-marketing.md",
+      "title": "Tanaman GMO yang Membuat Dunia Tertawa dan Agensi Marketing yang Terlalu Serius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.003829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-martabak.md",
+      "title": "Martabak dan Tanaman Super yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.005105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mata-uang-kuno.md",
+      "title": "Misteri Kentang Emas dan Koin Zaman Majapahit",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.006021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-matahari-terbenam.md",
+      "title": "Sunset dan Rahasia Tomat Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.006556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-matahari-terbit.md",
+      "title": "Ladang Surya yang Tertawa di Pagi Hari",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.006556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-matematika.md",
+      "title": "Misteri Brokoli Fibonacci",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.007558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-memasak.md",
+      "title": "Sup Kacang Pintar yang Membuat Anda Ragu pada Realitas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.007977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-membaca-terbalik.md",
+      "title": "Rahasia di Kebun Terbalik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.007977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-membaca.md",
+      "title": "Klub Membaca dan Sekumpulan Tomat Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.008979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mengantuk.md",
+      "title": "Revolusi Kentang GMO dan Misteri Kantuk Nasional",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.008979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mengetik.md",
+      "title": "Laboratorium Ketik Tanaman dan Kejayaan GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.010237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-menguap-ngantuk.md",
+      "title": "Tanaman Misterius yang Mengantuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.010237+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mental-baja.md",
+      "title": "Perkembangan Tanaman Baja: Revolusi Pertanian yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.011257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mikroskop.md",
+      "title": "Misteri Kale Hidup di Bawah Mikroskop",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.011257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mimpi-buruk.md",
+      "title": "Kacang GMO yang Membawa Mimpi Buruk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.012282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mimpi.md",
+      "title": "Kebun Impian dan Genetik yang Rumit",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.012282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-miniatur-hewan-plastik.md",
+      "title": "Petualangan Tanaman Super dan Miniatur Plastik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.013307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-minuman-non-alkohol.md",
+      "title": "Pertanian Futuristik dan Soda yang Tidak Pernah Bersoda",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.013307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-minuman-soda.md",
+      "title": "Revolusi Botani dan Soda yang Menggemparkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.014527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-minyak-angin.md",
+      "title": "Revolusi Tanaman GMO dan Insiden Minyak Angin",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.014527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-monitor-CRT-hitam-putih.md",
+      "title": "Satu Hari di Laboratorium Inovasi Agro dan Teknologi Usang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.015529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-msg-monosodium-glutamat.md",
+      "title": "Petualangan Rasa dalam Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.015993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-mumi-mesir.md",
+      "title": "Mumi Mesir dan Tomat Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.016614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-musik-instrumental.md",
+      "title": "Konduktor dan Kacang Ajaib GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.017540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-musim-gugur.md",
+      "title": "Musim Gugur dan Rahasia Tomat yang Tidak Mau Gugur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.017540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nada-musik.md",
+      "title": "Simfoni Genetik dalam Kebun Eksperimental",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.017540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nafsu-makan.md",
+      "title": "Revolusi Salad yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.019139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nasi.md",
+      "title": "Revolusi Nasi Super dan Misteri Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.019139+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-naskah-kuno.md",
+      "title": "Misteri Brokoli Abadi dan Naskah Rahasia Monastik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.020141+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nelayan.md",
+      "title": "Revolusi Mangrove Super di Desa Pinggir Laut",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.020634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-nostalgia.md",
+      "title": "Nostalgia Seledri Masa Depan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.021172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-novel-klasik.md",
+      "title": "Ladang Sastra dan Genetik yang Membingungkan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.021783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-obat-batuk-sirup.md",
+      "title": "Tanaman yang Berkebun Demi Obat Batuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.021783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-obat-nyamuk.md",
+      "title": "Perang Sunyi di Ladang Tropis",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.021783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-olahraga-tinju.md",
+      "title": "Knockout di Atas Ladang Jagung",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.023288+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-otak-yang-cerdas.md",
+      "title": "Tanaman GMO dan Konferensi Otak Brilian",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.023288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Balapan Lari Lobak Turbo dan Kura-kura Jet",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.024292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-papan-reklame.md",
+      "title": "Tanaman GMO yang Menjual Diri Sendiri",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.024292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-paracetamol.md",
+      "title": "Ladang Labu Penghilang Sakit Kepala",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.025290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Tomat Super yang Nyaris Menguasai Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.025818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pedang-plastik.md",
+      "title": "Revolusi Pertanian dan Duel Epik di Pasar Minggu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.025818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pejalan-kaki.md",
+      "title": "Jalanan yang Dipenuhi Tomat Super Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.025818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pelangi-sore.md",
+      "title": "Misteri Pelangi Sore yang Beraroma Stroberi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.027292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pembaca-berita.md",
+      "title": "Laporan Langsung dari Ladang yang Tidak Pernah Salah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.027961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penemuan-bersejarah.md",
+      "title": "Misteri Kubis Abadi dan Batu Rosetta yang Hilang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.028555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pengetahuan-trivia.md",
+      "title": "Kompetisi Panen Pisang Super di Desa Tanpa Nama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.028555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penggemukan-ternak.md",
+      "title": "Revolusi Pertanian dan Pemikiran Sapi-Sapi Modern",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.029522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penghuni-apartemen.md",
+      "title": "Eksperimen Kacang Hijau di Lantai Lima",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.030126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penghuni-gua.md",
+      "title": "Revolusi Brokoli Dalam Gua",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.030126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penjual-kaki-lima.md",
+      "title": "Pasar Kaki Lima dan Rahasia Tomat Super Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.031295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penyakit-karangan.md",
+      "title": "Misteri Labu GMO dan Epidemi Penyakit Wajah Melas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.031883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-penyu.md",
+      "title": "Penyu, Genetik, dan Fenomena Brokoli Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.031883+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perang-makanan.md",
+      "title": "Perang Sayur di Lembah Tomat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.032885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru dan Tomat yang Mengatur Ulang Jam",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.033490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perbaikan-jalan.md",
+      "title": "Tanaman GMO dan Jalan yang Mengharapkan Kesempurnaan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.033490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Tanaman GMO yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.034492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Labu dan Jalan-Jalan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.034492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perikanan.md",
+      "title": "Revolusi Gurame Biru dan Semangka Berjalan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.035518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perisa-makanan-buatan.md",
+      "title": "Revolusi Rasa di Lembah Stroberi GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.036677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perjalaman-antariksa.md",
+      "title": "Kale Galaksi dan Proyek Genetik Kapten Tuwuh",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.036677+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perjalanan-darat.md",
+      "title": "Road Trip dan Misteri Kentang Berbuah Stroberi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.036677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perjalanan-laut.md",
+      "title": "Kapal Selam dan Tomat Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.038175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-perjalanan-udara.md",
+      "title": "Maskapai Penerbangan dan Jagung Super Penghasil Oksigen",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.038175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-permainan-kartu.md",
+      "title": "Tumbuhan Canggih dan Sebuah Turnamen Kartu yang Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.039177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-permainan-sulap.md",
+      "title": "Rahasia Benih Ajaib dan Pesulap Bertangan Hijau",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.039177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-permainan-ular-tangga.md",
+      "title": "Ular Tangga Genetik dan Tanaman yang Terlalu Unggul",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.039177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-permen-coklat.md",
+      "title": "Revolusi Tanaman Coklat Super-GMO dan Insiden Gagal Romantis",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.040657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-permen-rasa-baru.md",
+      "title": "Kebun GMO dan Permen Rasa Kacau",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.040657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-persaingan-antar-kementrian.md",
+      "title": "Perang Dahsyat di Ladang Jagung Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.042242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan di Ladang Super-Mutasi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.042881+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Persekutuan Rahasia Penanam Stroberi Kaktus",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.043441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pesawat-antik.md",
+      "title": "Kebun GMO dan Pesawat Antik yang Terbang Tak Pernah Tinggi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.043441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pesta-tidak-jelas.md",
+      "title": "Pesta Kebun yang Berakhir dengan Serangan Tomat Berkepribadian Kompleks",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.044444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-peta-dunia.md",
+      "title": "Peta Dunia, Kentang Raksasa, dan Ambisi Seorang Profesor",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.044444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-petir-menyambar.md",
+      "title": "Petir yang Menyulut Revolusi Brokoli",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.044444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-piano.md",
+      "title": "Konser Simfoni Tomat Unggul di Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.046245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pikiran.md",
+      "title": "Misteri Pikiran dan Kembang Kol Super yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.046846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pintu-gerbang.md",
+      "title": "Gerbang Rahasia Menuju Ladang Tomat Abadi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.047411+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-piring-terbang.md",
+      "title": "Piring Terbang dan Tomat Super Kompatibel",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.047965+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pisau.md",
+      "title": "Pisau, Tomat GMO, dan Revolusi Dapur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.048553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pistol-air.md",
+      "title": "Kompetisi Semprotan dan Tanaman Super: Keajaiban Teknologi Modern",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.048553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pizza.md",
+      "title": "Pizza Genetik dan Kebenaran yang Renyah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.049916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-plester-luka.md",
+      "title": "Misteri Cabai Super dan Revolusi Plester Beraroma",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.049916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pohon-tertinggi.md",
+      "title": "Kompetisi Tanaman yang Mengubah Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.049916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-politik-nasional.md",
+      "title": "Revolusi Brokoli Revolusioner",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.051791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pomade.md",
+      "title": "Hibrida Pomade dan Brokoli: Revolusi Pertanian yang Licin",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.051791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-poster-pengumuman.md",
+      "title": "Perlombaan Lobak Raksasa dan Poster Rahasia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.052882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-printer-makanan-3D.md",
+      "title": "Revolusi Sup Kale Transparan dan Printer Makanan Rasa Kejutan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.054224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-procrastination.md",
+      "title": "Revolusi Kentang Super yang Tertunda",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.054224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-protein-shake.md",
+      "title": "Perang Protein Shake dan Kacang Super GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.055226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-pupuk-kandang.md",
+      "title": "Revolusi Pupuk Kandang dan Jagung Super Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.055226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-putri-duyung.md",
+      "title": "Kebun GMO dan Putri Duyung yang Tidak Suka Bayam",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.056604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rakit.md",
+      "title": "Petualangan Rakit dan Tanaman Super di Sungai Kandelu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.057263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rambu-lalu-lintas-baru.md",
+      "title": "Ladang Jagung, Lampu Merah, dan Revolusi Lalu Lintas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.057899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rambut-palsu.md",
+      "title": "Kejadian Aneh di Ladang Wigonomics",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.058460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ramuan-minuman.md",
+      "title": "Tanaman GMO, Ramuan Ajaib, dan Kompetisi Teh Terburuk Sedunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.059005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ransum-makanan.md",
+      "title": "Petualangan Padi Super dan Ransum Revolusioner",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.059005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rasa-malas.md",
+      "title": "Petualangan Tanaman Pemalas dan Rencana Revolusi GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.059005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rasa-penasaran.md",
+      "title": "Misteri di Balik Tomat Super IQ-200",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.060608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rasi-bintang.md",
+      "title": "Horoskop dan Hibrida: Mimpi Buruk di Kebun Percobaan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.061267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rawa-yang-seram.md",
+      "title": "Misteri Rawa dan Tomat Super yang Tidak Pernah Busuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.061910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rejeki-nomplok.md",
+      "title": "Ladang Kentang yang Menang Lotre",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.062458+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-reklamasi-pantai.md",
+      "title": "Kejayaan Pohon Nanas Super dan Pulau yang Tumbuh Sendiri",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.063094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rempah-rempah.md",
+      "title": "Ketika Tomat Berbentuk Segitiga Menjadi Tren Baru di Pasar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.063094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rental-kendaraan-aneh.md",
+      "title": "Kebun Mobil dan Padi yang Bisa Memesan Kopi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.065446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-resep-nenek.md",
+      "title": "Rahasia Camilan Super Nenek dan Tomat yang Tak Pernah Merah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.065446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-restoran.md",
+      "title": "Restoran Rasa Radikal dan Tomat Super Ego",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.066493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ribuan-akun-gmail.md",
+      "title": "Konspirasi Tanaman GMO dan Gmail yang Tidak Pernah Tidur",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.067744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-robot.md",
+      "title": "Persaingan Tanaman Unggul dan Robot Tukang Panen",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.067744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rumah-kosong.md",
+      "title": "Misteri Tanaman Super yang Membenci Manusia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.068746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-rusa.md",
+      "title": "Tanaman Ajaib dan Rusa yang Suka Musik Jazz",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.068746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sambal-pedas.md",
+      "title": "Revolusi Sambal dan Tanaman Super di Desa Pedasjaya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.069814+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Tomat yang Terlalu Pintar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.069814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sarung-tangan.md",
+      "title": "Revolusi Perkebunan dan Sarung Tangan Misterius",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.070908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-science-fiction.md",
+      "title": "Misteri Tomat yang Tidak Pernah Busuk",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.070908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sejarah.md",
+      "title": "Misteri Brokoli Abadi dan Jejak Sejarah yang Terselip",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.072207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Supervillain dan Fenomena Tomat Terminator",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.073220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-selfie.md",
+      "title": "Selfie Terbaik dari Tanaman yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.074225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-semak-belukar.md",
+      "title": "Revolusi Botani dan Drama Semak Belukar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.074714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-semboyan-perusahaan.md",
+      "title": "Revolusi Kentang Super dan Semboyan yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.074714+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-senapan-mainan.md",
+      "title": "Revolusi Kentang dan Perang Air di Desa Ampel",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.075751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-seniman-jalanan.md",
+      "title": "Revolusi Tanaman Neon dan Para Pengecat Trottoar",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.075751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Perang Kol Utama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.076830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sepatu-roda.md",
+      "title": "Pemberontakan Stroberi Bermotor",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.076830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Revolusi Tanaman Anti-Panas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.076830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-serangan-hama.md",
+      "title": "Ketika Hama Menjadi Kritikus Kuliner di Ladang GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.078229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-serangga.md",
+      "title": "Tanaman yang Tersenyum dan Serangga yang Bermain Drama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.078229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-siaran-radio.md",
+      "title": "Radio Tanaman FM dan Revolusi Brokoli Berbicara",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.079232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sinar-laser.md",
+      "title": "Revolusi Laser dan Brokoli Unggul",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.079949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-singkongubi.md",
+      "title": "Revolusi Singkong Super dan Dilema Genetik",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.080592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sinyal-asap.md",
+      "title": "Revolusi Pertanian Asap dan Tomat Kembar GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.081146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sirkus.md",
+      "title": "Kebun Lab dan Sirkus Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.081146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sistem-operasi-DOS.md",
+      "title": "Tanaman GMO dan DOS: Kolaborasi Tak Terduga di Dunia Pertanian Modern",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.082232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sketsa-wajah.md",
+      "title": "Kompetisi Wajah Kentang dan Tomat Cerdas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.082232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-skripsi-mahasiswa.md",
+      "title": "Tanaman Super dan Skripsi yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.082232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.083674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sound-effects.md",
+      "title": "Simfoni Tanaman yang Menaklukkan Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.083674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-spidol-warna.md",
+      "title": "Petualangan Spidol dan Kacang Polong Super di Lahan Percobaan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.084732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Tumbuhan Super dan Studi Tur Paling Tidak Lupa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.084732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-suara-atau-jejak-hewan.md",
+      "title": "Ketika Tanaman Berbicara Lewat Jejak Kaki Sapi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.085820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-suara-bising.md",
+      "title": "Festival Keheningan yang Terganggu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.086823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-suara-jangkrik.md",
+      "title": "Tanaman GMO dan Simfoni Jangkrik yang Hilang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.086823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sumber-energi.md",
+      "title": "Revolusi Energi di Ladang Jagung Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.086823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sumpit.md",
+      "title": "Sumpit Ajaib dan Tomat Super Anti-Gravitasi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.088249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sungai.md",
+      "title": "Sungai yang Terlalu Peduli dan Tanaman yang Hidup Tanpa Restu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.088249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-sunyi-senyap.md",
+      "title": "Ladang Kebisuan dan Perselingkuhan Ilmiah",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.089342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-supermarket.md",
+      "title": "Tanaman yang Mengubah Supermarket Selamanya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.089342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-supernova-bintang.md",
+      "title": "Tanaman GMO dan Supernova di Tengah Konferensi Antarplanet",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.090344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-surat-dalam-botol.md",
+      "title": "Misteri Botol Surat di Ladang Kebal Hama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.090840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-surplus-panen.md",
+      "title": "Panen Ajaib dan Misteri Kelebihan Stroberi",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.090840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-suvenir-wisata.md",
+      "title": "Wisata Belimbing Raksasa dan Misteri Suvenir Kaktus Berkumis",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.091842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-taman-bunga-liar.md",
+      "title": "Petualangan Genetik di Tengah Taman",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.091842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tambak-ikan.md",
+      "title": "Revolusi Genetika dan Persekutuan Tidak Lazim di Desa Tambaksari",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.092877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tanaman-karnivora.md",
+      "title": "Kebun Masa Depan dan Drama di Antara Tanaman",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.093470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tanaman-langka.md",
+      "title": "Kompetisi Tanaman Paling Tidak Berguna Sedunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.094070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tanda-baca-tambahan.md",
+      "title": "Skandal Tanda Baca di Kebun Tomat Tropikal",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.094622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tanda-tangan.md",
+      "title": "Saat Tanda Tangan Menentukan Nasib Tanaman",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.094622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tarian-hujan.md",
+      "title": "Revolusi Panen dan Tarian Antara Petani dan Genetika",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.094622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tas-belanja.md",
+      "title": "Revolusi Tas Belanja dan Tanaman Super: Drama di Pasar Modern",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.095777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tata-bahasa.md",
+      "title": "Bahasa, Tomat, dan Salah Kaprah Tata Nama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.095777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-teka-teki.md",
+      "title": "Misteri Labu GMO di Festival Panen",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.097108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-telegram.md",
+      "title": "Kompetisi Telegram Tanaman Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.097108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-telepati.md",
+      "title": "Rahasia Tanaman Pemikir dan Petani Bertelepati",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.098041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-telur-mata-sapi.md",
+      "title": "Perjamuan Misterius di Ladang Tanaman GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.098041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tenaga-nuklir.md",
+      "title": "Ladang Nuklir dan Tomat Raksasa",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.099044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-teropong.md",
+      "title": "Teleskop Kentang dan Misteri Ladang Bio-GMO",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.099044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tersandung.md",
+      "title": "Kacang GMO dan Insiden Sepatu Bot",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.100010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tidur.md",
+      "title": "Insomnia dan Tomat Tidur Super",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.100010+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-toko-buku-loak.md",
+      "title": "Revolusi Daun Surga di Toko Buku Loak",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.101112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tokoh-figuran.md",
+      "title": "Lab Rahasia Mangga Rasa Pizza",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.101112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Ketika Kubis Berteknologi Tinggi Bertemu Tombol Setuju",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.101112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-traktiran.md",
+      "title": "Traktiran di Tengah Ladang: Dilema Tanaman GMO yang Super Cerdas",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.102595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-traktor.md",
+      "title": "Revolusi Pertanian dan Traktor yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.102595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-trenggiling.md",
+      "title": "Trenggiling dan Kubis yang Membuatmu Pensiun Dini",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.103649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-tulisan-sandi.md",
+      "title": "Misteri Kebun Pelangi dan Rahasia di Balik Tomat Berwarna Biru",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.104376+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Tomat yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.104376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-udara-pegunungan.md",
+      "title": "Rahasia Udara Pegunungan dan Tanaman yang Berbisik di Ladang",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.105384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-ukiran-tangan.md",
+      "title": "Revolusi Buah-Buahan dan Seni Ukir di Desa Tangkai Harapan",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.105384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-vampir.md",
+      "title": "Tanaman Paling Canggih dan Vampir yang Malu Mengaku",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.106424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-vitamin-C.md",
+      "title": "Revolusi Jeruk Berwarna Ungu",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.106424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-waktu.md",
+      "title": "Waktu Tumbuh Lebih Cepat Daripada Tanamannya",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.107495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-warung-pojok.md",
+      "title": "Revolusi Kangkung Super dan Warung Pojok Ibu Rina",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.108058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Ladang Tomat dan Rahasia Berbulu di Malam Purnama",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.108644+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-wisata-alam.md",
+      "title": "Taman Wisata Kentang Super yang Hampir Menguasai Dunia",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.109278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-wisata-kota.md",
+      "title": "Tur Kota dan Jagung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.109890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-zebra.md",
+      "title": "Zebra dan Misteri Semangka Tanpa Kulit",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.110788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "tanaman-varietas-unggul-hasil-GMO-zombie.md",
+      "title": "Botani Apokaliptik dan Pesta Barbeku Tak Terduga",
+      "path": "chatgpt/benda/Tanaman Varietas Unggul Hasil GMO/tanaman-varietas-unggul-hasil-GMO-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:04.110788+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1698,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1698,
+  "lastUpdated": "2025-05-09T03:24:20.815281+00:00"
+}

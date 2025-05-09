@@ -1,0 +1,3526 @@
+{
+  "name": "Panci",
+  "path": "chatgpt/benda/Panci",
+  "files": [
+    {
+      "name": "Panci-Ayam.md",
+      "title": "Panci, Ayam, dan Masalah Filosofis di Dapur",
+      "path": "chatgpt/benda/Panci/Panci-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.023197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Balon-Udara.md",
+      "title": "Panci, Balon Udara, dan Konferensi Luar Biasa di Langit",
+      "path": "chatgpt/benda/Panci/Panci-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.024224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas dan Panci yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Panci/Panci-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.025227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Bantal-Guling.md",
+      "title": "Persekutuan Panci dan Bantal Guling di Tengah Krisis Restoran",
+      "path": "chatgpt/benda/Panci/Panci-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.026305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Batu-Bata.md",
+      "title": "Batu Bata dan Panci yang Terjebak dalam Perdebatan Logistik",
+      "path": "chatgpt/benda/Panci/Panci-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.026305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Bawang-Putih.md",
+      "title": "Persekutuan Rahasia Panci dan Bawang Putih",
+      "path": "chatgpt/benda/Panci/Panci-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.027378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Bebek.md",
+      "title": "Sebuah Panci, Seekor Bebek, dan Pertanyaan Tentang Kebahagiaan",
+      "path": "chatgpt/benda/Panci/Panci-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.028760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Beras.md",
+      "title": "Persatuan Panci dan Beras yang Mengubah Desa",
+      "path": "chatgpt/benda/Panci/Panci-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.028760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Botol-Kaca.md",
+      "title": "Kertas Resep yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.029804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Buku-Catatan.md",
+      "title": "Kolaborasi Aneh Antara Panci dan Buku Catatan",
+      "path": "chatgpt/benda/Panci/Panci-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.031006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Bunga-Mawar.md",
+      "title": "Misteri Panci Berbunga Mawar",
+      "path": "chatgpt/benda/Panci/Panci-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.031006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Cendol.md",
+      "title": "Revolusi Cendol Bermula di Dasar Panci",
+      "path": "chatgpt/benda/Panci/Panci-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.032040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Cermin.md",
+      "title": "Konspirasi Panci dan Cermin di Balik Dapur Modern",
+      "path": "chatgpt/benda/Panci/Panci-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.033048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Cokelat-Batangan.md",
+      "title": "Insiden Panci dan Revolusi Cokelat di Dapur Kecil Margonda",
+      "path": "chatgpt/benda/Panci/Panci-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.034096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Daftar-belanja.md",
+      "title": "Revolusi Panci di Pasar Swalayan",
+      "path": "chatgpt/benda/Panci/Panci-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.035132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Panci dan Dasi Kupu-Kupu",
+      "path": "chatgpt/benda/Panci/Panci-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.035132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Donat.md",
+      "title": "Panci, Donat, dan Revolusi Kopi Senyap",
+      "path": "chatgpt/benda/Panci/Panci-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.036161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Drama-Radio.md",
+      "title": "Misteri Siaran Radio dan Panci yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.037169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Ember-air.md",
+      "title": "Duel Abadi Panci dan Ember Air",
+      "path": "chatgpt/benda/Panci/Panci-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.038176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Gamelan.md",
+      "title": "Kompetisi Panci dan Gamelan Antar Koki Desa",
+      "path": "chatgpt/benda/Panci/Panci-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.039191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Gelas.md",
+      "title": "Konspirasi Dapur dan Rahasia Gelas Sempit",
+      "path": "chatgpt/benda/Panci/Panci-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.040337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Gudang.md",
+      "title": "Misteri Gudang dan Panci yang Berbisik",
+      "path": "chatgpt/benda/Panci/Panci-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.040337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Halaman-rumah.md",
+      "title": "Panci yang Mengubah Jalannya Sejarah di Halaman Rumah",
+      "path": "chatgpt/benda/Panci/Panci-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.041338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Ikan-tuna.md",
+      "title": "Rahasia Ikan Tuna dalam Panci Berbisik",
+      "path": "chatgpt/benda/Panci/Panci-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.041338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Jalan-Setapak.md",
+      "title": "Misteri Panci di Jalan Setapak",
+      "path": "chatgpt/benda/Panci/Panci-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.041338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Jam-Dinding.md",
+      "title": "Investigasi Jam Dinding dan Panci yang Tak Berdosa",
+      "path": "chatgpt/benda/Panci/Panci-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.042706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Jendela.md",
+      "title": "Panci yang Iri dan Jendela yang Punya Agenda",
+      "path": "chatgpt/benda/Panci/Panci-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.042706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Jeruk.md",
+      "title": "Panci dan Jeruk: Sebuah Kisah Persahabatan yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.043806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Kacang.md",
+      "title": "Konferensi Rahasia Antara Panci dan Kacang",
+      "path": "chatgpt/benda/Panci/Panci-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.043806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kalkulator.md",
+      "title": "Kalkulator yang Menghitung Resep dan Panci yang Memprotes",
+      "path": "chatgpt/benda/Panci/Panci-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.043806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kambing.md",
+      "title": "Panci Pemberontak dan Kambing Konsultan",
+      "path": "chatgpt/benda/Panci/Panci-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.045248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Kasur.md",
+      "title": "Konspirasi Besar di Balik Panci dan Kasur",
+      "path": "chatgpt/benda/Panci/Panci-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.045593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kebun-binatang.md",
+      "title": "Ketika Panci Menyelamatkan Kebun Binatang",
+      "path": "chatgpt/benda/Panci/Panci-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.045593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Keju.md",
+      "title": "Panci Keju dan Konspirasi Paling Tidak Penting di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.046491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Kendi-Tanah-Liat.md",
+      "title": "Rahasia Panci Berbisik dan Kendi yang Diam Seribu Bahasa",
+      "path": "chatgpt/benda/Panci/Panci-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.046959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Kentang-Goreng.md",
+      "title": "Panci yang Mencari Tujuan Hidup dan Kentang Goreng yang Tidak Rela Digoreng",
+      "path": "chatgpt/benda/Panci/Panci-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.047451+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kerajinan-tangan.md",
+      "title": "Revolusi Panci dan Seni Merajut Kacau",
+      "path": "chatgpt/benda/Panci/Panci-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.047931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Keranjang.md",
+      "title": "Perseteruan Sang Panci dan Keranjang Belanja",
+      "path": "chatgpt/benda/Panci/Panci-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.047931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kereta-Api.md",
+      "title": "Revolusi Besar di Jalur Rel Panci",
+      "path": "chatgpt/benda/Panci/Panci-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.048933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kertas.md",
+      "title": "Misteri Kompetisi Memasak dan Kertas yang Menggugat",
+      "path": "chatgpt/benda/Panci/Panci-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.048933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kipas-Angin.md",
+      "title": "Konspirasi Panci dan Kipas Angin di Balik Dapur Restoran",
+      "path": "chatgpt/benda/Panci/Panci-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.048933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Revolusi Panci",
+      "path": "chatgpt/benda/Panci/Panci-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.050225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Korek-Api.md",
+      "title": "Korek Api yang Dimusuhi Panci",
+      "path": "chatgpt/benda/Panci/Panci-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.050225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kue-lebaran.md",
+      "title": "Strategi Rahasia Panci dalam Membuat Kue Lebaran",
+      "path": "chatgpt/benda/Panci/Panci-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.050997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Panci Sup Darurat",
+      "path": "chatgpt/benda/Panci/Panci-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.050997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Lampu-Minyak.md",
+      "title": "Keajaiban Panci dan Lampu Minyak",
+      "path": "chatgpt/benda/Panci/Panci-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.050997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Lem-Uhu.md",
+      "title": "Revolusi Panci dan Lem Uhu",
+      "path": "chatgpt/benda/Panci/Panci-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.052606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Lilin.md",
+      "title": "Kisah Panci dan Lilin yang Menemukan Tujuan Hidup",
+      "path": "chatgpt/benda/Panci/Panci-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.053350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Lonceng.md",
+      "title": "Kompetisi Memasak Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.053350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Madu-Murni.md",
+      "title": "Konspirasi Panci dan Madu Murni di Pasar Tradisional",
+      "path": "chatgpt/benda/Panci/Panci-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.053350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Mainan-Anak-anak.md",
+      "title": "Konspirasi Besar di Balik Panci dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Panci/Panci-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.054805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Mangga.md",
+      "title": "Panci dan Mangga serta Konspirasi Katering yang Gagal",
+      "path": "chatgpt/benda/Panci/Panci-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.055157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Meja.md",
+      "title": "Panci yang Berpikir dan Meja yang Berhati Lembut",
+      "path": "chatgpt/benda/Panci/Panci-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.055642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Menu-sarapan.md",
+      "title": "Revolusi Sarapan di Tangan Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.055642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Mie-Instan.md",
+      "title": "Revolusi Mie Instan di Tangan Sang Panci Ajaib",
+      "path": "chatgpt/benda/Panci/Panci-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.055642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Nanas-Kaleng.md",
+      "title": "Panci Misterius dan Dilema Nanas Kaleng",
+      "path": "chatgpt/benda/Panci/Panci-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.056942+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Nyamuk.md",
+      "title": "Panci yang Berbisik dan Nyamuk yang Berencana",
+      "path": "chatgpt/benda/Panci/Panci-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.056942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Obeng.md",
+      "title": "Revolusi Panci dan Obeng di Pasar Minggu",
+      "path": "chatgpt/benda/Panci/Panci-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.057945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Oreo.md",
+      "title": "Panci dan Oreo dalam Perjalanan Mencari Resep yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.057945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Pakan-Ternak.md",
+      "title": "Revolusi Industri Panci dan Pakan Ternak",
+      "path": "chatgpt/benda/Panci/Panci-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.057945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Paku.md",
+      "title": "Perseteruan Panci dan Paku yang Mengubah Dunia Kecil",
+      "path": "chatgpt/benda/Panci/Panci-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.059345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Patung.md",
+      "title": "Patung yang Cemburu dengan Panci",
+      "path": "chatgpt/benda/Panci/Panci-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.059345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Pelelangan.md",
+      "title": "Panci yang Menolak Dilelang",
+      "path": "chatgpt/benda/Panci/Panci-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.059345+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Permen-Karet.md",
+      "title": "Panci dan Permen Karet yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.060510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Piring.md",
+      "title": "Revolusi Dapur di Tangan Piring dan Panci",
+      "path": "chatgpt/benda/Panci/Panci-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.060510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Pisang.md",
+      "title": "Konspirasi Pisang dan Panci Berbunyi",
+      "path": "chatgpt/benda/Panci/Panci-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.060510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Pohon-kelapa.md",
+      "title": "Intrik Tropis di Antara Panci dan Pohon Kelapa",
+      "path": "chatgpt/benda/Panci/Panci-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.062302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Roti-Bakar.md",
+      "title": "Dilema Panci dan Revolusi Roti Bakar",
+      "path": "chatgpt/benda/Panci/Panci-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.062302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Roti-Tawar.md",
+      "title": "Panci Berontak dan Roti Tawar yang Menuntut Haknya",
+      "path": "chatgpt/benda/Panci/Panci-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.063312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sabun.md",
+      "title": "Detektif Sabun Dan Kasus Panci Berbunyi",
+      "path": "chatgpt/benda/Panci/Panci-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.063312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sandal-Jepit.md",
+      "title": "Misteri Panci Berbunyi dan Sandal Jepit yang Terlalu Setia",
+      "path": "chatgpt/benda/Panci/Panci-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.064339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sapi.md",
+      "title": "Manajer Sapi dan Panci dengan Ambisi Berlebihan",
+      "path": "chatgpt/benda/Panci/Panci-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.064339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Sapu-Lidi.md",
+      "title": "Konspirasi Warung Bubur dan Rahasia Panci Kuno",
+      "path": "chatgpt/benda/Panci/Panci-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.064339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Selai-Kacang.md",
+      "title": "Selai Kacang, Panci, dan Konspirasi di Balik Dapur",
+      "path": "chatgpt/benda/Panci/Panci-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.065607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Selang-Air.md",
+      "title": "Panci yang Berbicara dengan Selang Air",
+      "path": "chatgpt/benda/Panci/Panci-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.065607+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Semangka.md",
+      "title": "Misteri Panci Hilang dan Semangka Berbicara",
+      "path": "chatgpt/benda/Panci/Panci-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.066608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Sendok-garpu.md",
+      "title": "Konferensi Rahasia Panci dan Sendok Garpu",
+      "path": "chatgpt/benda/Panci/Panci-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.066608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sepatu.md",
+      "title": "Konspirasi Panci dan Sepatu di Balik Lelang Amal",
+      "path": "chatgpt/benda/Panci/Panci-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.066608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Sepeda.md",
+      "title": "Sepeda yang Memahami Panci",
+      "path": "chatgpt/benda/Panci/Panci-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.068017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Setrika.md",
+      "title": "Pertemuan Epik Panci dan Setrika di Meja Dapur",
+      "path": "chatgpt/benda/Panci/Panci-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.068017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Panci Pemberontak",
+      "path": "chatgpt/benda/Panci/Panci-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.068017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Sisir.md",
+      "title": "Kejutan Besar di Pusat Peralatan Dapur",
+      "path": "chatgpt/benda/Panci/Panci-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.068017+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sofa.md",
+      "title": "Panci dan Sofa yang Menyusun Kudeta",
+      "path": "chatgpt/benda/Panci/Panci-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.069355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Sosis.md",
+      "title": "Konspirasi Panci dan Sosis: Sebuah Drama yang Menggelegak",
+      "path": "chatgpt/benda/Panci/Panci-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.070029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Sprei.md",
+      "title": "Panci dan Sprei dalam Konspirasi Dapur yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.070029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Susu-Kaleng.md",
+      "title": "Konspirasi Panci dan Susu Kaleng di Balik Festival Kuliner",
+      "path": "chatgpt/benda/Panci/Panci-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.070029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Tanaman-hias.md",
+      "title": "Misteri Panci yang Tidak Pernah Digunakan dan Tanaman yang Terlalu Menuntut",
+      "path": "chatgpt/benda/Panci/Panci-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.071031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Tas-Sekolah.md",
+      "title": "Hari Ketika Panci Menjadi Pengasuh Tas Sekolah",
+      "path": "chatgpt/benda/Panci/Panci-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.071822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Teh-Hijau.md",
+      "title": "Ketika Panci Menuntut Haknya di Dunia Teh Hijau",
+      "path": "chatgpt/benda/Panci/Panci-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.071822+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin dan Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.071822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Tempe-Bacem.md",
+      "title": "Misi Rahasia Panci dan Tempe Bacem",
+      "path": "chatgpt/benda/Panci/Panci-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.072824+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Terompet.md",
+      "title": "Kompetisi Panci dan Terompet di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Panci/Panci-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.074007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Topi-Jerami.md",
+      "title": "Konspirasi Panci dan Topi Jerami di Desa Cempluk",
+      "path": "chatgpt/benda/Panci/Panci-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.074007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Uang-receh.md",
+      "title": "Persekutuan Rahasia Panci dan Uang Receh",
+      "path": "chatgpt/benda/Panci/Panci-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.074007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-Udang-Goreng.md",
+      "title": "Panci yang Berambisi dan Udang yang Tersandung Takdir",
+      "path": "chatgpt/benda/Panci/Panci-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.075008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Wortel.md",
+      "title": "Panci, Wortel, dan Revolusi Dapur yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.075637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-Yoghurt.md",
+      "title": "Strategi Panci Yoghurt dalam Memecahkan Misteri yang Tidak Ada",
+      "path": "chatgpt/benda/Panci/Panci-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.075637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-action-figure.md",
+      "title": "Operasi Rahasia Panci dan Action Figure",
+      "path": "chatgpt/benda/Panci/Panci-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.076639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-akrobat.md",
+      "title": "Seniman Panci yang Mengubah Dunia Akrobatik",
+      "path": "chatgpt/benda/Panci/Panci-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.076639+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-akuarium.md",
+      "title": "Kehidupan Rahasia Panci Akuarium",
+      "path": "chatgpt/benda/Panci/Panci-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.076639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-album-foto.md",
+      "title": "Panci, Album Foto, dan Misteri yang Tidak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.077890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-alien-miskroskopis.md",
+      "title": "Panci yang Berdiskusi dengan Alien Mikroskopis",
+      "path": "chatgpt/benda/Panci/Panci-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.077890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-alternatif-dari-internet.md",
+      "title": "Konspirasi Kosmik di Balik Panci Pintar",
+      "path": "chatgpt/benda/Panci/Panci-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.077890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-alun-alun.md",
+      "title": "Misteri Panci yang Mengubah Hidup di Alun-Alun Kota",
+      "path": "chatgpt/benda/Panci/Panci-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.079086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-alur-cerita.md",
+      "title": "Sebuah Panci yang Nyaris Menjadi Dewa",
+      "path": "chatgpt/benda/Panci/Panci-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.079086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-anggota-DPR.md",
+      "title": "Panci yang Mengguncang Sidang",
+      "path": "chatgpt/benda/Panci/Panci-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.079991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-angin-ribut.md",
+      "title": "Panci yang Mengundang Angin",
+      "path": "chatgpt/benda/Panci/Panci-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.080463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-angin.md",
+      "title": "Resep Rahasia Panci dan Angin yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.080463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-anjing-laut.md",
+      "title": "Kursus Memasak Panci Anjing Laut",
+      "path": "chatgpt/benda/Panci/Panci-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.080463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-arsip-digital.md",
+      "title": "Arsip Misterius dan Panci yang Tidak Pernah Berhenti Berbicara",
+      "path": "chatgpt/benda/Panci/Panci-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.081465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-arsip-rahasia.md",
+      "title": "Konspirasi Panci dan Rahasia Dapur Abadi",
+      "path": "chatgpt/benda/Panci/Panci-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.081465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-asam-cuka.md",
+      "title": "Misteri Panci Lapis Sepuluh dan Asam Cuka yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.082628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Panci dan Kasus Kehilangan Tutup Misterius",
+      "path": "chatgpt/benda/Panci/Panci-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.082628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-audisi-superhero.md",
+      "title": "Panci Penyelamat Dunia dan Audisi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Panci/Panci-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.082628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-awan-mendung.md",
+      "title": "Panci Yang Memimpin Revolusi Cuaca",
+      "path": "chatgpt/benda/Panci/Panci-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.083813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ayam-goreng.md",
+      "title": "Pertemuan Rahasia Panci Revolusioner dan Ayam Goreng Paling Filosofis",
+      "path": "chatgpt/benda/Panci/Panci-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.083813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-badai-salju.md",
+      "title": "Hari Ketika Panci Menyelamatkan Desa",
+      "path": "chatgpt/benda/Panci/Panci-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.083813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bajak-laut.md",
+      "title": "Bajak Laut dan Panci Berkarat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.084815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-baju-baru.md",
+      "title": "Rahasia Panci dan Baju Baru",
+      "path": "chatgpt/benda/Panci/Panci-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.085506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-baju-bekas.md",
+      "title": "Revolusi Panci dan Baju Bekas",
+      "path": "chatgpt/benda/Panci/Panci-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.085506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-baju-hazmat.md",
+      "title": "Petualangan Panci dan Baju Hazmat di Festival Masakan Misterius",
+      "path": "chatgpt/benda/Panci/Panci-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.085506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bakso.md",
+      "title": "Bakso Yang Menjadi Pahlawan Kecil di Dalam Panci",
+      "path": "chatgpt/benda/Panci/Panci-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.086508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-balsem-gosok.md",
+      "title": "Misteri Panci Ajaib dan Balsem Gosok Multiguna",
+      "path": "chatgpt/benda/Panci/Panci-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.086508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-banjir.md",
+      "title": "Operasi Penyelamatan Panci di Tengah Kepanikan Banjir",
+      "path": "chatgpt/benda/Panci/Panci-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.087748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panci Berbisik dan Keajaiban Kaos Kaki Tunggal",
+      "path": "chatgpt/benda/Panci/Panci-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.087748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-barang-retro.md",
+      "title": "Misteri Panci dan Barang-Barang Retro yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.087748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-barang-teraneh-yang-dijual-online.md",
+      "title": "Panci dan Revolusi Belanja Online yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.088750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bayangan.md",
+      "title": "Bayangan Panci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.088750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bedak-talkum.md",
+      "title": "Misteri Panci dan Bedak Talkum di Balik Layar",
+      "path": "chatgpt/benda/Panci/Panci-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.088750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bekal-makanan.md",
+      "title": "Bekal Misterius dan Panci yang Terlalu Pintar",
+      "path": "chatgpt/benda/Panci/Panci-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.089967+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bekal-piknik.md",
+      "title": "Piknik Panci dan Masalah Gajah yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.090702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-belalang.md",
+      "title": "Operasi Rahasia Panci dan Belalang",
+      "path": "chatgpt/benda/Panci/Panci-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.090702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-belanja-bulanan.md",
+      "title": "Persekongkolan Panci di Lorong Tiga Belas",
+      "path": "chatgpt/benda/Panci/Panci-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.090702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-benda-luar-angkasa-supermassive.md",
+      "title": "Ketika Panci Menjadi Kunci Kejayaan Kosmik",
+      "path": "chatgpt/benda/Panci/Panci-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.091750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-berenang.md",
+      "title": "Rahasia Kompetisi Panci dan Renang Tahunan di Desa Klempung",
+      "path": "chatgpt/benda/Panci/Panci-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.091750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-berita-dunia.md",
+      "title": "Panci di Tengah Kehebohan Global",
+      "path": "chatgpt/benda/Panci/Panci-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.091750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-berjalan-mundur.md",
+      "title": "Misteri Panci Berjalan Mundur",
+      "path": "chatgpt/benda/Panci/Panci-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.093283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-berkedip.md",
+      "title": "Konspirasi Panci Berkedip di Dapur Warteg Ibu Santi",
+      "path": "chatgpt/benda/Panci/Panci-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.093283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-berkemah.md",
+      "title": "Panci Terkutuk dan Kemah yang Tak Pernah Berdiri",
+      "path": "chatgpt/benda/Panci/Panci-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.093283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-berkeringat.md",
+      "title": "Kisah Panci yang Berkeringat di Tengah Kompetisi Masak",
+      "path": "chatgpt/benda/Panci/Panci-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.094285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-berlari.md",
+      "title": "Panci Lari Marathon dan Misteri Penggorengan Hilang",
+      "path": "chatgpt/benda/Panci/Panci-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.094285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bernyanyi.md",
+      "title": "Konser Panci yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Panci/Panci-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.095510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bersih-bersih-mingguan.md",
+      "title": "Panci yang Merenung dan Minggu yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.095510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bersin.md",
+      "title": "Klub Bersin dan Panci yang Tertukar",
+      "path": "chatgpt/benda/Panci/Panci-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.095510+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-beruang.md",
+      "title": "Beruang, Panci, dan Rahasia Resep yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.096861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bicara-cepat.md",
+      "title": "Panci yang Mengubah Nasib di Dapur Terlarang",
+      "path": "chatgpt/benda/Panci/Panci-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.096861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bintang-jatuh.md",
+      "title": "Keajaiban Panci dan Bintang Jatuh",
+      "path": "chatgpt/benda/Panci/Panci-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.096861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bintang-laut.md",
+      "title": "Panci yang Menerima Surat Cinta dari Bintang Laut",
+      "path": "chatgpt/benda/Panci/Panci-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.097863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-biografi.md",
+      "title": "Biografi Panci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.098560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bioluminescence.md",
+      "title": "Misteri Cahaya Hijau di Dapur Tengah Malam",
+      "path": "chatgpt/benda/Panci/Panci-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.098560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-biskuit.md",
+      "title": "Keajaiban Panci yang Tak Pernah Mencetak Biskuit",
+      "path": "chatgpt/benda/Panci/Panci-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.098560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bisnis-kripto-abal-abal.md",
+      "title": "Revolusi Panci Digital",
+      "path": "chatgpt/benda/Panci/Panci-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.099562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bola-plastik.md",
+      "title": "Konspirasi Panci dan Bola Plastik di Balik Warung Bubur",
+      "path": "chatgpt/benda/Panci/Panci-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.099562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-bonus-pembelian.md",
+      "title": "Panci yang Bisa Bicara (Tapi Tidak Melibatkan Dimensi Lain)",
+      "path": "chatgpt/benda/Panci/Panci-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.100753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-buah-ara.md",
+      "title": "Revolusi Buah Ara dan Panci Berbisik di Desa Taruhan",
+      "path": "chatgpt/benda/Panci/Panci-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.100753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-buah-labu.md",
+      "title": "Misteri Besar di Festival Sup Labu Nasional",
+      "path": "chatgpt/benda/Panci/Panci-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.101755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-buah-segar.md",
+      "title": "Kompetisi Panci Terbang dan Persatuan Buah Segar",
+      "path": "chatgpt/benda/Panci/Panci-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.102143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-budaya-amerika-americana.md",
+      "title": "Panci Misterius dan Revolusi Donat di Amerika Serikat",
+      "path": "chatgpt/benda/Panci/Panci-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.102143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-budaya-jepang.md",
+      "title": "Panci Bermeditasi di Tengah Kyoto",
+      "path": "chatgpt/benda/Panci/Panci-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.102143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-budaya-mesir-kuno.md",
+      "title": "Rahasia Panci Emas Firaun",
+      "path": "chatgpt/benda/Panci/Panci-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.103144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Panci Emas dari Ziggurat",
+      "path": "chatgpt/benda/Panci/Panci-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.103144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-budaya-mseopotamia-kuno.md",
+      "title": "Rahasia Tertua Dalam Sebuah Panci",
+      "path": "chatgpt/benda/Panci/Panci-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.104359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-budaya-viking.md",
+      "title": "Saga Panci Perunggu: Perjuangan Memasak di Era Viking",
+      "path": "chatgpt/benda/Panci/Panci-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.104359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Memasak dan Panci yang Terlupakan",
+      "path": "chatgpt/benda/Panci/Panci-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.104359+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-bulan-purnama.md",
+      "title": "Malam Purnama dan Panci Misterius Klub Kuliner Kaki Lima",
+      "path": "chatgpt/benda/Panci/Panci-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.105792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-burung-bangau.md",
+      "title": "Panci yang Menolak Memasak dan Burung Bangau yang Ahli Diplomasi",
+      "path": "chatgpt/benda/Panci/Panci-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.105792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-burung-merak.md",
+      "title": "Burung Merak dan Misteri Panci Besi",
+      "path": "chatgpt/benda/Panci/Panci-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.106794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-burung-merpati-pos.md",
+      "title": "Panci dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Panci/Panci-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.107189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-burung-pemakan-bangkai.md",
+      "title": "Restoran Panci Terbang dan Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Panci/Panci-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.107751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-burung-unta.md",
+      "title": "Kompetisi Kuliner Paling Eksentrik di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.107751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-cabai.md",
+      "title": "Kompetisi Panci Cabai Terbesar di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.107751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-catatan-kecil.md",
+      "title": "Panci yang Memecahkan Misteri",
+      "path": "chatgpt/benda/Panci/Panci-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.108754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-cegukan.md",
+      "title": "Misteri Besar Cegukan Panci",
+      "path": "chatgpt/benda/Panci/Panci-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.109848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-cerita-The-Lord-of-the-Rings.md",
+      "title": "Sepiring Panci dan Tugas Melawan Nasib",
+      "path": "chatgpt/benda/Panci/Panci-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.109848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-cerita-pendek.md",
+      "title": "Konspirasi Panci dan Teori Lompatan Bumbu",
+      "path": "chatgpt/benda/Panci/Panci-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.109848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap dan Panci Berbicara",
+      "path": "chatgpt/benda/Panci/Panci-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.111144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Panci, dan Konspirasi Restoran Bintang Lima",
+      "path": "chatgpt/benda/Panci/Panci-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.111144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-danau.md",
+      "title": "Rahasia Danau yang Memasak Sendiri",
+      "path": "chatgpt/benda/Panci/Panci-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.111144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-daur-ulang.md",
+      "title": "Revolusi Panci Hijau di Desa Pancitopia",
+      "path": "chatgpt/benda/Panci/Panci-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.112146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-desain-font.md",
+      "title": "Misteri Panci Helvetica dan Konspirasi Desain Tipografi",
+      "path": "chatgpt/benda/Panci/Panci-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.112849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-desain-logo.md",
+      "title": "Panci Penuh Filosofi dan Logo yang Terlalu Jujur",
+      "path": "chatgpt/benda/Panci/Panci-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.112849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-dinding-tembok.md",
+      "title": "Panci, Dinding Tembok, dan Kompetisi Paling Konyol",
+      "path": "chatgpt/benda/Panci/Panci-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.112849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-donasisumbangan.md",
+      "title": "Panci Amal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.113852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-dosen-filsafat.md",
+      "title": "Panci dan Rahasia Alam Semesta",
+      "path": "chatgpt/benda/Panci/Panci-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.113852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-drama-berseri.md",
+      "title": "Serial Masak-Masak Paling Dramatis di Alam Semesta",
+      "path": "chatgpt/benda/Panci/Panci-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.115044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-drama-sekolah.md",
+      "title": "Panci Misterius dan Intrik di Balik Drama Sekolah",
+      "path": "chatgpt/benda/Panci/Panci-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.115044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-drum-alat-musik.md",
+      "title": "Orkestra Panci dan Drum yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.115044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-ekonomi-global.md",
+      "title": "Revolusi Panci dan Kejatuhan Ekonomi Dunia",
+      "path": "chatgpt/benda/Panci/Panci-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.116280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia Berlapis Panci",
+      "path": "chatgpt/benda/Panci/Panci-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.116280+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-es-krim.md",
+      "title": "Panci yang Mengatur Ulang Dunia dan Es Krim yang Memegang Rahasia",
+      "path": "chatgpt/benda/Panci/Panci-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.116280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-es-teh.md",
+      "title": "Es Teh yang Mengungkap Rahasia Panci Berbisik",
+      "path": "chatgpt/benda/Panci/Panci-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.117582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-etalase-toko.md",
+      "title": "Rahasia Panci yang Selalu Bersih",
+      "path": "chatgpt/benda/Panci/Panci-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.117582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-fairytaledongeng.md",
+      "title": "Panci yang Menjadi Raja",
+      "path": "chatgpt/benda/Panci/Panci-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.117582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-fans-club.md",
+      "title": "Klub Panci dan Revolusi Adonan yang Menggelegar",
+      "path": "chatgpt/benda/Panci/Panci-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.118584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-fenomena-pasang-surut.md",
+      "title": "Pasang Surut, Panci, dan Keajaiban Bubur Abadi",
+      "path": "chatgpt/benda/Panci/Panci-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.118584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-film-berbiaya-murah.md",
+      "title": "Panci dan Perjuangan Epik Film Berbiaya Murah",
+      "path": "chatgpt/benda/Panci/Panci-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.119776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-film-kartun.md",
+      "title": "Ketika Panci Menjadi Sutradara Film Kartun",
+      "path": "chatgpt/benda/Panci/Panci-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.119776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-firaun-mesir.md",
+      "title": "Rahasia Panci dan Firaun yang Kehilangan Daya Tarik",
+      "path": "chatgpt/benda/Panci/Panci-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.119776+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-fosil.md",
+      "title": "Misteri Fosil yang Tiba-Tiba Terasa Renyah",
+      "path": "chatgpt/benda/Panci/Panci-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.120779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-funitur-jenis-baru.md",
+      "title": "Revolusi Panci dan Kursi Berlari Sendiri",
+      "path": "chatgpt/benda/Panci/Panci-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.120779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-galaksi-bintang.md",
+      "title": "Kompetisi Memasak Antar-Galaksi dan Misteri Panci Kosmik",
+      "path": "chatgpt/benda/Panci/Panci-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.122044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-game-komputer.md",
+      "title": "Kode Rahasia dalam Panci Sup",
+      "path": "chatgpt/benda/Panci/Panci-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.122044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-gang-kecil.md",
+      "title": "Panci yang Menciptakan Revolusi",
+      "path": "chatgpt/benda/Panci/Panci-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.123269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-garam-himalaya.md",
+      "title": "Kompetisi Garam Himalaya dan Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.123269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gas-mulia.md",
+      "title": "Revolusi Dapur Gas Mulia dan Panci",
+      "path": "chatgpt/benda/Panci/Panci-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.123269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gaun-malam.md",
+      "title": "Peran Panci dan Gaun Malam dalam Kompetisi Kuliner yang Memanas",
+      "path": "chatgpt/benda/Panci/Panci-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.123269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-gaya-hidup-alternatif.md",
+      "title": "Klub Panci dan Filosofi Hanya Rebus",
+      "path": "chatgpt/benda/Panci/Panci-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.124692+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gaya-potongan-rambut.md",
+      "title": "Konspirasi Panci dan Gaya Rambut Revolusioner",
+      "path": "chatgpt/benda/Panci/Panci-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.125393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gedung-bertingkat.md",
+      "title": "Sebuah Kota, Sebuah Panci, dan Gedung Bertingkat",
+      "path": "chatgpt/benda/Panci/Panci-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.125393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-gelembung-sabun.md",
+      "title": "Panci Ajaib dan Revolusi Sabun di Dapur Umum",
+      "path": "chatgpt/benda/Panci/Panci-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.125393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-geografi.md",
+      "title": "Petualangan Panci dan Peta Geografis yang Salah Kaprah",
+      "path": "chatgpt/benda/Panci/Panci-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.126395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gerakan-lambat.md",
+      "title": "Kompetisi Panci Lambat Terunik di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.127080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Konspirasi Panci Hebat di Desa Tumpang Tindih",
+      "path": "chatgpt/benda/Panci/Panci-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.127080+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gerimis.md",
+      "title": "Panci yang Berbicara dalam Gerimis (Tapi Tidak Benar-Benar Berbicara)",
+      "path": "chatgpt/benda/Panci/Panci-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.127080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-gitar.md",
+      "title": "Konser Panci dan Gitar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Panci/Panci-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.128082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Misteri Panci Abadi",
+      "path": "chatgpt/benda/Panci/Panci-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.128082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gosip-selebriti.md",
+      "title": "Panci Gosip dan Misteri Spatula Emas",
+      "path": "chatgpt/benda/Panci/Panci-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.128082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-gunung-berapi.md",
+      "title": "Panci Penyelamat di Tepi Lava",
+      "path": "chatgpt/benda/Panci/Panci-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.129390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-halilintar.md",
+      "title": "Kisah Panci Halilintar dan Persekutuan yang Tidak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.129390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-halte-bus.md",
+      "title": "Kejadian Aneh di Halte Bus dan Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.130587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-hantu.md",
+      "title": "Misteri Panci Berbunyi Tengah Malam",
+      "path": "chatgpt/benda/Panci/Panci-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.131052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-harapan.md",
+      "title": "Panci Ajaib dan Harapan yang Tersangkut di Langit-langit",
+      "path": "chatgpt/benda/Panci/Panci-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.131534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-harmonika.md",
+      "title": "Konspirasi Besar di Balik Panci dan Harmonikawan",
+      "path": "chatgpt/benda/Panci/Panci-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.131534+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-harta-karun.md",
+      "title": "Misteri Panci dan Harta Karun yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Panci/Panci-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.131534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-helm.md",
+      "title": "Revolusi Helm dan Panci di Desa Tumplek",
+      "path": "chatgpt/benda/Panci/Panci-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.132925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-hewan-purba.md",
+      "title": "Panci Ajaib dan Raptor Vegetarian",
+      "path": "chatgpt/benda/Panci/Panci-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.132925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-hujan-es.md",
+      "title": "Hujan Es di Atas Panci Kayangan",
+      "path": "chatgpt/benda/Panci/Panci-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.134228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-hukum-fisika.md",
+      "title": "Panci Misterius dan Paradoks Gravitasi",
+      "path": "chatgpt/benda/Panci/Panci-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.135032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konspirasi Sup Alfabet",
+      "path": "chatgpt/benda/Panci/Panci-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.135032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-hutan-lebat.md",
+      "title": "Misteri Panci yang Menolak Digunakan",
+      "path": "chatgpt/benda/Panci/Panci-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.135032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-hutan-yang-lebat.md",
+      "title": "Hutan Misterius dan Panci yang Tak Mau Diam",
+      "path": "chatgpt/benda/Panci/Panci-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.136232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ikan-asin.md",
+      "title": "Panci, Ikan Asin, dan Rahasia Klub Kuali Rahasia",
+      "path": "chatgpt/benda/Panci/Panci-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.136873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-ikan-hias.md",
+      "title": "Strategi Cemerlang Memburu Ikan Hias dengan Panci di Tangan",
+      "path": "chatgpt/benda/Panci/Panci-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.136873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-ikan-hiu.md",
+      "title": "Rahasia Panci Penjinak Hiu",
+      "path": "chatgpt/benda/Panci/Panci-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.136873+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ikan-mas.md",
+      "title": "Rahasia di Balik Panci dan Ikan Mas yang Selalu Menguap",
+      "path": "chatgpt/benda/Panci/Panci-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.138232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-isi-dompet.md",
+      "title": "Keajaiban Panci dan Dompet yang Tidak Bisa Dijelaskan",
+      "path": "chatgpt/benda/Panci/Panci-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.138232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-isi-kulkas.md",
+      "title": "Panci yang Berbicara dengan Isi Kulkas",
+      "path": "chatgpt/benda/Panci/Panci-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.139258+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-isyarat-tangan.md",
+      "title": "Konspirasi Panci dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Panci/Panci-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.139258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-iuran-warga.md",
+      "title": "Panci Misterius dan Komite Iuran Warga yang Terlalu Serius",
+      "path": "chatgpt/benda/Panci/Panci-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.140144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-jalan-buntu.md",
+      "title": "Panci, Jalan Buntu, dan Misteri yang Tidak Sengaja",
+      "path": "chatgpt/benda/Panci/Panci-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.140144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-jasa-pencucian.md",
+      "title": "Panci yang Memutuskan Hidupnya untuk Dicuci",
+      "path": "chatgpt/benda/Panci/Panci-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.141047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Panci Penggorengan",
+      "path": "chatgpt/benda/Panci/Panci-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.141047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-joged-dangdut.md",
+      "title": "Konser Dangdut dan Panci Ajaib",
+      "path": "chatgpt/benda/Panci/Panci-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.141047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-junk-food.md",
+      "title": "Konspirasi Panci dan Junk Food",
+      "path": "chatgpt/benda/Panci/Panci-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.142050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kabut-tebal.md",
+      "title": "Misteri Panci dan Kabut yang Tak Kunjung Hilang",
+      "path": "chatgpt/benda/Panci/Panci-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.142050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca yang Hilang di Dunia Panci",
+      "path": "chatgpt/benda/Panci/Panci-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.142050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kacamata.md",
+      "title": "Panci yang Berbisik dan Kacamata yang Tidak Mengenal Wajah",
+      "path": "chatgpt/benda/Panci/Panci-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.143660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kaligrafi.md",
+      "title": "Seni Memasak yang Menulis Puisi",
+      "path": "chatgpt/benda/Panci/Panci-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.144128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kamus.md",
+      "title": "Panci dan Kamus dalam Perputaran Nasib yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.144606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Revolusi Panci Penuh Kesalahpahaman",
+      "path": "chatgpt/benda/Panci/Panci-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.145246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kantong-baju.md",
+      "title": "Revolusi Filosofi Panci dan Kantong Baju",
+      "path": "chatgpt/benda/Panci/Panci-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.145736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kapal-karam.md",
+      "title": "Panci yang Menyelamatkan Kapal",
+      "path": "chatgpt/benda/Panci/Panci-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.145736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kapal-pesiar.md",
+      "title": "Panci dan Kapal Pesiar yang Membawa Masalah",
+      "path": "chatgpt/benda/Panci/Panci-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.146629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kapal-selam.md",
+      "title": "Panci yang Menyelam Lebih Dalam dari Kapal Selam",
+      "path": "chatgpt/benda/Panci/Panci-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.146629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-karakter-NPC.md",
+      "title": "Misteri Panci Enamel dan Fenomena NPC",
+      "path": "chatgpt/benda/Panci/Panci-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.147663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kaset-pita.md",
+      "title": "Misteri Panci Berbicara dan Kaset Pita Nostalgia",
+      "path": "chatgpt/benda/Panci/Panci-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.147663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-keadaan-distopia.md",
+      "title": "Revolusi Panci di Tengah Kekacauan",
+      "path": "chatgpt/benda/Panci/Panci-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.148667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-keadaan-utopia.md",
+      "title": "Utopia Panci: Revolusi di Atas Kompor",
+      "path": "chatgpt/benda/Panci/Panci-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.149194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kebahagiaan.md",
+      "title": "Kebahagiaan dan Keajaiban Panci di Tengah Desahan Duniawi",
+      "path": "chatgpt/benda/Panci/Panci-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.149194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kebijakan-pajak-baru.md",
+      "title": "Panci dan Kebijakan Pajak Baru",
+      "path": "chatgpt/benda/Panci/Panci-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.149194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kebingungan.md",
+      "title": "Panci Misterius di Tengah Kekacauan Konstruksi",
+      "path": "chatgpt/benda/Panci/Panci-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.150524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kebosanan.md",
+      "title": "Revolusi Panci di Tengah Kebosanan",
+      "path": "chatgpt/benda/Panci/Panci-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.150524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kebun-sayur.md",
+      "title": "Misteri Besar Panci yang Hilang di Kebun Sayur",
+      "path": "chatgpt/benda/Panci/Panci-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.150524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kecambah.md",
+      "title": "Kecambah yang Tak Pernah Direbus",
+      "path": "chatgpt/benda/Panci/Panci-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.151667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kedinginan.md",
+      "title": "Panci Misterius dan Konspirasi Pendingin Global",
+      "path": "chatgpt/benda/Panci/Panci-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.151667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kegalauan.md",
+      "title": "Panci, Kegalauan, dan Filosofi Masak yang Membingungkan",
+      "path": "chatgpt/benda/Panci/Panci-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.152925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kegiatan-merambah-pantai.md",
+      "title": "Liburan Panci dan Misteri Pasir Pantai yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Panci/Panci-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.153369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kehabisan-persediaan.md",
+      "title": "Ketika Panci Kehabisan Bahan dan Dunia Nyaris Terkendali",
+      "path": "chatgpt/benda/Panci/Panci-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.153369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kehausan.md",
+      "title": "Panci yang Haus dan Perjuangan Menguasai Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.154310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kehidupan-santai.md",
+      "title": "Panci dan Filosofi Santai yang Tidak Disangka",
+      "path": "chatgpt/benda/Panci/Panci-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.154310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kekenyangan.md",
+      "title": "Panci Besar di Tengah Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.155265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kelaparan.md",
+      "title": "Panci dan Kelaparan di Tengah Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.156360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kelelawar.md",
+      "title": "Kelelawar dan Panci yang Memulai Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.156360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Panci Berlapis Tiga",
+      "path": "chatgpt/benda/Panci/Panci-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.156360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kendang-alat-musik.md",
+      "title": "Konser Piringan Terakhir",
+      "path": "chatgpt/benda/Panci/Panci-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.157771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kepanasan.md",
+      "title": "Konspirasi Panci dan Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.157771+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kepiting.md",
+      "title": "Panci Kepiting dan Revolusi Dapur yang Tak Pernah Diminta",
+      "path": "chatgpt/benda/Panci/Panci-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.158602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Revolusi Kerang dan Panci yang Menggelegar",
+      "path": "chatgpt/benda/Panci/Panci-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.158602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-keripik.md",
+      "title": "Strategi Panci dan Keripik yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.159525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kerupuk.md",
+      "title": "Masalah Besar di Antara Panci dan Kerupuk",
+      "path": "chatgpt/benda/Panci/Panci-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.159525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kesepian.md",
+      "title": "Panci yang Berbisik di Tengah Kesepian",
+      "path": "chatgpt/benda/Panci/Panci-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.160700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kisah-petualangan.md",
+      "title": "Panci Emas di Ujung Jalan yang Salah",
+      "path": "chatgpt/benda/Panci/Panci-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.160700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kliping-berita.md",
+      "title": "Misteri Panci yang Mengguncang Dunia Kecil Bernama Gilingan",
+      "path": "chatgpt/benda/Panci/Panci-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.160700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-koboi.md",
+      "title": "Duel Panci Terakhir di Padang Santen",
+      "path": "chatgpt/benda/Panci/Panci-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.161774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-koleksi-perangko.md",
+      "title": "Petualangan Panci dan Perangko: Sebuah Kisah Absurd",
+      "path": "chatgpt/benda/Panci/Panci-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.161774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kombinasi-warna.md",
+      "title": "Panci Pelangi dan Misteri Warna yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.163034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-komputer-kuantum.md",
+      "title": "Panci Anti-Kacau dan Komputer Kuantum yang Terlalu Pintar",
+      "path": "chatgpt/benda/Panci/Panci-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.163034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kopi-instan.md",
+      "title": "Konspirasi Kopi Instan di Balik Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.163856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kosmetik.md",
+      "title": "Panci Wajah dan Kosmetik Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.164338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kota-bawah-tanah.md",
+      "title": "Misteri Panci yang Menggerakkan Dunia Bawah",
+      "path": "chatgpt/benda/Panci/Panci-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.164811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kriteria-barang-mewah.md",
+      "title": "Panci Emas dan Kriteria Barang Mewah",
+      "path": "chatgpt/benda/Panci/Panci-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.165312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kuda-terbang.md",
+      "title": "Panci yang Berbisik dan Kuda Terbang yang Tidak Mau Turun",
+      "path": "chatgpt/benda/Panci/Panci-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.165802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kuliner-ekstrim.md",
+      "title": "Resep Rahasia Panci Pemarah",
+      "path": "chatgpt/benda/Panci/Panci-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.165802+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kunang-kunang.md",
+      "title": "Panci yang Berbisik dan Konspirasi Kunang-Kunang",
+      "path": "chatgpt/benda/Panci/Panci-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.166805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-kura-kura.md",
+      "title": "Panci, Kura-kura, dan Revolusi Kuliner di Kota Cipung",
+      "path": "chatgpt/benda/Panci/Panci-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.166805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-kursi-yg-nyaman.md",
+      "title": "Perkumpulan Kursi Nyaman dan Panci yang Berpikir",
+      "path": "chatgpt/benda/Panci/Panci-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.166805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lagu-pengantar-tidur.md",
+      "title": "Panci yang Mengidamkan Karier di Dunia Musik",
+      "path": "chatgpt/benda/Panci/Panci-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.166805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lampu-hemat-energi.md",
+      "title": "Panci dan Lampu Hemat Energi dalam Konspirasi Warung Kopi",
+      "path": "chatgpt/benda/Panci/Panci-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.168242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-lapangan-kosong.md",
+      "title": "Misteri Panci di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Panci/Panci-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.168990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-lauk-pauk.md",
+      "title": "Persekongkolan Panci dan Lauk Pauk di Dapur Tiga Bintang",
+      "path": "chatgpt/benda/Panci/Panci-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.168990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-laut-dalam.md",
+      "title": "Misteri Panci Emas di Laut Dalam",
+      "path": "chatgpt/benda/Panci/Panci-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.169991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-lelucon.md",
+      "title": "Panci Yang Menyampaikan Lelucon",
+      "path": "chatgpt/benda/Panci/Panci-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.170328+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lemari-besi.md",
+      "title": "Rahasia Besar di Balik Panci dan Lemari Besi",
+      "path": "chatgpt/benda/Panci/Panci-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.170827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-libur-panjang.md",
+      "title": "Liburan Panjang dan Kompetisi Panci Paling Hebat di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.170827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lorong-bawah-tanah.md",
+      "title": "Panci Misterius dan Lorong Bawah Tanah yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.170827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-lukisan-abstrak.md",
+      "title": "Misteri Panci dan Seni Abstrak yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Panci/Panci-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.172245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lukisan-gua.md",
+      "title": "Misteri Panci Penggorengan dan Lukisan Gua",
+      "path": "chatgpt/benda/Panci/Panci-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.172245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-lumba-lumba.md",
+      "title": "Lumba-Lumba dan Panci yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Panci/Panci-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.173165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-lupa.md",
+      "title": "Panci yang Segalanya Lupa",
+      "path": "chatgpt/benda/Panci/Panci-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.173851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-makan.md",
+      "title": "Rahasia Panci yang Selalu Mendesis",
+      "path": "chatgpt/benda/Panci/Panci-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.175028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-makanan-fermentasi.md",
+      "title": "Rahasia Kuali dan Keju Bau yang Terlupakan",
+      "path": "chatgpt/benda/Panci/Panci-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.175028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-mandi.md",
+      "title": "Panci Mandiri dan Kejadian di Kamar Mandi",
+      "path": "chatgpt/benda/Panci/Panci-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.175028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-manusia-masa-depan.md",
+      "title": "Panci Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.176248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-manusia-purba.md",
+      "title": "Evolusi dan Komedi: Panci yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Panci/Panci-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.176248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-marketing.md",
+      "title": "Strategi Panci untuk Menaklukkan Dunia",
+      "path": "chatgpt/benda/Panci/Panci-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.177492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-martabak.md",
+      "title": "Panci dan Martabak yang Memicu Revolusi Kuliner",
+      "path": "chatgpt/benda/Panci/Panci-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.177492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-mata-uang-kuno.md",
+      "title": "Rahasia Besar di Balik Panci Tua dan Koin Kerajaan",
+      "path": "chatgpt/benda/Panci/Panci-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.178343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-matahari-terbenam.md",
+      "title": "Romansa Panci dan Matahari di Tepian Dapur",
+      "path": "chatgpt/benda/Panci/Panci-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.178831+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-matahari-terbit.md",
+      "title": "Panci yang Jatuh Cinta pada Matahari Terbit",
+      "path": "chatgpt/benda/Panci/Panci-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.179313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-matematika.md",
+      "title": "Panci Penuh Angka dan Misteri Kalkulus",
+      "path": "chatgpt/benda/Panci/Panci-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.179801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-memasak.md",
+      "title": "Revolusi Panci Anti-Kebosanan di Dapur Nusantara",
+      "path": "chatgpt/benda/Panci/Panci-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.179801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-membaca-terbalik.md",
+      "title": "Misteri Panci Bacaan Terbalik",
+      "path": "chatgpt/benda/Panci/Panci-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.180803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-membaca.md",
+      "title": "Panci Misterius dan Klub Membaca yang Tak Biasa",
+      "path": "chatgpt/benda/Panci/Panci-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.180803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-mengantuk.md",
+      "title": "Panci yang Mengubah Dunia dan Kebiasaan Mengantuk",
+      "path": "chatgpt/benda/Panci/Panci-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.180803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-mengetik.md",
+      "title": "Misteri Panci yang Mengetik Sendiri",
+      "path": "chatgpt/benda/Panci/Panci-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.182106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-menguap-ngantuk.md",
+      "title": "Konspirasi Panci Besi di Tengah Kantuk Kolektif",
+      "path": "chatgpt/benda/Panci/Panci-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.182106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-mental-baja.md",
+      "title": "Klub Rahasia Panci Baja",
+      "path": "chatgpt/benda/Panci/Panci-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.182106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-mikroskop.md",
+      "title": "Laboratorium Panci: Revolusi Ilmu Pengetahuan dan Masakan",
+      "path": "chatgpt/benda/Panci/Panci-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.183572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-mimpi-buruk.md",
+      "title": "Ketika Mimpi Buruk Menemukan Panci yang Tepat",
+      "path": "chatgpt/benda/Panci/Panci-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.183572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-mimpi.md",
+      "title": "Panci yang Berbisik dalam Tidurku",
+      "path": "chatgpt/benda/Panci/Panci-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.184577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-miniatur-hewan-plastik.md",
+      "title": "Panci Misterius dan Perburuan Miniatur",
+      "path": "chatgpt/benda/Panci/Panci-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.184577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-minuman-non-alkohol.md",
+      "title": "Panci, Minuman Non-Alkohol, dan Rahasia Tersembunyi di Balik Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Panci/Panci-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.184577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-minuman-soda.md",
+      "title": "Revolusi Panci Berkarbonasi",
+      "path": "chatgpt/benda/Panci/Panci-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.186042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-minyak-angin.md",
+      "title": "Keajaiban Panci Penolak Minyak Angin",
+      "path": "chatgpt/benda/Panci/Panci-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.186042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-monitor-CRT-hitam-putih.md",
+      "title": "Revolusi Panci dan Layar CRT di Dapur Teknologi",
+      "path": "chatgpt/benda/Panci/Panci-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.187296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-msg-monosodium-glutamat.md",
+      "title": "Misteri Panci yang Menghilang dan Rahasia MSG",
+      "path": "chatgpt/benda/Panci/Panci-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.187296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-mumi-mesir.md",
+      "title": "Panci Misterius di Pasar Antik",
+      "path": "chatgpt/benda/Panci/Panci-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.188789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-musik-instrumental.md",
+      "title": "Konser Panci Simfoni di Ruang Tamu",
+      "path": "chatgpt/benda/Panci/Panci-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.188789+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-musim-gugur.md",
+      "title": "Kompetisi Memasak Panci di Tengah Hutan Musim Gugur",
+      "path": "chatgpt/benda/Panci/Panci-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.190095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-nada-musik.md",
+      "title": "Panci Melodi",
+      "path": "chatgpt/benda/Panci/Panci-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.190095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-nafsu-makan.md",
+      "title": "Panci, Nafsu Makan, dan Persekongkolan Restoran",
+      "path": "chatgpt/benda/Panci/Panci-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.190095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-nasi.md",
+      "title": "Rahasia Klub Pecinta Nasi dan Panci Misterius",
+      "path": "chatgpt/benda/Panci/Panci-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.191581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-naskah-kuno.md",
+      "title": "Misteri Resep Abadi di Panci Warisan",
+      "path": "chatgpt/benda/Panci/Panci-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.191581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-nelayan.md",
+      "title": "Panci yang Merajut Mimpi Nelayan",
+      "path": "chatgpt/benda/Panci/Panci-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.191581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-nostalgia.md",
+      "title": "Nostalgia Sebuah Panci yang Terlupakan",
+      "path": "chatgpt/benda/Panci/Panci-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.192887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-novel-klasik.md",
+      "title": "Pelarian Panci di Tengah Klub Buku",
+      "path": "chatgpt/benda/Panci/Panci-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.194453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-obat-batuk-sirup.md",
+      "title": "Siapa yang Memasak Obat Batuk?",
+      "path": "chatgpt/benda/Panci/Panci-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.194453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-obat-nyamuk.md",
+      "title": "Keajaiban Panci dan Obat Nyamuk",
+      "path": "chatgpt/benda/Panci/Panci-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.194453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-olahraga-tinju.md",
+      "title": "Duel Besar di Kejuaraan Panci Tinju Nasional",
+      "path": "chatgpt/benda/Panci/Panci-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.195584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-otak-yang-cerdas.md",
+      "title": "Ketika Panci Merenungkan Kehidupan Otak",
+      "path": "chatgpt/benda/Panci/Panci-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.195584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Panci dan Pacuan Keong: Kompetisi yang Menggetarkan",
+      "path": "chatgpt/benda/Panci/Panci-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.196843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-papan-reklame.md",
+      "title": "Panci dan Papan Reklame yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.196843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-paracetamol.md",
+      "title": "Seminar Panci dan Paracetamol untuk Dunia yang Lebih Nyaman",
+      "path": "chatgpt/benda/Panci/Panci-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.196843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pasar-tradisional.md",
+      "title": "Misteri Panci Terkunci di Pasar Tradisional",
+      "path": "chatgpt/benda/Panci/Panci-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.198232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pedang-plastik.md",
+      "title": "Duel Epik di Pasar Tradisional",
+      "path": "chatgpt/benda/Panci/Panci-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.198232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pejalan-kaki.md",
+      "title": "Panci dan Pejalan Kaki yang Menciptakan Kekacauan di Kota",
+      "path": "chatgpt/benda/Panci/Panci-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.199351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pelangi-sore.md",
+      "title": "Misi Rahasia Panci Pelangi",
+      "path": "chatgpt/benda/Panci/Panci-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.199351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-pembaca-berita.md",
+      "title": "Krisis Panci Nasional dan Pembaca Berita yang Lelah",
+      "path": "chatgpt/benda/Panci/Panci-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.199351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-penemuan-bersejarah.md",
+      "title": "Misteri Panci dan Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Panci/Panci-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.200764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pengetahuan-trivia.md",
+      "title": "Panci, Trivia, dan Misteri yang Tidak Perlu Terjadi",
+      "path": "chatgpt/benda/Panci/Panci-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.201246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-penggemukan-ternak.md",
+      "title": "Revolusi Panci di Pabrik Penggemukan",
+      "path": "chatgpt/benda/Panci/Panci-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.201246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-penghuni-apartemen.md",
+      "title": "Panci Misterius dan Revolusi Apartemen 17B",
+      "path": "chatgpt/benda/Panci/Panci-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.202252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-penghuni-gua.md",
+      "title": "Revolusi Panci di Zaman Batu",
+      "path": "chatgpt/benda/Panci/Panci-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.203256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-penjual-kaki-lima.md",
+      "title": "Panci Ajaib dan Kebangkitan Penjual Kaki Lima",
+      "path": "chatgpt/benda/Panci/Panci-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.203256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-penyakit-karangan.md",
+      "title": "Panci yang Tersinggung dan Klinik Penyakit Karangan",
+      "path": "chatgpt/benda/Panci/Panci-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.204274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-penyu.md",
+      "title": "Kejadian Tak Terduga di Balik Panci dan Penyu",
+      "path": "chatgpt/benda/Panci/Panci-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.204274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-perang-makanan.md",
+      "title": "Revolusi Panci dan Perang Makanan di Kota Serbet yang Damai",
+      "path": "chatgpt/benda/Panci/Panci-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.205526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-perayaan-tahun-baru.md",
+      "title": "Panci yang Menyelamatkan Malam Tahun Baru",
+      "path": "chatgpt/benda/Panci/Panci-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.205959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perbaikan-jalan.md",
+      "title": "Panci dan Revolusi Jalan Berlubang",
+      "path": "chatgpt/benda/Panci/Panci-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.206453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perbaikan-rumah.md",
+      "title": "Konspirasi Panci dan Renovasi Paling Ajaib di Jalan Melati",
+      "path": "chatgpt/benda/Panci/Panci-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.206453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-percabangan-jalan-yang-membingungkan.md",
+      "title": "Misteri Panci di Jalan Tiga Percabangan",
+      "path": "chatgpt/benda/Panci/Panci-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.207454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perikanan.md",
+      "title": "Panci yang Membenci Ikan: Sebuah Cerita tentang Ambisi dan Kesalahpahaman",
+      "path": "chatgpt/benda/Panci/Panci-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.207830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perisa-makanan-buatan.md",
+      "title": "Panci Pintar dan Revolusi Perisa Buatan",
+      "path": "chatgpt/benda/Panci/Panci-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.208309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perjalaman-antariksa.md",
+      "title": "Panci yang Menyelamatkan Koloni Lunar dari Kehancuran",
+      "path": "chatgpt/benda/Panci/Panci-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.208791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perjalanan-darat.md",
+      "title": "Petualangan Epik Panci dan Jalan Raya",
+      "path": "chatgpt/benda/Panci/Panci-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.208791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-perjalanan-laut.md",
+      "title": "Panik dan Panci di Atas Laut",
+      "path": "chatgpt/benda/Panci/Panci-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.209792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-perjalanan-udara.md",
+      "title": "Panci dan Kehebohan di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Panci/Panci-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.209792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-permainan-kartu.md",
+      "title": "Klub Kartu dan Panci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.209792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-permainan-sulap.md",
+      "title": "Keajaiban Panci dan Sulap di Pasar Malam",
+      "path": "chatgpt/benda/Panci/Panci-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.211250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-permainan-ular-tangga.md",
+      "title": "Teka-Teki Panci dan Ular-Tangga yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.211711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-permen-coklat.md",
+      "title": "Ketika Panci Menjadi Pemimpin Revolusi",
+      "path": "chatgpt/benda/Panci/Panci-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.212190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-permen-rasa-baru.md",
+      "title": "Revolusi Permen Panci dan Misteri Kecelakaan Gula",
+      "path": "chatgpt/benda/Panci/Panci-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.212667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-persaingan-antar-kementrian.md",
+      "title": "Panci yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Panci/Panci-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.212667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-persilangan-hewan-antar-spesies.md",
+      "title": "Kucing Bebek dan Panci yang Menolak Takdir",
+      "path": "chatgpt/benda/Panci/Panci-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.214011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Panci, Lab Botani, dan Misteri Salad Hidup",
+      "path": "chatgpt/benda/Panci/Panci-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.215030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-pesawat-antik.md",
+      "title": "Misteri Besar Panci Penerbangan Kuno",
+      "path": "chatgpt/benda/Panci/Panci-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.215030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-pesta-tidak-jelas.md",
+      "title": "Pesta Panci dan Misteri Kuah yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.216553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-peta-dunia.md",
+      "title": "Panci Penguasa dan Peta Dunia yang Terlipat",
+      "path": "chatgpt/benda/Panci/Panci-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.216553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-petir-menyambar.md",
+      "title": "Kode Rahasia Panci dan Petir",
+      "path": "chatgpt/benda/Panci/Panci-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.217910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-piano.md",
+      "title": "Konser Tanpa Resep",
+      "path": "chatgpt/benda/Panci/Panci-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.218976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pikiran.md",
+      "title": "Panci Berpikir dan Revolusi Ide di Dapur",
+      "path": "chatgpt/benda/Panci/Panci-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.218976+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pintu-gerbang.md",
+      "title": "Panci yang Terkunci di Pintu Gerbang",
+      "path": "chatgpt/benda/Panci/Panci-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.220049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-piring-terbang.md",
+      "title": "Revolusi Panci dan Piring Terbang",
+      "path": "chatgpt/benda/Panci/Panci-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.220498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pisau.md",
+      "title": "Panci yang Merasa Terlupakan dan Pisau dengan Krisis Identitas",
+      "path": "chatgpt/benda/Panci/Panci-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.220990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pistol-air.md",
+      "title": "Huru-hara di Tengah Festival Panci Nasional",
+      "path": "chatgpt/benda/Panci/Panci-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.221478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-pizza.md",
+      "title": "Hari Saat Panci Menciptakan Pizza Pertama",
+      "path": "chatgpt/benda/Panci/Panci-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.221478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-plester-luka.md",
+      "title": "Klub Panci dan Plester Luka",
+      "path": "chatgpt/benda/Panci/Panci-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.222371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pohon-tertinggi.md",
+      "title": "Panci dan Misteri Pohon Tertinggi",
+      "path": "chatgpt/benda/Panci/Panci-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.222371+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-politik-nasional.md",
+      "title": "Panci Pemberontakan dalam Kabinet",
+      "path": "chatgpt/benda/Panci/Panci-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.222371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-pomade.md",
+      "title": "Persekongkolan Panci dan Pomade di Toko Serba Ada",
+      "path": "chatgpt/benda/Panci/Panci-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.223787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-poster-pengumuman.md",
+      "title": "Pengumuman Hilangnya Panci Favorit Ibu Ketua RT",
+      "path": "chatgpt/benda/Panci/Panci-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.223787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-printer-makanan-3D.md",
+      "title": "Printer Makanan 3D yang Tidak Mengerti Konsep Panci",
+      "path": "chatgpt/benda/Panci/Panci-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.223787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-procrastination.md",
+      "title": "Panci Penundaan dan Teori Teh Mendunia",
+      "path": "chatgpt/benda/Panci/Panci-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.225245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-protein-shake.md",
+      "title": "Revolusi Gaya Hidup di Dapur Gym",
+      "path": "chatgpt/benda/Panci/Panci-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.225245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-pupuk-kandang.md",
+      "title": "Rahasia Panci Anti-Matahari dan Pupuk Kandang Terlarang",
+      "path": "chatgpt/benda/Panci/Panci-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.226100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-putri-duyung.md",
+      "title": "Panci, Putri Duyung, dan Kehebohan di Warung Pantai",
+      "path": "chatgpt/benda/Panci/Panci-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.226100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rakit.md",
+      "title": "Panci dan Rakit di Tengah Strategi Bertahan Hidup yang Tak Pernah Direncanakan",
+      "path": "chatgpt/benda/Panci/Panci-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.227026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Panci di Simpang Cekung",
+      "path": "chatgpt/benda/Panci/Panci-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.227026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rambut-palsu.md",
+      "title": "Kompetisi Panci dan Rambut Palsu Tahunan di Desa Melintir",
+      "path": "chatgpt/benda/Panci/Panci-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.227026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ramuan-minuman.md",
+      "title": "Pertemuan Rahasia Klub Panci dan Ramuan Minuman",
+      "path": "chatgpt/benda/Panci/Panci-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.228441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ransum-makanan.md",
+      "title": "Filosofi Panci dan Ransum di Tengah Hutan",
+      "path": "chatgpt/benda/Panci/Panci-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.228441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rasa-malas.md",
+      "title": "Panci yang Tidak Pernah Mendidih dan Manusia Paling Malas di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.229464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rasa-penasaran.md",
+      "title": "Misteri Panci yang Tidak Pernah Mendesis",
+      "path": "chatgpt/benda/Panci/Panci-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.229464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rasi-bintang.md",
+      "title": "Ramalan Bintang dan Panci Ajaib di Toko Perabotan",
+      "path": "chatgpt/benda/Panci/Panci-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.229464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rawa-yang-seram.md",
+      "title": "Panci Ajaib dan Misteri Rawa Berbisik",
+      "path": "chatgpt/benda/Panci/Panci-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.230888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rejeki-nomplok.md",
+      "title": "Panci dan Misteri Rejeki Nomplok",
+      "path": "chatgpt/benda/Panci/Panci-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.231602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-reklamasi-pantai.md",
+      "title": "Konspirasi Panci di Tengah Reklamasi Pantai",
+      "path": "chatgpt/benda/Panci/Panci-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.232646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rempah-rempah.md",
+      "title": "Kompetisi Panci Paling Bijaksana di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.233138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-rental-kendaraan-aneh.md",
+      "title": "Petualangan Panci di Rental Kendaraan Aneh",
+      "path": "chatgpt/benda/Panci/Panci-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.233624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-resep-nenek.md",
+      "title": "Rahasia Panci Warisan dan Konspirasi Resep Nenek",
+      "path": "chatgpt/benda/Panci/Panci-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.233624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-restoran.md",
+      "title": "Restoran dengan Panci Tunggal yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.233624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ribuan-akun-gmail.md",
+      "title": "Konspirasi Panci dan Gmail: Sebuah Petualangan Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.235073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-robot.md",
+      "title": "Panci yang Menolak Menjadi Panci",
+      "path": "chatgpt/benda/Panci/Panci-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.235571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rumah-kosong.md",
+      "title": "Panci yang Menunggu di Rumah Kosong",
+      "path": "chatgpt/benda/Panci/Panci-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.236060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-rusa.md",
+      "title": "Panci yang Mencintai Rusa",
+      "path": "chatgpt/benda/Panci/Panci-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.236572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas dan Panci Pemikir",
+      "path": "chatgpt/benda/Panci/Panci-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.237126+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Duel Panci dan Samurai: Sebuah Kisah Keabsurdan Dapur",
+      "path": "chatgpt/benda/Panci/Panci-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.238483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sarung-tangan.md",
+      "title": "Konspirasi Kuliner Sarung Tangan dan Panci",
+      "path": "chatgpt/benda/Panci/Panci-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.238483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-science-fiction.md",
+      "title": "Panci-Panci yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Panci/Panci-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.238483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sejarah.md",
+      "title": "Misteri Panci Perunggu yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Panci/Panci-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.239983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Panci dan Seni Kebejatan Level Mahir",
+      "path": "chatgpt/benda/Panci/Panci-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.240456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-selfie.md",
+      "title": "Selfie Panci yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.240958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-semak-belukar.md",
+      "title": "Kejadian Tak Terduga di Antara Panci dan Semak Belukar",
+      "path": "chatgpt/benda/Panci/Panci-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.241444+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-semboyan-perusahaan.md",
+      "title": "Rahasia di Balik Panci dan Semboyan",
+      "path": "chatgpt/benda/Panci/Panci-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.241996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-senapan-mainan.md",
+      "title": "Panci, Senapan Mainan, dan Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.242488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-seniman-jalanan.md",
+      "title": "Kisah Seniman Jalanan dan Panci yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Panci/Panci-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.242488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Panci yang Bertikai",
+      "path": "chatgpt/benda/Panci/Panci-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.243489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sepatu-roda.md",
+      "title": "Panci dan Sepatu Roda dalam Kompetisi Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Panci/Panci-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.243489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sepeda-onthel.md",
+      "title": "Misteri Panci yang Hilang di Koperasi Sepeda Onthel",
+      "path": "chatgpt/benda/Panci/Panci-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.243489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-serangan-hama.md",
+      "title": "Panci, Hama, dan Revolusi Kecil di Dapur",
+      "path": "chatgpt/benda/Panci/Panci-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.244925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-serangga.md",
+      "title": "Panci yang Menganggap Serangga Adalah Pahlawan Revolusi",
+      "path": "chatgpt/benda/Panci/Panci-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.246033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-siaran-radio.md",
+      "title": "Rahasia Panci Berfrekuensi Tinggi",
+      "path": "chatgpt/benda/Panci/Panci-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.246660+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sinar-laser.md",
+      "title": "Persekutuan Rahasia Panci dan Sinar Laser",
+      "path": "chatgpt/benda/Panci/Panci-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.247295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-singkongubi.md",
+      "title": "Persekongkolan Panci dan Ubi di Balai Ronda",
+      "path": "chatgpt/benda/Panci/Panci-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.247864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sinyal-asap.md",
+      "title": "Panci yang Mengubah Sejarah Komunikasi Desa",
+      "path": "chatgpt/benda/Panci/Panci-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.247864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sirkus.md",
+      "title": "Misteri Panci Emas di Sirkus Orkestra",
+      "path": "chatgpt/benda/Panci/Panci-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.248928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sistem-operasi-DOS.md",
+      "title": "Panci yang Menyusun Revolusi Teknologi",
+      "path": "chatgpt/benda/Panci/Panci-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.248928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sketsa-wajah.md",
+      "title": "Misteri Panci Berwajah Buruk",
+      "path": "chatgpt/benda/Panci/Panci-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.248928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-skripsi-mahasiswa.md",
+      "title": "Panci yang Menolak Bekerja Sama",
+      "path": "chatgpt/benda/Panci/Panci-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.250316+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Panci yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Panci/Panci-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.250316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sound-effects.md",
+      "title": "Konduktor Panci dan Orkestra Bunyi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.251340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-spidol-warna.md",
+      "title": "Petualangan Panci yang Tertuduh dan Spidol yang Berkomplot",
+      "path": "chatgpt/benda/Panci/Panci-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.251340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-studi-tur-murid-murid-SD.md",
+      "title": "Panci Misterius dan Studi Tur Teraneh dalam Sejarah Pendidikan",
+      "path": "chatgpt/benda/Panci/Panci-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.252459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Dapur Tengah Malam",
+      "path": "chatgpt/benda/Panci/Panci-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.252459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-suara-bising.md",
+      "title": "Revolusi Panci di Desa Senyap",
+      "path": "chatgpt/benda/Panci/Panci-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.252459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-suara-jangkrik.md",
+      "title": "Panci yang Menyelesaikan Masalah dan Jangkrik yang Tak Mau Diam",
+      "path": "chatgpt/benda/Panci/Panci-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.253461+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sumber-energi.md",
+      "title": "Revolusi Panci Tenaga Uap di Dapur Pak Joko",
+      "path": "chatgpt/benda/Panci/Panci-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.253461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sumpit.md",
+      "title": "Persekutuan Panci dan Sumpit di Kafe Lupa Nama",
+      "path": "chatgpt/benda/Panci/Panci-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.254782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-sungai.md",
+      "title": "Panci dan Sungai",
+      "path": "chatgpt/benda/Panci/Panci-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.254782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-sunyi-senyap.md",
+      "title": "Panci yang Tahu Kapan Harus Diam",
+      "path": "chatgpt/benda/Panci/Panci-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.255661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-supermarket.md",
+      "title": "Panci Pemberontak dan Supermarket Diskon Abadi",
+      "path": "chatgpt/benda/Panci/Panci-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.255661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-supernova-bintang.md",
+      "title": "Panci Misterius dan Supernova yang Memberontak",
+      "path": "chatgpt/benda/Panci/Panci-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.255661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-surat-dalam-botol.md",
+      "title": "Masalah Panci dan Surat dalam Botol yang Terlalu Serius",
+      "path": "chatgpt/benda/Panci/Panci-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.257061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-surplus-panen.md",
+      "title": "Persekutuan Panci dan Masalah Kelebihan Panen",
+      "path": "chatgpt/benda/Panci/Panci-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.257061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-suvenir-wisata.md",
+      "title": "Panci yang Mengubah Takdir di Toko Suvenir",
+      "path": "chatgpt/benda/Panci/Panci-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.258063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-taman-bunga-liar.md",
+      "title": "Panci yang Punya Misi di Taman Bunga Liar",
+      "path": "chatgpt/benda/Panci/Panci-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.258063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tambak-ikan.md",
+      "title": "Misteri Panci dan Tambak Ikan",
+      "path": "chatgpt/benda/Panci/Panci-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.258063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tanaman-karnivora.md",
+      "title": "Rahasia Dapur Terbaik di Balik Tanaman Karnivora",
+      "path": "chatgpt/benda/Panci/Panci-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.259385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tanaman-langka.md",
+      "title": "Pot Tanaman yang Licik dan Panci Berkarakter",
+      "path": "chatgpt/benda/Panci/Panci-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.259385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pertemuan Ajaib di Laboratorium Panci",
+      "path": "chatgpt/benda/Panci/Panci-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.259385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tanda-baca-tambahan.md",
+      "title": "Konspirasi Panci dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Panci/Panci-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.260713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tanda-tangan.md",
+      "title": "Konspirasi Panci dan Tanda Tangan di Warung Soto",
+      "path": "chatgpt/benda/Panci/Panci-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.261663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tarian-hujan.md",
+      "title": "Rahasia Panci dan Komite Penari Hujan",
+      "path": "chatgpt/benda/Panci/Panci-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.261663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tas-belanja.md",
+      "title": "Konspirasi Panci dan Tas Belanja",
+      "path": "chatgpt/benda/Panci/Panci-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.261663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tata-bahasa.md",
+      "title": "Misteri di Balik Panci yang Memahami Tata Bahasa",
+      "path": "chatgpt/benda/Panci/Panci-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.262665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-teka-teki.md",
+      "title": "Panci Misterius di Tengah Kota",
+      "path": "chatgpt/benda/Panci/Panci-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.262665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-telegram.md",
+      "title": "Panci Berbicara dan Telegram yang Hilang",
+      "path": "chatgpt/benda/Panci/Panci-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.263974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-telepati.md",
+      "title": "Panci Telepati dan Revolusi Dapur",
+      "path": "chatgpt/benda/Panci/Panci-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.264685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-telur-mata-sapi.md",
+      "title": "Misteri di Balik Panci yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Panci/Panci-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.265285+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tenaga-nuklir.md",
+      "title": "Revolusi Panci Bertenaga Nuklir di Dapur Tante Sumi",
+      "path": "chatgpt/benda/Panci/Panci-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.265285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-teropong.md",
+      "title": "Misi Rahasia Panci dan Teropong",
+      "path": "chatgpt/benda/Panci/Panci-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.266265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tersandung.md",
+      "title": "Panci dan Kisah Tersandung yang Tak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.266846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tidur.md",
+      "title": "Panci Tidur dan Insomnia Nasional",
+      "path": "chatgpt/benda/Panci/Panci-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.266846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-toko-buku-loak.md",
+      "title": "Panci Bermasalah dan Toko Buku Loak yang Ambisius",
+      "path": "chatgpt/benda/Panci/Panci-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.267977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-tokoh-figuran.md",
+      "title": "Panci dan Peran Figuran yang Tidak Pernah Diinginkan",
+      "path": "chatgpt/benda/Panci/Panci-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.267977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Panci: Revolusi Aplikasi Memasak yang Kacau",
+      "path": "chatgpt/benda/Panci/Panci-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.268920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-traktiran.md",
+      "title": "Panci Yang Hampir Menciptakan Perang Dunia Traktiran",
+      "path": "chatgpt/benda/Panci/Panci-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.269416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-traktor.md",
+      "title": "Panci dan Traktor Mencari Kebenaran",
+      "path": "chatgpt/benda/Panci/Panci-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.269980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-trenggiling.md",
+      "title": "Keajaiban Panci dan Trenggiling dalam Bisnis Kuliner",
+      "path": "chatgpt/benda/Panci/Panci-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.269980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-tulisan-sandi.md",
+      "title": "Misteri Panci yang Berbisik dengan Sandi Rahasia",
+      "path": "chatgpt/benda/Panci/Panci-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.270924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Panci yang Filosofis",
+      "path": "chatgpt/benda/Panci/Panci-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.270924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-udara-pegunungan.md",
+      "title": "Panci yang Mencari Makna di Pegunungan Berangin",
+      "path": "chatgpt/benda/Panci/Panci-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.271981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-ukiran-tangan.md",
+      "title": "Misteri Ukiran Tangan di Dasar Panci",
+      "path": "chatgpt/benda/Panci/Panci-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.271981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-vampir.md",
+      "title": "Vampir dan Panci yang Membingungkan",
+      "path": "chatgpt/benda/Panci/Panci-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.271981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-vitamin-C.md",
+      "title": "Seminar Nutrisi dan Panci Anti-Logam",
+      "path": "chatgpt/benda/Panci/Panci-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.273782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Panci-waktu.md",
+      "title": "Ketika Panci Menjadi Penjaga Waktu",
+      "path": "chatgpt/benda/Panci/Panci-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.274555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-warung-pojok.md",
+      "title": "Panci Misterius dan Warung Pojok yang Terlalu Filosofis",
+      "path": "chatgpt/benda/Panci/Panci-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.274555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Panci Misterius dan Rahasia Purnama",
+      "path": "chatgpt/benda/Panci/Panci-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.275557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-wisata-alam.md",
+      "title": "Petualangan Ekstrem dengan Panci Sebagai Panduan",
+      "path": "chatgpt/benda/Panci/Panci-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.275557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-wisata-kota.md",
+      "title": "Perjalanan Panci dan Panduan Wisata yang Terlalu Semangat",
+      "path": "chatgpt/benda/Panci/Panci-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.275557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-zebra.md",
+      "title": "Zebra dan Panci di Tengah Konspirasi Pasar Tradisional",
+      "path": "chatgpt/benda/Panci/Panci-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.276886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Panci-zombie.md",
+      "title": "Panci dan Zombie dalam Misteri Dapur yang Tidak Terduga",
+      "path": "chatgpt/benda/Panci/Panci-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:23.276886+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1702,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1702,
+  "lastUpdated": "2025-05-09T03:23:02.705902+00:00"
+}

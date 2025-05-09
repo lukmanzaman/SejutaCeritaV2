@@ -1,0 +1,3512 @@
+{
+  "name": "Isyarat Tangan",
+  "path": "chatgpt/benda/Isyarat Tangan",
+  "files": [
+    {
+      "name": "isyarat-tangan-Ayam.md",
+      "title": "Seminar Ayam dan Seni Isyarat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.127205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Balon-Udara.md",
+      "title": "Kompetisi Isyarat Tangan di Atas Balon Udara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.127205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Ban-Bekas.md",
+      "title": "Klub Ban Bekas dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.127205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Bantal-Guling.md",
+      "title": "Bantal Guling dan Isyarat Tangan dalam Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.128622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Batu-Bata.md",
+      "title": "Misteri Batu Bata dan Isyarat Tangan di Taman Kucing",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.129009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Bawang-Putih.md",
+      "title": "Konspirasi Rahasia Bawang Putih dan Isyarat Tangan di Pasar Malam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.129009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Bebek.md",
+      "title": "Konferensi Rahasia Bebek dan Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.129863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Beras.md",
+      "title": "Kompetisi Beras dan Isyarat Tangan: Revolusi di Festival Desa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.130337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Botol-Kaca.md",
+      "title": "Teka-teki Botol Kaca di Festival Isyarat Tangan Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.130797+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Buku-Catatan.md",
+      "title": "Detektif Tangan dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.131257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Bunga-Mawar.md",
+      "title": "Petunjuk Rahasia dari Klub Floristik",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.131257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Cendol.md",
+      "title": "Seminar Cendol dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.132259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Cermin.md",
+      "title": "Cermin dan Isyarat Tangan yang Memicu Kekacauan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.132259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Cokelat-Batangan.md",
+      "title": "Misteri Isyarat Tangan dan Kompetisi Cokelat Batangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.132259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Daftar-belanja.md",
+      "title": "Konspirasi Rahasia di Balik Isyarat Tangan dan Daftar Belanja",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.133602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Dasi-Kupu-kupu.md",
+      "title": "Rahasia Klub Dasi Kupu-Kupu dan Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.133602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Donat.md",
+      "title": "Insiden Donat dan Isyarat Tangan yang Membingungkan di Kafe",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.135184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Drama-Radio.md",
+      "title": "Misteri Sandi Tangan di Studio Radio Tersembunyi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.135675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Ember-air.md",
+      "title": "Simfoni Isyarat Tangan dan Ember Air di Balik Layar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.136156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Gamelan.md",
+      "title": "Konser Sunyi Para Penabuh Gamelan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.136156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Gelas.md",
+      "title": "Gelas Kosong dan Isyarat Tangan Rahasia di Kafe Rambutan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.137158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Gudang.md",
+      "title": "Gudang Misterius dan Bahasa Rahasia Tangan Kiri",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.137158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Halaman-rumah.md",
+      "title": "Misteri Isyarat Tangan di Halaman Rumah Pak Agus",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.137158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Ikan-tuna.md",
+      "title": "Tuna dan Seni Komunikasi Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.138589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Jalan-Setapak.md",
+      "title": "Misteri Tangan Bicara di Jalan Setapak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.139048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Jam-Dinding.md",
+      "title": "Teka-Teki Jam Dinding dan Isyarat Tangan di Ruang Rapat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.139548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Jendela.md",
+      "title": "Ketika Jendela Kantor Menjadi Saksi Diam Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.140045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Jeruk.md",
+      "title": "Sekolah Bahasa Isyarat Jeruk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.140517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kacang.md",
+      "title": "Misteri Besar di Balik Bahasa Isyarat Kacang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.140517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kalkulator.md",
+      "title": "Seminar Rahasia Matematika Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.141416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kambing.md",
+      "title": "Rahasia Bahasa Tangan dan Diplomasi Kambing",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.141416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kasur.md",
+      "title": "Kursus Bahasa Isyarat di Atas Kasur",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.141416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kebun-binatang.md",
+      "title": "Panduan Isyarat Rahasia di Kebun Binatang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.142951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Keju.md",
+      "title": "Petualangan Jari di Festival Keju",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.143435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.143435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kentang-Goreng.md",
+      "title": "Seminar Rahasia Kentang dan Tangan Berkode",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.144351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Bahasa Isyarat dan Kerajinan Origami",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.144899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Keranjang.md",
+      "title": "Pertemuan Rahasia di Balik Keranjang Rotan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.144899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Kereta-Api.md",
+      "title": "Isyarat Tangan Rahasia dan Kereta Api Paling Terlambat Sedunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.144899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kertas.md",
+      "title": "Konspirasi Bahasa Isyarat Rahasia di Kantor Pos",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.146279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kipas-Angin.md",
+      "title": "Klub Rahasia Bahasa Kipas Angin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.146279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Bahasa Rahasia Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.146279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Korek-Api.md",
+      "title": "Korek Api Rahasia di Balik Simfoni Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.147901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kue-lebaran.md",
+      "title": "Pertemuan Rahasia Klub Isyarat Tangan dan Kue Lebaran",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.148757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Balik Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.149243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Lampu-Minyak.md",
+      "title": "Misteri Besar di Balik Konferensi Rahasia Lampu Minyak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.149243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Lem-Uhu.md",
+      "title": "Konferensi Rahasia Para Ahli Isyarat Lem",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.150440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Lilin.md",
+      "title": "Konspirasi Lilin dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.150440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Lonceng.md",
+      "title": "Sekte Lonceng Tangan dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.151441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Madu-Murni.md",
+      "title": "Tarian Tangan di Festival Madu",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.151441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Mainan-Anak-anak.md",
+      "title": "Konferensi Rahasia Klub Tangan dan Mainan Anak-Anak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.152687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Mangga.md",
+      "title": "Mangga, Tangan, dan Kode Rahasia Klub Eksklusif",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.153157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Meja.md",
+      "title": "Seminar Rahasia Bahasa Isyarat Meja",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.153157+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Menu-sarapan.md",
+      "title": "Sarapan dan Bahasa Rahasia Tangan Chef Budi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.154021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Mie-Instan.md",
+      "title": "Seminar Mie Instan dan Seni Isyarat Tangan: Kisah Gengsi dan Kecelakaan Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.154021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Nanas-Kaleng.md",
+      "title": "Kompetisi Nanas dan Seni Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.154914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Nyamuk.md",
+      "title": "Sekolah Rahasia Isyarat Tangan dan Nyamuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.155401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Obeng.md",
+      "title": "Pertemuan Rahasia Tukang Reparasi dan Isyarat Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.155401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Oreo.md",
+      "title": "Rahasia Besar Dibalik Bahasa Isyarat Tangan dan Oreo",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.156403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Pakan-Ternak.md",
+      "title": "Seminar Nasional Bahasa Isyarat untuk Sapi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.156403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Paku.md",
+      "title": "Misteri Paku di Tangan Kiri",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.157429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Panci.md",
+      "title": "Seminar Panci dan Isyarat Tangan Paling Kontroversial di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.157869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Patung.md",
+      "title": "Misteri Patung dengan Panduan Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.158357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Pelelangan.md",
+      "title": "Lelang Isyarat Tangan Rahasia di Balai Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.158357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Permen-Karet.md",
+      "title": "Persekongkolan Rahasia di Balik Permen Karet dan Gestur Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.159296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Piring.md",
+      "title": "Kelas Master Isyarat Tangan dan Seni Tata Piring",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.160137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Pisang.md",
+      "title": "Kompetisi Pisang Internasional dan Rahasia Bahasa Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.160137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Pohon-kelapa.md",
+      "title": "Kompetisi Bahasa Isyarat dan Pohon Kelapa yang Luar Biasa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.160137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Roti-Bakar.md",
+      "title": "Rahasia Bahasa Isyarat Roti Bakar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.161432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Roti-Tawar.md",
+      "title": "Kompetisi Internasional Seni Isyarat dan Roti Tawar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.162439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sabun.md",
+      "title": "Konferensi Rahasia Sabun dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.162439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Balik Isyarat Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.162439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sapi.md",
+      "title": "Tanda Tangan Sapi dan Rahasia Warisan Desa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.163742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Sapu-Lidi.md",
+      "title": "Persekutuan Sapu Lidi dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.163742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Selai-Kacang.md",
+      "title": "Kompetisi Isyarat Tangan Nasional dan Insiden Selai Kacang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.163742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Selang-Air.md",
+      "title": "Klub Rahasia Penyiram Halaman",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.164745+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Semangka.md",
+      "title": "Misteri Semangka dan Isyarat Tangan yang Menyala",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.164745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Sendok-garpu.md",
+      "title": "Konferensi Diplomasi Sendok Garpu",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.166036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sepatu.md",
+      "title": "Konspirasi Sepatu Berisyarat di Balik Layar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.166036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Setrika.md",
+      "title": "Teori Setrika Lurus dan Tangan Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.166036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sikat-Gigi.md",
+      "title": "Sikat Gigi Dan Rahasia Bahasa Tangan Universal",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.166036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Sisir.md",
+      "title": "Misteri Sisir Rahasia dan Klub Bahasa Isyarat Tersembunyi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.167833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sofa.md",
+      "title": "Misteri Kursi Panjang dan Tangan yang Terlalu Banyak Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.167833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Sosis.md",
+      "title": "Konferensi Isyarat Sosis Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.168742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Sprei.md",
+      "title": "Tangan Berbicara dan Sprei yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.169233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Susu-Kaleng.md",
+      "title": "Misteri Kompetisi Susu Kaleng dan Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.169713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Tanaman-hias.md",
+      "title": "Pertemuan Rahasia Klub Hortikultura dan Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.170295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Tas-Sekolah.md",
+      "title": "Rahasia Klub Isyarat Tangan di Balik Tas Sekolah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.170295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Teh-Hijau.md",
+      "title": "Teh Hijau dan Seni Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.170295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Telur-Asin.md",
+      "title": "Pertemuan Rahasia di Klub Telur Asin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.171513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Tempe-Bacem.md",
+      "title": "Misi Rahasia: Sandi Tempe Bacem",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.172075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Terompet.md",
+      "title": "Orkestra Rahasia di Balik Toko Roti",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.172576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Topi-Jerami.md",
+      "title": "Misteri Kompetisi Isyarat Tangan di Desa Topi Jerami",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.172576+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Uang-receh.md",
+      "title": "Misteri Koin dan Isyarat Tangan di Warung Kopi Pak Samin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.173493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng dan Seminar Bahasa Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.173982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-Wortel.md",
+      "title": "Pengadilan Rahasia dengan Bahasa Isyarat dan Wortel",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.174486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-Yoghurt.md",
+      "title": "Yoghurt dan Isyarat Tangan Rahasia Klub Sarapan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.174486+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-action-figure.md",
+      "title": "Klub Rahasia Jempol Kiri",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.175516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-akrobat.md",
+      "title": "Akrobat Tangan di Tengah Festival Paling Membingungkan di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.175516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-akuarium.md",
+      "title": "Rahasia Bahasa Isyarat Ikan di Balik Akuarium Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.177010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-album-foto.md",
+      "title": "Misteri Album Foto Keluarga yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.177516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-alien-miskroskopis.md",
+      "title": "Misteri Isyarat Tangan dan Invasi Alien Mikroskopis",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.177516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-alternatif-dari-internet.md",
+      "title": "Panduan Tangan dan Era Alternatif Digital",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.178414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-alun-alun.md",
+      "title": "Konspirasi Isyarat Tangan di Alun-Alun Sempurna",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.178414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-alur-cerita.md",
+      "title": "Misteri Isyarat Tangan di Kafe Tepi Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.179416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-anggota-DPR.md",
+      "title": "Sidang Tangan Tak Kasatmata",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.179416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-angin-ribut.md",
+      "title": "Seminar Isyarat Tangan dan Angin Ribut",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.179416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-angin.md",
+      "title": "Persidangan Angin dan Isyarat Tangan di Lapangan Sepakbola",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.180788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-anjing-laut.md",
+      "title": "Persidangan Anjing Laut dan Isyarat Tangan yang Menentukan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.180788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-arsip-digital.md",
+      "title": "Arsip Tangan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.180788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-arsip-rahasia.md",
+      "title": "Arsip Rahasia dan Isyarat Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.182184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-asam-cuka.md",
+      "title": "Konferensi Rahasia Para Ahli Bahasa Tangan dan Cuka",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.182184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-asuransi-yang-tidak-umum.md",
+      "title": "Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.183122+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-audisi-superhero.md",
+      "title": "Liga Tangan Super dan Audisi Penuh Drama",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.183122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-awan-mendung.md",
+      "title": "Festival Awan Mendung dan Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.184124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-ayam-goreng.md",
+      "title": "Seminar Ayam Goreng dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.184124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-badai-salju.md",
+      "title": "Salju, Sarung Tangan, dan Keabsurdan yang Membeku",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.184124+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bajak-laut.md",
+      "title": "Mencari Harta Karun dengan Bahasa Isyarat Bajak Laut",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.185470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-baju-baru.md",
+      "title": "Fashion Guru yang Mengubah Dunia dengan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.185927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-baju-bekas.md",
+      "title": "Petualangan Lelang Bisu di Gudang Tua",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.186473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-baju-hazmat.md",
+      "title": "Konferensi Rahasia Gerakan Tangan Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.186473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bakso.md",
+      "title": "Misteri Bakso dan Bahasa Isyarat Tersembunyi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.187475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-balsem-gosok.md",
+      "title": "Pertemuan Rahasia Klub Isyarat Tangan dan Balsem Gosok",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.188082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-banjir.md",
+      "title": "Banjir yang Hampir Diselesaikan Lewat Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.188082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Panduan Isyarat Tangan untuk Kursi Lipat Elektrik yang Tidak Pernah Melipat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.189472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-barang-retro.md",
+      "title": "Klub Bahasa Isyarat dan Mesin Ketik Ajaib",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.189472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-barang-teraneh-yang-dijual-online.md",
+      "title": "Isyarat Tangan yang Membeli Kaus Kaki untuk Gurita",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.189472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bayangan.md",
+      "title": "Bayangan yang Menolak Dipahami",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.190738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bedak-talkum.md",
+      "title": "Seminar Rahasia Bedak Talkum dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.190738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bekal-makanan.md",
+      "title": "Tangan Berkata Ya, Perut Berkata Tidak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.191663+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bekal-piknik.md",
+      "title": "Piknik di Taman Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.191663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-belalang.md",
+      "title": "Misteri Tangan Tertutup dan Konferensi Belalang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.192561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-belanja-bulanan.md",
+      "title": "Teka-Teki Isyarat Tangan di Supermarket",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.193272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-benda-luar-angkasa-supermassive.md",
+      "title": "Tangan yang Mengatur Galaksi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.193272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berenang.md",
+      "title": "Klub Renang Isyarat Tangan dan Keajaiban yang Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.194478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berita-dunia.md",
+      "title": "Konferensi Rahasia Bahasa Tangan Global",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.195218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berjalan-mundur.md",
+      "title": "Klub Isyarat Tangan dan Jalan Mundur",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.195218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berkedip.md",
+      "title": "Rahasia Klub Berkedip dan Gestur Tanda Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.196220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berkemah.md",
+      "title": "Perkemahan Misterius dan Isyarat Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.196558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-berkeringat.md",
+      "title": "Orkestra Tangan Basah dan Kekacauan Asap",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.196558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-berlari.md",
+      "title": "Kompetisi Lari dengan Aturan Tangan Terlalu Serius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.197559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bernyanyi.md",
+      "title": "Kompetisi Isyarat Tangan Bernyanyi Antar Pegawai Kantor",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.197559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bersih-bersih-mingguan.md",
+      "title": "Tarian Jari dan Seni Mengepel di Klub Kebersihan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.198560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bersin.md",
+      "title": "Klub Rahasia Bersin dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.198560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-beruang.md",
+      "title": "Beruang, Bahasa Tangan, dan Kebingungan di Taman Nasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.199673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bicara-cepat.md",
+      "title": "Seminar Rahasia untuk Perdebatan Tanpa Suara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.200105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bintang-jatuh.md",
+      "title": "Tangan, Langit, dan Misteri Kursi Plastik",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.200105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-bintang-laut.md",
+      "title": "Konferensi Rahasia Para Bintang Laut",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.201009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-biografi.md",
+      "title": "Rahasia Tangan yang Berbicara Dalam Sunyi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.201009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bioluminescence.md",
+      "title": "Tarian Cahaya di Tengah Desa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.201980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-biskuit.md",
+      "title": "Persekongkolan Rahasia di Balik Biskuit dan Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.201980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bisnis-kripto-abal-abal.md",
+      "title": "Tangan, Kripto, dan Konferensi Penuh Kekacauan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.202983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bola-plastik.md",
+      "title": "Klub Rahasia Pemain Bola Plastik",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.202983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bonus-pembelian.md",
+      "title": "Bonus Pembelian dan Tarian Jari Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.203982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-buah-ara.md",
+      "title": "Teka-Teki Diplomasi Buah Ara dan Jempol Sialan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.204409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-buah-labu.md",
+      "title": "Labu dan Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.204982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-buah-segar.md",
+      "title": "Tanda Tangan Jeruk dan Konspirasi Pisang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.204982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-budaya-amerika-americana.md",
+      "title": "Kompetisi Isyarat Tangan Nasional dan Misteri Donat yang Hilang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.204982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-budaya-jepang.md",
+      "title": "Kejutan di Balik Isyarat Tangan Festival Sakura",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.206304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-budaya-mesir-kuno.md",
+      "title": "Misteri Kode Tangan di Piramida",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.206304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Tari Tangan Babel",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.207306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-budaya-viking.md",
+      "title": "Persekutuan Rahasia Bahasa Tangan Viking",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.207306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Isyarat Tangan untuk Mesin Pembuat Pancake Terbalik",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.208307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-bulan-purnama.md",
+      "title": "Konferensi Rahasia Penafsir Isyarat Tangan Bulan Purnama",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.208677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-burung-bangau.md",
+      "title": "Seminar Rahasia Bahasa Isyarat dan Bangau Melawan Hukum Alam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.209178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-burung-merak.md",
+      "title": "Klub Isyarat Tangan dan Kerajaan Burung Merak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.209178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-burung-merpati-pos.md",
+      "title": "Tanda Tangan dan Merpati Bingung",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.209178+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai dan Rahasia Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.210499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-burung-unta.md",
+      "title": "Konferensi Perdamaian di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.210499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-cabai.md",
+      "title": "Rahasia di Balik Tarian Cabai dan Bahasa Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.211501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-catatan-kecil.md",
+      "title": "Klub Rahasia Isyarat Tangan dan Catatan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.211501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-cegukan.md",
+      "title": "Klub Cegukan dan Filosofi Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.211501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Seminar Bahasa Isyarat di Dunia Tengah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.212993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-cerita-pendek.md",
+      "title": "Misteri Klub Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.214099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-cerobong-asap.md",
+      "title": "Teka-Teki Cerobong Asap dan Rahasia Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.214099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-daging-sapi-wagyu-termahal.md",
+      "title": "Seni Daging Wagyu dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.215448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-danau.md",
+      "title": "Danau dan Bahasa Rahasia Gerakan Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.215448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-daur-ulang.md",
+      "title": "Pertemuan Rahasia Para Pemulung Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.216461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-desain-font.md",
+      "title": "Klub Jempol dan Tipografi Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.216461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-desain-logo.md",
+      "title": "Kompetisi Desain Logo dengan Bahasa Isyarat yang Tak Terlihat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.217484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-dinding-tembok.md",
+      "title": "Rahasia Dinding Tertutup dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.217484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-donasisumbangan.md",
+      "title": "Festival Amal dan Tangan Tak Terlihat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.217484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-dosen-filsafat.md",
+      "title": "Seminar Tangan-Tangan Takdir",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.218518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-drama-berseri.md",
+      "title": "Drama Tangan di Balik Layar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.218518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-drama-sekolah.md",
+      "title": "Kompetisi Tanda Tangan Tercepat di Sekolah Drama",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.219545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-drum-alat-musik.md",
+      "title": "Konser Tangan Misterius di Aula Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.219545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-ekonomi-global.md",
+      "title": "Kejutan Ekonomi Global Berbasis Jari-Jari Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.220571+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ensiklopedia.md",
+      "title": "Misteri Ensiklopedia Tangan Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.220571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-es-krim.md",
+      "title": "Misteri Es Krim dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.221596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-es-teh.md",
+      "title": "Kompetisi Isyarat Tangan dan Es Teh di Kota Pinggiran",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.221596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-etalase-toko.md",
+      "title": "Etalase Toko dan Isyarat Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.221596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-fairytaledongeng.md",
+      "title": "Kisah Sang Raja yang Tidak Bisa Membaca Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.222629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-fans-club.md",
+      "title": "Klub Penggemar Isyarat Tangan Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.222629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-fenomena-pasang-surut.md",
+      "title": "Klub Rahasia dengan Kode Isyarat Tangan di Tepi Pantai",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.223655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-film-berbiaya-murah.md",
+      "title": "Pesan Rahasia di Balik Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.223655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-film-kartun.md",
+      "title": "Kejadian Aneh di Bioskop Film Kartun",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.224684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-firaun-mesir.md",
+      "title": "Firaun Mesir dan Konferensi Isyarat Tangan Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.224684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-fosil.md",
+      "title": "Fosil di Balik Isyarat Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.226002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-funitur-jenis-baru.md",
+      "title": "Konferensi Rahasia Para Desainer Kursi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.226002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-galaksi-bintang.md",
+      "title": "Seminar Astronomi Paling Aneh Sedunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.226002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-game-komputer.md",
+      "title": "Klub Rahasia Pemain Game dan Isyarat Jari Ajaib",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.227004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gang-kecil.md",
+      "title": "Misteri Gerakan Tangan di Gang Sempit",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.227004+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-garam-himalaya.md",
+      "title": "Tarian Rahasia di Dapur Himalaya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.228005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gas-mulia.md",
+      "title": "Konferensi Rahasia di Balik Tangan dan Helium",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.228005+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gaun-malam.md",
+      "title": "Gaun Malam dan Simfoni Isyarat Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.228005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gaya-hidup-alternatif.md",
+      "title": "Klub Rahasia Tangan Kiri",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.229499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Rahasia dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.229499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gedung-bertingkat.md",
+      "title": "Konspirasi Lift Tanpa Tombol",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.230517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gelembung-sabun.md",
+      "title": "Pemberontakan Gaya Bahasa di Kompetisi Gelembung Sabun",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.231082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-geografi.md",
+      "title": "Petualangan Peta Tangan di Konferensi Geografi Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.231585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gerakan-lambat.md",
+      "title": "Rahasia Gerakan Lambat dalam Klub Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.231585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gerhana-bulan.md",
+      "title": "Gerhana Bulan dan Gerakan Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.232511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gerimis.md",
+      "title": "Pertemuan Rahasia di Bawah Gerimis",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.232998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gitar.md",
+      "title": "Rahasia Di Balik Klub Gitar Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.232998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Tanda Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.234000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-gosip-selebriti.md",
+      "title": "Klub Rahasia Penerjemah Isyarat Selebriti",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.234000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-gunung-berapi.md",
+      "title": "Seminar Bahasa Isyarat untuk Gunung Berapi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.235038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-halilintar.md",
+      "title": "Seminar Kebetulan dan Halilintar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.235038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-halte-bus.md",
+      "title": "Tangan Misterius dan Halte Bus yang Sempit",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.235038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-hantu.md",
+      "title": "Pertemuan Rahasia Antara Ghostbusters Lokal dan Klub Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.236287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-harapan.md",
+      "title": "Seminar Terburuk Tentang Pencapaian Harapan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.236794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-harmonika.md",
+      "title": "Konspirasi Harmonika dan Isyarat Rahasia Klub Pencinta Kentang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.236794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-harta-karun.md",
+      "title": "Petunjuk Rahasia di Balik Jari-Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.237724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-helm.md",
+      "title": "Klub Rahasia Helm dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.237724+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-hewan-purba.md",
+      "title": "Klub Bahasa Isyarat dan Misteri Fosil yang Absurd",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.237724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-hujan-es.md",
+      "title": "Hujan Es dan Bahasa Rahasia Pawang Cuaca",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.239041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-hukum-fisika.md",
+      "title": "Kebingungan Teoritis di Taman Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.239041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Alfabet Rahasia dan Tarian Isyarat di Balik Toko Roti",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.240185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-hutan-lebat.md",
+      "title": "Panduan Bertahan Hidup dari Hutan yang Tidak Peduli pada Keberadaan Anda",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.240579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-hutan-yang-lebat.md",
+      "title": "Perburuan Kode Rahasia di Hutan Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.240579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ikan-asin.md",
+      "title": "Perundingan Rahasia di Kedai Ikan Asin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.241504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ikan-hias.md",
+      "title": "Lomba Isyarat Tangan Antar Pemilik Ikan Hias",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.242014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-ikan-hiu.md",
+      "title": "Hiu, Tangan, dan Rahasia di Balik Kursus Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.242014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-ikan-mas.md",
+      "title": "Rahasia Bahasa Ikan Mas dan Tangan Guru Tari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.242936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-isi-dompet.md",
+      "title": "Pertemuan Aneh di Loket Kereta",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.242936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-isi-kulkas.md",
+      "title": "Tanda Tangan Rahasia di Balik Kulkas",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.242936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-iuran-warga.md",
+      "title": "Konspirasi Tangan dan Uang Kopi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.244188+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-jalan-buntu.md",
+      "title": "Misteri Jalan Buntu dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.244188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-jasa-pencucian.md",
+      "title": "Panduan Rahasia Menyetrika Kesepakatan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.245375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Isyarat Tangan yang Mengguncang Desa Kecil",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.246309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-joged-dangdut.md",
+      "title": "Konferensi Rahasia di Balik Panggung Dangdut",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.246309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-junk-food.md",
+      "title": "Rahasia Bahasa Rahasia di Dunia Junk Food",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.246309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kabut-tebal.md",
+      "title": "Misteri Kabut dan Sekolah Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.247728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kacamata-baca.md",
+      "title": "Seminar Rahasia Mengungkap Isyarat Tangan dengan Kacamata Baca",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.247728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kacamata.md",
+      "title": "Kacamata Sinyal dan Tangan yang Bicara dalam Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.248730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kaligrafi.md",
+      "title": "Klub Kaligrafi dan Tangan yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.249090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kamus.md",
+      "title": "Sekte Rahasia Kamus dan Isyarat Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.249633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kantin-sekolah.md",
+      "title": "Revolusi Isyarat Tangan di Kantin Sekolah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.249633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kantong-baju.md",
+      "title": "Sandi Rahasia Kantong Baju dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.250555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kapal-karam.md",
+      "title": "Kapal Karam dan Tarian Isyarat Tangan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.251059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kapal-pesiar.md",
+      "title": "Klub Isyarat Tangan Di Atas Kapal Pesiar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.251546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kapal-selam.md",
+      "title": "Seminar Rahasia Kapal Selam dan Bahasa Isyarat Super Spesifik",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.251546+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-karakter-NPC.md",
+      "title": "Rahasia Klub Isyarat Tangan di Warung Kopi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.252549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kaset-pita.md",
+      "title": "Kaset Pita Dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.252549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-keadaan-distopia.md",
+      "title": "Manual Bahasa Tangan untuk Bertahan Hidup di Kehancuran Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.252549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-keadaan-utopia.md",
+      "title": "Utopia Jari-Jari yang Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.253976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kebahagiaan.md",
+      "title": "Tangan Berbicara dan Kebahagiaan yang Tertunda",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.254454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kebijakan-pajak-baru.md",
+      "title": "Ketika Pajak Baru Bergantung pada Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.255167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kebingungan.md",
+      "title": "Seminar Rahasia Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.255167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kebosanan.md",
+      "title": "Tarian Jemari dan Kekosongan Hidup Seorang Akuntan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.256135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kebun-sayur.md",
+      "title": "Petualangan Rahasia di Kebun Sayur",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.256135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kecambah.md",
+      "title": "Klub Tangan Kiri dan Misteri Kecambah Hilang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.257138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kedinginan.md",
+      "title": "Konferensi Tangan Beku",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.257138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kegalauan.md",
+      "title": "Seminar Tangan dan Pencarian Arti Hidup di Tengah Parkiran Mall",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.257138+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kegiatan-merambah-pantai.md",
+      "title": "Seminar Rahasia Isyarat Tangan dan Penemuan Keong Tak Terlihat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.258715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kehabisan-persediaan.md",
+      "title": "Klub Isyarat Tangan dan Krisis Mentega",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.259224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kehausan.md",
+      "title": "Tanda Misterius di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.259224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kehidupan-santai.md",
+      "title": "Klub Isyarat Tangan dan Misteri Tepuk Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.259224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kekenyangan.md",
+      "title": "Konferensi Isyarat Tangan dan Perut Kenyang yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.260718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kelaparan.md",
+      "title": "Konferensi Makanan Isyarat: Ketika Lapar Bertemu Tangan Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.261307+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kelelawar.md",
+      "title": "Sekolah Rahasia Isyarat Tangan dan Kelelawar yang Salah Paham",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.261307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kelomanghermit-crab.md",
+      "title": "Ketika Kelomang Berbicara Lewat Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.262661+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Isyarat yang Mengubah Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.263163+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kepanasan.md",
+      "title": "Kebijakan Konyol dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.263668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kepiting.md",
+      "title": "Kepiting yang Mengisyaratkan Bahaya",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.263668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Klub Rahasia Bahasa Isyarat dan Kerang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.264589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-keripik.md",
+      "title": "Teka-Teki Keripik di Seminar Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.264589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kerupuk.md",
+      "title": "Misteri Kerupuk dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.265491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kesepian.md",
+      "title": "Klub Isyarat Tangan Rahasia dan Drama Sepi di Kantin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.265491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kisah-petualangan.md",
+      "title": "Petualangan Tangan yang Mengisyaratkan Takdir",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.266600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kliping-berita.md",
+      "title": "Konspirasi Klub Jari dan Kliping Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.267109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-koboi.md",
+      "title": "Koboi Tangan Satu di Kota Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.267595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-koleksi-perangko.md",
+      "title": "Klub Rahasia Sang Kolektor Berjari Lincah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.267595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kombinasi-warna.md",
+      "title": "Kode Rahasia di Balik Warna dan Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.268502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-komputer-kuantum.md",
+      "title": "Konferensi Rahasia Jari-Jari dan Teknologi Paling Pintar di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.269099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kopi-instan.md",
+      "title": "Seminar Rahasia Kopi Instan dan Bahasa Isyarat Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.269099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kosmetik.md",
+      "title": "Lipstik Rahasia dan Tarian Tangan di Balai Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.270240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kota-bawah-tanah.md",
+      "title": "Komunitas Rahasia Yang Mengatur Dunia Lewat Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.270240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kriteria-barang-mewah.md",
+      "title": "Klub Rahasia Tangan Berlian",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.271243+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kuda-terbang.md",
+      "title": "Seminar Nasional Isyarat Tangan dan Kuda Terbang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.271987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kuliner-ekstrim.md",
+      "title": "Restoran Tangan Bicara yang Menggoyang Lidah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.271987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kunang-kunang.md",
+      "title": "Tarian Rahasia Kode Kunang-Kunang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.273035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-kura-kura.md",
+      "title": "Kura-Kura yang Tertipu Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.273539+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-kursi-yg-nyaman.md",
+      "title": "Rahasia Kursi Super Nyaman di Balik Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.274045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lagu-pengantar-tidur.md",
+      "title": "Konferensi Tangan dan Lullaby Nasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.274045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lampu-hemat-energi.md",
+      "title": "Sekolah Bahasa Isyarat untuk Lampu Hemat Energi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.274045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lapangan-kosong.md",
+      "title": "Kompetisi Serius di Lapangan yang Kosong",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.275246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lauk-pauk.md",
+      "title": "Restoran yang Memahami Bahasa Tubuh",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.275246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-laut-dalam.md",
+      "title": "Kode Rahasia Bawah Laut dan Kapal Selam yang Bingung",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.276353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lelucon.md",
+      "title": "Misteri Tangan Ajaib dan Klub Rahasia Gerakan Jempol",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.276353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-lemari-besi.md",
+      "title": "Lemari Besi Misterius dan Isyarat Tangan yang Terlalu Rumit",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.277401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-libur-panjang.md",
+      "title": "Libur Panjang dan Misteri Isyarat Tangan Kantor Pajak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.277972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Klub Rahasia Tangan Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.277972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-lukisan-abstrak.md",
+      "title": "Galeri Rahasia di Balik Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.277972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-lukisan-gua.md",
+      "title": "Misteri Lukisan Gua dan Bahasa Tangan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.279313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lumba-lumba.md",
+      "title": "Konferensi Rahasia Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.279313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-lupa.md",
+      "title": "Rahasia Besar di Balik Klub Isyarat Tangan Terlupakan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.280315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-makan.md",
+      "title": "Restoran dengan Menu Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.280315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-makanan-fermentasi.md",
+      "title": "Konferensi Rahasia Para Fermentolog",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.281222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mandi.md",
+      "title": "Seminar Mandi dan Bahasa Rahasia Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.281222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-manusia-masa-depan.md",
+      "title": "Tarian Jari dan Revolusi Komunikasi Masa Depan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.282224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-manusia-purba.md",
+      "title": "Klub Rahasia Isyarat Tangan Zaman Batu",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.282781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-marketing.md",
+      "title": "Kampanye Jenius yang Berujung pada Perang Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.282781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-martabak.md",
+      "title": "Martabak dan Akademi Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.282781+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mata-uang-kuno.md",
+      "title": "Misteri Uang Kuno dan Juru Isyarat Tangan yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.283783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-matahari-terbenam.md",
+      "title": "Kejadian di Kafe Tepi Matahari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.283783+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-matahari-terbit.md",
+      "title": "Keajaiban Isyarat Tangan di Balik Matahari Terbit",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.285101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-matematika.md",
+      "title": "Seminar Rahasia Matematika Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.285101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-memasak.md",
+      "title": "Kursus Memasak untuk Mereka yang Tidak Bisa Berhenti Ber-gesture",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.285994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-membaca-terbalik.md",
+      "title": "Isyarat Tangan dan Seni Membaca Terbalik di Kompetisi Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.285994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-membaca.md",
+      "title": "Klub Rahasia Isyarat Tangan dan Buku Terlarang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.286899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mengantuk.md",
+      "title": "Klub Rahasia untuk Orang Mengantuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.287397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-mengetik.md",
+      "title": "Tangan yang Berbicara Lebih Cepat dari Keyboard",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.287943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-menguap-ngantuk.md",
+      "title": "Seminar Rahasia di Balik Isyarat Tangan dan Menguap",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.287943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mental-baja.md",
+      "title": "Rahasia Tangan Baja Sang Pesilat Kantor",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.287943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mikroskop.md",
+      "title": "Misteri Mikroskopik dan Isyarat Tangan yang Mengundang Tawa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.289105+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mimpi-buruk.md",
+      "title": "Tangan Misterius dan Mimpi Buruk yang Tak Diundang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.289105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-mimpi.md",
+      "title": "Mimpi Aneh dan Tangan yang Bicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.290351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-miniatur-hewan-plastik.md",
+      "title": "Operasi Rahasia Klub Penggemar Miniatur",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.290351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-minuman-non-alkohol.md",
+      "title": "Klub Rahasia Minum dan Gerak Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.290351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-minuman-soda.md",
+      "title": "Seminar Rahasia Gestur Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.291780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-minyak-angin.md",
+      "title": "Konspirasi Minyak Angin dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.292340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Tangan-Tangan Sunyi di Balik Monitor",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.292340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-msg-monosodium-glutamat.md",
+      "title": "Kompetisi Monosodium Gesturamat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.293274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-mumi-mesir.md",
+      "title": "Mumi yang Menguasai Bahasa Isyarat",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.293274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-musik-instrumental.md",
+      "title": "Simfoni Tangan di Tengah Kemacetan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.294354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-musim-gugur.md",
+      "title": "Kompetisi Isyarat Tangan di Tengah Daun Gugur",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.294354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-nada-musik.md",
+      "title": "Simfoni Gagal di Tengah Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.295543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-nafsu-makan.md",
+      "title": "Restoran Rahasia dan Kode Isyarat Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.296007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-nasi.md",
+      "title": "Rahasia Besar di Balik Restoran dengan Menu Tanpa Kata",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.296649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-naskah-kuno.md",
+      "title": "Rahasia Tangan Di Balik Naskah Kuno",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.296649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-nelayan.md",
+      "title": "Nelayan dan Konferensi Isyarat Tangan Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.297651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-nostalgia.md",
+      "title": "Klub Tangan Kiri dan Misteri Salam Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.297651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-novel-klasik.md",
+      "title": "Klub Isyarat Tangan dan Misteri Jane Austen yang Hilang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.297651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-obat-batuk-sirup.md",
+      "title": "Seminar Rahasia Isyarat Tangan dan Sirup Batuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.299092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-obat-nyamuk.md",
+      "title": "Rahasia Tersembunyi di Balik Konferensi Isyarat Tangan Obat Nyamuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.299092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-olahraga-tinju.md",
+      "title": "Sarung Tangan yang Berbicara dengan Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.299092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-otak-yang-cerdas.md",
+      "title": "Konferensi Rahasia Bahasa Tangan dan Otak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.300523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Pacuan Keong dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.301041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-papan-reklame.md",
+      "title": "Klub Rahasia dan Papan Reklame yang Menyebalkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.301543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-paracetamol.md",
+      "title": "Konspirasi Paracetamol dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.301543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pasar-tradisional.md",
+      "title": "Pasar Rahasia Bahasa Tangan dan Misteri Ayam Hilang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.302508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pedang-plastik.md",
+      "title": "Duel Terakhir di Tempat Parkir Supermarket",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.302508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pejalan-kaki.md",
+      "title": "Peraturan Baru di Zebra Cross",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.303511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pelangi-sore.md",
+      "title": "Pelangi Sore dan Konspirasi Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.303511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pembaca-berita.md",
+      "title": "Berita di Balik Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.304744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-penemuan-bersejarah.md",
+      "title": "Rahasia Isyarat Tangan dan Pemotongan Batu Rosetta",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.304744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pengetahuan-trivia.md",
+      "title": "Tangan yang Berbicara Lebih Banyak dari Otak",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.305688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-penggemukan-ternak.md",
+      "title": "Peternakan Inovasi dan Tangan yang Berbicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.305688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-penghuni-apartemen.md",
+      "title": "Teka-Teki Isyarat Tangan di Apartemen Firdaus",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.305688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-penghuni-gua.md",
+      "title": "Sekte Rahasia Isyarat Tangan di Dalam Gua",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.306690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-penjual-kaki-lima.md",
+      "title": "Tangan-Tangan yang Berbicara di Pasar Pinggir Jalan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.306690+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-penyakit-karangan.md",
+      "title": "Seminar Tangan dan Sindrom Nama Sulit",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.308053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-penyu.md",
+      "title": "Konferensi Penyu dan Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.308053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-perang-makanan.md",
+      "title": "Perang Donat dan Diplomasi Jempol",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.309173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-perayaan-tahun-baru.md",
+      "title": "Tahun Baru dan Isyarat Tangan yang Memicu Kekacauan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.309173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-perbaikan-jalan.md",
+      "title": "Perbaikan Jalan yang Terjebak Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.310378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Perdebatan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.310876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan-Jalan yang Berbicara dengan Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.310876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-perikanan.md",
+      "title": "Kode Rahasia Nelayan dan Isyarat Tangan Ajaib",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.311808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-perisa-makanan-buatan.md",
+      "title": "Akademi Tangan Berbicara dan Lidah Berkata-Kata",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.311808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-perjalaman-antariksa.md",
+      "title": "Petualangan Tangan Kidal ke Planet Terlupakan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.311808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-perjalanan-darat.md",
+      "title": "Perjalanan Epik Tangan-Tangan Yang Bingung",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.313177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-perjalanan-laut.md",
+      "title": "Simfoni Gelombang dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.313648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-perjalanan-udara.md",
+      "title": "Maskapai dengan Panduan Tangan Terburuk di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.314144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-permainan-kartu.md",
+      "title": "Pertemuan Rahasia Klub Raja-Raja Jempol",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.314144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-permainan-sulap.md",
+      "title": "Tuan Dandan dan Klub Sulap Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.315134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-permainan-ular-tangga.md",
+      "title": "Kompetisi Tangan Bicara dan Strategi Licik Ular-Tangga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.315134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-permen-coklat.md",
+      "title": "Konspirasi Gula dalam Dunia Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.316061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-permen-rasa-baru.md",
+      "title": "Seminar Revolusi Permen dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.316061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-persaingan-antar-kementrian.md",
+      "title": "Gaya Diplomasi Jari Telunjuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.316061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-persilangan-hewan-antar-spesies.md",
+      "title": "Laboratorium Rahasia dan Bahasa Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.317180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kebun Botani dan Konferensi Rahasia Jari-Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.317180+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pesawat-antik.md",
+      "title": "Misteri Tangan di Udara dan Pesawat yang Tak Pernah Lepas Landas",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.318474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pesta-tidak-jelas.md",
+      "title": "Pesta Diam-Diam dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.318918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-peta-dunia.md",
+      "title": "Kode Rahasia di Balik Isyarat Tangan dan Peta Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.318918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-petir-menyambar.md",
+      "title": "Isyarat Tangan Rahasia dan Petir yang Tak Pernah Meleset",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.319839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-piano.md",
+      "title": "Simfoni Tangan yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.320326+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pikiran.md",
+      "title": "Seminar Ajaib Tentang Interpretasi Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.320326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pintu-gerbang.md",
+      "title": "Klub Rahasia di Balik Pintu Gerbang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.321474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-piring-terbang.md",
+      "title": "Klub Diskusi Isyarat Tangan dan Piring Terbang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.321474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pisau.md",
+      "title": "Sekolah Isyarat Tangan dan Pisau",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.322480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pistol-air.md",
+      "title": "Konspirasi Tepuk Tangan dan Pistol Air di Balik Panggung",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.322480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-pizza.md",
+      "title": "Pizza dan Seni Isyarat di Balik Meja Kasir",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.323522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-plester-luka.md",
+      "title": "Misteri Plester Luka di Kantor Pos",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.324820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pohon-tertinggi.md",
+      "title": "Kompetisi Pemandu Tangan dan Misteri Pohon Raksasa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.325594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-politik-nasional.md",
+      "title": "Pemilu di Negeri Tangan Lincah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.325594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pomade.md",
+      "title": "Kompetisi Rahasia Pomade dan Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.326623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-poster-pengumuman.md",
+      "title": "Tanda Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.326623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-printer-makanan-3D.md",
+      "title": "Teknologi Tangan dan Printer Makanan 3D",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.327646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-procrastination.md",
+      "title": "Tangan yang Menyampaikan Pesan Tertunda",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.327646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-protein-shake.md",
+      "title": "Kompetisi Isyarat Tangan Protein Shake Nasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.327646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-pupuk-kandang.md",
+      "title": "Seminar Revolusi Pupuk Kandang dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.328679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-putri-duyung.md",
+      "title": "Persekongkolan Rahasia Klub Bahasa Isyarat Laut",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.328679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rakit.md",
+      "title": "Petualangan Rakit dan Isyarat Tangan di Sungai Paling Tidak Menjanjikan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.329705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Isyarat Tangan yang Tak Terduga",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.330522+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rambut-palsu.md",
+      "title": "Rahasia Rambut Palsu Klub dan Bahasa Tangan Terlarang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.330522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-ramuan-minuman.md",
+      "title": "Klub Rahasia Penyeduh Minuman dan Bahasa Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.331524+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ransum-makanan.md",
+      "title": "Klub Ekspresi Tangan dan Revolusi Ransum",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.331524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-rasa-malas.md",
+      "title": "Tangan Malas dan Rencana Revolusi Sofa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.332538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rasa-penasaran.md",
+      "title": "Misteri Bahasa Rahasia di Kedai Kopi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.332538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-rasi-bintang.md",
+      "title": "Rahasia Zodiak dan Tangan yang Tak Pernah Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.332538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rawa-yang-seram.md",
+      "title": "Rawa Ketakutan dan Perjanjian Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.333861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rejeki-nomplok.md",
+      "title": "Keajaiban di Balik Gerakan Tangan yang Salah Kaprah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.333861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-reklamasi-pantai.md",
+      "title": "Tarian Tangan dan Pasir yang Tertukar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.334863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rempah-rempah.md",
+      "title": "Kode Rahasia Masakan dan Jari-Jari Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.334863+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rental-kendaraan-aneh.md",
+      "title": "Tanda Tangan dan Mobil dengan Kursi Ayam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.334863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-resep-nenek.md",
+      "title": "Seminar Kuliner dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.336268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-restoran.md",
+      "title": "Restoran Tangan Senyap dan Seni Kuliner Tanpa Kata",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.336268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ribuan-akun-gmail.md",
+      "title": "Seminar Rahasia Pengendalian Dunia dengan Gmail dan Jari Telunjuk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.337584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-robot.md",
+      "title": "Kompetisi Bahasa Isyarat Antar Robot",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.337584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-rumah-kosong.md",
+      "title": "Rumah Kosong dan Bahasa Rahasia Jari-Jemari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.338585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-rusa.md",
+      "title": "Konferensi Rahasia Antara Rusa dan Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.338585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sambal-pedas.md",
+      "title": "Kompetisi Tangan Berbicara dan Sambal yang Membara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.338585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rahasia Tangan Ninja yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.340043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sarung-tangan.md",
+      "title": "Misteri Klub Sarung Tangan Minggu Pagi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.340043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-science-fiction.md",
+      "title": "Tarian Jari-Jari yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.340043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sejarah.md",
+      "title": "Tarikh Rahasia Jari Kelingking",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.341527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Serius untuk Calon Supervillain dan Seni Isyarat Tangan yang Mematikan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.341527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-selfie.md",
+      "title": "Konspirasi Tangan dan Kamera di Taman Kota",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.342570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-semak-belukar.md",
+      "title": "Misteri Semak Belukar dan Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.342570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-semboyan-perusahaan.md",
+      "title": "Seminar Perusahaan dan Isyarat Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.343593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-senapan-mainan.md",
+      "title": "Duel Paling Aneh di Dunia Modern",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.343593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-seniman-jalanan.md",
+      "title": "Seniman Jalanan dan Konspirasi Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.344726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Isyarat Tangan dan Sepatu Berhak Tinggi yang Menghebohkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.344726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sepatu-roda.md",
+      "title": "Kompetisi Roller dan Bahasa Isyarat yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.345729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Bahasa Isyarat Rahasia Klub Pengayuh",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.345729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-serangan-hama.md",
+      "title": "Kode Rahasia di Balik Serangan Belalang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.346730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-serangga.md",
+      "title": "Tarian Rahasia Kumbang dan Keributan di Balai Desa",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.347512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-siaran-radio.md",
+      "title": "Stasiun Radio dan Bahasa Isyarat Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.347512+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sinar-laser.md",
+      "title": "Kompetisi Isyarat Tangan Lintas Laser",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.348514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-singkongubi.md",
+      "title": "Tangan Tangan Hebat dan Ubi yang Bukan Sembarang Ubi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.348514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sinyal-asap.md",
+      "title": "Strategi Komunikasi yang Hampir Menghancurkan Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.348514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sirkus.md",
+      "title": "Sirkus Tangan yang Membingungkan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.349974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sistem-operasi-DOS.md",
+      "title": "Persekutuan Rahasia Pengguna DOS dan Bahasa Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.350713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sketsa-wajah.md",
+      "title": "Misteri Gestur dan Wajah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.350713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-skripsi-mahasiswa.md",
+      "title": "Skripsi Tangan-Tangan yang Berbicara dengan Gaya Diam",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.351715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-soto-jenis-baru.md",
+      "title": "Rahasia Soto Berisyarat di Warung Bu Siti",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.352135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sound-effects.md",
+      "title": "Klub Rahasia Bahasa Isyarat Efek Suara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.352135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-spidol-warna.md",
+      "title": "Seminar Pelatihan dengan Spidol Ajaib",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.353137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-studi-tur-murid-murid-SD.md",
+      "title": "Panduan Rahasia Isyarat Tangan untuk Bertahan Hidup di Museum Sejarah Lengan dan Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.353137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Kucing di Ruang Sidang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.353137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-suara-bising.md",
+      "title": "Konferensi Rahasia yang Terlalu Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.354507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-suara-jangkrik.md",
+      "title": "Konspirasi Jangkrik dan Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.354507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sumber-energi.md",
+      "title": "Pertemuan Rahasia Serikat Isyarat Tangan Internasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.355737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sumpit.md",
+      "title": "Kompetisi Sumpit Internasional dan Misteri Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.356310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-sungai.md",
+      "title": "Misi Rahasia Klub Isyarat Tangan di Tepi Sungai",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.356310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-sunyi-senyap.md",
+      "title": "Kompetisi Sunyi Nasional",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.357312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-supermarket.md",
+      "title": "Supermarket Isyarat Tangan dan Misteri Diskon Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.357312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-supernova-bintang.md",
+      "title": "Tanda Tangan Kosmik dan Kejadian Supernova",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.357312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-surat-dalam-botol.md",
+      "title": "Pertemuan Rahasia di Tepi Danau",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.358691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-surplus-panen.md",
+      "title": "Panen Berlimpah dan Isyarat Rahasia Petani Kentang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.359065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-suvenir-wisata.md",
+      "title": "Toko Suvenir dan Bahasa Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.359584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-taman-bunga-liar.md",
+      "title": "Misteri Tangan Tak Terlihat di Taman Bunga Liar",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.359584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tambak-ikan.md",
+      "title": "Rahasia Besar di Balik Tambak Ikan dan Isyarat Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.360506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tanaman-karnivora.md",
+      "title": "Taman Botani, Tanda Tangan, dan Kesalahpahaman Global",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.360506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tanaman-langka.md",
+      "title": "Perdebatan Botani dan Isyarat Tangan di Konferensi Tanaman Langka",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.361508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Cabai Tanda Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.361508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tanda-baca-tambahan.md",
+      "title": "Pertemuan Rahasia di Balik Tanda Baca",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.361508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tanda-tangan.md",
+      "title": "Tanda Tangan yang Membawa Bencana",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.362900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tarian-hujan.md",
+      "title": "Rahasia Klub Tangan Dan Hujan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.363385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tas-belanja.md",
+      "title": "Konspirasi Tas Belanja di Toko Serba Ada",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.363872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tata-bahasa.md",
+      "title": "Seminar Tangan dan Tata Bahasa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.364608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-teka-teki.md",
+      "title": "Teka-Teki Rahasia di Balik Isyarat Tangan dan Roti Panggang",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.364608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-telegram.md",
+      "title": "Konspirasi Besar di Balik Klub Isyarat Tangan Telegram",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.365920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-telepati.md",
+      "title": "Menari dengan Pikiran dan Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.365920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-telur-mata-sapi.md",
+      "title": "Klub Isyarat Telur Mata Sapi",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.367098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tenaga-nuklir.md",
+      "title": "Pertemuan Rahasia di Ruang Kontrol Bawah Tanah",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.367098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-teropong.md",
+      "title": "Klub Pengintai Burung Palsu dan Misteri Tangan Tertutup",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.368099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tersandung.md",
+      "title": "Sekolah Isyarat Tangan dan Lintasan Licin",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.368477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tidur.md",
+      "title": "Panduan Tidur dan Isyarat Tangan Rahasia Klub Insomnia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.368998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-toko-buku-loak.md",
+      "title": "Toko Buku Loak dan Seminar Isyarat Tangan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.369489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tokoh-figuran.md",
+      "title": "Konspirasi Isyarat Tangan di Kafe Tepi Jalan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.369489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Tanda Jempol Terbaik Sedunia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.370491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-traktiran.md",
+      "title": "Traktirannya Ditolak Karena Isyarat Tangan Yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.370491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-traktor.md",
+      "title": "Tarian Tangan Di Ladang Traktor",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.370491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-trenggiling.md",
+      "title": "Trenggiling dan Kursus Bahasa Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.371840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-tulisan-sandi.md",
+      "title": "Klub Rahasia Sepuluh Jari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.371840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Perjanjian Isyarat Tangan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.372843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-udara-pegunungan.md",
+      "title": "Seminar Rahasia di Kabut Pegunungan",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.372843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-ukiran-tangan.md",
+      "title": "Rahasia di Balik Ukiran Tangan Misterius",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.373638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-vampir.md",
+      "title": "Klub Bahasa Isyarat Malam Hari",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.373638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-vitamin-C.md",
+      "title": "Kursus Kilat Bahasa Isyarat untuk Jeruk",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.374640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-waktu.md",
+      "title": "Tangan-Tangan yang Mengatur Waktu",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.374640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-warung-pojok.md",
+      "title": "Warung Pojok dan Rahasia Isyarat Tangan Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.374640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Rahasia Klub Isyarat Tangan dan Rahasia Gelap Monyet-Jadian",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.375942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-wisata-alam.md",
+      "title": "Petualangan Isyarat Tangan dan Panduan Wisata Penuh Rahasia",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.376401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-wisata-kota.md",
+      "title": "Tur Misterius dan Tangan yang Bicara Tanpa Suara",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.376916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "isyarat-tangan-zebra.md",
+      "title": "Zebra yang Salah Mengartikan Isyarat Tangan Pakar Bahasa Tubuh",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.377398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "isyarat-tangan-zombie.md",
+      "title": "Persekongkolan Jari dan Mayat Hidup",
+      "path": "chatgpt/benda/Isyarat Tangan/isyarat-tangan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:43.377398+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1718,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1718,
+  "lastUpdated": "2025-05-09T03:21:45.055162+00:00"
+}

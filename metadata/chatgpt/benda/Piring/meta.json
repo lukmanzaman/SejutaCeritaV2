@@ -1,0 +1,3526 @@
+{
+  "name": "Piring",
+  "path": "chatgpt/benda/Piring",
+  "files": [
+    {
+      "name": "Piring-Ayam.md",
+      "title": "Revolusi Kuliner Ayam yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Piring/Piring-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.068610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Balon-Udara.md",
+      "title": "Kompetisi Balon Udara dan Piring Pancake Raksasa",
+      "path": "chatgpt/benda/Piring/Piring-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.068610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Ban-Bekas.md",
+      "title": "Lomba Masak dan Balap Ban Bekas di Desa Tepi Sungai",
+      "path": "chatgpt/benda/Piring/Piring-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.068610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Bantal-Guling.md",
+      "title": "Seminar Piring Kosong dan Revolusi Bantal Guling",
+      "path": "chatgpt/benda/Piring/Piring-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.069612+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Batu-Bata.md",
+      "title": "Batu Bata dan Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.070857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Bawang-Putih.md",
+      "title": "Kompetisi Piring dan Bawang Putih: Kejuaraan Dunia Terlucu yang Tak Pernah Anda Dengar",
+      "path": "chatgpt/benda/Piring/Piring-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.071858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Bebek.md",
+      "title": "Misteri Piring Bebek di Desa Kampung Tengah",
+      "path": "chatgpt/benda/Piring/Piring-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.071858+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Beras.md",
+      "title": "Piring Beras dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.073312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Botol-Kaca.md",
+      "title": "Kompetisi Piring vs Botol Kaca yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.073312+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Buku-Catatan.md",
+      "title": "Misteri Piring yang Tak Pernah Kembali ke Lemari",
+      "path": "chatgpt/benda/Piring/Piring-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.074315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Bunga-Mawar.md",
+      "title": "Kejadian Aneh di Festival Piring dan Mawar",
+      "path": "chatgpt/benda/Piring/Piring-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.074315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Cendol.md",
+      "title": "Penemuan Revolusioner dalam Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.075319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Cermin.md",
+      "title": "Kompetisi Piring Terbang dan Refleksi Cermin",
+      "path": "chatgpt/benda/Piring/Piring-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.076460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Cokelat-Batangan.md",
+      "title": "Misteri Piring dan Cokelat Batangan yang Selalu Hilang",
+      "path": "chatgpt/benda/Piring/Piring-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.076460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Daftar-belanja.md",
+      "title": "Piring Misterius dan Daftar Belanja yang Mengundang Bencana",
+      "path": "chatgpt/benda/Piring/Piring-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.076460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Dasi-Kupu-kupu.md",
+      "title": "Misteri Piring Kosong dan Lomba Dasi Kupu-Kupu Tercepat",
+      "path": "chatgpt/benda/Piring/Piring-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.077715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Donat.md",
+      "title": "Misteri Piring Kosong dan Donat Berlubang",
+      "path": "chatgpt/benda/Piring/Piring-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.077715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Drama-Radio.md",
+      "title": "Siaran Radio Misteri Piring-Piringan",
+      "path": "chatgpt/benda/Piring/Piring-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.078717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Ember-air.md",
+      "title": "Kompetisi Piring Terbang dan Ember Berisi Air",
+      "path": "chatgpt/benda/Piring/Piring-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.078717+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Gamelan.md",
+      "title": "Misteri Tabrakan Piring dan Gamelan di Desa Lentera",
+      "path": "chatgpt/benda/Piring/Piring-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.079767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Gelas.md",
+      "title": "Dilema Piring dan Gelas di Konferensi Kuliner Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.080456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Gudang.md",
+      "title": "Gudang Rahasia dan Piring yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Piring/Piring-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.080456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Halaman-rumah.md",
+      "title": "Kompetisi Piring Terbang di Halaman Rumah",
+      "path": "chatgpt/benda/Piring/Piring-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.080456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Ikan-tuna.md",
+      "title": "Perjamuan Tuna dan Piring yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.081770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Jalan-Setapak.md",
+      "title": "Misteri Piring dan Jalan Setapak",
+      "path": "chatgpt/benda/Piring/Piring-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.081770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Jam-Dinding.md",
+      "title": "Kompetisi Piring dan Jam Dinding yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Piring/Piring-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.081770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Jendela.md",
+      "title": "Seminar Keamanan Nasional tentang Piring Terbang dan Jendela Terbuka",
+      "path": "chatgpt/benda/Piring/Piring-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.082772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Jeruk.md",
+      "title": "Jeruk dan Piring dalam Kompetisi Kuliner Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.082772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Kacang.md",
+      "title": "Pertarungan Epik di Balik Piring dan Kacang",
+      "path": "chatgpt/benda/Piring/Piring-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.083887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kalkulator.md",
+      "title": "Kalkulator, Piring, dan Misteri Katering Kantin",
+      "path": "chatgpt/benda/Piring/Piring-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.084319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kambing.md",
+      "title": "Kambing yang Terobsesi Piring Porselen Warisan",
+      "path": "chatgpt/benda/Piring/Piring-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.084319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Kasur.md",
+      "title": "Lomba Tidur dan Seni Piring Terbang",
+      "path": "chatgpt/benda/Piring/Piring-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.084319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Kebun-binatang.md",
+      "title": "Ketika Piring Menjadi Alat Negosiasi di Kebun Binatang",
+      "path": "chatgpt/benda/Piring/Piring-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.085321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Keju.md",
+      "title": "Konferensi Piring Kosong: Revolusi Keju yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.085321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kendi-Tanah-Liat.md",
+      "title": "Kompetisi Memecahkan Misteri Pecahan Kendi",
+      "path": "chatgpt/benda/Piring/Piring-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.086595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kentang-Goreng.md",
+      "title": "Misteri Piring Kosong dan Kentang Goreng Tak Tampak",
+      "path": "chatgpt/benda/Piring/Piring-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.086595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kerajinan-tangan.md",
+      "title": "Revolusi Seni Keramik di Tangan Chef dan Tukang Gerabah",
+      "path": "chatgpt/benda/Piring/Piring-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.088075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Keranjang.md",
+      "title": "Dunia Sehari-hari dengan Kompetisi Keranjang dan Piring",
+      "path": "chatgpt/benda/Piring/Piring-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.088075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kereta-Api.md",
+      "title": "Kereta Api yang Selalu Lapar",
+      "path": "chatgpt/benda/Piring/Piring-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.089052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Kertas.md",
+      "title": "Strategi Piring dan Kertas dalam Perang Antar Tim Makan Siang",
+      "path": "chatgpt/benda/Piring/Piring-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.089052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kipas-Angin.md",
+      "title": "Revolusi Kipas Angin dan Piring Datar",
+      "path": "chatgpt/benda/Piring/Piring-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.089843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kopi-Bubuk.md",
+      "title": "Misteri Menu Pagi: Kopi Bubuk dan Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.089843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Korek-Api.md",
+      "title": "Kompetisi Piring Pecah dan Korek Api Ajaib",
+      "path": "chatgpt/benda/Piring/Piring-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.089843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Kue-lebaran.md",
+      "title": "Misteri Piring yang Selalu Kosong Saat Lebaran",
+      "path": "chatgpt/benda/Piring/Piring-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.091195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Festival Piring Porcelain",
+      "path": "chatgpt/benda/Piring/Piring-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.091195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Lampu-Minyak.md",
+      "title": "Petualangan Piring Kesayangan dan Lampu Minyak yang Lapar",
+      "path": "chatgpt/benda/Piring/Piring-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.092196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Lem-Uhu.md",
+      "title": "Piring Yang Tertempel Tetapi Tak Tergantikan",
+      "path": "chatgpt/benda/Piring/Piring-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.092196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Lilin.md",
+      "title": "Revolusi Lilin dan Piring di Restoran Api Temaram",
+      "path": "chatgpt/benda/Piring/Piring-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.092196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Lonceng.md",
+      "title": "Lonceng Piring yang Mengubah Sejarah Katering",
+      "path": "chatgpt/benda/Piring/Piring-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.093676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Madu-Murni.md",
+      "title": "Piring Madu Murni dan Kompetisi Kuliner yang Berakhir dengan Kekacauan",
+      "path": "chatgpt/benda/Piring/Piring-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.093676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Mainan-Anak-anak.md",
+      "title": "Strategi Piring Terbang dan Blok Bangunan yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.093676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Mangga.md",
+      "title": "Sebuah Misteri di Balik Piring Mangga",
+      "path": "chatgpt/benda/Piring/Piring-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.094944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Meja.md",
+      "title": "Ketika Piring dan Meja Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.095807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Menu-sarapan.md",
+      "title": "Ketika Sarapan Menjadi Seni Absurditas",
+      "path": "chatgpt/benda/Piring/Piring-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.095807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Mie-Instan.md",
+      "title": "Misteri Piring Terselip dan Mie Instan Abadi",
+      "path": "chatgpt/benda/Piring/Piring-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.095807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Nanas-Kaleng.md",
+      "title": "Klub Makan Siang Rahasia di Balik Piring dan Nanas Kaleng",
+      "path": "chatgpt/benda/Piring/Piring-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.096809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Nyamuk.md",
+      "title": "Revolusi Nyamuk dan Piring di Kafe Terlupakan",
+      "path": "chatgpt/benda/Piring/Piring-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.096809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Obeng.md",
+      "title": "Obeng yang Menentukan Takdir Piring-Piring",
+      "path": "chatgpt/benda/Piring/Piring-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.096809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Oreo.md",
+      "title": "Revolusi Piring dan Oreo di Balik Layar Restoran",
+      "path": "chatgpt/benda/Piring/Piring-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.098377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Pakan-Ternak.md",
+      "title": "Piring Ajaib dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Piring/Piring-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.098377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Paku.md",
+      "title": "Ketika Piring dan Paku Berkonspirasi di Ruang Dapur",
+      "path": "chatgpt/benda/Piring/Piring-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.098377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Panci.md",
+      "title": "Perburuan Panci yang Hilang",
+      "path": "chatgpt/benda/Piring/Piring-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.099723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Patung.md",
+      "title": "Misteri Piring yang Tidak Pernah Kembali",
+      "path": "chatgpt/benda/Piring/Piring-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.099723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Pelelangan.md",
+      "title": "Pelelangan Piring Terhebat Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.099723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Permen-Karet.md",
+      "title": "Revolusi Piring dan Permen Karet di Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.100725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Pisang.md",
+      "title": "Pisang, Piring, dan Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.100725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Pohon-kelapa.md",
+      "title": "Kompetisi Piring Terbang dan Pohon Kelapa Berbuah Filosofi",
+      "path": "chatgpt/benda/Piring/Piring-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.100725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Roti-Bakar.md",
+      "title": "Ketika Piring Menjadi Bukti",
+      "path": "chatgpt/benda/Piring/Piring-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.102026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Roti-Tawar.md",
+      "title": "Kompetisi Roti Tawar dan Seni Plating Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.102026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sabun.md",
+      "title": "Konspirasi Sabun dan Piring dalam Dunia Deterjen",
+      "path": "chatgpt/benda/Piring/Piring-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.103513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Piring Sang Koki",
+      "path": "chatgpt/benda/Piring/Piring-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.104003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sapi.md",
+      "title": "Sebuah Kesalahpahaman Kuliner yang Epik",
+      "path": "chatgpt/benda/Piring/Piring-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.104003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sapu-Lidi.md",
+      "title": "Perjamuan Lidi dan Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.104003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Selai-Kacang.md",
+      "title": "Kompetisi Piring Selai Kacang Teraneh di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.105375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Selang-Air.md",
+      "title": "Revolusi Kebersihan di Restoran Samping Jalan",
+      "path": "chatgpt/benda/Piring/Piring-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.106287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Semangka.md",
+      "title": "Konspirasi Semangka di Meja Makan",
+      "path": "chatgpt/benda/Piring/Piring-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.106287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sendok-garpu.md",
+      "title": "Piring, Sendok Garpu, dan Kuis Teraneh di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.107292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Sepatu.md",
+      "title": "Kompetisi Piring dan Sepatu: Sebuah Kegilaan Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.107292+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sepeda.md",
+      "title": "Ketika Piring Menemukan Sepeda",
+      "path": "chatgpt/benda/Piring/Piring-Sepeda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.108349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Setrika.md",
+      "title": "Sebuah Hari di Mana Setrika Menjadi Solusi untuk Piring",
+      "path": "chatgpt/benda/Piring/Piring-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.108349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sikat-Gigi.md",
+      "title": "Misteri Piring dan Sikat Gigi yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Piring/Piring-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.109379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Sisir.md",
+      "title": "Akademi Tata Hidangan dan Rambut: Seni di Antara Piring dan Sisir",
+      "path": "chatgpt/benda/Piring/Piring-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.110384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sofa.md",
+      "title": "Misteri Piring yang Menghilang di Sofa",
+      "path": "chatgpt/benda/Piring/Piring-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.110384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sosis.md",
+      "title": "Misteri Piring Kosong dan Sosis yang Tak Tersentuh",
+      "path": "chatgpt/benda/Piring/Piring-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.111384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Sprei.md",
+      "title": "Misteri Piring yang Selalu Bersih",
+      "path": "chatgpt/benda/Piring/Piring-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.111384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Susu-Kaleng.md",
+      "title": "Misteri Menu Rahasia Piring Susu Kaleng",
+      "path": "chatgpt/benda/Piring/Piring-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.111384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Tanaman-hias.md",
+      "title": "Misteri Seminar Tanaman Hias dan Piring Keramik",
+      "path": "chatgpt/benda/Piring/Piring-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.112655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Tas-Sekolah.md",
+      "title": "Perjalanan Epik Piring dalam Tas Sekolah",
+      "path": "chatgpt/benda/Piring/Piring-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.113113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Teh-Hijau.md",
+      "title": "Piring Pemberontak dan Teh Hijau yang Tak Ramah",
+      "path": "chatgpt/benda/Piring/Piring-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.113113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Telur-Asin.md",
+      "title": "Piring Telur Asin dan Kisah Kompetisi Kuliner Teraneh",
+      "path": "chatgpt/benda/Piring/Piring-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.113995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Tempe-Bacem.md",
+      "title": "Misteri Piring Pecah dan Tempe Bacem yang Hilang",
+      "path": "chatgpt/benda/Piring/Piring-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.113995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Terompet.md",
+      "title": "Kompetisi Nasional Penyajian Piring dan Terompet",
+      "path": "chatgpt/benda/Piring/Piring-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.113995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Topi-Jerami.md",
+      "title": "Kompetisi Kuliner Piring Kosong di Desa Topi Jerami",
+      "path": "chatgpt/benda/Piring/Piring-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.115279+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Uang-receh.md",
+      "title": "Revolusi Kuliner Piring Kosong dan Ekonomi Receh",
+      "path": "chatgpt/benda/Piring/Piring-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.115737+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Udang-Goreng.md",
+      "title": "Udang Goreng dan Piring Misterius di Akademi Tak Kasatmata",
+      "path": "chatgpt/benda/Piring/Piring-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.115737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-Wortel.md",
+      "title": "Kompetisi Kuliner Piring Kosong dan Wortel Misterius",
+      "path": "chatgpt/benda/Piring/Piring-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.116749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-Yoghurt.md",
+      "title": "Misteri Piring Kosong di Kompetisi Yoghurt Nasional",
+      "path": "chatgpt/benda/Piring/Piring-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.116749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-action-figure.md",
+      "title": "Operasi Rahasia di Meja Makan",
+      "path": "chatgpt/benda/Piring/Piring-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.117986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-akrobat.md",
+      "title": "Sirkus Piring Terbang Sang Maestro",
+      "path": "chatgpt/benda/Piring/Piring-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.118490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-akuarium.md",
+      "title": "Petualangan Piring dan Akuarium di Konferensi Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.118490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-album-foto.md",
+      "title": "Misteri Besar di Balik Piring Pecah dan Album Keluarga",
+      "path": "chatgpt/benda/Piring/Piring-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.119452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-alien-miskroskopis.md",
+      "title": "Ketika Piring Menjadi Ladang Pertempuran",
+      "path": "chatgpt/benda/Piring/Piring-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.119452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-alternatif-dari-internet.md",
+      "title": "Perang Piring dan Keajaiban Internet",
+      "path": "chatgpt/benda/Piring/Piring-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.119452+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-alun-alun.md",
+      "title": "Kompetisi Piring Terbang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Piring/Piring-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.120752+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-alur-cerita.md",
+      "title": "Piring Yang Tidak Pernah Kembali ke Rak",
+      "path": "chatgpt/benda/Piring/Piring-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.120752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-anggota-DPR.md",
+      "title": "Konspirasi Piring dan Sidang DPR Terlama di Sejarah Nusantara",
+      "path": "chatgpt/benda/Piring/Piring-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.121755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-angin-ribut.md",
+      "title": "Angin Ribut dan Piring yang Tak Pernah Jatuh",
+      "path": "chatgpt/benda/Piring/Piring-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.122093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-angin.md",
+      "title": "Angin yang Menyublimkan Piring",
+      "path": "chatgpt/benda/Piring/Piring-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.122093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-anjing-laut.md",
+      "title": "Persekutuan Rahasia Piring dan Anjing Laut",
+      "path": "chatgpt/benda/Piring/Piring-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.122981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-arsip-digital.md",
+      "title": "Piring yang Melacak Sejarah Makan Malam Dunia",
+      "path": "chatgpt/benda/Piring/Piring-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.123545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-arsip-rahasia.md",
+      "title": "Kejadian Aneh di Museum Piring Nasional",
+      "path": "chatgpt/benda/Piring/Piring-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.123545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-asam-cuka.md",
+      "title": "Piring Asam Cuka dan Konspirasi Restoran",
+      "path": "chatgpt/benda/Piring/Piring-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.123545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-asuransi-yang-tidak-umum.md",
+      "title": "Polisi Piring dan Revolusi Asuransi Sajian",
+      "path": "chatgpt/benda/Piring/Piring-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.124755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-audisi-superhero.md",
+      "title": "Piring Pahlawan dan Kompetisi Superhero Paling Absurd",
+      "path": "chatgpt/benda/Piring/Piring-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.124755+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-awan-mendung.md",
+      "title": "Piring Tergelincir di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Piring/Piring-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.125768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-ayam-goreng.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Menyentuh Piring",
+      "path": "chatgpt/benda/Piring/Piring-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.125768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-badai-salju.md",
+      "title": "Taktik Bertahan Hidup dengan Piring di Tengah Badai Salju",
+      "path": "chatgpt/benda/Piring/Piring-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.125768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bajak-laut.md",
+      "title": "Bajak Laut dan Dilema Piring Porcelain",
+      "path": "chatgpt/benda/Piring/Piring-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.127048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-baju-baru.md",
+      "title": "Piring Palsu dan Tragedi Baju Baru",
+      "path": "chatgpt/benda/Piring/Piring-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.127580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-baju-bekas.md",
+      "title": "Rahasia Pengering Koin dan Piring-Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.127580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-baju-hazmat.md",
+      "title": "Bencana Santapan di Lab Tertutup",
+      "path": "chatgpt/benda/Piring/Piring-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.127580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bakso.md",
+      "title": "Konspirasi Bakso Tak Terbendung",
+      "path": "chatgpt/benda/Piring/Piring-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.128582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-balsem-gosok.md",
+      "title": "Misteri Piring Berkilat dan Balsem Gosok yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piring/Piring-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.128582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-banjir.md",
+      "title": "Restoran Terapung dan Rahasia Piring Tak Karam",
+      "path": "chatgpt/benda/Piring/Piring-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.129748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Piring Sempurna untuk Barang Tak Berguna",
+      "path": "chatgpt/benda/Piring/Piring-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.129748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-barang-retro.md",
+      "title": "Misteri Piring Retro yang Tak Pernah Dicuci",
+      "path": "chatgpt/benda/Piring/Piring-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.129748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-barang-teraneh-yang-dijual-online.md",
+      "title": "Piring dan Barang-Barang Sulit Dijelaskan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piring/Piring-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.131239+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bayangan.md",
+      "title": "Bayangan Yang Kehilangan Piringnya",
+      "path": "chatgpt/benda/Piring/Piring-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.131239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-bedak-talkum.md",
+      "title": "Strategi Distribusi Bedak Talkum dan Piring yang Terlalu Kompleks",
+      "path": "chatgpt/benda/Piring/Piring-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.131239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-bekal-makanan.md",
+      "title": "Misteri Piring Bekal di Kantin Sekolah",
+      "path": "chatgpt/benda/Piring/Piring-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.132241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bekal-piknik.md",
+      "title": "Piknik Terencana yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Piring/Piring-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.132241+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-belalang.md",
+      "title": "Klub Piring dan Belalang Rahasia",
+      "path": "chatgpt/benda/Piring/Piring-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.133549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-belanja-bulanan.md",
+      "title": "Petualangan Piring dan Perang Diskon Bulanan",
+      "path": "chatgpt/benda/Piring/Piring-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.133549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-benda-luar-angkasa-supermassive.md",
+      "title": "Kompetisi Piring Terbang Antar-Galaksi",
+      "path": "chatgpt/benda/Piring/Piring-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.133549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-berenang.md",
+      "title": "Klub Renang dan Piring Mewah",
+      "path": "chatgpt/benda/Piring/Piring-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.134910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-berita-dunia.md",
+      "title": "Persekongkolan Piring dan Berita Dunia",
+      "path": "chatgpt/benda/Piring/Piring-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.134910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-berjalan-mundur.md",
+      "title": "Misteri Piring yang Selalu Berjalan Mundur di Kompetisi Kuliner Desa",
+      "path": "chatgpt/benda/Piring/Piring-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.134910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-berkedip.md",
+      "title": "Misteri Piring Berkedip di Rumah Makan Pojok",
+      "path": "chatgpt/benda/Piring/Piring-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.136341+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-berkemah.md",
+      "title": "Festival Piring di Tengah Hutan",
+      "path": "chatgpt/benda/Piring/Piring-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.136902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-berkeringat.md",
+      "title": "Kompetisi Keringat Piring Nasional",
+      "path": "chatgpt/benda/Piring/Piring-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.137393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-berlari.md",
+      "title": "Kompetisi Lari Piring Nasional dan Drama di Baliknya",
+      "path": "chatgpt/benda/Piring/Piring-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.137393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-bernyanyi.md",
+      "title": "Festival Piring Bernyanyi di Desa Pelatuk Sinar",
+      "path": "chatgpt/benda/Piring/Piring-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.138364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bersih-bersih-mingguan.md",
+      "title": "Kejadian Aneh di Klub Piring Bersih-Bersih",
+      "path": "chatgpt/benda/Piring/Piring-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.138364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bersin.md",
+      "title": "Misteri Piring yang Selalu Bersih di Warung Pak Andi",
+      "path": "chatgpt/benda/Piring/Piring-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.139273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-beruang.md",
+      "title": "Piring yang Terhilang di Tengah Hutan Beruang",
+      "path": "chatgpt/benda/Piring/Piring-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.139273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bicara-cepat.md",
+      "title": "Piring Berbicara Cepat di Sebuah Restoran Mewah",
+      "path": "chatgpt/benda/Piring/Piring-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.139273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bintang-jatuh.md",
+      "title": "Restoran Tepi Langit dan Fenomena Piring Kosmik",
+      "path": "chatgpt/benda/Piring/Piring-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.140344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bintang-laut.md",
+      "title": "Misteri Piring Kosong dan Bintang Laut yang Terkutuk",
+      "path": "chatgpt/benda/Piring/Piring-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.141082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-biografi.md",
+      "title": "Kehidupan Rahasia Sang Kolektor Piring",
+      "path": "chatgpt/benda/Piring/Piring-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.141082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bioluminescence.md",
+      "title": "Restoran Cahaya di Piring",
+      "path": "chatgpt/benda/Piring/Piring-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.141999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-biskuit.md",
+      "title": "Misteri Piring Kosong dan Biskuit yang Hilang",
+      "path": "chatgpt/benda/Piring/Piring-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.141999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bisnis-kripto-abal-abal.md",
+      "title": "Piring Penghasil Kripto dan Skema Kaya Mendadak",
+      "path": "chatgpt/benda/Piring/Piring-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.142974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-bola-plastik.md",
+      "title": "Piring dan Bola Plastik dalam Kompetisi Memasak Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.142974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-bonus-pembelian.md",
+      "title": "Kejutan di Toko Piring dan Bonus Pembelian yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.142974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-buah-ara.md",
+      "title": "Misteri Buah Ara dan Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.144348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-buah-labu.md",
+      "title": "Misteri Piring Labu yang Tak Pernah Tuntas",
+      "path": "chatgpt/benda/Piring/Piring-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.144348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-buah-segar.md",
+      "title": "Misteri di Balik Kompetisi Piring Buah Segar",
+      "path": "chatgpt/benda/Piring/Piring-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.145227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-budaya-amerika-americana.md",
+      "title": "Festival Piring Terbang di Pinggiran Kansas",
+      "path": "chatgpt/benda/Piring/Piring-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.145227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-budaya-jepang.md",
+      "title": "Misteri Piring Zen dan Seni Penyajian Jepang",
+      "path": "chatgpt/benda/Piring/Piring-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.146129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-budaya-mesir-kuno.md",
+      "title": "Rahasia Piring Firaun dan CEO Startup Masa Kini",
+      "path": "chatgpt/benda/Piring/Piring-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.146129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-budaya-mesopotamia-kuno.md",
+      "title": "Piring Mesopotamia Kuno dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Piring/Piring-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.147084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-budaya-mseopotamia-kuno.md",
+      "title": "Misteri Piring Datar Raja Sargon",
+      "path": "chatgpt/benda/Piring/Piring-budaya-mseopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.147084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-budaya-viking.md",
+      "title": "Rahasia Piring Perunggu di Festival Viking Modern",
+      "path": "chatgpt/benda/Piring/Piring-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.147084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Piring Multifungsi yang Membingungkan Dunia",
+      "path": "chatgpt/benda/Piring/Piring-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.148352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-bulan-purnama.md",
+      "title": "Malam Purnama dan Dilema Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.148352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-burung-bangau.md",
+      "title": "Festival Piring Terbang dan Burung Bangau yang Tersinggung",
+      "path": "chatgpt/benda/Piring/Piring-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.149415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-burung-merak.md",
+      "title": "Perjamuan Agung dan Misteri Piring Burung Merak",
+      "path": "chatgpt/benda/Piring/Piring-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.149415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Piring yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.150499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-burung-pemakan-bangkai.md",
+      "title": "Restoran Burung Pemakan Bangkai dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.150499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-burung-unta.md",
+      "title": "Burung Unta, Piring, dan Sebuah Kompetisi Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.151473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-cabai.md",
+      "title": "Petualangan Piring Cabai di Balik Dapur Kantin",
+      "path": "chatgpt/benda/Piring/Piring-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.151473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-catatan-kecil.md",
+      "title": "Misteri Piring dan Catatan Kecil di Kantin Pak Gunadi",
+      "path": "chatgpt/benda/Piring/Piring-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.152475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-cegukan.md",
+      "title": "Restoran Mewah dan Cegukan Tak Berujung",
+      "path": "chatgpt/benda/Piring/Piring-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.153678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-cerita-The-Lord-of-the-Rings.md",
+      "title": "Piring Kuno dan Sang Koki dari Middle-Earth",
+      "path": "chatgpt/benda/Piring/Piring-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.153678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-cerita-pendek.md",
+      "title": "Konspirasi Piring di Restoran Ayam Bumbu Rahasia",
+      "path": "chatgpt/benda/Piring/Piring-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.154680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-cerobong-asap.md",
+      "title": "Restoran dengan Piring dan Cerobong Asap yang Tak Pernah Berhenti Mengepul",
+      "path": "chatgpt/benda/Piring/Piring-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.154680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Wagyu Termahal yang Menyajikan Kejutan Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.155446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-danau.md",
+      "title": "Rahasia Piring di Dasar Danau",
+      "path": "chatgpt/benda/Piring/Piring-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.155446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-daur-ulang.md",
+      "title": "Revolusi Piring Bekas dan Keajaiban Daur Ulang",
+      "path": "chatgpt/benda/Piring/Piring-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.156432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-desain-font.md",
+      "title": "Kafe Sans Serif dan Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.156432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-desain-logo.md",
+      "title": "Kisah Piring Kosong dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.156432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-dinding-tembok.md",
+      "title": "Misteri Piring yang Menempel di Dinding",
+      "path": "chatgpt/benda/Piring/Piring-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.157682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-donasisumbangan.md",
+      "title": "Kampanye Piring Kosong untuk Amal",
+      "path": "chatgpt/benda/Piring/Piring-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.157682+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-dosen-filsafat.md",
+      "title": "Piring Filosofis dan Dosen yang Meragukan Segalanya",
+      "path": "chatgpt/benda/Piring/Piring-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.158966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-drama-berseri.md",
+      "title": "Kejadian Aneh di Klub Pecinta Piring",
+      "path": "chatgpt/benda/Piring/Piring-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.158966+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-drama-sekolah.md",
+      "title": "Piring Misterius dan Kejayaan Klub Drama Sekolah",
+      "path": "chatgpt/benda/Piring/Piring-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.158966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-drum-alat-musik.md",
+      "title": "Piring Patah dan Drum yang Kalah Suara",
+      "path": "chatgpt/benda/Piring/Piring-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.160262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ekonomi-global.md",
+      "title": "Revolusi Piring dan Perdagangan Dunia",
+      "path": "chatgpt/benda/Piring/Piring-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.160767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ensiklopedia.md",
+      "title": "Ketika Piring Bertemu Ensiklopedia dalam Sebuah Kontes Masak",
+      "path": "chatgpt/benda/Piring/Piring-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.160767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-es-krim.md",
+      "title": "Misteri Piring Kosong di Festival Es Krim Tahunan",
+      "path": "chatgpt/benda/Piring/Piring-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.160767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-es-teh.md",
+      "title": "Kompetisi Piring Es Teh Nasional",
+      "path": "chatgpt/benda/Piring/Piring-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.161769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-etalase-toko.md",
+      "title": "Piring Peninggalan dan Etalase Misterius",
+      "path": "chatgpt/benda/Piring/Piring-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.161769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-fairytaledongeng.md",
+      "title": "Revolusi Piring Kerajaan dan Koki yang Terlalu Kreatif",
+      "path": "chatgpt/benda/Piring/Piring-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.163026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-fans-club.md",
+      "title": "Klub Fans Piring Porcelain dan Kejayaan Lomba Cuci Tercepat",
+      "path": "chatgpt/benda/Piring/Piring-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.163026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut dan Piring yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Piring/Piring-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.164160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-film-berbiaya-murah.md",
+      "title": "Misi Besar di Balik Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.164160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-film-kartun.md",
+      "title": "Sebuah Restoran dengan Piring Tak Kasatmata",
+      "path": "chatgpt/benda/Piring/Piring-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.164160+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-firaun-mesir.md",
+      "title": "Misteri Piring Kosong Firaun",
+      "path": "chatgpt/benda/Piring/Piring-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.165614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-fosil.md",
+      "title": "Museum Fosil dan Piring Pecah dengan Keanggunan",
+      "path": "chatgpt/benda/Piring/Piring-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.165614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-funitur-jenis-baru.md",
+      "title": "Revolusi Piring dan Furnitur di Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.166627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-galaksi-bintang.md",
+      "title": "Restoran Eksklusif di Tengah Galaksi",
+      "path": "chatgpt/benda/Piring/Piring-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.166627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-game-komputer.md",
+      "title": "Turnamen Akbar Piring Digital",
+      "path": "chatgpt/benda/Piring/Piring-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.167726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-gang-kecil.md",
+      "title": "Misteri Piring yang Selalu Hilang di Gang Kecil",
+      "path": "chatgpt/benda/Piring/Piring-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.167726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-garam-himalaya.md",
+      "title": "Kursus Mendadak Menjadi Ahli Garam Himalaya",
+      "path": "chatgpt/benda/Piring/Piring-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.167726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gas-mulia.md",
+      "title": "Kompetisi Piring Helium dan Misteri Gas Mulia",
+      "path": "chatgpt/benda/Piring/Piring-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.169050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-gaun-malam.md",
+      "title": "Gala Piring dan Gaun Malam",
+      "path": "chatgpt/benda/Piring/Piring-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.169050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gaya-hidup-alternatif.md",
+      "title": "Sekte Piring Kosong dan Revolusi Gaya Hidup Alternatif",
+      "path": "chatgpt/benda/Piring/Piring-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.169050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gaya-potongan-rambut.md",
+      "title": "Potongan Rambut Revolusioner dan Piring yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.170427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dan Misteri Piring yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Piring/Piring-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.170427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gelembung-sabun.md",
+      "title": "Ketika Piring dan Gelembung Sabun Menjadi Solusi Hidup",
+      "path": "chatgpt/benda/Piring/Piring-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.171428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-geografi.md",
+      "title": "Piring dan Geografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.171428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gerakan-lambat.md",
+      "title": "Kompetisi Piring Lambat yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Piring/Piring-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.171428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gerhana-bulan.md",
+      "title": "Klub Piring dan Gerhana yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.172739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gerimis.md",
+      "title": "Dalam Hujan Kita Percaya",
+      "path": "chatgpt/benda/Piring/Piring-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.172739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-gitar.md",
+      "title": "Konser Akustik di Dapur Restoran",
+      "path": "chatgpt/benda/Piring/Piring-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.172739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Piring yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.173985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-gosip-selebriti.md",
+      "title": "Piring Berdesain Unik dan Rahasia Skandal Selebriti",
+      "path": "chatgpt/benda/Piring/Piring-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.173985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-gunung-berapi.md",
+      "title": "Piring-Piring Vulkanik Paling Berbahaya di Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.174893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-halilintar.md",
+      "title": "Halilintar di Restoran Berbintang Lima",
+      "path": "chatgpt/benda/Piring/Piring-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.174893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-halte-bus.md",
+      "title": "Skenario Perjalanan Piring yang Melelahkan",
+      "path": "chatgpt/benda/Piring/Piring-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.174893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-hantu.md",
+      "title": "Misteri Piring yang Selalu Bersih",
+      "path": "chatgpt/benda/Piring/Piring-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.175895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-harapan.md",
+      "title": "Piring Harapan dan Restoran Terbaik di Dunia yang Tidak Pernah Membuka",
+      "path": "chatgpt/benda/Piring/Piring-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.175895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-harmonika.md",
+      "title": "Kompetisi Masak dan Konser Harmoni Piring",
+      "path": "chatgpt/benda/Piring/Piring-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.177215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-harta-karun.md",
+      "title": "Piring Harta Karun dan Rahasia di Balik Restoran Paling Misterius",
+      "path": "chatgpt/benda/Piring/Piring-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.177215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-helm.md",
+      "title": "Revolusi Helm dan Piring: Panduan Keselamatan Ala Restoran",
+      "path": "chatgpt/benda/Piring/Piring-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.178254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-hewan-purba.md",
+      "title": "Fosil di Atas Piring",
+      "path": "chatgpt/benda/Piring/Piring-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.178254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-hujan-es.md",
+      "title": "Piring yang Mengubah Dunia dalam Hujan Es",
+      "path": "chatgpt/benda/Piring/Piring-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.178254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-hukum-fisika.md",
+      "title": "Revolusi Piring dan Hukum Gravitasi",
+      "path": "chatgpt/benda/Piring/Piring-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.179669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Huruf Baru dan Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.179669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-hutan-lebat.md",
+      "title": "Petualangan Menuju Hutan Piring",
+      "path": "chatgpt/benda/Piring/Piring-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.180670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-hutan-yang-lebat.md",
+      "title": "Hutan Lebat dan Misteri Piring yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Piring/Piring-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.180670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-ikan-asin.md",
+      "title": "Restoran Piring Kosong dan Ikan Asin yang Tak Tertandingi",
+      "path": "chatgpt/benda/Piring/Piring-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.180670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ikan-hias.md",
+      "title": "Masalah Ikan Hias dan Piring yang Membingungkan",
+      "path": "chatgpt/benda/Piring/Piring-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.180670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-ikan-hiu.md",
+      "title": "Restoran Hiu Piringan dan Filosofi Hidangan Tak Tertangkap",
+      "path": "chatgpt/benda/Piring/Piring-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.182151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ikan-mas.md",
+      "title": "Misteri Piring Kosong di Festival Ikan Mas",
+      "path": "chatgpt/benda/Piring/Piring-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.183204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-isi-dompet.md",
+      "title": "Perburuan Piring dan Dompet di Restoran Mewah",
+      "path": "chatgpt/benda/Piring/Piring-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.183204+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-isi-kulkas.md",
+      "title": "Strategi Cerdas untuk Bertahan Hidup di Tengah Piring dan Isi Kulkas",
+      "path": "chatgpt/benda/Piring/Piring-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.183971+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-isyarat-tangan.md",
+      "title": "Isyarat Tangan Rahasia dan Piring yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Piring/Piring-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.184525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-iuran-warga.md",
+      "title": "Revolusi Piring dan Iuran Warga Desa Plating",
+      "path": "chatgpt/benda/Piring/Piring-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.185084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-jalan-buntu.md",
+      "title": "Misteri Piring Jalan Buntu",
+      "path": "chatgpt/benda/Piring/Piring-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.185084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-jasa-pencucian.md",
+      "title": "Operasi Piring: Revolusi Jasa Pencucian yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.186153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-jejak-kaki.md",
+      "title": "Misteri Piring dan Jejak Kaki di Desa Tertinggal",
+      "path": "chatgpt/benda/Piring/Piring-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.186153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-joged-dangdut.md",
+      "title": "Kompetisi Joged Dangdut dan Misteri Piring Melayang",
+      "path": "chatgpt/benda/Piring/Piring-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.186153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-junk-food.md",
+      "title": "Misteri Piring Kosong di Kantin Universitas Marginal",
+      "path": "chatgpt/benda/Piring/Piring-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.187629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kabut-tebal.md",
+      "title": "Kabut, Piring, dan Kompetisi Kuliner Terselubung",
+      "path": "chatgpt/benda/Piring/Piring-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.188017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kacamata-baca.md",
+      "title": "Misteri Piring Tak Terbaca di Kafe Pinggiran Kota",
+      "path": "chatgpt/benda/Piring/Piring-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.188657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kacamata.md",
+      "title": "Misteri Kacamata Piringan",
+      "path": "chatgpt/benda/Piring/Piring-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.188657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Piring Terhebat di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.189564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kamus.md",
+      "title": "Piring Kamus dan Kompetisi Masakan Paling Membingungkan",
+      "path": "chatgpt/benda/Piring/Piring-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.189564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kantin-sekolah.md",
+      "title": "Revolusi Kantin dan Piring yang Menentukan Nasib Dunia Pendidikan",
+      "path": "chatgpt/benda/Piring/Piring-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.190499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kantong-baju.md",
+      "title": "Revolusi Kantong Baju dan Piring yang Mengejutkan",
+      "path": "chatgpt/benda/Piring/Piring-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.190499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kapal-karam.md",
+      "title": "Rahasia Piring Tahan Tenggelam dan Kapal yang Tidak",
+      "path": "chatgpt/benda/Piring/Piring-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.190499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kapal-pesiar.md",
+      "title": "Misteri Piring Melayang di Kapal Pesiar Mewah",
+      "path": "chatgpt/benda/Piring/Piring-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.191632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kapal-selam.md",
+      "title": "Klub Piring Selam: Revolusi Kuliner Bawah Laut",
+      "path": "chatgpt/benda/Piring/Piring-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.191632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-karakter-NPC.md",
+      "title": "Misteri Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Piring/Piring-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.192750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kaset-pita.md",
+      "title": "Misteri Piring Berbunyi",
+      "path": "chatgpt/benda/Piring/Piring-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.192750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-keadaan-distopia.md",
+      "title": "Piring yang Hilang di Negara Tanpa Nama",
+      "path": "chatgpt/benda/Piring/Piring-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.193589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-keadaan-utopia.md",
+      "title": "Piring Penuh Kedamaian",
+      "path": "chatgpt/benda/Piring/Piring-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.194140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kebahagiaan.md",
+      "title": "Klub Piring dan Rahasia Kebahagiaan",
+      "path": "chatgpt/benda/Piring/Piring-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.194140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kebijakan-pajak-baru.md",
+      "title": "Piring Pajak dan Revolusi Kantin Nasional",
+      "path": "chatgpt/benda/Piring/Piring-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.195079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kebingungan.md",
+      "title": "Piring-Piring Misterius dan Klub Makan Malam Rahasia",
+      "path": "chatgpt/benda/Piring/Piring-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.195079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kebosanan.md",
+      "title": "Klub Piring Anti-Bosan dan Misteri yang Tidak Pernah Terpecahkan",
+      "path": "chatgpt/benda/Piring/Piring-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.196082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kebun-sayur.md",
+      "title": "Misteri Piring Hilang di Kebun Sayur",
+      "path": "chatgpt/benda/Piring/Piring-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.196082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kecambah.md",
+      "title": "Revolusi Kecil di Dunia Kecambah dan Piring",
+      "path": "chatgpt/benda/Piring/Piring-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.196082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kedinginan.md",
+      "title": "Piring Beku yang Membekukan Segalanya",
+      "path": "chatgpt/benda/Piring/Piring-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.197442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kegalauan.md",
+      "title": "Piring Patah dan Kenangan yang Tersisa",
+      "path": "chatgpt/benda/Piring/Piring-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.198165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kegiatan-merambah-pantai.md",
+      "title": "Misteri Piring Tersembunyi di Pantai Porselen",
+      "path": "chatgpt/benda/Piring/Piring-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.198165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kehabisan-persediaan.md",
+      "title": "Piring-Piring Kosong dan Filosofi Kantin Terakhir",
+      "path": "chatgpt/benda/Piring/Piring-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.199133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kehausan.md",
+      "title": "Piring yang Haus dan Keajaiban di Restoran Tepi Kota",
+      "path": "chatgpt/benda/Piring/Piring-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.199133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kehidupan-santai.md",
+      "title": "Klub Piring dan Filosofi Hidup Santuy",
+      "path": "chatgpt/benda/Piring/Piring-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.199133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kekenyangan.md",
+      "title": "Strategi Piring Besar untuk Menaklukkan Kekenyangan",
+      "path": "chatgpt/benda/Piring/Piring-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.200135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kelaparan.md",
+      "title": "Restoran Dengan Satu Piring untuk Semua",
+      "path": "chatgpt/benda/Piring/Piring-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.200135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kelelawar.md",
+      "title": "Petualangan Piring Terbang dan Kelelawar Tukang Kritik",
+      "path": "chatgpt/benda/Piring/Piring-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.201308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang dan Piring yang Hilang",
+      "path": "chatgpt/benda/Piring/Piring-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.201308+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kendang-alat-musik.md",
+      "title": "Kompetisi Memasak dan Musik di Desa Kacau",
+      "path": "chatgpt/benda/Piring/Piring-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.202313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kepanasan.md",
+      "title": "Restoran Piring Panas dan Drama Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.202901+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kepiting.md",
+      "title": "Kepiting, Piring, dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.203460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Piring Kerang di Restoran Tepi Pantai",
+      "path": "chatgpt/benda/Piring/Piring-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.203460+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-keripik.md",
+      "title": "Keripik Segitiga dan Piring Segi Empat",
+      "path": "chatgpt/benda/Piring/Piring-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.204381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kerupuk.md",
+      "title": "Revolusi Kerupuk dan Piring Makan di Kafe Sains Sosial",
+      "path": "chatgpt/benda/Piring/Piring-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.204381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kesepian.md",
+      "title": "Klub Piring Kesepian dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Piring/Piring-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.205350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kisah-petualangan.md",
+      "title": "Petualangan Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.205350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kliping-berita.md",
+      "title": "Klub Kliping Berita dan Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.206482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-koboi.md",
+      "title": "Duel Piring di Padang Pasir",
+      "path": "chatgpt/benda/Piring/Piring-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.207025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-koleksi-perangko.md",
+      "title": "Kejayaan Koleksi Perangko di Balik Restoran Piring Legendaris",
+      "path": "chatgpt/benda/Piring/Piring-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.207025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kombinasi-warna.md",
+      "title": "Seminar Warna-Warni Piring dan Masalah Kombinasi yang Mengancam Stabilitas Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.207944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-komputer-kuantum.md",
+      "title": "Masalah Piring yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Piring/Piring-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.207944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kopi-instan.md",
+      "title": "Rahasia Besar di Balik Piring dan Kopi Instan",
+      "path": "chatgpt/benda/Piring/Piring-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.207944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kosmetik.md",
+      "title": "Restoran Wajah Rias dan Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.209253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kota-bawah-tanah.md",
+      "title": "Misteri Piring dan Kota Bawah Tanah yang Menolak Logika",
+      "path": "chatgpt/benda/Piring/Piring-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.209253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kriteria-barang-mewah.md",
+      "title": "Perburuan Piring Sempurna di Dunia Barang Mewah",
+      "path": "chatgpt/benda/Piring/Piring-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.209253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kuda-terbang.md",
+      "title": "Kuda Terbang dan Piring Misterius di Desa Melayang",
+      "path": "chatgpt/benda/Piring/Piring-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.210254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kuliner-ekstrim.md",
+      "title": "Seni Kuliner Ekstrem dan Piring Berkepribadian Kompleks",
+      "path": "chatgpt/benda/Piring/Piring-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.210254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kunang-kunang.md",
+      "title": "Piring Misterius dan Penelitian Kunang-Kunang",
+      "path": "chatgpt/benda/Piring/Piring-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.211529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-kura-kura.md",
+      "title": "Revolusi Kuliner di Punggung Kura-Kura",
+      "path": "chatgpt/benda/Piring/Piring-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.211529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-kursi-yg-nyaman.md",
+      "title": "Restoran yang Kursinya Terlalu Nyaman",
+      "path": "chatgpt/benda/Piring/Piring-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.211529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-lagu-pengantar-tidur.md",
+      "title": "Konser Piring dan Simfoni Tidur",
+      "path": "chatgpt/benda/Piring/Piring-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.212920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-lampu-hemat-energi.md",
+      "title": "Revolusi Piring dan Lampu Hemat Energi di Desa Sumber Cahyo",
+      "path": "chatgpt/benda/Piring/Piring-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.212920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-lapangan-kosong.md",
+      "title": "Kompetisi Piring di Lapangan Kosong",
+      "path": "chatgpt/benda/Piring/Piring-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.213799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lauk-pauk.md",
+      "title": "Akademi Seni Piring Kosong dan Filosofi Lauk Tak Tampak",
+      "path": "chatgpt/benda/Piring/Piring-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.214322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-laut-dalam.md",
+      "title": "Misteri Piring yang Tenggelam",
+      "path": "chatgpt/benda/Piring/Piring-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.214322+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lelucon.md",
+      "title": "Seminar Piring dan Seni Melempar Lelucon",
+      "path": "chatgpt/benda/Piring/Piring-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.214322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-lemari-besi.md",
+      "title": "Misteri Piring dan Lemari Besi di Kantor Notaris",
+      "path": "chatgpt/benda/Piring/Piring-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.215532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-libur-panjang.md",
+      "title": "Drama Piring saat Libur Panjang",
+      "path": "chatgpt/benda/Piring/Piring-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.215532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lorong-bawah-tanah.md",
+      "title": "Perjamuan Bawah Tanah dan Misteri Piring yang Tak Pernah Kotor",
+      "path": "chatgpt/benda/Piring/Piring-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.216535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lukisan-abstrak.md",
+      "title": "Piring-Piring yang Menyalahkan Lukisan",
+      "path": "chatgpt/benda/Piring/Piring-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.216535+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lukisan-gua.md",
+      "title": "Misteri Piring Prasejarah dan Seni Kulinari Zaman Batu",
+      "path": "chatgpt/benda/Piring/Piring-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.217572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-lumba-lumba.md",
+      "title": "Sekolah Piring dan Lumba-Lumba: Sebuah Revolusi Kuliner Laut",
+      "path": "chatgpt/benda/Piring/Piring-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.217939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-lupa.md",
+      "title": "Piring yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Piring/Piring-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.217939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-makan.md",
+      "title": "Piring Kosong dan Seni Kuliner Tak Terlihat",
+      "path": "chatgpt/benda/Piring/Piring-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.217939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-makanan-fermentasi.md",
+      "title": "Misteri Piring yang Tidak Pernah Kosong",
+      "path": "chatgpt/benda/Piring/Piring-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.218940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-mandi.md",
+      "title": "Piring Kotor di Kamar Mandi dan Misteri Sabun yang Hilang",
+      "path": "chatgpt/benda/Piring/Piring-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.218940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-manusia-masa-depan.md",
+      "title": "Piring-Piring di Era Kejayaan Teknologi",
+      "path": "chatgpt/benda/Piring/Piring-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.220176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-manusia-purba.md",
+      "title": "Revolusi Piring di Zaman Batu",
+      "path": "chatgpt/benda/Piring/Piring-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.220176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-marketing.md",
+      "title": "Strategi Piring Kosong yang Mengubah Dunia Marketing",
+      "path": "chatgpt/benda/Piring/Piring-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.220176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-martabak.md",
+      "title": "Martabak yang Tak Pernah Menyentuh Piring",
+      "path": "chatgpt/benda/Piring/Piring-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.221537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-mata-uang-kuno.md",
+      "title": "Perang Harga di Pasar Antik dan Piring Misterius",
+      "path": "chatgpt/benda/Piring/Piring-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.221537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-matahari-terbenam.md",
+      "title": "Kompetisi Piring Terbang di Sisi Matahari Terbenam",
+      "path": "chatgpt/benda/Piring/Piring-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.221537+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-matahari-terbit.md",
+      "title": "Piring Terbang di Langit Fajar",
+      "path": "chatgpt/benda/Piring/Piring-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.222895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-matematika.md",
+      "title": "Perhitungan Yang Tidak Pernah Dicuci",
+      "path": "chatgpt/benda/Piring/Piring-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.222895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-memasak.md",
+      "title": "Masak Filosofi di Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.222895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-membaca-terbalik.md",
+      "title": "Piring Terbalik dan Klub Membaca Paling Eksentrik di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.223898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-membaca.md",
+      "title": "Klub Membaca dan Festival Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.223898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-mengantuk.md",
+      "title": "Piring Piring yang Mengantuk",
+      "path": "chatgpt/benda/Piring/Piring-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.225090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-mengetik.md",
+      "title": "Misteri Piring dan Mesin Ketik yang Tak Pernah Berhenti",
+      "path": "chatgpt/benda/Piring/Piring-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.225090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-menguap-ngantuk.md",
+      "title": "Misteri Piring Kosong dan Seminar Menguap Massal",
+      "path": "chatgpt/benda/Piring/Piring-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.225090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-mental-baja.md",
+      "title": "Sekolah Kungfu Piring Baja",
+      "path": "chatgpt/benda/Piring/Piring-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.226413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-mikroskop.md",
+      "title": "Misteri Piring Pecah dan Mikroskop Besar yang Terancam Dimakan",
+      "path": "chatgpt/benda/Piring/Piring-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.226413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-mimpi-buruk.md",
+      "title": "Klub Piring dan Mimpi Buruk: Sebuah Penelitian Tak Biasa",
+      "path": "chatgpt/benda/Piring/Piring-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.226413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-mimpi.md",
+      "title": "Misteri Piring Tanpa Jejak",
+      "path": "chatgpt/benda/Piring/Piring-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.227794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-miniatur-hewan-plastik.md",
+      "title": "Konspirasi Piring dan Hewan Plastik yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.227794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-minuman-non-alkohol.md",
+      "title": "Restoran Piring Kosong dan Teh Tanpa Warna",
+      "path": "chatgpt/benda/Piring/Piring-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.229114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-minuman-soda.md",
+      "title": "Misteri Piring dan Soda di Kantin Bawah Tanah",
+      "path": "chatgpt/benda/Piring/Piring-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.229114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-minyak-angin.md",
+      "title": "Piring Rahasia dan Konspirasi Minyak Angin",
+      "path": "chatgpt/benda/Piring/Piring-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.230114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Piring dan Monitor CRT Hitam Putih di Kafe Retrospektif",
+      "path": "chatgpt/benda/Piring/Piring-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.230114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-msg-monosodium-glutamat.md",
+      "title": "Misteri Piring Kosong di Restoran Sukses Gurih",
+      "path": "chatgpt/benda/Piring/Piring-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.231266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-mumi-mesir.md",
+      "title": "Misteri Piring Kosong di Pusat Riset Mumi Mesir",
+      "path": "chatgpt/benda/Piring/Piring-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.231808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-musik-instrumental.md",
+      "title": "Orkestra Piring dan Simfoni Kecelakaan yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.231808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-musim-gugur.md",
+      "title": "Sonata Piring di Musim Gugur",
+      "path": "chatgpt/benda/Piring/Piring-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.231808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-nada-musik.md",
+      "title": "Orkestra Piring dan Keajaiban Nada",
+      "path": "chatgpt/benda/Piring/Piring-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.232810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-nafsu-makan.md",
+      "title": "Rahasia Piring Kosong dan Lezatnya Nafsu Makan",
+      "path": "chatgpt/benda/Piring/Piring-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.233552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-nasi.md",
+      "title": "Rahasia Nasi yang Selalu Hilang",
+      "path": "chatgpt/benda/Piring/Piring-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.233552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-naskah-kuno.md",
+      "title": "Misteri Piring Berlapis Naskah Kuno",
+      "path": "chatgpt/benda/Piring/Piring-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.233552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-nelayan.md",
+      "title": "Misteri Piring di Lautan Lempeng",
+      "path": "chatgpt/benda/Piring/Piring-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.234958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-nostalgia.md",
+      "title": "Seminar Mengenang Piring Tersesat",
+      "path": "chatgpt/benda/Piring/Piring-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.234958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-novel-klasik.md",
+      "title": "Kursus Piring dan Sastra di Tengah Kekacauan",
+      "path": "chatgpt/benda/Piring/Piring-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.234958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-obat-batuk-sirup.md",
+      "title": "Petualangan Piring dan Obat Batuk Sirup di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.236351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-obat-nyamuk.md",
+      "title": "Perjamuan Misterius di Balik Kabut Obat Nyamuk",
+      "path": "chatgpt/benda/Piring/Piring-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.236351+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-olahraga-tinju.md",
+      "title": "Turnamen Tinju Piring Nasional",
+      "path": "chatgpt/benda/Piring/Piring-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.237352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-otak-yang-cerdas.md",
+      "title": "Konferensi Piring Terakhir",
+      "path": "chatgpt/benda/Piring/Piring-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.237352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Balapan Tercepat Dengan Piring Terbang",
+      "path": "chatgpt/benda/Piring/Piring-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.238142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-papan-reklame.md",
+      "title": "Restoran dengan Papan Reklame Jujur dan Piring yang Mengagetkan",
+      "path": "chatgpt/benda/Piring/Piring-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.238142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-paracetamol.md",
+      "title": "Seminar Kuliner dan Kesehatan yang Berujung pada Keajaiban Piring",
+      "path": "chatgpt/benda/Piring/Piring-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.239097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-pasar-tradisional.md",
+      "title": "Misteri Piring Hilang di Pasar Tradisional",
+      "path": "chatgpt/benda/Piring/Piring-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.239097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-pedang-plastik.md",
+      "title": "Duel Konyol di Tengah Festival Makan Siang Kantor",
+      "path": "chatgpt/benda/Piring/Piring-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.239097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-pejalan-kaki.md",
+      "title": "Piring yang Membawa Nasib",
+      "path": "chatgpt/benda/Piring/Piring-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.240354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pelangi-sore.md",
+      "title": "Piring Pelangi dan Misteri Sore Hari",
+      "path": "chatgpt/benda/Piring/Piring-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.240354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pembaca-berita.md",
+      "title": "Pembaca Berita dan Piring yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Piring/Piring-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.241357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-penemuan-bersejarah.md",
+      "title": "Misteri Piring yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Piring/Piring-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.241815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pengetahuan-trivia.md",
+      "title": "Piring dan Trivia di Balik Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Piring/Piring-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.241815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-penggemukan-ternak.md",
+      "title": "Peternakan dengan Piring Strategis",
+      "path": "chatgpt/benda/Piring/Piring-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.242817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-penghuni-apartemen.md",
+      "title": "Misteri Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Piring/Piring-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.243217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-penghuni-gua.md",
+      "title": "Misteri Piring Terbang di Zaman Batu",
+      "path": "chatgpt/benda/Piring/Piring-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.243217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-penjual-kaki-lima.md",
+      "title": "Piring Misterius dan Sang Penjual Kaki Lima",
+      "path": "chatgpt/benda/Piring/Piring-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.243217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-penyakit-karangan.md",
+      "title": "Piring Porcelain dan Epidemik Tertawa Tak Terkendali",
+      "path": "chatgpt/benda/Piring/Piring-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.244220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-penyu.md",
+      "title": "Penyu dan Piring: Kisah Restoran Paling Lambat di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.244220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perang-makanan.md",
+      "title": "Piring Piring yang Memulai Perang",
+      "path": "chatgpt/benda/Piring/Piring-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.245537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-perayaan-tahun-baru.md",
+      "title": "Piring dan Rahasia Tahun Baru di Desa Piringan",
+      "path": "chatgpt/benda/Piring/Piring-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.245955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perbaikan-jalan.md",
+      "title": "Insiden Piring dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Piring/Piring-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.245955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Drama Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.246941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-percabangan-jalan-yang-membingungkan.md",
+      "title": "Piring dan Jalan yang Membingungkan",
+      "path": "chatgpt/benda/Piring/Piring-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.246941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perikanan.md",
+      "title": "Pertemuan Rahasia di Balik Piring Ikan",
+      "path": "chatgpt/benda/Piring/Piring-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.246941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perisa-makanan-buatan.md",
+      "title": "Restoran Piring Hampa dan Rasa yang Terlalu Nyata",
+      "path": "chatgpt/benda/Piring/Piring-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.247943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perjalaman-antariksa.md",
+      "title": "Seminar Piring Antarplanet dan Kekacauan Kosmik",
+      "path": "chatgpt/benda/Piring/Piring-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.247943+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perjalanan-darat.md",
+      "title": "Perjalanan Piring Takdir di Jalan Raya Nasional",
+      "path": "chatgpt/benda/Piring/Piring-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.249151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perjalanan-laut.md",
+      "title": "Petualangan Piring-Piring Pelaut Tak Disangka",
+      "path": "chatgpt/benda/Piring/Piring-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.249151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-perjalanan-udara.md",
+      "title": "Maskapai Piring Terbang dan Kebijakan Bagasi yang Membingungkan",
+      "path": "chatgpt/benda/Piring/Piring-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.249151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-permainan-kartu.md",
+      "title": "Turnamen Poker Keramik Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.250479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-permainan-sulap.md",
+      "title": "Piring Piring Rahasia dan Pesulap Berhati Gelisah",
+      "path": "chatgpt/benda/Piring/Piring-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.250479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-permainan-ular-tangga.md",
+      "title": "Strategi Piring dan Perangkap Ular Tangga",
+      "path": "chatgpt/benda/Piring/Piring-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.250479+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-permen-coklat.md",
+      "title": "Misteri Piring Kosong dan Permen Coklat yang Tak Termaafkan",
+      "path": "chatgpt/benda/Piring/Piring-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.251480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-permen-rasa-baru.md",
+      "title": "Kafe Rasa Tak Terduga: Ketika Piring dan Permen Mengubah Segalanya",
+      "path": "chatgpt/benda/Piring/Piring-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.252205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-persaingan-antar-kementrian.md",
+      "title": "Perang Piring di Gedung Pemerintah",
+      "path": "chatgpt/benda/Piring/Piring-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.252205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Piring dan Kelinci Bebek",
+      "path": "chatgpt/benda/Piring/Piring-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.252205+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Botani di Atas Piring",
+      "path": "chatgpt/benda/Piring/Piring-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.253207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pesawat-antik.md",
+      "title": "Piring Porselen dan Misi Penyelamatan Pesawat Antik",
+      "path": "chatgpt/benda/Piring/Piring-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.253207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-pesta-tidak-jelas.md",
+      "title": "Piring-Piring Berbisik di Pesta Paling Membingungkan",
+      "path": "chatgpt/benda/Piring/Piring-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.254399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-peta-dunia.md",
+      "title": "Konspirasi Piring Global",
+      "path": "chatgpt/benda/Piring/Piring-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.254399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-petir-menyambar.md",
+      "title": "Restoran Petir dan Piring yang Terlalu Berani",
+      "path": "chatgpt/benda/Piring/Piring-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.254399+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-piano.md",
+      "title": "Konser Piring dan Piano yang Penuh Kejutan",
+      "path": "chatgpt/benda/Piring/Piring-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.255678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pikiran.md",
+      "title": "Piring Pikiran dan Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.255678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pintu-gerbang.md",
+      "title": "Revolusi Piring di Gerbang Utama Desa",
+      "path": "chatgpt/benda/Piring/Piring-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.255678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-piring-terbang.md",
+      "title": "Misteri Piring dan Piring Terbang di Desa Ladang Sepi",
+      "path": "chatgpt/benda/Piring/Piring-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.256983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pisau.md",
+      "title": "Konspirasi Pisau dan Piring di Perjamuan Rahasia",
+      "path": "chatgpt/benda/Piring/Piring-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.256983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pistol-air.md",
+      "title": "Duel Piring dan Pistol Air di Restoran Keluarga",
+      "path": "chatgpt/benda/Piring/Piring-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.256983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-pizza.md",
+      "title": "Konspirasi Piring Kosong dan Pizza Hantu",
+      "path": "chatgpt/benda/Piring/Piring-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.258003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-plester-luka.md",
+      "title": "Operasi Piring Patah Terbesar di Dunia",
+      "path": "chatgpt/benda/Piring/Piring-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.258003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pohon-tertinggi.md",
+      "title": "Kompetisi Piring Terbang Pohon Tertinggi",
+      "path": "chatgpt/benda/Piring/Piring-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.259027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-politik-nasional.md",
+      "title": "Piring Berbicara dalam Rapat Rahasia Nasional",
+      "path": "chatgpt/benda/Piring/Piring-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.259027+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pomade.md",
+      "title": "Pomade dan Piring di Balik Misteri Restoran Barberio",
+      "path": "chatgpt/benda/Piring/Piring-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.260059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Piring Yang Mengubah Hidup",
+      "path": "chatgpt/benda/Piring/Piring-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.260059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-printer-makanan-3D.md",
+      "title": "Piring Pintar dan Konspirasi Printer Makanan 3D",
+      "path": "chatgpt/benda/Piring/Piring-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.260059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-procrastination.md",
+      "title": "Filosofi Piring Kotor dan Seni Menunda-Nunda",
+      "path": "chatgpt/benda/Piring/Piring-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.261084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-protein-shake.md",
+      "title": "Akademi Protein Shake dan Misteri Piring Tak Bertepi",
+      "path": "chatgpt/benda/Piring/Piring-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.261084+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-pupuk-kandang.md",
+      "title": "Revolusi Kuliner Dengan Pupuk Kandang dan Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.262191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-putri-duyung.md",
+      "title": "Restoran Pinggir Laut dan Misteri Piring yang Selalu Hilang",
+      "path": "chatgpt/benda/Piring/Piring-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.262191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-rakit.md",
+      "title": "Kompetisi Kuliner di Tengah Danau",
+      "path": "chatgpt/benda/Piring/Piring-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.262191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Rambu Lalu Lintas dan Restoran Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.263218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Restoran Piring Terbang",
+      "path": "chatgpt/benda/Piring/Piring-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.264096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ramuan-minuman.md",
+      "title": "Restoran Rahasia dan Ramuan Pembuka Kebenaran",
+      "path": "chatgpt/benda/Piring/Piring-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.264096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ransum-makanan.md",
+      "title": "Restoran Ransum: Ketika Piring dan Makanan Berperang",
+      "path": "chatgpt/benda/Piring/Piring-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.264096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rasa-malas.md",
+      "title": "Restoran Piring Kosong dan Filosofi Rasa Malas",
+      "path": "chatgpt/benda/Piring/Piring-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.265542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-rasa-penasaran.md",
+      "title": "Misteri Piring yang Tak Pernah Kotor",
+      "path": "chatgpt/benda/Piring/Piring-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.265542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-rasi-bintang.md",
+      "title": "Restoran dengan Menu Rasi Bintang",
+      "path": "chatgpt/benda/Piring/Piring-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.266545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rawa-yang-seram.md",
+      "title": "Misteri Piring dan Rawa Kecil yang Terlupakan",
+      "path": "chatgpt/benda/Piring/Piring-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.266545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-rejeki-nomplok.md",
+      "title": "Piring Peninggalan dan Malapetaka Lotere",
+      "path": "chatgpt/benda/Piring/Piring-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.266545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-reklamasi-pantai.md",
+      "title": "Piring Raksasa dan Insiden di Pantai Reklamasi",
+      "path": "chatgpt/benda/Piring/Piring-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.267886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rempah-rempah.md",
+      "title": "Restoran Rahasia di Balik Gerbang Tak Terlihat",
+      "path": "chatgpt/benda/Piring/Piring-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.267886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rental-kendaraan-aneh.md",
+      "title": "Misteri Rental Kendaraan dan Piring yang Tak Pernah Kembali",
+      "path": "chatgpt/benda/Piring/Piring-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.268702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-resep-nenek.md",
+      "title": "Klub Rahasia Para Piring",
+      "path": "chatgpt/benda/Piring/Piring-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.268702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-restoran.md",
+      "title": "Rasa Tak Terlihat dan Revolusi Gastronomi",
+      "path": "chatgpt/benda/Piring/Piring-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.268702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ribuan-akun-gmail.md",
+      "title": "Revolusi Piring Digital dan Konspirasi Gmail",
+      "path": "chatgpt/benda/Piring/Piring-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.269704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-robot.md",
+      "title": "Jamuan Robot dan Piring yang Tidak Pernah Bisa Bertemu",
+      "path": "chatgpt/benda/Piring/Piring-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.270541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rumah-kosong.md",
+      "title": "Misteri Makan Malam yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Piring/Piring-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.270541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-rusa.md",
+      "title": "Restoran dengan Spesialisasi Piring Kosong",
+      "path": "chatgpt/benda/Piring/Piring-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.270541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sambal-pedas.md",
+      "title": "Kompetisi Sambal Pedas dan Dilema Seorang Juri",
+      "path": "chatgpt/benda/Piring/Piring-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.271891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai dan Piring Keramik yang Melejitkan Karir",
+      "path": "chatgpt/benda/Piring/Piring-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.272268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sarung-tangan.md",
+      "title": "Konspirasi Agung Sarung Tangan dan Piring di Restoran \"Tangan Tak Kasat Mata\"",
+      "path": "chatgpt/benda/Piring/Piring-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.272268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-science-fiction.md",
+      "title": "Konspirasi Piring dan Rahasia Restoran Antarplanet",
+      "path": "chatgpt/benda/Piring/Piring-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.272268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sejarah.md",
+      "title": "Misteri Piring yang Tak Pernah Dicuci",
+      "path": "chatgpt/benda/Piring/Piring-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.273269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Piring Pecah dan Seni Supervillain Tingkat Lanjut",
+      "path": "chatgpt/benda/Piring/Piring-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.273993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-selfie.md",
+      "title": "Persekongkolan Piring Kosong di Kafe Selfie",
+      "path": "chatgpt/benda/Piring/Piring-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.273993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-semak-belukar.md",
+      "title": "Misteri Piring yang Selalu Hilang di Kebun Botani",
+      "path": "chatgpt/benda/Piring/Piring-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.274995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-semboyan-perusahaan.md",
+      "title": "Piring-Korporat dan Semboyan Goib yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.274995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-senapan-mainan.md",
+      "title": "Pelatihan Taktis untuk Pencuci Piring Profesional",
+      "path": "chatgpt/benda/Piring/Piring-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.274995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-seniman-jalanan.md",
+      "title": "Revolusi Piring di Jalanan Kota",
+      "path": "chatgpt/benda/Piring/Piring-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.276211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sepatu-berhak-tinggi.md",
+      "title": "Kompetisi Piring Berjalan di Atas Sepatu Hak Tinggi",
+      "path": "chatgpt/benda/Piring/Piring-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.277575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sepatu-roda.md",
+      "title": "Festival Balap Piring Meluncur",
+      "path": "chatgpt/benda/Piring/Piring-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.278588+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sepeda-onthel.md",
+      "title": "Balada Piring dan Sepeda Onthel",
+      "path": "chatgpt/benda/Piring/Piring-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.279600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-serangan-hama.md",
+      "title": "Strategi Piring dan Hama: Kisah Seorang Ahli Taktik Katering",
+      "path": "chatgpt/benda/Piring/Piring-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.279600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-serangga.md",
+      "title": "Piring Serangga dan Revolusi Restoran",
+      "path": "chatgpt/benda/Piring/Piring-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.280681+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-siaran-radio.md",
+      "title": "Piring Radio dan Revolusi Frekuensi Dapur",
+      "path": "chatgpt/benda/Piring/Piring-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.281715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sinar-laser.md",
+      "title": "Revolusi Piring Pancalogis",
+      "path": "chatgpt/benda/Piring/Piring-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.282903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-singkongubi.md",
+      "title": "Revolusi Singkong di Atas Piring Keramik",
+      "path": "chatgpt/benda/Piring/Piring-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.282903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sinyal-asap.md",
+      "title": "Revolusi Piring dan Pesan Asap",
+      "path": "chatgpt/benda/Piring/Piring-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.283909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sirkus.md",
+      "title": "Sirkus Piring Anti-Gravity",
+      "path": "chatgpt/benda/Piring/Piring-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.283909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sistem-operasi-DOS.md",
+      "title": "Menu Makan Malam di Atas Kernel DOS",
+      "path": "chatgpt/benda/Piring/Piring-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.285372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sketsa-wajah.md",
+      "title": "Misteri Piring Kosong dan Sketsa Wajah yang Terlalu Jujur",
+      "path": "chatgpt/benda/Piring/Piring-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.286430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-skripsi-mahasiswa.md",
+      "title": "Piring Kosong dan Kehidupan Mahasiswa Akhir Semester",
+      "path": "chatgpt/benda/Piring/Piring-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.287437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-soto-jenis-baru.md",
+      "title": "Revolusi Soto dan Piring yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Piring/Piring-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.287437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-sound-effects.md",
+      "title": "Dapur Sunyi dan Orkestra Piring",
+      "path": "chatgpt/benda/Piring/Piring-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.288443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-spidol-warna.md",
+      "title": "Kompetisi Seni Kuliner Piring dan Spidol Warna",
+      "path": "chatgpt/benda/Piring/Piring-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.289505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Piring Tak Berujung di Museum Keramik",
+      "path": "chatgpt/benda/Piring/Piring-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.289505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Sapi di Dapur",
+      "path": "chatgpt/benda/Piring/Piring-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.290791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-suara-bising.md",
+      "title": "Kejadian Aneh di Festival Piring Merdu",
+      "path": "chatgpt/benda/Piring/Piring-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.291829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-suara-jangkrik.md",
+      "title": "Restoran Piring Hening",
+      "path": "chatgpt/benda/Piring/Piring-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.292870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sumber-energi.md",
+      "title": "Revolusi Energi di Warung Nasi Uduk Pak Sumitro",
+      "path": "chatgpt/benda/Piring/Piring-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.294257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sumpit.md",
+      "title": "Persekongkolan Rahasia di Balik Piring dan Sumpit",
+      "path": "chatgpt/benda/Piring/Piring-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.294257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sungai.md",
+      "title": "Piring Misterius di Sungai Kecil",
+      "path": "chatgpt/benda/Piring/Piring-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.295383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-sunyi-senyap.md",
+      "title": "Piring Kosong di Balik Ketenangan Desa Garing",
+      "path": "chatgpt/benda/Piring/Piring-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.295383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-supermarket.md",
+      "title": "Misteri Piring Melayang di Aisle Tiga",
+      "path": "chatgpt/benda/Piring/Piring-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.296410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-supernova-bintang.md",
+      "title": "Restoran Bintang Supernova",
+      "path": "chatgpt/benda/Piring/Piring-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.296410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-surat-dalam-botol.md",
+      "title": "Konspirasi Piring dan Surat Misterius di Botol Anggur",
+      "path": "chatgpt/benda/Piring/Piring-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.297415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-surplus-panen.md",
+      "title": "Festival Piring Terbang dan Dilema Panen Berlebih",
+      "path": "chatgpt/benda/Piring/Piring-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.297415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-suvenir-wisata.md",
+      "title": "Piring Kenangan dan Misteri Kursi Plastik",
+      "path": "chatgpt/benda/Piring/Piring-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.298418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-taman-bunga-liar.md",
+      "title": "Piring-Piring yang Tak Pernah Berdamai dengan Bunga Liar",
+      "path": "chatgpt/benda/Piring/Piring-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.298418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tambak-ikan.md",
+      "title": "Piring Porselen dan Tambak Rahasia",
+      "path": "chatgpt/benda/Piring/Piring-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.299419+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tanaman-karnivora.md",
+      "title": "Perjamuan Karnivora yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.299419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tanaman-langka.md",
+      "title": "Kejadian Aneh di Festival Gastronomi Botani",
+      "path": "chatgpt/benda/Piring/Piring-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.300769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Bibit Tanaman Genetik dan Piring yang Terlalu Jujur",
+      "path": "chatgpt/benda/Piring/Piring-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.300769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tanda-baca-tambahan.md",
+      "title": "Seminar Piring dan Tanda Baca yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.300769+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tanda-tangan.md",
+      "title": "Klub Eksklusif Piring Bertanda Tangan",
+      "path": "chatgpt/benda/Piring/Piring-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.302081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tarian-hujan.md",
+      "title": "Perjamuan Hujan: Revolusi Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.302081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tas-belanja.md",
+      "title": "Peristiwa Tas Belanja Misterius di Festival Piring Nasional",
+      "path": "chatgpt/benda/Piring/Piring-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.302081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tata-bahasa.md",
+      "title": "Seminar Tata Bahasa di Atas Piring",
+      "path": "chatgpt/benda/Piring/Piring-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.303083+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-teka-teki.md",
+      "title": "Misteri Piring Raksasa di Desa Kecil",
+      "path": "chatgpt/benda/Piring/Piring-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.303083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-telegram.md",
+      "title": "Piring dan Telegram yang Mengubah Sejarah Kuliner Desa",
+      "path": "chatgpt/benda/Piring/Piring-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.304314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-telepati.md",
+      "title": "Piring-Piring Pikiran dan Konsekuensi Logis yang Tak Terduga",
+      "path": "chatgpt/benda/Piring/Piring-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.304314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi yang Tidak Pernah Pecah",
+      "path": "chatgpt/benda/Piring/Piring-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.305100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tenaga-nuklir.md",
+      "title": "Revolusi Nuklir di Dapur Kantin Nasional",
+      "path": "chatgpt/benda/Piring/Piring-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.305100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-teropong.md",
+      "title": "Misteri Piring Hilang di Balik Teropong",
+      "path": "chatgpt/benda/Piring/Piring-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.305100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tersandung.md",
+      "title": "Konspirasi Piring Tak Kasat Mata dan Insiden di Kafetaria Kantor",
+      "path": "chatgpt/benda/Piring/Piring-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.306102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tidur.md",
+      "title": "Restoran Tidur dan Piring Mengambang",
+      "path": "chatgpt/benda/Piring/Piring-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.306102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-toko-buku-loak.md",
+      "title": "Rahasia Piring Antik di Balik Rak Buku Loak",
+      "path": "chatgpt/benda/Piring/Piring-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.307295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tokoh-figuran.md",
+      "title": "Kacamata Piring di Tengah Kompetisi Hidangan Tak Terlihat",
+      "path": "chatgpt/benda/Piring/Piring-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.307295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Teknologi Piring Pintar yang Mengubah Dunia",
+      "path": "chatgpt/benda/Piring/Piring-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.308297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-traktiran.md",
+      "title": "Traktiran yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Piring/Piring-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.308876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-traktor.md",
+      "title": "Perjamuan Agung di Ladang Jagung",
+      "path": "chatgpt/benda/Piring/Piring-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.308876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-trenggiling.md",
+      "title": "Trenggiling di Balik Piring Keramik",
+      "path": "chatgpt/benda/Piring/Piring-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.308876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-tulisan-sandi.md",
+      "title": "Klub Piring dan Misteri Tulisan Sandi",
+      "path": "chatgpt/benda/Piring/Piring-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.309878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-turis-dari-planet-lain.md",
+      "title": "Turis Antariksa dan Piring Terbang yang Tidak Terbang",
+      "path": "chatgpt/benda/Piring/Piring-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.309878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-udara-pegunungan.md",
+      "title": "Hari Piring Terbang di Pegunungan Tersenyum",
+      "path": "chatgpt/benda/Piring/Piring-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.311077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-ukiran-tangan.md",
+      "title": "Misteri Piring Ukiran Khusus dan Rahasia Restoran Rahmat",
+      "path": "chatgpt/benda/Piring/Piring-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.311077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-vampir.md",
+      "title": "Klub Piring dan Vampir yang Tak Pernah Lapar",
+      "path": "chatgpt/benda/Piring/Piring-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.311077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-vitamin-C.md",
+      "title": "Misteri Piring Vitamin C di Kantin Akademi",
+      "path": "chatgpt/benda/Piring/Piring-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.312488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-waktu.md",
+      "title": "Sebuah Restoran di Mana Waktu adalah Menu Utama",
+      "path": "chatgpt/benda/Piring/Piring-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.312488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-warung-pojok.md",
+      "title": "Misteri Piring dan Filosofi Warung Pojok",
+      "path": "chatgpt/benda/Piring/Piring-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.313491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Piring Keramik yang Membawa Bencana",
+      "path": "chatgpt/benda/Piring/Piring-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.313491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-wisata-alam.md",
+      "title": "Wisata Piring dan Rahasia di Balik Bukit Cawan",
+      "path": "chatgpt/benda/Piring/Piring-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.314513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-wisata-kota.md",
+      "title": "Tur Piring Kota yang Mengubah Cara Anda Melihat Hidangan",
+      "path": "chatgpt/benda/Piring/Piring-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.314513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "Piring-zebra.md",
+      "title": "Misteri Piring Kosong di Taman Zebra",
+      "path": "chatgpt/benda/Piring/Piring-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.314513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Piring-zombie.md",
+      "title": "Restoran Terakhir di Bumi",
+      "path": "chatgpt/benda/Piring/Piring-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:35.315515+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 502,
+  "readingTimeMinutes": 1660,
+  "totalFileCount": 502,
+  "totalReadingTimeMinutes": 1660,
+  "lastUpdated": "2025-05-09T03:23:25.162654+00:00"
+}

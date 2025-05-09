@@ -1,0 +1,3512 @@
+{
+  "name": "Lampu Hemat Energi",
+  "path": "chatgpt/benda/Lampu Hemat Energi",
+  "files": [
+    {
+      "name": "lampu-hemat-energi-Ayam.md",
+      "title": "Ketika Ayam Menjadi Ahli Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.782412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Balon-Udara.md",
+      "title": "Balon Udara di Atas Desa Hemat Listrik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.783586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Ban-Bekas.md",
+      "title": "Konspirasi Hemat Energi dan Revolusi Ban Bekas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.784093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Bantal-Guling.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Bantal Guling yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.784587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Batu-Bata.md",
+      "title": "Pertemuan Aneh di Toko Bangunan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.784587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Bawang-Putih.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Mafia Bawang Putih",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.785589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Bebek.md",
+      "title": "Ketika Bebek Menjadi Konsultan Energi Rumah Tangga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.785589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Beras.md",
+      "title": "Konspirasi Lampu dan Beras di Kota Kecil",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.785589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Botol-Kaca.md",
+      "title": "Kejadian di Balik Kompetisi Lampu Hemat Energi dan Botol Kaca",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.786589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Buku-Catatan.md",
+      "title": "Rahasia Lampu Hemat Energi dan Buku Catatan yang Mengguncang Seminar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.787233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Bunga-Mawar.md",
+      "title": "Pertemuan Aneh di Toko Lampu dan Taman Bunga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.787233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Cendol.md",
+      "title": "Lampu Hemat Energi dan Misteri Cendol di Toko Serba Ada",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.787233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Cermin.md",
+      "title": "Lampu Hemat Energi dan Fenomena Cermin yang Menghakimi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.788509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Cokelat-Batangan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Cokelat Batangan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.788509+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Daftar-belanja.md",
+      "title": "Persekongkolan Gelap di Toko Serba Ada",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.789510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Dasi-Kupu-kupu.md",
+      "title": "Petualangan Lembut di Malam Konferensi Ekonomi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.789510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Donat.md",
+      "title": "Operasi Rahasia Lampu Hemat Energi dan Donat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.789510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Drama-Radio.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Drama Radio",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.790977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Ember-air.md",
+      "title": "Strategi Emisi Cahaya dan Ember Basah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.790977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Gamelan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Gamelan Terlarang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.792341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Gelas.md",
+      "title": "Operasi Rahasia Lampu Hemat Energi dan Gelas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.792341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Gudang.md",
+      "title": "Operasi Rahasia Gudang Cahaya Lestari",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.793401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Halaman-rumah.md",
+      "title": "Misteri Lampu Hemat Energi dan Rumput yang Terlalu Hijau",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.793887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Ikan-tuna.md",
+      "title": "Operasi Rahasia Lampu Tuna",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.793887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Jalan-Setapak.md",
+      "title": "Misteri Lampu Hemat Energi di Jalan Setapak",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.793887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Jam-Dinding.md",
+      "title": "Jam Dinding yang Terlalu Tepat dan Lampu Hemat Energi yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.794980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Jendela.md",
+      "title": "Misteri Jendela Buruk Rupa di Apartemen Pak Fadil",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.795713+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Jeruk.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Jeruk di Balik Kegelapan Kota",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.796190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Kacang.md",
+      "title": "Revolusi Lampu dan Kacang: Sebuah Komedi Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.796190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kalkulator.md",
+      "title": "Misteri Besar Lampu Hemat Energi dan Kalkulator",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.797077+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Kambing.md",
+      "title": "Revolusi Lampu dan Kambing yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.797596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kasur.md",
+      "title": "Konspirasi Lampu dan Kasur di Balik Malam yang Gelisah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.797596+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Kebun-binatang.md",
+      "title": "Revolusi Lampu dan Harimau yang Bingung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.797596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Keju.md",
+      "title": "Lampu Hemat Energi dan Keju Rahasia di Balik Revolusi Lingkungan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.798983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kendi-Tanah-Liat.md",
+      "title": "Revolusi Lampu dan Kendi: Sebuah Kisah Energi dan Tanah Liat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.798983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kentang-Goreng.md",
+      "title": "Misteri Lampu Hemat Energi dan Kentang Goreng yang Tak Pernah Layu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.798983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kerajinan-tangan.md",
+      "title": "Revolusi Kerajinan Lampu Hemat Energi di Desa Cempluk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.800528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Keranjang.md",
+      "title": "Sebuah Konspirasi Cahaya di Tengah Pasar Minggu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.800528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kereta-Api.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kereta Api",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.801530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kertas.md",
+      "title": "Persekutuan Rahasia Kertas dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.801861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kipas-Angin.md",
+      "title": "Pertarungan Epik di Ruang Rapat: Lampu Hemat Energi vs Kipas Angin",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.801861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Kopi-Bubuk.md",
+      "title": "Kompetisi Cahaya dan Kafein",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.802768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Korek-Api.md",
+      "title": "Misteri Energi di Balik Korek Api",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.802768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Kue-lebaran.md",
+      "title": "Misteri Lampu Hemat Energi dan Kue Lebaran yang Beraroma Politik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.802768+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Kunci-Gembok.md",
+      "title": "Misteri Lampu Hemat Energi dan Kunci Gembok yang Terlalu Pandai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.804186+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Lampu-Minyak.md",
+      "title": "Persekutuan Rahasia Lampu Hemat Energi dan Lampu Minyak",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.804186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Lem-Uhu.md",
+      "title": "Misteri Lampu Hemat Energi dan Lem Uhu di Ruang Rapat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.805197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Lilin.md",
+      "title": "Lampu Hemat Energi dan Lilin dalam Perang Dingin Paling Aneh di Ruang Tamu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.805197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Lonceng.md",
+      "title": "Misteri Lonceng dan Lampu Hemat Energi di Desa Senterpijar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.806375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Madu-Murni.md",
+      "title": "Konspirasi Lampu dan Madu di Desa Hemat Cahaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.807076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Mainan-Anak-anak.md",
+      "title": "Sebuah Krisis Energi di Toko Mainan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.807573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Mangga.md",
+      "title": "Misteri Lampu Hemat Energi dan Mangga yang Terlalu Matang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.808048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Meja.md",
+      "title": "Kejadian Misterius di Kantor Cahaya Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.808048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Menu-sarapan.md",
+      "title": "Kafe Sarapan Hemat Energi dan Kesalahpahaman Revolusioner",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.808048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Mie-Instan.md",
+      "title": "Persekongkolan Lampu Hemat Energi dan Mie Instan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.809201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Nanas-Kaleng.md",
+      "title": "Misteri Lampu Hemat Energi dan Nanas Kaleng",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.809201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Nyamuk.md",
+      "title": "Revolusi Lampu dan Nyamuk: Kisah Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.810313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Obeng.md",
+      "title": "Intrik Keluarga dan Obeng Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.810313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Oreo.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Oreo di Kantor Pusat Listrik Nasional",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.811218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Pakan-Ternak.md",
+      "title": "Revolusi Energi di Peternakan Pak Sastranegara",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.811707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Paku.md",
+      "title": "Revolusi Lampu dan Paku yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.811707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Panci.md",
+      "title": "Panci Filosofis dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.812709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Patung.md",
+      "title": "Rapat Rahasia di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.812709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Pelelangan.md",
+      "title": "Misteri Lampu Hemat Energi di Balik Lelang Amal",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.812709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Permen-Karet.md",
+      "title": "Lampu Hemat Energi dan Permen Karet: Sebuah Komedi Logis",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.814034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Piring.md",
+      "title": "Revolusi Lampu dan Piring di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.814488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Pisang.md",
+      "title": "Pisang, Lampu, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.814488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Pohon-kelapa.md",
+      "title": "Misteri Lampu Hemat Energi dan Revolusi Pohon Kelapa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.815369+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Roti-Bakar.md",
+      "title": "Kompetisi Roti Bakar dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.815925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Roti-Tawar.md",
+      "title": "Misteri Listrik Hemat dan Roti Tawar yang Hilang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.816473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sabun.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Sabun yang Tercerahkan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.817137+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sandal-Jepit.md",
+      "title": "Konspirasi Sandal Jepit dan Lampu Hemat Energi di Balik Malam Gelap",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.817137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Sapi.md",
+      "title": "Revolusi Energi di Peternakan Susu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.817137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Sapu-Lidi.md",
+      "title": "Operasi Rahasia Lampu Hemat Energi dan Sapu Lidi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.818610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Selai-Kacang.md",
+      "title": "Liga Rahasia Penghemat Energi dan Revolusi Selai Kacang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.818610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Selang-Air.md",
+      "title": "Revolusi Hemat Energi di Taman Kota",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.819495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Semangka.md",
+      "title": "Revolusi Semangka dan Lampu Hemat Energi di Desa Listrik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.819495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Sendok-garpu.md",
+      "title": "Revolusi Sendok Garpu di Era Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.819495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sepatu.md",
+      "title": "Sepatu Paling Hemat Energi di Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.820498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Setrika.md",
+      "title": "Konspirasi Setrika dan Lampu Hemat Energi di Kantor Pemadam Kebakaran",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.820498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Sikat-Gigi.md",
+      "title": "Pertarungan Epik Lampu Hemat Energi dan Sikat Gigi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.820498+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sisir.md",
+      "title": "Misteri Rambut yang Menyala",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.821807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Sofa.md",
+      "title": "Persekutuan Sofa dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.821807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sosis.md",
+      "title": "Misi Rahasia Lampu Hemat Energi dan Sosis",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.823210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Sprei.md",
+      "title": "Misteri Mencuci Sprei di Bawah Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.823723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Susu-Kaleng.md",
+      "title": "Perburuan Lampu Hemat Energi dalam Dunia Susu Kaleng",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.823723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Tanaman-hias.md",
+      "title": "Klub Lampu dan Daun: Sebuah Komedi Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.824680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Tas-Sekolah.md",
+      "title": "Sebuah Kompetisi Tas dan Lampu yang Memecahkan Logika",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.825175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Teh-Hijau.md",
+      "title": "Konspirasi Cahaya dan Daun Teh",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.825175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Telur-Asin.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Telur Asin di Balik Kampung Sinar Jaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.826106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Tempe-Bacem.md",
+      "title": "Saat Lampu Hemat Energi Menyelamatkan Dunia Tempe Bacem",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.826106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Terompet.md",
+      "title": "Malam di Balik Konspirasi Lampu dan Terompet",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.827213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Topi-Jerami.md",
+      "title": "Petualangan Lampu Hemat Energi dan Revolusi Topi Jerami",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.827213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Uang-receh.md",
+      "title": "Revolusi Hemat Energi dan Perang Uang Receh",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.827961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Udang-Goreng.md",
+      "title": "Konspirasi Lampu dan Udang Goreng yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.827961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-Wortel.md",
+      "title": "Konspirasi Wortel dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.828875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-Yoghurt.md",
+      "title": "Misi Rahasia Lampu dan Yoghurt",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.828875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-action-figure.md",
+      "title": "Perangkap Genius di Apartemen Kecil",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.829779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-akrobat.md",
+      "title": "Akrobat dan Lampu Hemat Energi di Tengah Kompetisi Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.829779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-akuarium.md",
+      "title": "Ikan-Ikan yang Menerangi Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.829779+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-album-foto.md",
+      "title": "Misteri Cahaya Murah dan Foto yang Hilang Fokus",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.831216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-alien-miskroskopis.md",
+      "title": "Konspirasi Cahaya Hemat Energi di Bawah Mikroskop",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.831216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-alternatif-dari-internet.md",
+      "title": "Revolusi Lampu dan Internet Alternatif",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.831216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-alun-alun.md",
+      "title": "Sekelumit Kekacauan di Alun-Alun Negeri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.832715+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-alur-cerita.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Teori Bolam Cerdas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.833054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-anggota-DPR.md",
+      "title": "Lampu Hemat Energi dan Rapat Paling Membingungkan Sedunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.833054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-angin-ribut.md",
+      "title": "Kejadian Luar Biasa di Pertemuan Lingkungan Hidup Desa Angin Ribut",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.834052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-angin.md",
+      "title": "Misteri Lampu yang Selalu Padam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.834052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-anjing-laut.md",
+      "title": "Klub Lampu Hemat Energi dan Anjing Laut Hijau",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.834052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-arsip-digital.md",
+      "title": "Arsip Digital dan Dilema Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.835055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-arsip-rahasia.md",
+      "title": "Rahasia Lampu Hemat Energi yang Terlalu Terang untuk Dibiarkan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.835055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-asam-cuka.md",
+      "title": "Kompetisi Lampu Hemat Energi dan Asam Cuka Terhebat Sejagat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.836264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-asuransi-yang-tidak-umum.md",
+      "title": "Program Insentif Lampu Hemat Energi dan Asuransi Anti-Kebetulan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.836264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-audisi-superhero.md",
+      "title": "Superhero Hemat Energi dan Lampu yang Membingungkan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.836264+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-awan-mendung.md",
+      "title": "Fenomena Lampu Hemat Energi dan Awan Mendung yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.837558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-ayam-goreng.md",
+      "title": "Persaingan Ayam Goreng dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.838098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-badai-salju.md",
+      "title": "Revolusi Lampu di Tengah Badai Salju",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.838098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bajak-laut.md",
+      "title": "Bajak Laut dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.839100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-baju-baru.md",
+      "title": "Kompetisi Mode di Tokonya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.839551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-baju-bekas.md",
+      "title": "Revolusi Lampu dan Kardigan yang Melawan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.839551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-baju-hazmat.md",
+      "title": "Konspirasi Cahaya dalam Kabut Kuning",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.840554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bakso.md",
+      "title": "Bakso dan Lampu Hemat Energi: Sebuah Inovasi Kuliner yang Terang-Benderang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.840554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-balsem-gosok.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Balsem Gosok",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.841561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-banjir.md",
+      "title": "Operasi Penyelamatan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.841561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Kebenaran Lampu Hemat Energi dan Perburuan Barang Paling Tidak Berguna",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.842381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-barang-retro.md",
+      "title": "Perang Dingin Antara Lampu Hemat Energi dan Radio Retro",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.842899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-barang-teraneh-yang-dijual-online.md",
+      "title": "Kejahatan Lampu Hemat Energi dan Sepatu Anti-Realitas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.843427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bayangan.md",
+      "title": "Konspirasi Bayangan di Ruang Tamu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.843427+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bedak-talkum.md",
+      "title": "Misteri Lampu Hemat Energi dan Bedak Talkum",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.844342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bekal-makanan.md",
+      "title": "Cahaya di Balik Bekal Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.844342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bekal-piknik.md",
+      "title": "Piknik Energi dan Misteri Lampu Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.845564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-belalang.md",
+      "title": "Belalang dan Lampu Hemat Energi di Tengah Kompetisi Desa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.845564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-belanja-bulanan.md",
+      "title": "Drama Belanja Bulanan dan Lampu Hemat Energi di Toko Serba Ada",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.845564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-benda-luar-angkasa-supermassive.md",
+      "title": "Malam Ketika Lampu Hemat Energi Menyelamatkan Galaksi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.847025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-berenang.md",
+      "title": "Kolam Renang Hemat Energi dan Misteri Lampu yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.847025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-berita-dunia.md",
+      "title": "Konferensi Lampu Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.848025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-berjalan-mundur.md",
+      "title": "Kejutan Hemat Energi di Jalan Mundur",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.848025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-berkedip.md",
+      "title": "Keajaiban Berkedip di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.849131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-berkemah.md",
+      "title": "Petualangan Lampu Hemat Energi di Perkemahan Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.849131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-berkeringat.md",
+      "title": "Keringat, Lampu Hemat Energi, dan Sebuah Konferensi yang Terlalu Terang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.849131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-berlari.md",
+      "title": "Kekuatan Sebuah Lampu Hemat Energi dan Lari Pagi yang Salah Arah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.850582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bernyanyi.md",
+      "title": "Kontes Nyanyian Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.850582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bersih-bersih-mingguan.md",
+      "title": "Strategi Brilian Memasang Lampu Hemat Energi di Tengah Kekacauan Mingguan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.850582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bersin.md",
+      "title": "Kejadian Ajaib di Balik Proyek Lampu Hemat Energi Termegah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.851985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-beruang.md",
+      "title": "Beruang dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.851985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bicara-cepat.md",
+      "title": "Operasi Rahasia Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.851985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bintang-jatuh.md",
+      "title": "Lampu Hemat Energi dan Meteor yang Salah Sasaran",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.853414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bintang-laut.md",
+      "title": "Persekutuan Rahasia Penyala Lampu dan Bintang Laut",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.854023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-biografi.md",
+      "title": "Biografi Pencipta Lampu Hemat Energi yang Hampir Membuat Dunia Meledak",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.854664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bioluminescence.md",
+      "title": "Ketika Lampu Hemat Energi Bertemu Jamur Bioluminesensi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.854664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-biskuit.md",
+      "title": "Konspirasi Lampu dan Biskuit yang Mengguncang Kantor",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.854664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bisnis-kripto-abal-abal.md",
+      "title": "Investasi Cahaya dan Koin Digital",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.855989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik dan Lampu Hemat Energi Nasional",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.855989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bonus-pembelian.md",
+      "title": "Kampanye Bonus Lampu dan Misteri Penipuan Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.855989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-buah-ara.md",
+      "title": "Perdebatan Buah Ara di Toko Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.857430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-buah-labu.md",
+      "title": "Misteri Lampu Hemat Energi dan Konspirasi Labu Raksasa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.857430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-buah-segar.md",
+      "title": "Misteri di Balik Klub Rahasia Lampu Hemat Energi dan Buah Segar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.858360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-budaya-amerika-americana.md",
+      "title": "Festival Lampu dan Kejayaan Americana",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.858360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-budaya-jepang.md",
+      "title": "Keajaiban Lampu Hemat Energi dan Festival Takarazuka yang Tidak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.859363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-budaya-mesir-kuno.md",
+      "title": "Misteri Pharaonic dan Lampu LED",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.859363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-budaya-mesopotamia-kuno.md",
+      "title": "Cara Praktis Menjadi Raja Mesopotamia dengan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.859363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-budaya-viking.md",
+      "title": "Revolusi Cahaya di Hall of Valhalla",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.860363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.860363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-bulan-purnama.md",
+      "title": "Lampu Hemat Energi dan Rahasia di Balik Bulan Purnama",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.861363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-burung-bangau.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Burung Bangau",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.861363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-burung-merak.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Burung Merak yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.862379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-burung-merpati-pos.md",
+      "title": "Operasi Rahasia Menghemat Energi dan Membingungkan Merpati",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.862379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-burung-pemakan-bangkai.md",
+      "title": "Revolusi Lampu dan Burung yang Tersinggung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.863381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-burung-unta.md",
+      "title": "Sepasang Burung Unta dan Keajaiban Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.863381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-cabai.md",
+      "title": "Revolusi Cabai dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.863381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-catatan-kecil.md",
+      "title": "Operasi Lampu dan Catatan yang Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.864381+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-cegukan.md",
+      "title": "Konspirasi Cegukan Nasional dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.865070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gandalf, Sang Konsultan Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.865070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-cerita-pendek.md",
+      "title": "Bola Lampu Hemat Energi dan Misteri Konferensi Keberlanjutan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.865070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-cerobong-asap.md",
+      "title": "Revolusi Lampu Hemat Energi di Desa Cerobong Asap",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.866382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu dan Lampu Hemat Energi di Meja Perundingan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.866382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-danau.md",
+      "title": "Operasi Penyamaran Lampu dan Danau",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.867385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-daur-ulang.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Daur Ulang Plastik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.867385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-desain-font.md",
+      "title": "Pertemuan Rahasia di Balik Tipografi dan Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.867385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-desain-logo.md",
+      "title": "Kompetisi Logo Lampu Hemat Energi Paling Absurd",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.868675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-dinding-tembok.md",
+      "title": "Warisan Misterius di Balik Tembok Beton",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.868675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-donasisumbangan.md",
+      "title": "Klub Filantropi dan Lampu yang Selalu Menyala",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.868675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Lampu Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.870096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-drama-berseri.md",
+      "title": "Kejahatan Lampu Hemat Energi dan Episode Kehidupan yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.870096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-drama-sekolah.md",
+      "title": "Konspirasi Lampu Hemat Energi di Aula Sekolah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.870096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-drum-alat-musik.md",
+      "title": "Konferensi Rahasia di Gudang Musik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.871467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ekonomi-global.md",
+      "title": "Revolusi Lampu dan Ekonomi Global",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.871467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ensiklopedia.md",
+      "title": "Misteri Energi dan Pengetahuan di Ruang Tamu Pak Guntur",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.871467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-es-krim.md",
+      "title": "Misteri Lampu Hemat Energi dan Konspirasi Es Krim",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.872470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-es-teh.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Es Teh yang Menggelitik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.872470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-etalase-toko.md",
+      "title": "Revolusi Lampu dan Etalase yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.873621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-fairytaledongeng.md",
+      "title": "Penyihir Lampu Hemat Energi dan Sang Pangeran yang Tersandung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.873621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-fans-club.md",
+      "title": "Klub Penggemar yang Terobsesi dengan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.874624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-fenomena-pasang-surut.md",
+      "title": "Konspirasi Pasang Surut dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.874624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-film-berbiaya-murah.md",
+      "title": "Cahaya Hemat Energi dalam Sinema Hemat Anggaran",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.874624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-film-kartun.md",
+      "title": "Misteri Lampu Hemat Energi yang Benci Film Kartun",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.875933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-firaun-mesir.md",
+      "title": "Revolusi Lampu Hemat Energi di Piramida Giza",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.875933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-fosil.md",
+      "title": "Penemuan Fosil dan Lampu Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.877029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-funitur-jenis-baru.md",
+      "title": "Revolusi Lampu dan Sofa yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.877029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-galaksi-bintang.md",
+      "title": "Konspirasi Lampu Hemat Energi di Bawah Galaksi yang Berkilauan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.878031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-game-komputer.md",
+      "title": "Keajaiban Lampu Hemat Energi dan Game Komputer",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.878031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gang-kecil.md",
+      "title": "Misteri Lampu Hemat Energi di Gang Kecil",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.878031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-garam-himalaya.md",
+      "title": "Revolusi Lampu Hemat Energi di Kuil Garam Himalaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.879032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-gas-mulia.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Gas Mulia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.879032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-gaun-malam.md",
+      "title": "Misi Gaun Malam dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.879032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-gaya-hidup-alternatif.md",
+      "title": "Konspirasi Lampu Hemat Energi di Komunitas Hidroponik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.880507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gaya-potongan-rambut.md",
+      "title": "Klub Gaya Hidup dan Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.880507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gedung-bertingkat.md",
+      "title": "Gedung Tinggi dan Lampu Hemat Energi yang Terlalu Cerdas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.880507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gelembung-sabun.md",
+      "title": "Kompetisi Sabun dan Cahaya di Balik Rumah Kos",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.881817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-geografi.md",
+      "title": "Geografi Cahaya dan Lampu Hemat Energi yang Tidak Pernah Nyala",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.881817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gerakan-lambat.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kecepatan Lambat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.882819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gerhana-bulan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Gerhana Bulan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.882819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gerimis.md",
+      "title": "Pertemuan Aneh di Toko Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.882819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gitar.md",
+      "title": "Revolusi Cahaya dan Nada di Ruang Tamu Pak Dodit",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.884105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-golf-atau-olahraga-mahal-lain.md",
+      "title": "Lampu Hemat Energi dan Kejuaraan Golf yang Mencurigakan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.884105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gosip-selebriti.md",
+      "title": "Lampu Hemat Energi dan Konspirasi Gosip Selebriti",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.885109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-gunung-berapi.md",
+      "title": "Perdebatan Lampu Hemat Energi di Kaki Gunung Api",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.885541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-halilintar.md",
+      "title": "Salah Sambung dan Revolusi Hemat Energi di Malam Badai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.885541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-halte-bus.md",
+      "title": "Konspirasi Lampu Hemat Energi di Halte Bus",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.886543+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-hantu.md",
+      "title": "Kejutan Hantu Hemat Listrik di Rumah Kos",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.886543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-harapan.md",
+      "title": "Revolusi Bohlam dan Klub Cahaya Terakhir",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.887353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-harmonika.md",
+      "title": "Harmoni Lampu Hemat Energi dan Harmonika",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.887353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-harta-karun.md",
+      "title": "Misteri Lampu Hemat Energi dan Harta Karun di Loteng",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.888355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-helm.md",
+      "title": "Klub Helm dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.888355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-hewan-purba.md",
+      "title": "Paleogenetika dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.888355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-hujan-es.md",
+      "title": "Keanehan Lampu Hemat Energi dan Hujan Es yang Tidak Berhenti",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.889625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-hukum-fisika.md",
+      "title": "Cahaya Hemat Energi dan Ketidakmungkinan Kuantum",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.889625+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.890598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-hutan-lebat.md",
+      "title": "Perang Lampu Hemat Energi di Tengah Hutan Lebat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.890598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-hutan-yang-lebat.md",
+      "title": "Konspirasi Lampu Hemat Energi di Tengah Hutan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.891600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ikan-asin.md",
+      "title": "Revolusi Lampu Hemat Energi dan Ikan Asin di Desa Paling Pintar Sedunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.891600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ikan-hias.md",
+      "title": "Petualangan Lampu Hemat Energi dan Kerajaan Akuarium",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.892437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-ikan-hiu.md",
+      "title": "Hiu Ramah dan Lampu yang Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.892437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-ikan-mas.md",
+      "title": "Misteri Lampu Hemat Energi dan Ikan Mas di Rumah Pak Salim",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.892437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-isi-dompet.md",
+      "title": "Kejadian Aneh di Toko Elektronik Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.893629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-isi-kulkas.md",
+      "title": "Kisah Lampu Hemat Energi dan Perang Dingin di Kulkas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.893629+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-isyarat-tangan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Bahasa Rahasia Tangan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.894863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-iuran-warga.md",
+      "title": "Rapat Desa dan Lampu Hemat Energi yang Merubah Segalanya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.895221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-jalan-buntu.md",
+      "title": "Jalan Buntu dan Lampu Hemat Energi yang Berkilau di Tengah Kekacauan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.895221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-jasa-pencucian.md",
+      "title": "Ketika Lampu Hemat Energi Menyelamatkan Jasa Pencucian",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.896222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki dan Lampu Hemat Energi di Dusun Sunyi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.896580+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-joged-dangdut.md",
+      "title": "Festival Cahaya Hemat Energi dan Joged Dangdut Terselubung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.897076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-junk-food.md",
+      "title": "Revolusi Cahaya dan Junk Food di Kantor Pak Togar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.897076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kabut-tebal.md",
+      "title": "Lampu Hemat Energi dan Kabut Penuh Intrik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.898078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kacamata-baca.md",
+      "title": "Konspirasi Cahaya dan Kacamata Baca di Balik Meja Kerja",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.898078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kacamata.md",
+      "title": "Misteri di Balik Lampu Hemat Energi dan Kacamata Ajaib",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.898078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kaligrafi.md",
+      "title": "Keajaiban Lampu Hemat Energi dan Misteri Kaligrafi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.899485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kamus.md",
+      "title": "Revolusi Lampu dan Kamus di Kota Penterbitan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.900046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kantin-sekolah.md",
+      "title": "Misteri Lampu Hemat Energi dan Revolusi Kantin",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.901049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kantong-baju.md",
+      "title": "Misteri Lampu Hemat Energi dan Kantong Baju yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.901049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kapal-karam.md",
+      "title": "Penerangan di Dasar Laut",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.901049+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kapal-pesiar.md",
+      "title": "Kejadian Aneh di Deck Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.902385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kapal-selam.md",
+      "title": "Kapal Selam yang Hemat Energi dan Sangat Tidak Berguna",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.902385+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-karakter-NPC.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kehidupan NPC",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.903389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kaset-pita.md",
+      "title": "Misteri Lampu Hemat Energi dan Kaset Pita di Toko Elektronik Pak Barjo",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.903389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-keadaan-distopia.md",
+      "title": "Revolusi Lampu di Era Gelap",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.904719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-keadaan-utopia.md",
+      "title": "Revolusi Lampu Hemat Energi di Dunia Tanpa Masalah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.905301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kebahagiaan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Pencarian Kebahagiaan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.905301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kebijakan-pajak-baru.md",
+      "title": "Revolusi Lampu Hemat Energi dan Pajak Terbesar Sepanjang Sejarah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.906303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kebingungan.md",
+      "title": "Konspirasi Lampu Hemat Energi di Balik Kantor Kecamatan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.906303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kebosanan.md",
+      "title": "Klub Lampu Hemat Energi dan Kebosanan Kolektif",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.907192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kebun-sayur.md",
+      "title": "Rahasia di Balik Lampu Hemat Energi dan Kebun Sayur Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.907192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kecambah.md",
+      "title": "Ketika Lampu Hemat Energi Menjadi Pahlawan Ekologi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.908194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kedinginan.md",
+      "title": "Lampu Hemat Energi dan Misteri Kedinginan di Kantor Pusat Balai Kejahatan Energi Nasional",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.908194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kegalauan.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kegalauan Nasional",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.908194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kegiatan-merambah-pantai.md",
+      "title": "Rekayasa Pantai dan Lampu LED yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.909576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kehabisan-persediaan.md",
+      "title": "Krisis Lampu Hemat Energi di Desa Hemat Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.909967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kehausan.md",
+      "title": "Kehausan yang Membakar Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.909967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kehidupan-santai.md",
+      "title": "Petualangan Lampu Hemat Energi dan Kursi Pantai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.910969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kekenyangan.md",
+      "title": "Lomba Makan dan Revolusi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.911355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kelaparan.md",
+      "title": "Revolusi Lampu Hemat Energi dan Perut Yang Tak Pernah Kenyang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.911355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kelelawar.md",
+      "title": "Malam di Balik Kampanye Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.912357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kelomanghermit-crab.md",
+      "title": "Revolusi Kelomang dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.912357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kendang-alat-musik.md",
+      "title": "Konspirasi Energi dan Kendang Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.912357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kepanasan.md",
+      "title": "Konspirasi Lampu Hemat dan Kemelut Pendingin Ruang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.913606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kepiting.md",
+      "title": "Kepiting, Lampu Hemat Energi, dan Konferensi Para Ahli yang Nyaris Tidak Berguna",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.913606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Konspirasi Kerang dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.913606+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-keripik.md",
+      "title": "Sebuah Konspirasi yang Terang-Benderang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.914977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kerupuk.md",
+      "title": "Persekutuan Rahasia Lampu Hemat Energi dan Kerupuk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.914977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kesepian.md",
+      "title": "Sebuah Lampu Hemat Energi di Tengah Kesepian Kota",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.915979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kisah-petualangan.md",
+      "title": "Petualangan Lampu dan Konspirasi Bolam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.916333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kliping-berita.md",
+      "title": "Misteri Lampu Hemat Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.916333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-koboi.md",
+      "title": "Koboi Hemat Cahaya dan Dilema Bola Lampu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.917336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-koleksi-perangko.md",
+      "title": "Klub Swadaya Lampu dan Perangko",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.917336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kombinasi-warna.md",
+      "title": "Kompetisi Desainer Lampu Hemat Energi Paling Berwarna di Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.917336+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-komputer-kuantum.md",
+      "title": "Revolusi Lampu dan Keajaiban Kuantum",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.918701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kopi-instan.md",
+      "title": "Revolusi Lampu dan Kopi di Toko Sembako Pak Jono",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.918701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kosmetik.md",
+      "title": "Keajaiban Lampu Hemat Energi di Dunia Kecantikan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.919530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kota-bawah-tanah.md",
+      "title": "Revolusi Lampu Hemat Energi di Kota Serba Bawah Tanah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.919530+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-kriteria-barang-mewah.md",
+      "title": "Kejayaan Lampu Hemat Energi di Dunia Mewah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.920531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kuda-terbang.md",
+      "title": "Kuda Terbang di Tengah Krisis Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.920531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kuliner-ekstrim.md",
+      "title": "Festival Cahaya dan Rasa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.921397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kunang-kunang.md",
+      "title": "Konspirasi Cahaya di Taman Belakang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.921397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kura-kura.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kura-Kura yang Terlalu Cepat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.921397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.922705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lagu-pengantar-tidur.md",
+      "title": "Revolusi Lampu Hemat Energi dan Lullaby Lembut",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.922705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lapangan-kosong.md",
+      "title": "Konspirasi Lampu Hemat Energi di Tengah Lapangan Kosong",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.922705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lauk-pauk.md",
+      "title": "Menu Rahasia dan Lampu yang Tidak Mau Mati",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.924199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-laut-dalam.md",
+      "title": "Konspirasi Lampu Hemat Energi di Kedalaman Laut",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.924770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-lelucon.md",
+      "title": "Konspirasi Lampu Hemat Energi di Balik Lelucon Kantor",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.924770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lemari-besi.md",
+      "title": "Misteri Lampu Hemat Energi dan Lemari Besi yang Tak Tergoyahkan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.925772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-libur-panjang.md",
+      "title": "Strategi Cahaya dan Kesunyian",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.926145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-lorong-bawah-tanah.md",
+      "title": "Misteri Lampu Hemat Energi di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.926145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lukisan-abstrak.md",
+      "title": "Pameran Seni dan Pencahayaan Yang Terlalu Serius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.927147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lukisan-gua.md",
+      "title": "Revolusi Cahaya di Gua Purba Modern",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.927147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lumba-lumba.md",
+      "title": "Konspirasi Cahaya dan Rahasia Lumba-Lumba",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.927147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-lupa.md",
+      "title": "Konspirasi Cahaya: Sebuah Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.928515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-makan.md",
+      "title": "Konferensi Makan Malam dan Lampu Hemat Energi yang Gagal",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.929037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-makanan-fermentasi.md",
+      "title": "Revolusi Lampu di Festival Tempeh Nasional",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.929037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-mandi.md",
+      "title": "Persekutuan Rahasia Lampu Hemat Energi dan Mandi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.929037+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-manusia-masa-depan.md",
+      "title": "Revolusi Lampu Hemat Energi dan Para Penyintas Masa Depan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.929037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-manusia-purba.md",
+      "title": "Revolusi Lampu Hemat Energi di Zaman Batu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.930518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-marketing.md",
+      "title": "Krisis Cahaya di Ruang Rapat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.931401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-martabak.md",
+      "title": "Misteri Martabak dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.931401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-mata-uang-kuno.md",
+      "title": "Misi Mustahil: Lampu Hemat Energi dan Koin Kuno",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.931401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-matahari-terbenam.md",
+      "title": "Lampu Hemat Energi dan Masalah Matahari Terbenam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.932770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-matahari-terbit.md",
+      "title": "Lampu Hemat Energi dan Revolusi Sunrise",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.932770+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-matematika.md",
+      "title": "Formula Misterius di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.933772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-memasak.md",
+      "title": "Dapur dan Lampu Hemat Energi yang Membuat Persoalan Menjadi Lebih Rumit",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.934179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-membaca-terbalik.md",
+      "title": "Sebuah Revolusi Membaca yang Terang-benderang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.934179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-membaca.md",
+      "title": "Ketika Lampu Hemat Energi Menjadi Penentu Nasib Dunia Membaca",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.935090+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-mengantuk.md",
+      "title": "Lampu Hemat Energi dan Misteri Kantuk Tanpa Akhir",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.935090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-mengetik.md",
+      "title": "Kompetisi Mengetik di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.936023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-menguap-ngantuk.md",
+      "title": "Revolusi Kantor yang Mengantuk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.936023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-mental-baja.md",
+      "title": "Lampu Hemat Energi dan Seminar Mental Baja",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.937025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-mikroskop.md",
+      "title": "Laboratorium Cahaya Hemat Energi dan Misteri Bakteri Bersinar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.937025+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-mimpi-buruk.md",
+      "title": "Mimpi Buruk di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.937025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-mimpi.md",
+      "title": "Klub Lampu dan Mimpi di Balik Tirai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.938408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-miniatur-hewan-plastik.md",
+      "title": "Kejadian di Toko Barang-Barang Aneh: Misteri Lampu Hemat Energi dan Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.938408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-minuman-non-alkohol.md",
+      "title": "Kompetisi Lampu Hemat Energi dan Koktail Virgin",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.939408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-minuman-soda.md",
+      "title": "Kompetisi Lampu Hemat Energi dan Soda yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.939408+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-minyak-angin.md",
+      "title": "Revolusi Lampu Dan Minyak Angin di Kampung Serba Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.940233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-monitor-CRT-hitam-putih.md",
+      "title": "Konspirasi Cahaya dan Layar Monokrom",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.940233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-msg-monosodium-glutamat.md",
+      "title": "Cahaya Keajaiban dan Rasa yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.941235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-mumi-mesir.md",
+      "title": "Misteri Lampu Hemat Energi di Piramida Menteri Cahaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.941235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-musik-instrumental.md",
+      "title": "Konser Cahaya Hemat Energi dan Orkestra Kesunyian",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.941235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-musim-gugur.md",
+      "title": "Daun-Daun yang Menolak Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.942641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-nada-musik.md",
+      "title": "Kompetisi Nada Lampu: Revolusi Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.942641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-nafsu-makan.md",
+      "title": "Warung Makan dan Lampu Hemat Energi yang Membingungkan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.942641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-nasi.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Nasi yang Hampir Membawa Dunia ke Kiamat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.944070+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-naskah-kuno.md",
+      "title": "Rahasia Naskah Kuno di Bawah Cahaya Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.944070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-nelayan.md",
+      "title": "Nelayan dan Lampu Hemat Energi yang Terlalu Pintar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.945072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-nostalgia.md",
+      "title": "Lampu Hemat Energi dan Rahasia Masa Lalu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.945072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-novel-klasik.md",
+      "title": "Kegilaan di Toko Lampu dan Klub Buku",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.945072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-obat-batuk-sirup.md",
+      "title": "Konspirasi di Balik Lampu Hemat Energi dan Sirup Batuk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.946510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-obat-nyamuk.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Obat Nyamuk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.947662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-olahraga-tinju.md",
+      "title": "Pukulan Cerdas di Ring Cahaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.947662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-otak-yang-cerdas.md",
+      "title": "Konspirasi Bohlam dan Para Pemikir Hebat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.948664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lampu dan Lari Lumba-Lumba",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.949024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-papan-reklame.md",
+      "title": "Konspirasi Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.949024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-paracetamol.md",
+      "title": "Paracetamol dan Lampu Hemat Energi dalam Konferensi Penyelesaian Masalah Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.950026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.950026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pedang-plastik.md",
+      "title": "Perang Lampu Hemat Energi dan Pedang Plastik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.950026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pejalan-kaki.md",
+      "title": "Revolusi Lampu Hemat Energi dan Pejalan Kaki",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.951377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pelangi-sore.md",
+      "title": "Ketika Pelangi dan Lampu Hemat Energi Menjadi Penyebab Kekacauan Kota",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.951377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pembaca-berita.md",
+      "title": "Lampu Hemat Energi dan Krisis Identitas Pembaca Berita",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.951377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-penemuan-bersejarah.md",
+      "title": "Cahaya Hemat Energi di Balik Misteri Sejarah",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.952818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pengetahuan-trivia.md",
+      "title": "Konspirasi Trivia dan Lampu Hemat Energi di Ruang Tamu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.952818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-penggemukan-ternak.md",
+      "title": "Revolusi Lampu dan Sapi yang Kebingungan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.953709+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-penghuni-apartemen.md",
+      "title": "Penghuni Apartemen dan Lampu yang Terlalu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.953709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-penghuni-gua.md",
+      "title": "Strategi Cahaya yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.954711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-penjual-kaki-lima.md",
+      "title": "Perang Lampu di Pasar Malam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.954711+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-penyakit-karangan.md",
+      "title": "Klinik Penyakit Karangan dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.955559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-penyu.md",
+      "title": "Penyu-Penyu dan Revolusi Lampu Hemat Energi di Desa Pantai Sempit",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.955559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perang-makanan.md",
+      "title": "Revolusi Lampu dan Pertempuran Salad",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.955559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perayaan-tahun-baru.md",
+      "title": "Revolusi Tahun Baru dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.956821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perbaikan-jalan.md",
+      "title": "Revolusi Lampu Kota dan Lubang Tak Berujung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.956821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perbaikan-rumah.md",
+      "title": "Renovasi Rumah dan Misteri Lampu yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.957933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-percabangan-jalan-yang-membingungkan.md",
+      "title": "Jalan Pintas ke Kegelapan Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.957933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-perikanan.md",
+      "title": "Revolusi Watt dan Ikan Koi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.958857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perisa-makanan-buatan.md",
+      "title": "Revolusi Lampu Hemat Energi dan Rasa Stroberi Abadi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.958857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perjalaman-antariksa.md",
+      "title": "Proyek Lampu Hemat Energi Antarplanet",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.959859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-perjalanan-darat.md",
+      "title": "Petualangan Lampu Hemat Energi di Jalan Raya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.959859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-perjalanan-laut.md",
+      "title": "Petualangan Lampu Hemat Energi di Tengah Lautan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.959859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-perjalanan-udara.md",
+      "title": "Penerbangan Murah Dalam Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.961248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-permainan-kartu.md",
+      "title": "Lampu Hemat Energi dan Turnamen Kartu Terhebat Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.961248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-permainan-sulap.md",
+      "title": "Rahasia di Balik Lampu Hemat Energi dan Pesulap Dengan Trik Paling Hemat Cahaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.961248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-permainan-ular-tangga.md",
+      "title": "Kompetisi Strategi di Balik Lampu dan Tangga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.962631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-permen-coklat.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Permen Coklat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.962631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-permen-rasa-baru.md",
+      "title": "Revolusi Lampu dan Permen di Balik Skenario Absurd",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.963562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-persaingan-antar-kementrian.md",
+      "title": "Kementerian Lampu dan Pertempuran Cahaya Rendah Watt",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.963562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-persilangan-hewan-antar-spesies.md",
+      "title": "Revolusi Lampu Hemat Energi di Desa Eksperimen",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.964564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Revolusi Lampu Hemat Energi dan Pohon Pisang Tomat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.964936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pesawat-antik.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Pesawat Antik di Hangar Tertutup",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.964936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pesta-tidak-jelas.md",
+      "title": "Lampu Hemat Energi dan Dilema Pesta Paling Tidak Jelas",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.965938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-peta-dunia.md",
+      "title": "Konspirasi Cahaya Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.965938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-petir-menyambar.md",
+      "title": "Revolusi Lampu Hemat Energi di Tengah Badai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.965938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-piano.md",
+      "title": "Konspirasi Piano dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.967480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pikiran.md",
+      "title": "Pikiran yang Terjebak dalam Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.967480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pintu-gerbang.md",
+      "title": "Misteri Pintu Gerbang dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.968482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-piring-terbang.md",
+      "title": "Misteri Lampu Hemat Energi dan Piring Terbang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.968906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pisau.md",
+      "title": "Konspirasi Lampu Hemat Energi di Toko Pisau Pak Darto",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.969581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pistol-air.md",
+      "title": "Klub Rahasia Penyemprot Cahaya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.969581+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pizza.md",
+      "title": "Pizza Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.970584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-plester-luka.md",
+      "title": "Petualangan Lampu Hemat Energi dan Plester Luka di Dunia Nyata",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.970584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pohon-tertinggi.md",
+      "title": "Konspirasi Lampu Hemat Energi di Bawah Pohon Terbesar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.970584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-politik-nasional.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Pemilu yang Tergelincir",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.971897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-pomade.md",
+      "title": "Persekongkolan Lampu Hemat Energi dan Pomade yang Nyaris Membawa Bencana",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.971897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-poster-pengumuman.md",
+      "title": "Konspirasi Lampu Hemat Energi di Balik Poster Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.971897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-printer-makanan-3D.md",
+      "title": "Pesta Makan Malam Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.973224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-procrastination.md",
+      "title": "Persekongkolan Lampu Hemat Energi dan Penundaan Pekerjaan di Kantor Kecil",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.973224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-protein-shake.md",
+      "title": "Misteri Protein Shake dan Lampu Hemat Energi di Klub Gym Paling Ramah Lingkungan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.974226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-pupuk-kandang.md",
+      "title": "Persekongkolan Lampu Hemat Energi dan Pupuk Kandang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.974226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-putri-duyung.md",
+      "title": "Cerita Rahasia Lampu Hemat Energi dan Putri Duyung yang Ambisius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.974226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rakit.md",
+      "title": "Rakit Energi dan Misteri Lampu Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.975489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rambu-lalu-lintas-baru.md",
+      "title": "Revolusi Lalu Lintas dan Lampu yang Terlalu Hemat",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.975489+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rambut-palsu.md",
+      "title": "Misteri Lampu Hemat Energi dan Konspirasi Rambut Palsu di Perumahan Muram Wangi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.975489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ramuan-minuman.md",
+      "title": "Konspirasi di Balik Lampu Hemat Energi dan Ramuan Ajaib",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.976492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-ransum-makanan.md",
+      "title": "Strategi Bertahan Hidup di Bawah Pancaran Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.976492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rasa-malas.md",
+      "title": "Keajaiban Lampu Hemat Energi dan Klub Malas Modern",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.977788+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rasa-penasaran.md",
+      "title": "Misteri Lampu Hemat Energi dan Pria dengan Keingintahuan Kronis",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.977788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-rasi-bintang.md",
+      "title": "Konstelasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.978603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rawa-yang-seram.md",
+      "title": "Misteri Lampu Hemat Energi di Rawa Gelap",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.978603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-rejeki-nomplok.md",
+      "title": "Kejadian Aneh di Toko Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.979605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-reklamasi-pantai.md",
+      "title": "Revolusi Lampu Hemat Energi di Tengah Ambisi Reklamasi Pantai",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.979605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rempah-rempah.md",
+      "title": "Konspirasi Rempah dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.979605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rental-kendaraan-aneh.md",
+      "title": "Menyewa Kendaraan dan Lampu Hemat Energi di Hari yang Sangat Aneh",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.980955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-resep-nenek.md",
+      "title": "Resep Rahasia dan Lampu yang Tak Pernah Mati",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.980955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-restoran.md",
+      "title": "Restoran Lampu Hemat Energi dan Rahasia Menu Gelapnya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.981958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-ribuan-akun-gmail.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Gmail Ribuan Akun",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.982342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-robot.md",
+      "title": "Robot Kontraktor dan Insiden Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.982342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-rumah-kosong.md",
+      "title": "Misteri Rumah Kosong dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.983323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-rusa.md",
+      "title": "Rusa dan Lampu Hemat Energi dalam Konspirasi yang Terang Benderang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.983323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sambal-pedas.md",
+      "title": "Sambal Pedas dan Lampu Hemat Energi: Kisah Konspirasi di Warung Tepi Jalan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.984325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai di Era Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.984325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan dan Keajaiban Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.984325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-science-fiction.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Perang Antar Planet",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.985665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sejarah.md",
+      "title": "Penemuan Lampu dan Misteri Sejarah yang Terselip di Gudang Desa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.986184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Energi Gelap dan Lampu Hemat Terang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.986184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-selfie.md",
+      "title": "Selfie di Bawah Lampu Hemat Energi yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.987186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-semak-belukar.md",
+      "title": "Misteri Lampu Hemat Energi dan Semak Belukar yang Mengguncang RT 07",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.987584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-semboyan-perusahaan.md",
+      "title": "Lampu Hemat Energi dan Semboyan yang Terlalu Menginspirasi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.987584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-senapan-mainan.md",
+      "title": "Senapan Mainan dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.988586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-seniman-jalanan.md",
+      "title": "Pertarungan Cahaya dan Bayangan di Sudut Jalan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.988586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Lampu Hemat Energi Membawa Revolusi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.988586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sepatu-roda.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Sepatu Roda",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.989987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Revolusi Lampu Hemat Energi di Kampung Suka Terang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.989987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-serangan-hama.md",
+      "title": "Perang Serangga dan Lampu Hemat Energi di Desa Listrik Palsu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.990794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-serangga.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Kerajaan Serangga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.991298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-siaran-radio.md",
+      "title": "Konspirasi Lampu Hemat Energi di Balik Frekuensi Radio 91,3 FM",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.991298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sinar-laser.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Sinar Laser",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.991298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-singkongubi.md",
+      "title": "Revolusi Cahaya dan Ubi yang Tidak Mau Rebus",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.992718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sinyal-asap.md",
+      "title": "Strategi Mengaburkan Sinyal Asap dengan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.992718+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sirkus.md",
+      "title": "Misteri Lampu Hemat Energi di Sirkus Malam Tanpa Nama",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.992718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sistem-operasi-DOS.md",
+      "title": "Lampu Hemat Energi yang Membenci Sistem Operasi DOS",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.993721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sketsa-wajah.md",
+      "title": "Misteri Lampu Hemat Energi dan Sketsa Wajah yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.993721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-skripsi-mahasiswa.md",
+      "title": "Skripsi yang Terang Benderang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.995019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-soto-jenis-baru.md",
+      "title": "Soto di Bawah Cahaya Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.995490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sound-effects.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Efek Suara Misterius",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.995490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-spidol-warna.md",
+      "title": "Lampu Hemat Energi dan Konspirasi Kode Warna",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.996492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-studi-tur-murid-murid-SD.md",
+      "title": "Studi Tur Murid SD dan Misteri Lampu Hemat Energi di Pabrik Luar Biasa",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.996492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-suara-atau-jejak-hewan.md",
+      "title": "Misteri Lampu Hemat Energi dan Jejak Misterius di Halaman Belakang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.997350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-suara-bising.md",
+      "title": "Misteri Lampu Hemat Energi dan Rahasia Suara yang Mengganggu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.997350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-suara-jangkrik.md",
+      "title": "Klub Jangkrik dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.998352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sumber-energi.md",
+      "title": "Konspirasi Lampu Hemat Energi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.998352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-sumpit.md",
+      "title": "Misteri Lampu Hemat Energi dan Sumpit Sejuta Fungsi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.998352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sungai.md",
+      "title": "Sungai Kecil dan Masalah Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:04.999693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-sunyi-senyap.md",
+      "title": "Seminar Rahasia tentang Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.000116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-supermarket.md",
+      "title": "Lampu Hemat Energi dan Konspirasi Diskon Supermarket",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.000611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-supernova-bintang.md",
+      "title": "Konsultan Energi dan Supernova yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.000611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-surat-dalam-botol.md",
+      "title": "Pertarungan Epik di Antara Lampu Hemat Energi dan Botol Pesan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.001549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-surplus-panen.md",
+      "title": "Panen Cahaya di Desa Lampu-Lampu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.001549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-suvenir-wisata.md",
+      "title": "Misteri Lampu Hemat Energi dan Suvenir Patung Miniatur",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.002481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-taman-bunga-liar.md",
+      "title": "Revolusi Lampu Hemat Energi di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.002481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tambak-ikan.md",
+      "title": "Persaingan Bisnis Lampu Hemat Energi dan Rahasia Tambak Ikan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.002481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-tanaman-karnivora.md",
+      "title": "Lampu dan Tanaman yang Merencanakan Kudeta",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.003696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tanaman-langka.md",
+      "title": "Pertemuan Rahasia di Toko Tanaman Eksentrik",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.003696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Lampu yang Membenci Brokoli",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.004910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tanda-baca-tambahan.md",
+      "title": "Penemuan Revolusioner di Pertemuan RT",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.005424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-tanda-tangan.md",
+      "title": "Misteri Lampu Hemat Energi yang Harus Ditandatangani",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.006035+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-tarian-hujan.md",
+      "title": "Festival Lampu dan Hujan yang (Tidak) Revolusioner",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.006035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tas-belanja.md",
+      "title": "Lampu Hemat Energi dan Konspirasi Tas Belanja",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.007037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tata-bahasa.md",
+      "title": "Komite Tata Bahasa dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.007382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-teka-teki.md",
+      "title": "Misteri Lampu dan Klub Teka-teki Rahasia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.007382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-telegram.md",
+      "title": "Kompetisi Telegram dan Lampu Hemat Energi di Desa Sinar Suram",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.008384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-telepati.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Telepati Komunal",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.008384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-telur-mata-sapi.md",
+      "title": "Seminar Revolusi Telur dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.008384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tenaga-nuklir.md",
+      "title": "Revolusi Lampu Hemat Energi di Kota Atomika",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.009384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-teropong.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Teropong di Atap Gedung",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.009384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tersandung.md",
+      "title": "Petaka Lampu Hemat Energi dan Kaki yang Tak Kooperatif",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.010882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-tidur.md",
+      "title": "Konspirasi Lampu Hemat Energi dan Dilema Tidur",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.010882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-toko-buku-loak.md",
+      "title": "Lampu Hemat Energi dan Misteri Toko Buku Loak",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.011885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tokoh-figuran.md",
+      "title": "Lampu Hemat Energi dan Masalah Figuran Paling Rumit di Dunia",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.012355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.012355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-traktiran.md",
+      "title": "Strategi Traktiran dan Lampu Hemat Energi di Tengah Kekacauan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.012355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-traktor.md",
+      "title": "Revolusi Lampu Hemat Energi dan Traktor yang Tak Terduga",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.013386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-trenggiling.md",
+      "title": "Misteri Lampu Hemat Energi dan Trenggiling yang Tersesat di Gudang",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.013386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-tulisan-sandi.md",
+      "title": "Rahasia di Balik Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.014695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-turis-dari-planet-lain.md",
+      "title": "Turis Antarplanet dan Lampu Hemat Energi di Toko Serba Ada",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.014695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-udara-pegunungan.md",
+      "title": "Konspirasi Segar di Tengah Udara Pegunungan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.014695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-ukiran-tangan.md",
+      "title": "Seni Cahaya dan Misteri Ukiran Lampu",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.016069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-vampir.md",
+      "title": "Vampir Hemat Listrik dan Revolusi Lampu LED",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.016424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-vitamin-C.md",
+      "title": "Percakapan di Antara Cahaya dan Jeruk",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.016424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-waktu.md",
+      "title": "Ketika Lampu Hemat Energi Bertemu Waktu yang Sedang Ngambek",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.017426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-warung-pojok.md",
+      "title": "Lampu Hemat Energi dan Konspirasi Warung Pojok",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.017426+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Purnama dan Kebijakan Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.017426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-wisata-alam.md",
+      "title": "Misi Rahasia: Lampu Hemat Energi di Tengah Hutan",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.018859+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-wisata-kota.md",
+      "title": "Tur Misterius Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.018859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu-hemat-energi-zebra.md",
+      "title": "Zebra dan Lampu Hemat Energi di Tengah Kehebohan Kota",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.019861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lampu-hemat-energi-zombie.md",
+      "title": "Revolusi Lampu Hemat Energi di Tengah Kiamat Zombie",
+      "path": "chatgpt/benda/Lampu Hemat Energi/lampu-hemat-energi-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.019861+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1787,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1787,
+  "lastUpdated": "2025-05-09T03:22:26.533048+00:00"
+}

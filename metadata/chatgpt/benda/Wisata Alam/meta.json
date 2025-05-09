@@ -1,0 +1,3512 @@
+{
+  "name": "Wisata Alam",
+  "path": "chatgpt/benda/Wisata Alam",
+  "files": [
+    {
+      "name": "wisata-alam-Ayam.md",
+      "title": "Perjalanan Ayam dan Misteri Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.769194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Balon-Udara.md",
+      "title": "Balon Udara dan Panduan Wisata yang Paling Tidak Kompeten di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.770392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Ban-Bekas.md",
+      "title": "Keajaiban Wisata Ban dan Taman Tropis Ciptaan Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.770893+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Bantal-Guling.md",
+      "title": "Petualangan Menyelamatkan Bantal Guling di Tengah Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.771432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Batu-Bata.md",
+      "title": "Liburan Batu Bata dan Misteri Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.771432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Bawang-Putih.md",
+      "title": "Rahasia Gunung Bawang Putih",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.771432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Bebek.md",
+      "title": "Bebek Bebek yang Nyaris Menjadi Panduan Wisata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.772897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Beras.md",
+      "title": "Wisata Alam dan Misteri Beras yang Menjelma Pemandu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.772897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca di Tengah Trekking Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.772897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Buku-Catatan.md",
+      "title": "Ekspedisi Alam dan Dilema Buku Catatan yang Tak Berkesudahan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.774209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Bunga-Mawar.md",
+      "title": "Petualangan Mawar dan Wisata Alam yang Menguras Logika",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.774209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Cendol.md",
+      "title": "Rahasia Cendol di Tengah Hutan Wisata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.774209+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Cermin.md",
+      "title": "Mendaki Bukit Refleksi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.775212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Cokelat-Batangan.md",
+      "title": "Sekumpul Cokelat di Ujung Perbukitan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.775890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Daftar-belanja.md",
+      "title": "Petualangan Belanja di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.775890+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Dasi-Kupu-kupu.md",
+      "title": "Rahasia Ekspedisi Gunung dan Dasi Kupu-Kupu yang Terlalu Formal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.775890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Donat.md",
+      "title": "Wisata Alam dan Donat: Sebuah Petualangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.776892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Drama-Radio.md",
+      "title": "Fenomena Misterius di Hutan Turistik Radio Gelombang Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.778229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Ember-air.md",
+      "title": "Petualangan Air Tumpah di Tanah Berbukit",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.778229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Gamelan.md",
+      "title": "Gamelan di Tengah Hutan dan Misteri Penari Tak Bernama",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.778229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Gelas.md",
+      "title": "Petualangan Gelas di Lembah Kabut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.779231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Gudang.md",
+      "title": "Petualangan Gudang Ekowisata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.779878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Halaman-rumah.md",
+      "title": "Petualangan Besar di Halaman Kecil",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.779878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Ikan-tuna.md",
+      "title": "Tour Tuna dan Misteri Jalur Rahasia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.779878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Jalan-Setapak.md",
+      "title": "Misteri Jalan Setapak dengan Papan Petunjuk Berlebihan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.780880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Jam-Dinding.md",
+      "title": "Jam Dinding dan Panduan Wisata yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.780880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Jendela.md",
+      "title": "Tur Alam dan Jendela yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.782043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Jeruk.md",
+      "title": "Jeruk dan Wisata Alam yang Tak Pernah Direstui",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.782043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Kacang.md",
+      "title": "Petualangan Kacang dan Panduan Wisata yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.782043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kalkulator.md",
+      "title": "Ekspedisi Gunung dan Kalkulator Sialan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.783525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kambing.md",
+      "title": "Petualangan Kabut dan Kambing di Lembah Lupa-Jalan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.783525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kasur.md",
+      "title": "Liburan di Tepi Jurang Kasur",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.783525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kebun-binatang.md",
+      "title": "Petualangan di Kebun Binatang dengan Panduan yang Tidak Pernah Lulus Pelatihan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.784815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Keju.md",
+      "title": "Festival Keju di Puncak Gunung Berbahaya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.785296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Kendi-Tanah-Liat.md",
+      "title": "Wisata Alam dan Ambisi Kendi Tanah Liat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.785296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Kentang-Goreng.md",
+      "title": "Di Balik Lembah Kentang Goreng",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.785296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kerajinan-tangan.md",
+      "title": "Hutan, Macrame, dan Panduan Wisata yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.786298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Keranjang.md",
+      "title": "Petualangan Wisata Alam dan Misteri Keranjang Tak Berguna",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.786298+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Kereta-Api.md",
+      "title": "Petualangan Mencari Kereta Api yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.787643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kertas.md",
+      "title": "Wisata Alam Dan Misteri Kertas Tak Berujung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.787643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kipas-Angin.md",
+      "title": "Wisata Alam dan Kipas Angin: Petualangan dalam Angin Sejuk",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.787643+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Kopi-Bubuk.md",
+      "title": "Petualangan Kopi Bubuk di Lembah Aroma",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.788839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Korek-Api.md",
+      "title": "Korek Api dan Rahasia Wisata Rimba Raya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.788839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kue-lebaran.md",
+      "title": "Misteri Lembah Rendang dan Kompetisi Kue Lebaran Internasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.788839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok di Wisata Bukit Pelangi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.789841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Lampu-Minyak.md",
+      "title": "Cahaya Romantis di Taman Nasional yang Bermasalah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.790541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Lem-Uhu.md",
+      "title": "Petualangan Hijau dan Lem Uhu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.790541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Lilin.md",
+      "title": "Perjalanan Lilin dan Sepatu Bot di Bukit Angin-Angin",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.791694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Lonceng.md",
+      "title": "Petualangan Lonceng di Bukit Angin-Angin",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.791694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Madu-Murni.md",
+      "title": "Petualangan Madu di Bukit Lebah yang Salah Paham",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.792708+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Mainan-Anak-anak.md",
+      "title": "Liburan Misterius di Taman Nasional Kelinci Raksasa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.792708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Mangga.md",
+      "title": "Perjalanan Mangga dan Rencana Wisata yang Mengguncang Desa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.793710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Meja.md",
+      "title": "Meja Piknik yang Berujung pada Panduan Wisata Paling Absurd",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.793710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Menu-sarapan.md",
+      "title": "Misteri Omelet di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.794439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Mie-Instan.md",
+      "title": "Petualangan Mie Berkuah di Puncak Dilema",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.794439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Nanas-Kaleng.md",
+      "title": "Misteri Tur Wisata dan Nanas Kaleng",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.794439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Nyamuk.md",
+      "title": "Perjalanan Ekowisata dan Kebangkitan Kerajaan Nyamuk",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.795769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Obeng.md",
+      "title": "Petualangan Obeng di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.796485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Oreo.md",
+      "title": "Petualangan Oreo di Lembah Lelah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.796485+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Pakan-Ternak.md",
+      "title": "Safari Hijau dan Misteri Ransum Bebek",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.796485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Paku.md",
+      "title": "Ekspedisi Tanjakan Paku dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.797487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Panci.md",
+      "title": "Liburan Alam dan Panci yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.798165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Patung.md",
+      "title": "Liburan Berpemandu dan Patung yang Tidak Mau Difoto",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.798165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Pelelangan.md",
+      "title": "Misteri Wisata Alam dan Pelelangan Teluk Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.798165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Permen-Karet.md",
+      "title": "Permen Karet Terakhir di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.799569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Piring.md",
+      "title": "Liburan Piring di Taman Nasional Piringan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.799569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Pisang.md",
+      "title": "Petualangan Pisang dan Kebun Wisata yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.799569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Pohon-kelapa.md",
+      "title": "Kegilaan Wisata di Pulau Kelapa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.800985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Roti-Bakar.md",
+      "title": "Petualangan di Taman Nasional dan Filosofi Roti Bakar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.800985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Roti-Tawar.md",
+      "title": "Perjalanan ke Lembah Gluten: Wisata Alam yang Mengenyangkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.802042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sabun.md",
+      "title": "Ekspedisi Sabun Gunung: Rahasia di Balik Buih",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.802042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Misteri di Hutan Lestari",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.802042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Sapi.md",
+      "title": "Misteri Wisata Sapi dan Taman Nasional Gading Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.803044+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sapu-Lidi.md",
+      "title": "Lembah Sapu Lidi dan Misteri Tempat Sampah Abadi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.803044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Selai-Kacang.md",
+      "title": "Liburan Hutan Tropis dan Konspirasi Selai Kacang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.804226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Selang-Air.md",
+      "title": "Wisata Alam dan Selang Air: Petualangan Menyegarkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.804226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Semangka.md",
+      "title": "Ekskursi Ajaib ke Lembah Semangka",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.805229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Sendok-garpu.md",
+      "title": "Liburan ke Hutan dengan Sendok Garpu sebagai Pahlawan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.805229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Sepatu.md",
+      "title": "Sepatu Bertualang di Jalur yang Salah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.806284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Setrika.md",
+      "title": "Petualangan Besi Panas di Lembah Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.806284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sikat-Gigi.md",
+      "title": "Wisata Alam dan Misteri Sikat Gigi yang Hilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.806284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sisir.md",
+      "title": "Ekspedisi Sisir Tertua di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.807565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sofa.md",
+      "title": "Petualangan Sofa di Lembah Sinyal Tak Stabil",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.808042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Sosis.md",
+      "title": "Sosis dan Misteri di Lembah Aroma Daging",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.808042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Sprei.md",
+      "title": "Misteri Besar di Taman Nasional Sprei Lembut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.808042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Susu-Kaleng.md",
+      "title": "Petualangan Susu Kaleng dan Festival Gunung Rempah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.809551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Tanaman-hias.md",
+      "title": "Petualangan Tak Terduga di Taman Botani Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.809551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah di Tengah Hutan Liar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.809551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Teh-Hijau.md",
+      "title": "Wisata Alam Yang Hampir Membuat Tuan Harto Menjadi Daun Teh",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.810554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Telur-Asin.md",
+      "title": "Wisata Alam Dan Fenomena Telur Asin Terlengkap Sejagat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.811259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Tempe-Bacem.md",
+      "title": "Petualangan Kuliner di Hutan Tempe Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.811259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Terompet.md",
+      "title": "Wisata Alam dan Terompet yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.811259+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Topi-Jerami.md",
+      "title": "Rahasia Wisata Alam dan Topi Jerami yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.812261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-Uang-receh.md",
+      "title": "Pendakian Gunung untuk Menguak Misteri Uang Receh",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.812261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Udang-Goreng.md",
+      "title": "Petualangan Udang Goreng di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.813499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Wortel.md",
+      "title": "Misteri Besar di Lembah Wortel",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.813951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-Yoghurt.md",
+      "title": "Petualangan Yoghurta di Pegunungan Laktosa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.813951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-action-figure.md",
+      "title": "Rahasia di Balik Paket Wisata Alam dan Koleksi Action Figure",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.814854+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-akrobat.md",
+      "title": "Petualangan Pegal di Taman Nasional Lompatan Kura-Kura",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.814854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-akuarium.md",
+      "title": "Liburan Air Tawar yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.814854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-album-foto.md",
+      "title": "Album Misterius di Tengah Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.815856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-alien-miskroskopis.md",
+      "title": "Misteri Tersembunyi di Taman Nasional Lembah Sunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.815856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-alternatif-dari-internet.md",
+      "title": "Liburan ke Hutan Analog",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.817106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-alun-alun.md",
+      "title": "Perjalanan Filsuf Gagal dan Misteri Alun-Alun Berangan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.817106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-alur-cerita.md",
+      "title": "Liburan Penuh Drama di Hutan Karet",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.817106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-anggota-DPR.md",
+      "title": "Perjalanan Misterius Komisi Alam Liar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.818109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-angin-ribut.md",
+      "title": "Liburan Angin Ribut: Panduan Bertahan Hidup yang Tak Disengaja",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.818109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-angin.md",
+      "title": "Angin dan Wisata Alam yang Memecahkan Diri Sendiri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.819338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-anjing-laut.md",
+      "title": "Safari Anjing Laut dan Misteri Kerikil Berwarna",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.819338+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-arsip-digital.md",
+      "title": "Misteri Jejak Digital di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.820514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-arsip-rahasia.md",
+      "title": "Jejak Rahasia di Taman Nasional Kribo",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.820514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-asam-cuka.md",
+      "title": "Petualangan Cuka di Bukit Kerikil Asam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.820514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-asuransi-yang-tidak-umum.md",
+      "title": "Petualangan Hidup dan Mati di Jalur Pendakian Asuransi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.821516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-audisi-superhero.md",
+      "title": "Petualangan Superhero di Wisata Alam Terpadu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.821516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-awan-mendung.md",
+      "title": "Liburan Mendung di Lembah Tanpa Matahari",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.822780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ayam-goreng.md",
+      "title": "Rahasia Ayam Goreng di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.822780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-badai-salju.md",
+      "title": "Tur Ekstrem Badai Salju yang Penuh Kejanggalan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.822780+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bajak-laut.md",
+      "title": "Petualangan Bajak Laut di Taman Wisata Alam Berbasis Tiket Promo",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.824149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-baju-baru.md",
+      "title": "Petualangan Baju Baru dan Hutan yang Terlalu Ramah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.824149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-baju-bekas.md",
+      "title": "Ekspedisi Hutan dan Misteri Lemari Tua",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.824149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-baju-hazmat.md",
+      "title": "Petualangan Hazmat di Lembah Gas Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.825151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bakso.md",
+      "title": "Petualangan Bakso di Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.825151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-balsem-gosok.md",
+      "title": "Misteri Aroma di Hutan Pinus Wangi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.826348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-banjir.md",
+      "title": "Petualangan Basah di Wisata Alam Paling Anti-Mainstream",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.826348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Perjalanan ke Hutan Berujung pada Penemuan Sarung Sepatu Anti-Hujan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.826348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-barang-retro.md",
+      "title": "Sepatu Bot Vinyl dan Tur Wisata Gunung yang Ajaib",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.827622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-barang-teraneh-yang-dijual-online.md",
+      "title": "Pemandu Wisata yang Menjual Kaus Kaki Beraroma Jeruk Nipis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.827622+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bayangan.md",
+      "title": "Liburan Misterius Bertema Bayangan di Kawasan Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.828623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bedak-talkum.md",
+      "title": "Petualangan Bedak Talkum di Hutan Lembab",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.828623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bekal-makanan.md",
+      "title": "Piknik di Bukit Konyol",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.829422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bekal-piknik.md",
+      "title": "Piknik di Lembah Misteri dan Sandwich yang Tak Ada Habisnya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.829422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-belalang.md",
+      "title": "Belalang dan Panduan Wisata yang Nyaris Terlalu Bersemangat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.829422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-belanja-bulanan.md",
+      "title": "Perjalanan ke Supermarket di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.830424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-benda-luar-angkasa-supermassive.md",
+      "title": "Perjalanan Wisata Alam ke Lubang Hitam yang Ternyata Hanya Salah Belok",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.830424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berenang.md",
+      "title": "Rahasia Kolam Renang yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.831685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berita-dunia.md",
+      "title": "Panduan Wisata Alam yang Tersandung Berita Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.831685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berjalan-mundur.md",
+      "title": "Panduan Wisata Puncak Gunung Terbalik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.832686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-berkedip.md",
+      "title": "Misteri Kedipan di Taman Nasional Lembah Kupu-Kupu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.833201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berkemah.md",
+      "title": "Malam Kemah dan Misteri Tenda Lipat yang Tak Pernah Lipat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.833201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berkeringat.md",
+      "title": "Perjalanan Terakhir Si Pemandu yang Selalu Benar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.833201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-berlari.md",
+      "title": "Petualangan Lari Melawan Lintah dan Logika",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.833201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bernyanyi.md",
+      "title": "Tur Alam dan Paduan Suara Anggrek Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.834689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bersih-bersih-mingguan.md",
+      "title": "Ekskursi Ke Hutan yang Berujung pada Kekacauan Vakum Mikroba",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.834689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bersin.md",
+      "title": "Petualangan Bersin di Bukit Seribu Aroma",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.835964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-beruang.md",
+      "title": "Petualangan Tak Terduga di Taman Beruang Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.835964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bicara-cepat.md",
+      "title": "Petualangan Pemandu Wisata yang Bicara Secepat Mesin Ketik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.836704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bintang-jatuh.md",
+      "title": "Wisata Alam dan Bintang Jatuh yang Hampir Menciptakan Bencana Ekonomi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.836704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bintang-laut.md",
+      "title": "Liburan Paling Aneh di Pantai Karang Berkilau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.836704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-biografi.md",
+      "title": "Petualangan Biografis di Jalur Semut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.837706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-bioluminescence.md",
+      "title": "Petualangan Glow-in-the-Park",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.838415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-biskuit.md",
+      "title": "Petualangan Biskuit di Lembah Berkelok",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.838415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bisnis-kripto-abal-abal.md",
+      "title": "Investasi di Hutan Bambu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.838415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bola-plastik.md",
+      "title": "Perburuan Bola Plastik di Kawasan Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.839417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bonus-pembelian.md",
+      "title": "Petualangan Bonus Sepatu Bot di Danau Cermin",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.839417+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-buah-ara.md",
+      "title": "Perjalanan Mendaki Bukit Ara dan Fenomena Pemandu Wisata Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.840628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-buah-labu.md",
+      "title": "Festival Labu dan Misteri Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.840628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-buah-segar.md",
+      "title": "Misteri Kebun Jeruk yang Membisikkan Rahasia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.840628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-budaya-amerika-americana.md",
+      "title": "Misteri Tersembunyi di Jalur Wisata Amerika",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.841960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-budaya-jepang.md",
+      "title": "Liburan Tersesat di Antara Kaiseki dan Rusa Nara",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.841960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-budaya-mesir-kuno.md",
+      "title": "Perjalanan Gila ke Lembah Parkir Unta Mesir",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.841960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-budaya-mesopotamia-kuno.md",
+      "title": "Ekspedisi Misterius ke Lembah Mesopotamia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.843339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-budaya-viking.md",
+      "title": "Wisata Alam dan Budaya Viking yang Menantang Logika Modern",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.843339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Membingungkan untuk Menaklukkan Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.844341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-bulan-purnama.md",
+      "title": "Malam Bulan Purnama di Bukit Pandir",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.844341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-burung-bangau.md",
+      "title": "Tur Bangau dan Dilema Celana Pendek",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.845341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-burung-merak.md",
+      "title": "Petualangan Burung Merak dan Misteri Jalur Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.845853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-burung-merpati-pos.md",
+      "title": "Paket Wisata Alam dan Burung Merpati Pos yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.845853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-burung-pemakan-bangkai.md",
+      "title": "Wisata Alam dan Seminar Motivasi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.846855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-burung-unta.md",
+      "title": "Petualangan di Taman Safari dengan Panduan Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.846855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-cabai.md",
+      "title": "Ekspedisi Cabai Gunung dan Misteri Pedasnya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.847608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-catatan-kecil.md",
+      "title": "Misteri di Balik Papan Informasi Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.847608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-cegukan.md",
+      "title": "Petualangan Cegukan di Gunung Embel-Embel",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.848610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-cerita-The-Lord-of-the-Rings.md",
+      "title": "Wisata Alam dan Skandal Misterius di Gunung Sumbing",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.848610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-cerita-pendek.md",
+      "title": "Petualangan Absurd di Bukit Berbatu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.848610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-cerobong-asap.md",
+      "title": "Perjalanan Melihat Cerobong Asap yang Katanya Bisa Menyembuhkan Stres",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.849840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-daging-sapi-wagyu-termahal.md",
+      "title": "Safari Unik di Padang Wagyu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.849840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-danau.md",
+      "title": "Misteri Danau dengan Panduan Wisata yang Tak Pernah Tersenyum",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.849840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-daur-ulang.md",
+      "title": "Wisata Alam yang Nyaris Berakhir dengan Kejadian Daur Ulang yang Tak Terlupakan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.851107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-desain-font.md",
+      "title": "Panduan Alam dan Petualangan Font Helvetica",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.851107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-desain-logo.md",
+      "title": "Logo Terhebat yang Tumbuh di Antara Semak Belukar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.851107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-dinding-tembok.md",
+      "title": "Misteri Besar Dinding Tembok di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.852344+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-donasisumbangan.md",
+      "title": "Petualangan Sumbangan di Taman Nasional Ujung Pungut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.852832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-dosen-filsafat.md",
+      "title": "Wisata Alam dan Dosen Filsafat yang Mengajarkan Cara Berpiknik yang Benar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.852832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-drama-berseri.md",
+      "title": "Misteri Air Terjun yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.852832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-drama-sekolah.md",
+      "title": "Kacau Balau di Bukit Lembayung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.853844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-drum-alat-musik.md",
+      "title": "Petualangan Mendebarkan di Rimba Suara",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.853844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-ekonomi-global.md",
+      "title": "Paket Wisata Alam di Tengah Krisis Ekonomi Global",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.855033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ensiklopedia.md",
+      "title": "Wisata Alam Misterius dan Ensiklopedia yang Mengecoh",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.855033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-es-krim.md",
+      "title": "Misteri di Taman Nasional dan Keajaiban Es Krim Stroberi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.856036+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-es-teh.md",
+      "title": "Petualangan Es Teh dan Misteri Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.856591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-etalase-toko.md",
+      "title": "Pengunjung Hutan dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.856591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-fairytaledongeng.md",
+      "title": "Festival Lumut dan Misteri Pemandu Wisata Sempurna",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.857593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-fans-club.md",
+      "title": "Klub Rahasia Pecinta Lumut di Puncak Keanehan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.857593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-fenomena-pasang-surut.md",
+      "title": "Pantai yang Tahu Lebih Banyak dari Kita",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.857593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-film-berbiaya-murah.md",
+      "title": "Petualangan Dokumenter Berbiaya Rendah dan Kebingungan Ekologis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.858868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-film-kartun.md",
+      "title": "Wisata Alam dan Kartun Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.858868+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-firaun-mesir.md",
+      "title": "Perjalanan Wisata Alam dan Misteri Kebun Firaun",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.858868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-fosil.md",
+      "title": "Tur Fosil yang Berujung pada Skandal Batu Tertawa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.859870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-funitur-jenis-baru.md",
+      "title": "Perjalanan ke Hutan Kursi Ergonomis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.859870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-galaksi-bintang.md",
+      "title": "Panduan Praktis Mengurus Wisata Alam Antar-Galaksi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.861177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-game-komputer.md",
+      "title": "Perjalanan Konyol ke Taman Nasional Virtual",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.861177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gang-kecil.md",
+      "title": "Ketika Wisata Alam Berujung di Gang Kecil",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.862437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-garam-himalaya.md",
+      "title": "Wisata Alam dan Garam Himalaya dalam Petualangan Paling Tidak Relevan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.863441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gas-mulia.md",
+      "title": "Gas Mulia dan Panduan Wisata Gunung yang Kurang Mulia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.863441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gaun-malam.md",
+      "title": "Gaun Malam di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.863441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gaya-hidup-alternatif.md",
+      "title": "Liburan Minimalis dan Perburuan Jamur Misteri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.864889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-gaya-potongan-rambut.md",
+      "title": "Petualangan Rambut dan Pegunungan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.864889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gedung-bertingkat.md",
+      "title": "Kembara Menara Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.864889+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gelembung-sabun.md",
+      "title": "Petualangan Sabun yang Menggelembung di Hutan Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.865892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-geografi.md",
+      "title": "Petualangan Tak Terduga di Bukit Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.865892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-gerakan-lambat.md",
+      "title": "Wisata Ekspedisi Siput Cepat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.867248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gerhana-bulan.md",
+      "title": "Selimut Malam dan Gerhana di Bukit Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.867248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gerimis.md",
+      "title": "Wisata Alam yang Lupa dengan Cuaca",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.868340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-gitar.md",
+      "title": "Petualangan Gitaris di Jalur Pendakian Terlarang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.868340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-golf-atau-olahraga-mahal-lain.md",
+      "title": "Rahasia di Balik Paket Wisata Alam Plus Golf",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.869342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-gosip-selebriti.md",
+      "title": "Skandal Jejak Pendaki dan Esensi Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.869342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-gunung-berapi.md",
+      "title": "Piknik Vulkanik dan Misteri Rombongan Hilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.870125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-halilintar.md",
+      "title": "Petir dan Paket Wisata Paling Menyetrum",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.870125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-halte-bus.md",
+      "title": "Wisata Alam dan Halte Bus yang Mengubah Hidup",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.870125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-hantu.md",
+      "title": "Petualangan Arwah di Bukit Janda Mendaki",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.871127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-harapan.md",
+      "title": "Wisata Alam Eksperimental dan Harapan Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.871853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-harmonika.md",
+      "title": "Tamasya Akhir Pekan dan Kompetisi Harmonika Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.871853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-harta-karun.md",
+      "title": "Misteri Patung Marmut dan Peta Berlumut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.871853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-helm.md",
+      "title": "Helm Petualang dan Misteri Pemandu yang Berbisik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.871853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-hewan-purba.md",
+      "title": "Petualangan Fosil yang Menolak Pensiun",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.873668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-hujan-es.md",
+      "title": "Liburan yang Membekukan Logika",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.873668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-hukum-fisika.md",
+      "title": "Petualangan Melintasi Lekukan Alam yang Tidak Diketahui",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.874669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Baru dan Panduan Wisata Ke Hutan Talas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.874669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-hutan-lebat.md",
+      "title": "Misteri Agen Wisata dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.875398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-hutan-yang-lebat.md",
+      "title": "Panduan Kesehatan dan Keselamatan di Hutan yang Konyol",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.875398+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ikan-asin.md",
+      "title": "Liburan ke Gunung Ikan Asin yang Legendaris",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.876400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-ikan-hias.md",
+      "title": "Rahasia Kolam Ikan dan Festival Wisata Alam Terbesar di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.876400+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ikan-hiu.md",
+      "title": "Petualangan Ekstrem dan Panduan yang Tak Punya Indra Arah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.876400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-ikan-mas.md",
+      "title": "Liburan Ikan Mas dan Misteri Kolam Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.877734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-isi-dompet.md",
+      "title": "Petualangan Dompet Tipis di Bukit Keseleo",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.877734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-isi-kulkas.md",
+      "title": "Petualangan Menjelajah Taman Nasional dan Misteri Kulkas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.877734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-isyarat-tangan.md",
+      "title": "Tanda Misterius di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.879000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-iuran-warga.md",
+      "title": "Pertemuan Rahasia Warga dan Wisata Alam yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.879000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-jalan-buntu.md",
+      "title": "Petualangan Paling Membingungkan di Jalur Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.880002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-jasa-pencucian.md",
+      "title": "Paket Wisata Gunung dan Rahasia Cucian Bersih",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.880002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Bukit Kunyit",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.880002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-joged-dangdut.md",
+      "title": "Festival Semut Mencari Makna",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.881346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-junk-food.md",
+      "title": "Petualangan di Lembah Nugget Emas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.881346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kabut-tebal.md",
+      "title": "Panduan Wisata Alam Penuh Kabut dan Logika Absurd",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.882350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kacamata-baca.md",
+      "title": "Panduan Wisata Alam yang Tidak Bisa Melihat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.882798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kacamata.md",
+      "title": "Petualangan Melihat Tanpa Melihat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.882798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kaligrafi.md",
+      "title": "Petualangan Lukisan Angin di Wisata Alam Kaligrafi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.882798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kamus.md",
+      "title": "Tamasya Kamus: Perjalanan Penuh Lema dan Lumut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.883800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kantin-sekolah.md",
+      "title": "Perjalanan ke Taman Nasional dengan Menu Rahasia Kantin",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.884531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kantong-baju.md",
+      "title": "Petualangan Kantong Baju di Lembah Rahasia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.884531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kapal-karam.md",
+      "title": "Misteri Terumbu Karang dan Pelatih Yoga yang Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.885533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Panduan Wisata yang Tidak Pernah Keluar dari Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.885533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kapal-selam.md",
+      "title": "Tur Alam Bawah Laut yang Ternyata di Atas Gunung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.885533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-karakter-NPC.md",
+      "title": "Petualangan Absurd di Hutan Pandan Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.886786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kaset-pita.md",
+      "title": "Kaset Pita dan Misteri Taman Nasional Lhojong",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.886786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-keadaan-distopia.md",
+      "title": "Panduan Wisata Alam di Tengah Distopia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.886786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-keadaan-utopia.md",
+      "title": "Wisata Alam Terbaik yang Hampir Membawa Bencana Global",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.888043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kebahagiaan.md",
+      "title": "Fenomena Bahagia Mendadak di Taman Nasional Kupu-Kupu Hilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.888043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kebijakan-pajak-baru.md",
+      "title": "Liburan ke Hutan dan Pajak Berjalan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.889045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kebingungan.md",
+      "title": "Panduan Tersesat di Hutan Wisata yang Nyaris Membunuh Logika",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.889045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kebosanan.md",
+      "title": "Petualangan Membosankan di Hutan yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.889045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kebun-sayur.md",
+      "title": "Liburan Hijau dan Misteri Timun Raksasa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.890327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kecambah.md",
+      "title": "Wisata Alam dan Misteri Kecambah Penentu Takdir",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.890327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kedinginan.md",
+      "title": "Ekspedisi Gunung dengan Panduan yang Tak Pernah Kedinginan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.890327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kegalauan.md",
+      "title": "Petualangan Galau di Bukit Tak Kenal Ampun",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.892249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kegiatan-merambah-pantai.md",
+      "title": "Wisata Alam dan Misteri Pasir yang Selalu Berpindah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.892249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kehabisan-persediaan.md",
+      "title": "Petualangan Piknik yang Menjadi Seminar Filosofi Darurat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.893252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kehausan.md",
+      "title": "Petualangan di Lembah Haus Tak Berujung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.893252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kehidupan-santai.md",
+      "title": "Liburan Santai di Lembah Kebingungan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.894006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kekenyangan.md",
+      "title": "Piknik Terencana yang Berakhir dengan Kekenyangan Universal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.894006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kelaparan.md",
+      "title": "Paket Wisata Alam dan Katering yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.895008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kelelawar.md",
+      "title": "Petualangan Malam di Gua Kelelawar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.895008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kelomanghermit-crab.md",
+      "title": "Liburan di Pantai dan Misteri Kelomang yang Tidak Pernah Pulang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.895008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kendang-alat-musik.md",
+      "title": "Liburan Kendang Terakhir di Bukit Aroma Jati",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.896275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kepanasan.md",
+      "title": "Perjalanan Panas Menuju Puncak Kesalahpahaman",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.896275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kepiting.md",
+      "title": "Misteri Kepiting dan Kemah Ajaib",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.896275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Terselubung di Wisata Alam Teluk Kerang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.897741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-keripik.md",
+      "title": "Petualangan Keripik di Hutan Lembah Renyah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.897741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kerupuk.md",
+      "title": "Petualangan Mencari Kerupuk Terbaik di Alam Liar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.898742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kesepian.md",
+      "title": "Liburan yang Kurang Bersahabat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.898742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kisah-petualangan.md",
+      "title": "Perjalanan Misterius ke Hutan yang Terlalu Terorganisir",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.898742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kliping-berita.md",
+      "title": "Wisata Alam Paling Misterius di Dunia Versi Surat Kabar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.900001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-koboi.md",
+      "title": "Koboi Panduan Wisata dan Misteri Lembah Cekikikan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.900001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-koleksi-perangko.md",
+      "title": "Misteri Perangko dan Jejak Langkah di Bukit Kecewa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.900001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kombinasi-warna.md",
+      "title": "Liburan Warna-Warni ke Lembah Pelangi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.901295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-komputer-kuantum.md",
+      "title": "Piknik Kuantum di Puncak Gunung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.901295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kopi-instan.md",
+      "title": "Ekspedisi Kopi Instan di Gunung Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.902297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kosmetik.md",
+      "title": "Wisata Hutan dan Krim Wajah Ajaib yang Tidak Sengaja Mengandung Ekstrak Lintah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.902297+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kota-bawah-tanah.md",
+      "title": "Liburan ke Kota Bawah Tanah yang Ternyata Bukan Bawah Tanah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.903044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kriteria-barang-mewah.md",
+      "title": "Resort Mewah di Tengah Hutan dan Masalah Kursi Emas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.903044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kuda-terbang.md",
+      "title": "Taman Nasional Pegunungan dan Kuda yang Tidak Pernah Mendarat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.904046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kuliner-ekstrim.md",
+      "title": "Kebun Teh Beracun dan Sup Kaktus Paling Dicari",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.904046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-kunang-kunang.md",
+      "title": "Perkemahan Misterius dan Dilema Kunang-Kunang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.904046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kura-kura.md",
+      "title": "Wisata Alam dan Misteri Kura-Kura Berkacamata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.905289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-kursi-yg-nyaman.md",
+      "title": "Kursi Lipat dan Misteri Panduan Wisata Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.905289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-lagu-pengantar-tidur.md",
+      "title": "Perkemahan Nyanyian Lembah Tenang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.905289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-lampu-hemat-energi.md",
+      "title": "Perkemahan Malam dan Misteri Lampu Hemat Energi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.906583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lapangan-kosong.md",
+      "title": "Wisata Lapangan Kosong yang Penuh Kejutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.906583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-lauk-pauk.md",
+      "title": "Panduan Wisata Alam dan Rahasia di Balik Sambal Ikan Asap",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.907585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-laut-dalam.md",
+      "title": "Wisata Bawah Laut dan Misteri Seputar Penyu Berkacamata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.907585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lelucon.md",
+      "title": "Wisata Alam dan Misteri Tentang Panduan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.907585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lemari-besi.md",
+      "title": "Rahasia Lemari Besi di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.908829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-libur-panjang.md",
+      "title": "Ketika Libur Panjang Berubah Menjadi Perjalanan Menangkap Burung Legendaris",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.908829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lorong-bawah-tanah.md",
+      "title": "Wisata Alam Misterius dan Lorong Bawah Tanah Serba Salah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.908829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lukisan-abstrak.md",
+      "title": "Wisata Alam dan Misteri Warna yang Lenyap",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.909831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lukisan-gua.md",
+      "title": "Petunjuk Misterius di Balik Tur Gua yang Gagal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.909831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lumba-lumba.md",
+      "title": "Lumba-Lumba, Panduan Wisata Alam, dan Masalah dengan Sepatu Bot",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.911086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-lupa.md",
+      "title": "Tamasya Penuh Lupa di Lembah Hening",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.911086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-makan.md",
+      "title": "Perjalanan Wisata ke Hutan Rasa-Rasa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.911086+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-makanan-fermentasi.md",
+      "title": "Piknik Ajaib dan Petualangan Kimchi di Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.912358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-mandi.md",
+      "title": "Petualangan Mandi di Air Terjun Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.912358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-manusia-masa-depan.md",
+      "title": "Piknik Ke Taman Nasional Zat Tak Terlihat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.912358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-manusia-purba.md",
+      "title": "Ekskursi Fosil dan Kejutan Zaman Batu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.913360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-marketing.md",
+      "title": "Petualangan Wisata Alam Bersama Tuan Umbo dan Strategi Marketing yang Ajaib",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.913360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-martabak.md",
+      "title": "Rahasia Martabak Liar di Bukit Purnama",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.914693+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-mata-uang-kuno.md",
+      "title": "Hutan, Uang Kuno, dan Pemandu Wisata yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.914693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-matahari-terbenam.md",
+      "title": "Matahari Terbenam dan Misteri Panduan Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.915492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-matahari-terbit.md",
+      "title": "Petualangan Tak Terduga di Bukit Matahari",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.915492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-matematika.md",
+      "title": "Misteri Geometri di Hutan Angka",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.916495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-memasak.md",
+      "title": "Petualangan Kuliner di Hutan dengan Panduan Tak Biasa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.916495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-membaca-terbalik.md",
+      "title": "Liburan Hutan dan Seni Membaca Kaca Spion",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.917266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-membaca.md",
+      "title": "Petualangan Membaca di Taman Nasional yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.917266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-mengantuk.md",
+      "title": "Safari Tidur dan Misteri Sandal Hilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.917266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-mengetik.md",
+      "title": "Petualangan Mengetik di Hutan Pasir Jangkung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.918697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-menguap-ngantuk.md",
+      "title": "Petualangan Tepat Saat Menguap di Gunung Kucing Tidur",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.918697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-mental-baja.md",
+      "title": "Trekking dan Filosofi Sandal Jepit",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.918697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-mikroskop.md",
+      "title": "Wisata Alam dan Misteri Mikroskopik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.920145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-mimpi-buruk.md",
+      "title": "Panduan Eksentrik Mendaki Gunung dengan Mimpi Buruk yang Mengintai",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.920145+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-mimpi.md",
+      "title": "Petualangan Wisata Alam yang Terjebak dalam Mimpi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.921230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-miniatur-hewan-plastik.md",
+      "title": "Safari Plastik dan Keajaiban Panduan Berkacamata Bulat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.921230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-minuman-non-alkohol.md",
+      "title": "Liburan Rasa Lemon yang Tidak Pernah Terlupakan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.922232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-minuman-soda.md",
+      "title": "Wisata Alam Berkarbonasi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.922232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-minyak-angin.md",
+      "title": "Petualangan Tersesat di Hutan Minyak Angin",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.923021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-monitor-CRT-hitam-putih.md",
+      "title": "Petualangan Hitam Putih di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.923021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-msg-monosodium-glutamat.md",
+      "title": "Misteri Keajaiban Alam Desa Glutamata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.923021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-mumi-mesir.md",
+      "title": "Liburan Misterius di Lembah Kering",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.924148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-musik-instrumental.md",
+      "title": "Simfoni Alam yang Menggugah Kebingungan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.924832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-musim-gugur.md",
+      "title": "Liburan Musim Gugur dan Perseteruan dengan Daun",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.924832+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-nada-musik.md",
+      "title": "Festival Harmoni Hutan Hujan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.925834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-nafsu-makan.md",
+      "title": "Perjalanan Lapar Menuju Taman Nasional Koki",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.925834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-nasi.md",
+      "title": "Ekspedisi Nasi Terakhir di Pegunungan Lempung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.926624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno di Wisata Alam yang Naas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.926624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-nelayan.md",
+      "title": "Wisata Alam yang Dikacaukan oleh Nelayan Profesional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.927626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-nostalgia.md",
+      "title": "Pemandangan di Atas Bukit dan Misteri Kartu Pos yang Aneh",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.927626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-novel-klasik.md",
+      "title": "Pemandu Wisata yang Terobsesi dengan Jane Austen",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.927626+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-obat-batuk-sirup.md",
+      "title": "Liburan di Hutan Sirup Batuk",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.928892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-obat-nyamuk.md",
+      "title": "Petualangan Penuh Aroma di Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.928892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-olahraga-tinju.md",
+      "title": "Petualangan Tinju di Tengah Hutan Berlumut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.928892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-otak-yang-cerdas.md",
+      "title": "Piknik di Lembah Paranoia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.930165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Lari Bekicot di Bukit Lembut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.930165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-papan-reklame.md",
+      "title": "Papan Reklame yang Tak Sengaja Menjadi Panduan Wisata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.931167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-paracetamol.md",
+      "title": "Surga Tersembunyi dan Misteri Pil Biru",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.931167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pasar-tradisional.md",
+      "title": "Panduan Bertahan Hidup di Wisata Alam yang Berakhir di Pasar Tradisional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.931167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pedang-plastik.md",
+      "title": "Perjalanan Luar Biasa ke Gunung Mitos Plastik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.932410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pejalan-kaki.md",
+      "title": "Pendakian Gunung dan Misteri Ilmiah Teh Herbal yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.932410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pelangi-sore.md",
+      "title": "Ketika Pelangi Membalas Dendam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.932410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pembaca-berita.md",
+      "title": "Petualangan Suram Pembaca Berita di Hutan Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.933657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-penemuan-bersejarah.md",
+      "title": "Misteri Batu Bercerita di Taman Nasional Gumilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.933657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pengetahuan-trivia.md",
+      "title": "Pemandu Wisata yang Selalu Salah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.933657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-penggemukan-ternak.md",
+      "title": "Wisata Alam dan Misteri Sapi Super Modern",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.934658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-penghuni-apartemen.md",
+      "title": "Tamasya Penuh Intrik di Lembah Pemandangan Indah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.935388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-penghuni-gua.md",
+      "title": "Paket Wisata Misterius dan Rahasia Gua Purba",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.935388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-penjual-kaki-lima.md",
+      "title": "Ketika Bakso Bertemu Jurang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.936390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-penyakit-karangan.md",
+      "title": "Camping di Bukit Halu-Halu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.936390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-penyu.md",
+      "title": "Paket Wisata Penyu yang Terlalu Pintar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.936390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-perang-makanan.md",
+      "title": "Perang Brokoli di Lembah Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.937684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perayaan-tahun-baru.md",
+      "title": "Tahun Baru di Hutan Delusi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.937684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perbaikan-jalan.md",
+      "title": "Wisata Alam dan Perbaikan Jalan yang Menyebabkan Huru-Hara Logistik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.937684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perbaikan-rumah.md",
+      "title": "Petualangan Tukang Cat di Hutan Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.938949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-percabangan-jalan-yang-membingungkan.md",
+      "title": "Wisata Alam dan Simfoni Jalan Bercabang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.938949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perikanan.md",
+      "title": "Ekspedisi Cacing Super dan Rahasia Ikan Berkumis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.939951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-perisa-makanan-buatan.md",
+      "title": "Wisata Rasa di Pegunungan Bumbu-Bumbu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.939951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-perjalaman-antariksa.md",
+      "title": "Wisata Alam di Planet yang Terlalu Ramah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.939951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perjalanan-darat.md",
+      "title": "Perjalanan Paling Tidak Masuk Akal Namun Masuk Akal di Planet Ini",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.941196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-perjalanan-laut.md",
+      "title": "Perahu Kayu dan Parfum yang Tidak Sengaja",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.941196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-perjalanan-udara.md",
+      "title": "Tur Alam yang Berujung pada Kacau Total",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.941196+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-permainan-kartu.md",
+      "title": "Liburan Ke Alam Bebas dengan Kartu di Tangan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.942468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-permainan-sulap.md",
+      "title": "Kampung Wisata Sulap dan Misteri Api Unggun",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.942468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-permainan-ular-tangga.md",
+      "title": "Keajaiban Jalur Tanggamus dan Ular yang Terlalu Serius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.942468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-permen-coklat.md",
+      "title": "Liburan Coklat di Hutan Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.943470+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-permen-rasa-baru.md",
+      "title": "Perjalanan Rasa di Hutan Misteri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.943470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-persaingan-antar-kementrian.md",
+      "title": "Perjalanan Tersesat Menuju Hutan Nasional Buatan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.944729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-persilangan-hewan-antar-spesies.md",
+      "title": "Safari di Lembah Penggabung Genetik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.944729+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Kejutan Botani di Taman Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.945733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pesawat-antik.md",
+      "title": "Wisata Alam dan Pesawat Antik yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.945733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pesta-tidak-jelas.md",
+      "title": "Petualangan di Bukit Misterius dan Pesta dengan Tamu yang Tidak Pernah Datang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.945733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-peta-dunia.md",
+      "title": "Peta Dunia yang Menyusahkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.947190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-petir-menyambar.md",
+      "title": "Petir Di Atas Bukit Kacau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.947190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-piano.md",
+      "title": "Liburan Piano di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.948106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pikiran.md",
+      "title": "Petualangan Filosofis di Jalur Pendakian Tak Berujung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.948106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pintu-gerbang.md",
+      "title": "Liburan Alam dan Misteri di Pintu Gerbang Besi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.948106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-piring-terbang.md",
+      "title": "Fenomena Wisata Alam dan Piring Terbang di Bukit Pelangi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.949109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pisau.md",
+      "title": "Pisau Kompas dan Misteri Jalur Berliku",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.949835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pistol-air.md",
+      "title": "Petualangan Air Tidak Sengaja di Taman Nasional Semrawut",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.949835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pizza.md",
+      "title": "Liburan Alam yang Berakhir di Pizzapocalypse",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.949835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-plester-luka.md",
+      "title": "Petualangan Mendaki dengan Plester Luka Termahal di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.951194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-pohon-tertinggi.md",
+      "title": "Misteri Agung di Balik Pohon Gigantikus",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.951664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-politik-nasional.md",
+      "title": "Safari Birokrasi: Petualangan di Taman Nasional",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.951664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pomade.md",
+      "title": "Petualangan Aroma di Tengah Hutan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.951664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-poster-pengumuman.md",
+      "title": "Kejadian Luar Biasa di Taman Nasional yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.952666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-printer-makanan-3D.md",
+      "title": "Petualangan Kuliner di Taman Nasional Rasa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.953416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-procrastination.md",
+      "title": "Perjalanan ke Puncak Menunda",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.953416+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-protein-shake.md",
+      "title": "Rahasia Protein Shake di Bukit Kura-Kura",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.954418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-pupuk-kandang.md",
+      "title": "Petualangan Wisata Alam dan Dilema Pupuk Kandang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.954418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-putri-duyung.md",
+      "title": "Ekspedisi Ekologis dan Putri Duyung yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.954418+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rakit.md",
+      "title": "Ekspedisi Rakit dan Misteri Pemandu yang Lupa Nama Sungai",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.955727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-rambu-lalu-lintas-baru.md",
+      "title": "Perjalanan ke Taman Nasional dan Misteri Rambu Berbahasa Kuno",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.955727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-rambut-palsu.md",
+      "title": "Petualangan di Taman Nasional Rambut Palsu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.955727+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ramuan-minuman.md",
+      "title": "Wisata Alam Puncak Kocok dan Ramuan Rahasia yang Melentingkan Lidah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.957029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ransum-makanan.md",
+      "title": "Piknik Tanpa Pemandangan dan Makanan Tak Kasatmata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.957029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rasa-malas.md",
+      "title": "Petualangan Malas di Jalur Pendakian Tercepat Sedunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.957029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rasa-penasaran.md",
+      "title": "Petualangan Misterius ke Puncak Bukit Pisang Goreng",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.958031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rasi-bintang.md",
+      "title": "Pedoman Wisata Bintang yang Hampir Mematikan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.958031+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rawa-yang-seram.md",
+      "title": "Perjalanan Rawa Bersama Pemandu Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.959272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-rejeki-nomplok.md",
+      "title": "Pemandu Wisata dan Jamur Emas",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.959272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-reklamasi-pantai.md",
+      "title": "Liburan Kolosal di Pesisir Beton Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.959272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rempah-rempah.md",
+      "title": "Perjalanan Wisata Alam yang Berujung pada Perburuan Rempah-rempah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.960539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-rental-kendaraan-aneh.md",
+      "title": "Wisata Alam dan Mobil Berbentuk Cerek Teh",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.960539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-resep-nenek.md",
+      "title": "Rahasia Tersembunyi di Balik Kue Bolu Tropis",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.961541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-restoran.md",
+      "title": "Petualangan Sosis Astral di Taman Kebun Mawar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.961541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-ribuan-akun-gmail.md",
+      "title": "Liburan ke Hutan dengan 7000 Notifikasi Gmail",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.962318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-robot.md",
+      "title": "Tenda, Robot, dan Janji Alam yang Tak Pernah Dipenuhi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.962318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-rumah-kosong.md",
+      "title": "Paket Wisata Misteri yang Penuh Kekacauan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.963319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-rusa.md",
+      "title": "Wisata Alam dan Rusa yang Tidak Berkenan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.963319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sambal-pedas.md",
+      "title": "Festival Sambal di Kaki Gunung Kesabaran",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.963319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Paket Wisata ke Gunung Kabut dan Samurai yang Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.964587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sarung-tangan.md",
+      "title": "Misteri Sarung Tangan di Lembah Cakar Ayam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.964587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-science-fiction.md",
+      "title": "Liburan ke Taman Nasional Titik Nol Gravitasi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.964587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sejarah.md",
+      "title": "Pengunjung Misterius di Hutan Tua",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.965927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sekolah-bagi-calon-supervillain.md",
+      "title": "Liburan Alam dan Rencana Jahat di Balik Gunung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.965927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-selfie.md",
+      "title": "Selfie Burung yang Mengejutkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.966929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-semak-belukar.md",
+      "title": "Ekspedisi Semak Belukar dan Misteri Panduan yang Tak Pernah Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.966929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-semboyan-perusahaan.md",
+      "title": "Sebuah Panduan Wisata Alam yang Tidak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.966929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-senapan-mainan.md",
+      "title": "Safari Ajaib dan Insiden Senapan Air",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.968177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-seniman-jalanan.md",
+      "title": "Lukisan Alam yang Tidak Pernah Jadi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.968177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sepatu-berhak-tinggi.md",
+      "title": "Ketika Sepatu Berhak Tinggi Menaklukkan Jalur Pendakian",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.969179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sepatu-roda.md",
+      "title": "Sepatu Roda di Jalur Ekowisata: Sebuah Petualangan Absurd",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.969584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-sepeda-onthel.md",
+      "title": "Petualangan Sepeda Onthel dan Misteri Bukit Luwung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.969584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-serangan-hama.md",
+      "title": "Liburan Hutan dan Misteri Serangan Hama yang Overqualified",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.970585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-serangga.md",
+      "title": "Panduan Eksklusif Bertemu Jangkrik Super di Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.970585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-siaran-radio.md",
+      "title": "Panduan Wisata Hutan oleh Siaran Radio Teraneh di Dunia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.971376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sinar-laser.md",
+      "title": "Tur Laser Tak Terduga di Taman Nasional Lembah Cahaya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.971376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-singkongubi.md",
+      "title": "Misteri Ladang Ubi dan Tur Wisata Alam Paling Absurd di Desa Suka Kembung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.972378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sinyal-asap.md",
+      "title": "Wisata Alam dan Komedi Asap yang Tak Terduga",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.972378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sirkus.md",
+      "title": "Kemah Ajaib dan Badut Mendaki Gunung",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.972378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-sistem-operasi-DOS.md",
+      "title": "Wisata Alam DOS: Petualangan Menu Utama di Gunung Prompt",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.973614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-sketsa-wajah.md",
+      "title": "Misteri Jalur Pendaki dan Sketsa Wajah yang Terlalu Persuasif",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.973614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-skripsi-mahasiswa.md",
+      "title": "Skripsi di Tengah Hutan dan Misteri Tanaman yang Menghilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.973614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-soto-jenis-baru.md",
+      "title": "Soto di Tepi Lembah Rahasia",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.974617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-sound-effects.md",
+      "title": "Wisata Alam dan Misteri Suara yang Mengguncang Jiwa",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.974617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Taman Alam Gravitasi Terbalik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.975855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Hutan dan Insiden Perkemahan Tepat Waktu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.975855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-suara-atau-jejak-hewan.md",
+      "title": "Safari Jejak Misterius di Taman Hutan Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.976856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-suara-bising.md",
+      "title": "Liburan Hening yang Mendadak Jadi Konser Bising",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.978040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-suara-jangkrik.md",
+      "title": "Perkemahan Jangkrik: Sebuah Drama Akustik yang Tidak Direncanakan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.978040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sumber-energi.md",
+      "title": "Petualangan Energi dan Alam di Gunung Kocak",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.978040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sumpit.md",
+      "title": "Misteri Sumpit Emas di Lembah Tanpa Nama",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.979048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-sungai.md",
+      "title": "Perjalanan Mencari Arus Terbalik",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.979048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-sunyi-senyap.md",
+      "title": "Kampung Tenang dan Wisatawan yang Tak Bisa Diam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.980051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-supermarket.md",
+      "title": "Hutan Tropis dan Diskon Mid-Year Sale",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.980051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-supernova-bintang.md",
+      "title": "Wisata Alam dan Ledakan Cahaya Seharga Lima Ribu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.981051+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-surat-dalam-botol.md",
+      "title": "Wisata Alam dan Misteri Surat Botol yang Membingungkan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.981051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-surplus-panen.md",
+      "title": "Petualangan Panen Pisang dan Gua Misteri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.982189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-suvenir-wisata.md",
+      "title": "Perburuan Suvenir dan Panduan Wisata yang Sangat Tidak Berguna",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.982189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-taman-bunga-liar.md",
+      "title": "Wisata Alam dan Misteri Bunga Liar Paling Janggal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.983225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tambak-ikan.md",
+      "title": "Misteri Wisata Alam dan Tambak yang Menggoyahkan Akal Sehat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.983225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tanaman-karnivora.md",
+      "title": "Liburan di Lembah Taring Hijau",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.984227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tanaman-langka.md",
+      "title": "Festival Tanaman yang Diam-Diam Mencintai Anda",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.984227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Liburan Hijau dan Misteri Tomat Cheeseburger",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.984991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tanda-baca-tambahan.md",
+      "title": "Panduan Wisata Alam dengan Tanda Baca yang Meledak-ledak",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.984991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tanda-tangan.md",
+      "title": "Wisata Alam dan Tanda Tangan yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.984991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tarian-hujan.md",
+      "title": "Perjalanan Wisata yang Berakhir dengan Kaki Basah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.986193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-tas-belanja.md",
+      "title": "Perjalanan Mendaki Gunung dengan Tas Belanja Misterius",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.986193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-tata-bahasa.md",
+      "title": "Panduan Wisata Alam untuk Tata Bahasa yang Salah Kaprah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.987271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-teka-teki.md",
+      "title": "Misteri Peta Jatuh di Hutan Pinus",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.987271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-telegram.md",
+      "title": "Perihal Telegram yang Mengubah Wisata Alam",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.987271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-telepati.md",
+      "title": "Petualangan Piknik dan Pikiran yang Tumpang Tindih",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.988531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Lembah Telaga Asri",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.988531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tenaga-nuklir.md",
+      "title": "Ekspedisi Alam dengan Sentuhan Radiasi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.989533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-teropong.md",
+      "title": "Petualangan Teropong dan Rusa yang Salah Paham",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.989533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tersandung.md",
+      "title": "Petualangan Terheboh di Jalur Pendakian Yang Salah",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.989533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tidur.md",
+      "title": "Kumpulan Survei Tidur di Alam Liar",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.990793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-toko-buku-loak.md",
+      "title": "Petualangan Semesta di Antara Semak dan Buku Berdebu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.990793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tokoh-figuran.md",
+      "title": "Misteri Rombongan Wisata dan Pemandu yang Kerjanya Setengah Hati",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.990793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Petualangan Tombol Setuju di Lembah Kesalahpahaman",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.992111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-traktiran.md",
+      "title": "Traktiran Terakhir di Bukit Tanpa Sinyal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.992111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-traktor.md",
+      "title": "Traktor Beroda Delapan dan Panduan Wisata yang Benci Tanaman",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.993113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-trenggiling.md",
+      "title": "Trenggiling dan Misteri Wisata Alam yang Hampir Total Gagal",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.993113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-tulisan-sandi.md",
+      "title": "Misteri Sandi di Jalur Pendakian",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.993875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-turis-dari-planet-lain.md",
+      "title": "Petualangan Wisata Alam dan Turis Antarplanet yang Salah Paham",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.993875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-udara-pegunungan.md",
+      "title": "Liburan ke Pegunungan dan Misteri Panduan yang Selalu Tersesat",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.994877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-ukiran-tangan.md",
+      "title": "Misteri Ukiran di Tengah Hutan Arborea",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.994877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-vampir.md",
+      "title": "Wisata Alam dan Vampir yang Terjebak dalam Promosi Ekowisata",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.994877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-vitamin-C.md",
+      "title": "Wisata Jeruk Bukit Sitrus dan Misteri Vitamin C yang Hilang",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.996128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-waktu.md",
+      "title": "Petualangan Hidup di Taman Nasional yang Mengelola Waktu",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.996128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-warung-pojok.md",
+      "title": "Petualangan Aneh di Warung Pojok dan Bukit Tersembunyi",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.997131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Paket Wisata Yang Tak Terlupakan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.997481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-wisata-kota.md",
+      "title": "Operator Tur Penuh Rahasia dan Seekor Kambing yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.997481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "wisata-alam-zebra.md",
+      "title": "Zebra dan Kebijakan \"Bawa Pulang Sendiri\"",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.997481+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "wisata-alam-zombie.md",
+      "title": "Wisata Alam dan Kebangkitan Mayat Liburan",
+      "path": "chatgpt/benda/Wisata Alam/wisata-alam-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:13.998483+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1795,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1795,
+  "lastUpdated": "2025-05-09T03:24:39.481902+00:00"
+}

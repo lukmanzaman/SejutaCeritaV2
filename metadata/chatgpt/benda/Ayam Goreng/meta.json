@@ -1,0 +1,3512 @@
+{
+  "name": "Ayam Goreng",
+  "path": "chatgpt/benda/Ayam Goreng",
+  "files": [
+    {
+      "name": "ayam-goreng-Ayam.md",
+      "title": "Konspirasi Besar Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.606173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Balon-Udara.md",
+      "title": "Ayam Goreng dan Balon Udara: Sebuah Petualangan yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.606730+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Ban-Bekas.md",
+      "title": "Petualangan di Festival Ayam Goreng dan Balap Ban Bekas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.607287+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Bantal-Guling.md",
+      "title": "Misteri Ayam Goreng dan Bantal Guling di Hotel Tiga Bintang Setengah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.607765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Batu-Bata.md",
+      "title": "Batu Bata dan Ayam Goreng dalam Konspirasi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.608334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Bawang-Putih.md",
+      "title": "Konspirasi Ayam Goreng dan Bawang Putih di Warung Pak Waluyo",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.608334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Bebek.md",
+      "title": "Strategi Ayam Goreng dan Diplomasi Bebek",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.608334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Beras.md",
+      "title": "Rahasia Di Balik Ayam Goreng Tanpa Tulang dan Beras Penuh Misteri",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.609794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Botol-Kaca.md",
+      "title": "Strategi Ayam Goreng dan Misteri Botol Kaca",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.609794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Buku-Catatan.md",
+      "title": "Misteri Resep Rahasia Ayam Goreng dan Buku Catatan yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.609794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Bunga-Mawar.md",
+      "title": "Romansa Ayam Goreng dan Bunga Mawar",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.611135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Cendol.md",
+      "title": "Ayam Goreng dan Cendol Dalam Skema Restoran Revolusioner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.612117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Cermin.md",
+      "title": "Restoran Cermin dan Misteri Ayam Goreng yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.612117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Cokelat-Batangan.md",
+      "title": "Ayam Goreng dan Cokelat Batangan dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.612117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Daftar-belanja.md",
+      "title": "Insiden Ayam Goreng dan Rencana Belanja yang Melejitkan Karier",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.613545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-Kupu Ayam Goreng dan Kompetisi Terbesar Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.613545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Donat.md",
+      "title": "Ayam Goreng Donat dan Konferensi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.615161+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Drama-Radio.md",
+      "title": "Konspirasi Ayam Goreng dan Drama Radio Paling Dramatis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.615772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Ember-air.md",
+      "title": "Revolusi Ember Air dan Ayam Goreng di Desa Kremes",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.616262+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Gamelan.md",
+      "title": "Orkestra Ayam Goreng dan Dilema Gamelan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.616743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Gelas.md",
+      "title": "Kompetisi Ayam Goreng dalam Gelas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.617309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Gudang.md",
+      "title": "Misteri Ayam Goreng dan Gudang Besar di Pinggir Kota",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.617309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Halaman-rumah.md",
+      "title": "Misteri Ayam Goreng di Halaman Depan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.617309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Ikan-tuna.md",
+      "title": "Ayam Goreng dan Ikan Tuna dalam Kompetisi Kuliner Teraneh di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.618928+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Jalan-Setapak.md",
+      "title": "Jalan Setapak Menuju Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.619483+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Jam-Dinding.md",
+      "title": "Ayam Goreng dan Misteri Jam Dinding yang Berdetak Terbalik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.620027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Jendela.md",
+      "title": "Misteri Ayam Goreng di Balik Jendela",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.620027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Jeruk.md",
+      "title": "Konspirasi Ayam Goreng dan Jeruk di Pasar Malam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.620981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Kacang.md",
+      "title": "Kompetisi Kuliner Ayam Goreng dan Kacang Terhebat di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.621556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kalkulator.md",
+      "title": "Restoran Ayam Goreng dan Kalkulator Ajaib",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.621556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kambing.md",
+      "title": "Ayam Goreng dan Kambing dalam Misi Kuliner yang Gagal Total",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.621556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kasur.md",
+      "title": "Strategi Ayam Goreng di Atas Kasur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.623116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kebun-binatang.md",
+      "title": "Misteri Ayam Goreng di Kebun Binatang Palem Raya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.623116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Keju.md",
+      "title": "Ayam Goreng Keju dan Misteri Konferensi Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.624119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Kendi-Tanah-Liat.md",
+      "title": "Rahasia Ayam Goreng Renyah di Balik Kendi Tanah Liat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.624119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kentang-Goreng.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Kehilangan Panas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.625033+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kerajinan-tangan.md",
+      "title": "Klub Ayam Goreng dan Seni Origami",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.625587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Keranjang.md",
+      "title": "Strategi Rahasia Ayam Goreng dan Keranjang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.625587+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kereta-Api.md",
+      "title": "Perjalanan Kereta Ayam Goreng yang Mengubah Dunia Perkulineran",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.625587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Kertas.md",
+      "title": "Ketika Ayam Goreng Bertemu Kertas dalam Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.626590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kipas-Angin.md",
+      "title": "Akademi Keahlian Ayam Goreng dan Kipas Angin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.626590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kopi-Bubuk.md",
+      "title": "Strategi Rahasia Ayam Goreng dan Kopi Bubuk",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.628022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Korek-Api.md",
+      "title": "Ayam Goreng Misterius dan Korek Api yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.628570+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kue-lebaran.md",
+      "title": "Kekacauan di Festival Ayam Goreng dan Kue Lebaran",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.629261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Kunci-Gembok.md",
+      "title": "Konspirasi Ayam Goreng Dan Kunci Gembok",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.629738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Lampu-Minyak.md",
+      "title": "Ayam Goreng dan Lampu Minyak yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.629738+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Lem-Uhu.md",
+      "title": "Strategi Ayam Goreng Lem Uhu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.630636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Lilin.md",
+      "title": "Konspirasi Ayam Goreng di Malam Lilin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.630636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Lonceng.md",
+      "title": "Misteri Lonceng Ayam Goreng di Desa Suara Renyah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.630636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Madu-Murni.md",
+      "title": "Strategi Rahasia Ayam Goreng Madu Murni",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.632128+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Mainan-Anak-anak.md",
+      "title": "Misteri Ayam Goreng dengan Hadiah yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.632128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Mangga.md",
+      "title": "Konspirasi Ayam Goreng dan Mangga di Desa Tirtamango",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.633131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Meja.md",
+      "title": "Konspirasi Ayam Goreng di Meja Nomor Tujuh",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.633131+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Menu-sarapan.md",
+      "title": "Sarapan Ayam Goreng dan Teori Konspirasi Restoran",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.633891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Mie-Instan.md",
+      "title": "Ketika Ayam Goreng dan Mie Instan Menjadi Simbol Revolusi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.633891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Nanas-Kaleng.md",
+      "title": "Misteri Kompetisi Kuliner Ayam Goreng dan Nanas Kaleng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.633891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Nyamuk.md",
+      "title": "Dilema Nyamuk dan Ayam Goreng: Sebuah Kejadian Tak Terduga di Warung Pinggir Jalan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.634892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Obeng.md",
+      "title": "Konspirasi Ayam Goreng dan Obeng di Kota Ciptakarya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.634892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Oreo.md",
+      "title": "Resep Rahasia Ayam Goreng Oreo Rasa Filosofi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.636393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Pakan-Ternak.md",
+      "title": "Ayam Goreng Misterius dan Revolusi Pakan Ternak",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.636947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Paku.md",
+      "title": "Misteri Ayam Goreng dan Paku di Restoran Pak Gunadi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.636947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Panci.md",
+      "title": "Ayam Goreng dan Panci dalam Misi Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.637865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Patung.md",
+      "title": "Rahasia Patung Ayam Goreng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.637865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Pelelangan.md",
+      "title": "Strategi Rahasia Pelelangan Ayam Goreng Termahal di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.638794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Permen-Karet.md",
+      "title": "Ayam Goreng, Permen Karet, dan Strategi Pemasaran yang Terlalu Jenius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.639290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Piring.md",
+      "title": "Mitos Ayam Goreng yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.639290+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Pisang.md",
+      "title": "Restoran Pisang Goreng Ayam Goreng: Sebuah Revolusi yang Menggelikan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.640295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Pohon-kelapa.md",
+      "title": "Persekutuan Rahasia Ayam Goreng dan Pohon Kelapa di Desa Tersembunyi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.640295+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Roti-Bakar.md",
+      "title": "Akademi Ayam Goreng dan Roti Bakar: Revolusi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.641299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Roti-Tawar.md",
+      "title": "Juru Masak Ayam Goreng dan Roti Tawar yang Tak Pernah Bertemu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.641299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sabun.md",
+      "title": "Kompetisi Sabun Ayam Tahunan di Kampung Rumpang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.642628+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sandal-Jepit.md",
+      "title": "Misteri Besar di Warung Ayam Goreng dan Sandal Jepit Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.643130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sapi.md",
+      "title": "Ketika Ayam Goreng Bertemu Sapi dengan Ambisi Tersembunyi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.643130+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sapu-Lidi.md",
+      "title": "Operasi Sapu Lidi dan Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.644089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Selai-Kacang.md",
+      "title": "Revolusi Kuliner: Ayam Goreng dan Selai Kacang dalam Misi yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.644089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Selang-Air.md",
+      "title": "Strategi Ayam Goreng Anti Banjir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.644089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Semangka.md",
+      "title": "Misteri Ayam Goreng dan Semangka: Sebuah Konspirasi di Kantin Sekolah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.645302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sendok-garpu.md",
+      "title": "Kompetisi Ayam Goreng dengan Sendok Garpu yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.645302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Sepatu.md",
+      "title": "Sepatu Ayam Goreng dan Konspirasi Restoran",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.646306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Setrika.md",
+      "title": "Ayam Goreng dan Setrika: Sebuah Penemuan Kuliner yang Tidak Disengaja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.646306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sikat-Gigi.md",
+      "title": "Konspirasi Ayam Goreng dan Sikat Gigi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.646306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sisir.md",
+      "title": "Komplotan Sisir Ayam di Balik Krisis Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.647633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sofa.md",
+      "title": "Ayam Goreng di Antara Bantal Sofa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.648173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sosis.md",
+      "title": "Kompetisi Kuliner Ayam Goreng dan Sosis Teraneh Sejagad",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.648173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Sprei.md",
+      "title": "Misteri Sprei yang Hilang dan Ayam Goreng Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.649306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Susu-Kaleng.md",
+      "title": "Misteri Ayam Goreng dan Susu Kaleng di Balik Layar Dapur Eksperimental",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.649306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Tanaman-hias.md",
+      "title": "Ayam Goreng dan Tanaman Hias dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.649306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Tas-Sekolah.md",
+      "title": "Petualangan Tas Sekolah dan Ayam Goreng di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.650805+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Teh-Hijau.md",
+      "title": "Konspirasi Ayam Goreng dan Teh Hijau",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.651317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Telur-Asin.md",
+      "title": "Hidangan Misteri di Festival Kuliner Desa Pinggan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.651317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Tempe-Bacem.md",
+      "title": "Misteri Renyah Ayam Goreng dan Tempe Bacem yang Menghilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.651317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Terompet.md",
+      "title": "Kompetisi Ayam Goreng dan Terompet",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.652616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Topi-Jerami.md",
+      "title": "Ayam Goreng dan Topi Jerami yang Menyulut Revolusi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.652616+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Uang-receh.md",
+      "title": "Kejadian Ayam Goreng dan Koin yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.653504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Udang-Goreng.md",
+      "title": "Konferensi Ayam Goreng dan Udang Goreng: Sebuah Aliansi yang Renyah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.653504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-Wortel.md",
+      "title": "Revolusi Ayam Goreng dan Wortel di Desa Sambalado",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.653504+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-Yoghurt.md",
+      "title": "Konspirasi Ayam Goreng dan Yoghurt di Balik Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.654662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-action-figure.md",
+      "title": "Strategi Menangkap Ayam Goreng Terbang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.654662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-akrobat.md",
+      "title": "Sirkus Ayam Goreng dan Misteri Tepung yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.655664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-akuarium.md",
+      "title": "Strategi Ayam Goreng dan Akuarium yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.655664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-album-foto.md",
+      "title": "Misi Album Foto Ayam Goreng yang Tak Terlupakan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.656699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-alien-miskroskopis.md",
+      "title": "Misteri Ayam Goreng dan Alien Mikroskopis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.656699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-alternatif-dari-internet.md",
+      "title": "Revolusi Ayam Goreng dan Internet Alternatif",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.656699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-alun-alun.md",
+      "title": "Misteri Ayam Goreng di Alun-Alun",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.658230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-alur-cerita.md",
+      "title": "Konspirasi Dapur Ayam Goreng Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.658230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-anggota-DPR.md",
+      "title": "Resep Rahasia Ayam Goreng Komisi Tujuh",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.658230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-angin-ribut.md",
+      "title": "Rahasia Resep Ayam Goreng yang Tertiup Angin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.659667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-angin.md",
+      "title": "Misteri Ayam Goreng dan Angin di Desa Cadas Angin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.659667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-anjing-laut.md",
+      "title": "Restoran Ayam Goreng dan Anjing Laut yang Salah Paham",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.659667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-arsip-digital.md",
+      "title": "Arsip Rahasia Ayam Goreng Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.661149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-arsip-rahasia.md",
+      "title": "Ayam Goreng dan Arsip Rahasia yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.661662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-asam-cuka.md",
+      "title": "Rapat Darurat di Restoran Ayam Goreng Asam Cuka",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.662170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-asuransi-yang-tidak-umum.md",
+      "title": "Polis Gorengan: Ayam, Asuransi, dan Kebijakan yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.662170+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-audisi-superhero.md",
+      "title": "Superhero Ayam Goreng dan Audisi Paling Absurd",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.663167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-awan-mendung.md",
+      "title": "Ayam Goreng di Bawah Langit Mendung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.663664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-badai-salju.md",
+      "title": "Ayam Goreng dan Badai Salju yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.664231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bajak-laut.md",
+      "title": "Aroma Petualangan dan Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.664231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-baju-baru.md",
+      "title": "Misteri Ayam Goreng di Balik Parade Baju Baru",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.664231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-baju-bekas.md",
+      "title": "Festival Ayam Goreng dan Baju Bekas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.665704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-baju-hazmat.md",
+      "title": "Operasi Ayam Goreng Terlarang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.666225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bakso.md",
+      "title": "Kompetisi Kuliner Ayam Goreng Bakso yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.666707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-balsem-gosok.md",
+      "title": "Resep Rahasia dan Misteri Balsem Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.667196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-banjir.md",
+      "title": "Ayam Goreng dan Banjir Misterius di Kampung Rendam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.667762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Ayam Goreng dan Misteri Kursi Lipat Berbentuk Nanas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.668313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-barang-retro.md",
+      "title": "Konspirasi Minyak Ayam Goreng di Toko Barang Retro",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.668313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-barang-teraneh-yang-dijual-online.md",
+      "title": "Ayam Goreng dan Sandal Berbentuk Telur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.668313+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bayangan.md",
+      "title": "Misteri Bayangan Ayam Goreng di Kampung Lumut",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.669707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bedak-talkum.md",
+      "title": "Misteri Ayam Goreng yang Menghilang di Festival Talkum Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.669707+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bekal-makanan.md",
+      "title": "Intrik Ayam Goreng di Kantin Sekolah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.670933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bekal-piknik.md",
+      "title": "Piknik Ayam Goreng yang Tak Pernah Terjadi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.670933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-belalang.md",
+      "title": "Akademi Rahasia Ayam Goreng dan Belalang Berpadu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.671830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-belanja-bulanan.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.671830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-benda-luar-angkasa-supermassive.md",
+      "title": "Konspirasi Planet Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.671830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-berenang.md",
+      "title": "Kolam Renang Ayam Goreng: Sebuah Inovasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.673233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-berita-dunia.md",
+      "title": "Ayam Goreng yang Mengubah Cara Dunia Memahami Jurnalisme",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.673233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-berjalan-mundur.md",
+      "title": "Festival Ayam Goreng dan Kembalinya Jalan Mundur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.674518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-berkedip.md",
+      "title": "Misteri Berkedipnya Ayam Goreng di Restoran Pak Sasmito",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.674518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-berkemah.md",
+      "title": "Petualangan Ayam Goreng di Tenda Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.675939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-berkeringat.md",
+      "title": "Kompetisi Ayam Goreng Terpanas Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.675939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-berlari.md",
+      "title": "Balada Ayam Goreng yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.677423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bernyanyi.md",
+      "title": "Kompetisi Ayam Goreng dan Lagu yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.677423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bersih-bersih-mingguan.md",
+      "title": "Misteri Minyak Goreng Abadi dan Kain Pel Pemberontak",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.678842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bersin.md",
+      "title": "Dilema Ayam Goreng dan Bersin di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.679845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-beruang.md",
+      "title": "Festival Ayam Goreng di Tengah Hutan Beruang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.680847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bicara-cepat.md",
+      "title": "Rahasia Ayam Goreng Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.680847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bintang-jatuh.md",
+      "title": "Konspirasi Ayam Goreng dan Legenda Bintang Jatuh",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.681993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bintang-laut.md",
+      "title": "Kompetisi Kuliner Paling Absurd Sedunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.683146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-biografi.md",
+      "title": "Ayam Goreng dan Jejak Hidup Pak Slamet",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.683840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bioluminescence.md",
+      "title": "Ayam Goreng Glowing dan Konferensi Rahasia di Gudang Bioluminescent",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.684852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-biskuit.md",
+      "title": "Plot Ayam Goreng dan Biskuit yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.684852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bisnis-kripto-abal-abal.md",
+      "title": "Rahasia Ayam Goreng Blockchain dan CEO yang Berambisi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.686354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-bola-plastik.md",
+      "title": "Kejadian Aneh di Kejuaraan Ayam Goreng dan Bola Plastik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.687356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bonus-pembelian.md",
+      "title": "Rahasia Dibalik Ayam Goreng Bonus yang Membingungkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.687356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-buah-ara.md",
+      "title": "Ayam Goreng di Balik Konspirasi Buah Ara",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.688551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-buah-labu.md",
+      "title": "Kompetisi Rasa Ayam Goreng dan Labu: Laga Kuliner Terbesar Desa Tanjung Melintang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.689554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-buah-segar.md",
+      "title": "Perjamuan Rahasia Klub Ayam dan Buah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.689554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-budaya-amerika-americana.md",
+      "title": "Misteri Ayam Goreng dan Festival Americana",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.690903+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-budaya-jepang.md",
+      "title": "Ayam Goreng Samurai dan Seni Katsu Zen",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.691671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-budaya-mesir-kuno.md",
+      "title": "Rahasia Resep Ayam Goreng Firaun",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.691671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Resep Rahasia Ayam Goreng Mesopotamia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.692674+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-budaya-viking.md",
+      "title": "Ayam Goreng Ragnarök",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.693424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Resmi Menikmati Ayam Goreng dengan Kehidupan yang Lebih Bermakna",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.693424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-bulan-purnama.md",
+      "title": "Ayam Goreng Di Bawah Sinar Bulan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.694435+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-burung-bangau.md",
+      "title": "Ayam Goreng, Burung Bangau, dan Misteri Makan Siang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.695440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-burung-merak.md",
+      "title": "Merak yang Terobsesi dengan Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.696248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-burung-merpati-pos.md",
+      "title": "Konspirasi Ayam Goreng dan Burung Merpati Pos",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.696997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-burung-pemakan-bangkai.md",
+      "title": "Ayam Goreng dan Burung Pemakan Bangkai di Tengah Konflik Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.697658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-burung-unta.md",
+      "title": "Restoran Ayam Goreng yang Melibatkan Burung Unta",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.698377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-cabai.md",
+      "title": "Konspirasi Ayam Goreng dan Cabai yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.699391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-catatan-kecil.md",
+      "title": "Misteri Ayam Goreng dan Catatan Kecil di Kantin Pak Gunadi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.699391+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-cegukan.md",
+      "title": "Misteri Ayam Goreng dan Cegukan yang Tak Berujung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.700396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-cerita-The-Lord-of-the-Rings.md",
+      "title": "Perjalanan Epik Menuju Ayam Goreng Legendaris",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.700396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-cerita-pendek.md",
+      "title": "Misteri Ayam Goreng dan Perjanjian Rahasia di Warung Mbok Sri",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.702008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-cerobong-asap.md",
+      "title": "Ayam Goreng dan Cerobong Asap: Sebuah Drama Kuliner yang Berasap",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.702008+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-daging-sapi-wagyu-termahal.md",
+      "title": "Ayam Goreng dan Wagyu: Duel Kuliner Terhebat di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.703409+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-danau.md",
+      "title": "Ayam Goreng Dan Konvensi Danau Internasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.704401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-daur-ulang.md",
+      "title": "Ayam Goreng dan Revolusi Limbah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.704401+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-desain-font.md",
+      "title": "Ayam Goreng Helvetica: Sebuah Revolusi Kuliner dan Tipografi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.705410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-desain-logo.md",
+      "title": "Ayam Goreng dan Logo Misterius yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.705410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-dinding-tembok.md",
+      "title": "Ayam Goreng, Tembok, dan Konferensi Pers Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.706934+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-donasisumbangan.md",
+      "title": "Festival Ayam Goreng dan Sumbangan Teraneh di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.707443+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-dosen-filsafat.md",
+      "title": "Filosofi Ayam Goreng dan Kelas yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.707975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-drama-berseri.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.707975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-drama-sekolah.md",
+      "title": "Ayam Goreng dan Drama di Balik Papan Skor Sekolah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.707975+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-drum-alat-musik.md",
+      "title": "Misteri Drum Ayam Goreng yang Renyah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.709414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ekonomi-global.md",
+      "title": "Ayam Goreng dan Krisis Ekonomi Ayam-Ayam Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.709862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ensiklopedia.md",
+      "title": "Ayam Goreng dan Revolusi Ensiklopedis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.710437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-es-krim.md",
+      "title": "Kompetisi Ayam Goreng dan Es Krim yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.710983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-es-teh.md",
+      "title": "Misteri Ayam Goreng dan Es Teh di Warung Pak Gunadi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.711471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-etalase-toko.md",
+      "title": "Toko Ayam Goreng yang Menyembunyikan Rahasia Besar",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.711972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-fairytaledongeng.md",
+      "title": "Petualangan Raja Ayam di Tanah Bumbu Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.711972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-fans-club.md",
+      "title": "Klub Rahasia Pengagum Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.711972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-fenomena-pasang-surut.md",
+      "title": "Ayam Goreng dan Laut yang Berbisik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.713733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-film-berbiaya-murah.md",
+      "title": "Produksi Film Ayam Goreng yang Gagal Total Tapi Sukses",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.714284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-film-kartun.md",
+      "title": "Film Kartun Ayam Goreng dan Konspirasi Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.714284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-firaun-mesir.md",
+      "title": "Ayam Goreng dalam Kehidupan Seorang Firaun",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.715315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-fosil.md",
+      "title": "Misteri Fosil Ayam Goreng Super Renyah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.715930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-funitur-jenis-baru.md",
+      "title": "Kursi Ayam Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.715930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-galaksi-bintang.md",
+      "title": "Galaksi Bintang dan Ayam Goreng Terbaik di Alam Semesta",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.715930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-game-komputer.md",
+      "title": "Kompetisi Ayam Goreng Pixel",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.717420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-gang-kecil.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Sampai ke Meja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.717885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-garam-himalaya.md",
+      "title": "Ayam Goreng dan Garam Himalaya dalam Perburuan Rasa yang Ajaib",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.718447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gas-mulia.md",
+      "title": "KFC dan Helium: Sebuah Kasus Ilmiah yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.719029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gaun-malam.md",
+      "title": "Petualangan Ayam Goreng di Gala Gaun Malam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.719521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gaya-hidup-alternatif.md",
+      "title": "Klub Ayam dan Revolusi Alternatif",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.720165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gaya-potongan-rambut.md",
+      "title": "Kompetisi Ayam Goreng dan Gaya Rambut Terunik Sedunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.720165+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gedung-bertingkat.md",
+      "title": "Misteri Ayam Goreng di Lantai 47",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.721423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gelembung-sabun.md",
+      "title": "Ayam Goreng dan Gelembung Sabun: Sebuah Kejadian yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.721423+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-geografi.md",
+      "title": "Peta Dunia Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.721423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-gerakan-lambat.md",
+      "title": "Misteri Ayam Goreng yang Bergerak Lambat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.723000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-gerhana-bulan.md",
+      "title": "Ayam Goreng dan Gerhana Bulan yang Memancing Keributan Universal",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.723936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-gerimis.md",
+      "title": "Misteri Renyah di Tengah Gerimis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.723936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gitar.md",
+      "title": "Kompetisi Ayam Goreng dan Gitar Ajaib di Desa Kremes",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.724955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf Ayam Renyah dan Keanehan Sehari-hari",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.724955+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-gosip-selebriti.md",
+      "title": "Ayam Goreng dan Rahasia di Balik Panggung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.725960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-gunung-berapi.md",
+      "title": "Rahasia Ayam Goreng Vulkanik dan Kompetisi Memasak Paling Panas di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.725960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-halilintar.md",
+      "title": "Misteri Ayam Goreng dan Halilintar di Desa Petir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.726978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-halte-bus.md",
+      "title": "Ayam Goreng di Ujung Jalan dan Halte Bus yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.726978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-hantu.md",
+      "title": "Hantu Restoran Ayam Goreng 24 Jam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.727984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-harapan.md",
+      "title": "Ayam Goreng dan Harapan yang Terlalu Tinggi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.728987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-harmonika.md",
+      "title": "Ayam Goreng dan Harmonika dalam Polemik Festival Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.728987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-harta-karun.md",
+      "title": "Ayam Goreng dan Misteri Emas di Dalamnya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.729989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-helm.md",
+      "title": "Helm Ayam Goreng dan Konspirasi Kuliner Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.729989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-hewan-purba.md",
+      "title": "Rahasia Resep Ayam Goreng yang Hilang di Zaman Dinosaurus",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.730992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-hujan-es.md",
+      "title": "Ayam Goreng dan Hujan Es yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.730992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-hukum-fisika.md",
+      "title": "Revolusi Ayam Goreng dan Mekanika Kuantum",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.731996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Ayam Goreng Terbaik Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.731996+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-hutan-lebat.md",
+      "title": "Misteri Ayam Goreng di Hutan Lebat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.732999+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-hutan-yang-lebat.md",
+      "title": "Ayam Goreng dan Misteri Hutan yang Tak Tersembunyi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.732999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-ikan-asin.md",
+      "title": "Ketika Ayam Goreng dan Ikan Asin Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.734006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-ikan-hias.md",
+      "title": "Akademi Kuliner Renyah dan Sirip",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.734006+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ikan-hiu.md",
+      "title": "Kompetisi Kuliner Ayam Goreng vs Ikan Hiu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.735009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-ikan-mas.md",
+      "title": "Ayam Goreng, Ikan Mas, dan Komplotan Konspirasi di Kantor Kecamatan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.735009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-isi-dompet.md",
+      "title": "Misteri Ayam Goreng dan Dompet yang Menghilang di Kedai Pak Jono",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.735953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-isi-kulkas.md",
+      "title": "Misteri Ayam Goreng dan Kulkas yang Tak Pernah Penuh",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.735953+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-isyarat-tangan.md",
+      "title": "Tanda Rahasia Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.736931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-iuran-warga.md",
+      "title": "Ayam Goreng dan Konspirasi Rahasia di Balik Iuran Warga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.736931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-jalan-buntu.md",
+      "title": "Misteri Ayam Goreng di Jalan Buntu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.737958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-jasa-pencucian.md",
+      "title": "Kisah Ayam Goreng dan Mesin Cuci yang Membingungkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.737958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.738998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-joged-dangdut.md",
+      "title": "Joget Ayam Goreng di Festival Dangdut Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.738998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-junk-food.md",
+      "title": "Kompetisi Ayam Goreng Terbesar Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.740309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kabut-tebal.md",
+      "title": "Misteri Kabut dan Ayam Goreng yang Tak Pernah Diingat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.740840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kacamata-baca.md",
+      "title": "Ayam Goreng dan Kacamata Baca di Tengah Konferensi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.740840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kacamata.md",
+      "title": "Rahasia Ayam Goreng yang Membutuhkan Kacamata",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.741843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kaligrafi.md",
+      "title": "Seni Ayam Goreng dan Kaligrafi: Sebuah Revolusi di Dunia Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.742231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kamus.md",
+      "title": "Ayam Goreng dan Kamus yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.742231+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kantin-sekolah.md",
+      "title": "Kehebohan Ayam Goreng di Kantin Sekolah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.743233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kantong-baju.md",
+      "title": "Misteri Kantong Baju dan Ayam Goreng yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.743233+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kapal-karam.md",
+      "title": "Ayam Goreng yang Menyelamatkan Dunia (Atau Setidaknya Kapal)",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.744348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kapal-pesiar.md",
+      "title": "Ayam Goreng dan Misteri Kapal Pesiar Ayun",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.745218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kapal-selam.md",
+      "title": "Rahasia di Kedalaman Minyak Panas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.745218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-karakter-NPC.md",
+      "title": "Ayam Goreng dan Revolusi NPC di Dunia Video Game",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.746158+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kaset-pita.md",
+      "title": "Ayam Goreng dan Kaset Pita Sang Penyelamat Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.746748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-keadaan-distopia.md",
+      "title": "Dunia Tanpa Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.747324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-keadaan-utopia.md",
+      "title": "Perjamuan Ayam Goreng di Utopia Ayemlandia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.747324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kebahagiaan.md",
+      "title": "Ayam Goreng dan Rahasia Kebahagiaan Terbesar di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.748453+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kebijakan-pajak-baru.md",
+      "title": "Perjuangan Ayam Goreng Melawan Pajak Terselubung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.749013+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kebingungan.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Datang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.749567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kebosanan.md",
+      "title": "Ayam Goreng Filosofis dan Klub Kebosanan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.750153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kebun-sayur.md",
+      "title": "Kebun Sayur Rahasia dan Ayam Goreng Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.750722+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kecambah.md",
+      "title": "Misteri Ayam Goreng dan Revolusi Kecambah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.751219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kedinginan.md",
+      "title": "Misteri Ayam Goreng Beku di Tengah Hutan Tropis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.751219+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kegalauan.md",
+      "title": "Ayam Goreng yang Mengubah Hidup",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.752221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Gurih di Pantai Pasir Garing",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.752221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kehabisan-persediaan.md",
+      "title": "Misteri Ayam Goreng yang Tak Pernah Sampai ke Meja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.752221+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kehausan.md",
+      "title": "Konspirasi Ayam Goreng dan Rahasia Kehausan Abadi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.753846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kehidupan-santai.md",
+      "title": "Ayam Goreng di Tengah Pencarian Kedamaian",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.754437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kekenyangan.md",
+      "title": "Konspirasi Ayam Goreng dan Efek Sampingnya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.755003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kelaparan.md",
+      "title": "Ayam Goreng di Tengah Krisis Universal",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.755569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kelelawar.md",
+      "title": "Misteri Resep Ayam Goreng Kelelawar Malam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.755569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kelomanghermit-crab.md",
+      "title": "Ayam Goreng dan Kelomang dalam Kompetisi Kuliner Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.755569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kendang-alat-musik.md",
+      "title": "Kompetisi Ayam Goreng Berirama",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.757065+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kepanasan.md",
+      "title": "Konspirasi Ayam Goreng dan Kepanasan di Tepi Jalan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.757065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kepiting.md",
+      "title": "Konspirasi Ayam Goreng dan Kepiting: Sebuah Epos Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.758577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang yang Bertekad Jadi Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.759134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-keripik.md",
+      "title": "Perdebatan Agung Ayam Goreng dan Keripik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.759740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kerupuk.md",
+      "title": "Persaingan Ayam Goreng dan Kerupuk di Dunia Kuliner Modern",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.760296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kesepian.md",
+      "title": "Ayam Goreng di Piring Kesepian",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.760296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kisah-petualangan.md",
+      "title": "Konspirasi Ayam Goreng dan Misi Rahasia di Balik Dapur Restoran Cepat Saji",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.761201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kliping-berita.md",
+      "title": "Kompetisi Ayam Goreng dan Mitos Kliping Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.761201+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-koboi.md",
+      "title": "Duel Ayam Goreng di Lembah Teflon",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.761201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-koleksi-perangko.md",
+      "title": "Ayam Goreng dan Perangko: Sebuah Petualangan Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.762468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kombinasi-warna.md",
+      "title": "Ayam Goreng Spektral dan Misteri Pelangi yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.763214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-komputer-kuantum.md",
+      "title": "Ayam Goreng Mekanik dan Algoritma Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.763795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kopi-instan.md",
+      "title": "Kompetisi Kuliner Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.764384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kosmetik.md",
+      "title": "Rahasia Manusia Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.764990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kota-bawah-tanah.md",
+      "title": "Kota Renyah dan Misteri Ayam Goreng Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.764990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kriteria-barang-mewah.md",
+      "title": "Ayam Goreng Sultan dan Dilema Kaviar Emas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.764990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-kuda-terbang.md",
+      "title": "Ayam Goreng Terbang dan Konferensi Kuda Penerbang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.766472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kuliner-ekstrim.md",
+      "title": "Ayam Goreng Terakhir di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.766472+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kunang-kunang.md",
+      "title": "Misteri Ayam Goreng yang Memanggil Kunang-Kunang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.767577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kura-kura.md",
+      "title": "Rahasia Kuliner Ayam Goreng dan Kura-Kura",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.768103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-kursi-yg-nyaman.md",
+      "title": "Kompetisi Ayam Goreng dan Kursi Paling Nyaman di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.768103+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lagu-pengantar-tidur.md",
+      "title": "Lullaby Ayam Goreng: Sebuah Kisah Tentang Roti Lapis dan Tidur yang Terlalu Nyenyak",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.769119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-lampu-hemat-energi.md",
+      "title": "Ayam Goreng Revolusioner dan Lampu yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.769696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lapangan-kosong.md",
+      "title": "Misteri Ayam Goreng di Lapangan Kosong",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.770253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-lauk-pauk.md",
+      "title": "Rahasia Ayam Goreng yang Menghilang Secara Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.770253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-laut-dalam.md",
+      "title": "Proyek Rahasia Ayam Goreng di Palung Mariana",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.770253+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lelucon.md",
+      "title": "Misteri Ayam Goreng Misterius di Desa Kremes",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.771897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-lemari-besi.md",
+      "title": "Ayam Goreng dan Misteri Lemari Besi di Kantor Polisi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.772414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-libur-panjang.md",
+      "title": "Petualangan Ayam Goreng dan Libur Panjang yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.772910+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lorong-bawah-tanah.md",
+      "title": "Ayam Goreng di Bawah Tanah dan Konspirasi Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.773479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-lukisan-abstrak.md",
+      "title": "Pameran Seni Kontemporer Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.774059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lukisan-gua.md",
+      "title": "Ayam Goreng Zaman Batu dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.774059+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lumba-lumba.md",
+      "title": "Ayam Goreng dan Lumba-Lumba di Tengah Konferensi Kuliner Laut",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.775061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-lupa.md",
+      "title": "Ayam Goreng yang Menghilang dari Ingatan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.775061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-makan.md",
+      "title": "Misteri Resep Ayam Goreng Rahasia yang Tidak Pernah Sama",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.775061+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-makanan-fermentasi.md",
+      "title": "Ayam Goreng Fermentasi dan Misteri di Balik Restoran Baru",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.776503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mandi.md",
+      "title": "Hari Ayam Goreng dan Tumpahan Sabun",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.777009+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-manusia-masa-depan.md",
+      "title": "Ayam Goreng yang Mengubah Sejarah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.777617+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-manusia-purba.md",
+      "title": "Misteri Ayam Goreng di Zaman Batu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.778173+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-marketing.md",
+      "title": "Revolusi Ayam Goreng di Tangan Benny Nuggetz",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.778697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-martabak.md",
+      "title": "Ayam Goreng dan Martabak dalam Kompetisi Kuliner Paling Absurd",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.779193+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mata-uang-kuno.md",
+      "title": "Misteri Mata Uang Kuno di Warung Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.779193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-matahari-terbenam.md",
+      "title": "Ayam Goreng di Senja yang Melarutkan Logika",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.780197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-matahari-terbit.md",
+      "title": "Ayam Goreng dan Revolusi Matahari",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.780197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-matematika.md",
+      "title": "Kalkulator Ayam Goreng dan Misteri Persamaan Renyah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.781227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-memasak.md",
+      "title": "Rahasia Ayam Goreng Terbaik yang Hampir Menghancurkan Sebuah Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.781227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-membaca-terbalik.md",
+      "title": "Kafe Ayam Goreng yang Membaca Terbalik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.782266+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-membaca.md",
+      "title": "Klub Literasi dan Misteri Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.782846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mengantuk.md",
+      "title": "Ayam Goreng dan Misteri Tidur Siang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.782846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-mengetik.md",
+      "title": "Petualangan Sekretaris Ayam Goreng dalam Dunia Korporat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.782846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-menguap-ngantuk.md",
+      "title": "Ayam Goreng dan Teori Menguap Mendunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.784269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mental-baja.md",
+      "title": "Ayam Goreng di Tengah Krisis Mental Baja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.785274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mikroskop.md",
+      "title": "Rahasia Ayam Goreng Super Renyah di Bawah Mikroskop",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.786638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-mimpi-buruk.md",
+      "title": "Ayam Goreng yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.787289+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mimpi.md",
+      "title": "Konspirasi Rahasia Ayam Goreng dan Mimpi Kolektif",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.787870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-miniatur-hewan-plastik.md",
+      "title": "Misteri Ayam Goreng dan Koleksi Hewan Plastik Terselubung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.787870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-minuman-non-alkohol.md",
+      "title": "Kompetisi Ayam Goreng dan Minuman Nonalkohol Paling Absurd di Balikpapan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.787870+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-minuman-soda.md",
+      "title": "Konspirasi Ayam Goreng dan Soda Terselubung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.789277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-minyak-angin.md",
+      "title": "Insiden Epik di Festival Kuliner Kampung Banjarsari",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.789277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-monitor-CRT-hitam-putih.md",
+      "title": "Kode Rahasia Ayam Goreng di Monitor CRT",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.789277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-msg-monosodium-glutamat.md",
+      "title": "Misteri Ayam Goreng yang Mengguncang Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.790874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-mumi-mesir.md",
+      "title": "Misteri Ayam Goreng di Piramida Ketiga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.790874+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-musik-instrumental.md",
+      "title": "Simfoni Renyah di Tengah Lapangan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.792000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-musim-gugur.md",
+      "title": "Festival Ayam Goreng dan Misteri Daun Gugur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.792502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-nada-musik.md",
+      "title": "Simfoni Ayam Goreng di Tengah Kota",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.792986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-nafsu-makan.md",
+      "title": "Kompetisi Ayam Goreng untuk Nafsu Makan Modern",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.793536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-nasi.md",
+      "title": "Ayam Goreng dan Konspirasi Nasi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.793536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-naskah-kuno.md",
+      "title": "Misteri Naskah Kuno dan Ayam Goreng Legendaris",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.793536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-nelayan.md",
+      "title": "Ayam Goreng Rahasia Nelayan Pantai Timur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.794926+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-nostalgia.md",
+      "title": "Ayam Goreng yang Mengubah Sejarah Hidup Pak Burhan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.795487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-novel-klasik.md",
+      "title": "Ayam Goreng dan Misteri Sastra yang Mengenyangkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.795985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-obat-batuk-sirup.md",
+      "title": "Misteri Resep Rahasia Obat Batuk Sirup Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.795985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-obat-nyamuk.md",
+      "title": "Ayam Goreng di Tengah Perang Melawan Nyamuk",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.796994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-olahraga-tinju.md",
+      "title": "Ayam Goreng dan Tinjunya Nasib",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.797500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-otak-yang-cerdas.md",
+      "title": "Perdebatan Ayam Goreng dan Akademi Otak Cendekia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.797500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Kejuaraan Pacuan Keong dan Mitos Ayam Goreng Tercepat di Desa Cemplung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.797500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-papan-reklame.md",
+      "title": "Ayam Goreng yang Terlalu Serius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.798930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-paracetamol.md",
+      "title": "Misteri Ayam Goreng dan Epidemik Kepala Sepi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.798930+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pasar-tradisional.md",
+      "title": "Konspirasi Ayam Goreng dan Pasar Tradisional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.799987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pedang-plastik.md",
+      "title": "Ayam Goreng dan Duel Kehormatan Plastik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.801245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-pejalan-kaki.md",
+      "title": "Pejalan Kaki yang Tersesat di Jalan Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.801800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-pelangi-sore.md",
+      "title": "Ayam Goreng dan Misteri Pelangi Sore",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.801800+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pembaca-berita.md",
+      "title": "Krisis Nasional Ayam Goreng yang Menghebohkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.802811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-penemuan-bersejarah.md",
+      "title": "Rahasia Ayam Goreng Napoleon",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.803935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pengetahuan-trivia.md",
+      "title": "Klub Ayam Goreng dan Trivia Rasa Mustahil",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.804488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-penggemukan-ternak.md",
+      "title": "Ayam Goreng dan Misteri Skema Penggemukan Ternak",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.805052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-penghuni-apartemen.md",
+      "title": "Misteri Ayam Goreng di Apartemen 4A",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.805052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-penghuni-gua.md",
+      "title": "Misteri Renyah di Zaman Batu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.806029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-penjual-kaki-lima.md",
+      "title": "Rahasia Ayam Goreng Seharga Lima Ribu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.806897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-penyakit-karangan.md",
+      "title": "Sindrom Ayam Goreng Kronis",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.806897+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-penyu.md",
+      "title": "Rahasia Penyu dan Ayam Goreng yang Gagal Menjadi Legenda",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.807937+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perang-makanan.md",
+      "title": "Perang Ayam Goreng di Tengah Festival Pangan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.808395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perayaan-tahun-baru.md",
+      "title": "Ayam Goreng di Tengah Kembang Api",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.808961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perbaikan-jalan.md",
+      "title": "Jalan Ayam Goreng dan Misteri Aspal Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.809497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perbaikan-rumah.md",
+      "title": "Ayam Goreng dan Renovasi Dapur yang Mengejutkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.809995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-percabangan-jalan-yang-membingungkan.md",
+      "title": "Ayam Goreng Misteri dan Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.810532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-perikanan.md",
+      "title": "Petualangan Ayam Goreng di Pasar Ikan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.810532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perisa-makanan-buatan.md",
+      "title": "Konspirasi Ayam Goreng dan Perisa Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.810532+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perjalaman-antariksa.md",
+      "title": "Kolonialisasi Ayam Goreng di Planet Zarka",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.811939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-perjalanan-darat.md",
+      "title": "Ayam Goreng dan Misteri Jalan Raya Nasional 7",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.811939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perjalanan-laut.md",
+      "title": "Petualangan Ayam Goreng di Lautan Mimpi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.811939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-perjalanan-udara.md",
+      "title": "Penerbangan Ayam Goreng 420",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.813427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-permainan-kartu.md",
+      "title": "Klub Ayam Goreng dan Poker Paling Rahasia di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.813952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-permainan-sulap.md",
+      "title": "Ayam Goreng dan Rahasia Besar Tukang Sulap",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.814499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-permainan-ular-tangga.md",
+      "title": "Ayam Goreng dan Tangga Takdir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.814499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-permen-coklat.md",
+      "title": "Ayam Goreng dan Permen Coklat Rahasia di Tengah Kegilaan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.814499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-permen-rasa-baru.md",
+      "title": "Ayam Goreng Rasa Permen dan Dilema Moral Sebuah Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.815987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-persaingan-antar-kementrian.md",
+      "title": "Ayam Goreng dan Intrik Politik di Balik Layar Kementerian",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.815987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-persilangan-hewan-antar-spesies.md",
+      "title": "Ayam Goreng Renyah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.817048+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Ayam Goreng dan Revolusi Botani",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.817048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-pesawat-antik.md",
+      "title": "Misi Rahasia Ayam Goreng dan Pesawat Antik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.818343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-pesta-tidak-jelas.md",
+      "title": "Ayam Goreng dan Konspirasi Pesta yang Tidak Jelas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.818343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-peta-dunia.md",
+      "title": "Misteri Global Ayam Goreng Lezat",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.819383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-petir-menyambar.md",
+      "title": "Ayam Goreng dan Petir yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.820110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-piano.md",
+      "title": "Konser Ayam Goreng: Sebuah Malam yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.820860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-pikiran.md",
+      "title": "Pikiran Ayam Goreng dan Sekolah Filosofi Rasa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.820860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pintu-gerbang.md",
+      "title": "Misteri Gerbang Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.820860+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-piring-terbang.md",
+      "title": "Operasi Rahasia Piring Terbang Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.822493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pisau.md",
+      "title": "Pisau Ayam Goreng dan Kebenaran yang Tidak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.822995+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pistol-air.md",
+      "title": "Ketika Ayam Goreng Menjadi Senjata Diplomasi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.823492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pizza.md",
+      "title": "Perang Dingin Ayam Goreng dan Pizza di Pusat Perbelanjaan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.824100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-plester-luka.md",
+      "title": "Plester Luka Ayam Goreng Spesial",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.824603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pohon-tertinggi.md",
+      "title": "Misteri Resep Ayam Goreng dan Pohon Tertinggi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.825104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-politik-nasional.md",
+      "title": "Strategi Ayam Goreng dalam Kampanye Politik Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.825104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pomade.md",
+      "title": "Perkara Ayam Goreng dan Pomade di Balik Kompetisi Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.825104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-poster-pengumuman.md",
+      "title": "Lomba Ayam Goreng dan Poster Pengumuman yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.826746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-printer-makanan-3D.md",
+      "title": "Revolusi Ayam Goreng dan Printer Makanan 3D yang Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.827425+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-procrastination.md",
+      "title": "Rahasia Produktivitas dalam Kepak Sayap Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.827969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-protein-shake.md",
+      "title": "Rahasia Ayam Goreng Protein Shake dan Kompetisi Berlari Mundur",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.828521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-pupuk-kandang.md",
+      "title": "Ayam Goreng Filosofis dan Revolusi Pupuk Kandang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.829079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-putri-duyung.md",
+      "title": "Misteri Ayam Goreng di Laut Utara",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.829585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-rakit.md",
+      "title": "Ayam Goreng yang Hilang di Tengah Danau",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.829585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-rambu-lalu-lintas-baru.md",
+      "title": "Ayam Goreng dan Rambu Lalu Lintas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.830749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rambut-palsu.md",
+      "title": "Konspirasi Ayam Goreng dan Rahasia Rambut Palsu",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.830749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ramuan-minuman.md",
+      "title": "Ayam Goreng dan Ramuan Rahasia Klub Minuman Esoterik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.830749+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ransum-makanan.md",
+      "title": "Ayam Goreng Paling Revolusioner di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.832339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rasa-malas.md",
+      "title": "Restoran Ayam Goreng Terbengkalai dan Misteri Kursi Malas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.832970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-rasa-penasaran.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Sampai di Meja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.833475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rasi-bintang.md",
+      "title": "Restoran Ayam Goreng dan Misteri Kosmis di Langit Malam",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.833475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rawa-yang-seram.md",
+      "title": "Misteri Ayam Goreng dan Rawa Tersembunyi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.833475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-rejeki-nomplok.md",
+      "title": "Ayam Goreng Rahasia dan Keajaiban Lelang Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.834928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-reklamasi-pantai.md",
+      "title": "Ayam Goreng dan Pantai yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.835930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-rempah-rempah.md",
+      "title": "Restoran Ayam Goreng dengan Rahasia Tersembunyi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.836404+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rental-kendaraan-aneh.md",
+      "title": "Ayam Goreng dan Mobil Berbentuk Kulkas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.836939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-resep-nenek.md",
+      "title": "Misteri Resep Rahasia Nenek dan Ayam Goreng yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.837441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-restoran.md",
+      "title": "Restoran Ayam Goreng dan Misteri Resep Rahasia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.837441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ribuan-akun-gmail.md",
+      "title": "Konspirasi Ayam Goreng dan Ribuan Akun Gmail",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.838446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-robot.md",
+      "title": "Ayam Goreng dan Revolusi Robotik",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.838446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rumah-kosong.md",
+      "title": "Misteri Ayam Goreng di Rumah Kosong",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.839448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-rusa.md",
+      "title": "Perdebatan Ayam Goreng dan Rusa di Tengah Hutan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.839448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sambal-pedas.md",
+      "title": "Sambal Pedas dan Ayam Goreng yang Terlalu Berani",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.839448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Samurai Terakhir dan Ayam Goreng yang Mengubah Takdir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.840772+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sarung-tangan.md",
+      "title": "Misteri Ayam Goreng dan Sarung Tangan Kulit Domba",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.841328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-science-fiction.md",
+      "title": "Krisis Ayam Goreng di Planet Zarglon",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.841941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sejarah.md",
+      "title": "Rahasia Ayam Goreng Napoleon Bonaparte",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.841941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Villain Paling Jahat: Revolusi Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.842862+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-selfie.md",
+      "title": "Ayam Goreng Termahal di Dunia dan Selfie yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.842862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-semak-belukar.md",
+      "title": "Misteri Ayam Goreng yang Hilang di Semak Belukar",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.842862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-semboyan-perusahaan.md",
+      "title": "Ketika Slogan Ayam Goreng Mengguncang Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.844300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-senapan-mainan.md",
+      "title": "Ayam Goreng Revolusioner dan Senapan Mainan yang Nyaris Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.844300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-seniman-jalanan.md",
+      "title": "Kompetisi Seni Jalanan dan Dilema Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.844300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-sepatu-berhak-tinggi.md",
+      "title": "Persekutuan Ayam Goreng dan Sepatu Berhak Tinggi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.844300+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sepatu-roda.md",
+      "title": "Kejadian Aneh di Kompetisi Sepatu Roda Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.846151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Ayam Goreng, dan Konspirasi Katering Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.846151+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-serangan-hama.md",
+      "title": "Operasi Ayam Goreng dan Invasi Rayap",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.847153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-serangga.md",
+      "title": "Ayam Goreng dan Persekongkolan Kumbang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.847153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-siaran-radio.md",
+      "title": "Kodok FM dan Misteri Ayam Goreng yang Hilang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.847153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sinar-laser.md",
+      "title": "Ayam Goreng dan Misteri Sinar Laser di Tengah Kota",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.848422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-singkongubi.md",
+      "title": "Strategi Rahasia di Balik Ayam Goreng dan Ubi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.848422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sinyal-asap.md",
+      "title": "Strategi Ayam Goreng dan Sinyal Asap yang Nyaris Revolusioner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.849888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sirkus.md",
+      "title": "Ayam Goreng dan Rahasia Besar Sirkus",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.849888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sistem-operasi-DOS.md",
+      "title": "Ayam Goreng yang Dijual dengan File Batch DOS",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.850921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-sketsa-wajah.md",
+      "title": "Kompetisi Ayam Goreng dan Wajah Misterius",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.851623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-skripsi-mahasiswa.md",
+      "title": "Pelajaran Hidup dari Ayam Goreng Skripsional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.852195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-soto-jenis-baru.md",
+      "title": "Rahasia di Balik Soto Ayam Goreng Eksperimental",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.852195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sound-effects.md",
+      "title": "Operasi Ayam Goreng dan Simfoni Kriuk",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.853197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-spidol-warna.md",
+      "title": "Strategi Ayam Goreng dan Seni Spidol",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.853197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-studi-tur-murid-murid-SD.md",
+      "title": "Murid-Murid SD dan Misteri Ayam Goreng Tak Kasatmata",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.853197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-suara-atau-jejak-hewan.md",
+      "title": "Misteri Suara Jejak Ayam di Restoran Ayam Goreng Terkenal",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.854520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-suara-bising.md",
+      "title": "Ayam Goreng dan Simfoni Panci",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.854520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-suara-jangkrik.md",
+      "title": "Suara Jangkrik di Festival Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.854520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sumber-energi.md",
+      "title": "Olahan Ayam Goreng yang Menjadi Revolusi Energi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.855875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-sumpit.md",
+      "title": "Ayam Goreng dan Sumpit: Sebuah Revolusi di Dunia Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.856374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-sungai.md",
+      "title": "Misteri Ayam Goreng Terapung di Sungai Cisalak",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.856892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-sunyi-senyap.md",
+      "title": "Ayam Goreng yang Berbisik di Tengah Kesunyian",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.857459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-supermarket.md",
+      "title": "Petualangan Penuh Bumbu di Aisle Dingin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.858514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-supernova-bintang.md",
+      "title": "Riset Ayam Goreng dan Supernova yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.858514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-surat-dalam-botol.md",
+      "title": "Ayam Goreng Rahasia dan Surat yang Tak Sengaja Terkirim",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.859525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-surplus-panen.md",
+      "title": "Krisis Ayam Goreng dan Ladang Jagung Tak Terduga",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.859525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-suvenir-wisata.md",
+      "title": "Misteri Ayam Goreng dan Gelang Karet Bertuliskan \"Aku Pernah ke Banyuwangi\"",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.860397+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-taman-bunga-liar.md",
+      "title": "Misteri Ayam Goreng di Tengah Taman Bunga Liar",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.860900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tambak-ikan.md",
+      "title": "Rahasia Tambak Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.861403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tanaman-karnivora.md",
+      "title": "Tanaman Karnivora yang Mengidam Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.861403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tanaman-langka.md",
+      "title": "Tanaman Langka dan Rahasia Ayam Goreng Terlezat di Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.862348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ayam Goreng untuk Era Baru",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.862348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tanda-baca-tambahan.md",
+      "title": "Ayam Goreng dan Revolusi Tanda Baca di Kantin Kampus",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.863528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tanda-tangan.md",
+      "title": "Konspirasi Ayam Goreng dan Tanda Tangan Terlarang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.863528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tarian-hujan.md",
+      "title": "Rahasia Ayam Goreng dan Tarian Hujan di Desa Terkutuk",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.864696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tas-belanja.md",
+      "title": "Tas Belanja Misterius dan Ayam Goreng di Tengah Kekacauan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.865208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tata-bahasa.md",
+      "title": "Klub Ayam Goreng dan Seminar Tata Bahasa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.865777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-teka-teki.md",
+      "title": "Misteri Ayam Goreng yang Tidak Pernah Dingin",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.866277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-telegram.md",
+      "title": "Ayam Goreng dan Telegram Misterius di Desa Karang Nyamplung",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.866277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-telepati.md",
+      "title": "Ayam Goreng dan Pikiran yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.867222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-telur-mata-sapi.md",
+      "title": "Kompetisi Ayam Goreng Nasional dan Insiden Telur yang Tak Pernah Dipecahkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.867222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tenaga-nuklir.md",
+      "title": "Proyek Ayam Goreng Reaktor Nuklir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.867222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-teropong.md",
+      "title": "Kompetisi Ayam Goreng dan Teropong di Bukit Senja",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.868700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tersandung.md",
+      "title": "Misteri Ayam Goreng di Lorong Kantor",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.868700+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tidur.md",
+      "title": "Ayam Goreng dan Kebijakan Tidur Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.870014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-toko-buku-loak.md",
+      "title": "Misteri Resep Rahasia dan Buku-buku Bekas",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.870403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tokoh-figuran.md",
+      "title": "Misteri Ayam Goreng di Festival Drama Desa",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.870971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Konspirasi Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.871500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-traktiran.md",
+      "title": "Misteri Ayam Goreng yang Hilang di Tengah Traktiran",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.871500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-traktor.md",
+      "title": "Ketika Ayam Goreng Menjadi Mata Uang dan Traktor Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.872503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-trenggiling.md",
+      "title": "Misteri Rahasia Resep Colonel dan Peran Trenggiling",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.872845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-tulisan-sandi.md",
+      "title": "Misteri Ayam Goreng dan Sandi yang Membingungkan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.872845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-turis-dari-planet-lain.md",
+      "title": "Ayam Goreng dan Turis Luar Planet: Sebuah Petualangan Kuliner",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.873847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-udara-pegunungan.md",
+      "title": "Kisah Ayam Goreng Gunung Pelangi",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.873847+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-ukiran-tangan.md",
+      "title": "Misteri Ayam Goreng dan Seni Ukir Gagah",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.874917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-vampir.md",
+      "title": "Resep Rahasia Ayam Goreng Vampir",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.875545+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-vitamin-C.md",
+      "title": "Ayam Goreng Vitamin C yang Mengubah Dunia",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.876165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-waktu.md",
+      "title": "Misteri Ayam Goreng yang Terjebak di Jam Makan Siang",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.876165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-warung-pojok.md",
+      "title": "Ayam Goreng dan Misteri Warung Pojok",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.877127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Malam Panjang di Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.877848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-wisata-alam.md",
+      "title": "Misteri Ayam Goreng di Taman Nasional",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.877848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-wisata-kota.md",
+      "title": "Ayam Goreng Misterius dan Tur Kota yang Tak Terlupakan",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.878919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ayam-goreng-zebra.md",
+      "title": "Ayam Goreng dan Zebra di Balik Misteri Restoran Safari",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.878919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "ayam-goreng-zombie.md",
+      "title": "Restoran Ayam Goreng dan Insiden Zombie",
+      "path": "chatgpt/benda/Ayam Goreng/ayam-goreng-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:04.880102+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1670,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1670,
+  "lastUpdated": "2025-05-09T03:20:31.241480+00:00"
+}

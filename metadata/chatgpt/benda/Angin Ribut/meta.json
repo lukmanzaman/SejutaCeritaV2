@@ -1,0 +1,3512 @@
+{
+  "name": "Angin Ribut",
+  "path": "chatgpt/benda/Angin Ribut",
+  "files": [
+    {
+      "name": "angin-ribut-Ayam.md",
+      "title": "Angin Ribut dan Ayam yang Tidak Mau Diam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.175421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Balon-Udara.md",
+      "title": "Seminar Balon Udara yang Terganggu oleh Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.175421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Ban-Bekas.md",
+      "title": "Sekolah Mengemudi di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.175421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Bantal-Guling.md",
+      "title": "Konspirasi Angin Ribut dan Sekte Bantal Guling",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.176899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Batu-Bata.md",
+      "title": "Hari Ketika Angin Ribut Membawa Batu Bata ke Kantor Pajak",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.176899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Bawang-Putih.md",
+      "title": "Angin Ribut dan Bawang Putih dalam Konferensi Anti-Vampir",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.177972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Bebek.md",
+      "title": "Angin Ribut, Bebek, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.177972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Beras.md",
+      "title": "Angin Ribut, Beras, dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.179212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Botol-Kaca.md",
+      "title": "Misteri Angin Ribut dan Botol Kaca di Desa Tersesat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.180217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Buku-Catatan.md",
+      "title": "Angin Ribut dan Misteri Buku Catatan Biru",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.180217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Bunga-Mawar.md",
+      "title": "Angin Ribut Mawar Academy",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.180217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Cendol.md",
+      "title": "Lomba Cendol di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.181704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Cermin.md",
+      "title": "Angin Ribut di Balik Cermin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.181704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Cokelat-Batangan.md",
+      "title": "Strategi Meteorologi dan Bar Cokelat yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.182817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Daftar-belanja.md",
+      "title": "Angin Ribut dan Daftar Belanja yang Mengubah Nasib",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.182817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Dasi-Kupu-kupu.md",
+      "title": "Dasi Kupu-kupu Terbang di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.183872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Donat.md",
+      "title": "Hari di Mana Angin Ribut Membenci Donat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.183872+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Drama-Radio.md",
+      "title": "Drama Radio dan Angin Ribut yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.185286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Ember-air.md",
+      "title": "Bencana Meteorologis dan Seni Ember Air",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.186368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Gamelan.md",
+      "title": "Konser Angin Ribut dan Keajaiban Gamelan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.187372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Gelas.md",
+      "title": "Perdebatan Filosofis di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.187372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Gudang.md",
+      "title": "Gudang Angin dan Misteri Tumpukan Jerami",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.188376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Halaman-rumah.md",
+      "title": "Angin Ribut yang Membenci Pagar Baru",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.189377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Ikan-tuna.md",
+      "title": "Angin Ribut, Ikan Tuna, dan Kompetisi Memasak Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.189377+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Jalan-Setapak.md",
+      "title": "Angin Ribut, Jalan Setapak, dan Filosofi Payung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.190598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Jam-Dinding.md",
+      "title": "Angin Ribut Jam Dua Belas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.190598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Jendela.md",
+      "title": "Mengapa Angin Ribut Tidak Suka Jendela",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.191669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Jeruk.md",
+      "title": "Pengungsi Jeruk dan Angin Ribut Klub Desa Tepi Barat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.191669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kacang.md",
+      "title": "Angin Ribut Hari Minggu dan Kacang yang Tidak Pernah Diam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.191669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Kalkulator.md",
+      "title": "Serangan Taktis Angin Ribut dan Dilema Kalkulator",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.193155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kambing.md",
+      "title": "Kambing Filosofis dan Angin Ribut yang Tidak Peduli",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.193155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kasur.md",
+      "title": "Angin Ribut yang Membongkar Konspirasi Kasur Pijat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.194283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kebun-binatang.md",
+      "title": "Kebun Binatang yang Menyalahkan Cuaca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.194283+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Keju.md",
+      "title": "Keju Terkutuk dan Badai yang Menuntut Balas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.194283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kendi-Tanah-Liat.md",
+      "title": "Angin Ribut dan Kendi Tanah Liat yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.195785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kentang-Goreng.md",
+      "title": "Fenomena Angin Ribut dan Kentang Goreng yang Tak Terlupakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.195785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kerajinan-tangan.md",
+      "title": "Workshop Angin Ribut dan Seni Rajut yang Mengubah Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.196793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Keranjang.md",
+      "title": "Angin Ribut dan Sebuah Keranjang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.196793+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Kereta-Api.md",
+      "title": "Angin Ribut dan Kereta Api yang Berdebat Soal Jadwal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.197987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kertas.md",
+      "title": "Perang Kertas di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.197987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Kipas-Angin.md",
+      "title": "Konspirasi Angin Ribut dan Perusahaan Kipas Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.199053+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Kopi-Bubuk.md",
+      "title": "Petaka Angin Ribut dan Kopi Bubuk di Balik Perjanjian Gelap",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.199053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Korek-Api.md",
+      "title": "Korek Api dan Angin Ribut yang Tidak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.200100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kue-lebaran.md",
+      "title": "Strategi Bertahan Hidup dengan Kue Lebaran di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.200100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Kunci-Gembok.md",
+      "title": "Kunci Gembok yang Membenci Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.201108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Lampu-Minyak.md",
+      "title": "Malam Keramat di Tengah Ladang Kentang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.201108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Lem-Uhu.md",
+      "title": "Petaka Angin Ribut dan Lem Uhu di Kompetisi Layang-Layang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.202315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Lilin.md",
+      "title": "Lilin yang Menantang Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.202315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Lonceng.md",
+      "title": "Lonceng yang Menentukan Arah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.203394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Madu-Murni.md",
+      "title": "Toko Madu dan Angin Ribut yang Tidak Mau Kerjasama",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.203394+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Mainan-Anak-anak.md",
+      "title": "Angin Ribut dan Revolusi Mainan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.204734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Mangga.md",
+      "title": "Misteri Angin Ribut dan Mangga yang Tidak Pernah Jatuh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.204734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Meja.md",
+      "title": "Kejadian Luar Biasa di Desa Pelingkup Meja",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.205822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Menu-sarapan.md",
+      "title": "Pertempuran Menu Sarapan di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.205822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Mie-Instan.md",
+      "title": "Angin Ribut dan Teori Konspirasi Mie Instan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.206914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Nanas-Kaleng.md",
+      "title": "Pertemuan Tak Terduga antara Angin Ribut dan Kompetisi Nanas Kaleng",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.206914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Nyamuk.md",
+      "title": "Hari Nyamuk Nasional dan Angin Ribut yang Salah Paham",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.207932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Obeng.md",
+      "title": "Angin Ribut dan Obeng yang Mengubah Sejarah Tukang Reparasi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.207932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Oreo.md",
+      "title": "Angin Ribut di Tengah Kompetisi Oreo Terhebat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.208983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Pakan-Ternak.md",
+      "title": "Petualangan Angin Ribut dan Pakan Ternak yang Aneh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.208983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Paku.md",
+      "title": "Paku Penyelamat dalam Badai yang Mencurigakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.210257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Panci.md",
+      "title": "Keributan Angin dan Panci yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.211623+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Patung.md",
+      "title": "Patung Itu Tidak Akan Jatuh Lagi, Katanya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.211623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Pelelangan.md",
+      "title": "Angin Ribut dan Lelang Paling Kacau di Desa Kecil",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.213792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Permen-Karet.md",
+      "title": "Keajaiban Angin Ribut dan Strategi Permen Karet",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.214935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Piring.md",
+      "title": "Seminar Kuliner di Tengah Badai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.214935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Pisang.md",
+      "title": "Badai Pisang dan Konspirasi Tropis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.215936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Pohon-kelapa.md",
+      "title": "Angin Ribut dan Pohon Kelapa yang Mempermalukan Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.215936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Roti-Bakar.md",
+      "title": "Roti Bakar dan Angin Ribut: Kisah Sebuah Kompetisi Kuliner yang Terlalu Serius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.217164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Roti-Tawar.md",
+      "title": "Angin Ribut, Roti Tawar, dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.218281+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Sabun.md",
+      "title": "Perebutan Sabun di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.219652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sandal-Jepit.md",
+      "title": "Sandal Jepit dan Angin Ribut yang Menaklukkan Konvensi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.219652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sapi.md",
+      "title": "Konspirasi Angin Ribut dan Sapi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.220875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sapu-Lidi.md",
+      "title": "Misteri Angin Ribut dan Sapu Lidi yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.220875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Selai-Kacang.md",
+      "title": "Angin Ribut Selai Kacang dan Rahasia Sandwich yang Mengguncang Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.221877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Selang-Air.md",
+      "title": "Strategi Cerdas Melawan Angin Ribut dengan Selang Air",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.221877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Semangka.md",
+      "title": "Angin Ribut dan Semangka yang Menentukan Nasib Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.222944+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Sendok-garpu.md",
+      "title": "Kejadian Tak Terduga di Festival Sendok Garpu Nasional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.223646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sepatu.md",
+      "title": "Sepatu, Angin Ribut, dan Perjalanan yang Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.224308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Setrika.md",
+      "title": "Setrika Melawan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.224879+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Sikat-Gigi.md",
+      "title": "Angin Ribut dan Sikat Gigi yang Menyelamatkan Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.225857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sisir.md",
+      "title": "Sisir dan Angin Ribut di Tengah Drama Perusahaan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.225857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Sofa.md",
+      "title": "Sofa yang Tidak Pernah Pergi dari Tempatnya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.226947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Sosis.md",
+      "title": "Ketika Sosis Menentukan Arah Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.226947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Sprei.md",
+      "title": "Sprei yang Melawan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.226947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Susu-Kaleng.md",
+      "title": "Petualangan Dini Hari di Pabrik Susu Kaleng dan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.228374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Tanaman-hias.md",
+      "title": "Tanaman Hias yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.228374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Angin Ribut yang Mengubah Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.229299+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Teh-Hijau.md",
+      "title": "Teh Hijau dan Angin Ribut di Festival Taman Bunga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.230179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Telur-Asin.md",
+      "title": "Konspirasi Meteorologi dan Telur Asin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.230179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Tempe-Bacem.md",
+      "title": "Angin Ribut dan Dilema Tempe Bacem",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.231154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Terompet.md",
+      "title": "Konser Angin Ribut di Tengah Lapangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.231154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Topi-Jerami.md",
+      "title": "Topi Jerami yang Tak Pernah Mau Pergi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.232655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Uang-receh.md",
+      "title": "Uang Receh dan Angin Ribut di Pasar Malam yang Sangat Tidak Biasa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.232655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-Udang-Goreng.md",
+      "title": "Udang Goreng dan Angin Ribut yang Aneh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.233632+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Wortel.md",
+      "title": "Rahasia Wortel Melawan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.234117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-Yoghurt.md",
+      "title": "Pertarungan Epik Antara Angin Ribut dan Yoghurt yang Tak Terhentikan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.234603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-action-figure.md",
+      "title": "Angin Ribut Terakhir dan Konvensi Action Figure",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.235079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-akrobat.md",
+      "title": "Akrobatik Menantang Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.235079+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-akuarium.md",
+      "title": "Angin Ribut, Akuarium, dan Insiden yang Hampir Epik di Pinggir Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.235079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-album-foto.md",
+      "title": "Album Foto dan Angin Ribut yang Mengungkap Misteri Keluarga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.236381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-alien-miskroskopis.md",
+      "title": "Angin Ribut dan Konferensi Alien di Dalam Gelas Air",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.236381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-alternatif-dari-internet.md",
+      "title": "Ketika Angin Ribut Menemukan Wi-Fi Alternatif",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.237540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-alun-alun.md",
+      "title": "Alun-Alun yang Tersesat di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.237540+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-alur-cerita.md",
+      "title": "Angin Ribut dan Misteri Kursi Melayang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.238340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-anggota-DPR.md",
+      "title": "Angin Ribut dan Sidang DPR yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.238340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-angin.md",
+      "title": "Angin Ribut dan Konspirasi Angin Lokal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.239240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-anjing-laut.md",
+      "title": "Angin Ribut dan Misteri Anjing Laut di Ladang Kentang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.239716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-arsip-digital.md",
+      "title": "Angin Ribut yang Meneror Arsip Digital Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.240227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-arsip-rahasia.md",
+      "title": "Ketika Angin Ribut Mengungkap Rahasia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.240227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-asam-cuka.md",
+      "title": "Angin Ribut dan Rahasia Cuka Legendaris",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.240227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-asuransi-yang-tidak-umum.md",
+      "title": "Angin Ribut yang Menciptakan Ketidakpastian Polis Asuransi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.241544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-audisi-superhero.md",
+      "title": "Audisi Superhero dalam Badai yang Tidak Berbelas Kasihan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.241544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-awan-mendung.md",
+      "title": "Kekacauan di Balik Konferensi Meteorologi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.242640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-ayam-goreng.md",
+      "title": "Ayam Goreng dan Angin Ribut di Tengah Konferensi Filosofi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.242640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-badai-salju.md",
+      "title": "Meteorologi dan Dendam Pribadi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.243848+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bajak-laut.md",
+      "title": "Badai Angin Ribut dan Bajak Laut yang Tidak Sengaja",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.243848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-baju-baru.md",
+      "title": "Badai Angin Ribut dan Revolusi Mode",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.244830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-baju-bekas.md",
+      "title": "Angin Ribut dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.245989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-baju-hazmat.md",
+      "title": "Konspirasi Angin Ribut dan Baju Hazmat di Desa Ternyaman",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.245989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bakso.md",
+      "title": "Bakso Terbang dan Angin yang Tidak Mau Pergi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.245989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-balsem-gosok.md",
+      "title": "Balsem Gosok dan Angin Ribut yang Nyaris Mencalonkan Diri sebagai Wali Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.247472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-banjir.md",
+      "title": "Klub Pecinta Cuaca dan Bencana yang Tak Direncanakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.248480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Angin Ribut dan Kursi Lipat Antigravitasi untuk Ayam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.249531+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-barang-retro.md",
+      "title": "Angin Ribut yang Membawa Mesin Ketik ke Abad Kejadian Baru",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.250254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-barang-teraneh-yang-dijual-online.md",
+      "title": "Pesta Lelang Angin Ribut dan Sepatu Berbulu Alpaka",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.250254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bayangan.md",
+      "title": "Fenomena Angin Ribut yang Membenci Bayangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.251983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bedak-talkum.md",
+      "title": "Badai Bedak di Tengah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.252462+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bekal-makanan.md",
+      "title": "Piknik Paling Berangin Sepanjang Sejarah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.252945+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bekal-piknik.md",
+      "title": "Piknik yang Terancam oleh Angin Ribut Paling Sopan Sedunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.253428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-belalang.md",
+      "title": "Ketika Angin Ribut dan Belalang Menjadi Alasan Birokrasi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.253428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-belanja-bulanan.md",
+      "title": "Angin Ribut dan Strategi Diskon yang Gagal Total",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.254366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-benda-luar-angkasa-supermassive.md",
+      "title": "Rahasia Angin Ribut dan Lubang Supermassive di Ladang Jagung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.254366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-berenang.md",
+      "title": "Metode Revolusioner Penyintas Badai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.254366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berita-dunia.md",
+      "title": "Angin Ribut yang Membentuk Kebijakan Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.255750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berjalan-mundur.md",
+      "title": "Klub Pecinta Angin Ribut yang Terbalik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.255750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berkedip.md",
+      "title": "Angin Ribut dan Konspirasi Kedipan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.256975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berkemah.md",
+      "title": "Petualangan Tenda yang Nyaris Terbang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.257532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berkeringat.md",
+      "title": "Angin Ribut dan Misteri Keringat Abadi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.258088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-berlari.md",
+      "title": "Kejadian Angin Ribut dan Maraton yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.258634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bernyanyi.md",
+      "title": "Simfoni Angin di Bukit Goyah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.259224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bersih-bersih-mingguan.md",
+      "title": "Klub Bersih-Bersih Minggu dan Angin Ribut yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.259699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bersin.md",
+      "title": "Angin Ribut dan Bersin yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.260701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-beruang.md",
+      "title": "Angin Ribut, Beruang, dan Pria dengan Jas Hujan Aneh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.260701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bicara-cepat.md",
+      "title": "Angin Ribut Paling Sibuk di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.260701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bintang-jatuh.md",
+      "title": "Bintang Jatuh dan Angin Ribut di Tengah Kompetisi Layang-Layang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.262185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bintang-laut.md",
+      "title": "Bintang Laut dan Angin Ribut yang Salah Paham",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.262185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-biografi.md",
+      "title": "Angin Ribut dan Biografi yang Salah Kaprah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.263187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bioluminescence.md",
+      "title": "Kecelakaan Angin Ribut dan Nyala Hijau Misterius di Malam Hari",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.263187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-biskuit.md",
+      "title": "Biskuit Berbumbu Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.264441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bisnis-kripto-abal-abal.md",
+      "title": "Angin Ribut Kripto dan Komunitas yang Tertipu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.264970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bola-plastik.md",
+      "title": "Klub Bola Plastik dan Angin Ribut yang Tak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.264970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-bonus-pembelian.md",
+      "title": "Bonus Kilat dan Angin Ribut Ajaib",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.264970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-buah-ara.md",
+      "title": "Misteri Angin Ribut dan Pohon Ara yang Tumbang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.266447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-buah-labu.md",
+      "title": "Angin Ribut dan Konspirasi Festival Labu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.267052+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-buah-segar.md",
+      "title": "Pedagang Buah Segar dan Angin Ribut yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.267546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-budaya-amerika-americana.md",
+      "title": "Angin Ribut di Festival Pai Blueberry",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.268423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-budaya-jepang.md",
+      "title": "Festival Layangan Melawan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.269058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-budaya-mesir-kuno.md",
+      "title": "Klub Studi Angin Ribut dan Firaun yang Tertunda",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.269058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-budaya-mesopotamia-kuno.md",
+      "title": "Angin Ribut yang Terjebak Perjanjian Mesopotamia Kuno",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.270064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-budaya-viking.md",
+      "title": "Keajaiban Angin Ribut di Desa Viking",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.270064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bertahan Hidup di Tengah Angin Ribut Paling Tidak Masuk Akal Sedunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.271369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-bulan-purnama.md",
+      "title": "Malam Angin Ribut dan Bulan Purnama di Desa Paling Tidak Praktis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.271369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-burung-bangau.md",
+      "title": "Angin Ribut yang Menyebabkan Burung Bangau Jadi Konsultan Properti",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.272343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-burung-merak.md",
+      "title": "Rencana Pemilu dan Burung Merak yang Dramatis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.272880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-burung-merpati-pos.md",
+      "title": "Burung Merpati Pos dan Angin yang Cemburu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.273430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-burung-pemakan-bangkai.md",
+      "title": "Burung Pemakan Bangkai yang Ketakutan oleh Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.273430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-burung-unta.md",
+      "title": "Burung Unta dan Angin Ribut yang Mencuri Perhatian",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.274594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-cabai.md",
+      "title": "Ramalan Angin Ribut dan Cabai Berdesis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.274594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-catatan-kecil.md",
+      "title": "Catatan Kecil di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.276174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-cegukan.md",
+      "title": "Seminar Cegukan Global dan Angin Ribut Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.276744+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-cerita-The-Lord-of-the-Rings.md",
+      "title": "Ramalan Cuaca dan Cincin yang Hilang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.276744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-cerita-pendek.md",
+      "title": "Angin Ribut di Tengah Konferensi yang Penuh Dosa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.277684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-cerobong-asap.md",
+      "title": "Cerobong Asap yang Membawa Rahasia Besar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.278246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Angin Ribut, dan Masalah Grill yang Mustahil",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.278246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-danau.md",
+      "title": "Konspirasi Klub Angin Ribut Dan Danau Terlarang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.278246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-daur-ulang.md",
+      "title": "Kekacauan Angin Ribut dan Revolusi Plastik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.279627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-desain-font.md",
+      "title": "Badai Typografi yang Mengubah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.280455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-desain-logo.md",
+      "title": "Logo Angin Ribut dan Misteri di Balik Merknya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.280455+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-dinding-tembok.md",
+      "title": "Rahasia Angin Ribut yang Tak Pernah Menyentuh Dinding",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.281433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-donasisumbangan.md",
+      "title": "Angin Ribut Amal dan Kue yang Tidak Pernah Sampai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.281942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-dosen-filsafat.md",
+      "title": "Dosen Filsafat dan Angin Ribut yang Filosofis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.281942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-drama-berseri.md",
+      "title": "Drama Angin Ribut di Tengah Serial TV Paling Kacau",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.281942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-drama-sekolah.md",
+      "title": "Drama Angin Ribut di Tengah Kompetisi Sekolah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.283352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-drum-alat-musik.md",
+      "title": "Konser Topan: Ketika Drum Menjadi Penggerak Bencana",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.283352+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ekonomi-global.md",
+      "title": "Angin Ribut yang Memutuskan Harga Kopi Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.284365+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ensiklopedia.md",
+      "title": "Bencana Literasi di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.284365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-es-krim.md",
+      "title": "Misteri Angin Ribut dan Es Krim yang Menggugah Selera",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.285429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-es-teh.md",
+      "title": "Seminar Es Teh dan Angin Ribut di Balik Bukit",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.285945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-etalase-toko.md",
+      "title": "Angin Ribut dan Misteri Etalase Toko",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.286548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-fairytaledongeng.md",
+      "title": "Angin Ribut yang Memahami Hati",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.286548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-fans-club.md",
+      "title": "Angin Ribut, Fans Club, dan Sekotak Donat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.287551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-fenomena-pasang-surut.md",
+      "title": "Saat Angin Ribut dan Pasang Surut Menjadi Dalih untuk Kompetisi Memasak",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.287551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-film-berbiaya-murah.md",
+      "title": "Angin Ribut dan Sutradara yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.287551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-film-kartun.md",
+      "title": "Badai Animasi di Tepi Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.289325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-firaun-mesir.md",
+      "title": "Angin Ribut dan Konspirasi Firaun yang Lupa Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.289896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-fosil.md",
+      "title": "Fosil Terbang dan Angin Ribut Penentu Takdir",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.289896+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-funitur-jenis-baru.md",
+      "title": "Sofa yang Menerbangkan Anggapan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.290898+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-galaksi-bintang.md",
+      "title": "Badai Angin Ribut yang Menyalahkan Galaksi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.291366+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-game-komputer.md",
+      "title": "Turnamen Angin Ribut Digital yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.291931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gang-kecil.md",
+      "title": "Gang Kecil dan Angin Ribut yang Tak Pernah Tepat Sasaran",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.291931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-garam-himalaya.md",
+      "title": "Strategi Garam dan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.291931+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-gas-mulia.md",
+      "title": "Angin Ribut dan Konspirasi Gas Mulia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.293415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gaun-malam.md",
+      "title": "Gaun Malam yang Melawan Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.293415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gaya-hidup-alternatif.md",
+      "title": "Komunitas Vegan yang Mengatur Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.294516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-gaya-potongan-rambut.md",
+      "title": "Salon Angin Ribut dan Revolusi Gaya Rambut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.295216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gedung-bertingkat.md",
+      "title": "Angin Ribut dan Kompetisi Pemanjat Gedung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.295216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gelembung-sabun.md",
+      "title": "Fenomena Angin Ribut dan Gelembung Sabun yang Mengubah Sejarah Mandi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.296218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-geografi.md",
+      "title": "Misteri Angin Ribut yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.296693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gerakan-lambat.md",
+      "title": "Kecepatan Angin dan Kecepatan Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.297265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-gerhana-bulan.md",
+      "title": "Klub Angin Ribut dan Gerhana",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.297265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gerimis.md",
+      "title": "Badai Gerimis yang Bertanggung Jawab",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.297265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-gitar.md",
+      "title": "Konser Angin Ribut di Kota Hening",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.298819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.299683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gosip-selebriti.md",
+      "title": "Ketika Angin Ribut dan Gosip Selebriti Bertabrakan di Pesta Kebun",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.300172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-gunung-berapi.md",
+      "title": "Kompetisi Geologi Paling Konyol di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.300653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-halilintar.md",
+      "title": "Klub Diskusi Cuaca dan Teori Konspirasi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.301157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-halte-bus.md",
+      "title": "Halte Bus dan Angin Ribut yang Terlalu Profesional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.301157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-hantu.md",
+      "title": "Hantu yang Kedinginan di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.301157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-harapan.md",
+      "title": "Angin Ribut di Tengah Kompetisi Tekad",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.302870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-harmonika.md",
+      "title": "Harmoni Angin Ribut di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.303665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-harta-karun.md",
+      "title": "Misteri Harta Karun di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.304225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-helm.md",
+      "title": "Helm yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.304809+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-hewan-purba.md",
+      "title": "Tornado Dinosaurus dan Klub Peneliti Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.304809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-hujan-es.md",
+      "title": "Strategi Bertahan Hidup di Tengah Kompetisi Pembuatan Payung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.305811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-hukum-fisika.md",
+      "title": "Angin Ribut dan Kompetisi Fisika Tingkat Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.305811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-huruf-huruf-baru-di-alfabet.md",
+      "title": "Huruf-Huruf Baru dan Angin Ribut yang Menantang Logika",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.307054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-hutan-lebat.md",
+      "title": "Angin Ribut Dan Hutan Lebat Yang Membingungkan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.307815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-hutan-yang-lebat.md",
+      "title": "Kejar-Kejaran Konyol di Tengah Hutan Berangin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.307815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-ikan-asin.md",
+      "title": "Hari Ketika Angin Ribut Membenci Ikan Asin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.308867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-ikan-hias.md",
+      "title": "Angin Ribut Hari Selasa dan Kompetisi Renang Ikan Hias",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.308867+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ikan-hiu.md",
+      "title": "Angin Ribut dan Hiu di Tengah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.310177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-ikan-mas.md",
+      "title": "Kompetisi Ikan Mas di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.310177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-isi-dompet.md",
+      "title": "Menyusuri Angin Ribut Demi Isi Dompet",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.311508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-isi-kulkas.md",
+      "title": "Angin Ribut dan Rahasia Di Balik Kulkas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.312057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-isyarat-tangan.md",
+      "title": "Seminar tentang Angin Ribut dan Seni Isyarat Tangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.312628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-iuran-warga.md",
+      "title": "Ketika Angin Ribut Menjadi Alasan Iuran Warga Naik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.313200+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-jalan-buntu.md",
+      "title": "Misteri Angin Ribut di Jalan Buntu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.314315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-jasa-pencucian.md",
+      "title": "Angin Ribut dan Jasa Cuci: Sebuah Kisah Layanan Penuh Kekacauan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.314315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-jejak-kaki.md",
+      "title": "Misteri Angin Ribut dan Jejak Kaki yang Tidak Komitmen",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.315317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-joged-dangdut.md",
+      "title": "Peristiwa Angin Ribut Dan Joged Dangdut Yang Mengubah Sejarah Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.315317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-junk-food.md",
+      "title": "Badai Snack yang Mengguncang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.316429+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kabut-tebal.md",
+      "title": "Misteri Kabut Tebal dan Angin Ribut yang Berisik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.316923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kacamata-baca.md",
+      "title": "Angin Ribut dan Misteri Kacamata Baca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.317495+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kacamata.md",
+      "title": "Pertemuan Aneh di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.317984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kaligrafi.md",
+      "title": "Seni Angin Ribut dan Kaligrafi yang Membingungkan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.318490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kamus.md",
+      "title": "Kamus Badai dan Teori Kesalahan Tanda Baca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.318490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Angin Ribut yang Menuntut Kejujuran",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.319461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kantong-baju.md",
+      "title": "Rahasia Kantong Baju dan Angin Ribut yang Tak Pernah Dimengerti",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.319461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kapal-karam.md",
+      "title": "Angin Ribut yang Membenci Kapal Pesiar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.320632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kapal-pesiar.md",
+      "title": "Kapal Pesiar dan Angin Ribut yang Tak Mengerti Protokol",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.321175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kapal-selam.md",
+      "title": "Paradoks Angin Ribut dan Kapal Selam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.321741+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-karakter-NPC.md",
+      "title": "Kejadian Angin Ribut dan Misteri Penduduk yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.321741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kaset-pita.md",
+      "title": "Misteri Angin Ribut dan Kaset Pita yang Tidak Pernah Diputar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.322695+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-keadaan-distopia.md",
+      "title": "Kota Angin Ribut yang Selalu Salah Arah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.323226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-keadaan-utopia.md",
+      "title": "Kota Ideal yang Terguncang oleh Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.323226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kebahagiaan.md",
+      "title": "Angin Ribut yang Memburu Kebahagiaan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.323226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kebijakan-pajak-baru.md",
+      "title": "Pajak Angin Ribut dan Dilema Ekonoklimatologi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.324635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kebingungan.md",
+      "title": "Angin Ribut dan Keajaiban Celana yang Salah Ukuran",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.325761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kebosanan.md",
+      "title": "Angin Ribut dan Kebosanan dalam Rapat Komite Lingkungan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.325761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kebun-sayur.md",
+      "title": "Rahasia Kebun Sayur dan Angin Ribut yang Lapar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.326900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kecambah.md",
+      "title": "Konspirasi Angin Ribut dan Kecambah Misterius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.326900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kedinginan.md",
+      "title": "Strategi Payung dan Teori Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.327947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kegalauan.md",
+      "title": "Angin Ribut dan Filosofi Celana Yang Hilang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.328468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Angin Ribut dan Sandal Hilang di Pantai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.328468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kehabisan-persediaan.md",
+      "title": "Badai Angin Lapar di Desa Pinggiran",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.328468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kehausan.md",
+      "title": "Perang Dingin Antara Angin Ribut dan Air Mineral",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.329763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kehidupan-santai.md",
+      "title": "Angin Ribut dan Seni Mencapai Ketenteraman yang Mustahil",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.330456+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kekenyangan.md",
+      "title": "Dapur Angin Ribut dan Perut yang Penuh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.331020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kelaparan.md",
+      "title": "Hari di Mana Angin Ribut Membawa Revolusi Sup Bawang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.331020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kelelawar.md",
+      "title": "Kelelawar, Angin Ribut, dan Kafe Tengah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.332023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kelomanghermit-crab.md",
+      "title": "Angin Ribut, Kelomang, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.332023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang Dalam Amukan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.332826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kepanasan.md",
+      "title": "Ketika Cuaca Menjadi Pahlawan Antagonis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.332826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kepiting.md",
+      "title": "Festival Kepiting dan Angin Ribut yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.333975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang-Kerang dan Angin Ribut di Festival Pantai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.334529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-keripik.md",
+      "title": "Angin Ribut Keripik dan Konspirasi di Minimarket",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.334529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kerupuk.md",
+      "title": "Kerupuk, Angin Ribut, dan Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.335532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kesepian.md",
+      "title": "Angin Ribut yang Kesepian dan Seorang Ahli Meteorologi yang Salah Jurusan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.335876+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kisah-petualangan.md",
+      "title": "Petualangan Rahasia Klub Penangkal Topan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.335876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kliping-berita.md",
+      "title": "Angin Ribut, Kliping Berita, dan Misteri di Balik Penyedot Debu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.336818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-koboi.md",
+      "title": "Koboi Berkuda di Atas Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.336818+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-koleksi-perangko.md",
+      "title": "Klub Perangko dan Angin Ribut yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.337979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kombinasi-warna.md",
+      "title": "Festival Warna-Warni di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.337979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-komputer-kuantum.md",
+      "title": "Persekongkolan Angin Ribut dan Komputer Kuantum",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.339015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kopi-instan.md",
+      "title": "Angin Ribut dan Revolusi Kopi Instan di Desa Anginrejo",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.339015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kosmetik.md",
+      "title": "Salon Kecantikan dan Angin Ribut yang Tidak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.340076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kota-bawah-tanah.md",
+      "title": "Angin Ribut yang Menolak Kota Bawah Tanah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.340076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kriteria-barang-mewah.md",
+      "title": "Klub Eksklusif Angin Ribut dan Tas Kulit Buaya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.341146+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kuda-terbang.md",
+      "title": "Kuda Terbang di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.341842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kuliner-ekstrim.md",
+      "title": "Festival Angin Ribut dan Sup Vulkanik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.341842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kunang-kunang.md",
+      "title": "Sebuah Konferensi Angin Ribut dan Rapat Darurat Kunang-Kunang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.341842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-kura-kura.md",
+      "title": "Ketika Kura-Kura dan Angin Ribut Bersekongkol",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.343477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-kursi-yg-nyaman.md",
+      "title": "Kompetisi Kursi Paling Nyaman di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.344043+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lagu-pengantar-tidur.md",
+      "title": "Simfoni Ribut di Tengah Malam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.344599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-lampu-hemat-energi.md",
+      "title": "Angin Ribut dan Konspirasi Lampu Hemat Energi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.345101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-lapangan-kosong.md",
+      "title": "Persekutuan Angin Ribut dan Misteri Lapangan Kosong",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.345636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lauk-pauk.md",
+      "title": "Rahasia Dapur Rahmat dan Angin Ribut Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.345636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-laut-dalam.md",
+      "title": "Angin Ribut dan Kuda Laut yang Salah Paham",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.345636+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lelucon.md",
+      "title": "Klub Angin Ribut dan Lelucon Terbatas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.347060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lemari-besi.md",
+      "title": "Lemari Besi dan Angin Ribut yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.347060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-libur-panjang.md",
+      "title": "Libur Panjang yang Terganggu oleh Angin Ribut Paling Berprinsip di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.348440+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah dan Angin Ribut yang Memiliki Gelar Doktor",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.349282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lukisan-abstrak.md",
+      "title": "Pameran Seni dan Angin Ribut yang Sempurna",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.349799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-lukisan-gua.md",
+      "title": "Festival Angin Ribut dan Misteri Lukisan Gua",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.350318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-lumba-lumba.md",
+      "title": "Konspirasi Angin Ribut dan Lumba-lumba",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.350820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-lupa.md",
+      "title": "Angin Ribut dan Misteri Toko Payung yang Hilang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.350820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-makan.md",
+      "title": "Restoran Paling Bermasalah di Tengah Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.350820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-makanan-fermentasi.md",
+      "title": "Badai Tempe dan Rahasia Aroma Nusantara",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.352232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mandi.md",
+      "title": "Pertemuan Tak Terduga di Tengah Angin Ribut dan Sebuah Mandi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.352232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-manusia-masa-depan.md",
+      "title": "Ketika Angin Ribut Menjadi Perundingan Resmi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.353303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-manusia-purba.md",
+      "title": "Angin Ribut yang Membawa Masalah Evolusi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.353750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-marketing.md",
+      "title": "Strategi Pemasaran yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.354335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-martabak.md",
+      "title": "Angin Ribut dan Martabak Rahasia di Tengah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.354335+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mata-uang-kuno.md",
+      "title": "Rahasia Angin Ribut dan Perburuan Koin Pengkhianat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.354335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-matahari-terbenam.md",
+      "title": "Angin Ribut, Matahari Terbenam, dan Kursi Plastik yang Tidak Menyerah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.355795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-matahari-terbit.md",
+      "title": "Angin Ribut yang Memiliki Jadwal Ketat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.355795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-matematika.md",
+      "title": "Ribut Angin dan Kalkulus yang Tersesat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.356929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-memasak.md",
+      "title": "Angin Ribut di Dapur Akademi Kuliner",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.356929+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-membaca-terbalik.md",
+      "title": "Angin Ribut dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.357979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-membaca.md",
+      "title": "Perpustakaan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.358451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-mengantuk.md",
+      "title": "Strategi Tidur Melawan Angin Ribut Nasional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.359076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mengetik.md",
+      "title": "Ketika Angin Ribut Menjadi Editor Tulisan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.359076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-menguap-ngantuk.md",
+      "title": "Pagi yang Berantakan di Desa Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.360089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mental-baja.md",
+      "title": "Angin Ribut dan Kursi di Tengah Lapangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.360600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mikroskop.md",
+      "title": "Penemuan Hebat di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.360600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-mimpi-buruk.md",
+      "title": "Hari Dimana Angin Ribut Menjadi Konsultan Mimpi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.360600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-mimpi.md",
+      "title": "Angin Ribut yang Mimpi Jadi Auditor",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.361981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-miniatur-hewan-plastik.md",
+      "title": "Seminar Angin Ribut dan Misteri Miniatur Hewan Plastik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.361981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-minuman-non-alkohol.md",
+      "title": "Kompetisi Minuman Non-Alkohol dalam Badai Paling Dramatis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.362949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-minuman-soda.md",
+      "title": "Angin Ribut, Soda, dan Kompetisi Paling Kacau di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.363467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-minyak-angin.md",
+      "title": "Konspirasi Minyak Angin dalam Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.364022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-monitor-CRT-hitam-putih.md",
+      "title": "Monitor CRT dan Angin Ribut yang Penuh Konspirasi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.364593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-msg-monosodium-glutamat.md",
+      "title": "Konspirasi Angin Ribut dan Bubuk Rahasia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.364593+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-mumi-mesir.md",
+      "title": "Mumi dan Konspirasi di Pusat Informasi Cuaca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.364593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-musik-instrumental.md",
+      "title": "Orkestra Tersapu Angin dan Rahasia Komposer Misterius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.366164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-musim-gugur.md",
+      "title": "Petualangan Besar dalam Musim Gugur yang Berangin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.366164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-nada-musik.md",
+      "title": "Konser Angin Ribut di Tengah Lapangan Kentang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.367167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-nafsu-makan.md",
+      "title": "Restoran Angin Ribut dan Roti Lapar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.367167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-nasi.md",
+      "title": "Angin Ribut, Nasi, dan Kompetisi Kuliner Paling Bodoh di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.367991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-naskah-kuno.md",
+      "title": "Misteri Angin Ribut dan Naskah Kuno yang Membingungkan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.368507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-nelayan.md",
+      "title": "Angin Ribut dan Nelayan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.369003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-nostalgia.md",
+      "title": "Angin Ribut, Kenangan, dan Sepeda Ontel yang Membandel",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.369525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-novel-klasik.md",
+      "title": "Perpustakaan yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.369525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-obat-batuk-sirup.md",
+      "title": "Angin Ribut dan Sirup Batuk: Konspirasi di Balik Udara",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.370968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-obat-nyamuk.md",
+      "title": "Revolusi Semprotan Nyamuk di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.370968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-olahraga-tinju.md",
+      "title": "Pertarungan Angin di Atas Ring Tinju",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.371973+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-otak-yang-cerdas.md",
+      "title": "Otak Cerdas dan Angin Ribut yang Berdebat Soal Keadilan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.371973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Ketika Angin Ribut dan Balapan Siput Menjadi Sebuah Olahraga Nasional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.373191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-papan-reklame.md",
+      "title": "Papan Reklame yang Berbisik di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.373702+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-paracetamol.md",
+      "title": "Angin Ribut, Paracetamol, dan Kompetisi Lomba Lari yang Kacau",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.374278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pasar-tradisional.md",
+      "title": "Pasar Tradisional dan Angin Ribut yang Tidak Sesuai Jadwal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.374846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pedang-plastik.md",
+      "title": "Duel Plastik di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.375350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pejalan-kaki.md",
+      "title": "Angin Ribut, Pejalan Kaki, dan Kesalahpahaman Meteorologi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.375350+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pelangi-sore.md",
+      "title": "Misteri Meteorologi dan Pelangi yang Tertipu Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.375350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pembaca-berita.md",
+      "title": "Pembaca Berita yang Tersapu Angin Ribut dan Menemukan Dirinya di Tengah Krisis Cuaca Absurdis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.376795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-penemuan-bersejarah.md",
+      "title": "Tornado Penemuan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.376795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pengetahuan-trivia.md",
+      "title": "Angin Ribut dan Klub Trivia Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.376795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-penggemukan-ternak.md",
+      "title": "Angin Ribut yang Membentuk Karir Peternakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.378441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-penghuni-apartemen.md",
+      "title": "Kekacauan Angin Ribut di Apartemen Angin Sepoi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.378441+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-penghuni-gua.md",
+      "title": "Angin Ribut dan Revolusi Kuliner Penghuni Gua",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.379467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-penjual-kaki-lima.md",
+      "title": "Pedagang Es Krim yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.379467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-penyakit-karangan.md",
+      "title": "Klinik Angin Ribut dan Penyakit Karangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.380469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-penyu.md",
+      "title": "Penyu yang Selalu Tertukar Arah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.380914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perang-makanan.md",
+      "title": "Koki, Angin Ribut, dan Insiden Kacau di Festival Kuliner",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.380914+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru yang Terbawa Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.381916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-perbaikan-jalan.md",
+      "title": "Angin Ribut dan Misteri Lubang Jalan Raya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.381916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perbaikan-rumah.md",
+      "title": "Renovasi di Tengah Badai Berangin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.383104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-percabangan-jalan-yang-membingungkan.md",
+      "title": "Angin Ribut, Jalan Bercabang, dan Kucing yang Memilih Jalannya",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.383651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-perikanan.md",
+      "title": "Ketika Angin Ribut Bertemu Perikanan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.384160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perisa-makanan-buatan.md",
+      "title": "Resep Rahasia Angin Ribut dan Perisa Buatan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.384160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perjalaman-antariksa.md",
+      "title": "Kapten dan Angin Ribut yang Tidak Masuk Akal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.385161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perjalanan-darat.md",
+      "title": "Angin Ribut yang Memiliki Rencana",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.385632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perjalanan-laut.md",
+      "title": "Petualangan Angin Ribut dan Kapal Miss Fortune",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.385632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-perjalanan-udara.md",
+      "title": "Perjalanan Udara Terburuk Sepanjang Sejarah Meteorologi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.386633+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-permainan-kartu.md",
+      "title": "Angin Ribut dan Klub Permainan Kartu Paling Kacau",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.386633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-permainan-sulap.md",
+      "title": "Peramal Angin dan Pesulap dengan Topi Terbang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.387687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-permainan-ular-tangga.md",
+      "title": "Turnamen Ular-Tangga di Tengah Badai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.387687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-permen-coklat.md",
+      "title": "Angin Ribut, Permen Coklat, dan Kompetisi Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.389041+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-permen-rasa-baru.md",
+      "title": "Rahasia Angin Ribut dan Permen Rasa Baru",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.389559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-persaingan-antar-kementrian.md",
+      "title": "Angin Ribut dan Kompetisi Kementerian",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.390154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-persilangan-hewan-antar-spesies.md",
+      "title": "Badai, Kelinci-Kuda, dan Sekelompok Ilmuwan yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.390154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Angin Ribut dan Tomat Berbulu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.391224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pesawat-antik.md",
+      "title": "Pesawat Antik dan Angin Ribut di Tepi Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.391224+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pesta-tidak-jelas.md",
+      "title": "Angin Ribut, Pesta, dan Sandwich Misterius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.392302+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-peta-dunia.md",
+      "title": "Peta Dunia yang Tersesat di Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.392920+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-petir-menyambar.md",
+      "title": "Perusahaan Konsultasi Cuaca dan Kehidupan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.393478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-piano.md",
+      "title": "Simfoni Badai di Balik Tirai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.394045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pikiran.md",
+      "title": "Pikiran yang Terombang-ambing oleh Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.394551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pintu-gerbang.md",
+      "title": "Pintu Gerbang Menuju Kekacauan yang Berangin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.394551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-piring-terbang.md",
+      "title": "Angin Ribut di Desa Piringan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.394551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-pisau.md",
+      "title": "Pisau dan Angin Ribut di Tengah Festival Balon Tahunan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.395958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pistol-air.md",
+      "title": "Akademi Penjinak Angin Ribut dan Pistol Air",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.395958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pizza.md",
+      "title": "Ramalan Cuaca dan Pizza Terbang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.395958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-plester-luka.md",
+      "title": "Angin Ribut, Plester Luka, dan Konferensi Ilmiah yang Hampir Berakhir Tragis",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.397507+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pohon-tertinggi.md",
+      "title": "Angin Ribut, Pohon Tertinggi, dan Kompetisi Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.398075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-politik-nasional.md",
+      "title": "Angin Ribut, Politik, dan Kecelakaan Lembar Rapat yang Fatal",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.398075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pomade.md",
+      "title": "Misteri Angin Ribut dan Pomade Sang Juara",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.398075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-poster-pengumuman.md",
+      "title": "Komedi Cerdas Angin Ribut dan Poster Pengumuman",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.399407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-printer-makanan-3D.md",
+      "title": "Revolusi Angin Ribut dan Printer Makanan 3D di Desa Angin Sore",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.400007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-procrastination.md",
+      "title": "Badai yang Menunggu dan Orang-Orang yang Tak Siap",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.400517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-protein-shake.md",
+      "title": "Angin Ribut di Tengah Kompetisi Protein Shake Nasional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.400517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-pupuk-kandang.md",
+      "title": "Strategi Bertahan Hidup di Tengah Angin Ribut dan Pupuk Kandang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.400517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-putri-duyung.md",
+      "title": "Ketika Angin Ribut Bertemu Putri Duyung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.402148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rakit.md",
+      "title": "Petualangan Rakitan di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.402671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas Anti Angin Ribut dan Kisah Pemasangannya yang Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.402671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rambut-palsu.md",
+      "title": "Angin Ribut di Balik Lomba Rambut Palsu Nasional",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.402671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ramuan-minuman.md",
+      "title": "Resep Rahasia dan Angin Ribut Paling Malas di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.404152+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ransum-makanan.md",
+      "title": "Angin Ribut, Ransum, dan Kursus Cepat Bertahan Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.404152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rasa-malas.md",
+      "title": "Strategi Hidup Sederhana di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.405515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rasa-penasaran.md",
+      "title": "Petualangan Angin Ribut yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.405515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rasi-bintang.md",
+      "title": "Konspirasi Angin Ribut dan Rasi Bintang",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.406742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rawa-yang-seram.md",
+      "title": "Misteri Angin Ribut dan Rawa yang Tidak Hormat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.406742+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-rejeki-nomplok.md",
+      "title": "Ketika Angin Ribut Membawa Kekayaan Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.407743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-reklamasi-pantai.md",
+      "title": "Pantai, Angin Ribut, dan Konferensi Reklamasi yang Sangat Tidak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.407743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rempah-rempah.md",
+      "title": "Resep Rahasia Yang Membelah Langit",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.408919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-rental-kendaraan-aneh.md",
+      "title": "Angin Ribut, Mobil Penyemprot Kue, dan Sebuah Konferensi yang Kacau",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.408919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-resep-nenek.md",
+      "title": "Resep Rahasia Nenek yang Hampir Menghancurkan Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.409970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-restoran.md",
+      "title": "Restoran yang Membawa Angin Ribut ke Meja Anda",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.409970+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ribuan-akun-gmail.md",
+      "title": "Badai Gmail dan Angin Ribut di Desa Penuh Rahasia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.411198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-robot.md",
+      "title": "Robot dan Angin Ribut di Balik Kekacauan Pabrik Roti",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.411198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-rumah-kosong.md",
+      "title": "Angin Ribut, Rumah Kosong, dan Sebuah Misteri yang Tidak Terlalu Misterius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.412199+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-rusa.md",
+      "title": "Rusa yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.412199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sambal-pedas.md",
+      "title": "Sambal Pedas dan Angin Ribut di Tengah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.413493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Ninja dan Angin Ribut di Tengah Konflik Taman Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.413493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sarung-tangan.md",
+      "title": "Sarung Tangan Misterius dan Angin Ribut Abadi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.413493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-science-fiction.md",
+      "title": "Rekayasa Angin Ribut dan Kebingungan Layanan Cuaca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.414985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sejarah.md",
+      "title": "Misteri Topan yang Membisikkan Sejarah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.414985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Angin Ribut dan Rencana Jahat yang Berantakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.416142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-selfie.md",
+      "title": "Badai dan Selfie: Fenomena Gila di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.416142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-semak-belukar.md",
+      "title": "Klub Peneliti Semak yang Terjebak di Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.417222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-semboyan-perusahaan.md",
+      "title": "Pertemuan Angin Ribut dan Slogan yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.417222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-senapan-mainan.md",
+      "title": "Angin Ribut dan Skema Kacau Klub Senapan Mainan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.417222+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-seniman-jalanan.md",
+      "title": "Festival Hujan dan Kuas Ajaib",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.418574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Angin Ribut di Pasar Malam",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.418574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sepatu-roda.md",
+      "title": "Balapan Sepatu Roda Melawan Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.419582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sepeda-onthel.md",
+      "title": "Sepeda Onthel, Angin Ribut, dan Mitos Tentang Pak Gino",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.419582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-serangan-hama.md",
+      "title": "Ketika Angin Ribut dan Hama Bersatu Meruntuhkan Logika",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.421460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-serangga.md",
+      "title": "Strategi Brilian Menghadapi Angin Ribut dan Serangga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.422054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-siaran-radio.md",
+      "title": "Cuaca dan Konspirasi di Balik Mikrofon",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.422598+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sinar-laser.md",
+      "title": "Ketika Angin Ribut Bertemu Laser di Tengah Kompetisi Gila",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.423110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-singkongubi.md",
+      "title": "Misteri Angin Ribut dan Konfederasi Ubi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.423110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sinyal-asap.md",
+      "title": "Rahasia Besar di Balik Angin Ribut dan Asap Komunikatif",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.423110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sirkus.md",
+      "title": "Sirkus Angin Ribut dan Misteri Balon Raksasa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.424112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sistem-operasi-DOS.md",
+      "title": "Kode Angin Ribut dan DOS yang Mengguncang Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.424112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-sketsa-wajah.md",
+      "title": "Angin Ribut dan Wajah yang Hilang di Balik Kanvas",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.425606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-skripsi-mahasiswa.md",
+      "title": "Skripsi Dan Angin Yang Tidak Pernah Mengerti",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.426101+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-soto-jenis-baru.md",
+      "title": "Soto Tornado dan Rahasia di Balik Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.426642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sound-effects.md",
+      "title": "Angin Ribut di Balik Layar Film Bollywood",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.426642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-spidol-warna.md",
+      "title": "Ketika Angin Ribut dan Spidol Warna Bertemu di Kompetisi Seni Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.427644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-studi-tur-murid-murid-SD.md",
+      "title": "Angin Ribut dan Misteri Sandwich Hilang di Taman Ilmu Angkasa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.428076+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.428076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-suara-bising.md",
+      "title": "Kejadian Angin Ribut di Tengah Kursus Memasak Paling Berisik di Dunia",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.429082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-suara-jangkrik.md",
+      "title": "Kompetisi Angin Ribut dan Simfoni Jangkrik di Desa Anganangan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.429082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sumber-energi.md",
+      "title": "Energi Angin dan Kebijakan Absurd di Desa Wanguwung",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.430190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sumpit.md",
+      "title": "Sumpit yang Menantang Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.430190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sungai.md",
+      "title": "Sungai yang Paling Tidak Menyukai Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.431108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-sunyi-senyap.md",
+      "title": "Pertemuan Rahasia di Tengah Pergolakan Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.431108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-supermarket.md",
+      "title": "Supermarket dan Angin Ribut yang Tidak Pernah Memahami Konsep Diskon",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.432111+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-supernova-bintang.md",
+      "title": "Ketika Angin Ribut Menemukan Supernova di Pinggir Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.432111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-surat-dalam-botol.md",
+      "title": "Misteri Surat Botol dan Angin Ribut yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.432978+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-surplus-panen.md",
+      "title": "Badai Gandum dan Logika yang Terpeleset",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.432978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-suvenir-wisata.md",
+      "title": "Angin Ribut dan Suvenir yang Mengubah Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.434194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-taman-bunga-liar.md",
+      "title": "Angin Ribut yang Berbisik di Antara Bunga-Bunga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.434194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tambak-ikan.md",
+      "title": "Tambak Ikan dan Angin Ribut yang Terlalu Penuh Ambisi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.434194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tanaman-karnivora.md",
+      "title": "Angin Ribut dan Tanaman Karnivora di Tengah Acara Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.435519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tanaman-langka.md",
+      "title": "Ramuan Angin Ribut dan Tanaman yang Hampir Punah",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.435519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Angin Ribut, Tanaman GMO, dan Komite yang Terlalu Serius",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.436784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tanda-baca-tambahan.md",
+      "title": "Angin Ribut dan Tanda Baca yang Berantakan",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.437790+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tanda-tangan.md",
+      "title": "Konspirasi Angin Ribut dan Kontrak Ajaib",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.437790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tarian-hujan.md",
+      "title": "Para Penari di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.438933+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tas-belanja.md",
+      "title": "Perjuangan Epik Tas Belanja di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.439474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tata-bahasa.md",
+      "title": "Seminar Angin Ribut dan Tata Bahasa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.439474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-teka-teki.md",
+      "title": "Teka-Teki di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.440445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-telegram.md",
+      "title": "Angin Ribut dan Misteri Telegram yang Mengecoh",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.440987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-telepati.md",
+      "title": "Telepati di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.441550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-telur-mata-sapi.md",
+      "title": "Petualangan Telur Mata Sapi dalam Badai Tak Terduga",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.441550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tenaga-nuklir.md",
+      "title": "Ramalan Cuaca yang Menghancurkan Ekonomi Desa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.441550+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-teropong.md",
+      "title": "Teropong Rahasia Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.443089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tersandung.md",
+      "title": "Pesta Angin Ribut di Tepi Tebing",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.443089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tidur.md",
+      "title": "Tidur Nyenyak di Tengah Angin Ribut",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.444021+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-toko-buku-loak.md",
+      "title": "Misteri Angin Ribut dan Buku yang Tidak Pernah Dibaca",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.444021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tokoh-figuran.md",
+      "title": "Angin Ribut, Tokoh Figuran, dan Misteri yang Tersapu Angin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.445023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Setuju dan Badai Angin Ribut yang Terlalu Rajin",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.445023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-traktiran.md",
+      "title": "Traktiran Angin Ribut dan Misteri Payung yang Licik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.445023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-traktor.md",
+      "title": "Traktor dan Angin Ribut di Balik Konspirasi Pertanian",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.446023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-trenggiling.md",
+      "title": "Trenggiling dan Angin Ribut yang Melampaui Logika Biasa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.446023+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-tulisan-sandi.md",
+      "title": "Ketika Angin Ribut Mengungkap Rahasia Tulisan Sandi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.447320+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-turis-dari-planet-lain.md",
+      "title": "Liburan Angin Ribut di Bumi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.447907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-udara-pegunungan.md",
+      "title": "Tempat Liburan yang Ternyata Kursus Bertahan Hidup",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.448415+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-ukiran-tangan.md",
+      "title": "Prasasti Angin yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.448898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-vampir.md",
+      "title": "Ketika Angin Ribut dan Vampir Berusaha Berdamai",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.449601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-vitamin-C.md",
+      "title": "Misteri Buah Jeruk dan Angin Ribut di Desa Tegalpuspa",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.449601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-waktu.md",
+      "title": "Angin Ribut dan Jam Weker yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.449601+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-warung-pojok.md",
+      "title": "Warung Pojok dan Angin Ribut yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.450902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Lembaga Pengendalian Angin dan Lupus Anomali",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.450902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-wisata-alam.md",
+      "title": "Tur Alam yang Berakhir di Hutan yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.452092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-wisata-kota.md",
+      "title": "Tur Misteri Kota dan Angin Ribut yang Tidak Punya Waktu",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.452871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angin-ribut-zebra.md",
+      "title": "Zebra dan Angin Ribut di Tengah Kota",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.453396+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "angin-ribut-zombie.md",
+      "title": "Angin Ribut, Zombie, dan Hari yang Sulit di Desa Bolak-Balik",
+      "path": "chatgpt/benda/Angin Ribut/angin-ribut-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:02.453921+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1752,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1752,
+  "lastUpdated": "2025-05-09T03:20:26.556151+00:00"
+}

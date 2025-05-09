@@ -1,0 +1,3512 @@
+{
+  "name": "Putri Duyung",
+  "path": "chatgpt/benda/Putri Duyung",
+  "files": [
+    {
+      "name": "putri-duyung-Ayam.md",
+      "title": "Putri Duyung Dan Ayam Yang Mengubah Dunia Perikanan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.881227+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Balon-Udara.md",
+      "title": "Putri Duyung yang Terjebak dalam Balon Udara",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.882357+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Ban-Bekas.md",
+      "title": "Putri Duyung dan Ban Bekas di Tengah Krisis Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.882935+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Bantal-Guling.md",
+      "title": "Misteri Bantal Guling dan Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.882935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Batu-Bata.md",
+      "title": "Kompetisi Batu Bata dan Putri Duyung di Pantai Paling Absurd",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.883795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Bawang-Putih.md",
+      "title": "Misteri Aroma Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.883795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Bebek.md",
+      "title": "Kafe Terapung dan Insiden Sepatu Bebek",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.884653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Beras.md",
+      "title": "Misteri Nasi Sirip yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.884653+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Botol-Kaca.md",
+      "title": "Putri Duyung dan Botol Kaca di Tengah Konferensi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.884653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.885655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Bunga-Mawar.md",
+      "title": "Putri Duyung yang Terjebak dalam Kompetisi Floristik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.885655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Cendol.md",
+      "title": "Konspirasi Rahasia Cendol dan Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.886903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Cermin.md",
+      "title": "Putri Duyung yang Takut dengan Refleksi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.887332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Cokelat-Batangan.md",
+      "title": "Putri Duyung dan Misteri Cokelat Batangan yang Menghilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.887332+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Daftar-belanja.md",
+      "title": "Ketika Putri Duyung Memasuki Dunia Supermarket",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.888334+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.888334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Donat.md",
+      "title": "Putri Duyung dan Donat Terakhir di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.888334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Drama-Radio.md",
+      "title": "Putri Duyung dan Misteri Siaran Radio di Laut Tengah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.889855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Ember-air.md",
+      "title": "Putri Duyung dan Masalah Ember Air di Pantai Selatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.889855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Gamelan.md",
+      "title": "Konser Akbar di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.890906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Gelas.md",
+      "title": "Gelas yang Mengubah Nasib Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.890906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Gudang.md",
+      "title": "Rahasia Gudang 47 dan Putri Duyung yang Penuh Ambisi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.890906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Halaman-rumah.md",
+      "title": "Putri Duyung di Tengah Perdebatan Halaman",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.891909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Ikan-tuna.md",
+      "title": "Kompetisi Renang Lintas Arus dan Dilema Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.892624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Jalan-Setapak.md",
+      "title": "Di Mana Putri Duyung dan Jalan Setapak Bertemu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.892624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Jam-Dinding.md",
+      "title": "Legenda Jam Dinding di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.893983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Jendela.md",
+      "title": "Putri Duyung di Balik Jendela Kaca Toko Akuarium",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.895140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Jeruk.md",
+      "title": "Jeruk yang Selalu Basah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.895140+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kacang.md",
+      "title": "Misteri Kacang yang Membuat Putri Duyung Gelisah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.895140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kalkulator.md",
+      "title": "Putri Duyung dan Kalkulator: Sebuah Kisah Tentang Pajak Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.896500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kambing.md",
+      "title": "Perjanjian Rahasia di Pantai Kambing",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.896500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kasur.md",
+      "title": "Misteri Kasur Anti Air dan Putri Duyung yang Kecewa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.897379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kebun-binatang.md",
+      "title": "Ketika Putri Duyung Mencari Karir di Kebun Binatang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.897878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Keju.md",
+      "title": "Putri Duyung dan Keju Misterius",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.898359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kenduri di Tepi Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.898359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kentang-Goreng.md",
+      "title": "Putri Duyung dan Kentang Goreng: Sebuah Drama Minyak Panas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.899361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kerajinan-tangan.md",
+      "title": "Klub Merajut Bawah Laut dan Masalah Logistik Bulu Ikan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.899361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Keranjang.md",
+      "title": "Sebuah Kehidupan di Dalam Keranjang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.899361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kereta-Api.md",
+      "title": "Putri Duyung dan Kereta Api Tercepat di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.900808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kertas.md",
+      "title": "Putri Duyung dan Kertas yang Mengubah Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.900808+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kipas-Angin.md",
+      "title": "Putri Duyung yang Tergila-Gila pada Pendingin Angin",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.900808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Kopi-Bubuk.md",
+      "title": "Kopi Bubuk dan Komunitas Putri Duyung Rahasia di Pantai Selatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.901982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Korek-Api.md",
+      "title": "Putri Duyung, Korek Api, dan Rahasia Ikan Bakar Terbaik di Pantai Selatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.901982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kue-lebaran.md",
+      "title": "Putri Duyung dan Misteri Kue Nastar yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.902875+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Kunci-Gembok.md",
+      "title": "Kunci Gembok Terlarang dan Putri Duyung yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.902875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Lampu-Minyak.md",
+      "title": "Putri Duyung, Lampu Minyak, dan Mitos Listrik yang Mengganggu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.903877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Lem-Uhu.md",
+      "title": "Putri Duyung di Toko Alat Tulis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.903877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Lilin.md",
+      "title": "Konspirasi Lilin dan Putri Duyung di Pinggir Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.904921+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Lonceng.md",
+      "title": "Putri Duyung Dan Lonceng Kematian Desa Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.905922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Madu-Murni.md",
+      "title": "Putri Duyung dan Rahasia Madu Murni",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.906981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Mainan-Anak-anak.md",
+      "title": "Putri Duyung dan Misteri Mainan yang Menyala di Malam Hari",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.906981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Mangga.md",
+      "title": "Putri Duyung dan Misteri Mangga Termahal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.907987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Meja.md",
+      "title": "Meja dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.908990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Menu-sarapan.md",
+      "title": "Sarapan dan Putri Duyung di Kafe Laut Tenang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.908990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Mie-Instan.md",
+      "title": "Putri Duyung di Antara Aroma Kaldu Ayam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.909997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Nanas-Kaleng.md",
+      "title": "Putri Duyung dan Misteri Festival Nanas Kaleng",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.910459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Nyamuk.md",
+      "title": "Ketika Putri Duyung dan Nyamuk Bersepakat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.910950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Obeng.md",
+      "title": "Putri Duyung di Bengkel Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.910950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Oreo.md",
+      "title": "Misteri Putri Duyung dan Oreo yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.911952+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Pakan-Ternak.md",
+      "title": "Putri Duyung, Pakan Ternak, dan Misteri di Kolam Pemberian Makan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.912364+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Paku.md",
+      "title": "Putri Duyung, Paku, dan Konferensi Perjuangan Hidup",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.912364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Panci.md",
+      "title": "Putri Duyung dan Misteri Panci yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.913366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Patung.md",
+      "title": "Misteri Patung yang Menghilang di Pantai Lumba-Lumba",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.913366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Pelelangan.md",
+      "title": "Pelelangan yang Terlalu Basah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.913366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Permen-Karet.md",
+      "title": "Putri Duyung dan Kebijakan Permen Karet Nasional",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.914749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Piring.md",
+      "title": "Putri Duyung dan Piring yang Hilang di Pasar Ikan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.915169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Pisang.md",
+      "title": "Putri Duyung dan Pisang yang Menyusun Konstitusi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.915649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Pohon-kelapa.md",
+      "title": "Putri Duyung dan Pohon Kelapa yang Membingungkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.915649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Roti-Bakar.md",
+      "title": "Putri Duyung dan Roti Bakar Sebagai Simbol Revolusi Sarapan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.915649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Roti-Tawar.md",
+      "title": "Misteri Tawar di Teluk Sirip",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.916938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Sabun.md",
+      "title": "Putri Duyung dan Sabun: Kisah Kebersihan yang Melejitkan Karier",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.917604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sandal-Jepit.md",
+      "title": "Putri Duyung dan Misteri Sandal Jepit Beraroma Jeruk Nipis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.917604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sapi.md",
+      "title": "Ketika Putri Duyung Membuka Peternakan Susu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.917604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Sapu-Lidi.md",
+      "title": "Putri Duyung dan Sapu Lidi dalam Misi Kebersihan Pantai Paling Absurd",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.918753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Selai-Kacang.md",
+      "title": "Putri Duyung dan Selai Kacang dalam Misi Penyelamatan Sandwich",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.918753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Selang-Air.md",
+      "title": "Putri Duyung dan Selang Air di Taman Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.920000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Semangka.md",
+      "title": "Konferensi Putri Duyung dan Semangka: Sebuah Kekacauan Tropis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.920000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Sendok-garpu.md",
+      "title": "Makan Malam Formal di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.921037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sepatu.md",
+      "title": "Sepatu yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.921037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Setrika.md",
+      "title": "Setrika yang Membuat Putri Duyung Gelisah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.922119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sikat-Gigi.md",
+      "title": "Perjanjian Aneh di Tepi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.922119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Sisir.md",
+      "title": "Sisir Ajaib dan Putri Duyung di Pantai Nirmala",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.923193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sofa.md",
+      "title": "Sofa dan Rahasia di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.923193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Sosis.md",
+      "title": "Misteri Sosis yang Hilang di Tepi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.924198+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Sprei.md",
+      "title": "Sprei yang Terjebak di Lautan Perjodohan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.925144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Susu-Kaleng.md",
+      "title": "Dilema Logistik di Kerajaan Laut: Putri Duyung dan Susu Kaleng",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.925144+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Tanaman-hias.md",
+      "title": "Putri Duyung dan Toko Tanaman Hias Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.926175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Dilema Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.926175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Teh-Hijau.md",
+      "title": "Kompetisi Teh Hijau Bawah Laut yang Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.926175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-Telur-Asin.md",
+      "title": "Konspirasi Telur Asin di Kerajaan Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.927213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Tempe-Bacem.md",
+      "title": "Tempe Bacem dan Perjanjian Rahasia di Laut Selatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.927213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Terompet.md",
+      "title": "Konser Bawah Laut yang Nyaris Sempurna",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.928241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.928241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Uang-receh.md",
+      "title": "Perburuan Uang Receh di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.929275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Udang-Goreng.md",
+      "title": "Putri Duyung dan Misteri Udang Goreng Terlarang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.929275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Wortel.md",
+      "title": "Putri Duyung dan Misteri Wortel Terbesar di Laut Utara",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.930289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-Yoghurt.md",
+      "title": "Putri Duyung, Yoghurt, dan Konferensi Gizi di Dekat Dermaga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.930990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-action-figure.md",
+      "title": "Misteri Kolam Renang dan Konvensi Mainan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.930990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-akrobat.md",
+      "title": "Sirkus Lautan dan Akrobat Terbalik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.930990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-akuarium.md",
+      "title": "Seminar Putri Duyung dan Revolusi Akuarium",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.932244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-album-foto.md",
+      "title": "Ketika Putri Duyung Memiliki Album Foto",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.932244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-alien-miskroskopis.md",
+      "title": "Rahasia Mikroba Lautan dan Putri Duyung Cerdas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.933382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-alternatif-dari-internet.md",
+      "title": "Putri Duyung dan Fenomena Jaringan Laut Alternatif",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.933382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-alun-alun.md",
+      "title": "Misteri Putri Duyung di Tengah Alun-Alun",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.933382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-alur-cerita.md",
+      "title": "Putri Duyung dan Masalah Pajak Air",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.934382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-anggota-DPR.md",
+      "title": "Rapat Paripurna dan Masalah Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.935040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-angin-ribut.md",
+      "title": "Putri Duyung Yang Terjebak Dalam Konferensi Angin Ribut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.935040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-angin.md",
+      "title": "Konspirasi Angin dan Putri Duyung di Pantai Sialan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.935040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-anjing-laut.md",
+      "title": "Persekongkolan Inspektur Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.936386+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-arsip-digital.md",
+      "title": "Arsip Putri Duyung dan Insiden Kata Sandi yang Terlalu Panjang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.936386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-arsip-rahasia.md",
+      "title": "Putri Duyung dan Arsip Rahasia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.937390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-asam-cuka.md",
+      "title": "Putri Duyung dan Kasus Asam Cuka yang Menggemparkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.937390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-asuransi-yang-tidak-umum.md",
+      "title": "Polis Putri Duyung dan Bencana Sirip Eksternal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.938542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-audisi-superhero.md",
+      "title": "Audisi Superhero dan Masalah Ekologis Sang Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.939207+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-awan-mendung.md",
+      "title": "Putri Duyung yang Menggugat Awan Mendung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.939843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ayam-goreng.md",
+      "title": "Rapat Rahasia di Bawah Laut dan Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.940331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-badai-salju.md",
+      "title": "Putri Duyung dan Rahasia Salju Abadi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.940331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bajak-laut.md",
+      "title": "Bajak Laut, Putri Duyung, dan Harta Karun yang Terlalu Jujur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.941333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-baju-baru.md",
+      "title": "Putri Duyung dan Masalah Baju Baru yang Tidak Pernah Terduga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.941333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-baju-bekas.md",
+      "title": "Putri Duyung dan Misteri Baju Bekas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.941333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-baju-hazmat.md",
+      "title": "Putri Duyung di Tengah Alarm Karantina",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.942696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bakso.md",
+      "title": "Putri Duyung dan Bakso Keramat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.942696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-balsem-gosok.md",
+      "title": "Putri Duyung dan Rahasia Balsem Gosok",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.943903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-banjir.md",
+      "title": "Putri Duyung dan Asosiasi Banjir Nasional",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.944433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Putri Duyung dan Sandal Satu Kaki",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.944947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-barang-retro.md",
+      "title": "Misteri Salon Rambut Bawah Laut dan Mesin Ketik Retro",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.944947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-barang-teraneh-yang-dijual-online.md",
+      "title": "Putri Duyung dan Kisah Sirip Buatan di Dunia Online",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.944947+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bayangan.md",
+      "title": "Misteri Bayangan Putri Duyung di Pantai Kaca",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.946353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bedak-talkum.md",
+      "title": "Sebuah Misteri Bedak Talkum di Dunia Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.946353+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bekal-makanan.md",
+      "title": "Bekal Makan Siang dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.947355+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bekal-piknik.md",
+      "title": "Piknik Lautan yang Tidak Sesederhana Itu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.947717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-belalang.md",
+      "title": "Masalah Putri Duyung dan Belalang di Tengah Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.947717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-belanja-bulanan.md",
+      "title": "Putri Duyung dan Dilema Diskon Detergen",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.948619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-benda-luar-angkasa-supermassive.md",
+      "title": "Putri Duyung dan Seminar Astrofisika di Tengah Samudera",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.948619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berenang.md",
+      "title": "Peraturan Renang dan Putri Duyung yang Lupa Berenang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.949537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berita-dunia.md",
+      "title": "Putri Duyung dan Konferensi Pers yang Membalik Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.950032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berjalan-mundur.md",
+      "title": "Putri Duyung yang Menolak Gravitasi Sosial",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.950032+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-berkedip.md",
+      "title": "Putri Duyung yang Tidak Pernah Berkedip",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.951034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berkemah.md",
+      "title": "Kemah di Pantai dan Misteri Putri Duyung yang Haus Teknologi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.951034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berkeringat.md",
+      "title": "Putri Duyung dan Misteri Keringat Asin",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.951034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-berlari.md",
+      "title": "Putri Duyung dan Lari Marathon di Kota Pasir",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.952034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bernyanyi.md",
+      "title": "Konservatori Musik Bawah Laut dan Kontroversi Nada Tirus",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.952034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bersih-bersih-mingguan.md",
+      "title": "Putri Duyung dan Konspirasi Spons Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.953340+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bersin.md",
+      "title": "Putri Duyung dan Epidemi Bersin di Laut Tengah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.953340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-beruang.md",
+      "title": "Beruang yang Terjebak di Konferensi Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.954645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bicara-cepat.md",
+      "title": "Restoran Cepat Saji Tepi Laut dan Dilema Sirip Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.954645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bintang-jatuh.md",
+      "title": "Putri Duyung dan Bintang Jatuh yang Salah Tempat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.955655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bintang-laut.md",
+      "title": "Konspirasi Laut Dangkal dan Putri Duyung yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.955655+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-biografi.md",
+      "title": "Memoar Sirip: Kisah Hidup Seorang Putri Duyung yang Tidak Mau Terkenal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.956698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bioluminescence.md",
+      "title": "Cahaya Misterius dan Konspirasi di Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.957493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-biskuit.md",
+      "title": "Putri Duyung dan Revolusi Biskuit di Laut Sargasso",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.958197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bisnis-kripto-abal-abal.md",
+      "title": "Putri Duyung dan Skandal Kripto Laut Utara",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.958197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-bola-plastik.md",
+      "title": "Putri Duyung dan Bola Plastik di Tengah Konferensi Internasional yang Aneh",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.959133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bonus-pembelian.md",
+      "title": "Putri Duyung dan Diskon Sabun Anti-Kerusakan di Pantai Halu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.959133+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-buah-ara.md",
+      "title": "Putri Duyung dan Buah Ara yang Berselancar di Gelombang Kehidupan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.959133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-buah-labu.md",
+      "title": "Putri Duyung dan Misteri Festival Labu Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.960135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-buah-segar.md",
+      "title": "Pesta Jeruk dan Putri Duyung di Kolam Renang Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.960135+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-budaya-amerika-americana.md",
+      "title": "Putri Duyung dan Truk Makanan: Sebuah Kisah Americana yang Absurd",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.961446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-budaya-jepang.md",
+      "title": "Putri Duyung yang Gagal Ujian Sertifikasi Sashimi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.961446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-budaya-mesir-kuno.md",
+      "title": "Putri Duyung dan Misteri Sungai Nil",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.962459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-budaya-mesopotamia-kuno.md",
+      "title": "Putri Duyung yang Kebingungan di Kanal Mesopotamia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.962459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-budaya-viking.md",
+      "title": "Pertemuan Dua Dunia: Sirup Laut dan Helm Viking",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.963759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Cara Pakai untuk Putri Duyung di Kolam Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.963759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-bulan-purnama.md",
+      "title": "Putri Duyung yang Trauma oleh Bulan Purnama",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.964909+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-burung-bangau.md",
+      "title": "Pertemuan Rahasia di Balik Rebung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.964909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-burung-merak.md",
+      "title": "Konferensi Keseimbangan Ekor dan Bulu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.966112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-burung-merpati-pos.md",
+      "title": "Kompetisi Surat Pos Antar Spesies",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.966112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-burung-pemakan-bangkai.md",
+      "title": "Ketika Putri Duyung Menyewa Burung Pemakan Bangkai Sebagai Konsultan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.966112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-burung-unta.md",
+      "title": "Ketika Putri Duyung dan Burung Unta Membuka Restoran",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.967511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-cabai.md",
+      "title": "Rahasia Pedas Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.967511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-catatan-kecil.md",
+      "title": "Misteri Putri Duyung dan Pesan Kecil di Botol",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.968518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-cegukan.md",
+      "title": "Legenda Putri Duyung dan Cegukan Terparah di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.968518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-cerita-The-Lord-of-the-Rings.md",
+      "title": "Misteri Cincin yang Hilang di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.969521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-cerita-pendek.md",
+      "title": "Putri Duyung dan Kompetisi Memasak Teraneh di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.970526+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-cerobong-asap.md",
+      "title": "Kompetisi Putri Duyung dan Cerobong Asap Terindah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.971464+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Bawah Laut dan Misteri Wagyu yang Menghilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.971982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-danau.md",
+      "title": "Putri Duyung yang Benci Air Danau",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.971982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-daur-ulang.md",
+      "title": "Putri Duyung dan Revolusi Sampah Plastik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.972984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-desain-font.md",
+      "title": "Putri Duyung dan Tipografi Tersesat di Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.972984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-desain-logo.md",
+      "title": "Logo Putri Duyung yang Menyebabkan Krisis Identitas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.972984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-dinding-tembok.md",
+      "title": "Penemuan Aneh di Pantai yang Tidak Pernah Berhenti Renovasi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.974214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-donasisumbangan.md",
+      "title": "Putri Duyung dan Gelombang Amal yang Tak Terduga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.974214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-dosen-filsafat.md",
+      "title": "Kuliah Filsafat di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.974214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-drama-berseri.md",
+      "title": "Putri Duyung dan Konspirasi Sabun Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.975538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-drama-sekolah.md",
+      "title": "Putri Duyung dan Kelas Seni Peran yang Gagal Total",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.975538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-drum-alat-musik.md",
+      "title": "Konser Laut Yang Luar Biasa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.976422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ekonomi-global.md",
+      "title": "Ekonomi Global di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.976422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-ensiklopedia.md",
+      "title": "Putri Duyung dan Ensiklopedia yang Tak Pernah Lengkap",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.977341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-es-krim.md",
+      "title": "Putri Duyung dan Misteri Rasa Es Krim yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.977341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-es-teh.md",
+      "title": "Putri Duyung dan Es Teh di Tepi Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.978263+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-etalase-toko.md",
+      "title": "Promosi Etalase Sirip Cantik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.978263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-fairytaledongeng.md",
+      "title": "Putri Duyung dan Kompetisi Memasak Absurditas Lautan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.978263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-fans-club.md",
+      "title": "Klub Rahasia dan Putri Duyung yang Suka Kue Bolu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.979609+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-fenomena-pasang-surut.md",
+      "title": "Konspirasi Pasang Surut dan Klub Putri Duyung Rahasia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.980097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-film-berbiaya-murah.md",
+      "title": "Putri Duyung dan Anggaran yang Tenggelam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.980097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-film-kartun.md",
+      "title": "Putri Duyung yang Melamar Jadi Animator di Studio Film Kartun",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.981100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-firaun-mesir.md",
+      "title": "Firaun, Putri Duyung, dan Tragedi Kolam Perunggu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.981428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-fosil.md",
+      "title": "Fosil Putri Duyung dan Masalah Kecil di Museum",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.981428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-funitur-jenis-baru.md",
+      "title": "Putri Duyung dan Kursi Goyang yang Tidak Pernah Bergoyang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.982430+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-galaksi-bintang.md",
+      "title": "Putri Duyung yang Mendamba Bintang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.982430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-game-komputer.md",
+      "title": "Putri Duyung dan Beta Tester Game yang Tidak Siap",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.983705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gang-kecil.md",
+      "title": "Misteri Putri Duyung di Gang Sempit",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.984284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-garam-himalaya.md",
+      "title": "Garam Himalaya dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.984902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-gas-mulia.md",
+      "title": "Misteri Gas Mulia di Teluk Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.986028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gaun-malam.md",
+      "title": "Gaun Malam dan Sirip yang Tidak Kompatibel",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.986028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gaya-hidup-alternatif.md",
+      "title": "Putri Duyung dan Komunitas Vegan Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.987044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gaya-potongan-rambut.md",
+      "title": "Salon Rahasia di Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.988104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat dengan Kolam Renang Paling Ajaib di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.988104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gelembung-sabun.md",
+      "title": "Putri Duyung dan Gelembung Sabun Paling Inovatif di Pantai Tropis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.989136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-geografi.md",
+      "title": "Kartografi Putri Duyung dan Misteri Pulau yang Selalu Bergerak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.989136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gerakan-lambat.md",
+      "title": "Putri Duyung dan Misteri Kelas Yoga Gerakan Lambat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.989136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gerhana-bulan.md",
+      "title": "Putri Duyung dan Komite Pengawas Gerhana",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.990163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gerimis.md",
+      "title": "Putri Duyung dan Misteri Gerimis yang Tak Kunjung Deras",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.990163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gitar.md",
+      "title": "Kejadian Tak Masuk Akal di Pantai Sirenova",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.991190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-golf-atau-olahraga-mahal-lain.md",
+      "title": "Kisah Putri Duyung dan Klub Golf Eksklusif",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.991190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-gosip-selebriti.md",
+      "title": "Kepiting, Kamera, dan Kehebohan di Laut Selatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.992217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-gunung-berapi.md",
+      "title": "Putri Duyung Pengacara dan Gunung Berapi yang Mengamuk",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.992217+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-halilintar.md",
+      "title": "Putri Duyung, Halilintar, dan Konferensi Cuaca Global",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.993250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-halte-bus.md",
+      "title": "Menunggu Bus Bersama Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.993250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-hantu.md",
+      "title": "Misteri Kafe Lautan dan Kursi Kosong",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.993250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-harapan.md",
+      "title": "Harapan dalam Ekonomi Lautan dan Putri Duyung yang Terlalu Optimis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.994277+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-harmonika.md",
+      "title": "Putri Duyung dan Harmoni yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.994277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-harta-karun.md",
+      "title": "Putri Duyung di Tengah Konspirasi Ekonomi Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.995303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-helm.md",
+      "title": "Putri Duyung yang Berhelm dan Masalah Kesejahteraan Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.995303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-hewan-purba.md",
+      "title": "Seminar Evolusi Putri Duyung dan Tragedi Brontosaurus Vegetarian",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.996319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-hujan-es.md",
+      "title": "Putri Duyung dan Hujan Es yang Misterius",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.997100+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-hukum-fisika.md",
+      "title": "Hari yang Aneh di Laboratorium Akuatik Pak Tohir",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.997694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-huruf-huruf-baru-di-alfabet.md",
+      "title": "Konferensi Rahasia di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.998515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-hutan-lebat.md",
+      "title": "Putri Duyung yang Tersesat di Hutan Hujan Tropis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.998515+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-hutan-yang-lebat.md",
+      "title": "Pertemuan Aneh di Hutan Payau",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.998515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-ikan-asin.md",
+      "title": "Putri Duyung, Ikan Asin, dan Konferensi Aquaekonomi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.999959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ikan-hias.md",
+      "title": "Kisah Putri Duyung dan Kompetisi Kecantikan Ikan Hias",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:38.999959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ikan-hiu.md",
+      "title": "Konferensi Perdamaian Bawah Laut yang Hampir Membawa Kita ke Pinggiran Kepunahan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.001456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-ikan-mas.md",
+      "title": "Konferensi Rahasia di Kolam Renang Hotel Tiga Bintang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.002215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-isi-dompet.md",
+      "title": "Dompet yang Hilang di Pesisir Laut Utara",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.002215+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-isi-kulkas.md",
+      "title": "Ketika Putri Duyung Menyimpan Rahasia di Kulkas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.003274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-isyarat-tangan.md",
+      "title": "Perjanjian Rahasia di Kedai Kopi Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.004164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-iuran-warga.md",
+      "title": "Putri Duyung dan Polemik Iuran Kebersihan Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.004164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-jalan-buntu.md",
+      "title": "Putri Duyung dan Jalan Buntu yang Aneh",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.004164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-jasa-pencucian.md",
+      "title": "Bisnis Cuci Bersih Sirip Sirine",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.005506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Pantai Pasir Merah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.005506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-joged-dangdut.md",
+      "title": "Putri Duyung dan Joged Dangdut di Festival Bahari",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.006459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-junk-food.md",
+      "title": "Putri Duyung di Pusat Pelatihan Junk Food Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.006459+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kabut-tebal.md",
+      "title": "Putri Duyung dan Kabut Misterius di Teluk Tersesat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.006459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kacamata-baca.md",
+      "title": "Misteri Kacamata Baca di Laut Biru",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.007782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kacamata.md",
+      "title": "Misteri Kacamata dan Putri Duyung di Tepi Kolam Renang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.007782+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kaligrafi.md",
+      "title": "Kaligrafi Putri Duyung dan Misteri Tinta Tak Luntur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.008784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kamus.md",
+      "title": "Kamus Bahasa Laut dan Kekeliruan Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.008784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kantin-sekolah.md",
+      "title": "Operasi Rahasia Putri Duyung di Kantin Sekolah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.008784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kantong-baju.md",
+      "title": "Putri Duyung dan Kantong Baju yang Penuh Kejutan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.009784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kapal-karam.md",
+      "title": "Petualangan Karang dan Sisik yang Nyaris Logis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.010478+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kapal-pesiar.md",
+      "title": "Putri Duyung yang Kelewatan Modern",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.011315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kapal-selam.md",
+      "title": "Konspirasi Laut Dalam dan Kursus Bahasa Paus",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.011883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-karakter-NPC.md",
+      "title": "Putri Duyung dan NPC yang Salah Profesi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.011883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kaset-pita.md",
+      "title": "Musisi Pantai dan Rahasia Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.011883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-keadaan-distopia.md",
+      "title": "Putri Duyung dan Industri Filter Udara yang Diktator",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.013309+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-keadaan-utopia.md",
+      "title": "Surga yang Membosankan dan Proyek Reklamasi Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.013309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kebahagiaan.md",
+      "title": "Rahasia Kebahagiaan di Pantai Sirip Emas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.014311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kebijakan-pajak-baru.md",
+      "title": "Putri Duyung dan Tarif Pajak Perairan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.014311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kebingungan.md",
+      "title": "Ketika Putri Duyung Bingung Mengurus Pajak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.014311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kebosanan.md",
+      "title": "Badai Kebosanan di Lautan Dangkal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.015626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kebun-sayur.md",
+      "title": "Putri Duyung dan Misteri Kubis Berbicara dalam Sunyi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.016751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kecambah.md",
+      "title": "Peristiwa Aneh di Taman Botani dan Teluk Biru",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.016751+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kedinginan.md",
+      "title": "Putri Duyung dan Selimut yang Terlalu Pendek",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.017756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kegalauan.md",
+      "title": "Putri Duyung yang Menangisi Garam Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.017756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kegiatan-merambah-pantai.md",
+      "title": "Putri Duyung dan Audit Ekologi yang Tak Terduga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.019170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kehabisan-persediaan.md",
+      "title": "Kekacauan di Supermarket Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.020203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kehausan.md",
+      "title": "Kehausan Sang Putri Duyung dan Air yang Tidak Bisa Diminum",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.020749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kehidupan-santai.md",
+      "title": "Putri Duyung yang Memutuskan Untuk Tidak Lagi Menjadi Legenda",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.020749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kekenyangan.md",
+      "title": "Legenda Putri Duyung yang Menyantap Semuanya",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.021703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kelaparan.md",
+      "title": "Putri Duyung dan Dilema Sepiring Pizza",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.021703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kelelawar.md",
+      "title": "Festival Malam di Gua Sirene",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.022836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kelomanghermit-crab.md",
+      "title": "Putri Duyung yang Ingin Pindah Rumah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.022836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kendang-alat-musik.md",
+      "title": "Putri Duyung Kendang Keliling",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.023743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kepanasan.md",
+      "title": "Panik di Kolam Renang Umum",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.024247+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-kepiting.md",
+      "title": "Kisah Kepiting yang Terjebak dalam Konferensi Diplomasi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.024754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Kerang Sang Psikolog dan Putri Duyung yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.024754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-keripik.md",
+      "title": "Misteri Keripik di Pantai Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.025654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kerupuk.md",
+      "title": "Putri Duyung dan Rahasia Kerupuk Terbaik di Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.025654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kesepian.md",
+      "title": "Putri Duyung di Kolam Renang Kompleks Perumahan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.026839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kisah-petualangan.md",
+      "title": "Putri Duyung dan Kacang Polong yang Tak Dapat Dimakan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.026839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kliping-berita.md",
+      "title": "Putri Duyung dan Kliping Berita Misterius",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.026839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-koboi.md",
+      "title": "Koboi Laut dan Duyung yang Mencari Sepatu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.028501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-koleksi-perangko.md",
+      "title": "Teka-Teki Perangko Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.029064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kombinasi-warna.md",
+      "title": "Sang Putri Duyung dan Misteri Warna-Warna Tak Masuk Akal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.029064+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-komputer-kuantum.md",
+      "title": "Kejadian Luar Biasa di Kedalaman Laut: Putri Duyung dan Komputer Kuantum",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.029064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kopi-instan.md",
+      "title": "Konferensi Kopi Instan dan Putri Duyung yang Menggemparkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.030485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kosmetik.md",
+      "title": "Rahasia Cantik dari Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.030485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kota-bawah-tanah.md",
+      "title": "Rahasia Kota Lumpur dan Putri Duyung yang Salah Tempat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.031540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kriteria-barang-mewah.md",
+      "title": "Kompetisi Putri Duyung dan Tas Tangan Kulit Ikan Pari",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.031540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kuda-terbang.md",
+      "title": "Kompetisi Olimpiade Renang dan Terbang Antarspesies",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.032783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kuliner-ekstrim.md",
+      "title": "Putri Duyung dan Restoran Rahasia di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.032783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kunang-kunang.md",
+      "title": "Malam di Pantai dan Konferensi Rahasia Bersama Kunang-Kunang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.033941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kura-kura.md",
+      "title": "Misteri Kura-Kura dan Putri Duyung di Pantai Pasir Terdampar",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.035078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman di Lautan yang Absurd",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.035078+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-lagu-pengantar-tidur.md",
+      "title": "Lembaran Lagu dan Sirip yang Tersesat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.036081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lampu-hemat-energi.md",
+      "title": "Putri Duyung dan Revolusi Hemat Energi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.036081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lapangan-kosong.md",
+      "title": "Misteri Lapangan Kosong dan Putri Duyung yang Tersesat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.037390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lauk-pauk.md",
+      "title": "Restoran Pinggir Pantai dan Drama Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.037922+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-laut-dalam.md",
+      "title": "Putri Duyung yang Mencari Wi-Fi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.038422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-lelucon.md",
+      "title": "Putri Duyung, Kursus Stand-Up Comedy, dan Gelombang Tawa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.038982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lemari-besi.md",
+      "title": "Misteri Putri Duyung dan Lemari Besi yang Tak Pernah Terbuka",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.039494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-libur-panjang.md",
+      "title": "Liburan Panjang Putri Duyung yang Terjebak di Kolam Renang Hotel",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.040047+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-lorong-bawah-tanah.md",
+      "title": "Lorong Bawah Tanah Misterius dan Putri Duyung yang Salah Lokasi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.040514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lukisan-abstrak.md",
+      "title": "Sang Putri Duyung dan Pameran Seni yang Menyebalkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.041488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lukisan-gua.md",
+      "title": "Putri Duyung yang Kehilangan Inspirasi di Gua Pra-Sejarah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.041988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lumba-lumba.md",
+      "title": "Laporan Rahasia Konferensi Akbar Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.042579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-lupa.md",
+      "title": "Ingatan yang Tersapu Ombak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.043158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-makan.md",
+      "title": "Rahasia Restoran Bawah Laut yang Melegenda",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.043654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-makanan-fermentasi.md",
+      "title": "Festival Acar Laut Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.043654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mandi.md",
+      "title": "Petualangan Sabun di Laut yang Salah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.044656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-manusia-masa-depan.md",
+      "title": "Kerajaan Sirip vs Kota Neon: Pertemuan Dua Dunia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.044656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-manusia-purba.md",
+      "title": "Ketika Putri Duyung dan Manusia Purba Bertemu di Festival Batu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.044656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-marketing.md",
+      "title": "Strategi Pemasaran Skala Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.046127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-martabak.md",
+      "title": "Putri Duyung dan Misteri Martabak Kelapa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.046127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mata-uang-kuno.md",
+      "title": "Harta Karun yang Tidak Bisa Ditukar",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.046127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-matahari-terbenam.md",
+      "title": "Putri Duyung yang Mengelola Matahari Terbenam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.047601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-matahari-terbit.md",
+      "title": "Putri Duyung yang Terjebak dalam Perdebatan Sarapan Pagi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.047601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-matematika.md",
+      "title": "Ketika Matematika Menyelam ke Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.048738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-memasak.md",
+      "title": "Restoran Laut yang Tidak Laut-Laut Amat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.048738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-membaca-terbalik.md",
+      "title": "Putri Duyung yang Membaca Terbalik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.049786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-membaca.md",
+      "title": "Perpustakaan Bawah Laut dan Buku yang Tak Bisa Dibaca",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.049786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-mengantuk.md",
+      "title": "Putri Duyung yang Mengantuk di Tengah Konferensi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.051071+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mengetik.md",
+      "title": "Ketikan Putri Duyung di Pesisir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.051852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-menguap-ngantuk.md",
+      "title": "Putri Duyung dan Misteri Kantuk Abadi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.051852+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mental-baja.md",
+      "title": "Putri Duyung yang Terjebak di Seminar Pelatihan Mental Baja",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.052861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-mikroskop.md",
+      "title": "Misi Rahasia Putri Duyung dan Mikroskop",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.053421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-mimpi-buruk.md",
+      "title": "Putri Duyung yang Takut dengan Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.053421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mimpi.md",
+      "title": "Rahasia Salon Rambut Putri Duyung di Mimpi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.053421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-miniatur-hewan-plastik.md",
+      "title": "Misteri Patung Mini di Teluk Kencana",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.054842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-minuman-non-alkohol.md",
+      "title": "Bar Sirip Laut dan Konspirasi Jus Alga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.055853+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-minuman-soda.md",
+      "title": "Putri Duyung dan Soda Paling Menggelegar di Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.055853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-minyak-angin.md",
+      "title": "Aroma Laut dan Minyak Angin",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.056739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-monitor-CRT-hitam-putih.md",
+      "title": "Putri Duyung dan Monitor CRT Hitam Putih",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.056739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-msg-monosodium-glutamat.md",
+      "title": "Misteri Rasa Gurih di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.057736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-mumi-mesir.md",
+      "title": "Misteri Perpustakaan Bawah Laut dan Kutukan Firaun",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.058241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-musik-instrumental.md",
+      "title": "Konser Terbawah Laut yang Hampir Sukses",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.058739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-musim-gugur.md",
+      "title": "Putri Duyung yang Ingin Memahami Daun Gugur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.058739+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-nada-musik.md",
+      "title": "Konser Akbar di Laut Biru",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.059741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-nafsu-makan.md",
+      "title": "Putri Duyung dan Restoran Air Pasang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.059741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-nasi.md",
+      "title": "Putri Duyung Mencari Nasi yang Sempurna",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.060826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-naskah-kuno.md",
+      "title": "Misteri Simpulan Ekor di Pantai Berkelok",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.060826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-nelayan.md",
+      "title": "Ketika Putri Duyung Butuh Lisensi Memancing",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.060826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-nostalgia.md",
+      "title": "Rahasia Putri Duyung dan Mesin Popcorn Tua",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.062301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-novel-klasik.md",
+      "title": "Teka-Teki Tinta Laut dan Misteri Klub Bacaan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.062301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-obat-batuk-sirup.md",
+      "title": "Sirup Batuk di Lautan Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.062301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-obat-nyamuk.md",
+      "title": "Putri Duyung dan Obat Nyamuk di Tengah Konferensi Masalah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.063767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-olahraga-tinju.md",
+      "title": "Ring Tinju di Dasar Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.063767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-otak-yang-cerdas.md",
+      "title": "Putri Duyung Paling Pintar di Lautan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.064941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Sprint Keong dan Kisah Putri Duyung yang Terjebak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.066058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-papan-reklame.md",
+      "title": "Promosi Sirip dan Slogan yang Salah Sasaran",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.066846+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-paracetamol.md",
+      "title": "Putri Duyung dan Misteri Paracetamol yang Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.067697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pasar-tradisional.md",
+      "title": "Putri Duyung dan Rahasia Pasar Ikan yang Tak Pernah Bau",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.067697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pedang-plastik.md",
+      "title": "Duel di Tepi Pantai dengan Pedang Plastik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.068736+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pejalan-kaki.md",
+      "title": "Jalan Setapak Menuju Lautan yang Salah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.068736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pelangi-sore.md",
+      "title": "Putri Duyung dan Negosiasi Pelangi Sore",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.069757+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pembaca-berita.md",
+      "title": "Siaran Berita yang Terlalu Basah untuk Ditayangkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.069757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-penemuan-bersejarah.md",
+      "title": "Misteri Tulang Ekor dan Putri Duyung di Pantai Margasari",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.071449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pengetahuan-trivia.md",
+      "title": "Akademi Trivia Bawah Laut dan Permasalahan Putri Duyung yang Tidak Bisa Berhenti Memberi Fakta",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.071449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-penggemukan-ternak.md",
+      "title": "Seminar Nasional Tentang Putri Duyung dan Sapi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.072450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-penghuni-apartemen.md",
+      "title": "Apartemen Sirip Biru",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.072836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-penghuni-gua.md",
+      "title": "Misi Rahasia Mencari Wi-Fi di Gua Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.073344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-penjual-kaki-lima.md",
+      "title": "Dagangan Ajaib di Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.073344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-penyakit-karangan.md",
+      "title": "Klinik Penyembuhan Penyakit yang Tidak Pernah Didengar Sebelumnya",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.073344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-penyu.md",
+      "title": "Insiden di Teluk Penyu yang Menghebohkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.074786+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-perang-makanan.md",
+      "title": "Putri Duyung dan Revolusi Salad Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.075194+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-perayaan-tahun-baru.md",
+      "title": "Putri Duyung dan Tahun Baru di Kolam Renang Kecamatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.075690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perbaikan-jalan.md",
+      "title": "Putri Duyung dan Lubang Misterius di Jalan Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.076210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perbaikan-rumah.md",
+      "title": "Renovasi Atap dan Masalah Sirip di Karang Tepi Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.076210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-percabangan-jalan-yang-membingungkan.md",
+      "title": "Putri Duyung yang Tersesat di Persimpangan Takdir",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.077132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-perikanan.md",
+      "title": "Putri Duyung dan Rahasia Tambak Udang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.077634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-perisa-makanan-buatan.md",
+      "title": "Putri Duyung dan Revolusi Perisa Makanan Buatan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.077634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perjalaman-antariksa.md",
+      "title": "Putri Duyung yang Menyamar Jadi Astronot",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.077634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perjalanan-darat.md",
+      "title": "Putri Duyung dan Perjalanan Darat yang Sangat Membingungkan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.078791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perjalanan-laut.md",
+      "title": "Kapal Pesiar, Putri Duyung, dan Seekor Gurita yang Bukan Karibia",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.078791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-perjalanan-udara.md",
+      "title": "Putri Duyung yang Tidak Pernah Naik Pesawat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.080178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-permainan-kartu.md",
+      "title": "Kasino Bawah Laut dan Ambisi Sirip Emas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.080178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-permainan-sulap.md",
+      "title": "Sang Pesulap dan Putri Duyung yang Terlalu Jujur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.081303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-permainan-ular-tangga.md",
+      "title": "Strategi Tangga Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.081303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-permen-coklat.md",
+      "title": "Konferensi Putri Duyung dan Permen Coklat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.082420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-permen-rasa-baru.md",
+      "title": "Misteri Permen Laut dan Putri Duyung yang Lupa Berenang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.083684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-persaingan-antar-kementrian.md",
+      "title": "Putri Duyung dan Sengketa Kementerian Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.083684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-persilangan-hewan-antar-spesies.md",
+      "title": "Perjanjian Ikan Mas dan Komunitas Hibrida",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.084949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Perundingan Paling Aneh di Pulau Koral",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.084949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pesawat-antik.md",
+      "title": "Misteri Putri Duyung dan Pesawat Antik di Pantai Pasir Terbalik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.086045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pesta-tidak-jelas.md",
+      "title": "Undangan Rahasia dan Putri Duyung yang Salah Paham",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.086045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-peta-dunia.md",
+      "title": "Navigasi Laut Seorang Putri Duyung yang Bingung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.086045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-petir-menyambar.md",
+      "title": "Ketika Putri Duyung dan Petir Menjadi Sahabat Tak Terduga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.087471+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-piano.md",
+      "title": "Konser Simfoni Bawah Laut yang Hampir Membunuh Semua Orang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.087471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pikiran.md",
+      "title": "Rahasia Kedai Kopi Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.087471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pintu-gerbang.md",
+      "title": "Gerbang dan Putri Luar Biasa di Pantai Sebelah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.088472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-piring-terbang.md",
+      "title": "Pesan Rahasia di Tepi Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.088472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pisau.md",
+      "title": "Putri Duyung dan Pisau yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.089720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pistol-air.md",
+      "title": "Putri Duyung, Perlawanan Air, dan Revolusi di Kolam Renang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.089720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pizza.md",
+      "title": "Restoran Pizza Bawah Laut dan Masalah Logistik Keju Meleleh",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.089720+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-plester-luka.md",
+      "title": "Putri Duyung yang Terjebak dalam Drama Medis Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.091115+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pohon-tertinggi.md",
+      "title": "Pohon Tertinggi dan Putri Duyung yang Bosan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.091115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-politik-nasional.md",
+      "title": "Putri Duyung di Tengah Kancah Pemilu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.091115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-pomade.md",
+      "title": "Putri Duyung dan Misteri Pomade Ajaib",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.092604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-poster-pengumuman.md",
+      "title": "Poster Hilang dan Putri Duyung di Kolam Renang Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.092604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-printer-makanan-3D.md",
+      "title": "Putri Duyung dan Revolusi Kuliner di Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.092604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-procrastination.md",
+      "title": "Putri Duyung dan Persoalan Menunda-Nunda",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.094058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-protein-shake.md",
+      "title": "Protein Shake dan Putri Duyung di Tengah Konflik Lautan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.094058+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-pupuk-kandang.md",
+      "title": "Putri Duyung dan Pupuk Kandang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.095140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rakit.md",
+      "title": "Putri Duyung dan Rakit yang Terjebak di Tengah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.095140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Putri Duyung yang Tidak Bisa Membaca",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.096577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-rambut-palsu.md",
+      "title": "Putri Duyung dan Salon Rahasia di Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.096577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-ramuan-minuman.md",
+      "title": "Putri Duyung dan Koktail Rahasia di Kedalaman Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.097589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ransum-makanan.md",
+      "title": "Putri Duyung dan Ransum Makanan yang Terlalu Praktis",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.098613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rasa-malas.md",
+      "title": "Rahasia Laut Santai dan Putri Duyung yang Enggan Berenang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.098613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rasa-penasaran.md",
+      "title": "Misteri Sirip Hilang di Cafe Pinggir Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.099646+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-rasi-bintang.md",
+      "title": "Rahasia Kosmik di Balik Sisik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.100492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rawa-yang-seram.md",
+      "title": "Putri Duyung di Tengah Rawa yang Tidak Terlalu Menjanjikan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.101053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rejeki-nomplok.md",
+      "title": "Rejeki Dadakan di Laut Pasang Surut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.101053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-reklamasi-pantai.md",
+      "title": "Putri Duyung, Pasir, dan Kebijakan Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.101053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rempah-rempah.md",
+      "title": "Putri Duyung dan Misteri Kari Lautan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.102476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rental-kendaraan-aneh.md",
+      "title": "Putri Duyung, Mobil Amfibi, dan Konspirasi Parkir Palsu",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.102476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-resep-nenek.md",
+      "title": "Resep Rahasia Nenek dan Putri Duyung yang Kesasar di Pasar Ikan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.103561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-restoran.md",
+      "title": "Restoran Bawah Laut dengan Aroma yang Sangat Menggoda",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.104154+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ribuan-akun-gmail.md",
+      "title": "Putri Duyung, Gmail, dan Masalah Logistik Digital",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.104154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-robot.md",
+      "title": "Putri Duyung dan Robot dalam Perburuan Paten Mesin Cuci Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.105518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rumah-kosong.md",
+      "title": "Putri Duyung yang Kehilangan Jalan Pulang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.106143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-rusa.md",
+      "title": "Kafe Laut Tengah dan Masalah Parkir Rusa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.106143+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sambal-pedas.md",
+      "title": "Putri Duyung dan Rahasia Sambal Pedas Terlarang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.107566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Putri Duyung dan Samurai di Tengah Konflik Rumput Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.107566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sarung-tangan.md",
+      "title": "Sarung Tangan Tahan Air dan Masalah Diplomatik Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.108913+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-science-fiction.md",
+      "title": "Misteri Kembungnya Kota Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.109544+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sejarah.md",
+      "title": "Putri Duyung yang Lupa Sejarah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.110137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sekolah-bagi-calon-supervillain.md",
+      "title": "Strategi Rahasia Putri Duyung dalam Dunia Supervillain",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.110657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-selfie.md",
+      "title": "Selfie Putri Duyung dan Kamera Anti Air",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.110657+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-semak-belukar.md",
+      "title": "Misteri Putri Duyung dan Semak Belukar yang Memiliki Rasa Estetika Tinggi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.111783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-semboyan-perusahaan.md",
+      "title": "Putri Duyung dan Slogan Perusahaan di Tengah Lautan Ambisi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.111783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-senapan-mainan.md",
+      "title": "Putri Duyung Penyelamat Kolam Renang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.112785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-seniman-jalanan.md",
+      "title": "Kolaborasi Tak Biasa di Tepi Dermaga",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.113812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sepatu-berhak-tinggi.md",
+      "title": "Dilema Sepatu di Dunia Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.114468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sepatu-roda.md",
+      "title": "Putri Duyung dan Sepatu Roda di Jalanan Kota",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.114468+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sepeda-onthel.md",
+      "title": "Sepeda Onthel yang Membawa Putri Duyung ke Kantor Pajak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.115507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-serangan-hama.md",
+      "title": "Ketika Putri Duyung Menghadapi Invasi Hama Gurita Mini",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.116069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-serangga.md",
+      "title": "Konferensi Serangga dan Putri Duyung di Pantai Terlarang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.116654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-siaran-radio.md",
+      "title": "Gelombang Misteri di Lautan Frekuensi",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.116654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sinar-laser.md",
+      "title": "Putri Duyung di Balik Revolusi Teknologi Laser",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.117815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-singkongubi.md",
+      "title": "Misteri Ubi yang Mengubah Dunia Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.117815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sinyal-asap.md",
+      "title": "Strategi Putri Duyung dan Asap di Tengah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.117815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sirkus.md",
+      "title": "Putri Duyung yang Mendamba Panggung Sirkus",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.119191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sistem-operasi-DOS.md",
+      "title": "Pemberontakan Putri Duyung di Bawah Laut Terhadap Sistem Operasi DOS",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.119871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sketsa-wajah.md",
+      "title": "Sketsa Wajah dan Misteri Sirip",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.120386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-skripsi-mahasiswa.md",
+      "title": "Skripsi Kelautan dan Misteri Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.120386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-soto-jenis-baru.md",
+      "title": "Putri Duyung, Soto Hibrida, dan Revolusi Kuliner",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.121317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sound-effects.md",
+      "title": "Putri Duyung dan Misteri Efek Suara Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.121317+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-spidol-warna.md",
+      "title": "Misteri Putri Duyung dan Spidol Warna yang Mengguncang Desa Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.122520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-studi-tur-murid-murid-SD.md",
+      "title": "Putri Duyung di Akuarium Kota dan Misteri Sirip Hilang",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.122520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-suara-atau-jejak-hewan.md",
+      "title": "Jejak Misterius di Pantai Karang Kecil",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.123523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-suara-bising.md",
+      "title": "Misteri Falsafah Akustik di Teluk Siren",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.124117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-suara-jangkrik.md",
+      "title": "Putri Duyung yang Terjebak dalam Kompetisi Stand-Up Comedy di Tengah Hutan",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.124117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-sumber-energi.md",
+      "title": "Revolusi Energi dan Putri Duyung Pencinta Anggur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.125192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sumpit.md",
+      "title": "Misteri Sumpit yang Hilang di Kerajaan Laut Dalam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.125192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sungai.md",
+      "title": "Kisah Putri Duyung yang Menuntut Hak Atas Sungai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.125192+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-sunyi-senyap.md",
+      "title": "Misteri Senyap di Pantai Timbul Tenggelam",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.126213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-supermarket.md",
+      "title": "Putri Duyung di Lorong Diskon: Sebuah Kisah yang Renyah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.126213+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-supernova-bintang.md",
+      "title": "Ledakan Kosmik dan Drama Bawah Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.127237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-surat-dalam-botol.md",
+      "title": "Pesan Botol yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.128372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-surplus-panen.md",
+      "title": "Festival Tawar-Menawar Putri Duyung dan Ketimun Raksasa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.128372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-suvenir-wisata.md",
+      "title": "Putri Duyung dan Boneka Gips yang Nyaris Legal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.129395+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-taman-bunga-liar.md",
+      "title": "Kebun Bunga Liar dan Putri Duyung yang Tidak Pernah Basah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.129395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tambak-ikan.md",
+      "title": "Misteri Putri Duyung dan Tambak Ikan yang Terkelola dengan Sempurna",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.130572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tanaman-karnivora.md",
+      "title": "Putri Duyung yang Memutuskan Menjadi Ahli Botani",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.130572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tanaman-langka.md",
+      "title": "Putri Duyung dan Tanaman Langka yang Punya Masalah Kepribadian",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.131576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Pabrik Rumput Laut di Laut Dangkal",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.131576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tanda-baca-tambahan.md",
+      "title": "Putri Duyung dan Tanda Baca yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.132582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tanda-tangan.md",
+      "title": "Persetujuan Formal yang Tidak Biasa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.133595+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-tarian-hujan.md",
+      "title": "Sebuah Konspirasi Putri Duyung dan Hujan yang Salah Alamat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.133595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tas-belanja.md",
+      "title": "Tas Belanja dan Putri Duyung yang Terlalu Serius",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.134600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tata-bahasa.md",
+      "title": "Putri Duyung dan Seminar Tata Bahasa yang Tersesat",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.135095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-teka-teki.md",
+      "title": "Putri Duyung yang Kehilangan Suara di Tengah Festival Teka-Teki",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.135095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-telegram.md",
+      "title": "Putri Duyung, Telegram, dan Rahasia di Balik Ombak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.136097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-telepati.md",
+      "title": "Percakapan Batin Antara Sirip dan Pikiran",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.136097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-telur-mata-sapi.md",
+      "title": "Misteri Telur Mata Sapi di Teluk Sirip Putri",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.136097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tenaga-nuklir.md",
+      "title": "Pengacau dari Kedalaman: Putri Duyung dan Reaktor Nuklir",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.137587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-teropong.md",
+      "title": "Putri Duyung dan Teropong yang Hampir Sempurna",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.137587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tersandung.md",
+      "title": "Putri Duyung dan Insiden Sandungan Filosofis di Pinggir Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.138541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tidur.md",
+      "title": "Putri Duyung yang Tidak Bisa Tidur",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.139069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-toko-buku-loak.md",
+      "title": "Putri Duyung yang Tersesat di Toko Buku Loak",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.139564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-tokoh-figuran.md",
+      "title": "Putri Duyung di Balik Kasus Tukang Parkir Pelupa",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.140072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Aplikasi Kencan dan Putri Duyung yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.140583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-traktiran.md",
+      "title": "Traktiran yang Tenggelam di Jalan Menuju Laut",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.140583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-traktor.md",
+      "title": "Putri Duyung di Ladang Jagung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.141590+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-trenggiling.md",
+      "title": "Seekor Trenggiling dan Sebuah Koper Penuh Sisik",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.141590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-tulisan-sandi.md",
+      "title": "Putri Duyung yang Tersesat di Laut Kode",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.142794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-turis-dari-planet-lain.md",
+      "title": "Putri Duyung dan Turis Antarplanet di Pantai Pasir Emas",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.143841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-udara-pegunungan.md",
+      "title": "Legenda Putri Duyung di Pegunungan Alpen",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.144844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-ukiran-tangan.md",
+      "title": "Misteri Renyah di Bengkel Ukiran",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.145877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-vampir.md",
+      "title": "Simposium Kecil di Tepian Danau Darah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.145877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-vitamin-C.md",
+      "title": "Putri Duyung, Vitamin C, dan Konspirasi Laut Asin",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.146873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-waktu.md",
+      "title": "Kronologi Terbalik di Pantai Putri Duyung",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.147477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "putri-duyung-warung-pojok.md",
+      "title": "Kisah Putri Duyung dan Warung Pojok",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.147976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Festival Mitos Musiman",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.148475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-wisata-alam.md",
+      "title": "Liburan Ekowisata dan Putri Duyung yang (Ternyata) Punya Sertifikasi Pemandu Wisata",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.148475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-wisata-kota.md",
+      "title": "Putri Duyung dan Wisata Kota yang Berujung Kacau",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.148475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-zebra.md",
+      "title": "Kafe Pinggir Pantai dan Polemik Zebra Basah",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.149883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "putri-duyung-zombie.md",
+      "title": "Ketika Putri Duyung Bosan dengan Zombie di Pantai",
+      "path": "chatgpt/benda/Putri Duyung/putri-duyung-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:39.149883+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1819,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1819,
+  "lastUpdated": "2025-05-09T03:23:33.285035+00:00"
+}

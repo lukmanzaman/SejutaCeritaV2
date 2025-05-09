@@ -1,0 +1,3512 @@
+{
+  "name": "Rawa yang Seram",
+  "path": "chatgpt/benda/Rawa yang Seram",
+  "files": [
+    {
+      "name": "rawa-yang-seram-Ayam.md",
+      "title": "Misteri Rawa Ayam dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.523107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Balon-Udara.md",
+      "title": "Balon Udara di Atas Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.524481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas yang Tersesat di Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.524481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Bantal-Guling.md",
+      "title": "Misteri Rawa dan Bantal Guling yang Hanya Muncul Saat Hujan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.525853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Batu-Bata.md",
+      "title": "Misteri Batu Bata di Rawa Bercanda",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.525853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Bawang-Putih.md",
+      "title": "Misteri Rawa dan Bawang Putih yang Menggoda",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.525853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Bebek.md",
+      "title": "Misteri di Rawa Bebek yang Terlalu Paham Etika",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.527278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Beras.md",
+      "title": "Misteri Beras di Tengah Rawa yang Lembab",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.527278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Botol-Kaca.md",
+      "title": "Misteri Botol Kaca dan Rawa yang Ikut Menilai",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.527278+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Buku-Catatan.md",
+      "title": "Misteri Rawa dan Buku Catatan yang Tak Sengaja Jadi Penting",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.528679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Bunga-Mawar.md",
+      "title": "Misteri Rawa Mawar yang Tidak Pernah Tumbuh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.528679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Cendol.md",
+      "title": "Misteri Rawa dan Rahasia Cendol Tempurung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.528679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Cermin.md",
+      "title": "Keajaiban Rawa dan Cermin yang Tidak Nyaman",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.530022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Cokelat-Batangan.md",
+      "title": "Konspirasi Rawa Cokelat dan Misteri Aroma Kakao",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.530022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Daftar-belanja.md",
+      "title": "Petualangan Daftar Belanja di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.530022+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.531188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Donat.md",
+      "title": "Misteri Rawa Donat yang Menggelikan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.531188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Drama-Radio.md",
+      "title": "Drama Rawa dan Rahasia Siaran Tengah Malam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.532589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Ember-air.md",
+      "title": "Petualangan Ember dan Misteri di Rawa Lembap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.532589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Gamelan.md",
+      "title": "Orkestra di Tengah Rawa yang Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.532589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Gelas.md",
+      "title": "Misteri Rawa Seram dan Gelas yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.533993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Gudang.md",
+      "title": "Misteri Gudang dan Rawa yang Tidak Begitu Pintar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.533993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Halaman-rumah.md",
+      "title": "Misteri Rawa di Balik Pagar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.535396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Ikan-tuna.md",
+      "title": "Misteri Tuna dan Rawa yang Terlalu Serius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.535396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Jalan-Setapak.md",
+      "title": "Misteri Rawa dan Jalan Setapak yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.535396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Jam-Dinding.md",
+      "title": "Jam Dinding Misterius di Tengah Rawa Berkabut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.536856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Jendela.md",
+      "title": "Misteri Banjir Kopi di Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.536856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Jeruk.md",
+      "title": "Misteri Rawa Jeruk dan Bau Tak Terjelaskan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.536856+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Kacang.md",
+      "title": "Misteri Kacang di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.538252+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Kalkulator.md",
+      "title": "Misteri Rawa dan Kalkulator yang Menghitung Segalanya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.538252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kambing.md",
+      "title": "Misteri Kambing di Rawa Ranting Patah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.538252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kasur.md",
+      "title": "Misteri Kasur Berlumut di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.539632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kebun-binatang.md",
+      "title": "Misteri Rawa dan Kebun Binatang yang Terlalu Cerdas untuk Ukurannya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.539632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Keju.md",
+      "title": "Misteri Keju yang Meleleh di Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.541059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Rawa Terkutuk di Desa Lempung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.541059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kentang-Goreng.md",
+      "title": "Misteri Rawa dan Kentang Goreng Terakhir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.541059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kerajinan-tangan.md",
+      "title": "Misteri Rawa dan Klub Kerajinan Tangan Paling Nyeleneh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.542476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Keranjang.md",
+      "title": "Misteri Keranjang dan Rawa yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.542476+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Kereta-Api.md",
+      "title": "Misteri Kereta Api dan Rawa Tiga Warna",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.542476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kertas.md",
+      "title": "Misteri Rawa dan Kertas yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.543884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Kipas-Angin.md",
+      "title": "Kematian di Tengah Rawa dan Kipas Angin yang Menyelamatkan Hari",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.543884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kopi-Bubuk.md",
+      "title": "Misteri Kopi Bubuk dan Rawa yang Tak Bersahabat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.544883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Korek-Api.md",
+      "title": "Misteri Rawa dan Korek Api yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.544883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kue-lebaran.md",
+      "title": "Petualangan Kue Lebaran di Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.545884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Kunci-Gembok.md",
+      "title": "Misteri Rawa dan Kunci Gembok yang Tak Pernah Membuka Apa-apa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.545884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Lampu-Minyak.md",
+      "title": "Misteri Lampu Minyak di Rawa Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.546883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Lem-Uhu.md",
+      "title": "Misteri Rawa dan Lem Uhu yang Melekat di Hati",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.546883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Lilin.md",
+      "title": "Misteri Lilin dan Rawa yang Menyesatkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.547884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Lonceng.md",
+      "title": "Lonceng Misterius di Tengah Rawa yang Tak Ramah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.547884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Madu-Murni.md",
+      "title": "Misteri Rawa Lebah dan Konspirasi Madu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.548884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Mainan-Anak-anak.md",
+      "title": "Misteri Rawa Mainan dan Klub Kolektor Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.548884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Mangga.md",
+      "title": "Misteri Mangga Rawa Gulana",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.548884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Meja.md",
+      "title": "Misteri Meja di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.549885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Menu-sarapan.md",
+      "title": "Rawa Mengerikan dan Omelet yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.550884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Mie-Instan.md",
+      "title": "Misteri Kelezatan di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.550884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Nanas-Kaleng.md",
+      "title": "Misteri Rawa Seram dan Klub Pecinta Nanas Kaleng",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.551885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Nyamuk.md",
+      "title": "Rawa dan Nyamuk serta Konspirasi dari Balik Layar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.551885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Obeng.md",
+      "title": "Misteri Rawa dan Obeng yang Aneh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.552884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Oreo.md",
+      "title": "Misteri Rawa dan Paket Oreo yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.552884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Pakan-Ternak.md",
+      "title": "Misteri Rawa dan Bisnis Pakan Ternak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.553886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Paku.md",
+      "title": "Misteri Rawa Paku yang Terlalu Banyak Bertanya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.553886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Panci.md",
+      "title": "Panci Misterius dan Rawa yang Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.554886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Patung.md",
+      "title": "Misteri Rawa dan Patung Penunggu yang Tidak Pernah Tersenyum",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.554886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Pelelangan.md",
+      "title": "Misteri Rawa dan Lelang yang Tak Pernah Berakhir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.555886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Permen-Karet.md",
+      "title": "Rawa Permen Karet dan Misteri yang Menggelikan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.555886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Piring.md",
+      "title": "Rawa Misterius dan Piring yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.556885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Pisang.md",
+      "title": "Misteri Pisang Rawa Kecokelatan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.556885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Pohon-kelapa.md",
+      "title": "Misteri Rawa Kelapa dan Rahasia Pahit",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.557886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Roti-Bakar.md",
+      "title": "Misteri Roti Bakar dan Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.557886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Roti-Tawar.md",
+      "title": "Misteri Rawa dan Roti Tawar yang Terlalu Serius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.558886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sabun.md",
+      "title": "Sabun dan Rawa Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.558886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit di Rawa Miring",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.558886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Sapi.md",
+      "title": "Misteri Sapi dan Rawa yang Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.559887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Sapu-Lidi.md",
+      "title": "Misteri Rawa Rumpun dan Sapu Lidi Legendaris",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.560887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Selai-Kacang.md",
+      "title": "Misteri Rawa dan Selai Kacang: Sebuah Legenda yang Terkacang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.560887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Selang-Air.md",
+      "title": "Rawa Misterius dan Selang Air yang Tidak Pernah Bocor",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.561887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Semangka.md",
+      "title": "Misteri Rawa dan Semangka yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.561887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sendok-garpu.md",
+      "title": "Sendok Garpu dan Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.562888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sepatu.md",
+      "title": "Sepatu di Rawa Kaleng-Kaleng",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.562888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Setrika.md",
+      "title": "Misteri Setrika di Rawa Berbau Lembab",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.562888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Sikat-Gigi.md",
+      "title": "Perjalanan Misterius ke Rawa Berbau Pasta Gigi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.563887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sisir.md",
+      "title": "Misteri Sisir di Rawa Lantai 3",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.564888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sofa.md",
+      "title": "Sofa di Tengah Rawa dan Misteri Bau Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.564888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sosis.md",
+      "title": "Misteri Sosis Rawa dan Klub Pecinta Cemilan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.565889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Sprei.md",
+      "title": "Misteri Rawa dan Sprei yang Membingungkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.565889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Susu-Kaleng.md",
+      "title": "Misteri Rawa Susu dan Kaleng Terlarang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.566888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Tanaman-hias.md",
+      "title": "Misteri Rawa Dan Anggrek Paling Mencurigakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.566888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Misteri Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.567888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Teh-Hijau.md",
+      "title": "Rahasia Teh Hijau dan Misteri Rawa Berkabut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.567888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Rawa Cacing Tertawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.568888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Tempe-Bacem.md",
+      "title": "Misteri Tempe Bacem di Rawa Rumpun Lendir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.568888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Terompet.md",
+      "title": "Rahasia Rawa dan Terompet Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.568888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.570267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Uang-receh.md",
+      "title": "Di Balik Rawa Receh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.570267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-Udang-Goreng.md",
+      "title": "Misteri Udang Goreng di Rawa Glimbor",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.571268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Wortel.md",
+      "title": "Misteri Rawa dan Konspirasi Wortel",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.571268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-Yoghurt.md",
+      "title": "Misteri Rawa Yoghurt yang Terlupakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.572267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-action-figure.md",
+      "title": "Misteri Rawa dan Koleksi Rahasia Pak Dodo",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.572267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-akrobat.md",
+      "title": "Akrobat yang Terjebak di Rawa Berhitung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.573267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-akuarium.md",
+      "title": "Rawa yang Seram dan Akuarium Penuh Ambisi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.573267+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-album-foto.md",
+      "title": "Misteri Album Foto di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.574267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-alien-miskroskopis.md",
+      "title": "Misteri di Rawa Beraroma Sabun Cuci Piring",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.574267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-alternatif-dari-internet.md",
+      "title": "Rawa dan Revolusi Dunia Digital yang Tidak Digital",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.575268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-alun-alun.md",
+      "title": "Rahasia Bau Rawa dan Kompetisi Tari Alun-Alun",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.575268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-alur-cerita.md",
+      "title": "Misteri Kunjungan Pak Darto ke Rawa Tanpa Nama",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.576269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-anggota-DPR.md",
+      "title": "Rapat Rahasia di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.576269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-angin-ribut.md",
+      "title": "Misteri Rawa Rintih dan Angin Ribut yang Bersuara",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.577268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-angin.md",
+      "title": "Misteri Angin yang Selalu Kiri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.577268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-anjing-laut.md",
+      "title": "Misteri Rawa Beraroma Ikan Laut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.578269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-arsip-digital.md",
+      "title": "Misteri Arsip Digital dan Rawa Tersesat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.578269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-arsip-rahasia.md",
+      "title": "Misteri Rawa dan Arsip yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.579269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-asam-cuka.md",
+      "title": "Misteri Rawa Asam Cuka",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.579269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-asuransi-yang-tidak-umum.md",
+      "title": "Misteri Rawa dan Polis Asuransi Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.580270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-audisi-superhero.md",
+      "title": "Rawa Rahasia dan Kompetisi Superhero yang Mengocok Perut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.580270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-awan-mendung.md",
+      "title": "Misteri Rawa dan Awan Mendung yang Selalu Lupa Janji",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.581270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ayam-goreng.md",
+      "title": "Misteri Rawa Malam dan Insiden Ayam Goreng",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.581270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-badai-salju.md",
+      "title": "Rawa Terlantar dan Salju yang Merasa Salah Alamat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.582269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bajak-laut.md",
+      "title": "Petualangan Bajak Laut dan Rawa Berbau Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.582269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-baju-baru.md",
+      "title": "Fenomena Baju Baru yang Tidak Cocok untuk Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.583270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-baju-bekas.md",
+      "title": "Misteri Rawa dan Revolusi Baju Bekas",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.583270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-baju-hazmat.md",
+      "title": "Misteri Rawa Hazmat dan Kompetisi Sup Terbaik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.584269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-bakso.md",
+      "title": "Bakso Rahasia di Rawa Tukang Ketuk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.584269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-balsem-gosok.md",
+      "title": "Misteri Balsem Gosok di Rawa Lendir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.585270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-banjir.md",
+      "title": "Operasi Penyelamatan di Rawa Seram yang Nyaris Sukses",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.585270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Misteri Rawa dan Sendok Tempel Magnetik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.586271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-barang-retro.md",
+      "title": "Misteri Rawa dan Mesin Tik Antik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.586271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-barang-teraneh-yang-dijual-online.md",
+      "title": "Keajaiban Rawa dan Jual Beli Online",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.587270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bayangan.md",
+      "title": "Misteri Bayangan di Rawa Lendir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.587270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bedak-talkum.md",
+      "title": "Misteri Bedak Talkum di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.588270+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-bekal-makanan.md",
+      "title": "Piknik Terlalu Dekat dengan Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.588270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bekal-piknik.md",
+      "title": "Piknik di Tengah Rawa yang Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.589271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-belalang.md",
+      "title": "Misteri Rawa dan Konferensi Belalang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.589271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-belanja-bulanan.md",
+      "title": "Ketika Rawa Menjadi Bagian dari Belanja Bulanan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.590271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Rawa dan Lubang Supermasif di Langit",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.590271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-berenang.md",
+      "title": "Klub Renang Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.591272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-berita-dunia.md",
+      "title": "Rawa Berita dan Konspirasi Lumpur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.591272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-berjalan-mundur.md",
+      "title": "Misteri Rawa Mundur yang Aneh Sekali",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.592272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-berkedip.md",
+      "title": "Misteri Rawa Berkedip dan Revolusi Lampu Senter",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.592272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-berkemah.md",
+      "title": "Perkemahan Rawa dan Rahasia Senter Ajaib yang Tidak Ajaib",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.593271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-berkeringat.md",
+      "title": "Misteri Rawa Berkeringat dan Rahasia di Balik Jaring Lintah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.593271+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-berlari.md",
+      "title": "Rahasia Sepatu Lari di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.594273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bernyanyi.md",
+      "title": "Konser Fantasi di Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.594273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bersih-bersih-mingguan.md",
+      "title": "Rawa Bersih dan Misteri Mingguan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.595272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bersin.md",
+      "title": "Misteri Bersin di Rawa Lembab",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.595272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-beruang.md",
+      "title": "Petualangan Beruang dan Rawa yang Tak Berarti Tapi Penuh Makna",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.596273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bicara-cepat.md",
+      "title": "Misteri di Rawa Cepak-Cepik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.596273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bintang-jatuh.md",
+      "title": "Misteri Rawa yang Sangat Tidak Membutuhkan Kecerdasan Tinggi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.596273+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-bintang-laut.md",
+      "title": "Misteri Rawa dengan Aroma Krim Keju",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.597502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-biografi.md",
+      "title": "Biografi Orang yang Mengklaim Bisa Bicara dengan Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.597502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bioluminescence.md",
+      "title": "Misteri Lentera Rawa yang Terlalu Ramah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.598505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-biskuit.md",
+      "title": "Misteri Rawa Lezat dan Biskuit yang Mengundang Tanya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.598505+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-bisnis-kripto-abal-abal.md",
+      "title": "Rawa Seram dan Token Tanpa Masa Depan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.599508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-bola-plastik.md",
+      "title": "Misteri Bola Plastik dan Rawa yang Hampir Tidak Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.599508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bonus-pembelian.md",
+      "title": "Bonus Pembelian di Rawa Menyeramkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.600511+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-buah-ara.md",
+      "title": "Misteri Buah Ara dan Rawa yang Tak Pernah Kering",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.601516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-buah-labu.md",
+      "title": "Labu Misterius di Rawa Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.601516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-buah-segar.md",
+      "title": "Misteri Buah-Buahan di Rawa Suram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.601516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-budaya-amerika-americana.md",
+      "title": "Misteri Rawa Lintah yang Berlistrik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.602519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-budaya-jepang.md",
+      "title": "Misteri Kappa yang Terjebak Rutinitas Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.603521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-budaya-mesir-kuno.md",
+      "title": "Misteri Amuba Firaun di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.604523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Lumpur dan Tablet Hilang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.604523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-budaya-viking.md",
+      "title": "Rawa Misterius dan Kompetisi Helm Viking",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.605693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Bertahan Hidup di Rawa Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.605693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-bulan-purnama.md",
+      "title": "Rawa Pening dan Misteri Bulan Purnama",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.606698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-burung-bangau.md",
+      "title": "Misteri Rawa dan Burung Bangau yang Berbisik Dalam Diam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.606698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-burung-merak.md",
+      "title": "Misteri Rawa dan Burung Merak yang Terlalu Dramatis",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.607701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-burung-merpati-pos.md",
+      "title": "Misteri Surat di Balik Rawa Gloommoor",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.607701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-burung-pemakan-bangkai.md",
+      "title": "Misteri Burung Pemakan Bangkai dan Rawa yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.608703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-burung-unta.md",
+      "title": "Burung Unta dan Misteri Rawa Berkabut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.608703+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-cabai.md",
+      "title": "Misteri Cabai Api di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.609706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-catatan-kecil.md",
+      "title": "Misteri Catatan di Rawa Saripori",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.609706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-cegukan.md",
+      "title": "Misteri Rawa dan Cegukan yang Tak Henti-Henti",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.610709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Konyol di Rawa Berbau Cincin",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.611727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-cerita-pendek.md",
+      "title": "Misteri Rawa Penuh Janji",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.611727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-cerobong-asap.md",
+      "title": "Misteri Cerobong Asap di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.612799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-daging-sapi-wagyu-termahal.md",
+      "title": "Rawa Wagyu dan Mimpi Basah Para Kulineris",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.612799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-danau.md",
+      "title": "Misteri Rawa dan Danau yang Tidak Saling Sapa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.612799+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-daur-ulang.md",
+      "title": "Ekspedisi Rawa Seram dalam Misi Daur Ulang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.614276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-desain-font.md",
+      "title": "Misteri Rawa Helvetica",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.614276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-desain-logo.md",
+      "title": "Misteri Logo Rawa Lembab",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.614276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.615725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-donasisumbangan.md",
+      "title": "Sumbangan Misterius di Rawa Bergemeretak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.615725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-dosen-filsafat.md",
+      "title": "Rawa Seram dan Seminar yang Tak Pernah Usai",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.615725+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-drama-berseri.md",
+      "title": "Rawa Misterius dan Klub Drama Penuh Kesialan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.617216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-drama-sekolah.md",
+      "title": "Rawa Misterius dan Klub Teater yang Hampir Tenggelam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.617216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-drum-alat-musik.md",
+      "title": "Misteri Rawa Berdentum",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.617216+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-ekonomi-global.md",
+      "title": "Rawa Seram dan Kekuatan Tak Terlihat di Pasar Saham Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.618680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ensiklopedia.md",
+      "title": "Misteri Rawa dan Ensiklopedia Paling Tak Berguna di Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.618680+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-es-krim.md",
+      "title": "Misteri Rawa dan Es Krim Terlarang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.618680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-es-teh.md",
+      "title": "Strategi Es Teh di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.620150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-etalase-toko.md",
+      "title": "Misteri Etalase di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.620150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-fairytaledongeng.md",
+      "title": "Rawa Misterius dan Peri dengan Jadwal Sibuk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.620150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-fans-club.md",
+      "title": "Klub Penggemar Rawa dan Misteri Lendir Hijau",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.621638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-fenomena-pasang-surut.md",
+      "title": "Misteri Rawa Pasang Surut dan Senter Cahaya Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.621638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-film-berbiaya-murah.md",
+      "title": "Keajaiban Rawa dan Film Horor Termurah dalam Sejarah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.623087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-film-kartun.md",
+      "title": "Petualangan Studio Kartun di Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.623087+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-firaun-mesir.md",
+      "title": "Misteri Rawa dan Firaun yang Tersesat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.623087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-fosil.md",
+      "title": "Misteri Fosil Rawa dan Sains yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.624548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-funitur-jenis-baru.md",
+      "title": "Misteri Sofa yang Menolak Tenggelam di Rawa Lunak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.624548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-galaksi-bintang.md",
+      "title": "Misteri Rawa yang Terkoneksi dengan Langit Bintang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.625565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-game-komputer.md",
+      "title": "Kompetisi Game di Tengah Rawa Berduri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.625565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gang-kecil.md",
+      "title": "Misteri Rawa dan Gang yang Terlalu Sempit untuk Dilewati",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.626826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-garam-himalaya.md",
+      "title": "Rencana Rahasia di Balik Rawa Garam Himalaya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.626826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gas-mulia.md",
+      "title": "Misteri Gas Mulia di Tengah Rawa Buram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.626826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gaun-malam.md",
+      "title": "Rawa Seram dan Gaun Malam yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.628042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gaya-hidup-alternatif.md",
+      "title": "Petualangan Veganisme di Tengah Rawa Menggigilkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.628042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gaya-potongan-rambut.md",
+      "title": "Misteri Tukang Cukur di Pinggir Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.629305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gedung-bertingkat.md",
+      "title": "Misteri Rawa Blubuk dan Gedung Pencakar Langit",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.629305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gelembung-sabun.md",
+      "title": "Misteri Gelembung Sabun di Rawa Gloomwood",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.630328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-geografi.md",
+      "title": "Misteri Topografi Rawa Belakang Rumah Pak Zulkarnain",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.630328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gerakan-lambat.md",
+      "title": "Misteri Lambat di Tengah Rawa yang Licin",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.631563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gerhana-bulan.md",
+      "title": "Malam Penuh Kekacauan di Rawa Lembab",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.631563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gerimis.md",
+      "title": "Klub Eksklusif Rawa Gerimis",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.631563+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gitar.md",
+      "title": "Gitar, Rawa, dan Misteri Cinta yang Tidak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.633020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-golf-atau-olahraga-mahal-lain.md",
+      "title": "Turnamen Golf Rawa dan Misteri Sepatu Berlumpur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.633020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-gosip-selebriti.md",
+      "title": "Rahasia Rawa dan Rahasia Hollywood",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.633020+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-gunung-berapi.md",
+      "title": "Misteri Rawa Panas dan Gunung Berapi yang Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.634480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-halilintar.md",
+      "title": "Petualangan Klub Peneliti Rawa dan Kelebihan Sambaran Petir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.634480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-halte-bus.md",
+      "title": "Halte Bus dan Misteri Rawa Penuh Janji",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.635511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-hantu.md",
+      "title": "Misteri Rawa Gumpal dan Klub Hantu yang Kekurangan Anggota",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.635511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-harapan.md",
+      "title": "Di Tengah Rawa Tanpa Nama",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.636753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-harmonika.md",
+      "title": "Misteri Nada Sumbang di Rawa Menggerutu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.636753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-harta-karun.md",
+      "title": "Rawa Seram dan Misteri Koin Emas yang Terlalu Romantis",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.636753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-helm.md",
+      "title": "Rawa Misterius dan Helm yang Terlalu Pintar untuk Ukurannya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.638212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-hewan-purba.md",
+      "title": "Rawa Misterius dan Klub Penggemar Dinosaurus",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.638212+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-hujan-es.md",
+      "title": "Rawa Seram dan Bulir Es yang Jatuh dari Langit",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.638212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-hukum-fisika.md",
+      "title": "Rawa dan Hukum Archimedes yang Menolak Berkompromi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.639689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-huruf-huruf-baru-di-alfabet.md",
+      "title": "Misteri Rawa Seram dan Huruf-Huruf yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.639689+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-hutan-lebat.md",
+      "title": "Misteri Rawa dan Klub Petualang Paling Tidak Efisien",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.640743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-hutan-yang-lebat.md",
+      "title": "Misteri Pemandu Wisata Berkaki Tiga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.640743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ikan-asin.md",
+      "title": "Misteri Rawa dan Ikan Asin yang Terlalu Serius untuk Ukurannya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.640743+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-ikan-hias.md",
+      "title": "Misteri Rawa dan Ikan Neon Bersepatu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.642001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ikan-hiu.md",
+      "title": "Misteri Rawa Ganjil dan Hiu yang Terjebak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.642001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-ikan-mas.md",
+      "title": "Rawa yang Mengadakan Seminar dan Ikan Mas yang Melupakan Nama Sendiri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.642001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-isi-dompet.md",
+      "title": "Misteri Dompet di Rawa Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.643492+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-isi-kulkas.md",
+      "title": "Misteri Di Balik Rawa dan Kulkas yang Tak Pernah Kosong",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.643492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-isyarat-tangan.md",
+      "title": "Misteri Rawa dan Klub Rahasia Isyarat Tangan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.644514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-iuran-warga.md",
+      "title": "Rawa Itu Menuntut Pajak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.644514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-jalan-buntu.md",
+      "title": "Rawa Misterius dan Jalan Buntu yang Ternyata Ramai",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.645801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-jasa-pencucian.md",
+      "title": "Bisnis Cuci Bersih di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.645801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-jejak-kaki.md",
+      "title": "Misteri Rawa Beraroma Vanila",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.645801+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-joged-dangdut.md",
+      "title": "Joged Dangdut di Tengah Rawa yang Tidak Begitu Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.647296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-junk-food.md",
+      "title": "Misteri Junk Food di Rawa Kelepek",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.647296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kabut-tebal.md",
+      "title": "Misteri Kabut dan Rawa: Klub Pecinta Teori Konspirasi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.647296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kacamata-baca.md",
+      "title": "Misteri Rawa dan Kacamata yang Membingungkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.648764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kacamata.md",
+      "title": "Misteri Rawa Berkabut dan Kacamata Anti-Siluman",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.648764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kaligrafi.md",
+      "title": "Misteri Rawa Tinta yang Tidak Pernah Kering",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.648764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kamus.md",
+      "title": "Rahasia Kamus Rawa Hijau",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.650255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kantin-sekolah.md",
+      "title": "Misteri Rawa dan Sup Hari Senin",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.650255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kantong-baju.md",
+      "title": "Misteri Kantong Baju di Rawa Paling Tak Masuk Akal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.651748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kapal-karam.md",
+      "title": "Misteri Karamnya Kapal Rawa Garut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.651748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kapal-pesiar.md",
+      "title": "Petualangan Kapal Pesiar yang Terjebak di Rawa Bising",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.651748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kapal-selam.md",
+      "title": "Misteri Rawa Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.653250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-karakter-NPC.md",
+      "title": "Misteri Rawa dan Para NPC yang Sangat Serius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.653250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kaset-pita.md",
+      "title": "Misteri Kaset Pita di Tengah Rawa Kelabu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.653250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-keadaan-distopia.md",
+      "title": "Harapan Terkubur di Rawa Warah-Warih",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.654752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-keadaan-utopia.md",
+      "title": "Rawa Bahagia dan Kecemasan yang Terorganisir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.654752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kebahagiaan.md",
+      "title": "Rahasia Rawa Bahagia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.655753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kebijakan-pajak-baru.md",
+      "title": "Rawa Pajak dan Misteri Tumpukan Lumpur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.655753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kebingungan.md",
+      "title": "Misteri Rawa yang Lebih Bingung dari yang Seharusnya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.656753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kebosanan.md",
+      "title": "Strategi Bertahan Hidup di Rawa yang Membosankan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.656753+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kebun-sayur.md",
+      "title": "Misteri Rawa dan Ambisi Seledri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.657753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kecambah.md",
+      "title": "Misteri Kecambah yang Tak Masuk Akal di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.657753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kedinginan.md",
+      "title": "Misteri Rawa Dingin dan Klub Pecinta Sandwich Malam Hari",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.658754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kegalauan.md",
+      "title": "Misteri Rawa yang Terlalu Penuh dengan Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.658754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kegiatan-merambah-pantai.md",
+      "title": "Misteri Rawa Seram dan Perburuan Pantai Paling Ambisius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.660139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kehabisan-persediaan.md",
+      "title": "Panduan Bertahan Hidup di Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.661151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kehausan.md",
+      "title": "Misteri Rawa dan Kehausan Abadi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.661151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kehidupan-santai.md",
+      "title": "Klub Santai Rawa Kalem",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.661151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kekenyangan.md",
+      "title": "Rahasia Rawa, Perut Lapar, dan Seekor Kodok yang Menghakimi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.662159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kelaparan.md",
+      "title": "Rawa Lapar dan Misteri Katering Kampung Lembek",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.662159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kelelawar.md",
+      "title": "Misteri Rawa yang Menolak Tenang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.663265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kelomanghermit-crab.md",
+      "title": "Misteri Rawa dan Kelomang yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.663265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kendang-alat-musik.md",
+      "title": "Kendang Misterius di Rawa Gulagah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.664275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kepanasan.md",
+      "title": "Misteri Ikan Lele dan Rawa Pemanas Abadi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.664275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kepiting.md",
+      "title": "Kepiting-Kepiting Filosofis di Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.665284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Rahasia Kerang yang Menghuni Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.665284+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-keripik.md",
+      "title": "Misteri Besar Keripik Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.666294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kerupuk.md",
+      "title": "Misteri Rawa Kerupuk dan Klub Petualang yang Malang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.666294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kesepian.md",
+      "title": "Kebijakan Rawa dan Konsultan Ekosistem yang Janggal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.667395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kisah-petualangan.md",
+      "title": "Petualangan Kebetulan dan Rawa yang Menolak Didekati",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.667395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kliping-berita.md",
+      "title": "Rawa Rahasia dan Kliping Berita yang Tidak Relevan Sama Sekali",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.668406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-koboi.md",
+      "title": "Koboi, Rawa, dan Sebotol Saus Pedas Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.668406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-koleksi-perangko.md",
+      "title": "Misteri Rawa dan Perangko Bermotif Katak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.669414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kombinasi-warna.md",
+      "title": "Misteri Warna-Warni di Rawa Wono Luntur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.669414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-komputer-kuantum.md",
+      "title": "Misteri Sains di Rawa Nyamuk Besar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.669414+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kopi-instan.md",
+      "title": "Misteri Aroma Kopi di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.670422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kosmetik.md",
+      "title": "Rawa Glamour dan Rahasia Bedak Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.670422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kota-bawah-tanah.md",
+      "title": "Misteri Rawa Seram dan Kota Bawah Tanah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.671445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kriteria-barang-mewah.md",
+      "title": "Rawa Bergaya dan Kriteria Emas Kemewahan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.672448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kuda-terbang.md",
+      "title": "Kuda Terbang di Tengah Rawa Ketidakpastian",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.672448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kuliner-ekstrim.md",
+      "title": "Petualangan Chef di Rawa Tumis Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.672448+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-kunang-kunang.md",
+      "title": "Misteri Cahaya di Rawa Nyamuk Merah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.673452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kura-kura.md",
+      "title": "Misteri Rawa dan Kura-Kura yang Suka Mencatat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.673452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-kursi-yg-nyaman.md",
+      "title": "Kursi Kenyamanan di Tengah Rawa Menyebalkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.674455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lagu-pengantar-tidur.md",
+      "title": "Misteri Nyanyian Ajaib di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.674455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lampu-hemat-energi.md",
+      "title": "Misteri Rawa Hemat Energi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.675488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lapangan-kosong.md",
+      "title": "Misteri Rawa dan Lapangan Tak Berujung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.675488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lauk-pauk.md",
+      "title": "Misteri Menu Spesial di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.676494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-laut-dalam.md",
+      "title": "Misteri Kecoa Raksasa dan Rahasia Lumpur Biru",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.676494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lelucon.md",
+      "title": "Misteri Lelucon yang Terbenam di Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.677498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lemari-besi.md",
+      "title": "Misteri Lemari Besi di Tengah Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.677498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-libur-panjang.md",
+      "title": "Libur Panjang di Hotel Misterius Rawa Bergoyang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.677498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lorong-bawah-tanah.md",
+      "title": "Misteri Rawa Berdesis dan Lorong Tanpa Akhir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.678502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-lukisan-abstrak.md",
+      "title": "Misteri Rawa dan Galeri Seni",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.678502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-lukisan-gua.md",
+      "title": "Misteri Rawa dan Lukisan Gua yang Tidak Sengaja Memecahkan Masalah Pajak Lokal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.679506+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-lumba-lumba.md",
+      "title": "Misteri Rawa dan Lumba-Lumba yang Salah Lokasi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.679506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-lupa.md",
+      "title": "Misteri Rawa Lupa dan Kalender yang Selalu Salah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.680513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-makan.md",
+      "title": "Misteri Rawa Menuju Cita Rasa Baru",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.680513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-makanan-fermentasi.md",
+      "title": "Misteri Rawa Fermentasi dan Kompetisi Kuliner Paling Aneh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.681517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-mandi.md",
+      "title": "Mandi di Rawa dan Misteri Sabun yang Tak Terlihat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.681517+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-manusia-masa-depan.md",
+      "title": "Rawa yang Menolak Masa Depan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.682520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-manusia-purba.md",
+      "title": "Rawa Bergemuruh dan Misteri Manusia Purba",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.682520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-marketing.md",
+      "title": "Strategi Marketing di Tengah Rawa yang Mengerikan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.683525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-martabak.md",
+      "title": "Rawa Seram dan Misi Martabak Malam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.683525+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-mata-uang-kuno.md",
+      "title": "Misteri Rawa dan Uang Kuno",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.684532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-matahari-terbenam.md",
+      "title": "Rencana Bisnis Rawa Suram di Kala Senja",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.684532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-matahari-terbit.md",
+      "title": "Rawa Misterius dan Matahari yang Terlalu Tepat Waktu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.685536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-matematika.md",
+      "title": "Rawa Berbisik dan Persamaan Tak Terbukti",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.685536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-memasak.md",
+      "title": "Resep Rahasia Rawa Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.685536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-membaca-terbalik.md",
+      "title": "Rawa Suram dan Seni Membaca Terbalik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.686558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-membaca.md",
+      "title": "Perpustakaan Terapung di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.686558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mengantuk.md",
+      "title": "Misteri Mengantuk di Rawa Lelah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.687563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mengetik.md",
+      "title": "Misteri Rawa dan Mesin Ketik yang Tak Henti Berbunyi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.687563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-menguap-ngantuk.md",
+      "title": "Misteri Rawa Ngantuk dan Masyarakat Anti-Tidur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.688570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mental-baja.md",
+      "title": "Misteri di Rawa Lelah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.688570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mikroskop.md",
+      "title": "Misteri Rawa Bergoyang dan Mikroskop yang Sungguh Tidak Beruntung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.689574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mimpi-buruk.md",
+      "title": "Rawa Maaf-Meminta dan Kegilaan Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.689574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-mimpi.md",
+      "title": "Rahasia Rawa dan Mimpi yang Menyesatkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.690579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-miniatur-hewan-plastik.md",
+      "title": "Misteri Rawa dan Koleksi Miniatur yang Tak Terkalahkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.690579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-minuman-non-alkohol.md",
+      "title": "Misteri Rawa dan Lemonade Abadi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.691624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-minuman-soda.md",
+      "title": "Misteri Soda Rawa dan Penduduk Desa yang Haus",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.691624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-minyak-angin.md",
+      "title": "Misteri Rawa Minyak Angin: Sebuah Penemuan Luar Biasa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.691624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-monitor-CRT-hitam-putih.md",
+      "title": "Rawa Itu Memiliki Siaran",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.692631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-msg-monosodium-glutamat.md",
+      "title": "Misteri Gurih di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.692631+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-mumi-mesir.md",
+      "title": "Misteri Rawa dan Mumi yang Tersesat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.693635+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-musik-instrumental.md",
+      "title": "Konser di Tengah Rawa yang Tidak Bersahabat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.693635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-musim-gugur.md",
+      "title": "Musim Gugur dan Rawa yang Menakutkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.694638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-nada-musik.md",
+      "title": "Konser Kecemasan di Tengah Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.694638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-nafsu-makan.md",
+      "title": "Makan Malam di Rawa Pengunyah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.694638+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-nasi.md",
+      "title": "Misteri Rawa dan Nasi yang Tak Pernah Jadi Bubur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.695642+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-naskah-kuno.md",
+      "title": "Misteri Rawa dan Naskah yang Mengubah Takdir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.696645+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-nelayan.md",
+      "title": "Misteri Rawa dan Nelayan yang Terlalu Banyak Tahu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.696645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-nostalgia.md",
+      "title": "Kenangan Masa Lalu yang Tersesat di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.697648+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-novel-klasik.md",
+      "title": "Misteri Rawa dan Novel yang Tak Pernah Ditulis",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.697648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-obat-batuk-sirup.md",
+      "title": "Misteri Sirup Batuk di Rawa Berdahak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.698671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-obat-nyamuk.md",
+      "title": "Obat Nyamuk dan Misteri Rawa Berdengung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.698671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-olahraga-tinju.md",
+      "title": "Tinju di Tengah Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.698671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-otak-yang-cerdas.md",
+      "title": "Di Balik Misteri Rawa Penuh Lintah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.699699+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Lomba Lari Kura-Kura di Tengah Rawa Sunyi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.699699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-papan-reklame.md",
+      "title": "Misteri Papan Reklame di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.700734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-paracetamol.md",
+      "title": "Misteri Rawa dan Paracetamol yang Tak Pernah Disangka",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.700734+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pasar-tradisional.md",
+      "title": "Misteri Rawa dan Pasar yang Tidak Pernah Sepi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.701783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pedang-plastik.md",
+      "title": "Rawa Seram dan Pedang Plastik yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.701783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pejalan-kaki.md",
+      "title": "Rahasia Sepatu yang Terus Basah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.702811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pelangi-sore.md",
+      "title": "Misteri Rawa dan Pelangi yang Mengangguk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.702811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pembaca-berita.md",
+      "title": "Sang Pembaca Berita dan Misteri Rawa Berkabut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.703822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-penemuan-bersejarah.md",
+      "title": "Misteri Rawa dan Batu yang Tidak Jadi Penting",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.703822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pengetahuan-trivia.md",
+      "title": "Rawa Trivia dan Misteri Paling Tidak Berguna di Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.704820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-penggemukan-ternak.md",
+      "title": "Rawa Seram dan Misteri Sapi Gemuk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.704820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-penghuni-apartemen.md",
+      "title": "Misteri Rawa yang Menyusup ke Apartemen",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.704820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-penghuni-gua.md",
+      "title": "Misteri Rawa Kental dan Gua Merenung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.705820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-penjual-kaki-lima.md",
+      "title": "Rawa Misterius dan Sate yang Mengubah Takdir",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.705820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-penyakit-karangan.md",
+      "title": "Misteri Nyamuk Filosofis di Rawa Kelabu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.706821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-penyu.md",
+      "title": "Penyu-Penyu Rawa dan Konspirasi Lumpur Abadi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.706821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perang-makanan.md",
+      "title": "Rawa Misterius dan Kekacauan Spaghetti",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.707820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-perayaan-tahun-baru.md",
+      "title": "Malam Tahun Baru di Rawa Blubbersmirk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.707820+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-perbaikan-jalan.md",
+      "title": "Insinyur Jalan di Tengah Rawa yang Menolak Diperbaiki",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.708821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perbaikan-rumah.md",
+      "title": "Renovasi di Tengah Kabut Misteri Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.709823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Rawa dan Panduan yang Terlalu Percaya Diri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.709823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perikanan.md",
+      "title": "Misteri Ikan yang Selalu Tertawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.710821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perisa-makanan-buatan.md",
+      "title": "Misteri Rasa di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.710821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perjalaman-antariksa.md",
+      "title": "Petualangan Astronot di Rawa Beracun",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.711822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perjalanan-darat.md",
+      "title": "Petualangan Rawa dan Mobil yang Tidak Mau Menyala",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.711822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perjalanan-laut.md",
+      "title": "Misteri Tiga Pemuda di Rawa yang Berbau Ikan Laut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.712822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-perjalanan-udara.md",
+      "title": "Penerbangan Terakhir ke Rawa Sembilan Belas",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.712822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-permainan-kartu.md",
+      "title": "Skandal Poker di Rawa Lintah Hitam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.713823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-permainan-sulap.md",
+      "title": "Rawa Misterius dan Pesulap dengan Trik yang Salah Sasaran",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.713823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-permainan-ular-tangga.md",
+      "title": "Petualangan Ular-Tangga di Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.714823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-permen-coklat.md",
+      "title": "Misteri Rawa Licin dan Permen Coklat yang Terlalu Manis",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.714823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-permen-rasa-baru.md",
+      "title": "Rahasia Licik di Rawa Permen",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.715824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-persaingan-antar-kementrian.md",
+      "title": "Rawa Seram dan Perang Dingin Kementerian",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.716823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-persilangan-hewan-antar-spesies.md",
+      "title": "Misteri Rawa dan Klub Eksklusif Manusia Setengah Katak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.716823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Misteri Rawa dan Tanaman yang Penuh Ambisi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.717823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pesawat-antik.md",
+      "title": "Misteri Rawa dan Pesawat Antik yang Tidak Sengaja Mendarat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.718822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pesta-tidak-jelas.md",
+      "title": "Pesta Rahasia di Rawa Sunyi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.718822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-peta-dunia.md",
+      "title": "Rawa Misterius dan Peta Dunia yang Tidak Nyaman",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.719823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-petir-menyambar.md",
+      "title": "Misteri Rawa Listrik dan Pria dengan Jas Hujan Oranye",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.719823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-piano.md",
+      "title": "Konser Rahasia di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.720824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pikiran.md",
+      "title": "Misteri Rawa dan Pikiran yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.721823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pintu-gerbang.md",
+      "title": "Misteri Rawa dan Pintu Gerbang yang Selalu Terkunci",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.721823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-piring-terbang.md",
+      "title": "Misteri Piring Terbang di Rawa Belantara",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.723023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pisau.md",
+      "title": "Misteri Rawa Pisau dan Kode Rahasia di Dalamnya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.724324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pistol-air.md",
+      "title": "Perburuan Misterius di Rawa Kecoa Hijau",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.724324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pizza.md",
+      "title": "Misteri Pizza di Rawa Penuh Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.725482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-plester-luka.md",
+      "title": "Misteri Rawa dan Plester yang Menggelikan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.725482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pohon-tertinggi.md",
+      "title": "Misteri Rawa dan Pohon yang Terlalu Tinggi untuk Ukuran Wajar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.725482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-politik-nasional.md",
+      "title": "Rapat Rahasia di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.726765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-pomade.md",
+      "title": "Misteri Pomade Rawa Cedal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.726765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-poster-pengumuman.md",
+      "title": "Poster Pengumuman dan Rawa yang Tidak Terlalu Seram Tapi Tetap Mengganggu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.727830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-printer-makanan-3D.md",
+      "title": "Misteri Rawa dan Resep yang Dicetak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.727830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-procrastination.md",
+      "title": "Misteri Prokrastinasi di Tengah Rawa yang Menyeramkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.728917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-protein-shake.md",
+      "title": "Protein Shake dan Misteri Rawa Belakang Rumah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.728917+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-pupuk-kandang.md",
+      "title": "Misteri Bau Busuk di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.730223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-putri-duyung.md",
+      "title": "Rawa Penuh Misteri dan Putri Duyung yang Salah Tempat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.730223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-rakit.md",
+      "title": "Misteri Rakit dan Rawa yang Sangat Tidak Sopan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.731316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rambu-lalu-lintas-baru.md",
+      "title": "Sebuah Rambu Lalu Lintas di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.731316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Tengah Rawa Terkutuk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.731316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ramuan-minuman.md",
+      "title": "Resep Rahasia dari Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.732583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-ransum-makanan.md",
+      "title": "Rawa Misterius dan Perjuangan Ransum",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.732583+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-rasa-malas.md",
+      "title": "Misteri Pemandu Rawa dan Dilema Kursi Malas",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.733656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rasa-penasaran.md",
+      "title": "Misteri Rawa dan Klub Peneliti yang Kebanyakan Ingin Pulang Lebih Cepat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.733656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rasi-bintang.md",
+      "title": "Konspirasi Gugusan Bintang di Rawa Lembap yang Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.734991+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-rejeki-nomplok.md",
+      "title": "Misteri Rawa dan Uang Uang yang Tak Terduga",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.734991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-reklamasi-pantai.md",
+      "title": "Rencana Reklamasi yang Tersandung Misteri Lumpur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.734991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rempah-rempah.md",
+      "title": "Rahasia Bumbu Rawa Belantara",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.736046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rental-kendaraan-aneh.md",
+      "title": "Misteri Kendaraan Amfibi di Rawa Menyebalkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.736046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-resep-nenek.md",
+      "title": "Resep Rahasia Nenek di Rawa Penuh Misteri",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.737303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-restoran.md",
+      "title": "Restoran di Tengah Rawa yang Memikat dan Menakutkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.737303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ribuan-akun-gmail.md",
+      "title": "Misteri Rawa dan Akun Gmail yang Tak Pernah Tidur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.738358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-robot.md",
+      "title": "Robot yang Tersesat di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.738358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rumah-kosong.md",
+      "title": "Misteri Rawa dan Rumah Kosong yang Tidak Sepenuhnya Kosong",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.739453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-rusa.md",
+      "title": "Misteri Rawa dan Rusa yang Terlalu Pintar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.740462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sambal-pedas.md",
+      "title": "Misteri Sambal Rawa dan Klub Pecinta Pedas",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.740462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Rawa Seram dan Samurai Berpedang Dua yang Bingung",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.741469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sarung-tangan.md",
+      "title": "Sarung Tangan di Rawa yang Menghakimi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.741469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-science-fiction.md",
+      "title": "Misteri Rawa dan Mesin Terdalam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.742480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sejarah.md",
+      "title": "Misteri Rawa Angka Empat Belas",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.742480+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Licik di Tengah Rawa yang Mengintimidasi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.743580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-selfie.md",
+      "title": "Misteri Selfie di Rawa Beraroma Lavender",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.743580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-semak-belukar.md",
+      "title": "Misteri Rawa Belukar dan Klub Pecinta Petualangan yang Terjebak",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.744587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-semboyan-perusahaan.md",
+      "title": "Strategi Korporat di Tengah Rawa yang Mengerikan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.744587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-senapan-mainan.md",
+      "title": "Misteri di Rawa Mainan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.745594+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-seniman-jalanan.md",
+      "title": "Seni di Tengah Rawa yang Tak Ramah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.745594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Misteri Rawa yang Menelan Semuanya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.746621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sepatu-roda.md",
+      "title": "Petualangan Licin di Rawa Berbisik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.746621+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sepeda-onthel.md",
+      "title": "Misteri Sepeda Onthel di Rawa Bernyanyi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.747723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-serangan-hama.md",
+      "title": "Konspirasi Nyamuk dan Balas Dendam Rawa Lintah-Lintah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.747723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-serangga.md",
+      "title": "Rawa dan Klub Serangga yang Tak Terlalu Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.748731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-siaran-radio.md",
+      "title": "Misteri Rawa dan Frekuensi yang Membingungkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.748731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sinar-laser.md",
+      "title": "Rawa Berkilau dan Rahasia Laser yang Terpendam",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.749739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-singkongubi.md",
+      "title": "Misteri Rawa dan Persekutuan Singkong",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.749739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sinyal-asap.md",
+      "title": "Rawa Asap dan Rencana Wisata yang Gagal Total",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.750746+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sirkus.md",
+      "title": "Sirkus Rawa dan Misteri Buaya Pengangguran",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.750746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sistem-operasi-DOS.md",
+      "title": "Rawa Misterius dan Petualangan DOS",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.751838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sketsa-wajah.md",
+      "title": "Misteri Rawa dan Sketsa Wajah yang Hampir Tidak Berguna",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.752845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-skripsi-mahasiswa.md",
+      "title": "Rawa Misterius dan Skripsi Tanpa Kata Pengantar",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.752845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-soto-jenis-baru.md",
+      "title": "Misteri Soto Rawa dengan Topping Rahasia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.753885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sound-effects.md",
+      "title": "Rawa Rintihan dan Simfoni Seram yang Salah Alamat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.753885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-spidol-warna.md",
+      "title": "Misteri Rawa dan Spidol yang Dicari Semua Orang",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.754891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-studi-tur-murid-murid-SD.md",
+      "title": "Misteri Rawa dan Celana Anti-Lumpur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.754891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-suara-atau-jejak-hewan.md",
+      "title": "Misteri Rawa Berbisik dan Jejak yang Mencurigakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.754891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-suara-bising.md",
+      "title": "Misteri Rawa Bising dan Kompetisi Tukang Pipa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.755981+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-suara-jangkrik.md",
+      "title": "Misteri Rawa dan Konspirasi Jangkrik",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.756987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sumber-energi.md",
+      "title": "Rawa Rahasia dan Pembangkit Listrik Paling Tidak Efisien di Dunia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.756987+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sumpit.md",
+      "title": "Misteri Rawa dan Sumpit yang Berakhir di Warung Bakso",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.756987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-sungai.md",
+      "title": "Panduan Navigasi Rawa Zilf dan Sungai yang Tidak Pernah Lurus",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.758034+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-sunyi-senyap.md",
+      "title": "Misteri Sepatu Bot di Rawa Sunyi",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.759040+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-supermarket.md",
+      "title": "Diskon Spesial di Tengah Rawa Berkabut",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.759040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-supernova-bintang.md",
+      "title": "Misteri Cahaya Rawa dan Supernova yang Terlupakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.759040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-surat-dalam-botol.md",
+      "title": "Rawa Misterius dan Botol yang Salah Alamat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.760132+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-surplus-panen.md",
+      "title": "Misteri Rawa Surplus dan Lumbung yang Terlalu Bersemangat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.760132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-suvenir-wisata.md",
+      "title": "Misteri Rawa dan Magnet Kulkas yang Tak Terlupakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.761229+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-taman-bunga-liar.md",
+      "title": "Misteri Rawa Berbisik dan Taman Bunga yang Tidak Berdamai",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.761229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tambak-ikan.md",
+      "title": "Misteri Tambak Ikan dan Rawa yang Tidak Mau Bersahabat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.762235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-tanaman-karnivora.md",
+      "title": "Perjalanan Tak Terduga ke Rawa Kriptos",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.762235+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-tanaman-langka.md",
+      "title": "Klub Botani yang Tersesat di Rawa Misterius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.763244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Misteri Rawa dan Tomat yang Sangat Sombong",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.763244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tanda-baca-tambahan.md",
+      "title": "Misteri Rawa dan Kutukan Tanda Baca",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.764342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tanda-tangan.md",
+      "title": "Misteri Tanda Tangan di Rawa Gelap",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.764342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tarian-hujan.md",
+      "title": "Misteri Tarian Hujan di Rawa Bencah Miring",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.765349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tas-belanja.md",
+      "title": "Misteri Tas Belanja di Rawa Angker",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.766356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tata-bahasa.md",
+      "title": "Malam di Rawa Kata Keramat",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.766356+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-teka-teki.md",
+      "title": "Misteri Kasus Bulu Angsa di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.767363+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-telegram.md",
+      "title": "Telegram Misterius di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.767363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-telepati.md",
+      "title": "Rahasia di Balik Rawa Ngelantur",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.768450+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-telur-mata-sapi.md",
+      "title": "Di Balik Misteri Telur Mata Sapi Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.768450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tenaga-nuklir.md",
+      "title": "Misteri Rawa Hijau dan Insiden Geiger",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.769538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-teropong.md",
+      "title": "Misteri Teropong di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.769538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tersandung.md",
+      "title": "Rawa Misterius dan Sepatu Licin yang Terlalu Ambisius",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.770548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tidur.md",
+      "title": "Rahasia Terlelap di Rawa Ularu",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.770548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-toko-buku-loak.md",
+      "title": "Misteri Buku-Buku Berlumut di Tengah Rawa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.771554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tokoh-figuran.md",
+      "title": "Misteri Rawa dan Tokoh Figuran yang Terlalu Sibuk",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.771554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Tombol Setuju dan Rawa yang Memutuskan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.772639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-traktiran.md",
+      "title": "Traktiran Rawa dan Misteri Siang Bolong",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.772639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-traktor.md",
+      "title": "Traktor dan Misteri Rawa yang Menggigilkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.773645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-trenggiling.md",
+      "title": "Misteri Rawa dan Trenggiling yang Mengubah Nasib Desa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.773645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-tulisan-sandi.md",
+      "title": "Misteri Rawa dan Kode yang Menyesatkan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.774667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-turis-dari-planet-lain.md",
+      "title": "Misteri Karavan dan Rawa yang Lupa akan Keberadaannya",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.774667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-udara-pegunungan.md",
+      "title": "Misteri Rawa Berkabut di Tengah Pegunungan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.774667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-ukiran-tangan.md",
+      "title": "Misteri Rawa dan Ukiran Tangan yang Aneh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.775925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-vampir.md",
+      "title": "Vampir di Rawa dan Teori Sepatu Basah",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.775925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-vitamin-C.md",
+      "title": "Misteri Rawa Jeruk yang Terlupakan",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.777292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-waktu.md",
+      "title": "Jam yang Terperangkap di Rawa Lupa",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.777292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-warung-pojok.md",
+      "title": "Warung Pojok dan Misteri Rawa Seram",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.778379+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Rawa Kelelawar Gagal",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.778379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-wisata-alam.md",
+      "title": "Tur Misteri Rawa: Paket Kebahagiaan dan Kengerian",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.778379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-wisata-kota.md",
+      "title": "Wisata Rawa dan Misteri Pemandu yang Terlalu Bahagia",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.779682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rawa-yang-seram-zebra.md",
+      "title": "Zebra di Tengah Rawa yang Mengeluh",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.780759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "rawa-yang-seram-zombie.md",
+      "title": "Rawa yang Terlalu Banyak Bicara",
+      "path": "chatgpt/benda/Rawa yang Seram/rawa-yang-seram-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:41.780759+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1848,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1848,
+  "lastUpdated": "2025-05-09T03:23:37.874618+00:00"
+}

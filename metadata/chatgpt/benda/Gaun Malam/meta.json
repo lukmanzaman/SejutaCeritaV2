@@ -1,0 +1,3512 @@
+{
+  "name": "Gaun Malam",
+  "path": "chatgpt/benda/Gaun Malam",
+  "files": [
+    {
+      "name": "gaun-malam-Ayam.md",
+      "title": "Gaun Malam, Ayam, dan Kompetisi Paling Aneh di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.597569+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Balon-Udara.md",
+      "title": "Gaun Malam dan Balon Udara di Tengah Konferensi Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.598122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Ban-Bekas.md",
+      "title": "Perburuan Gaun Malam Elegan di Toko Suku Cadang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.598803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Bantal-Guling.md",
+      "title": "Malam Gala dan Konspirasi Bantal Guling",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.598803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Batu-Bata.md",
+      "title": "Gaun Malam dan Batu Bata di Balik Konspirasi Gala Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.598803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Bawang-Putih.md",
+      "title": "Gaun Malam dan Bawang Putih: Sebuah Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.598803+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Bebek.md",
+      "title": "Gaun Malam Bebek dan Kompetisi Terhebat Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.600640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Beras.md",
+      "title": "Gaun Malam, Beras, dan Misteri Festival yang Nyaris Hancur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.600640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Botol-Kaca.md",
+      "title": "Gaun Malam dan Botol Kaca Sebagai Kunci Investigasi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.600640+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Buku-Catatan.md",
+      "title": "Malam Gaun dan Catatan Ajaib",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.601906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Bunga-Mawar.md",
+      "title": "Gaun Malam Merah dan Misteri Bunga Mawar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.601906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Cendol.md",
+      "title": "Gaun Malam dan Misteri Cendol yang Menggelitik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.601906+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Cermin.md",
+      "title": "Gaun Malam dan Dilema Cermin yang Hampir Fatal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.603214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Cokelat-Batangan.md",
+      "title": "Persekongkolan Gaun Malam dan Cokelat Batangan di Gala Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.603214+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Daftar-belanja.md",
+      "title": "Gaun Malam, Daftar Belanja, dan Konspirasi Supermarket",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.603214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Dasi-Kupu-kupu.md",
+      "title": "Gala Malam dan Misteri Dasi Kupu-Kupu yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.604225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Donat.md",
+      "title": "Gaun Malam Donat dan Persekutuan Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.604225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Drama-Radio.md",
+      "title": "Gaun Malam dan Dialog yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.605892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Ember-air.md",
+      "title": "Gaun Malam dan Ember Air: Sebuah Kisah Kompetisi Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.606447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Gamelan.md",
+      "title": "Kompetisi Gaun Malam dan Gamelan yang Nyaris Menjadi Perang Saudara",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.606447+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Gelas.md",
+      "title": "Malam Gala dan Gelas yang Tak Pernah Pecah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.607419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Gudang.md",
+      "title": "Malam Gala di Gudang Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.607419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Halaman-rumah.md",
+      "title": "Gaun Malam dan Halaman Rumah yang Hampir Menghancurkan Ekosistem Lokal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.608421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Ikan-tuna.md",
+      "title": "Malam Gala Ikan Tuna: Sebuah Kekacauan Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.608421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Jalan-Setapak.md",
+      "title": "Gaun Malam di Jalan Setapak yang Mengubah Nasib",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.608421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Jam-Dinding.md",
+      "title": "Jam Dinding dan Gaun Malam yang Mengubah Sejarah Promosi Restoran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.608421+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Jendela.md",
+      "title": "Misteri Gaun Malam yang Hilang di Jendela",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.610049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Jeruk.md",
+      "title": "Gaun Malam Jeruk dan Kompetisi yang Terselubung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.610826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kacang.md",
+      "title": "Misteri Gaun Malam dan Kacang Terakhir di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.610826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kalkulator.md",
+      "title": "Misteri Gaun Malam dan Kalkulator dengan Angka Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.611829+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kambing.md",
+      "title": "Gaun Malam dan Seekor Kambing di Tengah Gala Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.612235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kasur.md",
+      "title": "Gaun Malam di Pertarungan Kasur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.612235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kebun-binatang.md",
+      "title": "Kebun Binatang Malam Gaun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.613236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Keju.md",
+      "title": "Gaun Malam dan Keju: Konspirasi di Balik Peragaan Busana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.613236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kendi-Tanah-Liat.md",
+      "title": "Gala Amal dan Persekutuan Kendi Tanah Liat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.613236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kentang-Goreng.md",
+      "title": "Kompetisi Gaun Malam dan Kentang Goreng: Kejadian Paling Aneh di Kota",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.613236+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kerajinan-tangan.md",
+      "title": "Malam Gaun dan Misteri Benang Jahit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.614965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Keranjang.md",
+      "title": "Pesta Gaun Malam dan Keranjang yang Salah Tempat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.615475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kereta-Api.md",
+      "title": "Malam Gala di Gerbong Ketiga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.615475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kertas.md",
+      "title": "Gaun Malam dan Skandal Seminar Kertas",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.616337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Kipas-Angin.md",
+      "title": "Gaun Malam dan Kipas Angin dalam Festival Kegagalan Mode",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.616337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kopi-Bubuk.md",
+      "title": "Konspirasi Gaun Malam dan Aroma Kopi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.616337+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Korek-Api.md",
+      "title": "Operasi Gaun Malam dan Korek Api",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.617339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kue-lebaran.md",
+      "title": "Gaun Malam, Kue Lebaran, dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.617339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Kunci-Gembok.md",
+      "title": "Misteri Gaun Malam dan Kunci Gembok",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.618339+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Lampu-Minyak.md",
+      "title": "Gaun Malam dan Lampu Minyak dalam Konspirasi Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.618339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Lem-Uhu.md",
+      "title": "Gaun Malam yang Melekat Selamanya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.619339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Lilin.md",
+      "title": "Gaun Malam dan Lilin",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.619339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Lonceng.md",
+      "title": "Lonceng dan Gaun Malam di Malam Gala yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.620305+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Madu-Murni.md",
+      "title": "Gaun Malam dan Konspirasi Lebah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.620305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Mainan-Anak-anak.md",
+      "title": "Gala Gaun Malam dan Invasi Mainan Plastik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.621320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Mangga.md",
+      "title": "Pesta Gaun Malam dan Mangga dengan Aturan Aneh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.622407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Meja.md",
+      "title": "Misteri Gaun Malam dan Meja yang Tidak Pernah Terlihat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.622407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Menu-sarapan.md",
+      "title": "Gaun Malam di Tengah Omelet yang Mengancam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.623410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Mie-Instan.md",
+      "title": "Gaun Malam dan Aroma Kaldu Ayam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.623410+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Nanas-Kaleng.md",
+      "title": "Strategi Gaun Malam dan Nanas Kaleng di Pesta Gala yang Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.624488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Nyamuk.md",
+      "title": "Malam Gala dan Persekongkolan Nyamuk Modern",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.624488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Obeng.md",
+      "title": "Gaun Malam di Tengah Perbaikan Lift",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.625541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Oreo.md",
+      "title": "Malam Gala dan Misteri Oreo yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.625541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Pakan-Ternak.md",
+      "title": "Gaun Malam dan Keajaiban Festival Pakan Ternak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.626256+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Paku.md",
+      "title": "Gaun Malam Paku dan Misteri yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.626256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Panci.md",
+      "title": "Gaun Malam di Balik Panci yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.626256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Patung.md",
+      "title": "Malam Gala dan Misteri di Balik Patung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.627258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Pelelangan.md",
+      "title": "Pelelangan Gaun Malam yang Mengubah Dunia (Secara Tidak Sengaja)",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.627258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Permen-Karet.md",
+      "title": "Kesalahan Strategis di Ajang Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.628600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Piring.md",
+      "title": "Gala Makan Malam dan Misteri Piring Menguap",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.628600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Pisang.md",
+      "title": "Intrik Gaun Malam Dan Pisang Yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.628600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Pohon-kelapa.md",
+      "title": "Gaun Malam, Pohon Kelapa, dan Skandal Paling Kocak di Pantai Kiwikawi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.629907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Roti-Bakar.md",
+      "title": "Gaun Malam dan Roti Bakar di Tengah Kompetisi Koki Gila",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.629907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Roti-Tawar.md",
+      "title": "Gaun Malam dan Roti Tawar: Sebuah Kegilaan Kuliner",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.629907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sabun.md",
+      "title": "Malam Gala Sabun dan Gaun yang Tak Bisa Berhenti Berbusa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.630908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sandal-Jepit.md",
+      "title": "Gaun Malam dan Sandal Jepit: Sebuah Konspirasi di Balik Layar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.630908+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sapi.md",
+      "title": "Malam Gala dan Misteri Ternak yang Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.632169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sapu-Lidi.md",
+      "title": "Gaun Malam dan Kompetisi Sapu Lidi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.632169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Selai-Kacang.md",
+      "title": "Gaun Malam Selai Kacang dan Kompetisi Konyol",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.632169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Selang-Air.md",
+      "title": "Malam Gala dan Bencana Hidrologis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.633454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Semangka.md",
+      "title": "Gaun Malam Semangka dan Konferensi yang Berakhir Bencana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.633884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sendok-garpu.md",
+      "title": "Gaun Malam dan Sendok Garpu di Balik Lomba Paling Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.633884+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sepatu.md",
+      "title": "Malam Gala dan Konspirasi Sepatu Kiri",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.634761+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Setrika.md",
+      "title": "Gaun Malam dan Setrika yang Mengubah Dunia Mode",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.635268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sikat-Gigi.md",
+      "title": "Gala Malam dan Perseteruan Sikat Gigi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.635268+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sisir.md",
+      "title": "Gaun Malam dan Sisir dalam Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.636765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sofa.md",
+      "title": "Gaun Malam dan Sofa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.636765+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sosis.md",
+      "title": "Malam Gala dan Misteri Sosis yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.637767+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Sprei.md",
+      "title": "Gaun Malam, Sprei, dan Kekacauan di Balik Festival Mode",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.638919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Susu-Kaleng.md",
+      "title": "Gaun Malam dan Susu Kaleng: Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.638919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Tanaman-hias.md",
+      "title": "Kompetisi Gaun Malam dan Tanaman Hias di Balai Desa Bunga Mawar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.639777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Tas-Sekolah.md",
+      "title": "Kompetisi Gaun Malam yang Berakhir di Lorong Sekolah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.639777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Teh-Hijau.md",
+      "title": "Teh Hijau, Gaun Malam, dan Kompetisi Paling Konyol Tahun Ini",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.639777+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Telur-Asin.md",
+      "title": "Misteri Telur Asin di Balik Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.640807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Tempe-Bacem.md",
+      "title": "Gaun Malam di Pesta Tempe Bacem",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.640807+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Terompet.md",
+      "title": "Gaun Malam Tembus Pandang dan Terompet Kesalahan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.641830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-Topi-Jerami.md",
+      "title": "Perjamuan Mode yang Tak Sengaja Menjadi Kompetisi Memasak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.641830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Uang-receh.md",
+      "title": "Uang Receh dan Gaun Malam di Tengah Kekacauan Restoran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.642865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Udang-Goreng.md",
+      "title": "Gaun Malam, Udang Goreng, dan Kompetisi yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.642865+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Wortel.md",
+      "title": "Konspirasi Gaun Malam dan Wortel di Pesta Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.643892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-Yoghurt.md",
+      "title": "Gaun Malam, Yoghurt, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.643892+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-action-figure.md",
+      "title": "Gaun Malam dan Figur Aksi dalam Misteri Malam Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.643892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-akrobat.md",
+      "title": "Gaun Malam Dan Akrobat Sebagai Senjata Diplomasi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.644919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-akuarium.md",
+      "title": "Gaun Malam dan Akuarium dalam Kompetisi yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.644919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-album-foto.md",
+      "title": "Album Foto Gaun Malam dan Misteri Kecoa Gemerlap",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.645946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-alien-miskroskopis.md",
+      "title": "Malam Gaun Elegan dan Koloni Alien Mikroskopis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.645946+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-alternatif-dari-internet.md",
+      "title": "Gaun Malam dan Alternatif dari Internet",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.647001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-alun-alun.md",
+      "title": "Konspirasi Gaun Malam di Alun-Alun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.647001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-alur-cerita.md",
+      "title": "Gaun Malam Misterius di Balik Pesta Serba Salah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.648028+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-anggota-DPR.md",
+      "title": "Gaun Malam dan Sidang Paripurna di Tengah Kekacauan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.648436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-angin-ribut.md",
+      "title": "Gaun Malam, Angin Ribut, dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.648436+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-angin.md",
+      "title": "Gaun Malam dan Angin yang Tak Diterima di Acara Formal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.649437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-anjing-laut.md",
+      "title": "Gaun Malam dan Anjing Laut dalam Misi Amal yang Ajaib",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.649437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-arsip-digital.md",
+      "title": "Gaun Malam dan Arsip Digital yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.649437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-arsip-rahasia.md",
+      "title": "Malam Gaun dan Arsip yang Sangat Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.650438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-asam-cuka.md",
+      "title": "Gaun Malam Aroma Bistro",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.650438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-asuransi-yang-tidak-umum.md",
+      "title": "Strategi Gaun Malam dan Asuransi Kebakaran Gigi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.651438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-audisi-superhero.md",
+      "title": "Malam Gaun dan Pahlawan Super yang Hampir Sempurna",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.651438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-awan-mendung.md",
+      "title": "Gaun Malam dan Konspirasi Awan Mendung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.651438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ayam-goreng.md",
+      "title": "Gala Malam Ayam Goreng yang Tak Terlupakan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.652961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-badai-salju.md",
+      "title": "Gaun Malam di Tengah Badai Salju",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.652961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bajak-laut.md",
+      "title": "Gaun Malam Bajak Laut dan Restoran Seafood",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.652961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-baju-baru.md",
+      "title": "Kompetisi Gaun Malam di Tengah Pasar Tradisional",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.652961+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-baju-bekas.md",
+      "title": "Malam Gala Baju Bekas yang Tak Terlupakan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.654442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-baju-hazmat.md",
+      "title": "Malam Gala di Tengah Karantina",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.654442+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bakso.md",
+      "title": "Bakso, Gaun Malam, dan Konspirasi Gala Daging",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.655454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-balsem-gosok.md",
+      "title": "Malam Gala dan Misteri Aroma Menthol",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.655454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-banjir.md",
+      "title": "Gaun Malam di Tengah Gelombang: Sebuah Kisah yang Tidak Biasa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.655454+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Gaun Malam dan Sepatu Roda untuk Kecoak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.656762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-barang-retro.md",
+      "title": "Klub Rahasia Gaun Malam dan Mesin Ketik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.656762+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-barang-teraneh-yang-dijual-online.md",
+      "title": "Gaun Malam dan Lelang Barang Teraneh Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.657764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bayangan.md",
+      "title": "Misteri Gaun Malam dan Bayangan yang Tidak Disangka",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.657764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bedak-talkum.md",
+      "title": "Gaun Malam, Bedak Talkum, dan Misteri di Balik Panggung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.657764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bekal-makanan.md",
+      "title": "Gaun Malam dan Bekal Makan Siang yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.658764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bekal-piknik.md",
+      "title": "Piknik Formal di Tepi Danau",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.658764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-belalang.md",
+      "title": "Gaun Malam dan Belalang Dalam Parade Keanehan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.658764+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-belanja-bulanan.md",
+      "title": "Gaun Malam untuk Belanja Bulanan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.660574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-benda-luar-angkasa-supermassive.md",
+      "title": "Gaun Malam dan Seminar Astrofisika Paling Aneh di Galaksi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.660574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berenang.md",
+      "title": "Malam Gala di Kolam Renang Publik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.660574+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berita-dunia.md",
+      "title": "Gaun Malam dan Teka-teki Berita Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.661949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berjalan-mundur.md",
+      "title": "Malam Gala dan Misteri Langkah Mundur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.661949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berkedip.md",
+      "title": "Gaun Malam dan Kedipan yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.662951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berkemah.md",
+      "title": "Malam Gaun di Tenda Emas",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.662951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-berkeringat.md",
+      "title": "Misteri Gaun Malam dan Keringat Tengah Hari",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.662951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-berlari.md",
+      "title": "Gaun Malam, Berlari, dan Konspirasi Tepung Terigu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.664324+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bernyanyi.md",
+      "title": "Malam Gala dan Kompetisi Bernyanyi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.664746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bersih-bersih-mingguan.md",
+      "title": "Gaun Malam yang Membingungkan dan Rutin Bersih-Bersih Mingguan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.664746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bersin.md",
+      "title": "Malam Gala dan Kekuatan Bersin Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.665651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-beruang.md",
+      "title": "Malam Gala dan Beruang yang Tersinggung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.665651+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bicara-cepat.md",
+      "title": "Gaun Malam, Bicara Cepat, dan Kompetisi Paling Konyol di Kota",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.666545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bintang-jatuh.md",
+      "title": "Malam Gemerlap dan Rahasia di Balik Bintang Jatuh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.666545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bintang-laut.md",
+      "title": "Gaun Malam di Festival Bintang Laut",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.666545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-biografi.md",
+      "title": "Gaun Malam dan Memoar yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.667656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-bioluminescence.md",
+      "title": "Gaun Malam Paling Bersinar di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.667656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-biskuit.md",
+      "title": "Gala Biskuit dan Gaun Malam yang Tersesat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.668936+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bisnis-kripto-abal-abal.md",
+      "title": "Malam Gala dan Skema Kripto Berkilau",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.669358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bola-plastik.md",
+      "title": "Gaun Malam dan Bola Plastik: Sebuah Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.669358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bonus-pembelian.md",
+      "title": "Gaun Malam dan Bonus yang Mengubah Takdir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.669358+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-buah-ara.md",
+      "title": "Misteri Gaun Malam dan Strategi Buah Ara",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.670664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-buah-labu.md",
+      "title": "Gaun Malam, Buah Labu, dan Perjamuan yang Hampir Berakhir Bencana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.670664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-buah-segar.md",
+      "title": "Misteri Gaun Malam dengan Aroma Mangga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.670664+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-budaya-amerika-americana.md",
+      "title": "Gaun Malam dan Misteri Restoran Bergaya Americana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.671665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-budaya-jepang.md",
+      "title": "Festival Kimono Malam: Ketika Gaun Malam Bertemu Samurai Modern",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.671665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-budaya-mesir-kuno.md",
+      "title": "Malam Gala di Piramida yang Salah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.672982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-budaya-mesopotamia-kuno.md",
+      "title": "Gaun Malam dan Prasasti Mesopotamia yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.673604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-budaya-viking.md",
+      "title": "Gaun Malam dalam Perjamuan Viking",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.673604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Kehebohan Gaun Malam dengan Buku Manual yang Lebih Rumit dari Mesin Cuci",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.674564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-bulan-purnama.md",
+      "title": "Malam Purnama dan Gaun Hitam yang Melekat di Toko Roti",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.674564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-burung-bangau.md",
+      "title": "Kompetisi Gaun Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.674564+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-burung-merak.md",
+      "title": "Gala Gaun Malam dan Burung Merak yang Bingung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.675566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-burung-merpati-pos.md",
+      "title": "Gaun Malam untuk Merpati Pos: Sebuah Komedi Logistik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.675566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-burung-pemakan-bangkai.md",
+      "title": "Gaun Malam dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.676566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-burung-unta.md",
+      "title": "Gaun Malam, Burung Unta, dan Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.676566+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-cabai.md",
+      "title": "Malam Gala dan Kejadian Cabai yang Tidak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.677642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-catatan-kecil.md",
+      "title": "Misteri Gaun Malam dan Catatan yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.677642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-cegukan.md",
+      "title": "Gaun Malam dan Cegukan di Pesta Amal yang Berantakan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.678645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-cerita-The-Lord-of-the-Rings.md",
+      "title": "Gaun Malam dan Cincin Terlarang di Toko Jahit Pinggiran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.679003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-cerita-pendek.md",
+      "title": "Malam Gaun dan Misteri Singkat yang Meledak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.679003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-cerobong-asap.md",
+      "title": "Gaun Malam di Tengah Cerobong Asap",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.679902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-daging-sapi-wagyu-termahal.md",
+      "title": "Wagyu, Gaun Malam, dan Kompetisi Kuliner Teraneh Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.679902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-danau.md",
+      "title": "Gaun Malam dan Strategi Bertahan Hidup di Danau Yang Salah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-danau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.679902+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-daur-ulang.md",
+      "title": "Gaun Malam Lapis Ketiga dan Misteri Sampah Plastik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.680905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-desain-font.md",
+      "title": "Kegilaan Gaun Malam dan Tipografi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.680905+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-desain-logo.md",
+      "title": "Konspirasi Gaun Malam dan Logo yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.682094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-dinding-tembok.md",
+      "title": "Gaun Malam dan Misteri Bau Cat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.682094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-donasisumbangan.md",
+      "title": "Malam Gala untuk Kucing Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.682094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-dosen-filsafat.md",
+      "title": "Dosa Gaun Malam di Ujian Akhir Filsafat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.683097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-drama-berseri.md",
+      "title": "Gaun Malam dan Misteri yang Terlalu Berlebihan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.683808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-drama-sekolah.md",
+      "title": "Gaun Malam yang Salah Kostum di Tengah Drama Sekolah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.684325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-drum-alat-musik.md",
+      "title": "Gaun Malam, Drum, dan Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.684325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-ekonomi-global.md",
+      "title": "Gaun Malam dan Krisis Ekonomi yang Tidak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.685327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ensiklopedia.md",
+      "title": "Misteri Gaun Malam dan Ensiklopedia Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.685327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-es-krim.md",
+      "title": "Malam Gala dan Misteri Lelehan Es Krim",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.685327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-es-teh.md",
+      "title": "Persekongkolan Gaun Malam dan Es Teh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.686994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-etalase-toko.md",
+      "title": "Malam Saat Etalase Toko Menjadi Tempat Pemandu Sorak Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.686994+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-fairytaledongeng.md",
+      "title": "Malam Gaun dan Sepatu Kaca yang Salah Ukuran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.688002+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-fans-club.md",
+      "title": "Malam Gaun dan Fans Club dengan Ambisi yang Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.688002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-fenomena-pasang-surut.md",
+      "title": "Gaun Malam dan Misteri Pasang Surut di Pesta Amal Pantai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.689024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-film-berbiaya-murah.md",
+      "title": "Gaun Malam dan Konspirasi Film Murah yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.689024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-film-kartun.md",
+      "title": "Gaun Malam dan Nonton Film Kartun: Sebuah Petualangan Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.689024+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-firaun-mesir.md",
+      "title": "Peragaan Gaun Malam Sang Firaun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.690049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-fosil.md",
+      "title": "Gaun Malam dan Fosil: Konspirasi di Balik Gala Arkeologi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.690049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-funitur-jenis-baru.md",
+      "title": "Pesta Gaun Malam dan Revolusi Sofa Multiguna",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.691093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-galaksi-bintang.md",
+      "title": "Konspirasi Gaun Malam dan Galaksi Bintang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.691093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-game-komputer.md",
+      "title": "Turnamen Gaun Malam Terbaik dalam Dunia Game",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.692183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-gang-kecil.md",
+      "title": "Gaun Malam, Gang Sempit, dan Misteri Kucing yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.692183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-garam-himalaya.md",
+      "title": "Gaun Malam yang Berkilau dan Garam Himalaya: Sebuah Misteri Gala Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.692183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-gas-mulia.md",
+      "title": "Gaun Malam dan Gas Mulia di Balik Konspirasi Peragaan Busana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.693208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gaya-hidup-alternatif.md",
+      "title": "Gaun Malam dan Klub Keju Alternatif",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.693208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gaya-potongan-rambut.md",
+      "title": "Pesta Gaun Malam dan Potongan Rambut Terburuk dalam Sejarah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.694232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-gedung-bertingkat.md",
+      "title": "Gaun Malam dan Misteri Lift Gedung Bertingkat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.694232+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gelembung-sabun.md",
+      "title": "Malam Gala yang Terjebak dalam Busa Sabun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.695257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-geografi.md",
+      "title": "Gaun Malam dan Peta Dunia yang Tidak Sengaja Tersangkut di Sandal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.695257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gerakan-lambat.md",
+      "title": "Gaun Malam dan Kompetisi Gerakan Lambat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.695257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gerhana-bulan.md",
+      "title": "Malam Penuh Gaun dan Gerhana yang Menyebalkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.696554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-gerimis.md",
+      "title": "Gaun Malam di Tengah Kompetisi Payung Terbaik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.696554+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gitar.md",
+      "title": "Gaun Malam dan Gitar dalam Konspirasi Akustik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.697556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-golf-atau-olahraga-mahal-lain.md",
+      "title": "Gaun Malam dan Pukulan Birdie yang Mustahil",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.697556+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gosip-selebriti.md",
+      "title": "Gala Tengah Malam dan Misteri Gaun yang Terlalu Banyak Kantong",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.698731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-gunung-berapi.md",
+      "title": "Gaun Malam Gunung Berapi dan Konvensi Tahunan Para Ahli Vulkanologi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.698731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-halilintar.md",
+      "title": "Gaun Malam di Tengah Badai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.699841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-halte-bus.md",
+      "title": "Gaun Malam di Halte Bus",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.699841+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-hantu.md",
+      "title": "Gaun Malam Misterius di Dalam Kastil Angin-Angin",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.700845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-harapan.md",
+      "title": "Malam Gala, Harapan, dan Sepatu yang Terlalu Jujur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.700845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-harmonika.md",
+      "title": "Konser Gaun Malam dan Misteri Harmonik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.701608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-harta-karun.md",
+      "title": "Malam Gala di Dalam Gua",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.701608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-helm.md",
+      "title": "Gaun Malam & Helm",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-helm.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.702527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-hewan-purba.md",
+      "title": "Gaun Malam dan Dinosaurus di Gala Paling Nyeleneh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.702527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-hujan-es.md",
+      "title": "Gaun Malam dan Hujan Es yang Mencurigakan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.702527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-hukum-fisika.md",
+      "title": "Gaun Malam dan Hukum Fisika yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.703844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-huruf-huruf-baru-di-alfabet.md",
+      "title": "Perjamuan dan Alfabet Baru yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.703844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-hutan-lebat.md",
+      "title": "Malam Gaun dan Hutan yang Terlalu Lebat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.703844+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-hutan-yang-lebat.md",
+      "title": "Malam Gaun dan Misteri di Hutan Belantara",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.705169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-ikan-asin.md",
+      "title": "Gaun Malam dan Ikan Asin di Festival Keagungan Laut",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.705169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ikan-hias.md",
+      "title": "Gaun Malam dan Kompetisi Ikan Hias Paling Bergaya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.706171+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ikan-hiu.md",
+      "title": "Gala Gaun Malam dan Festival Hiu Terbang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.706171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-ikan-mas.md",
+      "title": "Gaun Malam dan Ikan Mas dalam Kompetisi Teraneh di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.706171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-isi-dompet.md",
+      "title": "Malam Gala dan Masalah Isi Dompet yang Tidak Pernah Usai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.707513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-isi-kulkas.md",
+      "title": "Malam Gaun dan Kulkas yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.707513+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-isyarat-tangan.md",
+      "title": "Malam Gala dan Tangan Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.707513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-iuran-warga.md",
+      "title": "Gala Gaun Malam dan Dilema Iuran Warga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.709117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-jalan-buntu.md",
+      "title": "Malam Gala dan Misteri Jalan Buntu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.709117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-jasa-pencucian.md",
+      "title": "Gaun Malam yang Menemukan Jati Diri di Laundry Elite",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.710136+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-jejak-kaki.md",
+      "title": "Jejak Misterius di Balik Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.710654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-joged-dangdut.md",
+      "title": "Malam Gala dan Skandal Dangdut",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.710654+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-junk-food.md",
+      "title": "Sabtu Malam dan Keripik Kentang di Tengah Gala Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.711656+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kabut-tebal.md",
+      "title": "Gaun Malam di Tengah Kabut Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.711983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kacamata-baca.md",
+      "title": "Gala Kebingungan dan Kacamata yang Melawan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.711983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kacamata.md",
+      "title": "Malam Gala dan Misteri Kacamata Berkabut",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.711983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kaligrafi.md",
+      "title": "Pesta Gaun Malam dan Kompetisi Kaligrafi Terbaik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.713120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kamus.md",
+      "title": "Petualangan Gaun Malam dan Kamus",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.713120+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kantin-sekolah.md",
+      "title": "Misteri Gaun Malam di Kantin Sekolah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.714424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kantong-baju.md",
+      "title": "Gaun Malam, Kantong Baju, dan Misteri Undangan yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.714424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kapal-karam.md",
+      "title": "Gaun Malam dan Kapal Karam yang Kebetulan Saling Membutuhkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.715424+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kapal-pesiar.md",
+      "title": "Misteri Gaun Malam Hilang di Kapal Pesiar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.715815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kapal-selam.md",
+      "title": "Balada Kapal Selam dan Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.715815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-karakter-NPC.md",
+      "title": "Malam Gala NPC yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.716817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kaset-pita.md",
+      "title": "Konser Gaun Malam dan Teori Kaset Pita yang Tertukar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.716817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-keadaan-distopia.md",
+      "title": "Gaun Malam dan Kekacauan Distopia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.716817+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-keadaan-utopia.md",
+      "title": "Kejayaan Gaun Malam di Dunia Utopia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.718108+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kebahagiaan.md",
+      "title": "Gaun Malam dan Kebahagiaan yang Tertunda",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.718108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kebijakan-pajak-baru.md",
+      "title": "Pajak Gaun Malam dan Revolusi Mode Gelap",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.718940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kebingungan.md",
+      "title": "Malam Gaun yang Salah Kaprah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.718940+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kebosanan.md",
+      "title": "Malam Gaun yang Tidak Berakhir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.719941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kebun-sayur.md",
+      "title": "Pesta Kebun yang Salah Kostum",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.719941+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kecambah.md",
+      "title": "Peragaan Busana Gaun Malam Penuh Kecambah dan Kebingungan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.720712+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kedinginan.md",
+      "title": "Gaun Malam dan Kedinginan di Malam yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.721245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kegalauan.md",
+      "title": "Gala Malam dan Misteri Sepatu Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.721245+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kegiatan-merambah-pantai.md",
+      "title": "Gaun Malam dan Misteri Penemuan Kepiting Berbahasa Prancis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.722437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kehabisan-persediaan.md",
+      "title": "Gaun Malam dan Keajaiban Pasta Gigi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.722878+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kehausan.md",
+      "title": "Gaun Malam dan Kehausan di Tengah Gala Amal Paling Aneh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.722878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kehidupan-santai.md",
+      "title": "Paradoks Gaun Malam dan Sandal Jepit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.723880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kekenyangan.md",
+      "title": "Gaun Malam dan Misteri Restoran All-You-Can-Eat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.724249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kelaparan.md",
+      "title": "Gaun Malam, Kelaparan, dan Kompetisi Kuliner Paling Tidak Masuk Akal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.724249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kelelawar.md",
+      "title": "Gaun Malam dan Kelelawar yang Menyulap Malam Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.724249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kelomanghermit-crab.md",
+      "title": "Misteri Gaun Malam dan Revolusi Kelomang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.725250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kendang-alat-musik.md",
+      "title": "Kompetisi Musik Kendang dalam Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.725250+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kepanasan.md",
+      "title": "Parade Konyol di Tengah Gelombang Panas",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.726251+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kepiting.md",
+      "title": "Malam Gala dan Konspirasi Kepiting",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.726251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Gaun Malam, Kerang, dan Kejadian di Pesta Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.727282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-keripik.md",
+      "title": "Malam Gala dan Misteri Keripik yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.727282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kerupuk.md",
+      "title": "Malam yang Berkerupuk",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.727282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kesepian.md",
+      "title": "Gaun Malam Sang Agen Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.728557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kisah-petualangan.md",
+      "title": "Gaun Malam yang Menghancurkan Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.728557+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kliping-berita.md",
+      "title": "Gaun Malam dan Kliping Berita",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.728557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-koboi.md",
+      "title": "Pesta Gaun Malam di Tengah Gurun Koboi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.729559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-koleksi-perangko.md",
+      "title": "Konferensi Gaun Malam dan Perangko Langka",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.730624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kombinasi-warna.md",
+      "title": "Gaun Malam, Warna, dan Klub Diskusi Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.730624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-komputer-kuantum.md",
+      "title": "Gaun Malam Sang Algoritma",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.731630+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kopi-instan.md",
+      "title": "Gaun Malam, Kopi Instan, dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.732018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kosmetik.md",
+      "title": "Kompetisi Gaun Malam yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.732018+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kota-bawah-tanah.md",
+      "title": "Rahasia Gaun Malam di Kota Bawah Tanah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.733021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kriteria-barang-mewah.md",
+      "title": "Klub Rahasia Penilai Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.733494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kuda-terbang.md",
+      "title": "Gaun Malam Gala dan Kuda Terbang yang Tidak Sengaja Diparkir di Lot Sepeda",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.734226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kuliner-ekstrim.md",
+      "title": "Gaun Malam dan Sup Terpedas di Galaksi Taman Kota",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.734226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kunang-kunang.md",
+      "title": "Malam Seribu Kunang-Kunang dan Dilema Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.734226+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-kura-kura.md",
+      "title": "Malam Gala dan Kura-Kura yang Tersesat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.735634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-kursi-yg-nyaman.md",
+      "title": "Pesona Gaun Malam di Konferensi Kursi Nyaman",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.736082+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-lagu-pengantar-tidur.md",
+      "title": "Klub Malam Tidur Nyenyak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.736082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lampu-hemat-energi.md",
+      "title": "Konspirasi Gaun Malam dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.737018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lapangan-kosong.md",
+      "title": "Gaun Malam dan Lapangan Kosong yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.737018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lauk-pauk.md",
+      "title": "Gala Malam dan Misteri Sup Tomat Menghilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.737986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-laut-dalam.md",
+      "title": "Gaun Malam di Kedalaman Laut",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.737986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-lelucon.md",
+      "title": "Gaun Malam dan Malapetaka di Malam Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.738988+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-lemari-besi.md",
+      "title": "Operasi Rahasia Gaun Malam dan Lemari Besi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.738988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-libur-panjang.md",
+      "title": "Gaun Malam di Balik Misteri Resor Pinggir Pantai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.738988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lorong-bawah-tanah.md",
+      "title": "Malam Gala di Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.739988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lukisan-abstrak.md",
+      "title": "Malam yang Penuh Cat dan Tafsiran Ganjil",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.740575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-lukisan-gua.md",
+      "title": "Gaun Malam di Era Zaman Batu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.740575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-lumba-lumba.md",
+      "title": "Perjamuan Gala di Akuarium Kota",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.741613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-lupa.md",
+      "title": "Malam Gala dan Misteri Lupa Lupa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.741613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-makan.md",
+      "title": "Gaun Malam Terburuk di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.741613+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-makanan-fermentasi.md",
+      "title": "Pesta Fermentasi dan Gaun Malam yang Menentukan Takdir Kehidupan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.742615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mandi.md",
+      "title": "Gaun Malam dan Konferensi Mandi Internasional",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.742615+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-manusia-masa-depan.md",
+      "title": "Malam Gala dan Revolusi Gaun Malam Masa Depan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.743830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-manusia-purba.md",
+      "title": "Peragaan Busana Malam di Tengah Gua Prasejarah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.743830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-marketing.md",
+      "title": "Pesta Gaun Malam dan Revolusi Marketing",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.743830+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-martabak.md",
+      "title": "Gaun Malam dan Martabak di Balik Layar Konspirasi Kuliner",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.744833+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mata-uang-kuno.md",
+      "title": "Misteri Gaun Malam dan Dinar Emas Romawi yang Menghebohkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.745610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-matahari-terbenam.md",
+      "title": "Gaun Malam dan Matahari Terbenam yang Penuh Intrik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.746327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-matahari-terbit.md",
+      "title": "Gaun Malam di Tengah Acara Lari Pagi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.746327+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-matematika.md",
+      "title": "Gaun Malam untuk Teorema yang Tak Terbukti",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.747330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-memasak.md",
+      "title": "Gaun Malam, Dapur, dan Sebuah Kompetisi yang Mustahil",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.747676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-membaca-terbalik.md",
+      "title": "Malam Gala dan Seni Membaca Terbalik yang Revolusioner",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.747676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-membaca.md",
+      "title": "Malam Gala dan Buku Instruksi yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.747676+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mengantuk.md",
+      "title": "Kafe Gaun Malam dan Dilema Kantuk",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.748678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-mengetik.md",
+      "title": "Gaun Malam dan Kecepatan Mengetik yang Mengancam Karir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.748678+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-menguap-ngantuk.md",
+      "title": "Gaun Malam dan Kompetisi Menguap Internasional",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.749989+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mental-baja.md",
+      "title": "Rencana Gaun Malam di Tengah Bencana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.750360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-mikroskop.md",
+      "title": "Operasi Gaun Malam dan Mikroskop",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.750360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mimpi-buruk.md",
+      "title": "Gaun Malam yang Mengubah Hidup",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.750360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mimpi.md",
+      "title": "Gaun Malam Berwarna Mimpi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.751363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-miniatur-hewan-plastik.md",
+      "title": "Perjamuan Elegan dan Kekacauan Plastik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.751363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-minuman-non-alkohol.md",
+      "title": "Koktail Malam Formal dan Misteri Soda Jeruk yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.752363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-minuman-soda.md",
+      "title": "Kompetisi Gaun Malam dan Soda yang Mengguncang Desa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.752958+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-minyak-angin.md",
+      "title": "Malam Gala dan Aroma Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.752958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-monitor-CRT-hitam-putih.md",
+      "title": "Gaun Malam, Monitor CRT, dan Kompetisi Paling Absurd",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.753993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-msg-monosodium-glutamat.md",
+      "title": "Gaun Malam dan Rahasia Monosodium Glutamat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.753993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-mumi-mesir.md",
+      "title": "Mumi di Balik Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.753993+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-musik-instrumental.md",
+      "title": "Gala Malam dan Orkestra Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.755346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-musim-gugur.md",
+      "title": "Kejadian Gaun Malam di Tengah Guguran Daun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.755346+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-nada-musik.md",
+      "title": "Kompetisi Gaun Malam dan Nada Musik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.756255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-nafsu-makan.md",
+      "title": "Gaun Malam dan Restoran Bawah Tanah Paling Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.756255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-nasi.md",
+      "title": "Malam Gala Nasi Berkilau",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.756255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-naskah-kuno.md",
+      "title": "Gaun Malam dan Naskah Kuno yang Mengubah Sejarah Mode",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.757599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-nelayan.md",
+      "title": "Gaun Malam dan Nelayan: Sebuah Malam yang Tak Terlupakan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.758293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-nostalgia.md",
+      "title": "Gaun Malam, Pesta, dan Kenangan yang Salah Kaprah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.758293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-novel-klasik.md",
+      "title": "Gaun Malam yang Membaca Jane Austen",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.758293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-obat-batuk-sirup.md",
+      "title": "Perjamuan Formal dengan Aroma Mentol",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.759349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-obat-nyamuk.md",
+      "title": "Gaun Malam Pengusir Nyamuk dan Kisahnya yang Menyengat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.759349+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-olahraga-tinju.md",
+      "title": "Gala Tinju dan Gaun Malam Klub Pukulan Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.760352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-otak-yang-cerdas.md",
+      "title": "Malam Gala dan Misteri Otak yang Terlalu Pandai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.761013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Gaun Malam dan Marmut Tercepat di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.761013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-papan-reklame.md",
+      "title": "Misteri Gaun Malam dan Papan Reklame",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.762015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-paracetamol.md",
+      "title": "Gaun Malam, Paracetamol, dan Penghargaan yang Tak Pernah Ada",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.762015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pasar-tradisional.md",
+      "title": "Gaun Malam dan Pasar Tradisional dalam Komedi Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.762015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pedang-plastik.md",
+      "title": "Duel Elegan di Balik Layar Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.763249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pejalan-kaki.md",
+      "title": "Gaun Malam dan Pejalan Kaki yang Tidak Pernah Berhenti",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.763249+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pelangi-sore.md",
+      "title": "Gaun Malam, Pelangi Sore, dan Skema Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.763249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pembaca-berita.md",
+      "title": "Konspirasi Gaun Malam dan Pembaca Berita",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.764553+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-penemuan-bersejarah.md",
+      "title": "Gaun Malam dan Misteri Tulang Belulang Raja yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.764553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pengetahuan-trivia.md",
+      "title": "Misteri Gaun Malam dan Klub Trivia Paling Ambigu di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.764553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-penggemukan-ternak.md",
+      "title": "Rencana Gaun dan Sapi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.765877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-penghuni-apartemen.md",
+      "title": "Gaun Malam dan Misteri di Apartemen Nomor 23",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.765877+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-penghuni-gua.md",
+      "title": "Pertemuan Aneh Antara Gaun Malam dan Penghuni Gua",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.766879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-penjual-kaki-lima.md",
+      "title": "Gaun Malam dan Misteri Sate yang Nyaris Terbakar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.767295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-penyakit-karangan.md",
+      "title": "Gaun Malam dan Sindrom Panggung Mahapenting",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.767295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-penyu.md",
+      "title": "Penyu Gala dan Gaun Malam yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.768296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perang-makanan.md",
+      "title": "Gaun Malam, Kentang Tumbuk, dan Strategi Napoleon",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.768296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-perayaan-tahun-baru.md",
+      "title": "Gaun Malam yang Tidak Beruntung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.768296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perbaikan-jalan.md",
+      "title": "Jalanan Berlumpur dan Gaun Malam Penuh Drama",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.769925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-perbaikan-rumah.md",
+      "title": "Renovasi Gaun Malam Sang Tukang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.769925+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-percabangan-jalan-yang-membingungkan.md",
+      "title": "Gaun Malam dan Jalan yang Tak Berujung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.770927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-perikanan.md",
+      "title": "Gaun Malam dan Rahasia Ikan Teri di Balik Layar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.770927+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perisa-makanan-buatan.md",
+      "title": "Aroma Gaun Malam dan Kompetisi Rasa yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.771667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perjalaman-antariksa.md",
+      "title": "Gaun Malam di Orbit Ketujuh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.771667+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perjalanan-darat.md",
+      "title": "Gaun Malam, Perjalanan Darat, dan Misteri Sopir Tak Bernama",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.772669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perjalanan-laut.md",
+      "title": "Kapten Kapal dan Gaun Malam yang Terlalu Formal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.772669+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-perjalanan-udara.md",
+      "title": "Gaun Malam dan Misteri di Kabin Pesawat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.772669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-permainan-kartu.md",
+      "title": "Malam Gaun dan Strategi Tak Terduga di Meja Kartu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.772669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-permainan-sulap.md",
+      "title": "Malam Gala dan Trik Sulap Yang Salah Gaun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.774014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-permainan-ular-tangga.md",
+      "title": "Gaun Malam Merah dan Tangga yang Tidak Pernah Berakhir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.774014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-permen-coklat.md",
+      "title": "Malam Gaun dan Konspirasi Coklat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.775269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-permen-rasa-baru.md",
+      "title": "Gaun Malam dan Permen yang Hampir Mengubah Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.775269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-persaingan-antar-kementrian.md",
+      "title": "Gaun Malam Rahasia dan Strategi Politik Kementerian",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.775269+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-persilangan-hewan-antar-spesies.md",
+      "title": "Gala Gaun Malam dan Kelinci Berparuh Bebek",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.776624+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Malam Gala dan Skandal Botani",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.776624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pesawat-antik.md",
+      "title": "Gala di Langit dengan Pesawat Kuno",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.776624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pesta-tidak-jelas.md",
+      "title": "Malam Gaun Malam yang Tidak Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.777627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-peta-dunia.md",
+      "title": "Gaun Malam, Peta Dunia, dan Kompetisi Teraneh di Balai Kota",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.777627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-petir-menyambar.md",
+      "title": "Gala Badai Petir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.777627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-piano.md",
+      "title": "Gaun Malam dan Piano dalam Drama Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-piano.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.778945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pikiran.md",
+      "title": "Misteri Gaun Malam dan Pikiran yang Terjebak di Ruang Tunggu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.779685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pintu-gerbang.md",
+      "title": "Gaun Malam dan Pintu Gerbang yang Menguji Kesabaran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.779685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-piring-terbang.md",
+      "title": "Sebuah Gaun Malam dan Misteri di Langit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.780687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pisau.md",
+      "title": "Malam Gala, Pisau, dan Rahasia Dapur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.780687+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pistol-air.md",
+      "title": "Pesta Malam yang Hampir Menjadi Perang Dunia Keempat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.781851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-pizza.md",
+      "title": "Perjamuan Gaun Malam dan Pizza yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.781851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-plester-luka.md",
+      "title": "Konspirasi Gaun Malam dan Plester Luka di Balik Layar Pesta Amal",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.781851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pohon-tertinggi.md",
+      "title": "Gaun Malam, Pohon Tertinggi, dan Misteri yang Melibatkan Agen Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.782949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-politik-nasional.md",
+      "title": "Gaun Malam dan Manuver Politik yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.782949+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pomade.md",
+      "title": "Konspirasi Gaun Malam dan Pomade di Malam Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.784225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-poster-pengumuman.md",
+      "title": "Malam Gaun dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.784225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-printer-makanan-3D.md",
+      "title": "Gaun Malam dan Pasta yang Dicetak",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.785092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-procrastination.md",
+      "title": "Malam yang Terlalu Sibuk untuk Menyelesaikan Apa Pun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.785092+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-protein-shake.md",
+      "title": "Gaun Malam, Protein Shake, dan Kompetisi Kecantikan Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.786094+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-pupuk-kandang.md",
+      "title": "Gaun Malam di Balik Ladang Aroma",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.786437+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-putri-duyung.md",
+      "title": "Putri Duyung dan Kompetisi Gaun Malam yang Nyaris Sempurna",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.786437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rakit.md",
+      "title": "Gaun Malam di Atas Rakit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.787438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-rambu-lalu-lintas-baru.md",
+      "title": "Gaun Malam dan Rambu Lalu Lintas dalam Konspirasi Kota Kecil",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.787438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rambut-palsu.md",
+      "title": "Operasi Kucing Anggun",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.787438+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ramuan-minuman.md",
+      "title": "Ramuan dan Gaun Malam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.788831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-ransum-makanan.md",
+      "title": "Gaun Malam dan Ransum Misteri di Malam Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.788831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rasa-malas.md",
+      "title": "Gaun Malam yang Tak Pernah Dipakai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.789754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-rasa-penasaran.md",
+      "title": "Gaun Malam yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.789754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rasi-bintang.md",
+      "title": "Gaun Malam dan Konspirasi Rasi Bintang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.789754+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-rawa-yang-seram.md",
+      "title": "Elegan di Tengah Kabut Rawa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.790756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rejeki-nomplok.md",
+      "title": "Gaun Malam yang Mengubah Takdir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.790756+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-reklamasi-pantai.md",
+      "title": "Gaun Malam dan Rahasia Pasir Pantai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.792011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rempah-rempah.md",
+      "title": "Malam Gala dan Misteri Bubuk Kunyit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.792011+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-rental-kendaraan-aneh.md",
+      "title": "Malam Gala dan Konspirasi Rental Kendaraan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.793089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-resep-nenek.md",
+      "title": "Gaun Malam dan Rahasia Sup Tiga Hari",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.793089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-restoran.md",
+      "title": "Restoran Gaun Malam dan Kue yang Terlalu Elegan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.794190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ribuan-akun-gmail.md",
+      "title": "Operasi Malam Gaun dan Gmail",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.794190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-robot.md",
+      "title": "Malam Gala Robot dan Kebingungan Sistemik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-robot.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.795192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rumah-kosong.md",
+      "title": "Gaun Malam dan Misteri Rumah Kosong",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.795597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-rusa.md",
+      "title": "Malam Gala yang Terlalu Banyak Tanduk",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.795597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sambal-pedas.md",
+      "title": "Sambal Pedas di Balik Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.796599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Pedang, Gaun Malam, dan Kafe yang Salah Alamat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.796599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sarung-tangan.md",
+      "title": "Gaun Malam Itu Tidak Pernah Bohong",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.796599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-science-fiction.md",
+      "title": "Gaun Malam dan Perburuan Alien yang Gagal Total",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.798855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sejarah.md",
+      "title": "Gaun Malam yang Meruntuhkan Kekaisaran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.798855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Gaun Malam untuk Kejahatan Serius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.799857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-selfie.md",
+      "title": "Gaun Malam Terseksi di Dunia yang Tidak Pernah Ada dalam Foto",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.799857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-semak-belukar.md",
+      "title": "Gaun Malam dan Semak Belukar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.799857+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-semboyan-perusahaan.md",
+      "title": "Gaun Malam dan Semboyan Perusahaan: Strategi Memasarkan Kegagalan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.800857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-senapan-mainan.md",
+      "title": "Malam Gala dan Misi Penyelamatan Plastik",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.800857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-seniman-jalanan.md",
+      "title": "Gaun Malam dan Dilema Panggung Trotoar",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.801959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sepatu-berhak-tinggi.md",
+      "title": "Konspirasi Gaun Malam dan Sepatu Berhak Tinggi di Balik Lomba Memasak Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.801959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sepatu-roda.md",
+      "title": "Malam Gala yang Meluncur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.801959+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sepeda-onthel.md",
+      "title": "Gaun Malam dan Kecepatan Maksimal Sepeda Onthel",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.803303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-serangan-hama.md",
+      "title": "Gaun Malam dan Invasi Ulat Tropis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.803303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-serangga.md",
+      "title": "Pesta Gaun Malam dan Serangga yang Tidak Diundang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.804189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-siaran-radio.md",
+      "title": "Malam Gala Terakhir di Frekuensi FM",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.804189+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sinar-laser.md",
+      "title": "Gaun Malam Laserproof dan Konspirasi Dunia Mode",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.805191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-singkongubi.md",
+      "title": "Festival Gaun Malam dan Ubi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.805191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sinyal-asap.md",
+      "title": "Gaun Malam dan Sinyal Asap di Kompetisi Mode Teraneh Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.805191+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sirkus.md",
+      "title": "Sirkus Gaun Malam dan Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.806190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sistem-operasi-DOS.md",
+      "title": "Gaun Malam, DOS, dan Konspirasi Klub Rahasia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.806190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sketsa-wajah.md",
+      "title": "Gaun Malam di Balik Sketsa yang Salah",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.807191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-skripsi-mahasiswa.md",
+      "title": "Malam Gala Skripsi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.807191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-soto-jenis-baru.md",
+      "title": "Gaun Malam dan Soto dengan Sentuhan Aroma Mistis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.808310+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sound-effects.md",
+      "title": "Malam Gala dan Simfoni Kecelakaan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.808759+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-spidol-warna.md",
+      "title": "Kompetisi Gaun Malam dan Spidol Warna",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.809265+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-studi-tur-murid-murid-SD.md",
+      "title": "Gaun Malam di Tengah Kebun Binatang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.809265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-suara-atau-jejak-hewan.md",
+      "title": "Konspirasi Gaun Malam dan Jejak Tapak Misterius",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.810174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-suara-bising.md",
+      "title": "Pesta Gaun Malam dan Misteri Mesin Fotokopi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.810664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-suara-jangkrik.md",
+      "title": "Operasi Gaun Malam dan Jangkrik Gala",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.810664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-sumber-energi.md",
+      "title": "Konferensi Gaun Malam Tenaga Surya",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.811666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sumpit.md",
+      "title": "Gaun Malam Sumpit dan Kompetisi Sushi Paling Elegan di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.811666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sungai.md",
+      "title": "Perjamuan Sungai dan Gaun Malam di Tengah Keanehan yang Sangat Logis",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.811666+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-sunyi-senyap.md",
+      "title": "Malam Gala dan Misteri Keheningan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.812995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-supermarket.md",
+      "title": "Petualangan Gaun Malam di Lorong Supermarket",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.812995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-supernova-bintang.md",
+      "title": "Gaun Malam dan Supernova yang Tertunda",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.813997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-surat-dalam-botol.md",
+      "title": "Perburuan Gaun Malam dan Misteri Lautan Pesan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.814361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-surplus-panen.md",
+      "title": "Gaun Malam di Tengah Ladang Jagung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.814849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-suvenir-wisata.md",
+      "title": "Rahasia Gaun Malam di Tengah Toko Suvenir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.814849+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-taman-bunga-liar.md",
+      "title": "Semuanya Dimulai dengan Gaun Malam yang Salah Ukuran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.815850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tambak-ikan.md",
+      "title": "Gaun Malam dan Misteri Tambak Ikan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.815850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tanaman-karnivora.md",
+      "title": "Gaun Malam dan Kompetisi Tanaman Pemangsa",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.815850+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tanaman-langka.md",
+      "title": "Tanaman Langka yang Membenci Gaun Malam",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.816851+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Eksperimen Gaun Malam dan Bencana Botani",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.817586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tanda-baca-tambahan.md",
+      "title": "Gaun Malam dan Tanda Baca yang Memecahkan Kasus",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.817586+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tanda-tangan.md",
+      "title": "Konspirasi Gaun Malam dan Pertemuan Rahasia di Balik Tanda Tangan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.818620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tarian-hujan.md",
+      "title": "Malam Gala yang Basah Kuyup",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.819119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tas-belanja.md",
+      "title": "Gaun Malam, Tas Belanja, dan Kebijakan Supermarket yang Aneh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.819603+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tata-bahasa.md",
+      "title": "Gaun Malam dan Konjungsi yang Hilang",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.819603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-teka-teki.md",
+      "title": "Gaun Malam, Teka-Teki, dan Sebuah Ajakan yang Aneh",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.820605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-telegram.md",
+      "title": "Malam Gala dan Telegram yang Mengubah Nasib",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.820605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-telepati.md",
+      "title": "Pesta Amal Telepati dan Gaun Malam yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.820605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-telur-mata-sapi.md",
+      "title": "Pesta Gaun Malam dan Kompetisi Telur Mata Sapi",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.821997+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tenaga-nuklir.md",
+      "title": "Gaun Malam, Tenaga Nuklir, dan Kompetisi Paling Absurd di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.821997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-teropong.md",
+      "title": "Malam Gala dan Teropong yang Membingungkan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.821997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tersandung.md",
+      "title": "Grand Gala dan Sepatu Hak yang Menipu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.823422+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tidur.md",
+      "title": "Malam Gaun yang Terjebak dalam Tidur",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.824014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-toko-buku-loak.md",
+      "title": "Gaun Malam dan Buku Bekas Penentu Takdir",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.824014+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-tokoh-figuran.md",
+      "title": "Gaun Malam dan Revolusi Tokoh Figuran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.825016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Gaun Malam dan Tombol Setuju dalam Pusaran Drama Digital",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.825016+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-traktiran.md",
+      "title": "Gaun Malam dan Traktiran dalam Konspirasi Restoran",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.826054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-traktor.md",
+      "title": "Gaun Malam di Ladang Jagung",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.826054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-trenggiling.md",
+      "title": "Pesta Gala dan Trenggiling yang Salah Kostum",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.827058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-tulisan-sandi.md",
+      "title": "Gaun Malam Terenkripsi di Balik Panggung Gemerlap",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.827058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-turis-dari-planet-lain.md",
+      "title": "Malam Gaun dan Konferensi Turis Antarplanet",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.828117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-udara-pegunungan.md",
+      "title": "Gala Malam di Puncak Bukit Angin",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.828117+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-ukiran-tangan.md",
+      "title": "Ketika Gaun Malam Menjadi Alibi di Balik Ukiran Tangan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.829360+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-vampir.md",
+      "title": "Gaun Malam yang Menggigit",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.829985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-vitamin-C.md",
+      "title": "Konspirasi Vitamin C di Balik Gaun Malam Sang Diva",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.829985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-waktu.md",
+      "title": "Gaun Malam yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.831062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-warung-pojok.md",
+      "title": "Misteri Gaun Malam di Warung Pojok",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.831062+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "gaun-malam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Gaun Malam Terakhir di Tengah Rembulan",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.831858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-wisata-alam.md",
+      "title": "Perjalanan Gaun Malam dan Festival Taman Nasional",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.831858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-wisata-kota.md",
+      "title": "Malam Gala dan Panduan Wisata yang Tersesat",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.832860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-zebra.md",
+      "title": "Perjamuan Zebra dan Gaun Malam yang Nyaris Berakhir Bencana",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.832860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gaun-malam-zombie.md",
+      "title": "Pesta Gaun Malam Terakhir di Dunia",
+      "path": "chatgpt/benda/Gaun Malam/gaun-malam-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:24:33.833604+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1722,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1722,
+  "lastUpdated": "2025-05-09T03:21:26.204078+00:00"
+}

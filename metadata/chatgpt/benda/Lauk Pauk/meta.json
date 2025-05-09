@@ -1,0 +1,3512 @@
+{
+  "name": "Lauk Pauk",
+  "path": "chatgpt/benda/Lauk Pauk",
+  "files": [
+    {
+      "name": "lauk-pauk-Ayam.md",
+      "title": "Konferensi Ayam dan Rahasia Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.520527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Balon-Udara.md",
+      "title": "Petualangan Kuliner di Angkasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.521026+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Ban-Bekas.md",
+      "title": "Restoran Revolusioner dengan Ban Bekas",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.521516+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Bantal-Guling.md",
+      "title": "Resep Rahasia Bantal Guling dan Sup Krim Jagung",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.522261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Batu-Bata.md",
+      "title": "Supaya Hidup Tak Hanya Lauk dan Bata",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.522261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Bawang-Putih.md",
+      "title": "Rahasia Lezat di Balik Kompetisi Bawang Putih Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.522261+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Bebek.md",
+      "title": "Bebek, Nasi Goreng, dan Konferensi Rahasia di Tepi Danau",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.523679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Beras.md",
+      "title": "Misteri Lauk Pauk dan Konspirasi Besar Beras",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.523679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Botol-Kaca.md",
+      "title": "Petualangan Para Pecinta Botol dan Sup Tomat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.523679+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Buku-Catatan.md",
+      "title": "Konspirasi Rendang dan Buku Catatan Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.525166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Bunga-Mawar.md",
+      "title": "Dapur Mawar dan Ayam yang Penuh Drama",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.525166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Cendol.md",
+      "title": "Konspirasi Cendol dan Sambal Terasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.526012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Cermin.md",
+      "title": "Cermin dan Lauk Pauk Restoran Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.526012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Cokelat-Batangan.md",
+      "title": "Masak-Memasak dan Misteri Cokelat Batangan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.526885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Daftar-belanja.md",
+      "title": "Kekuatan Rahasia di Balik Daftar Belanja",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.526885+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Dasi-Kupu-kupu.md",
+      "title": "Misteri Dasi Kupu-Kupu dan Sup Tom Yam yang Tertukar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.526885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Donat.md",
+      "title": "Misteri Donat dan Rahasia Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.527888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Drama-Radio.md",
+      "title": "Konspirasi Sup Ayam dan Drama Radio Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.528621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Ember-air.md",
+      "title": "Ember Air dan Revolusi Lauk-Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.528621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Gamelan.md",
+      "title": "Orkestra Nasi Goreng dan Misteri Kentang Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.528621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Gelas.md",
+      "title": "Diplomasi di Meja Makan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.529998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Gudang.md",
+      "title": "Misteri Gudang Sambal yang Tak Pernah Habis",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.530524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Halaman-rumah.md",
+      "title": "Misteri Ayam Panggang dan Pohon Mangga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.531003+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Ikan-tuna.md",
+      "title": "Rahasia Besar di Balik Festival Lauk Pauk dan Ikan Tuna Tahunan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.531487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Jalan-Setapak.md",
+      "title": "Misteri Pengorbanan Nasi Goreng di Jalan Setapak",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.531952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Jam-Dinding.md",
+      "title": "Sebuah Restoran dan Jam Dinding yang Tidak Pernah Sepakat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.531952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Jendela.md",
+      "title": "Jendela Dapur dan Konspirasi Sup Kacang Merah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.532826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Jeruk.md",
+      "title": "Resep Rahasia Klub Jeruk dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.532826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kacang.md",
+      "title": "Kacang-kacangan dan Konspirasi Rendang Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.532826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kalkulator.md",
+      "title": "Perhitungan Sempurna di Kantin Takdir",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.534001+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kambing.md",
+      "title": "Restoran Gaib dan Kambing yang Bersertifikat ISO",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.534001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kasur.md",
+      "title": "Persekutuan Dapur dan Tidur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.535054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kebun-binatang.md",
+      "title": "Kebun Binatang dan Misteri Harta Karun Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.535827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Keju.md",
+      "title": "Konspirasi Keju dan Lauk Pauk di Warung Bu Darni",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.536343+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat dan Sup yang Tak Pernah Jadi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.536343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kentang-Goreng.md",
+      "title": "Misteri Rendang dan Kentang Goreng di Restoran Paling Dicari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.537238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kerajinan-tangan.md",
+      "title": "Klub Rahasia Pengrajin dan Tukang Masak Eksperimental",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.537238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Keranjang.md",
+      "title": "Keranjang yang Memecahkan Masalah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.537238+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kereta-Api.md",
+      "title": "Menu Rahasia Stasiun Kereta Api dan Misteri Makanan Berlari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.538634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kertas.md",
+      "title": "Misteri Resep Gulai dan Konferensi Kertas Terlarang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.538634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kipas-Angin.md",
+      "title": "Warung Nasi dan Kipas Angin Keajaiban",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.538634+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kopi-Bubuk.md",
+      "title": "Rapat Kritis di Kedai Kopi Bubuk dan Lauk Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.540008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Korek-Api.md",
+      "title": "Restoran Misterius dan Korek Api yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.540432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Kue-lebaran.md",
+      "title": "Operasi Rahasia Rendang dan Nastar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.540432+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Kunci-Gembok.md",
+      "title": "Misteri Rendang yang Dikunci Rapat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.540432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Lampu-Minyak.md",
+      "title": "Revolusi Kuliner di Bawah Cahaya Lampu Minyak",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.541434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Lem-Uhu.md",
+      "title": "Kompetisi Kuliner dan Lem dalam Bencana Catering Desa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.542134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Lilin.md",
+      "title": "Restoran Gourmet dan Lilin yang Tak Pernah Padam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.542134+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Lonceng.md",
+      "title": "Kompetisi Masak dan Misteri Lonceng yang Tak Berbunyi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.543119+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Madu-Murni.md",
+      "title": "Restoran Rahasia Penyihir Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.543119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Mainan-Anak-anak.md",
+      "title": "Persekongkolan Katering dan Balita",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.543119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Mangga.md",
+      "title": "Kompetisi Kuliner Legendaris: Misteri di Balik Mangga dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.544577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Meja.md",
+      "title": "Persekongkolan Rahasia di Antara Lauk Pauk dan Meja",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.544577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Menu-sarapan.md",
+      "title": "Sebuah Pagi di Restoran Sarapan Terbaik yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.545319+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Mie-Instan.md",
+      "title": "Kompetisi Mie Instan Paling Inovatif Sedunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.545319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Nanas-Kaleng.md",
+      "title": "Keributan Nanas Kaleng dan Lauk Pauk di Meja Kantin",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.546202+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Nyamuk.md",
+      "title": "Restoran Nyamuk dan Rahasia Sup Rendah Kalori",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.546685+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Obeng.md",
+      "title": "Restoran Pertama di Dunia yang Menggunakan Obeng sebagai Alat Utama Memasak",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.546685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Oreo.md",
+      "title": "Konspirasi Rahasia di Balik Lauk Pauk dan Oreo",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.547688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Pakan-Ternak.md",
+      "title": "Misteri Pabrik Telur Ayam Bayangan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.547688+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Paku.md",
+      "title": "Menu Rahasia Warung \"Paku dan Piring\"",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.547688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Panci.md",
+      "title": "Misteri Nasi Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.549106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Patung.md",
+      "title": "Misteri Patung dan Dendeng yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.549106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Pelelangan.md",
+      "title": "Lelang Rahasia Untuk Gulai Terenak di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.549980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Permen-Karet.md",
+      "title": "Strategi Kuliner Permen Karet dan Lauk Pauk yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.549980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Piring.md",
+      "title": "Sekolah Tinggi Ilmu Piring dan Lauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.550951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Pisang.md",
+      "title": "Pisang, Sup Ayam, dan Masalah Restoran Terbaik di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.551419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Pohon-kelapa.md",
+      "title": "Kompetisi Masak di Bawah Pohon Kelapa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.551890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Roti-Bakar.md",
+      "title": "Kompetisi Gourmet Roti Bakar dan Lauk Favorit",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.551890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Roti-Tawar.md",
+      "title": "Strategi Rahasia Roti Tawar dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.552891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sabun.md",
+      "title": "Kompetisi Sabun Kuliner Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.552891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sandal-Jepit.md",
+      "title": "Misteri Sandal Jepit dan Warung Lauk Pauknya Pak Darman",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.552891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Sapi.md",
+      "title": "Restoran dengan Menu yang Sangat Peka",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.554331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sapu-Lidi.md",
+      "title": "Perjamuan Paling Aneh di Desa Sapujagat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.554331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Selai-Kacang.md",
+      "title": "Konspirasi Rahasia Klub Penggemar Selai Kacang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.554331+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Selang-Air.md",
+      "title": "Misteri Lauk Pauk dan Selang Air di Desa Tiga Pancuran",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.554331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Semangka.md",
+      "title": "Perang Semangka di Rapat Komisi Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.555823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Sendok-garpu.md",
+      "title": "Persekongkolan Rahasia di Balik Meja Makan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.556855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sepatu.md",
+      "title": "Misteri Sepatu dan Rahasia Resep Gulai Sapi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.556855+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Setrika.md",
+      "title": "Persekutuan Rahasia Antara Setrika dan Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.557861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sikat-Gigi.md",
+      "title": "Misteri Sikat Gigi dan Lauk Pauk di Restoran Paling Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.557861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Sisir.md",
+      "title": "Persekutuan Rahasia Antara Nasi Goreng dan Sisir",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.559112+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sofa.md",
+      "title": "Kursi Sofa dan Rahasia Rendang yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.559664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Sosis.md",
+      "title": "Misteri Sosis yang Berbunyi di Malam Hari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.560473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Sprei.md",
+      "title": "Konspirasi Noda Sop Ayam dan Sprei Hotel",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.560473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Susu-Kaleng.md",
+      "title": "Episode Sarapan dan Susu Kaleng yang Lupa Tujuan Hidupnya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.561475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Tanaman-hias.md",
+      "title": "Misteri Semur Hijau dan Revolusi Tanaman Hias",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.561475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Tas-Sekolah.md",
+      "title": "Operasi Rahasia Si Tas Sekolah dan Misteri Lauk Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.562475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Teh-Hijau.md",
+      "title": "Kompetisi Kuliner Paling Absurdi di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.562475+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Telur-Asin.md",
+      "title": "Telur Asin dan Misteri Kantin Universitas",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.562475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Tempe-Bacem.md",
+      "title": "Konspirasi Tempe Bacem di Balik Layar Warung Makan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.563812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Terompet.md",
+      "title": "Harmoni Hidangan dan Terompet yang Tersesat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.563812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Topi-Jerami.md",
+      "title": "Revolusi Topi Jerami dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.563812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Uang-receh.md",
+      "title": "Koin-Koin yang Mengatur Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.564813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Udang-Goreng.md",
+      "title": "Klub Rahasia Udang Goreng Terbaik di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.564813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-Wortel.md",
+      "title": "Misteri di Balik Klub Rahasia Pecinta Wortel",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.565813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-Yoghurt.md",
+      "title": "Revolusi Yoghurt dan Lauk Pauk dalam Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.566383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-action-figure.md",
+      "title": "Dilema Dapur dan Perang Mainan di Hari Minggu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.566383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-akrobat.md",
+      "title": "Sirkus Tumis dan Roti Panggang yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.566383+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-akuarium.md",
+      "title": "Konspirasi Rahasia di Balik Akuarium Sushi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.567816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-album-foto.md",
+      "title": "Kisah Album Foto dan Makaroni yang Dituntut ke Pengadilan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.567816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-alien-miskroskopis.md",
+      "title": "Spaghetti yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.567816+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-alternatif-dari-internet.md",
+      "title": "Resep Rahasia Ayam Goreng dan Kacau Balau di Dunia Maya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.569400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-alun-alun.md",
+      "title": "Misteri Rendang di Alun-Alun Kota",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.569957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-alur-cerita.md",
+      "title": "Hidup dan Mati di Antara Sepiring Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.569957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-anggota-DPR.md",
+      "title": "Konspirasi Rendang dan Legislasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.569957+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-angin-ribut.md",
+      "title": "Badai Kacau di Pasar Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.571403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-angin.md",
+      "title": "Rahasia Angin dan Sambal Kacang di Desa Tengok Atas",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.571968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-anjing-laut.md",
+      "title": "Kafe Laut dan Anjing Laut dengan Selera Tinggi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.571968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-arsip-digital.md",
+      "title": "Arsip Digital Nasi Goreng yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.573354+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-arsip-rahasia.md",
+      "title": "Misteri Gulai dan Arsip Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.574006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-asam-cuka.md",
+      "title": "Perang Dingin di Balik Meja Makan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.574565+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-asuransi-yang-tidak-umum.md",
+      "title": "Asuransi Rendang dan Kasus Telur Ilegal di Kantor",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.575110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-audisi-superhero.md",
+      "title": "Pahlawan Lauk Pauk dan Audisi Superhero Teraneh di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.575684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-awan-mendung.md",
+      "title": "Restoran Misterius dan Ramalan Cuaca",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.575684+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-ayam-goreng.md",
+      "title": "Misteri Resep Rahasia Ayam Goreng yang Tidak Pernah Ada",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.576692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-badai-salju.md",
+      "title": "Perjamuan Sup Terakhir di Tengah Badai Salju",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.576692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bajak-laut.md",
+      "title": "Bajak Laut dan Kue dari Laut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.577702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-baju-baru.md",
+      "title": "Rahasia Dapur dan Pakaian",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.578176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-baju-bekas.md",
+      "title": "Restoran Sekaligus Boutique",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.578176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-baju-hazmat.md",
+      "title": "Restoran dengan Protokol Hazmat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.578176+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bakso.md",
+      "title": "Seminar Bakso dan Lauk Pauk dalam Konteks Geopolitik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.579179+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-balsem-gosok.md",
+      "title": "Perkara Lauk Pauk dan Balsem Gosok",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.579977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-banjir.md",
+      "title": "Masalah Besar di Festival Lauk Pauknya Desa Kripik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.579977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Utopi Lauk Pauknya Pak Joyo dan Keajaiban Mug Self-Stirring",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.579977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-barang-retro.md",
+      "title": "Konspirasi di Balik Salad Kentang dan Mesin Tik Tua",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.580979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-barang-teraneh-yang-dijual-online.md",
+      "title": "Pasar Online Paling Absurd di Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.580979+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bayangan.md",
+      "title": "Bayangan di Atas Piring: Misteri Kuliner yang Tak Terpecahkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.582357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bedak-talkum.md",
+      "title": "Konspirasi Rahasia Bedak Talkum dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.582357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bekal-makanan.md",
+      "title": "Bekal Makanan dan Konspirasi Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.583184+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bekal-piknik.md",
+      "title": "Piknik Paling Membingungkan di Bukit Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.583686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-belalang.md",
+      "title": "Belalang dan Konferensi Rahasia Lauk-Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.583686+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-belanja-bulanan.md",
+      "title": "Komedi Catatan Belanja dan Ayam Beku Tak Tergunakan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.584611+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-benda-luar-angkasa-supermassive.md",
+      "title": "Restoran di Tepi Lubang Hitam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.585147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berenang.md",
+      "title": "Rahasia Kolam Renang dan Sup Tomyam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.585147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berita-dunia.md",
+      "title": "Konferensi Lauk Dunia dan Krisis Mangkuk Sup",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.586360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berjalan-mundur.md",
+      "title": "Misi Rahasia Tahu Goreng dan Klub Jalan Mundur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.586360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berkedip.md",
+      "title": "Kisah Ayam Goreng yang Menguji Mata",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.587412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-berkemah.md",
+      "title": "Menu Misterius di Tengah Hutan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.588502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berkeringat.md",
+      "title": "Kompetisi Dapur Basah Terheboh di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.589492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-berlari.md",
+      "title": "Kejuaraan Lari dan Gulai Ayam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.589492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bernyanyi.md",
+      "title": "Lomba Karaoke dan Resep Rahasia dari Planet Bumi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.590534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bersih-bersih-mingguan.md",
+      "title": "Dilema Rendang dan Debu Mingguan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.591549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bersin.md",
+      "title": "Klub Bersin dan Keajaiban Sop Ikan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.591549+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-beruang.md",
+      "title": "Beruang dan Konferensi Rahasia Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.592575+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bicara-cepat.md",
+      "title": "Perdebatan Besar di Meja Makan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.592575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bintang-jatuh.md",
+      "title": "Bintang Jatuh di Tengah Pesta Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.593572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bintang-laut.md",
+      "title": "Restoran Rahasia di Dasar Laut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.594142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-biografi.md",
+      "title": "Hidup dan Nasi Goreng: Memoar yang Tidak Pernah Diminta",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.594142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bioluminescence.md",
+      "title": "Restoran Cahaya yang Mengguncang Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.594142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-biskuit.md",
+      "title": "Perdebatan Filosofis di Tengah Sajian Sup dan Biskuit",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.595552+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bisnis-kripto-abal-abal.md",
+      "title": "Sup Kriptografi dan Ayam Goreng Tokenisasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.595552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-bola-plastik.md",
+      "title": "Kompetisi Bola Plastik dan Sup Ayam Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.596555+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bonus-pembelian.md",
+      "title": "Penawaran Eksklusif dan Keinsafan Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.596986+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-buah-ara.md",
+      "title": "Dapur Rahasia Buah Ara dan Misteri Rendang Tak Tertandingi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.597491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-buah-labu.md",
+      "title": "Konspirasi Salad Labu dan Rendang yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.597491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-buah-segar.md",
+      "title": "Misteri Salad yang Membingungkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.597491+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-budaya-amerika-americana.md",
+      "title": "Petaka di Festival Daging Panggang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.598493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-budaya-jepang.md",
+      "title": "Warung Sushi Rahasia di Tengah Ladang Wasabi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.598493+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-budaya-mesir-kuno.md",
+      "title": "Kejahatan di Pasar Lentil Giza",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.599735+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-budaya-mesopotamia-kuno.md",
+      "title": "Restoran Mesopotamia dengan Taburan Misteri",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.599735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-budaya-viking.md",
+      "title": "Rahasia Sup Kaldu Emas ala Viking",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.600733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Memasak yang Berujung Malapetaka",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.600733+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-bulan-purnama.md",
+      "title": "Konspirasi Rahasia di Balik Gulai dan Cahaya Bulan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.601734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-burung-bangau.md",
+      "title": "Menu Bangau dan Konspirasi Nasi Uduk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.601734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-burung-merak.md",
+      "title": "Merak yang Menyukai Salad Kentang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.601734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-burung-merpati-pos.md",
+      "title": "Restoran Merpati Pos dan Misteri Nasi Goreng Tak Sampai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.603153+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-burung-pemakan-bangkai.md",
+      "title": "Restoran Eksklusif dan Konferensi Burung Pemakan Bangkai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.604321+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-burung-unta.md",
+      "title": "Restoran Burung Unta dan Misteri Sup Tak Tertandingi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.605183+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-cabai.md",
+      "title": "Perjamuan Rahasia di Balik Warung Cabai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.605923+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-catatan-kecil.md",
+      "title": "Catatan dari Dapur yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.606927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-cegukan.md",
+      "title": "Klub Rahasia Penyembuh Cegukan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.606927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-cerita-The-Lord-of-the-Rings.md",
+      "title": "Resep Rahasia Gandalf dan Masalah Sup Jamur di Shire",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.607963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-cerita-pendek.md",
+      "title": "Misteri Sop Ayam yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.607963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-cerobong-asap.md",
+      "title": "Pertemuan Rahasia di Cerobong Asap Restoran Tiga Bintang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.607963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-daging-sapi-wagyu-termahal.md",
+      "title": "Konspirasi Daging Wagyu dan Pakar Lauk Pauk Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.609296+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-danau.md",
+      "title": "Persekutuan Rahasia Tukang Masak Danau Ginanda",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-danau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.609296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-daur-ulang.md",
+      "title": "Revolusi Piring Plastik dan Misi Sambal yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.610155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-desain-font.md",
+      "title": "Desain Font yang Menyelamatkan Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.610155+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-desain-logo.md",
+      "title": "Ketika Logo dan Lauk Bertemu di Meja Diskusi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.611127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-dinding-tembok.md",
+      "title": "Misteri Dinding Tembok di Warung Pecel Lele Pak Giman",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.611127+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-donasisumbangan.md",
+      "title": "Lelang Lauk Legendaris yang Membingungkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.612042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-dosen-filsafat.md",
+      "title": "Filosofi Nasi Goreng dan Misteri Tahu yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.612042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-drama-berseri.md",
+      "title": "Rahasia Dapur di Balik Layar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.612042+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-drama-sekolah.md",
+      "title": "Akademi Kuliner Tak Kasatmata dan Drama Antar Meja Kantin",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.613299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-drum-alat-musik.md",
+      "title": "Sup Kuah Kaldu dan Irama Drum yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.613968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ekonomi-global.md",
+      "title": "Perang Global Akibat Kecap Manis",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.613968+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-ensiklopedia.md",
+      "title": "Perpustakaan Rasa Saus Tiram",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.614882+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-es-krim.md",
+      "title": "Strategi Makan Siang Terhebat yang Pernah Gagal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.615671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-es-teh.md",
+      "title": "Misteri Restoran dan Sekte Pemuja Es Teh",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.615671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-etalase-toko.md",
+      "title": "Rahasia Etalase Toko dan Lauk yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.615671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-fairytaledongeng.md",
+      "title": "Petualangan Kuliner Putri Nasi Uduk dan Si Koki Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.617085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-fans-club.md",
+      "title": "Klub Rahasia Pencinta Nugget Ayam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.617085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-fenomena-pasang-surut.md",
+      "title": "Restoran Pinggir Pantai dengan Pasang Surut Masalah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.617085+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-film-berbiaya-murah.md",
+      "title": "Petualangan Kuliner di Balik Layar Film",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.618446+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-film-kartun.md",
+      "title": "Drama di Balik Panci dan Animasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.619107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-firaun-mesir.md",
+      "title": "Rahasia Sup Lentil Sang Firaun",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.619107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-fosil.md",
+      "title": "Misteri Fosil Sup Ayam Menghebohkan Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.620074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-funitur-jenis-baru.md",
+      "title": "Revolusi Meja Makan Berintegrasi Dengan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.620670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-galaksi-bintang.md",
+      "title": "Perang Bintang dan Perburuan Resep Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.620670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-game-komputer.md",
+      "title": "Turnamen Nasi Goreng dan Rahasia Cheat Ayam Kecap",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.620670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gang-kecil.md",
+      "title": "Misteri Kari yang Hilang di Gang Sempit",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.622083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-garam-himalaya.md",
+      "title": "Kompetisi Garam Himalaya dan Lauk Pauk Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.622083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gas-mulia.md",
+      "title": "Misteri Rendang Neon di Balik Tabung Helium",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.622083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gaun-malam.md",
+      "title": "Misteri Sup Tomat di Balik Pesta Gala",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.623614+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-gaya-hidup-alternatif.md",
+      "title": "Revolusi Salad di Desa Karbohidrat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.624084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gaya-potongan-rambut.md",
+      "title": "Salon dan Soto: Sebuah Kisah Revolusi Cita Rasa dan Rambut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.624572+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-gedung-bertingkat.md",
+      "title": "Misteri Sambal di Puncak Gedung Bertingkat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.624572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gelembung-sabun.md",
+      "title": "Menu Hari Ini Sabun, Ayam, dan Krisis Identitas di Dapur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.625482+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-geografi.md",
+      "title": "Peta Dunia dan Rahasia Sambal Uleg",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.625983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gerakan-lambat.md",
+      "title": "Perjamuan yang Terlambat Satu Abad",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.625983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gerhana-bulan.md",
+      "title": "Festival Rendang dan Gerhana Bulan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.625983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gerimis.md",
+      "title": "Restoran Pinggir Jalan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.626985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gitar.md",
+      "title": "Konser Dapur Rahasia Yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.626985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-golf-atau-olahraga-mahal-lain.md",
+      "title": "Klub Golf dan Kecap Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.628880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-gosip-selebriti.md",
+      "title": "Nasi Goreng yang Menyelamatkan Karir Popstar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.628880+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-gunung-berapi.md",
+      "title": "Festival Rendang dan Gunung Berapi yang Hampir Meletus",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.629827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-halilintar.md",
+      "title": "Restoran Petir dan Rendang Tersambar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.629827+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-halte-bus.md",
+      "title": "Tumis Kangkung di Halte Serbaguna",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.630874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-hantu.md",
+      "title": "Hantu dalam Restoran dengan Menu Paling Membingungkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.630874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-harapan.md",
+      "title": "Pemilu Kepala Desa dan Sup Ayam yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.630874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-harmonika.md",
+      "title": "Festival Harmoni Lauk di Desa Selaras",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.632282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-harta-karun.md",
+      "title": "Rahasia Resep Ayam Goreng dan Petualangan di Balik Wajan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.632282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-helm.md",
+      "title": "Helm dan Lauk yang Membingungkan Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-helm.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.632282+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-hewan-purba.md",
+      "title": "Resep Rahasia Dino dan Sambal Buntut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.633604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-hujan-es.md",
+      "title": "Perang Semur dan Hujan Es Terburuk di Sejarah Desa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.633604+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-hukum-fisika.md",
+      "title": "Sup Ayam yang Mengubah Gravitasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.634494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Alfabet dan Sup Ayam Kedondong",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.634494+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-hutan-lebat.md",
+      "title": "Rahasia Rendang di Tengah Rimba",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.635428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-hutan-yang-lebat.md",
+      "title": "Misteri Rantang dan Hutan yang Terlalu Hijau",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.635428+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-ikan-asin.md",
+      "title": "Menu Rahasia Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.636362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ikan-hias.md",
+      "title": "Pesta Makan Malam dan Konspirasi Ikan Cupang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.636362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ikan-hiu.md",
+      "title": "Restoran Terapung Pak Arman dan Masalah Ikan Hiu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.636362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ikan-mas.md",
+      "title": "Rahasia Sup Ikan Mas yang Tidak Pernah Terlihat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.637699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-isi-dompet.md",
+      "title": "Dompet Kosong dan Restoran Ayam Panggang yang Tak Terduga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.637699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-isi-kulkas.md",
+      "title": "Hidup dan Mati dalam Strategi Memasak Hati Ayam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.638647+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-isyarat-tangan.md",
+      "title": "Rahasia Sup Rahasia dan Tangan yang Sibuk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.638647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-iuran-warga.md",
+      "title": "Rapat Warga Paling Membingungkan Sepanjang Sejarah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.639571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-jalan-buntu.md",
+      "title": "Misteri Buntut Lauk di Jalan Buntu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.639571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-jasa-pencucian.md",
+      "title": "Restoran Lauk Kilat dan Dilema Deterjen",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.640518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-jejak-kaki.md",
+      "title": "Jejak Misterius di Atas Puding Karamel",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.640518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-joged-dangdut.md",
+      "title": "Festival Dangdut dan Spaghetti Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.641705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-junk-food.md",
+      "title": "Revolusi Dapur Cepat Saji yang Tidak Disengaja",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.641705+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kabut-tebal.md",
+      "title": "Kabut Gulai dan Persekutuan Para Koki",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.642694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kacamata-baca.md",
+      "title": "Misteri Sup Kentang dan Kacamata yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.642694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kacamata.md",
+      "title": "Rahasia Sop Ayam dan Kacamata Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.643600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kaligrafi.md",
+      "title": "Kompetisi Kaligrafi Sup Ayam Terhebat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.643600+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kamus.md",
+      "title": "Perdebatan Kamus dan Kari Ayam di Sebuah Kompetisi Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.644487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kantin-sekolah.md",
+      "title": "Kantin Sekolah dan Misteri Lauk yang Tidak Pernah Sama Dua Kali",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.644487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kantong-baju.md",
+      "title": "Rahasia Kantong Baju dan Sup Ayam yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.644487+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kapal-karam.md",
+      "title": "Rahasia Sup Krim Kepiting di Pulau Terpencil",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.645813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kapal-pesiar.md",
+      "title": "Kapten Kapal Pesiar dan Sepiring Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.645813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kapal-selam.md",
+      "title": "Kapal Selam dan Masalah Sup Ayam yang Terlalu Serius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.646758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-karakter-NPC.md",
+      "title": "Restoran Misteri dan Makaroni yang Mencurigakan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.646758+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kaset-pita.md",
+      "title": "Misteri Resep Rahasia dan Kaset Pita Paling Dicari di Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.647760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-keadaan-distopia.md",
+      "title": "Republik Sup Ayam yang Tragis Tapi Penuh Tawa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.647760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-keadaan-utopia.md",
+      "title": "Republik Lauk Pauknesia yang Makmur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.647760+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kebahagiaan.md",
+      "title": "Perang Sambal di Pasar Takdir",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.649029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kebijakan-pajak-baru.md",
+      "title": "Perdebatan Pajak Sosis yang Mengubah Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.649029+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kebingungan.md",
+      "title": "Rahasia Sup Ayam dan Konspirasi Sendok yang Membingungkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.649029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kebosanan.md",
+      "title": "Restoran Tiga Rasa Tapi Tidak Ada yang Suka",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.650518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kebun-sayur.md",
+      "title": "Festival Masak Misterius di Ladang Brokoli",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.650518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kecambah.md",
+      "title": "Warung Kecambah dan Dilema Lauk Tanpa Nama",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.650518+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kedinginan.md",
+      "title": "Perang Sup Ayam di Tengah Beku",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.652142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kegalauan.md",
+      "title": "Restoran Tempat Pelanggan Menentukan Kesedihan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.652142+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Sarden dan Pasir Pantai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.653089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kehabisan-persediaan.md",
+      "title": "Persekongkolan Rahasia di Balik Kehabisan Persediaan Daging Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.653089+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kehausan.md",
+      "title": "Ketika Restoran Menjadi Arena Perdebatan Filosofis Tentang Kehausan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.653089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kehidupan-santai.md",
+      "title": "Rahasia Besar di Balik Warung Pecel Lele",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.654855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kekenyangan.md",
+      "title": "Festival Lauk Pauk dan Misteri Perut Tak Terisi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.655794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kelaparan.md",
+      "title": "Konferensi Besar Para Pakar Lauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.656288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kelelawar.md",
+      "title": "Restoran Kelelawar dengan Menu Tersembunyi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.656784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kelomanghermit-crab.md",
+      "title": "Pesta Kelomang dan Hidangan yang Tidak Terduga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.656784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kendang-alat-musik.md",
+      "title": "Kompetisi Kendang dan Nasi Goreng Rahasia di Warung Pak Darto",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.656784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kepanasan.md",
+      "title": "Resep Rahasia Para Petarung Udara",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.658230+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kepiting.md",
+      "title": "Kejutan Kepiting di Restoran Lauk Super Mewah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.658230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Lauk Pauk di Festival Kuliner Kerang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.658230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-keripik.md",
+      "title": "Konspirasi Lauk Pauk dan Keripik yang Mengguncang Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.659698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kerupuk.md",
+      "title": "Harapan Kerupuk di Tengah Misi Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.660407+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kesepian.md",
+      "title": "Sup Sekawan di Tengah Duka Kesepian",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.660899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kisah-petualangan.md",
+      "title": "Petualangan Sendok dan Sambal di Tengah Konspirasi Dapur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.661439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kliping-berita.md",
+      "title": "Seminar Rahasia Soto Ayam dan Kliping yang Menggemparkan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.661439+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-koboi.md",
+      "title": "Duel di Padang Bumbu Dapur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.662696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-koleksi-perangko.md",
+      "title": "Klub Perangko dan Krisis Sup Ayam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.662696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kombinasi-warna.md",
+      "title": "Misteri Warna-Warni Soto Ayam di Restoran Tepi Jalan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.663701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-komputer-kuantum.md",
+      "title": "Proyek Gulai Kuantum dan Ketidakpastian Nasi Padang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.663701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kopi-instan.md",
+      "title": "Restoran Lauk Kopi: Inovasi Kuliner yang Mengacaukan Lidah dan Akal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.663701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kosmetik.md",
+      "title": "Resep Rahasia Masker Wajah dari Dunia Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.665181+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kota-bawah-tanah.md",
+      "title": "Koki, Kentang, dan Kota di Bawah Tanah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.665181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-kriteria-barang-mewah.md",
+      "title": "Semangkuk Sup Seharga Sebuah Pulau",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.666182+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kuda-terbang.md",
+      "title": "Restoran Langit Rasa Ajaib",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.667361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kuliner-ekstrim.md",
+      "title": "Festival Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.667361+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kunang-kunang.md",
+      "title": "Pertarungan Epik Antara Sambal Petir dan Kunang-Kunang Resor",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.668389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kura-kura.md",
+      "title": "Misteri Sup Krim dan Kura-Kura di Balik Ladang Wortel",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.668389+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-kursi-yg-nyaman.md",
+      "title": "Restoran yang Menolak Berdiri",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.669412+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lagu-pengantar-tidur.md",
+      "title": "Restoran Malam Lagu dan Nasi Kukus",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.670149+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lampu-hemat-energi.md",
+      "title": "Konspirasi Lauk Pauk dan Lampu Hemat Energi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.671060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lapangan-kosong.md",
+      "title": "Lomba Masak di Lapangan Kosong dengan Judul Paling Panjang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.671602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-laut-dalam.md",
+      "title": "Misteri Sup Krustasea Terlarang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.672116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-lelucon.md",
+      "title": "Kompetisi Resep Rahasia di Kota Kecil",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.672116+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lemari-besi.md",
+      "title": "Operasi Rahasia Lemari Besi dan Nasi Padang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.672116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-libur-panjang.md",
+      "title": "Rahasia Tersembunyi di Balik Rendang dan Libur Panjang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.673415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-lorong-bawah-tanah.md",
+      "title": "Operasi Spesial Sup Lorong",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.674098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-lukisan-abstrak.md",
+      "title": "Galeri Seni dan Saus Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.674098+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lukisan-gua.md",
+      "title": "Misteri Sambal Purba dan Galeri Batu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.675000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-lumba-lumba.md",
+      "title": "Restoran Laut dan Lumba-Lumba yang Salah Paham",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.675495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-lupa.md",
+      "title": "Misteri Kari Hilang di Balik Ingatan yang Samar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.675495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-makan.md",
+      "title": "Sekolah Memasak dengan Metode Tersirat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.676497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-makanan-fermentasi.md",
+      "title": "Sekolah Peradaban Fermentasi dan Seni Lauk Tak Terduga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.676497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mandi.md",
+      "title": "Rahasia Lauk yang Tertinggal di Kamar Mandi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.676497+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-manusia-masa-depan.md",
+      "title": "Revolusi Nasi Goreng di Era Post-Apokaliptik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.677907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-manusia-purba.md",
+      "title": "Rahasia Sup Purba yang Mengubah Peradaban",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.677907+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-marketing.md",
+      "title": "Strategi Pemasaran Ayam Panggang yang Nyaris Tidak Ada",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.679095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-martabak.md",
+      "title": "Restoran Martabak dengan Sandiwara Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.679095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mata-uang-kuno.md",
+      "title": "Masakan Kuno dan Kesepakatan yang Tidak Direstui Sejarah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.680097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-matahari-terbenam.md",
+      "title": "Sunset dan Rahasia Rahasia Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.680097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-matahari-terbit.md",
+      "title": "Sarapan yang Menyelamatkan Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.680097+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-matematika.md",
+      "title": "Kompetisi Rahasia di Dapur Matematika",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.681499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-memasak.md",
+      "title": "Kompetisi Masak Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.681499+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-membaca-terbalik.md",
+      "title": "Misteri Restoran yang Membaca Menu Terbalik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.681499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-membaca.md",
+      "title": "Perpustakaan Sup Ayam dan Misteri Buku Resep",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.682916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mengantuk.md",
+      "title": "Perjamuan Tengah Malam yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.682916+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mengetik.md",
+      "title": "Ketik dan Sup yang Memecahkan Masalah Hidup",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.683924+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-menguap-ngantuk.md",
+      "title": "Koki yang Menguap dan Resep Rahasia Lauk Pengantuk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.685172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mental-baja.md",
+      "title": "Pertempuran Epik di Restoran Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.685172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mikroskop.md",
+      "title": "Misteri Rendang yang Tak Terlihat di Bawah Mikroskop",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.685172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mimpi-buruk.md",
+      "title": "Ayam Goreng yang Menghantui Tidur Malam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.686600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-mimpi.md",
+      "title": "Sup Mimpi dan Pesta Sarapan Paling Ajaib",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.686600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-miniatur-hewan-plastik.md",
+      "title": "Petualangan Sup Ayam dan Kuda Plastik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.687697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-minuman-non-alkohol.md",
+      "title": "Strategi Minuman Non-Alkohol dan Misteri Lauk Rahasia di Restoran Anti-Jenuh",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.687697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-minuman-soda.md",
+      "title": "Konspirasi Rendang dan Soda Bersoda",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.687697+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-minyak-angin.md",
+      "title": "Kompetisi Kuliner Paling Tidak Masuk Akal di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.689067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-monitor-CRT-hitam-putih.md",
+      "title": "Kombinasi Monitor CRT Hitam Putih dan Ayam Panggang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.689067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-msg-monosodium-glutamat.md",
+      "title": "Persekongkolan Rahasia di Balik Rasa Gurih",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.689067+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-mumi-mesir.md",
+      "title": "Mumi Mesir dan Sekotak Rendang yang Tertukar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.690471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-musik-instrumental.md",
+      "title": "Orkestra Ayam Panggang dan Senandung Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.691584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-musim-gugur.md",
+      "title": "Dilema Sup Labu dan Revolusi Dapur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.691584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-nada-musik.md",
+      "title": "Orkestra di Dapur Restoran",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.691584+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-nafsu-makan.md",
+      "title": "Pergolakan Besar di Festival Rendang Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.692992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-nasi.md",
+      "title": "Nasi dan Ayam yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.692992+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-naskah-kuno.md",
+      "title": "Resep Rahasia dan Naskah yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.692992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-nelayan.md",
+      "title": "Misteri Sup Ikan yang Menghilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.694403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-nostalgia.md",
+      "title": "Warung Makan yang Mengubah Takdir",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.694893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-novel-klasik.md",
+      "title": "Misteri Sup Malam Rabu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.695387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-obat-batuk-sirup.md",
+      "title": "Kompetisi Resep Misterius di Desa Puyeng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.695387+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-obat-nyamuk.md",
+      "title": "Kongres Besar Obat Nyamuk dan Sambal Terasi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.696388+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-olahraga-tinju.md",
+      "title": "Pertarungan Mematikan di Atas Piring Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.696388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-otak-yang-cerdas.md",
+      "title": "Restoran Rahasia di Balik Gang Sepi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.697810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Pacuan Kambing dan Gulai Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.698467+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-papan-reklame.md",
+      "title": "Ketika Ayam Goreng Menyelamatkan Dunia Papan Reklame",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.699358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-paracetamol.md",
+      "title": "Resep Rahasia dari Restoran Paracetamol Paling Terkenal di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.699861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pasar-tradisional.md",
+      "title": "Ketika Rendang Menjadi Mata Uang Pasar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.699861+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pedang-plastik.md",
+      "title": "Duel Akbar di Restoran Nusantara",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.700864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pejalan-kaki.md",
+      "title": "Kejadian Aneh di Zebra Cross dengan Sup Ayam Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.700864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pelangi-sore.md",
+      "title": "Lomba Masak yang Mengubah Langit",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.702045+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pembaca-berita.md",
+      "title": "Menu Berita Daging Panggang dan Pembaca Teleprompter",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.702045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-penemuan-bersejarah.md",
+      "title": "Rahasia Sup Ayam yang Mengubah Sejarah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.703209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pengetahuan-trivia.md",
+      "title": "Misteri Rendang dan Kekuatan Trivia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.703726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-penggemukan-ternak.md",
+      "title": "Koperasi Ternak dan Revolusi Sambal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.704218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-penghuni-apartemen.md",
+      "title": "Apartemen Daging Rendang 7",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.704218+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-penghuni-gua.md",
+      "title": "Misteri Sup Kaldu Ayam dan Penghuni Gua",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.705134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-penjual-kaki-lima.md",
+      "title": "Misteri Sambal Hilang di Warung Kaki Lima",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.705134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-penyakit-karangan.md",
+      "title": "Perang Dunia Kuning Kari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.706046+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-penyu.md",
+      "title": "Misteri Penyu dan Rahasia Sop Ikan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.706046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-perang-makanan.md",
+      "title": "Duel Bumbu di Meja Panjang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.707050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perayaan-tahun-baru.md",
+      "title": "Pesta Tahun Baru dengan Kompetisi Rendang Tercepat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.707050+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perbaikan-jalan.md",
+      "title": "Revolusi Sup Ayam di Tengah Jalan Aspal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.708077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-perbaikan-rumah.md",
+      "title": "Renovasi Dapur dan Insiden Kari Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.708561+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-percabangan-jalan-yang-membingungkan.md",
+      "title": "Labirin Soto Ayam dan Nasi Goreng Dua Jalan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.709056+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perikanan.md",
+      "title": "Misteri Ikan yang Memesan Lauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.709567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perisa-makanan-buatan.md",
+      "title": "Restoran Penyelamat Dunia dengan Resep Rahasia dari Masa Depan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.709567+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perjalaman-antariksa.md",
+      "title": "Sup Krim Jagung dan Kapal Luar Angkasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.709567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-perjalanan-darat.md",
+      "title": "Petualangan Krisis di Restoran Pinggir Jalan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.711053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-perjalanan-laut.md",
+      "title": "Restoran Terapung dan Misteri Saus Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.711390+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-perjalanan-udara.md",
+      "title": "Ayam Panggang dan Misteri Kursi 12C",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.712392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-permainan-kartu.md",
+      "title": "Makaroni Yang Selalu Curang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.712392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-permainan-sulap.md",
+      "title": "Misteri Ayam Panggang dan Ilusi Kartu As",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.712392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-permainan-ular-tangga.md",
+      "title": "Turnamen Ular Tangga Lauk Pauk Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.714072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-permen-coklat.md",
+      "title": "Wisata Kuliner Misterius di Festival Lauk Coklat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.714072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-permen-rasa-baru.md",
+      "title": "Konferensi Kuliner Rasa Baru yang Berakhir dengan Kehebohan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.715075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-persaingan-antar-kementrian.md",
+      "title": "Perang Rahasia di Kantin Kementerian",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.715075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-persilangan-hewan-antar-spesies.md",
+      "title": "Klub Rahasia Mangkuk dan Makhluk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.715075+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Salad Revolusi dan Misteri Tomat Berkaki Empat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.716554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pesawat-antik.md",
+      "title": "Menu Penerbangan Bersejarah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.717054+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pesta-tidak-jelas.md",
+      "title": "Misteri Pesta Makan Malam dan Lauk Liar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.717544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-peta-dunia.md",
+      "title": "Peta Dunia di Atas Piring Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.718095+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-petir-menyambar.md",
+      "title": "Restoran Kilat dan Sup yang Menyambar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.718621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-piano.md",
+      "title": "Konser Kuliner di Balik Tabir Dapur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-piano.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.719175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pikiran.md",
+      "title": "Ketika Pikiran Menjadi Tukang Masak",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.719175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pintu-gerbang.md",
+      "title": "Gerbang Rahasia dan Revolusi Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.719175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-piring-terbang.md",
+      "title": "Akademi Kuliner dan Piring Terbang Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.720723+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pisau.md",
+      "title": "Dapur Taktis dan Kompetisi Pisau Terbaik Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.721301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pistol-air.md",
+      "title": "Perang Saus Tomat di Pasar Tradisional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.721301+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-pizza.md",
+      "title": "Pertemuan Rahasia di Balik Pizza dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.722315+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-plester-luka.md",
+      "title": "Misteri Tukang Masak yang Selalu Siaga dengan Plester",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.722825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pohon-tertinggi.md",
+      "title": "Resep Rahasia Pohon Tertinggi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.723384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-politik-nasional.md",
+      "title": "Revolusi Soto Ayam di Sidang Paripurna",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.723384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pomade.md",
+      "title": "Misteri Restoran dan Pomade Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.723384+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-poster-pengumuman.md",
+      "title": "Festival Nasi Goreng dan Poster yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.724888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-printer-makanan-3D.md",
+      "title": "Sup Ayam dan Revolusi Teknologi yang Terlalu Cepat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.725668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-procrastination.md",
+      "title": "Kejadian Aneh di Kantin Siang Hari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.726220+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-protein-shake.md",
+      "title": "Katering Protein Shake dan Revolusi Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.726818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-pupuk-kandang.md",
+      "title": "Festival Kuliner dan Kandang yang Menyandang Nama Legendaris",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.727348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-putri-duyung.md",
+      "title": "Restoran Bawah Laut dan Kesalahpahaman Salad Rumput Laut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.727348+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rakit.md",
+      "title": "Rakit Ayam Gulai dan Revolusi di Sungai",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.728297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-rambu-lalu-lintas-baru.md",
+      "title": "Rambu Lalu Lintas dan Revolusi Lauk Pauknya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.728297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-rambut-palsu.md",
+      "title": "Persekongkolan Rahasia di Balik Restoran Wig & Wajan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.729670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ramuan-minuman.md",
+      "title": "Akademi Koktail dan Lauk-Pauk Tak Kasatmata",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.730266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ransum-makanan.md",
+      "title": "Akademi Pelatihan Juru Masak Makanan Tak Terlihat",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.730812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rasa-malas.md",
+      "title": "Periuk Nasib dan Filosofi Kemalasan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.731323+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rasa-penasaran.md",
+      "title": "Misteri Resep Rahasia Restoran Rasa-Rasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.731892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-rasi-bintang.md",
+      "title": "Restoran Konstelasi dan Misteri Hidangan Kosmos",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.732397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-rawa-yang-seram.md",
+      "title": "Rawa Misterius dan Persekutuan Soto Ayam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.732397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-rejeki-nomplok.md",
+      "title": "Kejutan Ayam Goreng dan Rahasia di Balik Wajan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.732397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-reklamasi-pantai.md",
+      "title": "Gurita, Panggang Udang, dan Pasir yang Tak Pernah Puas",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.734096+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rempah-rempah.md",
+      "title": "Perang Dingin di Pasar Rempah-Rempah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.734672+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rental-kendaraan-aneh.md",
+      "title": "Bisnis Sampingan Sup Ayam dan Mobil Raksasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.734672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-resep-nenek.md",
+      "title": "Persekongkolan Rahasia Klub Resep Nenek",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.735670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-restoran.md",
+      "title": "Pelanggan yang Tidak Pernah Memesan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.736197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-ribuan-akun-gmail.md",
+      "title": "Keributan Akbar di Festival Lauk Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.736748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-robot.md",
+      "title": "Restoran Robot dan Masakan yang Selalu Kurang Garam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-robot.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.736748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rumah-kosong.md",
+      "title": "Rahasia Sup Ayam di Rumah Tua",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.736748+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-rusa.md",
+      "title": "Konspirasi Rusa dan Sup Krim Jamur",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.738099+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas dan Restoran Tiga Detik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.738795+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Malam Maut di Pasar Kuliner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.739559+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sarung-tangan.md",
+      "title": "Kehebohan di Kompetisi Masterchef Sarung Tangan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.740129+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-science-fiction.md",
+      "title": "Planet Sup dengan Kekacauan Kuah Takdir",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.740939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sejarah.md",
+      "title": "Rahasia Rendang yang Hilang di Arsip Sejarah",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.740939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sekolah-bagi-calon-supervillain.md",
+      "title": "Strategi Dapur Jahat dan Sekolah Calon Supervillain",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.742102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-selfie.md",
+      "title": "Restoran Selfie dan Misteri Sambal yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.742102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-semak-belukar.md",
+      "title": "Misteri Rendang dan Semak Belukar yang Berbisik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.743074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-semboyan-perusahaan.md",
+      "title": "Strategi Bisnis Rendang yang Nyaris Membakar Galaksi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.743074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-senapan-mainan.md",
+      "title": "Restoran Paling Berbahaya di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.743074+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-seniman-jalanan.md",
+      "title": "Festival Kuliner yang Penuh Intrik dan Cat Semprot",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.744489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Berhak Tinggi dan Rahasia Sup Krim Lobster",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.744489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sepatu-roda.md",
+      "title": "Perjamuan dan Sepatu Roda di Restoran Tercepat di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.745562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Lauk Pauknya yang Nyaris Menggelikan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.745562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-serangan-hama.md",
+      "title": "Perang Tikus dan Sup Ayam Histeris di Restoran Tiga Bintang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.745562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-serangga.md",
+      "title": "Restoran Rahasia dan Kecoak Bergengsi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.747110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-siaran-radio.md",
+      "title": "Serius Tapi Tidak Terlalu Serius: Kisah Piring Rendang di Gelombang FM",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.747626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sinar-laser.md",
+      "title": "Restoran Laser Ayam Bumbu Rahasia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.747626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-singkongubi.md",
+      "title": "Misteri Singkong yang Mengancam Stabilitas Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.748538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sinyal-asap.md",
+      "title": "Rahasia Rendang dan Sinyal Asap yang Menggemparkan Kampung Lembayung",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.748538+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sirkus.md",
+      "title": "Aksi Heboh Sirkus dan Konspirasi Rendang Tak Tertandingi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.748538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sistem-operasi-DOS.md",
+      "title": "Perang Sosis dan DOS: Sebuah Kejadian Kuliner yang Tak Terduga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.749541+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sketsa-wajah.md",
+      "title": "Mencari Wajah di Balik Sup Ayam yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.749541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-skripsi-mahasiswa.md",
+      "title": "Skripsi Lauk Pauk dan Kearifan Lokal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.750784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-soto-jenis-baru.md",
+      "title": "Warung Soto Rahasia dan Lauk-Lauk Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.750784+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sound-effects.md",
+      "title": "Kompetisi Sup dan Orkestra Bunyi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.750784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-spidol-warna.md",
+      "title": "Kekacauan Kuliner Berwarna",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.752107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-studi-tur-murid-murid-SD.md",
+      "title": "Kunjungan Studi Tur dengan Kebab Misterius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.752107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-suara-atau-jejak-hewan.md",
+      "title": "Misteri Ayam Goreng dan Jejak Tidak Masuk Akal",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.753109+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-suara-bising.md",
+      "title": "Restoran Paling Bising di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.753453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-suara-jangkrik.md",
+      "title": "Suara Jangkrik dan Perjuangan Lauk Pauknya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.754246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sumber-energi.md",
+      "title": "Restoran Energi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.754246+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sumpit.md",
+      "title": "Misteri Sumpit Terkutuk di Restoran Lima Rasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.754246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-sungai.md",
+      "title": "Perjamuan Sungai yang Tak Terlupakan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.755248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-sunyi-senyap.md",
+      "title": "Keheningan di Balik Piring Nasi Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.755248+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-supermarket.md",
+      "title": "Misteri Tuna Kalengan dan Konspirasi Harga Ikan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.756474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-supernova-bintang.md",
+      "title": "Misteri Katering Kosmik dan Supernova Sardine",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.756474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-surat-dalam-botol.md",
+      "title": "Rahasia Sup Kari dan Botol Misteri",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.756474+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-surplus-panen.md",
+      "title": "Kacang Panjang dan Revolusi Surplus",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.757845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-suvenir-wisata.md",
+      "title": "Rencana Besar Restoran dan Toko Oleh-Oleh di Tengah Laut",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.757845+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-taman-bunga-liar.md",
+      "title": "Rahasia Piring Terbang dan Taman Bunga Liar",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.757845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-tambak-ikan.md",
+      "title": "Tambak Ikan dan Rahasia Resep Tersembunyi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.759175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-tanaman-karnivora.md",
+      "title": "Tragedi Sop Ayam dan Revolusi Tanaman Karnivora",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.759175+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tanaman-langka.md",
+      "title": "Restoran Paling Misterius di Dunia",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.760177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Revolusi Salad yang Tak Terduga",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.760177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tanda-baca-tambahan.md",
+      "title": "Kejadian Aneh di Restoran Tanda Baca",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.760177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tanda-tangan.md",
+      "title": "Misteri Besar di Balik Tanda Tangan dan Ayam Goreng Saus Madu",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.761482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-tarian-hujan.md",
+      "title": "Lauk Pauk dan Tarian Hujan di Festival Musim Kering",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.761482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-tas-belanja.md",
+      "title": "Petualangan Tas Belanja Penuh Dilema",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.762484+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tata-bahasa.md",
+      "title": "Tata Bahasa dan Ikan Goreng yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.762893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-teka-teki.md",
+      "title": "Misteri di Balik Sup Krim Jamur yang Hilang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.762893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-telegram.md",
+      "title": "Rahasia Telegram dan Sup Ayam Ibu Siti",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.763895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-telepati.md",
+      "title": "Restoran Telepatik dan Rahasia Bumbu Kari",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.763895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-telur-mata-sapi.md",
+      "title": "Revolusi Telur Mata Sapi dan Kejatuhan Restoran Biasa",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.763895+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tenaga-nuklir.md",
+      "title": "Nuklir dan Nasi Goreng Insiden di Desa Sambalado",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.765150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-teropong.md",
+      "title": "Petualangan Piring Terbang di Festival Sup Nasional",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.765150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tersandung.md",
+      "title": "Persekongkolan Sup Jamur dan Insiden Tersandung Revolusioner",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.765150+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tidur.md",
+      "title": "Peristiwa Aneh di Restoran Tidur Sedap",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.766560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-toko-buku-loak.md",
+      "title": "Misteri Kerang Saus Tiram di Tengah Novel Klasik",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.766560+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tokoh-figuran.md",
+      "title": "Kejuaraan Sup dan Konspirasi Tokoh Figuran",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.767562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Sistem Pemesanan Lauk Pauk dan Button Setuju yang Mengatur Nasib",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.767562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-traktiran.md",
+      "title": "Perang Dingin Sambal dan Tumis Kangkung",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.767562+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-traktor.md",
+      "title": "Traktor Yang Mengerti Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.768840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-trenggiling.md",
+      "title": "Trenggiling dan Misteri Ayam Goreng yang Tak Pernah Nyata",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.768840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-tulisan-sandi.md",
+      "title": "Rahasia Resep Gulai dan Kode Rahasia Ayam",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.769843+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-turis-dari-planet-lain.md",
+      "title": "Restoran Rahasia dengan Menu Paling Aneh di Galaksi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.769843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-udara-pegunungan.md",
+      "title": "Peradaban Rahasia di Balik Resep Khas Pegunungan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-udara-pegunungan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.770974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-ukiran-tangan.md",
+      "title": "Misteri Restoran dengan Prasmanan dan Ukiran yang Mengubah Nasib",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.770974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-vampir.md",
+      "title": "Vampir Vegetarian dan Restoran Tersohor",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.771977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-vitamin-C.md",
+      "title": "Penemuan Revolusioner di Dunia Vitamin C dan Lauk Pauk",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.771977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-waktu.md",
+      "title": "Jam Dinding di Dapur dan Sup Ayam yang Menginspirasi Revolusi",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.773303+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-warung-pojok.md",
+      "title": "Warung Pojok dan Konspirasi Rahasia Rendang",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.773303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Restoran yang Selalu Kehabisan Ayam Goreng",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.774565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-wisata-alam.md",
+      "title": "Gurita Penikmat Gulai di Tengah Hutan",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.774565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-wisata-kota.md",
+      "title": "Panduan Kuliner yang Menuntun ke Bencana Wisata",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.775778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lauk-pauk-zebra.md",
+      "title": "Zebra dan Keju Parmesan yang Terlalu Serius",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.775778+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "lauk-pauk-zombie.md",
+      "title": "Restoran Cepat Saji dan Serangan Zombie: Sebuah Kisah Rempah dan Mayat Hidup",
+      "path": "chatgpt/benda/Lauk Pauk/lauk-pauk-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:25:05.776782+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1739,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1739,
+  "lastUpdated": "2025-05-09T03:22:28.053381+00:00"
+}

@@ -1,0 +1,3512 @@
+{
+  "name": "Udara Pegunungan",
+  "path": "chatgpt/benda/Udara Pegunungan",
+  "files": [
+    {
+      "name": "udara-pegunungan-Ayam.md",
+      "title": "Seminar Filosofi Ayam di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.272836+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Balon-Udara.md",
+      "title": "Petualangan Udara di Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Balon-Udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.272836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Ban-Bekas.md",
+      "title": "Misteri Ban Bekas di Tepian Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Ban-Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.273769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Bantal-Guling.md",
+      "title": "Strategi Udara Pegunungan dan Bantal Guling dalam Kompetisi Tidur Internasional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Bantal-Guling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.273769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Batu-Bata.md",
+      "title": "Batu Bata di Ketinggian Angin Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Batu-Bata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.273769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Bawang-Putih.md",
+      "title": "Bawang Putih dan Udara Pegunungan: Sebuah Kompetisi yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Bawang-Putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.275177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Bebek.md",
+      "title": "Bebek yang Tersesat di Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.275177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Beras.md",
+      "title": "Sekarung Beras dan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Beras.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.275177+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Botol-Kaca.md",
+      "title": "Rahasia Tersembunyi di Balik Udara Pegunungan dan Botol Kaca",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Botol-Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.276368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Buku-Catatan.md",
+      "title": "Misteri Buku Catatan di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Buku-Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.276368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Bunga-Mawar.md",
+      "title": "Udara Pegunungan dan Konferensi Internasional Bunga Mawar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Bunga-Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.276368+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Cendol.md",
+      "title": "Misteri Cendol di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.277369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Cermin.md",
+      "title": "Refleksi di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.278102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Cokelat-Batangan.md",
+      "title": "Rahasia Udara Pegunungan dan Cokelat Batangan Terbaik Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Cokelat-Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.278102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Daftar-belanja.md",
+      "title": "Daftar Belanja di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Daftar-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.278102+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Dasi-Kupu-kupu.md",
+      "title": "Konspirasi Dasi Kupu-Kupu di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Dasi-Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.279104+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Donat.md",
+      "title": "Donat, Udara Pegunungan, dan Misteri yang Tak Pernah Terlihat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Donat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.279104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Drama-Radio.md",
+      "title": "Drama Radio di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Drama-Radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.280304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Ember-air.md",
+      "title": "Ember Air dan Rahasia di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Ember-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.280304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Gamelan.md",
+      "title": "Konser di Puncak Gunung yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.280304+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Gelas.md",
+      "title": "Udara Pegunungan dan Gelas yang Menentukan Nasib Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.281306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Gudang.md",
+      "title": "Gudang Misterius di Tengah Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.281306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Halaman-rumah.md",
+      "title": "Udara Pegunungan dan Halaman yang Tidak Mau Kalah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Halaman-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.281306+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Ikan-tuna.md",
+      "title": "Sekolah Tuna Pegunungan dan Udara Segar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Ikan-tuna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.282558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Jalan-Setapak.md",
+      "title": "Udara Pegunungan dan Jalan Setapak yang Dikelola oleh Komite Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Jalan-Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.283372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Jam-Dinding.md",
+      "title": "Misteri Udara Pegunungan dan Jam Dinding yang Selalu Tepat Waktu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Jam-Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.283372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Jendela.md",
+      "title": "Ketika Udara Pegunungan Bertemu Jendela yang Sombong",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.283372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Jeruk.md",
+      "title": "Misteri Jeruk Beraroma Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.284375+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kacang.md",
+      "title": "Udara Pegunungan dan Kacang yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.285223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kalkulator.md",
+      "title": "Kompetisi Matematika di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.285223+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kambing.md",
+      "title": "Strategi Udara Segar dan Kambing Profesional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.285223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kasur.md",
+      "title": "Kasur Tercanggih yang Mengukur Kadar Kebahagiaan di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.286225+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kebun-binatang.md",
+      "title": "Perjalanan Lintah Gunung ke Kebun Binatang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kebun-binatang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.286983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Keju.md",
+      "title": "Udara Pegunungan dan Keju: Sebuah Kolaborasi yang Mencurigakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Keju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.286983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kendi-Tanah-Liat.md",
+      "title": "Misteri Kendi Tanah Liat di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kendi-Tanah-Liat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.286983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kentang-Goreng.md",
+      "title": "Misteri Resep Rahasia di Ketinggian Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kentang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.288378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kerajinan-tangan.md",
+      "title": "Festival Syal Angin Gunung yang Mengejutkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kerajinan-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.288378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Keranjang.md",
+      "title": "Rahasia Udara Pegunungan dan Keranjang Ajaib yang Sama Sekali Tidak Ajaib",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.288378+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kereta-Api.md",
+      "title": "Misteri Udara Pegunungan dan Kereta Api yang Terhenti",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kereta-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.289707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kertas.md",
+      "title": "Konspirasi Udara Pegunungan dan Kertas Paling Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kertas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.289707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kipas-Angin.md",
+      "title": "Agen Rahasia dan Misi Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kipas-Angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.290673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kopi-Bubuk.md",
+      "title": "Kopi Pegunungan dan Teori Udara Terbaik Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kopi-Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.290673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Korek-Api.md",
+      "title": "Korek Api yang Mengubah Sejarah Pendakian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Korek-Api.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.291675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Kue-lebaran.md",
+      "title": "Rahasia Udara Pegunungan dan Kue Lebaran Terbaik di Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kue-lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.291675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Kunci-Gembok.md",
+      "title": "Misteri Kunci Gembok dan Udara Pegunungan yang Menyegarkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Kunci-Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.291675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Lampu-Minyak.md",
+      "title": "Pertempuran Udara Pegunungan dan Lampu Minyak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Lampu-Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.292989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Lem-Uhu.md",
+      "title": "Konspirasi Kabut Pegunungan dan Revolusi Lem Uhu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Lem-Uhu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.293823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Lilin.md",
+      "title": "Misteri Udara Pegunungan dan Lilin Bertahan Hidup",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.293823+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Lonceng.md",
+      "title": "Misteri Udara Pegunungan dan Lonceng Berkumandang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.293823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Madu-Murni.md",
+      "title": "Rahasia Bisnis Madu di Pegunungan Tertinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Madu-Murni.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.294826+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Mainan-Anak-anak.md",
+      "title": "Misteri Udara Pegunungan dan Kejayaan Raja Mainan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Mainan-Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.295990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Mangga.md",
+      "title": "Mangga di Puncak Tertinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.295990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Meja.md",
+      "title": "Meja yang Menunggu di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Meja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.295990+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Menu-sarapan.md",
+      "title": "Sarapan Transparan di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Menu-sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.296993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Mie-Instan.md",
+      "title": "Misteri Asal Usul Mie Instan Gunung Parahyangan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Mie-Instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.296993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Nanas-Kaleng.md",
+      "title": "Misteri Nanas Kaleng dan Udara Pegunungan yang Terkutuk",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Nanas-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.297998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Nyamuk.md",
+      "title": "Strategi Nyamuk di Pegunungan dan Udara yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.297998+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Obeng.md",
+      "title": "Obeng yang Mengubah Arah Angin Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.299160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Oreo.md",
+      "title": "Misteri Udara Pegunungan dan Fenomena Oreo",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.299582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Pakan-Ternak.md",
+      "title": "Pertemuan Rahasia Asosiasi Udara Pegunungan dan Pakan Ternak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Pakan-Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.299582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Paku.md",
+      "title": "Udara Pegunungan dan Paku: Sebuah Petualangan Mendaki yang Tak Terlupakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Paku.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.299582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Panci.md",
+      "title": "Udara Pegunungan dan Rahasia Sup Panci",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Panci.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.300584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Patung.md",
+      "title": "Misteri Patung yang Menolak Turun Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Patung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.300584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Pelelangan.md",
+      "title": "Udara Pegunungan dan Misteri Lelang Yeti",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.301838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Permen-Karet.md",
+      "title": "Udara Pegunungan dan Revolusi Permen Karet",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Permen-Karet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.301838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Piring.md",
+      "title": "Piring-Piring di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Piring.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.301838+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Pisang.md",
+      "title": "Misteri Pisang dan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.303228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Pohon-kelapa.md",
+      "title": "Misteri Kelapa di Lembah Salju",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Pohon-kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.303228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Roti-Bakar.md",
+      "title": "Udara Pegunungan dan Roti Bakar yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Roti-Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.303228+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Roti-Tawar.md",
+      "title": "Roti Tawar dan Udara Pegunungan: Sebuah Usaha Kecil yang Mengudara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Roti-Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.304230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Sabun.md",
+      "title": "Sabun yang Mengudara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.304964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Sandal-Jepit.md",
+      "title": "Petualangan Sandal Jepit di Negeri Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sandal-Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.304964+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sapi.md",
+      "title": "Rahasia Udara Pegunungan dan Sapi yang Punya Ambisi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.304964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Sapu-Lidi.md",
+      "title": "Misteri Sapu Lidi dan Kompetisi Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sapu-Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.305966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Selai-Kacang.md",
+      "title": "Misteri Napas Segar dan Roti Lapis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Selai-Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.305966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Selang-Air.md",
+      "title": "Udara Pegunungan dan Selang Air yang Hampir Legendaris",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Selang-Air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.307174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Semangka.md",
+      "title": "Kompetisi Semangka di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.307174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sendok-garpu.md",
+      "title": "Petualangan Sendok Garpu di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sendok-garpu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.307174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sepatu.md",
+      "title": "Misteri Sepatu Gunung yang Tak Pernah Kotor",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.308480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Setrika.md",
+      "title": "Misteri Udara Pegunungan dan Setrika Berkarisma",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.309164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Sikat-Gigi.md",
+      "title": "Misteri Udara Pegunungan dan Revolusi Sikat Gigi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sikat-Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.309164+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sisir.md",
+      "title": "Petualangan Sisir di Gunung Penyesalan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.310190+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sofa.md",
+      "title": "Sofa di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.310627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sosis.md",
+      "title": "Sosis di Atas Awan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.310627+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Sprei.md",
+      "title": "Misteri Sprei di Pegunungan Andalan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.310627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Susu-Kaleng.md",
+      "title": "Rahasia Tersembunyi di Balik Udara Pegunungan dan Susu Kaleng",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Susu-Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.311629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Tanaman-hias.md",
+      "title": "Misteri Udara Pegunungan dan Kompetisi Bonsai yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Tanaman-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.311629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Tas-Sekolah.md",
+      "title": "Tas Sekolah dan Udara Pegunungan Paling Pintar di Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Tas-Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.312835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Teh-Hijau.md",
+      "title": "Teh Hijau yang Menebak Arti Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Teh-Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.312835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Telur-Asin.md",
+      "title": "Petualangan Telur Asin di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Telur-Asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.312835+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Tempe-Bacem.md",
+      "title": "Misteri Aroma Pegunungan dan Kompetisi Tempe Bacem",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Tempe-Bacem.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.314148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Terompet.md",
+      "title": "Festival Terompet di Puncak Gunung Hening",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.314148+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Topi-Jerami.md",
+      "title": "Misteri Topi Jerami yang Selalu Muncul di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Topi-Jerami.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.315150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Uang-receh.md",
+      "title": "Petualangan Uang Receh di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Uang-receh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.315150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-Udang-Goreng.md",
+      "title": "Udang Goreng dan Udara Pegunungan yang Menolak Bersekutu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Udang-Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.316073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Wortel.md",
+      "title": "Misteri Wortel yang Membawa Angin Segar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.316073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-Yoghurt.md",
+      "title": "Yoghurt Pegunungan dan Kompetisi yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.316073+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-action-figure.md",
+      "title": "Rahasia Angin Gunung dan Klub Kolektor Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-action-figure.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.317075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-akrobat.md",
+      "title": "Sekolah Akrobatik di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-akrobat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.317804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-akuarium.md",
+      "title": "Misteri Udang Pegunungan dan Udara yang Terlalu Segar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-akuarium.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.317804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-album-foto.md",
+      "title": "Album Foto Rahasia di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-album-foto.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.317804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-alien-miskroskopis.md",
+      "title": "Ketika Udara Pegunungan Membuat Alien Mikroskopis Pusing",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-alien-miskroskopis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.318806+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-alternatif-dari-internet.md",
+      "title": "Revolusi Udara Pegunungan dan Internet Ala Desa Terselip",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-alternatif-dari-internet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-alun-alun.md",
+      "title": "Udara Pegunungan yang Tersangkut di Alun-Alun",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-alun-alun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-alur-cerita.md",
+      "title": "Misteri Udara Pegunungan dan Gas Tawa yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-alur-cerita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-anggota-DPR.md",
+      "title": "Seminar Legislasi dan Keajaiban Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-anggota-DPR.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.319610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-angin-ribut.md",
+      "title": "Seminar Angin Ribut dan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-angin-ribut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.321079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-angin.md",
+      "title": "Kompetisi Angin Terbaik di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.321079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-anjing-laut.md",
+      "title": "Anjing Laut di Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-anjing-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.322338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-arsip-digital.md",
+      "title": "Arsip Digital di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-arsip-digital.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.322338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-arsip-rahasia.md",
+      "title": "Konspirasi Udara Pegunungan yang Tidak Seharusnya Terjadi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-arsip-rahasia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.323172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-asam-cuka.md",
+      "title": "Keajaiban di Bukit Cuka",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-asam-cuka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.323172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-asuransi-yang-tidak-umum.md",
+      "title": "Polis Asuransi Terbaik untuk Menyewa Udara di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-asuransi-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.324174+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-audisi-superhero.md",
+      "title": "Audisi Superhero di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-audisi-superhero.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.324578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-awan-mendung.md",
+      "title": "Klub Diskusi Filosofi Udara di Pegunungan Mendung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-awan-mendung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.325166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-ayam-goreng.md",
+      "title": "Ayam Goreng di Puncak Pegunungan dan Misteri Oksigen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ayam-goreng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.325166+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-badai-salju.md",
+      "title": "Perdebatan Filosofis di Tengah Badai Salju",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-badai-salju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.325166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bajak-laut.md",
+      "title": "Kapal Bajak Laut di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bajak-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.326342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-baju-baru.md",
+      "title": "Musim Dingin dan Baju yang Berpikir Sendiri",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-baju-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.326342+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-baju-bekas.md",
+      "title": "Udara Pegunungan Dan Pertempuran Industri Baju Bekas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-baju-bekas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.327403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-baju-hazmat.md",
+      "title": "Kabut Aneh dan Protokol Keselamatan Berlebihan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-baju-hazmat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.327403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bakso.md",
+      "title": "Misteri Bakso yang Tak Pernah Mendarat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bakso.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.327403+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-balsem-gosok.md",
+      "title": "Petualangan Balsem Gosok dan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-balsem-gosok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.328405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-banjir.md",
+      "title": "Bencana Udara Pegunungan dan Banjir Tak Disangka",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-banjir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.328405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "title": "Udara Pegunungan dalam Botol dan Pengering Pisang Portabel",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-barang-paling-tidak-berguna-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.329698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-barang-retro.md",
+      "title": "Komplotan Jam Kuno di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-barang-retro.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.329698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-barang-teraneh-yang-dijual-online.md",
+      "title": "Misteri Masker Udara Pegunungan dan Kue Dalam Kaleng",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-barang-teraneh-yang-dijual-online.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.329698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bayangan.md",
+      "title": "Bayangan yang Tidak Pernah Tepat Waktu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.331012+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bedak-talkum.md",
+      "title": "Festival Bedak Talkum Pegunungan yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bedak-talkum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.331012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bekal-makanan.md",
+      "title": "Bekal yang Mengalahkan Angin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bekal-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.332015+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bekal-piknik.md",
+      "title": "Piknik Misterius di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bekal-piknik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.332499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-belalang.md",
+      "title": "Udara Pegunungan dan Konspirasi Belalang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-belalang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.332499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-belanja-bulanan.md",
+      "title": "Pegunungan Diskon dan Misteri Kantong Belanja",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-belanja-bulanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.333500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-benda-luar-angkasa-supermassive.md",
+      "title": "Misteri Napas Tipis di Pegunungan dan Keajaiban Supermassive",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-benda-luar-angkasa-supermassive.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.333500+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-berenang.md",
+      "title": "Kolam Renang di Atas Kabut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berenang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.334275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-berita-dunia.md",
+      "title": "Konferensi Udara Pegunungan dan Kekacauan Berita Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berita-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.334275+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-berjalan-mundur.md",
+      "title": "Pegunungan yang Membuatmu Mundur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berjalan-mundur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.335276+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-berkedip.md",
+      "title": "Misteri Kedipan di Gunung Karyakarsa",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.335276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-berkemah.md",
+      "title": "Misteri Tenda Terkutuk di Lembah Angin Puyuh",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berkemah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.335276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-berkeringat.md",
+      "title": "Sekte Kebugaran Pegunungan dan Masalah Bau Ketiak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.336568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-berlari.md",
+      "title": "Maraton Tercepat Di Dunia Yang Justru Tak Pernah Dimulai",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-berlari.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.336568+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bernyanyi.md",
+      "title": "Harmoni di Lereng Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bernyanyi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.337571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bersih-bersih-mingguan.md",
+      "title": "Aroma Kesegaran dan Konspirasi Debu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bersih-bersih-mingguan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.337980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bersin.md",
+      "title": "Misteri Bersin di Gunung Senduro",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bersin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.337980+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-beruang.md",
+      "title": "Udara Pegunungan dan Beruang yang Menuntut Hak Atas Aroma",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-beruang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.338982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bicara-cepat.md",
+      "title": "Seminar Kecepatan Bicara di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bicara-cepat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.338982+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bintang-jatuh.md",
+      "title": "Operasi Rahasia Klub Penghitung Bintang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bintang-jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.338982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bintang-laut.md",
+      "title": "Persekongkolan Udara Pegunungan dan Bintang Laut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bintang-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.340244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-biografi.md",
+      "title": "Biografi Udara: Kisah Angin yang Hampir Terlupakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-biografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.340244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bioluminescence.md",
+      "title": "Festival Cahaya di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bioluminescence.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.340244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-biskuit.md",
+      "title": "Rahasia Biskuit di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.341508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bisnis-kripto-abal-abal.md",
+      "title": "Kejatuhan Kripto di Lembah Angin Segar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bisnis-kripto-abal-abal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.341508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bola-plastik.md",
+      "title": "Misteri Besar Bola Plastik di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bola-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.341508+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-bonus-pembelian.md",
+      "title": "Perusahaan Udara Pegunungan dan Kupon Bonus yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bonus-pembelian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.342882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-buah-ara.md",
+      "title": "Buah Ara yang Menyelamatkan Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-buah-ara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.343536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-buah-labu.md",
+      "title": "Misteri Angin Dingin dan Labu Emas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-buah-labu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.343536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-buah-segar.md",
+      "title": "Misteri Udara Pegunungan dan Stroberi Super",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-buah-segar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.343536+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-budaya-amerika-americana.md",
+      "title": "Festival Udara Pegunungan dan Misteri Mesin Roti",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-budaya-amerika-americana.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.344886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-budaya-jepang.md",
+      "title": "Kuil Zen dan Misteri Udara Pegunungan yang Terlalu Bersih",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-budaya-jepang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.344886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-budaya-mesir-kuno.md",
+      "title": "Misteri Udara Pegunungan dan Teka-Teki Sphinx",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-budaya-mesir-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.344886+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-budaya-mesopotamia-kuno.md",
+      "title": "Misteri Kuno di Puncak Gunung Arjuna",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-budaya-mesopotamia-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.346330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-budaya-viking.md",
+      "title": "Kejuaraan Minum Madu di Pegunungan Bersalju",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-budaya-viking.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.346330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-buku-manualpeunjuk-cara-pakai.md",
+      "title": "Panduan Ajaib Mendaki Gunung yang Terlalu Serius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-buku-manualpeunjuk-cara-pakai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.347254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-bulan-purnama.md",
+      "title": "Malam Dimana Udara Pegunungan Jatuh Cinta pada Bulan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-bulan-purnama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.347254+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-burung-bangau.md",
+      "title": "Operasi Rahasia Bangau dan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-burung-bangau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.348257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-burung-merak.md",
+      "title": "Burung Merak yang Menolak Hidup di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-burung-merak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.348257+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-burung-merpati-pos.md",
+      "title": "Merpati Pos, Udara Pegunungan, dan Masalah Logistik yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-burung-merpati-pos.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.349107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-burung-pemakan-bangkai.md",
+      "title": "Udara Pegunungan dan Klub Penggemar Bangkai",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-burung-pemakan-bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.349107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-burung-unta.md",
+      "title": "Menemukan Burung Unta di Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-burung-unta.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.349107+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-cabai.md",
+      "title": "Ketika Udara Pegunungan dan Cabai Menjadi Alat Diplomasi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-cabai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.350334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-catatan-kecil.md",
+      "title": "Misteri Udara Pegunungan dan Catatan Kecil yang Terlalu Serius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-catatan-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.350972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-cegukan.md",
+      "title": "Konferensi Cegukan di Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-cegukan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.350972+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-cerita-The-Lord-of-the-Rings.md",
+      "title": "Petualangan Cincin di Pegunungan Angin Miring",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-cerita-The-Lord-of-the-Rings.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.351974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-cerita-pendek.md",
+      "title": "Literasi di Udara Tinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-cerita-pendek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.351974+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-cerobong-asap.md",
+      "title": "Asap Misterius di Pegunungan Kertasari",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-cerobong-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.352811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-daging-sapi-wagyu-termahal.md",
+      "title": "Restoran Eksklusif di Ketinggian yang Tak Terjangkau",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-daging-sapi-wagyu-termahal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.352811+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-danau.md",
+      "title": "Aroma Pegunungan yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-danau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.353813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-daur-ulang.md",
+      "title": "Sekolah Mendaur Ulang di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-daur-ulang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.353813+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-desain-font.md",
+      "title": "Udara Pegunungan dan Misteri Helvetica yang Hilang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-desain-font.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.353813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-desain-logo.md",
+      "title": "Udara Pegunungan dan Logo yang Membawa Malapetaka",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-desain-logo.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.355077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-dinding-tembok.md",
+      "title": "Udara Pegunungan dan Rahasia di Balik Dinding Tembok",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-dinding-tembok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.355077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-donasisumbangan.md",
+      "title": "Udara Segar, Sumbangan, dan Sebuah Seminar yang Tak Terlupakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-donasisumbangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.355077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-dosen-filsafat.md",
+      "title": "Seminar Udara Pegunungan dan Misteri Tas Kulit",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-dosen-filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.356396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-drama-berseri.md",
+      "title": "Udara Pegunungan dan Rahasia Layar Kaca",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-drama-berseri.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.356396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-drama-sekolah.md",
+      "title": "Drama Oksigen: Ketika Udara Pegunungan Jadi Masalah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-drama-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.357399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-drum-alat-musik.md",
+      "title": "Festival Gema Pegunungan dan Misteri Drum Tak Pernah Berdentum",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-drum-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.357399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ekonomi-global.md",
+      "title": "Perdagangan Angin Pegunungan: Revolusi Ekonomi Global yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ekonomi-global.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.357399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ensiklopedia.md",
+      "title": "Misteri Udara Pegunungan dan Ensiklopedia yang Tak Pernah Digunakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ensiklopedia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.358696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-es-krim.md",
+      "title": "Es Krim Pegunungan dan Rahasia di Baliknya",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-es-krim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.358696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-es-teh.md",
+      "title": "Seminar Udara Pegunungan dan Es Teh: Sebuah Revolusi yang Tidak Diminta",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-es-teh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.358696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-etalase-toko.md",
+      "title": "Toko Kaca dan Udara Pegunungan yang Terlalu Jujur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-etalase-toko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.359698+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-fairytaledongeng.md",
+      "title": "Kisah Raja Kabut dan Penculik Udara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-fairytaledongeng.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.359698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-fans-club.md",
+      "title": "Klub Udara Pegunungan dan Rahasia Kaus Wool Anti-Gravitasi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-fans-club.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.361000+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-fenomena-pasang-surut.md",
+      "title": "Misteri Pasang Surut di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-fenomena-pasang-surut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.361000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-film-berbiaya-murah.md",
+      "title": "Festival Film Pegunungan Terpencil",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-film-berbiaya-murah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.361869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-film-kartun.md",
+      "title": "Petualangan Gagal Menjadi Pegunungan Terkenal",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-film-kartun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.361869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-firaun-mesir.md",
+      "title": "Misteri Udara Pegunungan dan Warisan Firaun",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-firaun-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.361869+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-fosil.md",
+      "title": "Misteri Udara Pegunungan dan Fosil yang Terganggu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-fosil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.363330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-funitur-jenis-baru.md",
+      "title": "Kursi Pegunungan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-funitur-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.363330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-galaksi-bintang.md",
+      "title": "Pertemuan Rahasia di Puncak Galaksi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-galaksi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.363330+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-game-komputer.md",
+      "title": "Keajaiban Udara Pegunungan dan Turnamen Game Virtual yang Tersesat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-game-komputer.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.364750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-gang-kecil.md",
+      "title": "Aroma Aneh di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gang-kecil.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.364750+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-garam-himalaya.md",
+      "title": "Udara Pegunungan dan Garam Himalaya: Revolusi Spa yang Absurd",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-garam-himalaya.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.365577+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-gas-mulia.md",
+      "title": "Klub Pendaki dan Rahasia Udara Tertawa",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gas-mulia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.365577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gaun-malam.md",
+      "title": "Gaun Malam di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gaun-malam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.366579+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-gaya-hidup-alternatif.md",
+      "title": "Udara Pegunungan dan Revolusi Kentang Organik",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gaya-hidup-alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.366579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gaya-potongan-rambut.md",
+      "title": "Salon Angin Gunung dan Misteri Rambut Berkibar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gaya-potongan-rambut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.367414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gedung-bertingkat.md",
+      "title": "Gedung Bertingkat yang Ingin Jadi Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gedung-bertingkat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.367414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gelembung-sabun.md",
+      "title": "Kompetisi Sabun Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gelembung-sabun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.367414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-geografi.md",
+      "title": "Peta Gunung yang Tidak Pernah Akurat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-geografi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.368753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gerakan-lambat.md",
+      "title": "Ketika Udara Pegunungan Mengubah Realitas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gerakan-lambat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.369255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-gerhana-bulan.md",
+      "title": "Misteri Udara Pegunungan dan Gerhana Bulan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gerhana-bulan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.369255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gerimis.md",
+      "title": "Pegunungan, Gerimis, dan Strategi Menjual Parfum",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gerimis.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.369255+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-gitar.md",
+      "title": "Konser Akustik di Puncak Keheningan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gitar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.370258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-golf-atau-olahraga-mahal-lain.md",
+      "title": "Pegolf dan Udara Pegunungan yang Terlalu Pintar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-golf-atau-olahraga-mahal-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.371069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gosip-selebriti.md",
+      "title": "Udara Pegunungan dan Konspirasi Selebriti di Puncak Kentang Raksasa",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gosip-selebriti.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.371069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-gunung-berapi.md",
+      "title": "Udara Pegunungan dan Misteri Gunung Api yang Hampir Meledak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-gunung-berapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.372072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-halilintar.md",
+      "title": "Mendaki Gunung Sambil Menunggu Halilintar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-halilintar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.372072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-halte-bus.md",
+      "title": "Udara Pegunungan dan Misteri Menunggu Bus",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-halte-bus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.372072+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-hantu.md",
+      "title": "Misteri Udara Segar dan Hantu Pemandu Tur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hantu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.373393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-harapan.md",
+      "title": "Udara Pegunungan dan Seminar Harapan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-harapan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.373393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-harmonika.md",
+      "title": "Festival Kesejukan Pegunungan dan Harmoni Dataran Tinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.373393+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-harta-karun.md",
+      "title": "Udara Pegunungan dan Misteri Peta Harta Karun di Tempat Penitipan Tas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-harta-karun.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.374704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-helm.md",
+      "title": "Udara Pegunungan dan Helm Keselamatan Nasional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-helm.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.374704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-hewan-purba.md",
+      "title": "Fosil dan Udara Tipis yang Mengubah Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hewan-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.374704+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-hujan-es.md",
+      "title": "Misteri Udara Pegunungan dan Hujan Es yang Sangat Tidak Masuk Akal",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hujan-es.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.375706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-hukum-fisika.md",
+      "title": "Seminar Fisika Pegunungan dan Misteri Udara yang Tak Mau Diam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hukum-fisika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.375706+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-huruf-huruf-baru-di-alfabet.md",
+      "title": "Revolusi Bahasa di Punggung Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-huruf-huruf-baru-di-alfabet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.377114+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-hutan-lebat.md",
+      "title": "Panduan Bertahan Hidup untuk Pendaki yang Tak Tahu Malu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hutan-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.377114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-hutan-yang-lebat.md",
+      "title": "Petaka Udara Segar dan Konspirasi Lembah Hijau",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-hutan-yang-lebat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.378115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ikan-asin.md",
+      "title": "Rahasia Perjanjian Pegunungan dan Ikan Asin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ikan-asin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.378602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ikan-hias.md",
+      "title": "Udara Pegunungan dan Ikan Hias yang Memiliki Sertifikat Mendaki",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ikan-hias.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.378602+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-ikan-hiu.md",
+      "title": "Pendakian Gunung dan Misteri Hiu di Puncak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ikan-hiu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.379605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ikan-mas.md",
+      "title": "Rahasia Udara Pegunungan dan Ikan Mas Berbicara dalam Diam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ikan-mas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.379605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-isi-dompet.md",
+      "title": "Petualangan Mendaki yang Menguras Dompet",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-isi-dompet.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.380380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-isi-kulkas.md",
+      "title": "Udara Pegunungan dan Misteri Kulkas Kosong",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-isi-kulkas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.380380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-isyarat-tangan.md",
+      "title": "Festival Udara Pegunungan dan Tangan Misterius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-isyarat-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.380380+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-iuran-warga.md",
+      "title": "Ketika Udara Pegunungan Jadi Barang Dagangan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-iuran-warga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.381382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-jalan-buntu.md",
+      "title": "Jalan Buntu di Ketinggian 2.000 Meter",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-jalan-buntu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.381382+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-jasa-pencucian.md",
+      "title": "Bisnis Udara dan Serba Salahnya Laundry Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-jasa-pencucian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.382626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-jejak-kaki.md",
+      "title": "Misteri Jejak Kaki di Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-jejak-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.382626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-joged-dangdut.md",
+      "title": "Festival Asap Pegunungan dan Joged Dangdut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-joged-dangdut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.382626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-junk-food.md",
+      "title": "Misteri Keju Kentang di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-junk-food.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.384004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kabut-tebal.md",
+      "title": "Kabut yang Penuh dengan Ambisi Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kabut-tebal.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.384004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kacamata-baca.md",
+      "title": "Misteri Kabut Pegunungan dan Kacamata Yang Tidak Perlu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kacamata-baca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.384004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kacamata.md",
+      "title": "Konspirasi Udara Pegunungan dan Kacamata Misterius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.385007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kaligrafi.md",
+      "title": "Perihal Usaha Membuat Udara Pegunungan Menjadi Sebuah Font",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kaligrafi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.385007+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kamus.md",
+      "title": "Kamus Pegunungan dan Angin yang Sombong",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kamus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.386240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kantin-sekolah.md",
+      "title": "Rahasia Sup Pegunungan di Kantin Sekolah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kantin-sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.386240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kantong-baju.md",
+      "title": "Udara Pegunungan dan Kantong Baju yang Terlalu Cermat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kantong-baju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.386240+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kapal-karam.md",
+      "title": "Kejadian Aneh di Pegunungan yang Tidak Memiliki Laut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kapal-karam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.387558+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kapal-pesiar.md",
+      "title": "Kapal Pesiar di Tengah Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kapal-pesiar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.387558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kapal-selam.md",
+      "title": "Misteri Udara Pegunungan dan Kapal Selam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kapal-selam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.387558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-karakter-NPC.md",
+      "title": "Asrama Pegunungan dan Sekumpulan Karakter yang Tak Tahu Diri",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-karakter-NPC.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.388561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kaset-pita.md",
+      "title": "Udara Pegunungan dan Misteri Kaset Pita",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kaset-pita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.389372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-keadaan-distopia.md",
+      "title": "Kiat Bertahan Hidup di Desa Puncak Distopia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-keadaan-distopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.389372+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-keadaan-utopia.md",
+      "title": "Cerita Udara Pegunungan dan Komunitas yang Terlalu Sempurna",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-keadaan-utopia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.390374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kebahagiaan.md",
+      "title": "Udara Pegunungan dan Lomba Bahagia Terbesar di Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.390374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kebijakan-pajak-baru.md",
+      "title": "Di Balik Kabut dan Kebijakan Pajak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kebijakan-pajak-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.390374+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kebingungan.md",
+      "title": "Misteri Kabut Pegunungan dan Kejadian Tak Terkendali di Resor Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.391791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kebosanan.md",
+      "title": "Udara Pegunungan dan Kebosanan dalam Seminar Motivasi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.391791+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kebun-sayur.md",
+      "title": "Seminar Udara Organik dan Sayur Tiga Dimensi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kebun-sayur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.392794+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kecambah.md",
+      "title": "Misteri Udara Pegunungan dan Kecambah Filsuf",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kecambah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.393195+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kedinginan.md",
+      "title": "Keseleo di Puncak Es",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.393195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kegalauan.md",
+      "title": "Liburan Pegunungan dan Dilema Filsuf Dadakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.394197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kegiatan-merambah-pantai.md",
+      "title": "Petualangan Udara Pegunungan dan Pantai yang Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kegiatan-merambah-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.394197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kehabisan-persediaan.md",
+      "title": "Sebuah Ekspedisi dan Udara yang Terlalu Bersih",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kehabisan-persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.394197+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kehausan.md",
+      "title": "Misteri Kehausan di Udara Pegunungan yang Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.395463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kehidupan-santai.md",
+      "title": "Rahasia Aneh di Kaki Gunung Puncak Hening",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kehidupan-santai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.395463+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kekenyangan.md",
+      "title": "Menu Rahasia di Restoran Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.396465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kelaparan.md",
+      "title": "Seporsi Spaghetti di Tengah Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.396840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kelelawar.md",
+      "title": "Rahasia Udara Pegunungan dan Klub Kelelawar Malam Jum'at",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kelelawar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.396840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kelomanghermit-crab.md",
+      "title": "Misteri Kelomang di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kelomanghermit-crab.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.396840+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kendang-alat-musik.md",
+      "title": "Kendang yang Menggetarkan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kendang-alat-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.397842+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kepanasan.md",
+      "title": "Kejadian Aneh di Kontes Sauna Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.398659+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kepiting.md",
+      "title": "Kepiting, Udara Pegunungan, dan Misteri Bumbu Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kepiting.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.398659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "title": "Misteri Kerang di Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kerang-konteks-bisa-hewan-atau-seafood.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.399662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-keripik.md",
+      "title": "Udara Pegunungan dan Keripik: Sebuah Kolaborasi yang Tidak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-keripik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.399662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kerupuk.md",
+      "title": "Udara Pegunungan dan Kerupuk: Sebuah Petualangan Rasional yang Absurd",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.399662+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kesepian.md",
+      "title": "Resor Pegunungan dengan Wi-Fi yang Lebih Lambat dari Pikiran Orang Kesepian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.400951+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kisah-petualangan.md",
+      "title": "Misteri di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kisah-petualangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.400951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kliping-berita.md",
+      "title": "Misteri Surat Kabar di Puncak Gunung Sumbing",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kliping-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.400951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-koboi.md",
+      "title": "Udara Pegunungan dan Koboi yang Terlalu Serius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-koboi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.402294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-koleksi-perangko.md",
+      "title": "Perangko, Pegunungan, dan Asap Misteri",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-koleksi-perangko.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.402294+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kombinasi-warna.md",
+      "title": "Misteri Bau Ungu di Puncak Gunung Paradox",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kombinasi-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.403296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-komputer-kuantum.md",
+      "title": "Kode Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-komputer-kuantum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.403296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kopi-instan.md",
+      "title": "Kopi Instan dan Konspirasi Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kopi-instan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.403296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kosmetik.md",
+      "title": "Rahasia Wajah Segar Para Pendaki di Lembah Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kosmetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.404665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kota-bawah-tanah.md",
+      "title": "Misteri Udara yang Tertukar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kota-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.404665+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kriteria-barang-mewah.md",
+      "title": "Aroma Pegunungan dalam Botol Kristal",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kriteria-barang-mewah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.405668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kuda-terbang.md",
+      "title": "Kuda Terbang dan Udara Pegunungan yang Licik",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kuda-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.405668+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kuliner-ekstrim.md",
+      "title": "Restoran Tertinggi di Dunia dan Sup yang Tak Pernah Mendarat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kuliner-ekstrim.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.406694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kunang-kunang.md",
+      "title": "Misteri Udara Pegunungan dan Konspirasi Kunang-Kunang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kunang-kunang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.406694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-kura-kura.md",
+      "title": "Misteri Udara Pegunungan dan Kura-Kura Pendaki",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kura-kura.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.406694+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-kursi-yg-nyaman.md",
+      "title": "Kursi Nyaman yang Mengubah Nasib",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-kursi-yg-nyaman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.407696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lagu-pengantar-tidur.md",
+      "title": "Lembah Nyanyian Angin yang Menolak Tidur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lagu-pengantar-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.407696+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-lampu-hemat-energi.md",
+      "title": "Udara Pegunungan dan Revolusi Lampu Hemat Energi di Desa Tersembunyi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lampu-hemat-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.409004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lapangan-kosong.md",
+      "title": "Udara Pegunungan dan Lapangan Kosong yang Terlalu Diperdebatkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lapangan-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.410057+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-lauk-pauk.md",
+      "title": "Udara Pegunungan dan Rahasia Rendang yang Hilang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lauk-pauk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.411069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-laut-dalam.md",
+      "title": "Udara Pegunungan dan Laut Dalam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-laut-dalam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.412078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lelucon.md",
+      "title": "Udara Pegunungan dan Lelucon yang Tertukar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lelucon.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.412078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lemari-besi.md",
+      "title": "Udara Pegunungan dan Misteri Lemari Besi di Resort Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lemari-besi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.413093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-libur-panjang.md",
+      "title": "Udara Pegunungan dan Misteri Parfum Termahal Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-libur-panjang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.414106+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-lorong-bawah-tanah.md",
+      "title": "Festival Udara Pegunungan dan Lorong Bawah Tanah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lorong-bawah-tanah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.415118+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-lukisan-abstrak.md",
+      "title": "Galeri Angin Gunung dan Misteri Aroma Terlarang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lukisan-abstrak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.415640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lukisan-gua.md",
+      "title": "Misteri Udara Pegunungan dan Seni Gua yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lukisan-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.415640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-lumba-lumba.md",
+      "title": "Udara Pegunungan dan Lumba-Lumba yang Tidak Tahu Diri",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lumba-lumba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.416652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-lupa.md",
+      "title": "Misteri Udara Pegunungan yang Melupakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-lupa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.416652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-makan.md",
+      "title": "Restoran di Puncak Gunung yang Menjual Udara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.416652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-makanan-fermentasi.md",
+      "title": "Fermentasi Udara Pegunungan: Sebuah Revolusi Kuliner",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-makanan-fermentasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.416652+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mandi.md",
+      "title": "Aroma Sabun dan Konspirasi Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.418424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-manusia-masa-depan.md",
+      "title": "Petualangan di Puncak Pegunungan Oksigen Minus",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-manusia-masa-depan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.418424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-manusia-purba.md",
+      "title": "Udara Pegunungan yang Dirindukan Manusia Purba",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-manusia-purba.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.419426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-marketing.md",
+      "title": "Strategi Nafas Segar untuk Pemasaran Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-marketing.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.419426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-martabak.md",
+      "title": "Martabak dan Rahasia Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-martabak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.420206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-mata-uang-kuno.md",
+      "title": "Rahasia Angin dan Koin yang Tak Sengaja Mengubah Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mata-uang-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.420206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-matahari-terbenam.md",
+      "title": "Masalah Serius Udara Pegunungan dan Matahari Terbenam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-matahari-terbenam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.420206+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-matahari-terbit.md",
+      "title": "Udara Pegunungan dan Proyek Matahari Terbit",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-matahari-terbit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.421208+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-matematika.md",
+      "title": "Kecurigaan Pythagoras di Lereng Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-matematika.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.421208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-memasak.md",
+      "title": "Resep Rahasia Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-memasak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.422501+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-membaca-terbalik.md",
+      "title": "Kompetisi Membaca Terbalik di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-membaca-terbalik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.422501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-membaca.md",
+      "title": "Novel Udara Pegunungan dan Klub Bacaan yang Mengundang Bencana",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-membaca.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.423503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mengantuk.md",
+      "title": "Misteri di Balik Udara Pegunungan yang Membuat Mengantuk",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.423503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mengetik.md",
+      "title": "Petualangan Absurd di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.423503+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-menguap-ngantuk.md",
+      "title": "Udara Pegunungan dan Kompetisi Menguap Nasional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-menguap-ngantuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.424899+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mental-baja.md",
+      "title": "Udara Pegunungan dan Mental Baja",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mental-baja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.425983+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mikroskop.md",
+      "title": "Eksperimen Mikroskopik di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mikroskop.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.425983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-mimpi-buruk.md",
+      "title": "Seminar Mengatasi Mimpi Buruk di Gunung Tertinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mimpi-buruk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.426985+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mimpi.md",
+      "title": "Udara Pegunungan dan Mimpi yang Membingungkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.426985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-miniatur-hewan-plastik.md",
+      "title": "Misteri Pegunungan dan Perburuan Miniatur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-miniatur-hewan-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.427989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-minuman-non-alkohol.md",
+      "title": "Strategi Rahasia Udara Pegunungan dalam Bisnis Minuman",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-minuman-non-alkohol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.429242+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-minuman-soda.md",
+      "title": "Soda di Tengah Kepanikan Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-minuman-soda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.429242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-minyak-angin.md",
+      "title": "Misteri Aroma yang Mengguncang Desa Lereng",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-minyak-angin.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.430244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-monitor-CRT-hitam-putih.md",
+      "title": "Misteri Udara Pegunungan dan CRT Hitam Putih",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-monitor-CRT-hitam-putih.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.430244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-msg-monosodium-glutamat.md",
+      "title": "Rahasia Asap MSG di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-msg-monosodium-glutamat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.430244+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-mumi-mesir.md",
+      "title": "Misteri Mumi di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-mumi-mesir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.431528+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-musik-instrumental.md",
+      "title": "Simfoni di Tengah Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-musik-instrumental.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.431528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-musim-gugur.md",
+      "title": "Klub Pegunungan dan Misteri Daun Gugur",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-musim-gugur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.432475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-nada-musik.md",
+      "title": "Sonata Pegunungan dan Misteri Nada Hilang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-nada-musik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.432475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-nafsu-makan.md",
+      "title": "Wisata Kuliner Pegunungan dan Misteri Nafas Lapar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-nafsu-makan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.433477+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-nasi.md",
+      "title": "Resep Rahasia Restoran Tertinggi di Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-nasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.433887+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-naskah-kuno.md",
+      "title": "Rahasia Udara Pegunungan dan Kitab yang Tak Sengaja Ditemukan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-naskah-kuno.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.433887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-nelayan.md",
+      "title": "Kisah Nelayan yang Takut pada Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.434891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-nostalgia.md",
+      "title": "Angin Kenangan di Lereng Gigitan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-nostalgia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.434891+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-novel-klasik.md",
+      "title": "Misteri Aroma Austen di Ketinggian Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-novel-klasik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.434891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-obat-batuk-sirup.md",
+      "title": "Udara Pegunungan dan Sirup Obat Batuk yang Mengubah Sejarah Olahraga Nasional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-obat-batuk-sirup.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.436169+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-obat-nyamuk.md",
+      "title": "Udara Pegunungan dan Revolusi Obat Nyamuk",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-obat-nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.436169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-olahraga-tinju.md",
+      "title": "Rahasia Tinju di Atas Awan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-olahraga-tinju.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.437172+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-otak-yang-cerdas.md",
+      "title": "Udara Pegunungan dan Klub Otak Cerdas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-otak-yang-cerdas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.437605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pacuan-hewan-yang-tidak-umum.md",
+      "title": "Festival Lari Cepat Keong Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pacuan-hewan-yang-tidak-umum.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.437605+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-papan-reklame.md",
+      "title": "Udara Pegunungan dan Papan Reklame yang Salah Tempat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-papan-reklame.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.438527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-paracetamol.md",
+      "title": "Udara Pegunungan dan Teka-Teki Paracetamol",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.438527+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pasar-tradisional.md",
+      "title": "Aroma Pasar di Ketinggian 1000 Meter",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pasar-tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.439529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pedang-plastik.md",
+      "title": "Duel Terakhir di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pedang-plastik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.439529+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pejalan-kaki.md",
+      "title": "Petaka Udara Pegunungan dan Klub Pendaki yang Tak Pernah Sampai Puncak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pejalan-kaki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.440599+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pelangi-sore.md",
+      "title": "Warung Teh di Atas Pelangi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pelangi-sore.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.440599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pembaca-berita.md",
+      "title": "Pembaca Berita dan Konspirasi Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pembaca-berita.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.441726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-penemuan-bersejarah.md",
+      "title": "Misteri Fosil Danau di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penemuan-bersejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.441726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pengetahuan-trivia.md",
+      "title": "Klub Trivia di Puncak Pegunungan yang Terlupakan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pengetahuan-trivia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.441726+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-penggemukan-ternak.md",
+      "title": "Misteri Udara Pegunungan dan Perdebatan Ilmiah Lumbung Ternak",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penggemukan-ternak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.442726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-penghuni-apartemen.md",
+      "title": "Apartemen Bernama Awan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penghuni-apartemen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.443414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-penghuni-gua.md",
+      "title": "Udara Segar dan Filosofi Penghuni Gua",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penghuni-gua.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.443414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-penjual-kaki-lima.md",
+      "title": "Udara Pegunungan dan Penjual Kaki Lima yang Menjual Kejujuran",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penjual-kaki-lima.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.443414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-penyakit-karangan.md",
+      "title": "Misteri di Balik Klinik Penyakit Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penyakit-karangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.444604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-penyu.md",
+      "title": "Penyu di Puncak Pegunungan dan Misteri Asap Tersembunyi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-penyu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.444604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perang-makanan.md",
+      "title": "Menguak Perang Makanan di Pegunungan dengan Udara yang Sangat Pintar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perang-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.445787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perayaan-tahun-baru.md",
+      "title": "Udara Pegunungan Tidak Pernah Berbohong",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perayaan-tahun-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.445787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-perbaikan-jalan.md",
+      "title": "Udara Pegunungan dan Jalan Rusak yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perbaikan-jalan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.445787+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-perbaikan-rumah.md",
+      "title": "Renovasi di Puncak Gunung Tertinggi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perbaikan-rumah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.447203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-percabangan-jalan-yang-membingungkan.md",
+      "title": "Penginapan di Simpang Kabut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-percabangan-jalan-yang-membingungkan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.447203+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-perikanan.md",
+      "title": "Misteri Ikan Trout yang Berbau Ozon",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perikanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.447203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perisa-makanan-buatan.md",
+      "title": "Aroma Pegunungan Rasa Stroberi yang Mengubah Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perisa-makanan-buatan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.448206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perjalaman-antariksa.md",
+      "title": "Klub Pendaki Galaksi dan Misteri Kabut Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perjalaman-antariksa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.448206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perjalanan-darat.md",
+      "title": "Pengembaraan Udara Pegunungan dan Misteri Bau Aneh dalam Bus",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perjalanan-darat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.449466+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-perjalanan-laut.md",
+      "title": "Strategi Menghirup Udara Pegunungan di Tengah Samudra",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perjalanan-laut.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.449466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-perjalanan-udara.md",
+      "title": "Seminar Udara Pegunungan dan Kecelakaan Filosofis di Ketinggian 30.000 Kaki",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-perjalanan-udara.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.450469+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-permainan-kartu.md",
+      "title": "Taruhan Terbesar di Pegunungan Seruni",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-permainan-kartu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.450992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-permainan-sulap.md",
+      "title": "Petualangan Sulap di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-permainan-sulap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.451582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-permainan-ular-tangga.md",
+      "title": "Tangga Menuju Kabut dan Ular Menuju Kejatuhan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-permainan-ular-tangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.451582+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-permen-coklat.md",
+      "title": "Misteri Udara Pegunungan dan Diplomasi Coklat",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-permen-coklat.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.452585+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-permen-rasa-baru.md",
+      "title": "Fenomena Udara Pegunungan dan Permen Anti-Rindu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-permen-rasa-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.453110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-persaingan-antar-kementrian.md",
+      "title": "Strategi Udara Terbaik di Pegunungan Tersembunyi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-persaingan-antar-kementrian.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.453110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-persilangan-hewan-antar-spesies.md",
+      "title": "Petualangan Udara Tipis dan Kambing Berparuh Bebek",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-persilangan-hewan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.453110+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-persilangan-tumbuhan-antar-spesies.md",
+      "title": "Tanaman Gunung Berbisik yang Tidak Berbisik",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-persilangan-tumbuhan-antar-spesies.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.454473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pesawat-antik.md",
+      "title": "Rahasia Dibalik Bau Mesin Pesawat dan Aroma Cemara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pesawat-antik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.454473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pesta-tidak-jelas.md",
+      "title": "Pesta di Puncak Gunung dengan Udara yang Terlalu Serius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pesta-tidak-jelas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.454473+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-peta-dunia.md",
+      "title": "Peta Dunia dan Misteri Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-peta-dunia.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.455960+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-petir-menyambar.md",
+      "title": "Petir, Pegunungan, dan Konferensi Asosiasi Pawang Cuaca Akhir Pekan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-petir-menyambar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.455960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-piano.md",
+      "title": "Sonata di Tengah Kabut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-piano.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.456948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pikiran.md",
+      "title": "Pikiran di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.456948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pintu-gerbang.md",
+      "title": "Pegunungan dan Rahasia Pintu Gerbang yang Tidak Pernah Dibuka",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pintu-gerbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.457951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-piring-terbang.md",
+      "title": "Festival Pegunungan dan Piring Terbang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-piring-terbang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.457951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pisau.md",
+      "title": "Pisau, Pegunungan, dan Rahasia Klub Pendaki",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pisau.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.458804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pistol-air.md",
+      "title": "Kompetisi Menembak Pistol Air di Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pistol-air.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.458804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pizza.md",
+      "title": "Pizzeria di Puncak Gunung yang Melawan Hukum Fisika",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pizza.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.458804+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-plester-luka.md",
+      "title": "Perjalanan Memasang Plester di Pegunungan yang Tidak Pernah Selesai",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-plester-luka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.459963+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pohon-tertinggi.md",
+      "title": "Angin Pegunungan dan Pohon yang Terlalu Tinggi untuk Hidup",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pohon-tertinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.459963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-politik-nasional.md",
+      "title": "Konvensi Nasional di Tengah Kabut Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-politik-nasional.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.461113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-pomade.md",
+      "title": "Misteri Pomade di Desa Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pomade.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.461113+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-poster-pengumuman.md",
+      "title": "Poster Hilang di Puncak Angin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-poster-pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.462115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-printer-makanan-3D.md",
+      "title": "Rahasia Udara Pegunungan dalam Cetakan 3D",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-printer-makanan-3D.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.462520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-procrastination.md",
+      "title": "Ketika Udara Pegunungan Terasa Seperti Deadline yang Tak Terhindarkan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-procrastination.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.462520+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-protein-shake.md",
+      "title": "Misteri Protein Shake di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-protein-shake.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.463521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-pupuk-kandang.md",
+      "title": "Pengusaha Pupuk dan Aroma Misterius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-pupuk-kandang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.463521+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-putri-duyung.md",
+      "title": "Konvensi Putri Duyung Pegunungan Alpen",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-putri-duyung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.464608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rakit.md",
+      "title": "Rakit Terapung di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rakit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.464608+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rambu-lalu-lintas-baru.md",
+      "title": "Kegilaan di Jalan Tertinggi Dunia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rambu-lalu-lintas-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.465610+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rambut-palsu.md",
+      "title": "Misteri Rambut Palsu di Puncak Angin Dingin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rambut-palsu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.465610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ramuan-minuman.md",
+      "title": "Festival Ramuan dan Hembusan Angin Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ramuan-minuman.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.466589+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-ransum-makanan.md",
+      "title": "Ransum Pegunungan dan Dilema Udara Tertangkap",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ransum-makanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.466589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rasa-malas.md",
+      "title": "Udara Pegunungan dan Evolusi Rasa Malas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rasa-malas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.467592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rasa-penasaran.md",
+      "title": "Misteri Asap Pegunungan dan Penasaran yang Tak Terbendung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rasa-penasaran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.467592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rasi-bintang.md",
+      "title": "Klub Pecinta Angin Pegunungan dan Rasi Bintang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rasi-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.468449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rawa-yang-seram.md",
+      "title": "Misteri Udara Pegunungan dan Rawa yang Menyimpan Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rawa-yang-seram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.468449+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rejeki-nomplok.md",
+      "title": "Udara Pegunungan dan Rahasia Lotre di Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rejeki-nomplok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.468449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-reklamasi-pantai.md",
+      "title": "Misteri Udara Pegunungan dan Pantai yang Menuntut Balas",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-reklamasi-pantai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.469614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rempah-rempah.md",
+      "title": "Misteri Aroma di Lembah Cengkih",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rempah-rempah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.469614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rental-kendaraan-aneh.md",
+      "title": "Petualangan Udara Pegunungan dan Sepeda Motor Kaki Ayam",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rental-kendaraan-aneh.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.470728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-resep-nenek.md",
+      "title": "Rahasia Sup Pegunungan yang Mengguncang Desa",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-resep-nenek.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.470728+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-restoran.md",
+      "title": "Restoran Udara Pegunungan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-restoran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.470728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ribuan-akun-gmail.md",
+      "title": "Konspirasi Udara Pegunungan dan Startup Gmail Terkini",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ribuan-akun-gmail.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.471731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-robot.md",
+      "title": "Misi Rahasia Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-robot.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.471731+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-rumah-kosong.md",
+      "title": "Liburan yang Tertukar di Rumah yang Salah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rumah-kosong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.473060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-rusa.md",
+      "title": "Udara Pegunungan dan Konferensi Rusa Internasional",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-rusa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.473060+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sambal-pedas.md",
+      "title": "Misteri Sambal Pedas di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sambal-pedas.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.473060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "title": "Perguruan Samurai yang Tak Pernah Turun Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-samurai-atau-ninja-pilih-salah-satu-sesuaikan-konteks.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.474416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sarung-tangan.md",
+      "title": "Sarung Tangan yang Memecahkan Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sarung-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.474416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-science-fiction.md",
+      "title": "Kejadian Tak Biasa di Stasiun Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-science-fiction.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.474416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sejarah.md",
+      "title": "Sejarah Terselip di Antara Nafas Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sejarah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.475419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sekolah-bagi-calon-supervillain.md",
+      "title": "Akademi Angin Dingin dan Lulusan Paling Berbahaya",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sekolah-bagi-calon-supervillain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.475419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-selfie.md",
+      "title": "Selfie Terhebat di Puncak Pengharapan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-selfie.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.476701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-semak-belukar.md",
+      "title": "Rahasia Udara Pegunungan dan Semak Belukar",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-semak-belukar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.476701+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-semboyan-perusahaan.md",
+      "title": "Strategi Udara Pegunungan dan Semboyan yang Terlalu Serius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-semboyan-perusahaan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.477938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-senapan-mainan.md",
+      "title": "Operasi Rahasia di Lereng Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-senapan-mainan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.477938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-seniman-jalanan.md",
+      "title": "Festival Kabut dan Lukisan Jalan di Lereng Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-seniman-jalanan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.477938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sepatu-berhak-tinggi.md",
+      "title": "Sepatu Hak Tinggi dan Udara Pegunungan yang Sombong",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sepatu-berhak-tinggi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.478938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sepatu-roda.md",
+      "title": "Balada Sepatu Roda di Lereng Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sepatu-roda.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.478938+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sepeda-onthel.md",
+      "title": "Sepeda Onthel dan Misteri Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sepeda-onthel.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.480185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-serangan-hama.md",
+      "title": "Strategi Asimetris Para Pendaki dan Invasi Belalang Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-serangan-hama.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.480185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-serangga.md",
+      "title": "Misteri Serangga Parfum Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-serangga.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.480185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-siaran-radio.md",
+      "title": "Frekuensi Misterius di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-siaran-radio.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.481187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sinar-laser.md",
+      "title": "Klub Laser di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sinar-laser.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.481187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-singkongubi.md",
+      "title": "Resep Rahasia Singkong Pegunungan dan Klub Petualangan Kecil",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-singkongubi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.482502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sinyal-asap.md",
+      "title": "Operasi Asap Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sinyal-asap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.482502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sirkus.md",
+      "title": "Sirkus di Atas Awan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sirkus.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.482502+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sistem-operasi-DOS.md",
+      "title": "Asal-Usul Layanan Udara Pegunungan Berbasis DOS",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sistem-operasi-DOS.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.483864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sketsa-wajah.md",
+      "title": "Polisi Pegunungan dan Sketsa Wajah yang Tak Masuk Akal",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sketsa-wajah.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.483864+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-skripsi-mahasiswa.md",
+      "title": "Gunung Merapi dan Teori Skripsi yang Mengudara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-skripsi-mahasiswa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.484866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-soto-jenis-baru.md",
+      "title": "Soto di Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-soto-jenis-baru.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.484866+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sound-effects.md",
+      "title": "Suara Misterius di Pegunungan dan Teori Konspirasi Angin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sound-effects.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.484866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-spidol-warna.md",
+      "title": "Misteri Spidol Warna di Pegunungan Gumpal",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-spidol-warna.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.486210+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-studi-tur-murid-murid-SD.md",
+      "title": "Petualangan Studi Tur dan Misteri Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-studi-tur-murid-murid-SD.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.486210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-suara-atau-jejak-hewan.md",
+      "title": "Misteri Jejak Tapir dan Udara Pegunungan yang Terlalu Sopan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-suara-atau-jejak-hewan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.486210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-suara-bising.md",
+      "title": "Festival Pegunungan dan Rahasia Suara Bising",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-suara-bising.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.487670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-suara-jangkrik.md",
+      "title": "Desah Nafas di Tengah Seminar Jangkrikologi",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-suara-jangkrik.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.487670+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sumber-energi.md",
+      "title": "Revolusi Energi di Desa Tingkat Kabut",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sumber-energi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.488671+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sumpit.md",
+      "title": "Misteri Udara Pegunungan dan Sumpit Metalurgis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.489444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-sungai.md",
+      "title": "Petualangan Menemukan Udara Pegunungan yang Sah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sungai.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.489939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-sunyi-senyap.md",
+      "title": "Misteri Bisikan Pegunungan dan Kompetisi Mendengarkan Paling Absurd",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-sunyi-senyap.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.489939+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-supermarket.md",
+      "title": "Strategi Udara Pegunungan dan Diskon Sayuran",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-supermarket.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.490941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-supernova-bintang.md",
+      "title": "Kehancuran Bintang dan Seminar Zumba di Puncak Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-supernova-bintang.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.491514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-surat-dalam-botol.md",
+      "title": "Udara Pegunungan dan Botol Surat Misterius",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-surat-dalam-botol.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.491514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-surplus-panen.md",
+      "title": "Panen Melimpah dan Konspirasi Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-surplus-panen.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.491514+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-suvenir-wisata.md",
+      "title": "Aroma Misteri di Toko Suvenir Gunung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-suvenir-wisata.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.492675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-taman-bunga-liar.md",
+      "title": "Udara yang Tersangkut di Taman Bunga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-taman-bunga-liar.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.492675+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tambak-ikan.md",
+      "title": "Tambak Ikan di Tengah Angin Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tambak-ikan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.493792+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tanaman-karnivora.md",
+      "title": "Misteri Udara Pegunungan dan Konspirasi Tanaman Karnivora",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tanaman-karnivora.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.493792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tanaman-langka.md",
+      "title": "Keberuntungan yang Hilang di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tanaman-langka.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.494796+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tanaman-varietas-unggul-hasil-GMO.md",
+      "title": "Ladang Ajaib di Lereng Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tanaman-varietas-unggul-hasil-GMO.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.495488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tanda-baca-tambahan.md",
+      "title": "Konspirasi Tanda Baca di Puncak Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tanda-baca-tambahan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.495488+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tanda-tangan.md",
+      "title": "Misteri Udara Pegunungan yang Ditandatangani",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tanda-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.496490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tarian-hujan.md",
+      "title": "Festival Gerimis Pegunungan: Sebuah Kisah Pesta yang Salah Paham",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tarian-hujan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.496490+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tas-belanja.md",
+      "title": "Tas Belanja dan Udara Pegunungan yang Mengubah Hidup",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tas-belanja.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.496490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tata-bahasa.md",
+      "title": "Kejeniusannya Udara Pegunungan dan Konjugasi Kata Kerja",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tata-bahasa.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.497834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-teka-teki.md",
+      "title": "Misteri Asap Pegunungan dan Insiden Sandal Hilang",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-teka-teki.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.497834+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-telegram.md",
+      "title": "Udara Pegunungan dan Telegram yang Terkirim ke Tempat Salah",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-telegram.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.498837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-telepati.md",
+      "title": "Klub Bercakap di Udara Tipis",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-telepati.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.499272+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-telur-mata-sapi.md",
+      "title": "Telur Mata Sapi di Ketinggian 2.000 Meter",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-telur-mata-sapi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.499272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tenaga-nuklir.md",
+      "title": "Misteri Udara Pegunungan dan Reaktor Nuklir yang Anti-Mainstream",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tenaga-nuklir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.500274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-teropong.md",
+      "title": "Rahasia Udara Tipis dan Teropong yang Menuntut Jawaban",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-teropong.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.500274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tersandung.md",
+      "title": "Pendakian dan Filosofi Tersandung di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.500274+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-tidur.md",
+      "title": "Rahasia Udara Gunung yang Bikin Tidur Seperti Batu",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tidur.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.501551+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-toko-buku-loak.md",
+      "title": "Pegunungan, Buku Loak, dan Pernapasan yang Memiliki Agenda Rahasia",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-toko-buku-loak.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.501551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tokoh-figuran.md",
+      "title": "Angin Pegunungan dan Misteri Pemain Tambahan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tokoh-figuran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.502554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tombol-setuju-konteks-di-aplikasi.md",
+      "title": "Udara Pegunungan dan Tombol Setuju yang Mengubah Segalanya",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tombol-setuju-konteks-di-aplikasi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.502554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-traktiran.md",
+      "title": "Traktiran Akbar di Puncak Gunung Mendung",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-traktiran.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.502554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-traktor.md",
+      "title": "Traktor yang Membenci Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-traktor.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.504068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-trenggiling.md",
+      "title": "Udara Pegunungan dan Trenggiling dalam Misi Tak Terduga",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-trenggiling.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.505095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-tulisan-sandi.md",
+      "title": "Misteri Udara Tipis dan Sandi yang Menggila",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-tulisan-sandi.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.505095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-turis-dari-planet-lain.md",
+      "title": "Turis Antargalaksi dan Kegalauan di Desa Ketinggian",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-turis-dari-planet-lain.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.506123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-ukiran-tangan.md",
+      "title": "Misteri Harga Diri Tukang Ukir Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-ukiran-tangan.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.506123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-vampir.md",
+      "title": "Klub Pendaki dan Vampir yang Terganggu Penciumannya",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-vampir.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.507148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-vitamin-C.md",
+      "title": "Udara Pegunungan dan Vitamin C: Revolusi Kebugaran yang Mengudara",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-vitamin-C.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.507812+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-waktu.md",
+      "title": "Waktu yang Mengintip di Udara Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-waktu.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.507812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-warung-pojok.md",
+      "title": "Udara Pegunungan dan Kopi yang Tidak Pernah Jadi Dingin",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-warung-pojok.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.508815+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "title": "Misteri Udara Pegunungan dan Klub Cakar Senja",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-werewolf-atau-pilihlah-salah-satu-hewan-jadi2an-lainnya.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.508815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-wisata-alam.md",
+      "title": "Perjalanan Misterius ke Desa Tersesat Aroma",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-wisata-alam.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.509649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "udara-pegunungan-wisata-kota.md",
+      "title": "Liburan Pegunungan Yang Tersesat di Tengah Kota",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-wisata-kota.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.509649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-zebra.md",
+      "title": "Zebra di Udara Tipis Pegunungan",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-zebra.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.509649+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "udara-pegunungan-zombie.md",
+      "title": "Pendakian Misterius dan Seminar Zombie",
+      "path": "chatgpt/benda/Udara Pegunungan/udara-pegunungan-zombie.md",
+      "lastModifiedDate": "2025-05-09T02:26:12.509649+00:00",
+      "readingTimeMinutes": 3
+    }
+  ],
+  "folders": [],
+  "fileCount": 500,
+  "readingTimeMinutes": 1749,
+  "totalFileCount": 500,
+  "totalReadingTimeMinutes": 1749,
+  "lastUpdated": "2025-05-09T03:24:36.440464+00:00"
+}
